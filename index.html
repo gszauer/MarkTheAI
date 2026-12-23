@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en" data-theme="thunder">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mark (The AI)</title>
+  <meta name="description" content="Benchmark design, training data, and model soup for Mark, an offline Markdown assistant for iPhone and iPad built from four fine-tunes of IBM Granite.">
+  <meta name="theme-color" content="#1b102b">
+  <link rel="icon" href="assets/mark-icon.png">
+  <link rel="apple-touch-icon" href="assets/mark-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <defs>
+      <symbol id="bolt" viewBox="0 0 32 32"><path d="M18 1 3 19h11L11 31 29 11H18l4-10Z"/></symbol>
+      <symbol id="heart" viewBox="0 0 32 32"><path d="M16 29C10 23 2 18 2 10.8 2 2.8 11-.2 16 7 21-.2 30 2.8 30 10.8 30 18 22 23 16 29Z"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/></symbol>
+      <symbol id="spark" viewBox="0 0 54 68"><path d="M27 0C29 24 34 31 54 34 34 37 29 44 27 68 24 44 20 37 0 34 20 31 24 24 27 0Z"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <div class="wrap masthead">
+      <button class="menu" type="button" aria-controls="sections" aria-expanded="false" aria-label="Toggle navigation" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+      </button>
+      <nav aria-label="Project sections" id="sections">
+        <a href="#evals">Evals</a>
+        <a href="#data">Training data</a>
+        <a href="#mark-ex">Mark Ex</a>
+        <a href="#soup">Model soup</a>
+        <a href="#results">Results</a>
+      </nav>
+      <button class="switch" type="button" hidden>
+        <span><svg aria-hidden="true"><use href="#bolt"/></svg></span>
+        <span><svg aria-hidden="true"><use href="#heart"/></svg></span>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <div class="cover">
+      <div class="wrap hero">
+        <div class="intro">
+          <h1>
+            <span class="wordmark">Mark</span>
+            <span class="tape">(The AI)</span>
+            <svg class="rays" viewBox="0 0 72 72" aria-hidden="true"><path d="M18 47 27 3 40 7 24 48ZM32 52 61 23 68 34 36 57ZM39 62 70 58 69 69 38 67Z"/></svg>
+          </h1>
+          <p class="lead">An offline note-taking assistant for iPhone and iPad.</p>
+          <p class="description">Mark uses a fine-tuned IBM Granite model to create, edit, and search Markdown files by voice or text.</p>
+          <div class="actions">
+            <!-- After release, replace aria-disabled with href="https://apps.apple.com/app/id6850928831" and update the label. -->
+            <a class="action store" aria-disabled="true">
+              <svg viewBox="0 0 26 32" aria-hidden="true"><path d="M21.7 16.9c0-3.5 2.9-5.2 3-5.3a6.5 6.5 0 0 0-5.2-2.9c-2.2-.2-4.3 1.4-5.5 1.4-1.2 0-3.1-1.3-5.1-1.3a7.6 7.6 0 0 0-6.4 3.9C-.3 17.5 1.8 24.6 4.4 28.4c1.3 1.8 2.8 3.8 4.8 3.6 1.9 0 2.6-1.2 5-1.2 2.2 0 2.9 1.2 4.9 1.1 2.1 0 3.4-1.8 4.6-3.6a16 16 0 0 0 2.1-4.5c-.1 0-4.1-1.6-4.1-6.9ZM18.2 5.8A7 7 0 0 0 19.9.5a7.5 7.5 0 0 0-4.8 2.4A6.6 6.6 0 0 0 13.4 8a6.2 6.2 0 0 0 4.8-2.2Z"/></svg>
+              <span><small>Coming soon to the</small>App Store</span>
+            </a>
+            <a class="action model" href="https://huggingface.co/gszauer/Mark-1.6B">
+              <img src="assets/hf-logo.svg" alt="" width="256" height="256">
+              Model Weights
+            </a>
+          </div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <svg class="splash" viewBox="0 0 640 540">
+            <defs>
+              <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="5" cy="5" r="2.25"/></pattern>
+              <path id="explosion" d="m67 187 96 8-53-104 115 63 4-86 68 59 45-100 37 96 112-78-28 102 126-38-75 98 101 4-78 61 88 43-124 24 85 110-141-46 33 92-105-60-39 86-46-84-121 55 28-85-142 39 95-110-113 8 78-66L9 239l105-12Z"/>
+            </defs>
+            <use href="#explosion" transform="translate(1 10)" class="burst-shadow"/>
+            <use href="#explosion" class="burst"/>
+            <use href="#explosion" fill="url(#dots)" opacity=".23"/>
+            <path class="streak" d="m62 385 150-67L23 417Zm53 8 112-83-125 76ZM430 205 581 81l-88 88Zm67-32 115-73-14 20ZM85 122l94 88-98-70Zm-64 32 102 49-96-36ZM480 348l122 59-4-14Zm-2 11 85 62-12-1Z"/>
+            <g class="thunder">
+              <path class="flash" d="m488 240 82-145 55-11-85 103 67-14-146 142 72-101Z"/>
+              <path class="flash" d="M144 301 49 216l-44 5 89 48-56 10 143 55-79-45Z"/>
+            </g>
+            <g class="love">
+              <use href="#heart" class="flash" x="488" y="118" width="130" height="130" transform="rotate(16 553 183)"/>
+              <use href="#heart" class="flash" x="8" y="216" width="108" height="108" transform="rotate(-15 62 270)"/>
+            </g>
+            <g class="sparkles">
+              <use href="#spark" x="42" y="106" width="37" height="48"/>
+              <use href="#spark" x="555" y="308" width="53" height="67"/>
+              <use href="#spark" x="134" y="415" width="34" height="44"/>
+              <use href="#spark" x="503" y="31" width="24" height="30"/>
+            </g>
+            <g class="stars">
+              <use href="#spark" x="3" y="326" width="18" height="26"/>
+              <use href="#spark" x="176" y="42" width="17" height="23"/>
+              <use href="#spark" x="584" y="454" width="27" height="34"/>
+            </g>
+            <ellipse class="shadow" cx="329" cy="500" rx="163" ry="13"/>
+          </svg>
+          <img class="robot" src="assets/mark-hero.png" width="711" height="960" alt="" fetchpriority="high">
+        </div>
+      </div>
+    </div>
+
+    <div class="specs">
+      <dl class="wrap">
+        <div><dt>Parameters</dt><dd>1.63B</dd></div>
+        <div><dt>Training rows</dt><dd>143,795</dd></div>
+        <div><dt>Tools</dt><dd>12</dd></div>
+        <div><dt>Q8 model size</dt><dd>1.74 GB</dd></div>
+      </dl>
+    </div>
+
+    <div class="paper">
+      <section class="chapter wrap" id="evals">
+        <div class="heading">
+          <h2><span>01</span> Evals</h2>
+          <img src="assets/found-it.png" width="304" height="320" alt="" loading="lazy">
+        </div>
+        <div class="copy">
+          <h3>Writing the tests</h3>
+          <p>A seeded generator balanced 90 behaviors across 42 topics and four levels of directness. Agents wrote the messages from the generator’s specifications.</p>
+          <p>Mark had to extract list items from casual conversation, resolve dates like “last Tuesday,” and total entries across several days. Some questions required a fact from one file and a date from another. Others tested whether Mark could tell when the notes lacked the answer.</p>
+          <p>The first suite had 3,938 weighted checks. For an edit, a test could plant two similar entries in different files. The scorer checked the tool calls, the reply, the edit, and whether the other entry stayed intact.</p>
+        </div>
+
+        <figure class="baselines">
+          <figcaption id="baseline-title">Mark 500 baselines <small>300 cases</small></figcaption>
+          <table aria-labelledby="baseline-title">
+            <thead>
+              <tr><th scope="col">Model</th><th scope="col">Size</th><th scope="col">Mean score</th><th scope="col">Perfect</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">GPT-6.2-sol</th><td>—</td><td><span class="meter" style="--value:99.96%">99.96%</span></td><td>299</td></tr>
+              <tr><th scope="row">Claude Opus 5.5</th><td>—</td><td><span class="meter" style="--value:99.8%">99.8%</span></td><td>296</td></tr>
+              <tr><th scope="row">Gemma 4 31B</th><td>31.3B</td><td><span class="meter" style="--value:96.2%">96.2%</span></td><td>259</td></tr>
+              <tr><th scope="row">Granite 4.2 30B</th><td>29.3B</td><td><span class="meter" style="--value:94.9%">94.9%</span></td><td>250</td></tr>
+              <tr><th scope="row">Qwen3 32B</th><td>32.8B</td><td><span class="meter" style="--value:85%">85.0%</span></td><td>161</td></tr>
+              <tr><th scope="row">Qwen3 8B</th><td>8.2B</td><td><span class="meter" style="--value:78.7%">78.7%</span></td><td>113</td></tr>
+              <tr><th scope="row">Gemma 4 E4B</th><td>8.0B</td><td><span class="meter" style="--value:78.1%">78.1%</span></td><td>129</td></tr>
+              <tr><th scope="row">Qwen3 1.7B</th><td>1.7B</td><td><span class="meter" style="--value:50.2%">50.2%</span></td><td>38</td></tr>
+              <tr class="highlight"><th scope="row">Granite 4.0 1B</th><td>1.6B</td><td><span class="meter" style="--value:30.4%">30.4%</span></td><td>23</td></tr>
+            </tbody>
+          </table>
+        </figure>
+      </section>
+
+      <section class="chapter wrap" id="data">
+        <div class="heading">
+          <h2><span>02</span> Training data</h2>
+          <img src="assets/files.png" width="320" height="317" alt="" loading="lazy">
+        </div>
+
+        <figure class="corpus">
+          <figcaption id="corpus-title">Training data revisions <small>Mark 500 · 300 cases</small></figcaption>
+          <table aria-labelledby="corpus-title">
+            <thead>
+              <tr><th scope="col">Dataset</th><th scope="col">Conversations</th><th scope="col">Mean score</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">First fit</th><td><span class="meter" style="--value:9.23%">109,371</span></td><td><span class="meter" style="--value:43.6%">43.6%</span></td></tr>
+              <tr><th scope="row">Full corpus</th><td><span class="meter" style="--value:100%">1,184,372</span></td><td><span class="meter" style="--value:75.24%">75.24%</span></td></tr>
+              <tr><th scope="row">Pruned</th><td><span class="meter" style="--value:21.23%">251,394</span></td><td><span class="meter" style="--value:78.82%">78.82%</span></td></tr>
+              <tr><th scope="row">Coverage grid</th><td><span class="meter" style="--value:2.43%">28,733</span></td><td><span class="meter" style="--value:96.92%">96.92%</span></td></tr>
+              <tr class="highlight"><th scope="row">Expanded grid</th><td><span class="meter" style="--value:3.44%">40,784</span></td><td><span class="meter" style="--value:98.57%">98.57%</span></td></tr>
+            </tbody>
+          </table>
+        </figure>
+
+        <div class="copy">
+          <h3>Auditing the corpus</h3>
+          <p>Each bug fix added more examples of the task Mark had failed. Eventually, three skills accounted for a third of the training data.</p>
+          <h3>Changing the distribution</h3>
+          <p>The revised dataset used a grid to vary how people asked for each task and how they organized their notes. It included ambiguous cases, such as two contacts with the same first name. Training and evaluation drew from separate content pools, with checks for overlap.</p>
+        </div>
+      </section>
+
+      <section class="chapter wrap text-only" id="mark-ex">
+        <div class="heading">
+          <h2><span>03</span> Mark Ex</h2>
+        </div>
+
+        <div class="copy">
+          <h3>Turning bug reports into tests</h3>
+          <p>Once Mark started scoring above 97% on Mark 500 with the smaller training set, testing moved to daily use on an iPhone.</p>
+          <p>The app saved the conversation, tool calls, and notes before and after each reported error. Each distinct bug became a test. Together, these tests formed Mark Ex.</p>
+          <p>The first release scored 98.92% on Mark 500 and 49% on the original 32 Mark Ex cases. Three revisions to the training data brought the score on those same cases to 98.9%.</p>
+        </div>
+
+        <div class="copy">
+          <h3>Testing on other notebooks</h3>
+          <p>The early bug reports all came from one person. To check for overfitting, Mark also ran the benchmark for <a href="https://github.com/janusz-bit/brulion/tree/226302bd946e1896b80a1af7455e98198b45fc76/tests/assistantbench">Brulion</a>, a note-taking assistant by <a href="https://github.com/janusz-bit">janusz-bit</a> with its own evals.</p>
+          <p>An adapter mapped Brulion’s folder paths to Markdown filenames. Mark used its usual tools, and Brulion’s grader checked the edits and replies. The comparison excluded tasks that required features Mark lacked.</p>
+        </div>
+      </section>
+
+      <section class="chapter wrap" id="soup">
+        <div class="heading">
+          <h2><span>04</span> Model soup</h2>
+          <img src="assets/cooking.png" width="291" height="320" alt="" loading="lazy">
+        </div>
+        <p class="lead-in">Changing only the shuffle seed moved Mark Ex scores by as much as 3.31 percentage points. The strongest of the three runs contributed half the final weights.</p>
+
+        <figure class="mix">
+          <figcaption id="seed-title">Shuffle seeds <small>143,795 rows</small></figcaption>
+          <table aria-labelledby="seed-title">
+            <thead><tr><th scope="col">Run</th><th scope="col">Seed</th><th scope="col">Mark 500</th><th scope="col">Mark Ex</th><th scope="col">Brulion</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">789</th><td>1</td><td>96.96%</td><td>96.00%</td><td>97.72%</td></tr>
+              <tr><th scope="row">790</th><td>2</td><td>96.71%</td><td>94.92%</td><td>98.15%</td></tr>
+              <tr class="highlight"><th scope="row">791</th><td>3</td><td>98.01%</td><td>98.23%</td><td>98.43%</td></tr>
+            </tbody>
+          </table>
+          <div class="subcaption" id="mix-title">Checkpoint weights <small>Run 794</small></div>
+          <div class="blend" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <table class="weights" aria-labelledby="mix-title" aria-describedby="mix-note">
+            <thead><tr><th scope="col">Run</th><th scope="col">Training rows</th><th scope="col">Seed</th><th scope="col">Weight</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">777</th><td>135,195</td><td>1</td><td>6.25%</td></tr>
+              <tr><th scope="row">778</th><td>135,195</td><td>2</td><td>6.25%</td></tr>
+              <tr><th scope="row">782</th><td>138,995</td><td>1</td><td>37.5%</td></tr>
+              <tr><th scope="row">791</th><td>143,795</td><td>3</td><td>50%</td></tr>
+            </tbody>
+          </table>
+          <p class="note" id="mix-note">Weights before rounding. Run 782 entered the average twice.</p>
+          <details>
+            <summary>Checkpoint pairs and resulting runs</summary>
+            <ol>
+              <li>777 and 778 → 781</li>
+              <li>781 and 782 → 787</li>
+              <li>787 and 782 → 788</li>
+              <li>788 and 791 → 794</li>
+            </ol>
+          </details>
+        </figure>
+
+        <div class="copy">
+          <p>The last dataset revision added 2,400 conversations covering cases like correcting a food log twice or recording a second serving. A second copy of each restricted the loss to selected decisions.</p>
+          <p>Each fine-tune updated all parameters for one pass at a learning rate of 1.33 × 10<sup>−5</sup>. The loss excluded user messages and tool results.</p>
+          <h3>Averaging checkpoints</h3>
+          <p>Run 794 combines four independent fine-tunes across three dataset revisions. Each pair of checkpoints was averaged in float32 and cast back to the original precision before evaluation.</p>
+          <p>The app loads the result as a single Q8_0 GGUF with llama.cpp.</p>
+        </div>
+      </section>
+
+      <section class="chapter wrap" id="results">
+        <div class="heading">
+          <h2><span>05</span> Results</h2>
+          <img src="assets/added-up.png" width="294" height="320" alt="" loading="lazy">
+        </div>
+        <p class="lead-in">Run 794 was the only candidate in the final round to score at least 97% on each main suite, pass all 108 new checks, and complete three scripted 30-day food logs.</p>
+
+        <figure class="results">
+          <figcaption id="scores-title">Evaluation scores <small>Full precision</small></figcaption>
+          <table aria-labelledby="scores-title" aria-describedby="scores-note">
+            <thead><tr><th scope="col">Suite</th><th scope="col">788</th><th scope="col">791</th><th scope="col">794</th><th scope="col">Change</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Mark 500 <small>550 cases</small></th><td>97.30%</td><td>98.01%</td><td>97.59%</td><td><span class="delta" style="--change:0.29">+0.29</span></td></tr>
+              <tr><th scope="row">Mark Ex <small>113 cases</small></th><td>98.37%</td><td>98.23%</td><td>98.62%</td><td><span class="delta" style="--change:0.25">+0.25</span></td></tr>
+              <tr><th scope="row">Brulion <small>701 tasks</small></th><td>98.43%</td><td>98.43%</td><td>98.72%</td><td><span class="delta" style="--change:0.29">+0.29</span></td></tr>
+              <tr><th scope="row">Field <small>54 cases</small></th><td>98.90%</td><td>93.20%</td><td>98.10%</td><td><span class="delta negative" style="--change:-0.80">−0.80</span></td></tr>
+              <tr><th scope="row">Fresh-300 <small>300 cases</small></th><td>99.30%</td><td>98.90%</td><td>99.30%</td><td><span class="delta" style="--change:0">0.00</span></td></tr>
+            </tbody>
+          </table>
+          <p class="note" id="scores-note">Change from the previous release, run 788, to run 794 in percentage points.</p>
+          <table class="logs">
+            <caption>Food log tests <small>Q8 on Linux</small></caption>
+            <thead><tr><th scope="col">Test</th><th scope="col">788</th><th scope="col">791</th><th scope="col">794</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Short checks</th><td>86/108</td><td>108/108</td><td>108/108</td></tr>
+              <tr><th scope="row">Linked edits</th><td>0/12</td><td>12/12</td><td>12/12</td></tr>
+              <tr><th scope="row">30-day logs completed</th><td>3/3</td><td>1/3</td><td>3/3</td></tr>
+            </tbody>
+          </table>
+        </figure>
+
+        <div class="copy">
+          <p>One additional failure accounted for the drop on the field holdout. Mark grouped two foods into one row and gave the dinner location a row of its own.</p>
+          <h3>Long sessions</h3>
+          <p>The scripted logs allowed date errors. In replays of two real food diaries, Mark still lost quantities and sometimes reported edits it hadn’t made.</p>
+          <a class="text-link" href="https://huggingface.co/gszauer/Mark-1.6B">Model weights and documentation <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="author" href="https://gabormakesgames.com">
+        <img src="assets/peeking.png" alt="" width="256" height="192" loading="lazy">
+        by Gabor Szauer
+      </a>
+      <div class="footer-links">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

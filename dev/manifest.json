@@ -1,0 +1,39 @@
+{
+  "source": "janusz-bit/brulion-assistant-tasks",
+  "dataset_revision": "da89019a1d3a25b54cc6a3463d800c110450a08c",
+  "split": "sft",
+  "language": "en",
+  "notebooks": [
+    "gen-train-en-0011",
+    "gen-train-en-0039",
+    "gen-train-en-0029",
+    "gen-train-en-0043",
+    "gen-train-en-0027",
+    "gen-train-en-0040",
+    "gen-train-en-0026",
+    "gen-train-en-0025",
+    "gen-train-en-0003",
+    "gen-train-en-0048"
+  ],
+  "use": "Testing only. Never train on these tasks. Their failures may be read.",
+  "files": {
+    "notebooks-sft.jsonl": {
+      "rows": 150,
+      "source_sha256": "69b53330e23366e216c58d8f2836d74d7e93759c97eb79070429573a9530aa2f",
+      "selected_sha256": "593891202cef4a4880590cae4be520f11045abc8b86bccb6d2bcb14e91ca7f4c"
+    },
+    "tasks-sft.jsonl": {
+      "rows": 293,
+      "source_sha256": "0dd14c859c4ab30255f9981bd5e2ec83d599d1b66f6fce96206eb09ebd5f281c",
+      "selected_sha256": "52151162ca71ff5cf2edf9d5be7a6ebfe046117ab74d6d0cb4281ad226385104"
+    }
+  },
+  "left_out": {
+    "page link in the request": 12,
+    "open page": 6,
+    "type not in the 130-task suite": 168,
+    "flat and rent, left out by the owner": 5,
+    "wording: demands swim, rejects swam": 4,
+    "marker": 4
+  }
+}

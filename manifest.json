@@ -1,0 +1,86 @@
+{
+  "dataset_revision": "da89019a1d3a25b54cc6a3463d800c110450a08c",
+  "github_revision": "226302bd946e1896b80a1af7455e98198b45fc76",
+  "language": "en",
+  "files": {
+    "notebooks-hand.jsonl": {
+      "source_sha256": "2c7042abed2d13df99025085a9ba5f23f5a1227c4101048b0fb73513145b49aa",
+      "english_sha256": "5f8b0199d8ece3626de8c2db684d151ba1b55c675e1ef80086568bc0c34790a6",
+      "rows": 21,
+      "selected_sha256": "5f8b0199d8ece3626de8c2db684d151ba1b55c675e1ef80086568bc0c34790a6"
+    },
+    "notebooks-test.jsonl": {
+      "source_sha256": "cda4ac7adfd45421280397f78a97c70f9c4f656b116f500926bfec6f3e5a6dc3",
+      "english_sha256": "31b53a8e03acf1fb8739beeda19f7c82c20f54cfa23bfa7ec39345256b630918",
+      "rows": 50,
+      "selected_sha256": "31b53a8e03acf1fb8739beeda19f7c82c20f54cfa23bfa7ec39345256b630918"
+    },
+    "tasks-hand.jsonl": {
+      "source_sha256": "c02103ff2dc8becc37161dd73644b991a00e53effc4c5eab68af8ed571cd6cbe",
+      "english_sha256": "de0fc09e2733497d853a89b2320a893fc859c5ed7fa3dd43579050d4b785b4e4",
+      "rows": 34,
+      "selected_sha256": "6f00a6c6109eb6769f378627c6e4ee324d883fb06709524279de64fdb2b1a32f"
+    },
+    "tasks-test.jsonl": {
+      "source_sha256": "0d977c7aa68182864730e58c88d2fc0163583f75528f6e2bbf26bec4308161b9",
+      "english_sha256": "ac2a2b8f9b56086de7a794e5d44f2c75f975d87c872849f3552e24281ac41a79",
+      "rows": 91,
+      "selected_sha256": "7e3371a50ea8647b762242be0bc3593fe15ff76e7e5fa7059dd794301704536b"
+    }
+  },
+  "sha256": "e0402e10efaf711cd2c5aa99e5a85c36ae583c37227abae2a7c49c1f6435298f",
+  "excluded_task_ids": {
+    "declined_write": [
+      "home-en/decline-ideas",
+      "work-en/decline-journal",
+      "gen-test-en-1001/decline-1",
+      "gen-test-en-1002/decline-1",
+      "gen-test-en-1003/decline-1"
+    ],
+    "set_timed_reminder": [
+      "home-en/remind-dentist",
+      "work-en/remind-tom",
+      "gen-test-en-1001/remind-1",
+      "gen-test-en-1001/remind-2",
+      "gen-test-en-1002/remind-1",
+      "gen-test-en-1002/remind-2",
+      "gen-test-en-1003/remind-2",
+      "gen-test-en-1003/remind-1"
+    ],
+    "no_tool": [
+      "home-en/fahrenheit",
+      "work-en/decline-email",
+      "gen-test-en-1001/no-tool-3",
+      "gen-test-en-1001/no-tool-2",
+      "gen-test-en-1001/no-tool-1",
+      "gen-test-en-1002/no-tool-3",
+      "gen-test-en-1002/no-tool-1",
+      "gen-test-en-1002/no-tool-2",
+      "gen-test-en-1003/no-tool-2",
+      "gen-test-en-1003/no-tool-1",
+      "gen-test-en-1003/no-tool-3"
+    ],
+    "in_progress_or_cancelled_marker": [
+      "home-en/cancel-food-tour",
+      "work-en/in-progress",
+      "gen-test-en-1001/doing-1",
+      "gen-test-en-1001/reading-1",
+      "gen-test-en-1001/start-1",
+      "gen-test-en-1002/reading-1",
+      "gen-test-en-1002/start-1",
+      "gen-test-en-1003/count-1",
+      "gen-test-en-1003/doing-1",
+      "gen-test-en-1003/reading-1"
+    ],
+    "open_page": [
+      "home-en/lentils-for-eight",
+      "gen-test-en-1001/this-recipe-1",
+      "gen-test-en-1003/this-recipe-1"
+    ],
+    "flat_and_rent": [
+      "gen-test-en-1001/rent-1",
+      "gen-test-en-1003/rent-1"
+    ]
+  },
+  "previous_selection_sha256": "8ddc5f2696075632c44aa1cc5ff46b3d9898a52a1211c0031cdacda7f5e40cea"
+}

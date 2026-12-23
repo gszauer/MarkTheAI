@@ -362,7 +362,7 @@ h2 span {
 .copy .text-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 1.2em; font-weight: 850; }
 .text-link svg, footer svg { width: 1em; height: 1em; flex-shrink: 0; }
 
-/* Figures carry their values in the HTML tables. */
+/* The HTML carries the source values for each figure. */
 figure {
   --bar: #48236e;
   --rose: #da1968;
@@ -382,7 +382,7 @@ figure {
   border-radius: 11px;
   box-shadow: 5px 5px var(--ink);
 }
-:is(figcaption, .subcaption), .logs caption {
+:is(figcaption, .subcaption) {
   background: var(--ink);
   color: var(--cream);
   font-weight: 800;
@@ -392,7 +392,7 @@ figure {
   text-align: left;
 }
 :is(figcaption, .subcaption) { display: flex; align-items: center; justify-content: space-between; gap: .5em; }
-:is(figcaption, .subcaption) small, .logs caption small {
+:is(figcaption, .subcaption) small {
   font: 750 .72em/1.3 var(--mono);
   color: var(--accent);
   letter-spacing: .015em;
@@ -415,7 +415,6 @@ tbody tr + tr { border-top: 1px solid var(--line); }
 tbody .highlight { background: var(--accent); color: var(--ink); }
 .highlight :is(td,th) { font-weight: 850; }
 .highlight .meter { --track: #1b102b22; }
-.note { padding: 1em 1.22em; font-size: .9em; line-height: 1.45; color: #4e4357; border-top: 1px solid var(--line); }
 .meter { display: flex; align-items: center; gap: .7em; font-weight: 750; }
 .meter::before {
   content: "";
@@ -498,33 +497,44 @@ tbody .highlight { background: var(--accent); color: var(--ink); }
 .weights tr:last-child th::before { background: var(--accent); }
 .weights td:last-child { font-weight: 850; white-space: nowrap; }
 
-/* Change on a shared scale from -1 to +1 percentage point. */
-.results tbody td:nth-child(4) { background: var(--accent); font-weight: 850; }
-.results tbody th small, .corpus tbody th small { display: block; color: #605569; font-weight: 550; font-size: .84em; }
-.results table:first-of-type td:last-child { width: 25%; }
-.delta { display: grid; align-items: center; grid-template-columns: 1fr 3.35em; gap: .35em; font-weight: 720; }
-.delta::before {
-  content: "";
-  height: 1em;
-  background:
-    linear-gradient(var(--ink),var(--ink)) center / 2px 100% no-repeat,
-    linear-gradient(to right, transparent min(50%,calc(50% + var(--change)*50%)), var(--bar) 0 max(50%,calc(50% + var(--change)*50%)), transparent 0),
-    var(--track);
+/* Mean scores on the same 300 conversations. */
+.results :is(figcaption, .subcaption) small { max-width: none; }
+.progression { padding: 1.1em; }
+.progression > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  row-gap: .35em;
+  font-weight: 800;
 }
-.delta.negative { --bar: var(--rose); }
-.logs caption small { float: right; margin-top: .2em; }
-.logs td { width: 20%; }
+.progression > div + div { margin-top: 1.1em; }
+.progression > div:last-child { --bar: var(--accent); }
+.progression dd { font: 400 1.4em/1.1 var(--display); letter-spacing: -.04em; }
+.progression > div::after {
+  content: "";
+  grid-column: 1 / -1;
+  height: 1.25em;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  background: linear-gradient(to right, var(--bar) var(--value), var(--track) var(--value));
+}
+.metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); text-align: center; }
+.metrics > div { padding: .82em .12em; font-weight: 800; letter-spacing: -.025em; }
+.metrics > div + div { border-left: 2px solid var(--ink); }
+.metrics dt { font-size: .93em; }
+.metrics dd {
+  font: 400 clamp(1rem, 4.05cqw, 1.5rem)/1.15 var(--display);
+  letter-spacing: -.04em;
+  margin-top: .25em;
+}
 
 @container (max-width: 540px) {
   th, td { padding-inline: .44em; }
   tr > :first-child { padding-left: .75em; }
   tr > :last-child { padding-right: .75em; }
-  .results table:first-of-type td:last-child { width: 16%; }
-  .delta { display: flex; flex-direction: column-reverse; align-items: stretch; }
-  .delta::before { height: .55em; }
 }
 @container (max-width: 450px) {
-  :is(figcaption, .subcaption), .logs caption { font-size: 1.04em; padding: .8em; }
+  :is(figcaption, .subcaption) { font-size: 1.04em; padding: .8em; }
   :is(figcaption, .subcaption) small { white-space: normal; max-width: 11ch; }
   table { font-size: .92em; }
   .baselines :is(td, th):nth-child(3) { width: 25%; }
@@ -534,18 +544,17 @@ tbody .highlight { background: var(--accent); color: var(--ink); }
   .spread .meter { display: flex; flex-direction: column-reverse; align-items: stretch; gap: .25em; }
   .spread .meter::before { flex: none; height: .53em; }
   .blend { font-size: .9em; }
-  .results thead th { white-space: nowrap; }
-  .results table:first-of-type { font-size: .87em; }
+  .metrics { font-size: clamp(.8rem, 3.65cqw, 1rem); }
+  .results figcaption small { font-size: .68em; }
 }
 @container (max-width: 360px) {
-  table, .results table:first-of-type { font-size: clamp(.77rem, 4cqw, .87rem); }
+  table { font-size: clamp(.77rem, 4cqw, .87rem); }
   th, td { padding-inline: .28em; }
   tr > :first-child { padding-left: .5em; }
   tr > :last-child { padding-right: .5em; }
-  .note { padding: .8em; }
-  .results thead th { font-size: .85em; }
-  .logs td { width: auto; }
-  .mix figcaption { font-size: .99em; }
+  .mix figcaption, .results figcaption { font-size: .99em; }
+  .results figcaption small { font-size: .65em; }
+  .metrics dt { font-size: .89em; }
   .weights tbody th { padding-left: 1.65em; text-indent: -1.15em; }
   .weights tbody th::before { margin-right: .42em; }
   .blend { font-size: .82em; }

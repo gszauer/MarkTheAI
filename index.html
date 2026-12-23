@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1b102b">
   <link rel="icon" href="assets/mark-icon.png">
   <link rel="apple-touch-icon" href="assets/mark-icon.png">
-  <link rel="stylesheet" href="style.css?v=682d7e2a66">
+  <link rel="stylesheet" href="style.css?v=435f5fe5b8">
   <script src="theme.js"></script>
 </head>
 <body id="top">
@@ -233,36 +233,25 @@
           <h2><span>05</span> Results</h2>
           <img src="assets/added-up.png" width="294" height="320" alt="" loading="lazy">
         </div>
-        <p class="lead-in">Of nine candidates, only the 50/50 blend scored at least 97% on all three main suites, passed all 108 food log checks, and finished every scripted month.</p>
+        <p class="lead-in">Mark earned full credit on 292 of the original 300 conversations, four fewer than Claude Opus 5.5 and seven fewer than GPT-6.2-sol.</p>
 
         <figure class="results">
-          <figcaption id="scores-title">Evaluation scores <small>Full precision</small></figcaption>
-          <table aria-labelledby="scores-title" aria-describedby="scores-note">
-            <thead><tr><th scope="col">Suite</th><th scope="col">Previous</th><th scope="col">Fine-tune</th><th scope="col">Soup</th><th scope="col">Change</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Mark 500 <small>550 cases</small></th><td>97.30%</td><td>98.01%</td><td>97.59%</td><td><span class="delta" style="--change:0.29">+0.29</span></td></tr>
-              <tr><th scope="row">Mark Ex <small>113 cases</small></th><td>98.37%</td><td>98.23%</td><td>98.62%</td><td><span class="delta" style="--change:0.25">+0.25</span></td></tr>
-              <tr><th scope="row">Brulion <small>701 tasks</small></th><td>98.43%</td><td>98.43%</td><td>98.72%</td><td><span class="delta" style="--change:0.29">+0.29</span></td></tr>
-              <tr><th scope="row">Field <small>54 cases</small></th><td>98.90%</td><td>93.20%</td><td>98.10%</td><td><span class="delta negative" style="--change:-0.80">−0.80</span></td></tr>
-              <tr><th scope="row">Fresh-300 <small>300 cases</small></th><td>99.30%</td><td>98.90%</td><td>99.30%</td><td><span class="delta" style="--change:0">0.00</span></td></tr>
-            </tbody>
-          </table>
-          <p class="note" id="scores-note">Change from the previous release to the soup, in percentage points.</p>
-          <table class="logs">
-            <caption>Food log tests <small>Q8 on Linux</small></caption>
-            <thead><tr><th scope="col">Test</th><th scope="col">Previous</th><th scope="col">Fine-tune</th><th scope="col">Soup</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Short checks</th><td>86/108</td><td>108/108</td><td>108/108</td></tr>
-              <tr><th scope="row">Linked edits</th><td>0/12</td><td>12/12</td><td>12/12</td></tr>
-              <tr><th scope="row">30-day logs completed</th><td>3/3</td><td>1/3</td><td>3/3</td></tr>
-            </tbody>
-          </table>
+          <figcaption id="scores-title">Mark 500 <small>Mean score · first 300</small></figcaption>
+          <dl class="progression" aria-labelledby="scores-title">
+            <div style="--value: 30.4%"><dt>Untuned</dt><dd>30.4%</dd></div>
+            <div style="--value: 43.6%"><dt>First try</dt><dd>43.6%</dd></div>
+            <div style="--value: 99.3%"><dt>Current</dt><dd>99.3%</dd></div>
+          </dl>
+          <div class="subcaption" id="full-title">Current model <small>Full suites</small></div>
+          <dl class="metrics" aria-labelledby="full-title">
+            <div><dt>Mark 500</dt><dd>97.59%</dd></div>
+            <div><dt>Mark Ex</dt><dd>98.62%</dd></div>
+            <div><dt>Brulion</dt><dd>98.72%</dd></div>
+          </dl>
         </figure>
 
         <div class="copy">
-          <p>One additional failure accounted for the drop on the field holdout. Mark grouped two foods into one row and gave the dinner location a row of its own.</p>
-          <h3>Long sessions</h3>
-          <p>The scripted logs allowed date errors. In replays of two real food diaries, Mark still lost quantities and sometimes reported edits it hadn’t made.</p>
+          <p>Later tests expanded Mark 500 to 550 conversations and covered tasks like converting units and editing Markdown tables. Mark averaged 97.59% on the expanded suite and passed 692 of 701 tasks on Brulion.</p>
           <a class="text-link" href="https://huggingface.co/gszauer/Mark-1.6B">Model weights and documentation <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
       </section>

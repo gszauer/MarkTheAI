@@ -1,0 +1,81 @@
+name: Mark
+options:
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  Mark:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - Assets.xcassets
+      - path: Resources/Models
+        type: folder
+        buildPhase: resources
+      - path: Resources/Art
+        type: folder
+        buildPhase: resources
+      - path: Resources/Fonts
+        type: folder
+        buildPhase: resources
+      - path: Resources/Licenses
+        type: folder
+        buildPhase: resources
+      - path: Resources/Reporting
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - framework: Vendor/llama.xcframework
+        embed: true
+      - framework: Vendor/whisper.xcframework
+        embed: true
+    settings:
+      configs:
+        Debug:
+          INFOPLIST_FILE: Info-Debug.plist
+        Release:
+          INFOPLIST_FILE: Info.plist
+          EXCLUDED_SOURCE_FILE_NAMES: Reporting
+      base:
+        TARGETED_DEVICE_FAMILY: "1,2"
+
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.Mark
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/MarkNative.h
+        MARKETING_VERSION: 1.0
+        CURRENT_PROJECT_VERSION: 46
+        CLANG_CXX_LANGUAGE_STANDARD: c++17
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: NO
+  MarkTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: Mark
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.Mark.tests
+        GENERATE_INFOPLIST_FILE: YES
+  MarkUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: Mark
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.Mark.uitests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Mark:
+    build:
+      targets:
+        Mark: all
+    test:
+      targets: [MarkTests, MarkUITests]
+

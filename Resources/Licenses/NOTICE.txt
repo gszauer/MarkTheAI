@@ -1,0 +1,30 @@
+Mark
+
+The Mark assistant is a fine-tune of IBM Granite 4.0 1B Base, converted to Q8_0 GGUF for on-device inference.
+https://huggingface.co/ibm-granite/granite-4.0-1b-base/tree/15148e99f8ca689325e2067ba282b23dec6670c7
+
+Mark-1.6B · Based on IBM Granite 4.0 1B Base (1.63B parameters).
+Revision 2beb0fb0b65bd193df5157809272b18d192a5a16. Apache License 2.0.
+run 794, the verified average of runs 788 and 791. GGUF sha256 d31f11cb79546c21c6ab15b3dec44a449209a656ad7d0681bc050dc044a4cf7b.
+
+Mark-Stickers · Fine-tuned from Google's BERT-Tiny encoder and converted to Core ML.
+The classifier uses the Google BERT vocabulary.
+Revision 2b91c08513da4f593097369bb3185e52d0d0ff74. Apache License 2.0.
+https://huggingface.co/google/bert_uncased_L-2_H-128_A-2
+
+IBM Granite Embedding 30M English · IBM, Apache License 2.0.
+Revision 9b5b096411652ec1189c68fcfb90d0a82c5b45af. Converted to Core ML for semantic search in Mark.
+Includes the tokenizer vocabulary and merge rules from the same revision.
+https://huggingface.co/ibm-granite/granite-embedding-30m-english/tree/9b5b096411652ec1189c68fcfb90d0a82c5b45af
+
+Whisper small.en · OpenAI, MIT license. GGML Q8_0 conversion by the whisper.cpp project.
+https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small.en-q8_0.bin
+
+llama.cpp b13132 and whisper.cpp b5907 · The ggml authors, MIT license.
+https://github.com/ggml-org/llama.cpp/tree/b13132
+https://github.com/ggml-org/whisper.cpp/tree/b5907
+
+Bungee and Bungee Shade · Copyright 2023 The Bungee Project Authors, SIL Open Font License 1.1.
+https://github.com/djrrb/Bungee
+Permanent Marker · Copyright (c) 2010 by Font Diner, Inc. All rights reserved. Apache License 2.0.
+

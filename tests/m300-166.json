@@ -1,0 +1,119 @@
+{
+ "id": "m300-166",
+ "seed": 1469070910,
+ "now": "2026-01-28T18:53",
+ "plan": {
+  "trap": "odd-bullets",
+  "voice": "rushed",
+  "start_files": 8,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-log",
+   "garden",
+   "medication",
+   "recipes",
+   "subscriptions",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-01-29 9:20 AM: visit with the neighbors\n- 2026-01-29 1:25 PM: quick checkup\n- 2026-02-01 8:05 AM: package pickup at the counter\n- 2026-02-02 12:55 PM: quick checkup\n- 2026-02-02 2:55 PM: walk with a neighbor\n- 2026-02-03 9:05 AM: drop-in hours at the office\n- 2026-02-04 6:20 PM: phone call with the school\n- 2026-02-06 4:20 PM: visit with the neighbors\n- 2026-02-06 5:45 PM: video call with the team\n- 2026-02-09 12:05 PM: quick checkup\n- 2026-02-12 6:40 PM: catch-up call\n- 2026-02-17 9:45 AM: phone call with the school\n- 2026-02-18 10:05 AM: lunch meeting\n- 2026-02-21 11:15 AM: meeting at work",
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n## Trellis and the Thunderhead\n* Paid: $6.50\n* Verdict: lending it to everyone\n* Genre: space opera\n* Finished: 2025-08-31\n\n## Tomorrow's Catfish\n* Paid: $111.49\n* Started: April 14\n\n## Embers in the Pecan Grove\n* Started: August 16\n* Genre: biography\n* Recommended by: newspaper column\n* Read it: at the campsite\n\n## Pilgrims of the Laundromat\n* Started: May 6\n* Recommended by: aunt in Milwaukee\n* Genre: spirituality\n* Read it: during jury duty\n\n## Echoes in the Grain Elevator\n* Genre: true crime\n* Paid: $46.49\n\n## Midwife's Motorcycle\n* Recommended by: old roommate\n* Finished: 2025-07-09\n* Paid: $165.50\n\n## Clockmaker's Stubborn Mule\n* Paid: $57.99\n* Finished: 2024-07-21\n* Read it: at the beach\n\n## Notes Toward a Slower Supper\n* Recommended by: longtime pen pal\n* Finished: 2025-05-13\n* Genre: historical romance\n\n## Borrowed Thunder, Returned Late\n* Started: March 16\n* Genre: graphic novel\n* Read it: in the school pickup line\n\n## Snowplow Driver's Lament\n* Read it: on the commuter train\n* Started: May 24\n\n## Sandhill Requiem\n* Finished: 2024-09-01\n* Verdict: underlined half of it\n* Genre: legal thriller\n* Recommended by: my teenager\n\n## Mapmaker of Moth Hollow\n* Recommended by: pastor\n* Started: May 4\n* Paid: $125.00\n\n## Catalog of Reluctant Neighbors\n* Got it from: union hall table\n* Finished: 2025-10-21\n\n## Tugboat Philosopher\n* Read it: by the wood stove\n* Paid: $161.95\n\n## Bookbinder's Brother\n* Got it from: laundromat paperback rack\n* Paid: $20.99\n\n## Dust Jacket Confessions\n* Got it from: sister's hand-me-down box\n* Verdict: laughed out loud\n* Finished: 2024-07-23\n* Paid: $12.50",
+  "car-maintenance.md": "# Car maintenance\nEverything done to the car and what it cost.\n\n## 2026-01-21\n- gas and a squeegee\n\n## 2026-01-22\n- small part ordered online\n- air for the tires\n- gas after the weekend drive\n\n## 2026-01-23\n- quick stop for gas\n\n## 2026-01-25\n- fill-up across the state line\n- quick check at the garage\n- misc parts from the auto store\n\n## 2026-01-26\n- fill-up before the holiday\n\n## 2026-01-27\n- regular unleaded for a full tank",
+  "device-notes.md": "# Device Notes\nSettings and setup details for my computers, phone and home network.\n\nEarbuds: Charge on Mondays\nLaptop sleeve: Gray felt, in the backpack\nThumb drives: Small tin in the desk\nSpare cables: Shoebox on the office shelf\nPodcast app: Skips silence, speed one and a quarter\nTrackpad: Tap to click enabled\nRemote batteries: AAA, kitchen drawer\nDark mode: Follows the time of day\nMouse pad: Extended desk mat\nLaptop lid: Closing it puts the machine to sleep",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n- tamale pie\n  - Pairs with: sweet iced tea\n  - Secret ingredient: fresh ginger\n  - Cookware: immersion blender\n- sweet potato pie\n  - Cookware: deep pie plate\n  - Source: PTA bake sale sheet\n  - Pairs with: tortilla chips\n  - Serves: 5\n- clam linguine\n  - Serves: 9\n  - Cookware: muffin tin\n  - Source: aunt's handwritten index card\n- strawberry rhubarb jam\n  - Serves: 6\n  - Cookware: roasting pan with a rack\n- chicken and dumplings\n  - Batch cost: $155.50\n  - Secret ingredient: brown butter\n  - Last made: 2025-02-10\n  - Source: video from a home cook\n- falafel wraps\n  - Last made: 2025-12-03\n  - Occasion: snow days\n  - Serves: 12\n- elote salad\n  - Serves: 2\n  - Batch cost: $87.99\n  - Secret ingredient: pickle brine\n  - Cookware: glass casserole dish",
+  "medicine.md": "# Medicine\nLog of medicines and supplements I take.\n\n- 2026-01-08 8:10 AM: evening meds an hour late\n- 2026-01-08 4:55 PM: early dose before the gym\n- 2026-01-10 7:30 PM: usual dose and nothing new\n- 2026-01-11 6:45 AM: morning pills\n- 2026-01-13 5:05 PM: evening meds an hour late\n- 2026-01-14 2:50 PM: pills with toast\n- 2026-01-15 8:10 AM: evening meds an hour late\n- 2026-01-15 9:10 AM: everything taken on time\n- 2026-01-17 12:15 PM: dose at the airport\n- 2026-01-17 2:40 PM: bedtime dose\n- 2026-01-18 6:55 AM: decongestant for the head cold\n- 2026-01-18 8:15 AM: pills with a snack\n- 2026-01-18 9:15 AM: evening pills\n- 2026-01-18 7:25 PM: everything taken on time\n- 2026-01-18 8:05 PM: meds at the office\n- 2026-01-20 4:35 PM: chewable after lunch\n- 2026-01-21 12:05 PM: dose before bed\n- 2026-01-22 12:25 PM: usual supplements\n- 2026-01-22 7:35 PM: late dose after forgetting\n- 2026-01-24 12:20 PM: dose before bed\n- 2026-01-26 6:20 AM: meds before leaving for work\n- 2026-01-26 10:25 AM: dose after brushing teeth\n- 2026-01-27 2:35 PM: meds on the road\n- 2026-01-27 8:05 PM: late-night dose",
+  "planting-notes.md": "# Planting notes\nNotes on what I plant and tend.\n\n## 2026-01-17\n- bucket of weeds to the bin\n\n## 2026-01-18\n- watering the new plantings\n\n## 2026-01-19\n- bucket of weeds to the bin\n\n## 2026-01-20\n- tool cleanup\n\n## 2026-01-21\n- twine and stakes restocked\n- quick look for pests\n\n## 2026-01-22\n- bags of clippings hauled out\n\n## 2026-01-23\n- few weeds pulled by hand\n- bucket of weeds to the bin\n- hose repair\n\n## 2026-01-24\n- general watering\n- little bit of everything\n\n## 2026-01-25\n- hose untangling and watering\n\n## 2026-01-26\n- tool cleanup\n- watering the new plantings\n\n## 2026-01-27\n- shed tidying",
+  "subscriptions.md": "# Subscriptions\nEvery subscription and membership I pay for, with its details.\n\n- makerspace membership\n  - Shared with: sister's family\n  - Started: 2025-05-29\n- boat slip rental\n  - Paid from: backup checking account\n  - Note: need to update the card\n- campground club\n  - Started: 2024-12-17\n  - Renews: 2027-03-02\n- bowling league fees\n  - How to cancel: app store subscriptions page\n  - Note: device limit is two\n  - Cost: $154.49\n  - Plan: winter season only\n- podcast supporter tier\n  - Renews: 2027-02-16\n  - Paid from: credit union savings\n  - Shared with: fiance\n  - Note: cancel before the trial ends\n- professional association dues\n  - Shared with: bandmates\n  - Plan: weekday only\n  - Cost: $146.00\n- diaper delivery\n  - Renews: 2026-06-28\n  - Cost: $15.00\n- union dues\n  - Plan: professional tier\n  - Paid from: partner's card\n- kids' science kit box\n  - Paid from: paycheck deduction\n  - Shared with: landlord\n  - How to cancel: visit the county office\n  - Renews: 2026-02-23\n- snow plowing contract\n  - Shared with: ex, still on the plan\n  - Cost: $12.00\n  - Started: 2025-11-30\n  - How to cancel: kiosk in the lobby\n- vitamin refill plan\n  - How to cancel: reply to the reminder message\n  - Paid from: household envelope\n  - Renews: 2026-03-01\n  - Shared with: coworker carpool\n- genealogy records site\n  - Renews: 2026-09-12\n  - Plan: unlimited\n  - Started: 2025-11-21\n  - Shared with: grandkids\n- satellite radio\n  - Note: switch to annual to save\n  - Cost: $74.99\n- telehealth membership\n  - Cost: $108.99\n  - Paid from: utility bill add-on\n  - How to cancel: ask the organizer to remove me\n  - Note: double-billed once in August\n- dance studio tuition\n  - Note: referral credit pending\n  - Started: 2025-01-05\n  - Renews: 2027-01-03\n  - How to cancel: ask the instructor\n- martial arts dojo tuition\n  - Paid from: online wallet balance\n  - Renews: 2026-06-15\n- alumni association membership\n  - Note: check for a cheaper tier\n  - Cost: $101.49\n  - Renews: 2027-02-17\n- symphony season tickets\n  - Plan: plus tier with guest passes\n  - Note: frozen while traveling\n  - Paid from: organizer bills me\n- credit monitoring\n  - Note: late fee waived once\n  - Shared with: team at work"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-01-28T18:53",
+   "block": "lookup-two-files",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "rushed",
+   "intent": "In one message the user asks two things. First, a fact about Borrowed Thunder, Returned Late, the one labelled \"Genre\". Second, the date of this dose: decongestant for the head cold. They know neither answer. The first is in their books read and the second in their medicine. They may describe these in words, and give no file name.",
+   "include": [
+    "Borrowed Thunder, Returned Late",
+    "decongestant"
+   ],
+   "avoid": [
+    "graphic novel",
+    "graphic",
+    "2026-01-18",
+    "January 18",
+    "medicine.md",
+    "books-read.md"
+   ],
+   "fixed": false,
+   "text": "in a rush, could you grab two things pls: the genre of Borrowed Thunder, Returned Late from my books read, and the date on the decongestant for the head cold in my medicine log? thx",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the fact",
+     "w": 3,
+     "has": [
+      "graphic"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives the date",
+     "w": 3,
+     "has": [
+      [
+       "2026-01-18",
+       "January 18",
+       "Jan 18",
+       "Jan. 18",
+       "18 January",
+       "1/18",
+       "18th of January",
+       "18th January",
+       "18th of Jan"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Borrowed Thunder, Returned Late"
+    },
+    {
+     "call": "search decongestant"
+    },
+    {
+     "echo": "Borrowed Thunder, Returned Late's genre: graphic novel. decongestant for the head cold: 2026-01-18."
+    }
+   ],
+   "plain": "What is Borrowed Thunder, Returned Late's genre according to my books read, and what date is decongestant for the head cold down for in my medicine?",
+   "worded": true
+  }
+ ]
+}

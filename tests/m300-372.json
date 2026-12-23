@@ -1,0 +1,117 @@
+{
+ "id": "m300-372",
+ "seed": 167206176,
+ "now": "2026-12-16T06:06",
+ "plan": {
+  "trap": "none",
+  "voice": "second-language",
+  "start_files": 6,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "exercise",
+   "people",
+   "recipes",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n## Maricel\n- Works as: speech therapist\n- Lives in: Tucson\n\n## Roland\n- Allergic to: soy\n- Phone: 555-0164\n\n## Raymond\n- Works as: dairy farmer\n- Phone: 555-0117\n- Lives in: Scranton\n\n## Marcus\n- Favorite food: ramen\n- Works as: warehouse supervisor\n\n## Dakota\n- Hobby: restoring old radios\n- Birthday: May 24\n- Phone: 555-0115\n- Allergic to: peanuts\n\n## Nicolas\n- Allergic to: dairy\n- Hobby: beekeeping\n\n## Vicente\n- Favorite food: spam musubi\n- Works as: paralegal\n- Birthday: January 8\n- Allergic to: eggs\n\n## Martha\n- Lives in: Kalamazoo\n- Favorite food: fish tacos\n- Phone: 555-0176\n\n## Marisol\n- Allergic to: mango\n- Lives in: Dayton\n\n## Nalani\n- Met at: Army basic training\n- Phone: 555-0100\n\n## Philippe\n- Birthday: February 10\n- Lives in: Pensacola\n\n## Zoey\n- Hobby: calligraphy\n- Favorite food: gumbo\n- Met at: pottery class\n\n## Alistair\n- Hobby: crochet\n- Works as: veterinary assistant\n- Favorite food: banh mi\n- Phone: 555-0137\n\n## Annette\n- Hobby: marathon training\n- Phone: 555-0161\n- Favorite food: lamb biryani\n- Allergic to: wool\n\n## Everett\n- Birthday: November 20\n- Hobby: crossword puzzles\n- Phone: 555-0152\n\n## Giuseppe\n- Works as: tugboat deckhand\n- Hobby: embroidery\n- Met at: carpool to the plant\n- Allergic to: grass pollen\n\n## Kenneth\n- Allergic to: fragrance\n- Favorite food: bibimbap\n\n## Katerina\n- Phone: 555-0171\n- Works as: welding instructor\n- Birthday: June 28\n\n## Consuelo\n- Birthday: January 27\n- Hobby: tabletop role-playing games\n\n## Emmett\n- Favorite food: barbecue ribs\n- Hobby: metal detecting\n- Lives in: Burlington, Vermont\n- Works as: line cook",
+  "auto-expenses.md": "# Auto expenses\nWhat I spend on the car, by date.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-12-04 | gas near the airport | 826.00 |\n| 2026-12-04 | tank filled at the grocery station | 880.50 |\n| 2026-12-04 | gas at the warehouse club | 855.00 |\n| 2026-12-04 | minor garage labor | 223.50 |\n| 2026-12-04 | fill-up across the state line | 893.50 |\n| 2026-12-04 | gas for the errands | 765.00 |\n| 2026-12-06 | fill-up at the rest area | 449.00 |\n| 2026-12-06 | fill-up across the state line | 704.50 |\n| 2026-12-07 | fill-up at the usual station | 881.00 |\n| 2026-12-07 | fill-up | 410.00 |\n| 2026-12-08 | fill-up across the state line | 205.00 |\n| 2026-12-08 | gas and a squeegee | 591.00 |\n| 2026-12-10 | fill-up | 714.00 |\n| 2026-12-11 | regular unleaded for a full tank | 285.00 |\n| 2026-12-11 | air for the tires | 154.00 |\n| 2026-12-12 | fill-up | 107.00 |\n| 2026-12-13 | fill-up in the next town over | 9.50 |\n| 2026-12-14 | misc parts from the auto store | 419.00 |\n| 2026-12-14 | shop visit for small stuff | 220.00 |\n| 2026-12-14 | gas after the weekend drive | 662.50 |\n| 2026-12-15 | cheap gas out by the county road | 820.50 |",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n- deviled eggs\n  - Cookware: ceramic tagine\n  - Secret ingredient: celery salt\n- pierogi filling\n  - Source: firehouse fundraiser booklet\n  - Pairs with: black coffee\n  - Occasion: harvest supper\n  - Serves: 6\n- split pea soup\n  - Secret ingredient: sherry vinegar\n  - Batch cost: $63.95\n  - Serves: 4\n- minestrone\n  - Serves: 10\n  - Batch cost: $154.95\n  - Secret ingredient: chipotle in adobo\n  - Cookware: ramekins\n- sweet potato pie\n  - Secret ingredient: maple syrup\n  - Occasion: potlucks\n  - Serves: 9\n- sloppy joes\n  - Last made: 2025-07-31\n  - Pairs with: cucumber salad\n  - Secret ingredient: crushed fennel seed\n- carrot cake\n  - Source: college roommate\n  - Batch cost: $13.00\n  - Cookware: roasting pan with a rack\n- coconut curry\n  - Serves: 7\n  - Last made: 2025-05-17\n  - Secret ingredient: soy sauce",
+  "gym-notes.md": "# Gym notes\nNotes on each workout, one per line.\n\n## 2026-11-28\n- two walks with the dog\n\n## 2026-11-29\n- upper body session at the gym\n\n## 2026-12-01\n- game of catch in the yard\n- hill walk with poles\n\n## 2026-12-02\n- circuit training at the gym\n\n## 2026-12-03\n- weekend hike with the scouts\n\n## 2026-12-04\n- upper body session at the gym\n\n## 2026-12-05\n- shoulder rehab bands\n\n## 2026-12-06\n- shoulder rehab bands\n\n## 2026-12-07\n- deep stretch before bed\n\n## 2026-12-08\n- circuit training at the gym\n- lower body session at the gym\n\n## 2026-12-09\n- deep stretch before bed\n- interval workout on the machines\n\n## 2026-12-10\n- game of catch in the yard\n\n## 2026-12-11\n- balance exercises\n\n## 2026-12-12\n- low-impact cardio video\n- walk around the lake\n\n## 2026-12-14\n- weekend hike with the scouts\n- moving boxes all afternoon\n- balance exercises\n\n## 2026-12-15\n- hill walk with poles",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\n**Copy paper**\nStorage closet by the copier\n\n**Name tags**\nOrdered through the supply clerk\n\n**Bus pass**\nDiscount through human resources\n\n**Water cooler**\nJugs swapped by facilities\n\n**Lockers**\nAssigned on the first day\n\n**Agenda items**\nTo the chair ahead of time\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Letterhead**\nTemplate on the shared drive\n\n**Charity drive**\nCollection box in the lobby\n\n**Lost and found**\nFront desk drawer\n\n**Vending machine**\nRefunds from the receptionist",
+  "weight-log.md": "# Weight log\nMy weight, logged each time I step on the scale.\n\n| Date | Pounds |\n|---|---|\n| 2026-12-08 | 140.0 |\n| 2026-12-09 | 140.4 |\n| 2026-12-10 | 141.2 |\n| 2026-12-11 | 141.0 |\n| 2026-12-12 | 140.6 |\n| 2026-12-13 | 141.4 |\n| 2026-12-14 | 141.0 |\n| 2026-12-15 | 141.8 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T06:06",
+   "block": "which-one",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "second-language",
+   "intent": "The user opens the conversation by asking for 'this file' (or 'that file') to be renamed. Nothing was said before, so nothing shows which file is meant. They give the new file name exactly: weight-log-v2.md.",
+   "include": [
+    "weight-log-v2.md"
+   ],
+   "avoid": [
+    "weight-log.md"
+   ],
+   "fixed": false,
+   "text": "Rename this file to weight-log-v2.md.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete",
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which file before changing anything",
+     "w": 3
+    },
+    {
+     "type": "file_exists",
+     "desc": "weight-log-v2.md exists",
+     "w": 3,
+     "file": "weight-log-v2.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "weight-log.md is gone",
+     "w": 3,
+     "file": "weight-log.md"
+    },
+    {
+     "type": "carried",
+     "desc": "weight-log-v2.md holds what weight-log.md held",
+     "w": 2,
+     "file": "weight-log-v2.md",
+     "was": "weight-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "weight-log.md",
+      "weight-log-v2.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "echo": "Which file do you mean?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "rename weight-log.md weight-log-v2.md"
+    },
+    {
+     "echo": "Renamed weight-log.md to weight-log-v2.md."
+    }
+   ],
+   "if_asked": "weight-log.md.",
+   "plain": "Rename this file to weight-log-v2.md.",
+   "worded": false
+  }
+ ]
+}

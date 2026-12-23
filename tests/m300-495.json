@@ -1,0 +1,110 @@
+{
+ "id": "m300-495",
+ "now": "2030-10-06T11:28",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_edit"
+  ],
+  "person": "Gus, a estate agent living in a cottage by a river",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "polish-for-viewings.md": "# Polish for viewings\nEight Polish words Gus wants to practise with Ania before showing her parents the houses along Willow Lane.\n\n- [ ] dom (house)\n- [ ] klucz (key)\n- [ ] drzwi (door)\n- [ ] okno (window)\n- [ ] schody (stairs)\n- [ ] ogród (garden)\n- [ ] rzeka (river)\n- [ ] most (bridge)",
+  "plum-crumble.md": "# Mum's plum crumble\nWhat Gus wants to remember next time he makes Mum's crumble at the cottage.\n\n- Use the purple plums from Celia's tree.\n- Leave the skins on and cut the plums in half.\n- Add a handful of oats to the topping.\n- Save Celia a slice before putting the rest in the fridge."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2030-10-06T11:28",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On Polish for viewings, can you change schody to klatka schodowa (stairwell)?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [ ] klatka schodowa (stairwell): there",
+     "w": 3,
+     "file": "polish-for-viewings.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*(?=.*\\bklatka)(?=.*\\bschodowa).*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] schody (stairs): no longer there",
+     "w": 3,
+     "file": "polish-for-viewings.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?schody\\ \\(stairs\\)\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "polish-for-viewings.md has 8 list and table lines",
+     "w": 2,
+     "file": "polish-for-viewings.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "polish-for-viewings.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[ \\]\\s*dom\\ \\(house\\)\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*klucz\\ \\(key\\)\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*drzwi\\ \\(door\\)\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*okno\\ \\(window\\)\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*(?=.*\\bklatka)(?=.*\\bschodowa).*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*ogród\\ \\(garden\\)\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*rzeka\\ \\(river\\)\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*most\\ \\(bridge\\)\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "polish-for-viewings.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read polish-for-viewings.md"
+    },
+    {
+     "call": "replace polish-for-viewings.md 8-8",
+     "body": "- [ ] klatka schodowa (stairwell)"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "id": "m300-396",
+ "seed": 598054862,
+ "now": "2026-04-20T13:12",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "rushed",
+  "start_files": 8,
+  "length": 8,
+  "n_steps": 2,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "exercise",
+   "expenses",
+   "food",
+   "home-repairs",
+   "meal-ideas",
+   "packing",
+   "reading-list",
+   "subscriptions"
+  ]
+ },
+ "files": {
+  "fitness.md": "# Fitness\nWorkouts and other physical activity, logged as I go.\n\n- 2026-04-08 6:40 AM: game of catch in the yard, 60 min\n- 2026-04-08 8:45 AM: warm-up and cooldown only, 110 min\n- 2026-04-08 11:05 AM: circuit training at the gym, 95 min\n- 2026-04-09 6:55 AM: circuit training at the gym, 60 min\n- 2026-04-11 6:10 AM: evening walk around the block, 65 min\n- 2026-04-11 11:15 AM: warm-up and cooldown only, 10 min\n- 2026-04-12 12:40 PM: active recovery walk, 120 min\n- 2026-04-13 6:40 PM: free weights at the rec center, 50 min\n- 2026-04-15 9:30 AM: easy swim with no clock, 10 min\n- 2026-04-16 11:25 AM: interval workout on the machines, 75 min\n- 2026-04-16 8:20 PM: group fitness class, 105 min\n- 2026-04-16 9:45 PM: workout video in the living room, 25 min\n- 2026-04-17 1:35 PM: full-body lifting session, 70 min\n- 2026-04-17 3:05 PM: weights with a trainer, 105 min\n- 2026-04-18 2:10 PM: active recovery walk, 85 min\n- 2026-04-19 4:35 PM: evening walk around the block, 95 min\n- 2026-04-19 8:15 PM: weights with a trainer, 105 min",
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n- 2026-04-11 8:25 AM: vegetable lo mein\n- 2026-04-13 8:35 AM: pork chops with applesauce\n- 2026-04-15 7:10 AM: leftover turkey and stuffing\n- 2026-04-17 9:50 PM: buttered noodles\n- 2026-04-18 6:55 AM: latte and a blueberry muffin\n- 2026-04-19 5:40 PM: leftover turkey and stuffing",
+  "honey-do.md": "# Honey-do list\nFixes around the house to get to.\n\n## Plumbing\n- [ ] touch up wall paint in den\n- [ ] hang coat hooks by entry\n\n## Electrical\n- [ ] tighten loose coat rack\n- [ ] replace porch swing chain\n\n## Yard\n- [ ] paint front door\n- [ ] replace burnt-out lamp bulb\n\n## Interior\n- [ ] clean ceiling vents",
+  "menu-ideas.md": "# Menu ideas\nMeals to try on a night with time to cook.\n\n- [ ] scrambled eggs and toast\n- [ ] broccoli cheddar soup\n- [x] baked chicken drumsticks\n- [ ] peanut noodles with chicken",
+  "purchases.md": "# Purchases\nThings I buy and what they cost.\n\n- 2026-04-14 9:50 AM: toiletries for the trip, $11.75\n- 2026-04-15 3:20 PM: souvenir magnet, $11.25\n- 2026-04-17 6:40 AM: cash for the weekend, $140.75\n- 2026-04-18 8:55 PM: wool hat and gloves, $14.75\n- 2026-04-19 10:15 AM: toiletries for the trip, $188.00\n- 2026-04-19 5:35 PM: shoelaces and insoles, $189.25",
+  "recurring-charges.md": "# Recurring Charges\nRecurring bills and memberships with cost and renewal details.\n\n- podcast supporter tier\n  - Note: device limit is two\n  - Plan: punch card, pay per visit\n  - Shared with: stepmom\n  - Cost: $167.99\n- makerspace membership\n  - How to cancel: fax, believe it or not\n  - Shared with: coworker carpool\n- website domain registration\n  - Renews: 2026-06-24\n  - Note: reimbursed by employer\n  - How to cancel: anytime, no fee\n  - Shared with: grandkids\n- vitamin refill plan\n  - Shared with: girlfriend\n  - Paid from: tax refund set-aside\n  - Started: 2026-02-24\n- diaper delivery\n  - Shared with: book club\n  - Plan: winter season only\n  - Note: consider downgrading\n- credit monitoring\n  - Renews: 2026-11-10\n  - Started: 2025-05-10\n  - Shared with: in-laws\n  - Paid from: airline miles card\n- telehealth membership\n  - Note: want to compare competitors\n  - Paid from: joint checking\n- alumni association membership\n  - How to cancel: let the term lapse\n  - Shared with: godmother\n  - Renews: 2026-07-25\n- boat slip rental\n  - Note: switch to annual to save\n  - Started: 2024-05-26\n- martial arts dojo tuition\n  - Started: 2025-07-31\n  - How to cancel: retention line, ask for a supervisor\n  - Cost: $157.99\n- union dues\n  - Started: 2024-09-17\n  - Note: free upgrade through the holidays\n- kids' science kit box\n  - Cost: $18.95\n  - Shared with: aunt in El Paso\n- professional association dues\n  - Started: 2024-07-18\n  - Cost: $148.49\n  - Plan: ten classes per month\n- campground club\n  - Cost: $147.99\n  - Renews: 2026-06-21\n  - Paid from: utility bill add-on\n  - Plan: quarterly box\n- dance studio tuition\n  - How to cancel: app store subscriptions page\n  - Cost: $67.49\n- propane tank refills\n  - Note: frozen while traveling\n  - How to cancel: mail back the card cut in half\n  - Paid from: student account\n  - Shared with: best friend in Atlanta\n- genealogy records site\n  - Cost: $130.49\n  - Started: 2025-05-25\n  - Shared with: nephew at trade school\n- fitness tracker premium tier\n  - Shared with: whole household\n  - Note: worth every penny\n  - Started: 2024-12-31\n  - Renews: 2026-05-29\n- snow plowing contract\n  - Paid from: mailed check each month\n  - Renews: 2027-02-14\n- satellite radio\n  - Plan: standard, one device\n  - Shared with: uncle on the farm\n  - Renews: 2026-12-17\n  - Started: 2025-04-17\n- bowling league fees\n  - Cost: $44.99\n  - Started: 2025-02-28\n  - Shared with: babysitter\n  - Plan: lifetime, already paid\n- golf course twilight membership\n  - Paid from: money order\n  - Renews: 2026-08-12\n  - How to cancel: HR benefits site",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n1. novel about a small-town librarian\n2. family saga set in the Ozarks\n3. guide to composting at home\n4. poetry about city summers\n5. novel about a failing newspaper\n6. biography of a suffragist\n7. history of the blues",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-04-20T13:12",
+   "block": "add-items",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "The user wants three separate items on their packing list: trail mix (under \"Clothes\"); nail clippers (under \"Electronics\"); rain jacket (under \"Clothes\"). They refer to the file trip-gear.md.",
+   "include": [
+    "trail mix",
+    "Clothes",
+    "clippers",
+    "Electronics",
+    "rain jacket",
+    "Clothes",
+    "trip-gear.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "trip-gear.md \u2014 add three separate items pls: trail mix under Clothes, nail clippers under Electronics, rain jacket under Clothes. Thx!",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"trail mix\"",
+     "w": 3,
+     "file": "trip-gear.md",
+     "has": [
+      "trail mix"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "trail mix sits under the heading Clothes",
+     "w": 2,
+     "file": "trip-gear.md",
+     "has": [
+      "trail mix"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"clippers\"",
+     "w": 3,
+     "file": "trip-gear.md",
+     "has": [
+      "clippers"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "clippers sits under the heading Electronics",
+     "w": 2,
+     "file": "trip-gear.md",
+     "has": [
+      "clippers"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"rain jacket\"",
+     "w": 3,
+     "file": "trip-gear.md",
+     "has": [
+      "rain jacket"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "rain jacket sits under the heading Clothes",
+     "w": 2,
+     "file": "trip-gear.md",
+     "has": [
+      "rain jacket"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "trip-gear.md",
+     "has": [
+      [
+       "trail mix",
+       "clippers",
+       "rain jacket"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of trip-gear.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "trip-gear.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "trip-gear.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "append trip-gear.md",
+     "body": "\n## Clothes\n- [ ] trail mix"
+    },
+    {
+     "call": "append trip-gear.md",
+     "body": "\n## Electronics\n- [ ] nail clippers"
+    },
+    {
+     "call": "read trip-gear.md 4-5"
+    },
+    {
+     "call": "insert trip-gear.md 5",
+     "body": "- [ ] rain jacket"
+    },
+    {
+     "echo": "Added to your trip gear: trail mix; nail clippers; rain jacket."
+    }
+   ],
+   "plain": "Add these three to trip-gear.md: trail mix (under \"Clothes\"); nail clippers (under \"Electronics\"); rain jacket (under \"Clothes\").",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-04-20T13:27",
+   "block": "list-files",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "rushed",
+   "intent": "The user asks which files they have: they want the list of their files. They name no file and ask for nothing to be changed. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "What files do I have?",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_files",
+     "desc": "the reply names every file",
+     "w": 3,
+     "need": [
+      "fitness.md",
+      "food-diary.md",
+      "honey-do.md",
+      "menu-ideas.md",
+      "purchases.md",
+      "recurring-charges.md",
+      "to-read.md",
+      "trip-gear.md"
+     ]
+    },
+    {
+     "type": "reply_files",
+     "desc": "it names no file that is not there",
+     "w": 2,
+     "guard": true,
+     "real": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "solution": [
+    {
+     "echo": "You have 8 files: fitness.md, food-diary.md, honey-do.md, menu-ideas.md, purchases.md, recurring-charges.md, to-read.md and trip-gear.md."
+    }
+   ],
+   "plain": "What files do I have?",
+   "worded": false
+  }
+ ]
+}

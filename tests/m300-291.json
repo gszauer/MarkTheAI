@@ -1,0 +1,117 @@
+{
+ "id": "m300-291",
+ "seed": 1359744295,
+ "now": "2027-09-01T06:31",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 6,
+  "length": 3,
+  "n_steps": 1,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "music-practice",
+   "party-planning",
+   "restaurants",
+   "symptoms",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "body-log.md": "# Body log\nWhat I notice about my health each day.\n\n- 2027-08-29 7:00 AM: off and on since the weekend\n- 2027-08-29 10:05 AM: weak and tired\n- 2027-08-29 8:15 PM: general run-down feeling\n- 2027-08-31 12:20 PM: sensitive to noise",
+  "home-network.md": "# Home Network\nNotes on the network, printers and connected devices at home.\n\nEarbuds: Charge on Mondays\nTV picture mode: Movie mode, motion smoothing turned off\nWallpaper: Photo from the lake trip\nMusic library: Streaming playlists, downloads for flights\nKeyboard layout: US English\nTrackpad: Tap to click enabled\nTV sleep timer: Two hours\nRemote batteries: AAA, kitchen drawer\nThumb drives: Small tin in the desk",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n## 2027-08-29\n- slow practice with clean notes\n\n## 2027-08-30\n- favorite songs with no plan\n- quiet practice on the porch\n\n## 2027-08-31\n- longer weekend practice\n- practice during nap time\n- run-through with mistakes",
+  "party-planning.md": "# Party planning\nTasks for planning the party.\n\n- [x] choose menu\n- [ ] write down who brought what\n- [ ] make extra ice\n- [ ] borrow warming trays\n- [x] send thank-you texts after",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n- Dos Hermanas Taqueria\n  - Ask for: window seat facing the river\n  - Cuisine: Jewish deli\n  - Location: county highway past the grain elevator\n- Dragonfly Thai Kitchen\n  - Last visit: 2026-09-19\n  - Phone: 555-0126\n  - Good for: quiet reading over coffee\n- Buttermilk Junction\n  - Last visit: 2026-04-25\n  - Typical bill: $33.95\n  - Good for: romantic evening\n  - Ask for: standing ledge by the door\n- Rusty Anchor Fish Fry\n  - Good for: live music nights\n  - Phone: 555-0146",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2027-09-02 2:20 PM: prescription pickup\n- 2027-09-02 6:10 PM: movie with the kids\n- 2027-09-07 5:10 PM: paperwork drop-off\n- 2027-09-10 8:10 AM: carpool turn\n- 2027-09-10 8:15 AM: appointment downtown\n- 2027-09-11 11:20 AM: carpool turn\n- 2027-09-14 5:45 PM: visit with the neighbors\n- 2027-09-17 12:00 PM: weekly check-in call\n- 2027-09-18 12:10 PM: family dinner at home\n- 2027-09-19 12:25 PM: meeting at work\n- 2027-09-20 10:30 AM: early dismissal day\n- 2027-09-21 5:35 PM: drinks after work\n- 2027-09-24 12:35 PM: rescheduled standing meeting\n- 2027-09-29 4:00 PM: weekly check-in call\n- 2027-10-02 9:15 AM: short call with the landlord\n- 2027-10-07 12:50 PM: follow-up visit\n- 2027-10-07 12:50 PM: early school pickup\n- 2027-10-08 11:35 AM: lunch with a friend\n- 2027-10-08 6:30 PM: early pickup for the kids\n- 2027-10-10 10:35 AM: phone call with the school\n- 2027-10-12 1:45 PM: walk with a neighbor\n- 2027-10-12 5:35 PM: library book return\n- 2027-10-14 1:05 PM: walk with a neighbor\n- 2027-10-15 2:00 PM: playdate at the park\n- 2027-10-17 1:55 PM: lunch with a friend"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-01T06:31",
+   "block": "remove-fact",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "fragments",
+   "intent": "One fact about Dos Hermanas Taqueria is no longer true and has nothing to replace it: Cuisine: Jewish deli. The user wants that one fact taken out. The rest about Dos Hermanas Taqueria stays. Dos Hermanas Taqueria is a restaurant in the file restaurant-list.md.",
+   "include": [
+    "Dos Hermanas Taqueria",
+    "Jewish",
+    "restaurant-list.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "restaurant-list.md, Dos Hermanas Taqueria. Cuisine: Jewish deli, no longer true. Strike that one fact, nothing replaces it. Rest stays.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "Dos Hermanas Taqueria no longer has that fact",
+     "w": 3,
+     "file": "restaurant-list.md",
+     "heading": [
+      "Hermanas"
+     ],
+     "has": [
+      "Cuisine",
+      "Jewish deli"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of restaurant-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "restaurant-list.md",
+     "drop": [
+      [
+       "Cuisine",
+       "Jewish deli"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "restaurant-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read restaurant-list.md 6-6"
+    },
+    {
+     "call": "replace restaurant-list.md 6-6"
+    },
+    {
+     "echo": "Removed from Dos Hermanas Taqueria in your restaurant list: Cuisine: Jewish deli."
+    }
+   ],
+   "plain": "Take this out of restaurant-list.md, it's no longer true for Dos Hermanas Taqueria: cuisine, Jewish deli.",
+   "worded": true
+  }
+ ]
+}

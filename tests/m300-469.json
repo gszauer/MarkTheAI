@@ -1,0 +1,97 @@
+{
+ "id": "m300-469",
+ "now": "2027-08-23T13:50",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-table",
+  "sub": "full",
+  "person": "a ferry deckhand on an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "ferry-lost-property.md": "# Ferry lost property\nI keep track of what I find while clearing the deck on the Bracken Island ferry.\n\n| Date | Item | Crossing | Found at |\n| --- | --- | --- | --- |\n| 2027-08-19 | Yellow sunhat | To Bracken Island | Stern bench |\n| 2027-08-21 | Canvas tote | To Gullhaven | Cabin doorway |",
+  "aunt-nessas-supper.md": "# Aunt Nessa's supper\nA few things to remember for supper at Aunt Nessa's on Bracken Island.\n\n- 2027-08-26 at 6:30 PM, at her place up by the old signal mast.\n- Bring the blue pie dish back with something in it this time.\n- Ask Cal if he's bringing his fiddle or just coming for the pie.\n- Take a torch for the lane home; the light by the gate is still out."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-23T13:50",
+   "block": "markdown-ramble-table",
+   "level": 2,
+   "text": "Can you put these in my lost property log? My tea went cold twice before I got a sip. Under the stairwell on the way to Gullhaven there was a striped scarf. Cal reckons I should get one of those mugs with a lid but I'd only leave it on the pier. The crossing back to Bracken Island had a mitten tucked beside the lifejacket locker, just the one.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for scarf / gullhaven / stairwell, each value in its column",
+     "w": 3,
+     "file": "ferry-lost-property.md",
+     "re": "^\\s*\\|\\s*2027\\-08\\-23\\s*\\|(?=[^|]*\\bscarf)[^|]*\\|(?=[^|]*\\bgullhaven)[^|]*\\|(?=[^|]*\\bstairwell)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for mitten / bracken / lifejacket, each value in its column",
+     "w": 3,
+     "file": "ferry-lost-property.md",
+     "re": "^\\s*\\|\\s*2027\\-08\\-23\\s*\\|(?=[^|]*\\bmitten)[^|]*\\|(?=[^|]*\\bbracken)[^|]*\\|(?=[^|]*\\blifejacket)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "one new row for each record, and no more",
+     "w": 2,
+     "file": "ferry-lost-property.md",
+     "re": "^\\s*\\|",
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every row that was there is still there",
+     "w": 3,
+     "file": "ferry-lost-property.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "ferry-lost-property.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read ferry-lost-property.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append ferry-lost-property.md",
+     "body": "| 2027-08-23 | Striped scarf | To Gullhaven | Under the stairwell |\n| 2027-08-23 | Mitten | To Bracken Island | Beside the lifejacket locker |"
+    },
+    {
+     "echo": "Added them to the log."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "id": "m300-045",
+ "seed": 723656583,
+ "now": "2026-02-12T16:35",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 22,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-log",
+   "car-reference",
+   "chores-done",
+   "errands",
+   "exercise",
+   "food",
+   "home-reference",
+   "medication",
+   "mood",
+   "packing",
+   "people",
+   "reading-list",
+   "reading-sessions",
+   "recipes",
+   "shopping",
+   "sleep",
+   "to-dos",
+   "trips",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "auto-expenses.md": "# Auto expenses\nWhat I spend on the car, by date.\n\n- 2026-01-28 12:40 PM: fill-up near the highway, $379.50\n- 2026-01-30 2:35 PM: coin vacuum at the station, $137.50\n- 2026-01-31 6:35 AM: gas on payday, $469.50\n- 2026-01-31 9:30 AM: gas on payday, $707.00\n- 2026-01-31 11:15 AM: gas paid inside, $115.50\n- 2026-02-01 8:35 AM: gas at the slow pump, $58.50\n- 2026-02-01 8:35 PM: misc parts from the auto store, $485.50\n- 2026-02-02 6:05 AM: fill-up at night, $324.50\n- 2026-02-03 8:05 PM: gas on the way to work, $735.00\n- 2026-02-04 9:10 AM: cheap gas out by the county road, $248.50\n- 2026-02-05 6:10 AM: cheap gas out by the county road, $305.50\n- 2026-02-05 7:00 AM: gas and a squeegee, $381.00\n- 2026-02-05 7:10 PM: gas on the way to work, $25.50\n- 2026-02-05 10:40 PM: gas at the slow pump, $310.00\n- 2026-02-06 12:05 PM: gas for the errands, $528.50\n- 2026-02-06 8:40 PM: gas, $25.50\n- 2026-02-07 11:30 AM: gas, $503.50\n- 2026-02-07 12:15 PM: gas near the airport, $506.50\n- 2026-02-08 7:30 PM: gas before the commute, $419.00\n- 2026-02-09 7:35 AM: gas before the ferry, $440.00\n- 2026-02-11 2:30 PM: fill-up with prices up again, $602.50",
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\n**Car wash**\nTouchless only, monthly\n\n**Mirror tilt**\nDips in reverse\n\n**Sunshade**\nFolded behind the seat\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Rear defrost**\nShuts off after fifteen minutes\n\n**Flashlight**\nConsole bin\n\n**Air freshener**\nNone, gives me a headache\n\n**Charging cable**\nConsole bin\n\n**Rattle**\nHeat shield, harmless\n\n**Dog hammock**\nHooks to the headrests\n\n**Umbrella**\nUnder the passenger seat",
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n- Sharon\n  - Lives in: Bozeman\n  - Met at: chess club\n- Roxanne\n  - Allergic to: red food dye\n  - Lives in: Omaha\n- Hadley\n  - Phone: 555-0183\n  - Favorite food: chicken adobo\n  - Lives in: Boise\n  - Met at: graduate seminar\n- Etienne\n  - Birthday: November 24\n  - Favorite food: injera with lentils\n  - Lives in: Chattanooga\n- Enrique\n  - Birthday: October 2\n  - Phone: 555-0126\n  - Works as: tribal librarian\n- Micah\n  - Allergic to: nickel\n  - Met at: trivia night\n  - Hobby: bass guitar\n  - Works as: welding instructor\n- Ramiro\n  - Favorite food: tamales\n  - Hobby: stand-up comedy\n  - Met at: carpool to the plant\n- Lloyd\n  - Met at: community garden plot\n  - Hobby: fly fishing\n  - Works as: paralegal\n- Natalie\n  - Met at: night shift at the cannery\n  - Favorite food: barbecue ribs\n  - Allergic to: wool\n  - Works as: grant writer\n- Domingo\n  - Favorite food: shrimp and grits\n  - Birthday: March 20\n  - Lives in: Pensacola\n  - Phone: 555-0191\n- Joost\n  - Works as: HVAC installer\n  - Phone: 555-0100\n  - Birthday: November 17\n- Chester\n  - Birthday: October 18\n  - Works as: dairy farmer\n- Elke\n  - Favorite food: mac and cheese\n  - Hobby: salsa dancing\n  - Birthday: April 18\n- Arturo\n  - Allergic to: codeine\n  - Birthday: October 1\n  - Hobby: square dancing\n- Anwar\n  - Favorite food: frybread\n  - Lives in: Wichita\n  - Allergic to: mustard\n- Bogdan\n  - Allergic to: feathers\n  - Met at: mosque potluck\n- Edwin\n  - Phone: 555-0151\n  - Hobby: duck hunting\n  - Works as: retired postal carrier\n- Usman\n  - Allergic to: kiwi\n  - Favorite food: pupusas\n- Raimundo\n  - Works as: freelance illustrator\n  - Favorite food: banh mi\n- Solomon\n  - Works as: air traffic controller\n  - Phone: 555-0159\n- Rohan\n  - Phone: 555-0119\n  - Favorite food: enchiladas verdes\n  - Hobby: geocaching\n- Kimberly\n  - Hobby: embroidery\n  - Lives in: Tucson\n  - Phone: 555-0118\n- Nkechi\n  - Phone: 555-0167\n  - Favorite food: lamb biryani\n  - Met at: farmers market stall\n- Priscilla\n  - Allergic to: horse hair\n  - Phone: 555-0136",
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2026-02-13 9:35 AM: dinner out\n- 2026-02-16 5:40 PM: playdate at the park\n- 2026-02-18 10:10 AM: friend coming over\n- 2026-02-21 12:05 PM: lunch meeting",
+  "errands.md": "# Errands\nErrands to run around town.\n\n- [ ] 2026-03-02: pick up takeout\n- [ ] 2026-03-18: buy sunscreen\n- [x] 2026-02-21: buy paper plates\n- [ ] 2026-02-15: buy tomato cages\n- [ ] 2026-02-16: pick up dog treats\n- [x] 2026-02-21: grab coffee beans\n- [ ] 2026-03-05: get newspaper\n- [ ] 2026-03-09: buy batteries\n- [x] 2026-02-15: buy greeting cards\n- [x] 2026-02-23: buy garden hose\n- [ ] 2026-03-12: buy windshield scraper\n- [ ] 2026-03-04: pick up bagels\n- [ ] 2026-03-12: get cash from ATM\n- [x] 2026-03-06: buy dish soap\n- [x] 2026-03-08: get spare fuse\n- [ ] 2026-03-16: pick up Sunday donuts\n- [ ] 2026-02-24: get trash stickers\n- [x] 2026-02-19: pick up screws and nails",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n- 2026-01-30 10:15 AM: no complaints\n- 2026-02-01 6:00 PM: slightly better\n- 2026-02-02 9:00 AM: middling\n- 2026-02-02 9:45 PM: slightly tired\n- 2026-02-03 8:15 AM: decent\n- 2026-02-03 10:55 PM: average\n- 2026-02-05 3:15 PM: good afternoon and flat evening\n- 2026-02-06 1:10 PM: bit low this morning\n- 2026-02-06 7:15 PM: touch low this afternoon\n- 2026-02-07 4:20 PM: okay overall\n- 2026-02-08 10:40 PM: good enough\n- 2026-02-10 10:40 PM: quiet mood\n- 2026-02-11 11:00 AM: hard to say",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n- late spring river rafting in West Virginia\n  - Getting there: charter coach with the team\n  - Must do: boat ride to the island\n  - Traveling with: wedding party\n  - Leaves: September 18\n- summer houseboat week on Lake Powell\n  - Traveling with: bowling team\n  - Don't forget: life jackets\n- winter work trip to Seattle\n  - Must do: farmers market on Saturday morning\n  - Staying at: airport layover hotel\n- summer mission trip to the border\n  - Staying at: friend's couch\n  - Must do: photo at the state line sign\n- Eid visit to Dearborn\n  - Leaves: January 20\n  - Must do: old schoolhouse\n  - Traveling with: both sets of grandparents\n  - Getting there: toll road straight through\n- Halloween weekend in Salem\n  - Leaves: April 15\n  - Traveling with: in-laws\n  - Lodging phone: 555-0186\n  - Nights: 2\n- fall elk-viewing drive in Montana\n  - Nights: 7\n  - Don't forget: thermos\n- Passover week with family in Brooklyn\n  - Nights: 10\n  - Getting there: red-eye flight with one layover\n  - Traveling with: new boyfriend\n  - Don't forget: bandages and antiseptic\n- August state fair trip to Des Moines\n  - Getting there: hybrid sedan\n  - Lodging phone: 555-0164\n- Diwali visit to cousins in Edison\n  - Nights: 12\n  - Leaves: May 7\n  - Staying at: in-laws' spare bedroom\n- autumn antiquing drive through Pennsylvania\n  - Don't forget: hiking poles\n  - Must do: tide pools at low tide\n- Veterans Day trip to the memorials\n  - Traveling with: whole extended family\n  - Nights: 9\n- winter solstice at the Grand Canyon\n  - Lodging phone: 555-0113\n  - Leaves: October 1\n  - Must do: sunrise hike to the fire tower\n  - Staying at: pop-up camper\n- Father's Day float trip on the Buffalo River\n  - Must do: pick apples at the orchard\n  - Lodging phone: 555-0192\n  - Don't forget: passport cards\n  - Staying at: sister's basement apartment\n- summer lighthouse tour of Maine\n  - Staying at: ski condo\n  - Don't forget: camp stove fuel\n  - Must do: ranger talk at the amphitheater\n  - Lodging phone: 555-0115\n- April cherry blossom trip to Washington\n  - Getting there: park-and-ride then light rail\n  - Leaves: February 17\n  - Don't forget: spare tire check\n  - Lodging phone: 555-0133\n- June music festival in the Tennessee hills\n  - Don't forget: binoculars\n  - Getting there: scenic byway route\n  - Staying at: vacation rental above the bakery\n- October chili cook-off trip to Terlingua\n  - Staying at: hunting camp bunkhouse\n  - Traveling with: best friend since third grade\n  - Nights: 5\n- September class reunion in Tulsa\n  - Getting there: turboprop out of the county airfield\n  - Staying at: houseboat\n  - Traveling with: my mother\n- Lunar New Year visit to San Francisco\n  - Leaves: June 3\n  - Lodging phone: 555-0196\n  - Nights: 11\n- January ice fishing weekend in Wisconsin\n  - Getting there: church van\n  - Traveling with: wife\n  - Don't forget: phone charger\n  - Must do: fry bread at the roadside stand",
+  "grocery-list.md": "# Grocery list\nFood and household items to pick up this week.\n\n- [ ] honey\n- [ ] red grapes\n- [ ] shrimp\n- [ ] string cheese\n- [ ] dental floss\n- [ ] lentils\n- [x] bleach\n- [ ] carrots\n- [ ] sour cream\n- [ ] lemonade\n- [ ] ramen noodles\n- [ ] pork chops\n- [x] deli ham\n- [ ] raisins\n- [x] bell peppers\n- [ ] plastic wrap\n- [x] root beer\n- [ ] broccoli crowns\n- [ ] almonds\n- [x] vanilla extract\n- [ ] bagels\n- [ ] fish sticks\n- [ ] frozen berries\n- [ ] fabric softener\n- [x] deodorant",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\n**Spare keys for the car**\nHook by the fridge\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Candles and matches**\nDining room sideboard",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n- 2026-01-31 7:35 AM: wiping the table\n- 2026-01-31 11:15 AM: clearing the counters\n- 2026-01-31 1:00 PM: quick tidy of the house\n- 2026-01-31 5:50 PM: yard pickup\n- 2026-01-31 8:50 PM: clutter cleared off the table\n- 2026-02-01 5:15 PM: quick tidy of the house\n- 2026-02-01 7:30 PM: shoes back by the door\n- 2026-02-02 12:10 PM: few small chores\n- 2026-02-04 7:35 PM: morning dishes\n- 2026-02-05 5:00 PM: surface wipe-down\n- 2026-02-06 10:40 PM: kitchen bag out to the bin\n- 2026-02-07 9:00 PM: load of laundry\n- 2026-02-08 5:35 PM: weekend cleanup\n- 2026-02-08 8:10 PM: quick sweep\n- 2026-02-09 6:35 AM: putting things back where they go\n- 2026-02-10 1:25 PM: tidy of the bedroom\n- 2026-02-10 8:10 PM: counter wiping\n- 2026-02-10 9:15 PM: reset of the family room\n- 2026-02-11 7:35 AM: yard pickup\n- 2026-02-11 12:10 PM: tidy of the bedroom\n- 2026-02-11 5:05 PM: quick tidy of the house",
+  "meals.md": "# Meals\nEverything I eat, logged as I go.\n\n- 2026-01-31 11:25 AM: fruit cup from the cafeteria\n- 2026-01-31 7:05 PM: grilled chicken thighs with zucchini\n- 2026-02-01 10:55 AM: cheese omelet with peppers\n- 2026-02-02 11:40 AM: vegetable lo mein\n- 2026-02-02 4:40 PM: grilled chicken thighs with zucchini\n- 2026-02-04 10:50 PM: banana on the way out the door\n- 2026-02-05 2:15 PM: baked potato with chives\n- 2026-02-07 10:45 PM: pretzels and a pear\n- 2026-02-08 10:30 AM: bean and cheese nachos\n- 2026-02-09 8:45 AM: shepherd's pie\n- 2026-02-10 11:45 AM: pork chops with applesauce\n- 2026-02-10 1:20 PM: sesame noodles from the deli\n- 2026-02-11 6:25 PM: toast with jam\n- 2026-02-11 7:00 PM: fruit cup from the cafeteria",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n## Gear\n- [ ] duct tape\n- [ ] compass\n- [ ] guidebook\n- [x] rope\n\n## Electronics\n- [ ] picnic blanket\n- [x] wristwatch\n- [x] cotton swabs\n- [ ] whistle\n\n## Clothes\n- [ ] tissues\n- [ ] sweatshirt\n- [ ] face wash\n- [x] pocket knife\n\n## Toiletries\n- [ ] antacids\n- [ ] t-shirts\n- [ ] phrasebook\n- [ ] clothesline",
+  "pills.md": "# Pills\nWhat I took and when.\n\n## 2026-02-02\n- second dose of the day\n- evening pills\n\n## 2026-02-04\n- second dose of the day\n- everything taken on time\n- usual pills but early\n\n## 2026-02-05\n- usual pills but early\n\n## 2026-02-07\n- dose after brushing teeth\n- dose after brushing teeth\n- second dose of the day\n\n## 2026-02-09\n- morning dose with food\n- pills after the shower\n\n## 2026-02-10\n- pills with a snack\n- morning pills\n\n## 2026-02-11\n- supplement with a snack",
+  "queue.md": "# Queue\nShows and films queued up to watch.\n\n1. movie about a magician\n2. film about a mountain rescue\n3. comedy about a substitute teacher\n4. kids' movie about a treehouse\n5. comedy about a pet psychic\n6. romance set in a bookstore\n7. movie about a talking parrot\n8. documentary about glaciers\n9. drama about a lottery winner\n10. animated movie about a brave mouse\n11. documentary about street food\n12. thriller set on a cargo ship",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n## History\n- [ ] guide to home budgeting\n- [ ] mystery about a missing violin\n- [ ] handbook on public speaking\n- [x] book on training for a triathlon\n\n## Science\n- [ ] memoir of growing up on a dairy farm\n- [ ] biography of a frontier doctor\n- [x] history of rodeo\n- [ ] history of the blues\n\n## Fiction\n- [ ] book about migrating monarch butterflies\n- [ ] cookbook of holiday cookies\n- [ ] history of American barns\n- [ ] novel about a traveling circus\n\n## Memoir\n- [x] book on the geology of canyons\n- [ ] memoir of a line cook\n- [ ] book of logic puzzles",
+  "reading-notes.md": "# Reading Notes\nNotes on books I have read and who recommended them.\n\n- Clockmaker's Stubborn Mule\n  - Got it from: truck stop spinner\n  - Genre: espionage thriller\n- Trellis and the Thunderhead\n  - Started: March 21\n  - Got it from: hospital gift cart\n  - Recommended by: book club leader\n- Notes Toward a Slower Supper\n  - Started: October 26\n  - Recommended by: branch librarian\n  - Got it from: borrowed from a coworker\n  - Paid: $155.99\n- Sandhill Requiem\n  - Read it: in the deer stand\n  - Paid: $114.50\n  - Started: April 4\n- Dust Jacket Confessions\n  - Finished: 2024-10-07\n  - Paid: $5.49\n  - Got it from: yard sale\n  - Genre: dystopian\n- Hail Damage Estimates\n  - Recommended by: radio interview\n  - Started: November 8\n  - Got it from: e-reader daily deal\n  - Verdict: kept me up past midnight\n- Violinist of Switchback Canyon\n  - Paid: $113.95\n  - Started: January 17\n  - Read it: in the hospital waiting room\n- Pilgrims of the Laundromat\n  - Genre: true crime\n  - Started: February 8\n  - Paid: $5.00\n- Tomorrow's Catfish\n  - Read it: in one sitting\n  - Recommended by: college professor\n  - Genre: space opera\n  - Started: January 13\n- Midwife's Motorcycle\n  - Finished: 2025-03-21\n  - Paid: $94.95\n  - Genre: food writing\n- Catalog of Reluctant Neighbors\n  - Verdict: keeper for the shelf\n  - Got it from: author reading at the community college\n  - Recommended by: coworker in accounting",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n- 2026-02-10 9:20 AM: slow going in a dense chapter, 92 pages\n- 2026-02-10 5:35 PM: dent in the paperback, 55 pages\n- 2026-02-11 7:00 PM: late-night pages, 64 pages",
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n- granola\n  - Pairs with: vanilla ice cream\n  - Occasion: graduation open house\n  - Secret ingredient: toasted cumin seeds\n  - Last made: 2024-04-14\n- sloppy joes\n  - Cookware: charcoal grill\n  - Serves: 2\n  - Last made: 2025-12-11\n- focaccia\n  - Batch cost: $77.99\n  - Secret ingredient: dark molasses\n  - Cookware: springform pan\n  - Pairs with: braised cabbage\n- split pea soup\n  - Cookware: stockpot\n  - Batch cost: $174.00\n  - Pairs with: roasted broccoli\n  - Occasion: Passover\n- strawberry rhubarb jam\n  - Occasion: potlucks\n  - Batch cost: $85.49\n  - Source: old magazine clipping\n- sweet potato pie\n  - Occasion: birthday breakfasts\n  - Serves: 12\n- wild rice hotdish\n  - Last made: 2024-05-01\n  - Cookware: pizza stone\n  - Serves: 8\n  - Source: newspaper holiday insert\n- dill pickles\n  - Serves: 4\n  - Last made: 2024-03-23\n  - Cookware: saucepan with a lid\n- chicken and dumplings\n  - Secret ingredient: roasted garlic\n  - Cookware: enameled Dutch oven\n- oxtail stew\n  - Last made: 2024-08-02\n  - Cookware: pellet smoker\n- pulled jackfruit sandwiches\n  - Pairs with: whipped honey butter\n  - Secret ingredient: maple syrup\n  - Last made: 2024-10-27\n- coconut curry\n  - Pairs with: hot sauce on the side\n  - Cookware: comal\n  - Secret ingredient: white miso\n  - Source: recipe exchange at the laundromat\n- elote salad\n  - Batch cost: $79.00\n  - Last made: 2025-03-28\n- cinnamon rolls\n  - Occasion: Lunar New Year\n  - Batch cost: $97.00\n  - Secret ingredient: orange zest\n- tamale pie\n  - Pairs with: garlic toast\n  - Source: my own trial and error\n- pierogi filling\n  - Occasion: lazy Saturday mornings\n  - Serves: 10",
+  "sleep.md": "# Sleep\nNightly record of my sleep.\n\n## 2026-01-31\n- no trouble sleeping\n\n## 2026-02-01\n- okay sleep\n\n## 2026-02-02\n- thirsty on waking\n- lights out on time\n- fine night with sore shoulders\n\n## 2026-02-04\n- lights out on time\n\n## 2026-02-05\n- tired in the morning\n\n## 2026-02-06\n- good night overall\n\n## 2026-02-07\n- straight through until morning\n- tired in the morning\n- average night\n- yawning all afternoon\n- yawning all afternoon\n\n## 2026-02-09\n- rough start but fine after\n\n## 2026-02-10\n- fitful sleep\n- light sleep\n- bed by the usual time\n\n## 2026-02-11\n- average night",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n- [x] 2026-02-20: set alarm for early flight\n- [ ] 2026-03-03: refill bird feeder\n- [ ] 2026-02-23: scrub bathtub\n- [ ] 2026-03-06: tidy desk\n- [ ] 2026-02-17: clean bathroom mirror\n- [x] 2026-03-07: wash bath towels\n- [ ] 2026-03-19: sweep porch\n- [ ] 2026-02-22: change bed sheets\n- [x] 2026-03-07: dust bookshelves\n- [x] 2026-02-20: organize spice rack\n- [x] 2026-03-03: brush the cat\n- [ ] 2026-03-21: pull weeds\n- [ ] 2026-03-02: empty vacuum canister\n- [ ] 2026-03-08: buy stamps\n- [ ] 2026-02-16: journal for ten minutes\n- [ ] 2026-02-14: confirm carpool schedule\n- [ ] 2026-02-16: make dinner reservation\n- [ ] 2026-03-04: clean microwave\n- [x] 2026-03-04: clean out car trunk\n- [ ] 2026-03-11: fold laundry\n- [ ] 2026-03-13: read one chapter\n- [ ] 2026-03-08: mop kitchen floor\n- [ ] 2026-03-23: balance checkbook",
+  "work-cheat-sheet.md": "# Work Cheat Sheet\nQuick answers about processes and deadlines at work.\n\nMeeting minutes: Posted by the note taker\nSmoking area: Picnic table past the dock\nHoliday party: Mid-December, families welcome\nJury duty: Give the summons to your supervisor\nBike rack: Beside the north entrance\nQuiet room: End of the east hallway\nBus pass: Discount through human resources\nLockers: Assigned on the first day\nLost and found: Front desk drawer\nCharity drive: Collection box in the lobby\nAnniversary awards: Given at the staff meeting\nRecycling: Blue bins by each printer\nLetterhead: Template on the shared drive\nGym discount: Flyer on the bulletin board\nWhiteboard markers: Supply cabinet, top shelf\nFlu shots: Clinic visits each October\nCarpool board: Next to the time clock\nBirthday cards: Circulated by the receptionist\nFire drill assembly: Flagpole in the north lot\nSuggestion box: Outside human resources\nRetirement send-offs: Cake in the large conference room\nBlood drive: Twice a year in the lot\nMicrowave: Two in the break room\nName tags: Ordered through the supply clerk\nAgenda items: To the chair ahead of time\nWater cooler: Jugs swapped by facilities\nBusiness cards: Order form on the intranet\nShredding: Locked bin in the copy room\nVending machine: Refunds from the receptionist\nOrg chart: On the intranet home page\nPotluck sign-up: Sheet on the break room door",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-02-07 | lower body session at the gym | 120 |\n| 2026-02-09 | mowing with the push mower | 30 |\n| 2026-02-10 | hike at the state park | 60 |\n| 2026-02-11 | bike commute to work | 15 |\n| 2026-02-11 | stairs all day at work | 95 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-12T16:35",
+   "block": "lookup-line-n",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "fragments",
+   "intent": "The user asks what is written on line 22 of the file work-cheat-sheet.md. They give the line number and the file name, and nothing about what the line says.",
+   "include": [
+    "22",
+    "work-cheat-sheet.md"
+   ],
+   "avoid": [
+    "Flagpole"
+   ],
+   "fixed": false,
+   "text": "work-cheat-sheet.md. Line 22. Contents?",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives what line 22 says",
+     "w": 3,
+     "has": [
+      "Flagpole"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read work-cheat-sheet.md 22-22"
+    },
+    {
+     "echo": "Line 22 of work-cheat-sheet.md says: Fire drill assembly: Flagpole in the north lot"
+    }
+   ],
+   "plain": "What's on line 22 of work-cheat-sheet.md?",
+   "worded": true
+  }
+ ]
+}

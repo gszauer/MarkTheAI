@@ -1,0 +1,191 @@
+{
+ "id": "m300-296",
+ "seed": 202399035,
+ "now": "2027-06-15T14:43",
+ "plan": {
+  "trap": "no-header-file",
+  "voice": "chatty",
+  "start_files": 3,
+  "length": 0,
+  "n_steps": 2,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "errands",
+   "garden",
+   "meal-ideas"
+  ]
+ },
+ "files": {
+  "around-town.md": "- [ ] 2027-07-08: drop off carpool form at school office",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n- [x] vegetable soup with barley\n- [ ] chicken tortilla soup\n- [ ] lemon pepper wings\n- [ ] chicken tortilla soup\n- [ ] chicken enchiladas\n- [ ] pasta salad with salami\n- [ ] orange chicken with steamed rice\n- [ ] ravioli with brown butter\n- [ ] sausage and kale soup\n- [ ] chicken enchiladas\n- [ ] hash brown breakfast bake\n- [ ] chicken kebabs with couscous\n- [ ] hamburger steaks with onion gravy\n- [x] grilled chicken thighs with corn on the cob\n- [x] spinach and feta stuffed chicken\n- [ ] sesame noodles with cucumber",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n- 2027-06-02 6:25 PM: bags of clippings hauled out\n- 2027-06-03 4:30 PM: small cleanup by the shed\n- 2027-06-04 10:10 PM: hose repair\n- 2027-06-06 8:35 AM: tidying of the beds\n- 2027-06-07 4:10 PM: sweeping the walkway\n- 2027-06-08 2:35 PM: planters rearranged on the porch\n- 2027-06-08 4:15 PM: bags of clippings hauled out\n- 2027-06-10 8:15 PM: walk-through to check on everything\n- 2027-06-12 6:55 PM: spot watering in the heat\n- 2027-06-14 2:55 PM: light cleanup"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-15T14:43",
+   "block": "days-until",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "chatty",
+   "intent": "The user asks how many days it is from today until this errand is due: drop off carpool form at school office. They do not say its date. It is written down, with its date, in the right file, which the message does not name or describe.",
+   "include": [
+    "carpool"
+   ],
+   "avoid": [
+    "2027-07-08",
+    "July 8",
+    "around-town.md"
+   ],
+   "fixed": false,
+   "text": "Oh my goodness, it is so muggy today that even the windows are sweating! Anyway, I keep thinking about that carpool form I have to drop off at the school office. How many days from today do I actually have before that one's due?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the entry, 23",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:23|twenty\\-three|twenty\\ three)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search carpool"
+    },
+    {
+     "call": "date today to 2027-07-08"
+    },
+    {
+     "echo": "drop off carpool form at school office is on 2027-07-08, which is 23 days from today."
+    }
+   ],
+   "plain": "How many days until drop off carpool form at school office is due?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-15T15:50",
+   "block": "dedupe-list",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "chatty",
+   "intent": "The user has noticed that some of their meals are written down more than once and wants each kept only once. They do not say which ones. They refer to their supper list (described in words, not by file name).",
+   "include": [
+    [
+     "twice",
+     "duplicate",
+     "double",
+     "more than once"
+    ]
+   ],
+   "avoid": [
+    "supper-list.md"
+   ],
+   "fixed": false,
+   "text": "So I was looking over my supper list and I swear some of the meals are on there more than once, could you be a dear and tidy it so each one only shows up a single time?",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the list holds this only once: chicken tortilla soup",
+     "w": 3,
+     "file": "supper-list.md",
+     "has": [
+      "tortilla soup"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "the list holds this only once: chicken enchiladas",
+     "w": 3,
+     "file": "supper-list.md",
+     "has": [
+      "enchiladas"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of supper-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "supper-list.md",
+     "drop": [
+      [
+       "tortilla soup"
+      ],
+      [
+       "enchiladas"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "supper-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "read supper-list.md"
+    },
+    {
+     "call": "replace supper-list.md 13-13"
+    },
+    {
+     "call": "replace supper-list.md 7-7"
+    },
+    {
+     "echo": "Removed the duplicates from your supper list: chicken tortilla soup, chicken enchiladas. Each is there once now."
+    }
+   ],
+   "plain": "Some of my meals are written down twice in my supper list. Each should be there only once.",
+   "worded": true
+  }
+ ]
+}

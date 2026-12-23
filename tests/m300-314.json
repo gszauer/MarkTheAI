@@ -1,0 +1,109 @@
+{
+ "id": "m300-314",
+ "seed": 498928449,
+ "now": "2026-06-18T21:46",
+ "plan": {
+  "trap": "key-in-two-files",
+  "voice": "second-language",
+  "start_files": 4,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "expenses",
+   "food",
+   "sleep",
+   "weight"
+  ]
+ },
+ "files": {
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2026-06-10 | vegetable lo mein | 840 |\n| 2026-06-10 | chicken wings on game night | 690 |\n| 2026-06-10 | teriyaki chicken bowl | 400 |\n| 2026-06-10 | spring rolls with peanut sauce | 590 |\n| 2026-06-12 | spring rolls with peanut sauce | 140 |\n| 2026-06-12 | steamed rice and vegetables | 730 |\n| 2026-06-12 | grilled chicken thighs with zucchini | 540 |\n| 2026-06-12 | roast beef on a kaiser roll | 580 |\n| 2026-06-12 | clementine and a cheese stick | 710 |\n| 2026-06-13 | teriyaki chicken bowl | 420 |\n| 2026-06-14 | bean and cheese nachos | 680 |\n| 2026-06-14 | baked cod with lemon | 640 |\n| 2026-06-16 | cheese omelet with peppers | 740 |\n| 2026-06-16 | banana on the way out the door | 380 |\n| 2026-06-16 | shepherd's pie | 380 |\n| 2026-06-17 | steamed rice and vegetables | 630 |",
+  "rest.md": "# Rest\nNotes on how each night of sleep went.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2026-06-12 | heavy sleep | 9.0 |\n| 2026-06-13 | up too late again | 5.0 |\n| 2026-06-14 | hungry on waking | 9.0 |\n| 2026-06-15 | chilly night with extra socks | 9.5 |\n| 2026-06-16 | short night and a long day | 4.5 |\n| 2026-06-17 | no trouble sleeping | 9.5 |",
+  "scratch.md": "# Scratch notes\nLoose thoughts and reminders, in no order.\n\nSort the garage shelves when there is time.\nCome back to dentist bill for the filling at some point.",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n- 2026-05-10 6:00 AM: kitchen odds and ends, $186.00\n- 2026-05-11 10:05 AM: ice cream for the kids, $41.75\n- 2026-05-11 1:25 PM: cat litter, $76.00\n- 2026-05-11 2:05 PM: cash for the weekend, $22.25\n- 2026-05-11 6:40 PM: online order of household things, $233.00\n- 2026-05-11 7:35 PM: ice cream for the kids, $84.50\n- 2026-05-11 9:25 PM: dentist bill for the filling, $75.50\n- 2026-05-12 12:05 PM: tip jar at the cafe, $174.50\n- 2026-05-13 8:15 AM: tip jar at the cafe, $162.75\n- 2026-05-13 8:50 AM: gum and mints, $139.25\n- 2026-05-13 5:10 PM: snack from the vending machine, $173.00\n- 2026-05-14 9:55 AM: kitchen odds and ends, $82.50\n- 2026-05-15 7:35 PM: socks and underwear, $91.50\n- 2026-05-16 7:15 AM: small repair at the cobbler, $158.25\n- 2026-05-16 8:05 AM: donuts for the crew, $120.25\n- 2026-05-18 9:00 AM: tip jar at the cafe, $105.25\n- 2026-05-18 6:25 PM: new phone case, $22.00\n- 2026-05-19 9:05 AM: extra key cut at the kiosk, $175.25\n- 2026-05-19 6:40 PM: odds and ends from the drugstore, $179.75\n- 2026-05-21 6:40 PM: small repair at the cobbler, $81.50\n- 2026-05-22 1:40 PM: souvenir magnet, $202.50\n- 2026-05-24 11:30 AM: wool hat and gloves, $82.50\n- 2026-05-24 9:30 PM: bottled water for the game, $168.50\n- 2026-05-25 12:05 PM: toiletries for the trip, $88.50\n- 2026-05-25 3:20 PM: hand soap refills, $132.75\n- 2026-05-25 7:40 PM: ice cream for the kids, $246.50\n- 2026-05-26 6:25 PM: magazine at the checkout, $201.50\n- 2026-05-28 8:15 AM: bottled water for the game, $144.50\n- 2026-05-28 10:50 PM: soup and salad lunch, $226.50\n- 2026-05-29 9:00 AM: school supplies, $12.50\n- 2026-05-30 8:05 PM: odds and ends from the drugstore, $197.50\n- 2026-05-31 12:45 PM: burger and a shake, $226.25\n- 2026-05-31 2:00 PM: drinks with friends, $230.75\n- 2026-05-31 3:25 PM: breakfast at the diner, $77.50\n- 2026-05-31 6:50 PM: odds and ends from the drugstore, $65.50\n- 2026-06-01 7:50 PM: picture frame, $118.25\n- 2026-06-02 9:05 AM: soup and salad lunch, $138.25\n- 2026-06-02 5:25 PM: kitchen odds and ends, $55.25\n- 2026-06-02 9:15 PM: sandwich at the deli, $202.25\n- 2026-06-04 6:40 PM: lunch out with coworkers, $106.25\n- 2026-06-04 8:30 PM: online order of household things, $210.00\n- 2026-06-05 11:30 AM: toiletries for the trip, $237.00\n- 2026-06-06 9:05 AM: ice cream for the kids, $215.75\n- 2026-06-07 7:45 AM: lunch out with coworkers, $157.50\n- 2026-06-08 9:30 AM: new phone case, $105.00\n- 2026-06-08 5:15 PM: sandwich at the deli, $101.00\n- 2026-06-10 2:00 PM: souvenir magnet, $189.75\n- 2026-06-10 2:20 PM: dinner out with the check split, $115.25\n- 2026-06-10 9:55 PM: small repair at the cobbler, $231.25\n- 2026-06-12 11:05 AM: lunch out with coworkers, $15.50\n- 2026-06-12 11:50 AM: iced tea on the drive, $167.75\n- 2026-06-13 10:10 PM: quick stop at the corner store, $226.75\n- 2026-06-14 6:00 AM: burger and a shake, $35.00\n- 2026-06-14 10:55 AM: souvenir magnet, $81.25\n- 2026-06-15 4:45 PM: printer paper and ink, $72.50\n- 2026-06-16 7:45 AM: drinks with friends, $21.75\n- 2026-06-16 11:00 AM: cash for the weekend, $102.00\n- 2026-06-16 5:40 PM: cleaning supplies, $220.50\n- 2026-06-17 8:40 AM: breakfast at the diner, $128.00\n- 2026-06-17 4:50 PM: card for a coworker, $119.00\n- 2026-06-17 9:55 PM: magazine at the checkout, $41.25",
+  "weight-log.md": "# Weight log\nMy weight, logged each time I step on the scale.\n\n| Date | Pounds |\n|---|---|\n| 2026-05-28 | 203.5 |\n| 2026-05-30 | 203.5 |\n| 2026-05-31 | 203.1 |\n| 2026-06-01 | 202.5 |\n| 2026-06-02 | 202.7 |\n| 2026-06-04 | 202.7 |\n| 2026-06-05 | 203.1 |\n| 2026-06-06 | 202.7 |\n| 2026-06-07 | 202.3 |\n| 2026-06-08 | 202.3 |\n| 2026-06-10 | 203.1 |\n| 2026-06-11 | 202.5 |\n| 2026-06-13 | 202.3 |\n| 2026-06-15 | 203.1 |\n| 2026-06-17 | 202.9 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-18T21:46",
+   "block": "delete-line",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "second-language",
+   "intent": "The user wants line 10 of a file deleted. They give the line number and do not say what the line holds. They refer to the file spending.md.",
+   "include": [
+    "10",
+    "spending.md"
+   ],
+   "avoid": [
+    "dentist"
+   ],
+   "fixed": false,
+   "text": "In spending.md, delete line 10 please.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "spending.md",
+     "has": [
+      "dentist"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of spending.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "spending.md",
+     "drop": [
+      [
+       "dentist"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "spending.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read spending.md 10-10"
+    },
+    {
+     "call": "replace spending.md 10-10"
+    },
+    {
+     "echo": "Deleted line 10 of spending.md. It said dentist bill for the filling."
+    }
+   ],
+   "plain": "Delete line 10 of spending.md.",
+   "worded": true
+  }
+ ]
+}

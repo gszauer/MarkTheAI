@@ -1,0 +1,127 @@
+{
+ "id": "m300-095",
+ "seed": 620901311,
+ "now": "2027-04-05T10:17",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 4,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "recipes",
+   "watch-list",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n- 2027-03-29 5:25 PM: miscellaneous requests, 3.5 hr\n- 2027-03-31 7:25 AM: morning standup and follow-ups, 7.0 hr\n- 2027-04-01 10:10 AM: routine rounds, 8.0 hr\n- 2027-04-01 10:55 AM: routine tasks on the late shift, 3.0 hr\n- 2027-04-01 11:35 AM: tool cleanup and put-away, 7.5 hr\n- 2027-04-01 12:05 PM: cleanup of the work area, 4.0 hr\n- 2027-04-03 2:30 PM: meetings most of the afternoon, 2.0 hr\n- 2027-04-04 3:45 PM: cleanup of the work area, 1.5 hr",
+  "queue.md": "# Queue\nShows and films queued up to watch.\n\n1. documentary about glaciers\n2. documentary about cheese makers\n3. series about island veterinarians\n4. drama about a lottery winner\n5. series on ancient ruins\n6. documentary about street murals\n7. thriller set on a cargo ship",
+  "recipe-box.md": "# Recipe Box\nDishes I cook at home and the details I need for each.\n\n## minestrone\n- Serves: 3\n- Occasion: hunting season opener\n\n## deviled eggs\n- Secret ingredient: dried mushrooms\n- Last made: 2026-04-17\n- Source: back of the cornmeal bag\n- Pairs with: grilled corn\n\n## huevos rancheros\n- Source: newspaper holiday insert\n- Occasion: Lunar New Year\n- Last made: 2025-07-07\n\n## sweet potato pie\n- Serves: 8\n- Pairs with: roasted broccoli\n- Source: scout troop handout\n- Secret ingredient: white miso\n\n## pulled jackfruit sandwiches\n- Secret ingredient: sesame oil\n- Serves: 12\n- Pairs with: whipped honey butter\n\n## clam linguine\n- Secret ingredient: bay leaf\n- Batch cost: $68.49\n- Serves: 2\n- Cookware: stand mixer bowl\n\n## chicken and dumplings\n- Source: neighbor from across the hall\n- Pairs with: fresh salsa\n- Occasion: camping trips\n\n## wild rice hotdish\n- Occasion: weeknight dinner\n- Serves: 4\n- Batch cost: $93.99\n\n## oxtail stew\n- Occasion: Diwali\n- Source: aunt's handwritten index card\n- Pairs with: tortilla chips\n\n## cinnamon rolls\n- Cookware: rice cooker\n- Last made: 2025-06-23\n- Serves: 11\n\n## split pea soup\n- Pairs with: sparkling water with lemon\n- Source: coworker's lunch swap\n- Secret ingredient: cardamom pods\n\n## tamale pie\n- Occasion: first cold snap of fall\n- Pairs with: lime wedges\n- Batch cost: $96.99\n- Cookware: canning kettle\n\n## granola\n- Source: county extension pamphlet\n- Cookware: charcoal grill\n\n## strawberry rhubarb jam\n- Batch cost: $82.00\n- Last made: 2026-02-06\n\n## carrot cake\n- Occasion: birthday breakfasts\n- Secret ingredient: smoked paprika\n- Cookware: rimmed sheet pan\n\n## dill pickles\n- Cookware: bamboo steamer\n- Serves: 5\n- Batch cost: $124.99\n- Last made: 2026-03-05\n\n## focaccia\n- Cookware: nonstick griddle\n- Pairs with: hot sauce on the side\n\n## gingerbread loaf\n- Batch cost: $58.00\n- Serves: 7\n\n## pierogi filling\n- Last made: 2025-07-27\n- Pairs with: sliced avocado\n- Occasion: Sunday meal prep\n- Serves: 9\n\n## sloppy joes\n- Cookware: springform pan\n- Pairs with: mashed potatoes\n- Source: video from a home cook\n\n## frybread\n- Last made: 2025-06-08\n- Batch cost: $93.50\n- Source: PTA bake sale sheet\n- Serves: 10\n\n## elote salad\n- Cookware: tortilla press\n- Serves: 6\n\n## falafel wraps\n- Occasion: lazy Saturday mornings\n- Secret ingredient: instant espresso powder",
+  "work-reference.md": "# Work Reference\nHow things are done at work and who handles what.\n\n**Mother's room**\nAsk the front desk for scheduling\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Flu shots**\nClinic visits each October\n\n**Anniversary awards**\nGiven at the staff meeting\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Smoking area**\nPicnic table past the dock\n\n**Lost and found**\nFront desk drawer\n\n**Lockers**\nAssigned on the first day\n\n**Agenda items**\nTo the chair ahead of time\n\n**Name tags**\nOrdered through the supply clerk\n\n**Quiet room**\nEnd of the east hallway\n\n**Org chart**\nOn the intranet home page\n\n**Business cards**\nOrder form on the intranet\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Microwave**\nTwo in the break room"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-05T10:17",
+   "block": "sort-list",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "dictated",
+   "intent": "The user wants the titles on one of their lists put in alphabetical order, A to Z. Nothing is to be added or removed. They refer to the file queue.md.",
+   "include": [
+    "alphabetical",
+    "queue.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "queue.md um so the titles in there I want them in alphabetical order like A to Z and that's it don't take anything out or stick anything new in",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "order",
+     "desc": "the items are in alphabetical order",
+     "w": 3,
+     "file": "queue.md",
+     "sequence": [
+      "documentary about cheese makers",
+      "documentary about glaciers",
+      "documentary about street murals",
+      "drama about a lottery winner",
+      "series about island veterinarians",
+      "series on ancient ruins",
+      "thriller set on a cargo ship"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the header is kept",
+     "w": 2,
+     "guard": true,
+     "file": "queue.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item was lost or written twice",
+     "w": 3,
+     "guard": true,
+     "file": "queue.md",
+     "has": [
+      [
+       "documentary about cheese makers",
+       "documentary about glaciers",
+       "documentary about street murals",
+       "drama about a lottery winner",
+       "series about island veterinarians",
+       "series on ancient ruins",
+       "thriller set on a cargo ship"
+      ]
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "queue.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "call": "read queue.md"
+    },
+    {
+     "call": "replace queue.md 4-10",
+     "body": "1. documentary about cheese makers\n2. documentary about glaciers\n3. documentary about street murals\n4. drama about a lottery winner\n5. series about island veterinarians\n6. series on ancient ruins\n7. thriller set on a cargo ship"
+    },
+    {
+     "echo": "Sorted your queue alphabetically, from documentary about cheese makers to thriller set on a cargo ship."
+    }
+   ],
+   "plain": "Please sort the titles in queue.md alphabetically.",
+   "worded": true
+  }
+ ]
+}

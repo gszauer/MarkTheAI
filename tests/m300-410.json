@@ -1,0 +1,87 @@
+{
+ "id": "m300-410",
+ "now": "2027-06-11T13:28",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a student in a houseshare",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "larch-street-house.md": "# Larch Street House\nStuff I need to remember for the house I share with Immy and Farah.\n\n- Window cleaning: Mo Patel does the front and the kitchen glass.\n- Mo's next visit is 2027-06-17 at 9:30 AM.\n- Immy keeps the back gate key in the blue mug by the kettle.\n- Farah wants her big mixing bowl back before Sunday lunch.\n- Pick up washing-up liquid on the way home.",
+  "college-week.md": "# College Week\nThings I need to get done for my illustration course this week.\n\n- Print the book cover draft before my chat with Nessa on 2027-06-14.\n- Book the big scanner in the library for the charcoal pages.\n- Bring Immy's ruler back from the studio.\n- Meet Alfie by the side door at 11:15 AM to swap sketchbooks."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-11T13:28",
+   "block": "find-gap",
+   "level": 2,
+   "text": "what's our window cleaner called again?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives Mo Patel",
+     "w": 3,
+     "has": [
+      "Mo Patel"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search cleaner"
+    },
+    {
+     "call": "find who washes our windows"
+    },
+    {
+     "echo": "Window cleaning: Mo Patel does the front and the kitchen glass."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- Window cleaning: Mo Patel does the front and the kitchen glass.",
+  "question_word": "cleaner",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "who washes our windows"
+ }
+}

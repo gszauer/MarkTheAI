@@ -1,0 +1,129 @@
+{
+ "id": "m300-170",
+ "seed": 509976187,
+ "now": "2026-06-09T15:09",
+ "plan": {
+  "trap": "none",
+  "voice": "second-language",
+  "start_files": 10,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "exercise",
+   "expenses",
+   "gift-ideas",
+   "reading-sessions",
+   "restaurants",
+   "symptoms",
+   "tech-setup",
+   "watch-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-06-10 1:50 PM: reminder to confirm the time\n- 2026-06-15 3:10 PM: staff lunch\n- 2026-06-16 1:15 PM: package pickup at the counter\n- 2026-06-21 8:55 AM: appointment downtown\n- 2026-06-24 2:20 PM: short call with the landlord\n- 2026-06-25 9:05 AM: early school pickup\n- 2026-06-26 2:20 PM: library book return\n- 2026-07-01 10:35 AM: early dismissal day\n- 2026-07-03 9:15 AM: ride to the airport\n- 2026-07-03 6:00 PM: staff lunch\n- 2026-07-04 3:35 PM: staff lunch\n- 2026-07-05 2:35 PM: dinner out\n- 2026-07-06 3:45 PM: meeting at work\n- 2026-07-06 6:25 PM: breakfast with the team\n- 2026-07-11 8:55 AM: coffee with a coworker",
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n## 2026-06-01\n- chapter at the kitchen table\n- reading until I dozed off\n\n## 2026-06-02\n- bit of the current novel\n- second look at the ending\n\n## 2026-06-03\n- reading on my break\n\n## 2026-06-04\n- reading on the flight\n\n## 2026-06-06\n- reading aloud to the family\n\n## 2026-06-07\n- reading aloud to the family\n- few pages before sleep\n\n## 2026-06-08\n- another chapter down\n- reading at lunch",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n- Hogwallow Rib Joint\n  - Last visit: 2026-04-06\n  - Ask for: long communal table\n  - Typical bill: $140.49\n  - Location: corner of Ninth and Alder\n- Stuffed Pepper\n  - Usual order: bibimbap in the stone bowl\n  - Good for: road trip stop\n  - Typical bill: $107.99\n- Casbah Corner\n  - Usual order: pupusas revueltas\n  - Good for: out-of-town guests\n- Shawarma Station\n  - Good for: team outings\n  - Typical bill: $56.99\n  - Ask for: server named in the regulars' book\n- Baklava and Bean\n  - Last visit: 2025-01-09\n  - Usual order: carne asada burrito\n  - Cuisine: vegan comfort food\n  - Ask for: upstairs balcony\n- Wildflower Tea Room\n  - Phone: 555-0107\n  - Ask for: drive-up window\n  - Location: airport frontage road\n  - Usual order: lamb kebab platter",
+  "gift-list.md": "# Gift list\nRunning list of gift ideas for upcoming occasions.\n\n1. birdhouse\n2. garden gnome\n3. jump rope\n4. coloring book\n5. knit hat\n6. yo-yo\n7. car wash coupons\n8. sticker book\n9. nail polish set\n10. popcorn tin\n11. piggy bank\n12. gloves\n13. flower bouquet\n14. photo album\n15. picture frame\n16. donation to a charity\n17. sunglasses\n18. bath bombs\n19. hand cream\n20. jar of local honey\n21. salt and pepper grinders\n22. doormat\n23. cutting board\n24. kite",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n- 2026-03-15 10:50 AM: eased with stretching\n- 2026-03-15 5:05 PM: weak and tired\n- 2026-03-17 11:30 AM: not quite myself\n- 2026-03-18 12:15 PM: kind of queasy feeling\n- 2026-03-20 6:10 PM: came and went\n- 2026-03-21 12:25 PM: not quite myself\n- 2026-03-22 6:55 PM: not quite myself\n- 2026-03-23 7:40 AM: settled down overnight\n- 2026-03-23 7:50 AM: general malaise\n- 2026-03-23 1:55 PM: rough morning\n- 2026-03-23 2:15 PM: lingering from last week\n- 2026-03-23 4:05 PM: came and went\n- 2026-03-23 6:50 PM: general malaise\n- 2026-03-23 7:55 PM: mild all afternoon\n- 2026-03-23 9:40 PM: mild and barely noticed\n- 2026-03-25 2:40 PM: same as yesterday\n- 2026-03-26 3:30 PM: general run-down feeling\n- 2026-03-27 3:05 PM: off and on since the weekend\n- 2026-03-28 8:25 AM: mild all afternoon\n- 2026-03-28 2:50 PM: faded by noon\n- 2026-03-28 9:15 PM: on and off all day\n- 2026-03-29 3:10 PM: on and off all day\n- 2026-03-29 9:30 PM: kind of queasy feeling\n- 2026-03-30 10:30 AM: mild discomfort that passed quickly\n- 2026-03-31 1:05 PM: same as yesterday\n- 2026-04-01 8:50 PM: felt better outdoors\n- 2026-04-02 1:00 PM: same as yesterday\n- 2026-04-03 6:45 AM: same as yesterday\n- 2026-04-03 8:05 AM: on and off all day\n- 2026-04-03 10:30 AM: felt better outdoors\n- 2026-04-03 4:15 PM: sensitive to noise\n- 2026-04-03 7:55 PM: same spot as before\n- 2026-04-03 8:20 PM: flare-up again\n- 2026-04-03 8:55 PM: bothered me at work\n- 2026-04-05 2:55 PM: gone after a nap\n- 2026-04-07 3:00 PM: mild and barely noticed\n- 2026-04-08 6:00 AM: sensitive to noise\n- 2026-04-08 10:10 PM: faded by noon\n- 2026-04-09 9:25 AM: nothing major\n- 2026-04-10 8:15 AM: sluggish all day\n- 2026-04-10 10:45 PM: back again after the walk\n- 2026-04-11 7:00 PM: gone after a nap\n- 2026-04-12 8:55 AM: lingering from last week\n- 2026-04-13 8:55 AM: mild and barely noticed\n- 2026-04-15 8:35 AM: felt better outdoors\n- 2026-04-17 2:45 PM: eased after resting\n- 2026-04-17 4:15 PM: eased after resting\n- 2026-04-18 6:35 AM: sensitive to noise\n- 2026-04-18 7:15 AM: not quite myself\n- 2026-04-18 4:40 PM: back again after the walk\n- 2026-04-18 5:30 PM: mild but annoying\n- 2026-04-18 7:50 PM: low energy but otherwise okay\n- 2026-04-18 10:55 PM: slight improvement\n- 2026-04-19 7:00 PM: rough morning\n- 2026-04-20 8:05 PM: gone after a nap\n- 2026-04-21 9:15 AM: under the weather\n- 2026-04-22 9:05 AM: mild and barely noticed\n- 2026-04-22 10:15 AM: better after water\n- 2026-04-23 5:20 PM: mild and barely noticed\n- 2026-04-23 6:35 PM: mild but annoying\n- 2026-04-23 8:40 PM: minor aches\n- 2026-04-25 11:40 AM: mild but annoying\n- 2026-04-25 2:40 PM: vague unease\n- 2026-04-25 8:25 PM: sensitive to noise\n- 2026-04-27 6:40 AM: came and went\n- 2026-04-29 7:20 PM: worse with stress\n- 2026-04-30 6:55 AM: came on suddenly\n- 2026-05-02 10:35 PM: mild discomfort that passed quickly\n- 2026-05-03 3:10 PM: under the weather\n- 2026-05-04 1:20 PM: fine again by evening\n- 2026-05-05 6:55 AM: weak and tired\n- 2026-05-06 11:15 AM: kind of queasy feeling\n- 2026-05-07 7:10 PM: minor aches\n- 2026-05-08 9:00 AM: under the weather\n- 2026-05-10 9:45 AM: came on suddenly\n- 2026-05-11 6:45 AM: weak and tired\n- 2026-05-11 8:40 AM: vague unease\n- 2026-05-11 3:20 PM: off and on since the weekend\n- 2026-05-11 8:35 PM: worse after sitting\n- 2026-05-12 8:20 PM: lingering from last week\n- 2026-05-12 9:05 PM: same as yesterday\n- 2026-05-14 7:35 PM: minor aches\n- 2026-05-15 7:40 AM: about the same\n- 2026-05-15 6:00 PM: sluggish all day\n- 2026-05-16 12:20 PM: noticeable after dinner\n- 2026-05-17 4:10 PM: sensitive to noise\n- 2026-05-17 4:15 PM: started before lunch\n- 2026-05-17 5:15 PM: same as yesterday\n- 2026-05-17 5:35 PM: slight improvement\n- 2026-05-17 6:45 PM: vague unease\n- 2026-05-18 5:10 PM: gone after a nap\n- 2026-05-18 8:25 PM: came and went\n- 2026-05-19 5:45 PM: sluggish all day\n- 2026-05-20 1:30 PM: flare-up again\n- 2026-05-20 2:10 PM: mild but annoying\n- 2026-05-20 5:25 PM: worse after sitting\n- 2026-05-21 10:55 PM: not quite myself\n- 2026-05-22 4:40 PM: gone after a nap\n- 2026-05-24 7:35 AM: lingering from last week\n- 2026-05-24 4:25 PM: woke me up once\n- 2026-05-24 9:05 PM: low energy but otherwise okay\n- 2026-05-24 10:45 PM: kind of queasy feeling\n- 2026-05-26 2:45 PM: mild but annoying\n- 2026-05-26 3:50 PM: sluggish all day\n- 2026-05-26 4:20 PM: back again after the walk\n- 2026-05-26 5:55 PM: vague unease\n- 2026-05-26 7:55 PM: woke me up once\n- 2026-05-26 9:35 PM: weak and tired\n- 2026-05-27 10:50 PM: settled down overnight\n- 2026-05-29 2:40 PM: not quite myself\n- 2026-05-30 9:00 PM: rough morning\n- 2026-06-01 7:10 PM: minor aches\n- 2026-06-02 3:55 PM: mild and barely noticed\n- 2026-06-03 2:20 PM: general run-down feeling\n- 2026-06-05 5:00 PM: not quite myself\n- 2026-06-07 11:05 AM: woke me up once\n- 2026-06-07 11:30 AM: under the weather\n- 2026-06-07 8:05 PM: worse with stress\n- 2026-06-08 7:35 AM: general malaise\n- 2026-06-08 3:10 PM: worse in the morning and better later",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n## 2026-05-30\n- voicemail and callbacks\n\n## 2026-06-01\n- errands for the office\n- routine tasks on the early shift\n- follow-up emails\n- tool cleanup and put-away\n- routine rounds\n\n## 2026-06-02\n- status update to the team\n- routine tasks on the early shift\n- errands for the office\n\n## 2026-06-04\n- follow-up emails\n\n## 2026-06-05\n- training a new coworker\n- errands between jobs\n\n## 2026-06-06\n- to-do list triage\n\n## 2026-06-07\n- training a new coworker\n- tidying the desk and files\n\n## 2026-06-08\n- prep for the week",
+  "queue.md": "# Queue\nShows and films queued up to watch.\n\n## Movies\n- [ ] holiday special with carolers\n- [ ] documentary about typewriters\n\n## Family\n- [ ] series about a law school class\n\n## Documentaries\n- [ ] documentary about the postal service\n- [x] drama about a fishing boat crew\n\n## Comedy\n- [x] sci-fi movie about a moon base",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n## 2026-06-01\n- iced tea on the drive\n\n## 2026-06-03\n- ice cream for the kids\n- kitchen odds and ends\n- quick stop at the corner store\n\n## 2026-06-04\n- souvenir magnet\n\n## 2026-06-05\n- kitchen odds and ends\n- school supplies\n\n## 2026-06-06\n- shampoo and toothpaste\n- quick stop at the corner store\n\n## 2026-06-07\n- card for a coworker\n\n## 2026-06-08\n- ice cream for the kids",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\nMusic library: Streaming playlists, downloads for flights\nPodcast app: Skips silence, speed one and a quarter\nKeyboard layout: US English\nTV sleep timer: Two hours\nLaptop lid: Closing it puts the machine to sleep\nTrackpad: Tap to click enabled\nCharging station: Nightstand, three-port brick\nScreen protector: Tempered glass, replaced in spring\nSpare cables: Shoebox on the office shelf\nFamily tech help: Weekends after lunch\nAlarm clock: Phone on the dresser, 6:15 weekdays\nNight light mode: Warm screen from dusk\nLabel maker: Top desk drawer, uses half-inch tape\nDark mode: Follows the time of day\nMap app: Avoids tolls by default\nFont size: One step larger than default\nCamera: Mirrorless, charger in the camera bag\nRemote batteries: AAA, kitchen drawer",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n## 2026-05-30\n- upper body session at the gym\n\n## 2026-05-31\n- posture exercises at the desk\n\n## 2026-06-02\n- walk around the lake\n- swim with the kids at the pool\n\n## 2026-06-03\n- shoulder rehab bands\n- leaf raking for exercise\n\n## 2026-06-04\n- workout video in the living room\n\n## 2026-06-05\n- workout video in the living room\n\n## 2026-06-06\n- group fitness class\n\n## 2026-06-08\n- workout video in the living room"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-09T15:09",
+   "block": "log-now",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "second-language",
+   "intent": "The user just now had or did this symptom: swollen ankle. It is happening or just finished as they write, so they give no time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "ankle"
+   ],
+   "avoid": [
+    "health-journal.md"
+   ],
+   "fixed": false,
+   "text": "Hm, ankle of mine is swollen now, just this moment I am noticing.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "health-journal.md",
+     "has": [
+      "ankle"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-06-09",
+     "w": 2,
+     "file": "health-journal.md",
+     "has": [
+      "ankle",
+      "2026-06-09"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 3:09 PM",
+     "w": 1,
+     "file": "health-journal.md",
+     "has": [
+      "ankle",
+      "3:09 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of health-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "health-journal.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "health-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append health-journal.md",
+     "body": "- 2026-06-09 3:09 PM: swollen ankle"
+    },
+    {
+     "echo": "Saved to your health journal: swollen ankle."
+    }
+   ],
+   "plain": "Just had this, please log it: swollen ankle.",
+   "worded": true
+  }
+ ]
+}

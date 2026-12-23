@@ -1,0 +1,278 @@
+{
+ "id": "m300-062",
+ "seed": 680794347,
+ "now": "2027-08-01T16:44",
+ "plan": {
+  "trap": "none",
+  "voice": "chatty",
+  "start_files": 3,
+  "length": 3,
+  "n_steps": 3,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "exercise",
+   "symptoms",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "health-notes.md": "# Health notes\nNotes on how my body is feeling.\n\n## 2027-07-26\n- felt better outdoors\n- minor aches\n\n## 2027-07-28\n- fine again by evening\n\n## 2027-07-29\n- slightly off all day\n\n## 2027-07-31\n- on and off all day\n- noticeable after dinner\n\n## 2027-08-01\n- puffy face\n- hot swollen big toe\n- blister from new shoes",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nFamily tech help: Weekends after lunch\nDark mode: Follows the time of day\nWi-Fi bands: 5 GHz for the office, 2.4 for the garage camera\nRingtone: Default chime, vibrate at work",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-07-24 | group fitness class | 40 |\n| 2027-07-24 | weekend hike with the scouts | 10 |\n| 2027-07-24 | low-impact cardio video | 95 |\n| 2027-07-24 | wrestling practice | 105 |\n| 2027-07-26 | evening walk around the block | 15 |\n| 2027-07-26 | upper body session at the gym | 120 |\n| 2027-07-26 | leaf raking for exercise | 35 |\n| 2027-07-27 | back and biceps | 60 |\n| 2027-07-27 | evening walk around the block | 40 |\n| 2027-07-28 | short hike to the overlook | 115 |\n| 2027-07-29 | upper body session at the gym | 25 |\n| 2027-07-29 | easy swim with no clock | 35 |\n| 2027-07-29 | hill walk with poles | 120 |\n| 2027-07-31 | two walks with the dog | 80 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-01T16:44",
+   "block": "update-fact",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "chatty",
+   "intent": "A piece of reference information has changed. In the right file, which the message does not name or describe, the note labeled \"Wi-Fi bands\" says \"5 GHz for the office, 2.4 for the garage camera\". It should now say \"3 GHz for the office, 2.4 for the garage camera\" (\"5\" became \"3\"). The old answer is out of date and should be replaced, not kept.",
+   "include": [
+    "Wi-Fi bands",
+    "3"
+   ],
+   "avoid": [
+    "it-notes.md"
+   ],
+   "fixed": false,
+   "text": "So here's the latest on the Wi-Fi bands at my place: it's 3 GHz for the office now and still 2.4 for the garage camera, so that old 5 GHz business is history.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Wi-Fi bands now shows the new value",
+     "w": 3,
+     "file": "it-notes.md",
+     "has": [
+      "Wi-Fi bands",
+      "3"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old value is gone, not kept beside the new one",
+     "w": 2,
+     "guard": true,
+     "file": "it-notes.md",
+     "has": [
+      "Wi-Fi bands",
+      "5"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of it-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "it-notes.md",
+     "drop": [
+      [
+       "Wi-Fi bands",
+       "5 GHz for the office, 2.4 for the garage camera"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "it-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read it-notes.md 6-6"
+    },
+    {
+     "call": "replace it-notes.md 6-6",
+     "body": "Wi-Fi bands: 3 GHz for the office, 2.4 for the garage camera"
+    },
+    {
+     "echo": "Updated in your it notes: Wi-Fi bands is now 3 GHz for the office, 2.4 for the garage camera."
+    }
+   ],
+   "plain": "Wi-Fi bands has changed. It is now: 3 GHz for the office, 2.4 for the garage camera.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-01T17:57",
+   "block": "lookup-count",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "chatty",
+   "intent": "The user asks how many symptoms are written down for today. They want a count, and name none of them. The answer is in the file health-notes.md.",
+   "include": [
+    "today",
+    "health-notes.md"
+   ],
+   "avoid": [
+    "puffy",
+    "big toe",
+    "blister"
+   ],
+   "fixed": false,
+   "text": "Do me a favor and look in health-notes.md, count up the symptoms I've got down for today, and just tell me the number, no need to name them.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the count, 3",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:3|three)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-08-01"
+    },
+    {
+     "echo": "Your health notes has 3 for today, 2027-08-01: puffy face; hot swollen big toe; blister from new shoes."
+    }
+   ],
+   "plain": "How many symptoms do I have down for today in health-notes.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-01T19:10",
+   "block": "correct-number",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "chatty",
+   "intent": "In the right file, which the message does not name or describe, the entry \"wrestling practice\" dated 2027-07-24 has the wrong number. It says 105 min and should say 65 min. The user gives the date (July 24), names the entry and gives the right number. Nothing else about the entry changes.",
+   "include": [
+    "wrestling",
+    [
+     "July 24",
+     "Jul 24",
+     "2027-07-24"
+    ],
+    [
+     "65"
+    ]
+   ],
+   "avoid": [
+    "workouts.md"
+   ],
+   "fixed": false,
+   "text": "Oh, you know that wrestling practice on July 24? I had it in my head as 105 min, but honestly it only ran 65 min.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 65",
+     "w": 3,
+     "file": "workouts.md",
+     "has": [
+      "wrestling",
+      "65",
+      "2027-07-24"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old number, 105, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "workouts.md",
+     "has": [
+      "wrestling",
+      "2027-07-24"
+     ],
+     "not_re": "(?<![\\d.:/-])105(?![\\d:/-]|\\.\\d)"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of workouts.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "workouts.md",
+     "drop": [
+      [
+       "wrestling",
+       "2027-07-24"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "workouts.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read workouts.md 9-9"
+    },
+    {
+     "call": "replace workouts.md 9-9",
+     "body": "| 2027-07-24 | wrestling practice | 65 |"
+    },
+    {
+     "echo": "Fixed in your workouts: wrestling practice on 2027-07-24 is now 65 min."
+    }
+   ],
+   "plain": "The wrestling practice on July 24 should be 65 min, not 105 min.",
+   "worded": true
+  }
+ ]
+}

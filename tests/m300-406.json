@@ -1,0 +1,87 @@
+{
+ "id": "m300-406",
+ "now": "2027-10-13T17:34",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a librarian in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "map-room-evening.md": "# Map Room Evening\nNotes for the October talk at Aldermere University Library.\n\n- 2027-10-21: Tessa Vale is speaking about the town's old flood maps.\n- Meet Tessa at the west doors at 5:40 PM and show her the lectern.\n- Tessa Vale: can't have sesame, even in tiny amounts.\n- Ask Priya at Bell Street Deli to label the speaker's supper separately.\n- Put the 1968 flood map back in drawer six after the talk.",
+  "desk-errands.md": "# Desk Errands\nThings to do between shifts at the library this week.\n\n- 2027-10-13: Cover Mo's desk from 2:00 PM while he takes the new students upstairs.\n- Pick up my blue cardigan from the staff room before heading home.\n- Leave the repaired atlas on Beth's desk with the invoice tucked inside.\n- Bring Dad a loaf from Finch Bakery on Thursday."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-13T17:34",
+   "block": "find-gap",
+   "level": 2,
+   "text": "what's Tessa Vale's allergy again?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives sesame",
+     "w": 3,
+     "has": [
+      "sesame"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search allergy"
+    },
+    {
+     "call": "find food the guest speaker needs to avoid"
+    },
+    {
+     "echo": "Tessa Vale: can't have sesame, even in tiny amounts."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- Tessa Vale: can't have sesame, even in tiny amounts.",
+  "question_word": "allergy",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "food the guest speaker needs to avoid"
+ }
+}

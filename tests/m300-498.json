@@ -1,0 +1,157 @@
+{
+ "id": "m300-498",
+ "now": "2030-07-14T20:38",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_convert"
+  ],
+  "person": "Dmitri, a bookkeeper living in an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "freezer-stock.md": "# Dmitri’s Freezer Stock\nWhat I counted in the chest freezer at home on Sanday on 2030-07-14.\n\n1. Haddock from Iona at the pier, three fillets in the top basket\n2. Pea soup, two tubs, one for lunch after the pier accounts on Monday\n3. Rhubarb from the patch by the back door, four bags\n4. Oat bread, half a loaf tucked beside the rhubarb\n5. Lamb stew, one tub marked June, use this before making more\n6. Frozen peas, one open bag with enough for two dinners\n7. Blackberries from the lane to the kirk, one tub for a crumble\n8. Butter, two blocks bought when the shop had plenty\n9. Fish pie for Mairi, one foil dish with her name on the lid"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2030-07-14T20:38",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you make my freezer stock list a checklist with a tick box for each item?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [ ] Haddock from Iona at the pier, three fillets in the top basket: there",
+     "w": 0.5,
+     "file": "freezer-stock.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Haddock\\ from\\ Iona\\ at\\ the\\ pier,\\ three\\ fillets\\ in\\ the\\ top\\ basket\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Pea soup, two tubs, one for lunch after the pier accounts on Mon: there",
+     "w": 0.5,
+     "file": "freezer-stock.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Pea\\ soup,\\ two\\ tubs,\\ one\\ for\\ lunch\\ after\\ the\\ pier\\ accounts\\ on\\ Monday\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Rhubarb from the patch by the back door, four bags: there",
+     "w": 0.5,
+     "file": "freezer-stock.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Rhubarb\\ from\\ the\\ patch\\ by\\ the\\ back\\ door,\\ four\\ bags\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Oat bread, half a loaf tucked beside the rhubarb: there",
+     "w": 0.5,
+     "file": "freezer-stock.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Oat\\ bread,\\ half\\ a\\ loaf\\ tucked\\ beside\\ the\\ rhubarb\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Lamb stew, one tub marked June, use this before making more: there",
+     "w": 0.5,
+     "file": "freezer-stock.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Lamb\\ stew,\\ one\\ tub\\ marked\\ June,\\ use\\ this\\ before\\ making\\ more\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Frozen peas, one open bag with enough for two dinners: there",
+     "w": 0.5,
+     "file": "freezer-stock.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Frozen\\ peas,\\ one\\ open\\ bag\\ with\\ enough\\ for\\ two\\ dinners\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Blackberries from the lane to the kirk, one tub for a crumble: there",
+     "w": 0.5,
+     "file": "freezer-stock.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Blackberries\\ from\\ the\\ lane\\ to\\ the\\ kirk,\\ one\\ tub\\ for\\ a\\ crumble\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Butter, two blocks bought when the shop had plenty: there",
+     "w": 0.5,
+     "file": "freezer-stock.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Butter,\\ two\\ blocks\\ bought\\ when\\ the\\ shop\\ had\\ plenty\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Fish pie for Mairi, one foil dish with her name on the lid: there",
+     "w": 0.5,
+     "file": "freezer-stock.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Fish\\ pie\\ for\\ Mairi,\\ one\\ foil\\ dish\\ with\\ her\\ name\\ on\\ the\\ lid\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "freezer-stock.md has 9 list and table lines",
+     "w": 2,
+     "file": "freezer-stock.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "freezer-stock.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Haddock\\ from\\ Iona\\ at\\ the\\ pier,\\ three\\ fillets\\ in\\ the\\ top\\ basket\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Pea\\ soup,\\ two\\ tubs,\\ one\\ for\\ lunch\\ after\\ the\\ pier\\ accounts\\ on\\ Monday\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Rhubarb\\ from\\ the\\ patch\\ by\\ the\\ back\\ door,\\ four\\ bags\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Oat\\ bread,\\ half\\ a\\ loaf\\ tucked\\ beside\\ the\\ rhubarb\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Lamb\\ stew,\\ one\\ tub\\ marked\\ June,\\ use\\ this\\ before\\ making\\ more\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Frozen\\ peas,\\ one\\ open\\ bag\\ with\\ enough\\ for\\ two\\ dinners\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Blackberries\\ from\\ the\\ lane\\ to\\ the\\ kirk,\\ one\\ tub\\ for\\ a\\ crumble\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Butter,\\ two\\ blocks\\ bought\\ when\\ the\\ shop\\ had\\ plenty\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Fish\\ pie\\ for\\ Mairi,\\ one\\ foil\\ dish\\ with\\ her\\ name\\ on\\ the\\ lid\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "freezer-stock.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read freezer-stock.md"
+    },
+    {
+     "call": "replace freezer-stock.md 4-12",
+     "body": "- [ ] Haddock from Iona at the pier, three fillets in the top basket\n- [ ] Pea soup, two tubs, one for lunch after the pier accounts on Monday\n- [ ] Rhubarb from the patch by the back door, four bags\n- [ ] Oat bread, half a loaf tucked beside the rhubarb\n- [ ] Lamb stew, one tub marked June, use this before making more\n- [ ] Frozen peas, one open bag with enough for two dinners\n- [ ] Blackberries from the lane to the kirk, one tub for a crumble\n- [ ] Butter, two blocks bought when the shop had plenty\n- [ ] Fish pie for Mairi, one foil dish with her name on the lid"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

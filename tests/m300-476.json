@@ -1,0 +1,97 @@
+{
+ "id": "m300-476",
+ "now": "2027-10-26T19:35",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-table",
+  "sub": "missing",
+  "person": "a nurse on night shifts in a city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "coffee-stops.md": "# Coffee stops\nThis is where I keep track of what I order near the hospital in Leeds.\n\n| Date | Shop | Drink | Note |\n| --- | --- | --- | --- |\n| 2027-10-22 | Juniper | Cortado | Good and strong |\n| 2027-10-24 | Lantern | Hot chocolate | Lukewarm |",
+  "mums-birthday.md": "# Mum's birthday\nThings to sort out for Mum's birthday dinner.\n\n- Ask Imogen if she can pick Mum up in Headingley.\n- Book a table for six at the little Greek place on Otley Road.\n- Check if they mind us bringing a lemon cake.\n- Get a card big enough for everyone to sign."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-26T19:35",
+   "block": "markdown-ramble-table",
+   "level": 2,
+   "text": "Finally got my locker to shut without leaning on it, so that's something. I had a caramel latte that was too sweet, that was from Juniper. Later I got a peppermint tea from Lantern. Can you stick both in my coffee log? I need to turn the doorbell off before I go to sleep or the parcel guy will get me again.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for juniper / caramel / sweet, each value in its column",
+     "w": 3,
+     "file": "coffee-stops.md",
+     "re": "^\\s*\\|\\s*2027\\-10\\-26\\s*\\|(?=[^|]*\\bjuniper)[^|]*\\|(?=[^|]*\\bcaramel)[^|]*\\|(?=[^|]*\\bsweet)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for lantern / peppermint, each value in its column, '-' where none was given",
+     "w": 3,
+     "file": "coffee-stops.md",
+     "re": "^\\s*\\|\\s*2027\\-10\\-26\\s*\\|(?=[^|]*\\blantern)[^|]*\\|(?=[^|]*\\bpeppermint)[^|]*\\|\\s*[-–—]\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "one new row for each record, and no more",
+     "w": 2,
+     "file": "coffee-stops.md",
+     "re": "^\\s*\\|",
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every row that was there is still there",
+     "w": 3,
+     "file": "coffee-stops.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "coffee-stops.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coffee-stops.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append coffee-stops.md",
+     "body": "| 2027-10-26 | Juniper | Caramel latte | Too sweet |\n| 2027-10-26 | Lantern | Peppermint tea | - |"
+    },
+    {
+     "echo": "Added them to the log."
+    }
+   ]
+  }
+ ]
+}

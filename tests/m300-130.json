@@ -1,0 +1,121 @@
+{
+ "id": "m300-130",
+ "seed": 238966749,
+ "now": "2027-11-06T07:52",
+ "plan": {
+  "trap": "case-mismatch",
+  "voice": "unsure",
+  "start_files": 4,
+  "length": 8,
+  "n_steps": 1,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "food",
+   "music-practice",
+   "party-planning",
+   "reading-sessions"
+  ]
+ },
+ "files": {
+  "party-planning.md": "# Party planning\nTasks for planning the party.\n\n- [x] 2027-11-23: brew sweet tea\n- [x] 2027-11-12: buy ketchup and mustard\n- [x] 2027-12-11: plan rain backup\n- [ ] 2027-12-12: pick up hamburger buns\n- [ ] 2027-12-07: wipe down patio furniture\n- [ ] 2027-12-08: arrange carpools\n- [x] 2027-12-03: make extra ice\n- [ ] 2027-12-08: write card message\n- [x] 2027-11-29: find cake stand\n- [ ] 2027-11-08: empty dishwasher beforehand\n- [x] 2027-11-09: check weather forecast\n- [ ] 2027-11-23: move cars out of driveway\n- [ ] 2027-12-13: make guest list\n- [ ] 2027-11-08: unlock side gate\n- [ ] 2027-11-26: slice lemons and limes\n- [ ] 2027-11-18: chill drinks overnight\n- [ ] 2027-12-12: buy plastic cups\n- [ ] 2027-11-08: set up kids' craft corner\n- [ ] 2027-11-14: set aside vegetarian plates\n- [x] 2027-12-07: buy extra toilet paper\n- [x] 2027-11-20: write down who brought what\n- [ ] 2027-12-02: pick up grandparents\n- [x] 2027-11-20: wrap present\n- [x] 2027-12-06: borrow warming trays",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n- 2027-10-30 9:55 AM: dent in the paperback\n- 2027-10-30 11:35 AM: start of a new book\n- 2027-10-30 4:45 PM: quiet hour with a book\n- 2027-11-01 8:05 AM: return to the book I set down\n- 2027-11-01 4:30 PM: reading under a blanket\n- 2027-11-03 7:05 AM: pages at the coffee shop\n- 2027-11-04 8:00 PM: dent in the paperback\n- 2027-11-05 12:55 PM: bit of the current novel",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2027-10-16 | roast beef on a kaiser roll | 350 |\n| 2027-10-17 | toast with jam | 540 |\n| 2027-10-17 | watermelon wedges | 350 |\n| 2027-10-19 | pretzels and a pear | 810 |\n| 2027-10-20 | beef jerky on the road | 170 |\n| 2027-10-20 | pretzels and a pear | 290 |\n| 2027-10-21 | slice of banana bread | 330 |\n| 2027-10-22 | cheese omelet with peppers | 110 |\n| 2027-10-24 | ham and swiss on a roll | 230 |\n| 2027-10-24 | fried catfish with hush puppies | 230 |\n| 2027-10-24 | ham and swiss on a roll | 730 |\n| 2027-10-26 | sliced cucumbers with dill dip | 160 |\n| 2027-10-27 | bean and cheese nachos | 410 |\n| 2027-10-28 | pork fried rice takeout | 480 |\n| 2027-10-30 | half a grapefruit | 530 |\n| 2027-11-01 | steamed rice and vegetables | 340 |\n| 2027-11-02 | pretzels and a pear | 830 |\n| 2027-11-03 | teriyaki chicken bowl | 130 |\n| 2027-11-03 | peach crisp with cream | 240 |\n| 2027-11-04 | fried catfish with hush puppies | 520 |\n| 2027-11-04 | handful of cashews | 480 |\n| 2027-11-04 | grilled chicken thighs with zucchini | 150 |\n| 2027-11-04 | slice of banana bread | 840 |\n| 2027-11-05 | latte and a blueberry muffin | 580 |",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2027-11-02 | longer weekend practice | 90 |\n| 2027-11-03 | practice before the lesson | 85 |\n| 2027-11-04 | longer weekend practice | 25 |\n| 2027-11-05 | short session with tired hands | 15 |\n| 2027-11-05 | memorizing work | 50 |\n| 2027-11-05 | half session with interruptions | 60 |\n| 2027-11-05 | rhythm clapping | 35 |\n| 2027-11-05 | next page of the technique book | 80 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-06T07:52",
+   "block": "log-explicit-date",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "unsure",
+   "intent": "On October 15 (that is 2027-10-15, within the past six weeks) the user had or did this reading session: biography of a frontier doctor. They name the month and the day, not the year, and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "frontier",
+    [
+     "October 15",
+     "Oct 15"
+    ]
+   ],
+   "avoid": [
+    "reading-sessions.md"
+   ],
+   "fixed": false,
+   "text": "It was October 15, I think, that I sat down for a reading session with that biography of a frontier doctor, if that makes sense.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "reading-sessions.md",
+     "has": [
+      "frontier"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-10-15",
+     "w": 2,
+     "file": "reading-sessions.md",
+     "has": [
+      "frontier",
+      "2027-10-15"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "reading-sessions.md",
+     "has": [
+      "frontier"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of reading-sessions.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "reading-sessions.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "reading-sessions.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append reading-sessions.md",
+     "body": "- 2027-10-15: biography of a frontier doctor"
+    },
+    {
+     "echo": "Saved to your reading sessions: biography of a frontier doctor, Friday 2027-10-15."
+    }
+   ],
+   "plain": "On October 15 I had this, please log it: biography of a frontier doctor.",
+   "worded": true
+  }
+ ]
+}

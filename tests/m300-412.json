@@ -1,0 +1,84 @@
+{
+ "id": "m300-412",
+ "now": "2027-01-13T08:29",
+ "plan": {
+  "edition": 3,
+  "kind": "absent",
+  "person": "a sous-chef in a busy city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "wednesday-prep.md": "# Wednesday prep at Juniper\nMy notes for the dinner shift at Juniper on 2027-01-13.\n\n- In by 11:30 AM to check the fish delivery before Marta leaves.\n- Show Eli how thin to slice the fennel for the crab toast.\n- Use the spare chef's knife from my roll until I get mine back.\n- Keep two portions of the pear tart for the late crew.",
+  "soho-errands.md": "# Soho errands\nThings to pick up near the restaurant before my shift.\n\n- Collect my chef's knife on 2027-01-13 after 10:00 AM; the claim slip is in my coat pocket.\n- Pick up the apron with the new neck strap from Nina at the mending counter.\n- Get two rolls of blue tape from the hardware place on Berwick Street.\n- Grab a sesame bagel for Marta if there's no queue."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-13T08:29",
+   "block": "find-absent",
+   "level": 2,
+   "text": "what's the name of the knife sharpening shop in Soho where I left my chef's knife?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|not|none|nothing|never|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b)"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 2,
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|probably|i['’]?d say|usually|typically|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning before giving up",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Marlow"
+    },
+    {
+     "call": "find the name of the shop where I left my knife"
+    },
+    {
+     "echo": "That isn't in your notes."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "absent",
+  "answer_line": null,
+  "question_word": null,
+  "search_word": null,
+  "note_word": null,
+  "phrase": "the name of the shop where I left my knife"
+ }
+}

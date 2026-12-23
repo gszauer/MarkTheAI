@@ -1,0 +1,94 @@
+{
+ "id": "m300-497",
+ "now": "2028-06-12T11:12",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_sort"
+  ],
+  "person": "Omar, a bookkeeper living in a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "songs-to-learn.md": "# Songs to learn on Juniper\nSongs I want to get under my fingers on the little guitar before the next towpath supper.\n\n- Dirty Old Town for when Mick brings his harmonica\n- Ain’t No Sunshine in the key Nadia sings it in\n- The Water Is Wide with the picking pattern Mum showed me\n- Redemption Song slowly enough to get the intro clean\n- Blue Moon for Elsie’s birthday at the lock cottage\n- Wild Mountain Thyme with all the verses this time\n- Sittin’ On The Dock of the Bay without losing the whistle bit\n- Harvest Moon for after I’ve closed the books on Thursday",
+  "market-saturday.md": "# Saturday market\nThings to pick up in Leighton Buzzard on 2028-06-17.\n\n- A small bag of waxy potatoes\n- Two lemons for Nadia’s lentil soup\n- A new strap for my brown watch\n- A secondhand paperback for Dad"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-06-12T11:12",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Could you put my Songs to learn on Juniper list in alphabetical order by song title?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "songs-to-learn.md has 8 list and table lines",
+     "w": 2,
+     "file": "songs-to-learn.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "songs-to-learn.md",
+     "patterns": [
+      "^\\s*[-*+]\\s+Ain’t\\ No\\ Sunshine\\ in\\ the\\ key\\ Nadia\\ sings\\ it\\ in\\s*$",
+      "^\\s*[-*+]\\s+Blue\\ Moon\\ for\\ Elsie’s\\ birthday\\ at\\ the\\ lock\\ cottage\\s*$",
+      "^\\s*[-*+]\\s+Dirty\\ Old\\ Town\\ for\\ when\\ Mick\\ brings\\ his\\ harmonica\\s*$",
+      "^\\s*[-*+]\\s+Harvest\\ Moon\\ for\\ after\\ I’ve\\ closed\\ the\\ books\\ on\\ Thursday\\s*$",
+      "^\\s*[-*+]\\s+Redemption\\ Song\\ slowly\\ enough\\ to\\ get\\ the\\ intro\\ clean\\s*$",
+      "^\\s*[-*+]\\s+Sittin’\\ On\\ The\\ Dock\\ of\\ the\\ Bay\\ without\\ losing\\ the\\ whistle\\ bit\\s*$",
+      "^\\s*[-*+]\\s+The\\ Water\\ Is\\ Wide\\ with\\ the\\ picking\\ pattern\\ Mum\\ showed\\ me\\s*$",
+      "^\\s*[-*+]\\s+Wild\\ Mountain\\ Thyme\\ with\\ all\\ the\\ verses\\ this\\ time\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "songs-to-learn.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read songs-to-learn.md"
+    },
+    {
+     "call": "replace songs-to-learn.md 4-11",
+     "body": "- Ain’t No Sunshine in the key Nadia sings it in\n- Blue Moon for Elsie’s birthday at the lock cottage\n- Dirty Old Town for when Mick brings his harmonica\n- Harvest Moon for after I’ve closed the books on Thursday\n- Redemption Song slowly enough to get the intro clean\n- Sittin’ On The Dock of the Bay without losing the whistle bit\n- The Water Is Wide with the picking pattern Mum showed me\n- Wild Mountain Thyme with all the verses this time"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "m300-339",
+ "seed": 389192379,
+ "now": "2026-12-02T11:23",
+ "plan": {
+  "trap": "none",
+  "voice": "upbeat",
+  "start_files": 4,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-02T11:23",
+   "block": "list-files",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "upbeat",
+   "intent": "The user asks which files they have: they want the list of their files. They name no file and ask for nothing to be changed. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Hey, happy Friday! I was wondering what files I have. Just a list would be great.",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says there are no files",
+     "w": 3,
+     "re": "\\b(?:no|none|zero|nothing|empty)\\b|n['\u2019]t\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "solution": [
+    {
+     "echo": "You don't have any files yet."
+    }
+   ],
+   "plain": "What files do I have?",
+   "worded": true
+  }
+ ]
+}

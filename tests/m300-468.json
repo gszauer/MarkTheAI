@@ -1,0 +1,110 @@
+{
+ "id": "m300-468",
+ "now": "2027-08-18T15:25",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-list",
+  "sub": "checklist",
+  "person": "a carpenter on a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "ilkeston-hardware.md": "# Ilkeston hardware shop\nThings I need to pick up for carpentry jobs on my boat, Tern.\n\n- [x] Brass screws for the galley handles\n- [ ] Oak plugs for the cabin step\n- [ ] Fine sandpaper for the window trim\n- [x] Wood glue for the loose shelf joint\n- [ ] Small hinges for the cupboard by the stove",
+  "tern-night-notes.md": "# Nights on Tern\nLittle things I noticed after tying up for the evening.\n\n- 2027-08-12: A bat kept dipping over the water just past the stern.\n- 2027-08-14: The church clock struck nine while I was doing the washing up.\n- 2027-08-16: A grey cat sat on the towpath and watched me eat my tea.\n- 2027-08-17: I could hear someone playing a fiddle on the far bank."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-18T15:25",
+   "block": "markdown-ramble-list",
+   "level": 2,
+   "text": "Can you sort my Ilkeston hardware list from this, my head's all over the place today. I got halfway through my tea before I noticed I'd put salt in it instead of sugar. I need a countersink bit for the new hatch trim, that's why I had the drill out first thing. Then Mo from the blue boat came by and we spent about twenty minutes talking about a heron that absolutely wasn't as tall as she said it was. While I'm at the shop I want some beeswax for the sticky drawer, and if the rain lets up I might walk back over the bridge instead of along the towpath for a change. Oh and a rasp for shaping the tiller grip, nearly forgot that one. I can still hear Mo telling the heron story two boats down.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Countersink bit for the new hatch trim: on the list as a line of its own",
+     "w": 3,
+     "file": "ilkeston-hardware.md",
+     "has": [
+      "countersink"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "Beeswax for the sticky drawer: on the list as a line of its own",
+     "w": 3,
+     "file": "ilkeston-hardware.md",
+     "has": [
+      "beeswax"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "Rasp for shaping the tiller grip: on the list as a line of its own",
+     "w": 3,
+     "file": "ilkeston-hardware.md",
+     "has": [
+      "rasp"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing else was added to the list",
+     "w": 2,
+     "file": "ilkeston-hardware.md",
+     "re": "^\\s*[-*]\\s",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was on the list is still there",
+     "w": 3,
+     "file": "ilkeston-hardware.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "ilkeston-hardware.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read ilkeston-hardware.md"
+    },
+    {
+     "call": "append ilkeston-hardware.md",
+     "body": "- [ ] Countersink bit for the new hatch trim\n- [ ] Beeswax for the sticky drawer\n- [ ] Rasp for shaping the tiller grip"
+    },
+    {
+     "echo": "Added them to the list."
+    }
+   ]
+  }
+ ]
+}

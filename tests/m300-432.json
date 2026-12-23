@@ -1,0 +1,80 @@
+{
+ "id": "m300-432",
+ "now": "2027-08-08T20:36",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "min",
+   "asked": "minutes"
+  },
+  "person": "a translator working from home",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "museum-labels.md": "# Museum Labels\nNotes from my French-to-English museum label job at the kitchen table.\n\n- 2027-07-27: 18 min proofreading the welcome panel.\n- 2027-07-28: Camille sent clearer photos of the pottery labels.\n- 2027-07-29: 24 min proofreading the pottery labels.\n- 2027-07-31: 16 min proofreading the map captions.\n- 2027-08-02: 31 min proofreading the weaving display labels.\n- 2027-08-03: Camille confirmed the spelling of the potter's surname.\n- 2027-08-05: 22 min proofreading the courtyard signs.\n- 2027-08-07: 14 min proofreading the exit panel.",
+  "supper-with-leila.md": "# Supper with Leila\nThings to sort before Leila comes over for supper.\n\n- Pick up peaches from the stall on Merton Street.\n- Make the chickpea salad before she gets here.\n- Put the blue jug on the table for water.\n- Give Leila back her copy of The Summer Book."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-08T20:36",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How many minutes have I spent proofreading the museum labels so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 125 minutes",
+     "w": 3,
+     "has": [
+      [
+       "125"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search proofreading"
+    },
+    {
+     "call": "calc 18 + 24 + 16 + 31 + 22 + 14"
+    },
+    {
+     "echo": "125 minutes so far."
+    }
+   ]
+  }
+ ]
+}

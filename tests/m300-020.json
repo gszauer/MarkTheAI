@@ -1,0 +1,138 @@
+{
+ "id": "m300-020",
+ "seed": 202320310,
+ "now": "2027-01-03T20:16",
+ "plan": {
+  "trap": "year-boundary",
+  "voice": "lowercase",
+  "start_files": 5,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "food",
+   "learning-goals",
+   "running",
+   "symptoms"
+  ]
+ },
+ "files": {
+  "auto-expenses.md": "# Auto expenses\nWhat I spend on the car, by date.\n\n- 2026-12-22 10:55 AM: fill-up near the highway\n- 2026-12-23 12:40 PM: few gallons to get home\n- 2026-12-25 1:35 PM: gas for the borrowed truck\n- 2026-12-25 3:50 PM: gas and a squeegee\n- 2026-12-26 4:50 PM: coin vacuum at the station\n- 2026-12-27 3:50 PM: gas near the airport\n- 2026-12-28 7:15 AM: fill-up with prices up again\n- 2026-12-28 4:15 PM: top-up before the trip\n- 2026-12-28 5:40 PM: fill-up with prices up again\n- 2026-12-28 8:50 PM: minor garage labor\n- 2026-12-29 10:55 AM: fill-up at the rest area\n- 2026-12-29 1:50 PM: minor garage labor\n- 2026-12-29 8:45 PM: fill-up with prices up again\n- 2026-12-29 9:55 PM: gas at the corner station\n- 2026-12-30 11:00 AM: gas on the reservation\n- 2026-12-31 8:40 PM: few gallons to get home\n- 2027-01-01 5:15 PM: quick stop for gas\n- 2027-01-02 12:35 PM: fill-up in the next town over",
+  "meals.md": "# Meals\nEverything I eat, logged as I go.\n\n- 2026-12-23 10:55 AM: leftover turkey and stuffing\n- 2026-12-23 4:15 PM: baked cod with lemon\n- 2026-12-23 5:35 PM: spring rolls with peanut sauce\n- 2026-12-23 10:35 PM: grilled chicken thighs with zucchini\n- 2026-12-25 6:00 PM: sesame noodles from the deli\n- 2026-12-26 12:10 PM: half a grapefruit\n- 2026-12-27 6:20 AM: handful of cashews\n- 2026-12-27 7:00 AM: cheese omelet with peppers\n- 2026-12-27 8:25 PM: bowl of grapes\n- 2026-12-27 9:35 PM: vanilla ice cream cone\n- 2026-12-28 1:15 PM: pork fried rice takeout\n- 2026-12-29 3:05 PM: vegetable lo mein\n- 2026-12-29 8:25 PM: sloppy joes\n- 2026-12-31 7:30 PM: vanilla ice cream cone\n- 2026-12-31 7:50 PM: tomato and mozzarella panini\n- 2027-01-01 11:10 AM: tomato and mozzarella panini\n- 2027-01-02 9:30 AM: bowl of grapes\n- 2027-01-02 5:25 PM: sloppy joes",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n- 2026-07-08 7:05 AM: run at an easy effort, 7.5 mi\n- 2026-07-08 2:00 PM: slow run on tired legs, 7.5 mi\n- 2026-07-09 9:50 PM: easy run, 1.0 mi\n- 2026-07-10 6:40 AM: evening jog in the park, 10.5 mi\n- 2026-07-10 9:05 AM: run with a friend, 4.0 mi\n- 2026-07-11 6:25 PM: solo run after missing the group, 12.5 mi\n- 2026-07-13 8:45 AM: steady run and nothing special, 13.0 mi\n- 2026-07-13 2:15 PM: morning jog, 3.0 mi\n- 2026-07-14 6:55 PM: windy run, 10.0 mi\n- 2026-07-16 7:20 AM: steady run and nothing special, 5.5 mi\n- 2026-07-16 9:20 AM: run on vacation, 12.0 mi\n- 2026-07-16 1:45 PM: foggy morning miles, 11.5 mi\n- 2026-07-16 6:35 PM: relaxed run with a coworker, 4.0 mi\n- 2026-07-16 10:25 PM: run on vacation, 3.5 mi\n- 2026-07-17 2:35 PM: easy run, 2.0 mi\n- 2026-07-18 2:50 PM: run on the usual route, 4.0 mi\n- 2026-07-18 5:00 PM: jog around the block, 8.0 mi\n- 2026-07-18 8:50 PM: jog around the block, 8.5 mi\n- 2026-07-18 8:55 PM: birthday miles, 11.5 mi\n- 2026-07-19 4:00 PM: run on the usual route, 1.5 mi\n- 2026-07-19 8:10 PM: evening jog in the park, 10.0 mi\n- 2026-07-20 10:00 AM: quick run in the rain, 6.0 mi\n- 2026-07-21 9:00 PM: jog with music, 2.0 mi\n- 2026-07-22 4:20 PM: cold morning run, 10.5 mi\n- 2026-07-23 1:15 PM: lazy loop, 2.0 mi\n- 2026-07-24 3:05 PM: foggy morning miles, 1.5 mi\n- 2026-07-26 8:20 AM: run on icy sidewalks, 4.5 mi\n- 2026-07-26 8:35 AM: weekend long run, 9.0 mi\n- 2026-07-26 12:35 PM: run in the dark, 3.0 mi\n- 2026-07-27 6:35 AM: run after dinner, 3.0 mi\n- 2026-07-28 8:40 PM: solo run after missing the group, 4.0 mi\n- 2026-07-29 8:25 AM: jog to clear my head, 3.5 mi\n- 2026-07-30 2:25 PM: quick run in the rain, 2.0 mi\n- 2026-07-31 1:05 PM: run on icy sidewalks, 8.0 mi\n- 2026-07-31 9:30 PM: cold morning run, 12.5 mi\n- 2026-08-01 9:05 PM: foggy morning miles, 2.0 mi\n- 2026-08-02 3:00 PM: run with podcasts, 5.5 mi\n- 2026-08-04 10:35 AM: run by feel, 2.5 mi\n- 2026-08-05 7:25 AM: run before the day warmed up, 4.5 mi\n- 2026-08-05 7:40 AM: birthday miles, 8.0 mi\n- 2026-08-05 7:40 AM: run after work, 6.5 mi\n- 2026-08-05 9:55 AM: run with a friend, 9.5 mi\n- 2026-08-05 2:25 PM: plain old miles, 10.5 mi\n- 2026-08-06 8:45 AM: jog with music, 4.0 mi\n- 2026-08-06 12:40 PM: rest-day whim run, 4.0 mi\n- 2026-08-06 7:05 PM: hot afternoon jog, 7.0 mi\n- 2026-08-06 8:45 PM: run on vacation, 8.0 mi\n- 2026-08-07 10:30 AM: slow run on tired legs, 2.0 mi\n- 2026-08-07 10:05 PM: rest-day whim run, 12.5 mi\n- 2026-08-08 5:15 PM: easy run, 9.5 mi\n- 2026-08-09 5:10 PM: run in the dark, 1.5 mi\n- 2026-08-10 6:30 AM: morning jog, 9.0 mi\n- 2026-08-10 9:05 AM: run after dinner, 1.0 mi\n- 2026-08-11 7:55 AM: slow run on tired legs, 12.5 mi\n- 2026-08-12 4:50 PM: slow run on tired legs, 1.5 mi\n- 2026-08-13 7:35 PM: run with podcasts, 10.0 mi\n- 2026-08-14 7:50 AM: jog in the drizzle, 6.5 mi\n- 2026-08-15 11:35 AM: run after dinner, 4.5 mi\n- 2026-08-15 7:35 PM: run by feel, 13.0 mi\n- 2026-08-17 6:10 AM: usual loop, 8.5 mi\n- 2026-08-17 11:10 AM: usual loop, 4.0 mi\n- 2026-08-17 1:40 PM: run in new shoes, 13.0 mi\n- 2026-08-17 8:35 PM: run at an easy effort, 4.0 mi\n- 2026-08-17 9:10 PM: usual loop, 11.0 mi\n- 2026-08-18 10:05 AM: slow run on tired legs, 9.0 mi\n- 2026-08-18 2:45 PM: run on the usual route, 1.5 mi\n- 2026-08-19 9:35 AM: jog while the kids napped, 8.0 mi\n- 2026-08-20 8:55 PM: weekend long run, 12.0 mi\n- 2026-08-21 7:30 AM: gentle jog after a cold, 1.0 mi\n- 2026-08-21 5:55 PM: birthday miles, 13.0 mi\n- 2026-08-23 10:25 AM: morning jog, 1.0 mi\n- 2026-08-24 10:40 AM: run after work, 4.0 mi\n- 2026-08-25 8:00 AM: foggy morning miles, 3.0 mi\n- 2026-08-26 1:05 PM: morning jog, 7.5 mi\n- 2026-08-26 3:45 PM: quick run in the rain, 6.0 mi\n- 2026-08-26 8:05 PM: evening jog in the park, 11.0 mi\n- 2026-08-26 8:15 PM: run in new shoes, 5.0 mi\n- 2026-08-26 9:05 PM: run with a few pickups, 1.5 mi\n- 2026-08-27 7:50 PM: foggy morning miles, 7.5 mi\n- 2026-08-28 6:35 AM: run and then stretching, 5.5 mi\n- 2026-08-29 6:15 AM: steady run and nothing special, 8.5 mi\n- 2026-08-29 4:15 PM: rest-day whim run, 2.5 mi\n- 2026-08-29 7:45 PM: run on vacation, 2.5 mi\n- 2026-08-30 2:20 PM: run with podcasts, 9.5 mi\n- 2026-08-31 10:20 AM: solo run after missing the group, 2.0 mi\n- 2026-09-02 1:45 PM: run with a friend, 10.5 mi\n- 2026-09-02 4:00 PM: usual loop, 10.0 mi\n- 2026-09-04 7:50 AM: plain old miles, 2.5 mi\n- 2026-09-04 8:00 PM: run before the day warmed up, 8.5 mi\n- 2026-09-05 7:00 AM: usual loop, 5.5 mi\n- 2026-09-07 7:50 AM: plain old miles, 13.0 mi\n- 2026-09-07 5:05 PM: steady run and nothing special, 5.5 mi\n- 2026-09-07 6:15 PM: weekend long run, 6.0 mi\n- 2026-09-08 8:40 AM: birthday miles, 6.5 mi\n- 2026-09-09 8:50 AM: run on vacation, 7.0 mi\n- 2026-09-10 10:10 AM: run with a side stitch, 12.0 mi\n- 2026-09-10 10:45 AM: jog to clear my head, 8.0 mi\n- 2026-09-11 9:50 AM: jog to clear my head, 7.0 mi\n- 2026-09-12 1:05 PM: easy miles with no watch, 6.5 mi\n- 2026-09-14 9:35 AM: birthday miles, 8.0 mi\n- 2026-09-14 7:45 PM: run before the day warmed up, 3.5 mi\n- 2026-09-16 6:55 AM: short run before work, 2.0 mi\n- 2026-09-17 9:15 AM: rest-day whim run, 1.5 mi\n- 2026-09-18 8:40 AM: steady run and nothing special, 13.0 mi\n- 2026-09-18 9:25 AM: slow run on tired legs, 2.5 mi\n- 2026-09-18 10:35 AM: jog with music, 6.5 mi\n- 2026-09-18 12:35 PM: evening jog in the park, 2.5 mi\n- 2026-09-18 12:55 PM: run on the usual route, 7.5 mi\n- 2026-09-18 5:45 PM: light jog that ended early, 3.5 mi\n- 2026-09-19 1:30 PM: relaxed run with a coworker, 10.5 mi\n- 2026-09-19 9:45 PM: cold morning run, 12.5 mi\n- 2026-09-19 10:55 PM: easy run, 12.0 mi\n- 2026-09-21 9:10 PM: plain old miles, 6.0 mi\n- 2026-09-22 3:05 PM: solo run after missing the group, 10.5 mi\n- 2026-09-23 10:30 AM: run with podcasts, 4.5 mi\n- 2026-09-23 11:40 AM: run in the dark, 9.0 mi\n- 2026-09-23 5:45 PM: lazy loop, 13.0 mi\n- 2026-09-24 12:25 PM: cold morning run, 8.5 mi\n- 2026-09-25 7:40 AM: solo run after missing the group, 2.5 mi\n- 2026-09-26 3:25 PM: run by feel, 2.0 mi\n- 2026-09-28 1:20 PM: run with a few pickups, 12.5 mi\n- 2026-09-29 6:35 AM: run with a few pickups, 8.0 mi\n- 2026-09-29 10:05 PM: morning jog, 3.0 mi\n- 2026-09-30 8:30 AM: jog while the kids napped, 9.5 mi\n- 2026-10-01 6:35 AM: gentle jog after a cold, 9.0 mi\n- 2026-10-02 11:35 AM: jog while the kids napped, 5.0 mi\n- 2026-10-02 5:20 PM: weekend long run, 3.5 mi\n- 2026-10-02 8:30 PM: run at an easy effort, 9.5 mi\n- 2026-10-04 6:45 PM: run on vacation, 11.0 mi\n- 2026-10-05 8:15 AM: foggy morning miles, 10.5 mi\n- 2026-10-05 10:20 AM: run in new shoes, 6.0 mi\n- 2026-10-07 7:20 PM: evening jog in the park, 7.0 mi\n- 2026-10-07 10:45 PM: jog with music, 9.5 mi\n- 2026-10-08 4:45 PM: jog in the drizzle, 11.5 mi\n- 2026-10-10 9:35 AM: light jog that ended early, 7.0 mi\n- 2026-10-10 4:45 PM: run with a side stitch, 2.0 mi\n- 2026-10-11 7:05 AM: short run before work, 2.0 mi\n- 2026-10-11 9:10 AM: cold morning run, 8.0 mi\n- 2026-10-11 11:40 AM: run before the storm, 2.5 mi\n- 2026-10-11 7:15 PM: evening jog in the park, 3.0 mi\n- 2026-10-13 9:00 AM: hot afternoon jog, 12.5 mi\n- 2026-10-13 10:40 AM: morning jog, 6.0 mi\n- 2026-10-13 5:15 PM: run after work, 10.5 mi\n- 2026-10-14 8:55 AM: gentle jog after a cold, 9.5 mi\n- 2026-10-15 9:55 AM: run at an easy effort, 12.5 mi\n- 2026-10-15 10:00 AM: run after dinner, 11.0 mi\n- 2026-10-15 7:35 PM: morning jog, 4.5 mi\n- 2026-10-16 6:55 AM: steady run and nothing special, 9.5 mi\n- 2026-10-16 2:35 PM: early run with deer sightings, 2.0 mi\n- 2026-10-18 7:45 AM: run with a few pickups, 2.0 mi\n- 2026-10-19 9:50 AM: relaxed run with a coworker, 11.5 mi\n- 2026-10-19 10:45 AM: run after work, 12.0 mi\n- 2026-10-19 6:15 PM: hot afternoon jog, 11.5 mi\n- 2026-10-21 7:05 AM: short jog on sore calves, 1.0 mi\n- 2026-10-22 6:05 PM: jog to clear my head, 10.0 mi\n- 2026-10-23 9:05 PM: run with a few pickups, 11.5 mi\n- 2026-10-24 9:55 PM: hot afternoon jog, 6.0 mi\n- 2026-10-25 9:45 AM: rest-day whim run, 5.5 mi\n- 2026-10-25 2:30 PM: run at an easy effort, 12.0 mi\n- 2026-10-27 7:40 AM: cold morning run, 2.0 mi\n- 2026-10-27 9:00 AM: usual loop, 9.5 mi\n- 2026-10-27 7:20 PM: jog to clear my head, 10.5 mi\n- 2026-10-28 5:10 PM: morning jog, 4.0 mi\n- 2026-10-29 12:00 PM: short jog on sore calves, 9.5 mi\n- 2026-10-29 12:35 PM: easy miles with no watch, 8.5 mi\n- 2026-10-29 12:50 PM: jog with music, 1.5 mi\n- 2026-10-31 9:05 AM: rest-day whim run, 13.0 mi\n- 2026-11-02 4:30 PM: run with a friend, 11.5 mi\n- 2026-11-03 1:15 PM: run on vacation, 9.0 mi\n- 2026-11-04 9:25 AM: easy miles with no watch, 13.0 mi\n- 2026-11-04 9:40 AM: rest-day whim run, 10.5 mi\n- 2026-11-05 8:10 AM: usual loop, 9.0 mi\n- 2026-11-05 4:40 PM: evening jog in the park, 11.5 mi\n- 2026-11-07 7:05 AM: run with a side stitch, 5.5 mi\n- 2026-11-08 11:55 AM: slow run on tired legs, 4.0 mi\n- 2026-11-09 11:10 AM: early run with deer sightings, 8.5 mi\n- 2026-11-10 12:45 PM: usual loop, 8.5 mi\n- 2026-11-10 4:20 PM: plain old miles, 5.0 mi\n- 2026-11-10 5:00 PM: rest-day whim run, 1.0 mi\n- 2026-11-10 6:10 PM: slow run on tired legs, 9.0 mi\n- 2026-11-11 8:45 AM: windy run, 4.5 mi\n- 2026-11-11 12:15 PM: jog to clear my head, 9.0 mi\n- 2026-11-11 8:40 PM: run before the storm, 7.5 mi\n- 2026-11-13 10:15 AM: solo run after missing the group, 8.0 mi\n- 2026-11-14 8:40 PM: run by feel, 11.5 mi\n- 2026-11-15 9:15 AM: short run before work, 12.5 mi\n- 2026-11-15 10:10 PM: steady run and nothing special, 13.0 mi\n- 2026-11-16 12:55 PM: foggy morning miles, 4.5 mi\n- 2026-11-17 10:15 AM: run with podcasts, 10.0 mi\n- 2026-11-18 7:10 AM: gentle jog after a cold, 8.5 mi\n- 2026-11-19 1:25 PM: run with a friend, 6.5 mi\n- 2026-11-21 3:50 PM: rest-day whim run, 7.5 mi\n- 2026-11-23 5:05 PM: usual loop, 6.0 mi\n- 2026-11-24 6:35 AM: foggy morning miles, 7.0 mi\n- 2026-11-24 6:10 PM: plain old miles, 4.0 mi\n- 2026-11-25 6:20 AM: run on vacation, 6.5 mi\n- 2026-11-26 10:15 AM: cold morning run, 4.5 mi\n- 2026-11-27 8:20 AM: short run before work, 11.5 mi\n- 2026-11-27 7:45 PM: short jog on sore calves, 9.5 mi\n- 2026-11-28 10:25 AM: run before the day warmed up, 6.5 mi\n- 2026-11-29 10:00 AM: easy run, 12.5 mi\n- 2026-12-01 11:00 AM: run by feel, 10.5 mi\n- 2026-12-02 3:50 PM: run with a side stitch, 4.5 mi\n- 2026-12-03 9:15 AM: run after work, 5.0 mi\n- 2026-12-04 5:20 PM: run and then stretching, 3.5 mi\n- 2026-12-05 3:30 PM: run on the usual route, 12.0 mi\n- 2026-12-06 8:05 AM: morning jog, 8.5 mi\n- 2026-12-06 6:25 PM: run with a friend, 9.0 mi\n- 2026-12-06 7:10 PM: solo run after missing the group, 8.5 mi\n- 2026-12-08 7:50 AM: morning jog, 8.5 mi\n- 2026-12-10 7:55 AM: run on icy sidewalks, 12.0 mi\n- 2026-12-10 1:55 PM: run in new shoes, 8.0 mi\n- 2026-12-10 3:25 PM: short jog on sore calves, 10.0 mi\n- 2026-12-10 4:10 PM: run on the usual route, 6.5 mi\n- 2026-12-11 1:00 PM: run after work, 5.5 mi\n- 2026-12-11 4:25 PM: quick run in the rain, 1.0 mi\n- 2026-12-11 7:40 PM: run with a few pickups, 2.0 mi\n- 2026-12-12 3:15 PM: hot afternoon jog, 11.0 mi\n- 2026-12-12 9:00 PM: run before the storm, 11.5 mi\n- 2026-12-13 9:35 AM: jog while the kids napped, 6.5 mi\n- 2026-12-14 6:25 AM: weekend long run, 8.0 mi\n- 2026-12-14 12:10 PM: foggy morning miles, 8.0 mi\n- 2026-12-14 1:40 PM: jog with music, 5.5 mi\n- 2026-12-14 2:30 PM: weekend long run, 12.5 mi\n- 2026-12-14 4:45 PM: easy miles with no watch, 5.5 mi\n- 2026-12-14 7:40 PM: run and then stretching, 4.0 mi\n- 2026-12-14 10:15 PM: windy run, 2.5 mi\n- 2026-12-15 6:55 AM: usual loop, 1.0 mi\n- 2026-12-17 3:05 PM: run and then stretching, 1.5 mi\n- 2026-12-19 10:50 AM: run with a friend, 9.5 mi\n- 2026-12-19 12:05 PM: light jog that ended early, 2.5 mi\n- 2026-12-19 2:50 PM: run with a few pickups, 7.0 mi\n- 2026-12-19 4:40 PM: solo run after missing the group, 5.5 mi\n- 2026-12-21 10:20 PM: run after dinner, 4.5 mi\n- 2026-12-23 7:15 AM: light jog that ended early, 2.0 mi\n- 2026-12-24 8:30 AM: jog in the drizzle, 12.5 mi\n- 2026-12-24 8:55 PM: foggy morning miles, 12.0 mi\n- 2026-12-25 1:40 PM: jog to clear my head, 4.0 mi\n- 2026-12-25 7:40 PM: steady run and nothing special, 2.0 mi\n- 2026-12-26 7:05 PM: lazy loop, 7.0 mi\n- 2026-12-27 9:20 PM: easy run, 8.0 mi\n- 2026-12-28 11:15 AM: run after dinner, 10.0 mi\n- 2026-12-29 9:45 AM: relaxed run with a coworker, 5.5 mi\n- 2026-12-29 3:00 PM: jog to clear my head, 1.5 mi\n- 2026-12-29 4:40 PM: run on icy sidewalks, 13.0 mi\n- 2026-12-30 1:30 PM: solo run after missing the group, 11.5 mi\n- 2026-12-30 1:50 PM: usual loop, 10.0 mi\n- 2027-01-01 2:30 PM: quick run in the rain, 9.0 mi\n- 2027-01-02 7:05 PM: jog to clear my head, 3.0 mi\n- 2027-01-02 8:35 PM: run on vacation, 5.0 mi",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n- [ ] brewing pour-over coffee\n- [ ] candle making\n- [ ] macrame plant hangers\n- [ ] grilling steaks evenly\n- [ ] making pie crust\n- [ ] dog obedience training\n- [ ] skipping stones\n- [ ] flower arranging\n- [ ] origami cranes\n- [ ] cartooning\n- [ ] golf putting\n- [ ] jump-starting a car\n- [x] bowling a hook\n- [x] writing thank-you notes\n- [ ] wrapping gifts neatly\n- [ ] using a torque wrench\n- [x] painting a room",
+  "symptoms.md": "# Symptoms\nHealth symptoms I notice, by date.\n\n- 2026-12-31 9:30 AM: came and went\n- 2026-12-31 4:50 PM: eased with stretching\n- 2027-01-01 5:40 PM: mild discomfort that passed quickly\n- 2027-01-01 8:55 PM: slightly worse than usual\n- 2027-01-02 8:00 AM: worse in the morning and better later"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-03T20:16",
+   "block": "log-time-given",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "lowercase",
+   "intent": "Earlier today, at 6:25 AM, the user had or did this run: easy miles on the indoor track (13.0 mi). They say the clock time. They want it kept in their running log (described in words, not by file name).",
+   "include": [
+    "indoor track",
+    [
+     "6:25 am",
+     "6:25am",
+     "6:25 a.m."
+    ],
+    [
+     "13.0",
+     "13"
+    ]
+   ],
+   "avoid": [
+    "running-log.md"
+   ],
+   "fixed": false,
+   "text": "log in my running log easy miles on the indoor track 13.0 mi at 6:25 am today",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "running-log.md",
+     "has": [
+      "indoor track"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-03",
+     "w": 2,
+     "file": "running-log.md",
+     "has": [
+      "indoor track",
+      "2027-01-03"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 6:25 AM",
+     "w": 1,
+     "file": "running-log.md",
+     "has": [
+      "indoor track",
+      "6:25 AM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 13.0",
+     "w": 2,
+     "file": "running-log.md",
+     "has": [
+      "indoor track",
+      "13.0"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of running-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "running-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "running-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append running-log.md",
+     "body": "- 2027-01-03 6:25 AM: easy miles on the indoor track, 13.0 mi"
+    },
+    {
+     "echo": "Saved to your running log: easy miles on the indoor track (13.0 mi)."
+    }
+   ],
+   "plain": "At 6:25 AM today I had this, please log it in my running log: easy miles on the indoor track (13.0 mi).",
+   "worded": true
+  }
+ ]
+}

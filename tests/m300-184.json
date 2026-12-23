@@ -1,0 +1,143 @@
+{
+ "id": "m300-184",
+ "seed": 2029439553,
+ "now": "2026-09-07T16:54",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 1,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 1,
+  "trap_step": 0,
+  "topics": [
+   "home-repairs"
+  ]
+ },
+ "files": {
+  "repairs.md": "# Repairs\nRunning list of repairs to make.\n\n- [ ] repair retaining wall\n- [ ] insulate attic hatch\n- [ ] replace air conditioner capacitor"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-07T16:54",
+   "block": "tick-items",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "terse",
+   "intent": "The user has done or got 3 repairs from their repair list: repair retaining wall; replace air conditioner capacitor; insulate attic hatch. Each should be marked as done. They refer to their repairs (described in words, not by file name).",
+   "include": [
+    "retaining wall",
+    "capacitor",
+    "attic"
+   ],
+   "avoid": [
+    "repairs.md"
+   ],
+   "fixed": false,
+   "text": "Cross these off my repairs list, all done: retaining wall repair, air conditioner capacitor, attic hatch insulation.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "retaining wall is ticked",
+     "w": 3,
+     "file": "repairs.md",
+     "item": [
+      "retaining wall"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "capacitor is ticked",
+     "w": 3,
+     "file": "repairs.md",
+     "item": [
+      "capacitor"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "attic is ticked",
+     "w": 3,
+     "file": "repairs.md",
+     "item": [
+      "attic"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of repairs.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "repairs.md",
+     "drop": [
+      [
+       "retaining wall"
+      ],
+      [
+       "capacitor"
+      ],
+      [
+       "attic"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "repairs.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read repairs.md 4-4"
+    },
+    {
+     "call": "replace repairs.md 4-4",
+     "body": "- [x] repair retaining wall"
+    },
+    {
+     "call": "read repairs.md 6-6"
+    },
+    {
+     "call": "replace repairs.md 6-6",
+     "body": "- [x] replace air conditioner capacitor"
+    },
+    {
+     "call": "read repairs.md 5-5"
+    },
+    {
+     "call": "replace repairs.md 5-5",
+     "body": "- [x] insulate attic hatch"
+    },
+    {
+     "echo": "Marked as done in your repairs: repair retaining wall; replace air conditioner capacitor; insulate attic hatch."
+    }
+   ],
+   "plain": "Done with these on my repairs: repair retaining wall; replace air conditioner capacitor; insulate attic hatch.",
+   "worded": true
+  }
+ ]
+}

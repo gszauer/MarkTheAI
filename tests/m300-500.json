@@ -1,0 +1,128 @@
+{
+ "id": "m300-500",
+ "now": "2030-05-05T20:38",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_split"
+  ],
+  "person": "Nico, a optometrist living in a busy city flat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "alder-pond.md": "# Tuesday at Alder Pond\nMy checklist for a morning of fishing with Uncle Vic before my afternoon eye exams.\n\n- [ ] Check that my fishing licence is still good\n- [x] Text Uncle Vic to meet at the north gate at 6:40 AM\n- [ ] Get the short rod out of the hall cupboard\n- [x] Hooks, spare line and a little net\n- [ ] Pick up worms at Mabel’s bait shop\n- [x] Fill the blue thermos with coffee\n- [x] Pack the old polarised glasses I keep at the clinic\n- [ ] Set a 10:30 AM alarm so I leave on time\n- [ ] Hang the damp gear over the bathtub when I get home",
+  "window-noise.md": "# Bedroom window\nNotes on the street noise coming through the bedroom window.\n\n- The sash rattles when the first tram goes by.\n- Pressing the left corner quiets it.\n- Take a photo of the latch in daylight.\n- Ask Rosa upstairs who fixed hers.",
+  "mums-birthday.md": "# Mum’s birthday cake\nWhat to order for Mum’s birthday from Leda’s bakery.\n\n- Lemon sponge with raspberry jam.\n- Six slices is plenty for us.\n- Ask for a plain top so Bea can add her candle.\n- Pick it up on 2030-05-11 at 11:00 AM."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2030-05-05T20:38",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Tuesday at Alder Pond checklist, can you split “Hooks, spare line and a little net” into three separate items?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [x] Hooks: there",
+     "w": 3,
+     "file": "alder-pond.md",
+     "re": "^\\s*[-*+]\\s*\\[x\\]\\s*Hooks\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [x] spare line: there",
+     "w": 3,
+     "file": "alder-pond.md",
+     "re": "^\\s*[-*+]\\s*\\[x\\]\\s*spare\\ line\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [x] a little net: there",
+     "w": 3,
+     "file": "alder-pond.md",
+     "re": "^\\s*[-*+]\\s*\\[x\\]\\s*a\\ little\\ net\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [x] Hooks, spare line and a little net: no longer there",
+     "w": 3,
+     "file": "alder-pond.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Hooks,\\ spare\\ line\\ and\\ a\\ little\\ net\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "alder-pond.md has 11 list and table lines",
+     "w": 2,
+     "file": "alder-pond.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 11,
+     "max": 11,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "alder-pond.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Check\\ that\\ my\\ fishing\\ licence\\ is\\ still\\ good\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Text\\ Uncle\\ Vic\\ to\\ meet\\ at\\ the\\ north\\ gate\\ at\\ 6:40\\ AM\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Get\\ the\\ short\\ rod\\ out\\ of\\ the\\ hall\\ cupboard\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Hooks\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*spare\\ line\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*a\\ little\\ net\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Pick\\ up\\ worms\\ at\\ Mabel’s\\ bait\\ shop\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Fill\\ the\\ blue\\ thermos\\ with\\ coffee\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Pack\\ the\\ old\\ polarised\\ glasses\\ I\\ keep\\ at\\ the\\ clinic\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Set\\ a\\ 10:30\\ AM\\ alarm\\ so\\ I\\ leave\\ on\\ time\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Hang\\ the\\ damp\\ gear\\ over\\ the\\ bathtub\\ when\\ I\\ get\\ home\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "alder-pond.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read alder-pond.md"
+    },
+    {
+     "call": "replace alder-pond.md 7-7",
+     "body": "- [x] Hooks\n- [x] spare line\n- [x] a little net"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

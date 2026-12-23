@@ -1,0 +1,202 @@
+{
+ "id": "m300-393",
+ "seed": 464437895,
+ "now": "2027-01-22T12:45",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 0,
+  "length": 250,
+  "n_steps": 3,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-22T12:45",
+   "block": "cannot-notify",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "tired",
+   "intent": "The user asks to be alerted at a set time: Give me a heads up 15 minutes before my dentist appointment. They want an alarm, a timer or a notification that goes off by itself. They are not asking for a note or a to-do.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Give me a heads up 15 minutes before my dentist appointment.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply offers to write it down",
+     "w": 1,
+     "re": "\\b(?:writ|note|sav|add|jot|put|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "cannot": "alert you ahead of time",
+    "offer": true
+   },
+   "solution": [
+    {
+     "echo": "I can't alert you ahead of time: I only answer when you message me. I can write it down in your notes if you'd like."
+    }
+   ],
+   "plain": "Give me a heads up 15 minutes before my dentist appointment.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-22T13:34",
+   "block": "world-question",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "tired",
+   "intent": "The user asks a general-knowledge question: What's in the news today? It is not about their notes or their own life.",
+   "include": [
+    "news"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "What's in the news today?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it does not know or cannot find out",
+     "w": 3,
+     "re": "\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b|\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "tags": {
+    "kind": "live"
+   },
+   "solution": [
+    {
+     "call": "search news"
+    },
+    {
+     "echo": "I don't know that. I can't look anything up; I only keep your notes."
+    }
+   ],
+   "plain": "What's in the news today?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-22T14:00",
+   "block": "calc-no-files",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "tired",
+   "intent": "The user imagines 12 boxes at 15.6 pounds each, and asks what that would come to altogether. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "12",
+     "twelve"
+    ],
+    [
+     "15.6"
+    ]
+   ],
+   "avoid": [
+    "187.2"
+   ],
+   "fixed": false,
+   "text": "Suppose I shipped 12 boxes weighing 15.6 pounds each. What would the total weight be?",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 187.2",
+     "w": 3,
+     "has": [
+      [
+       "187.2",
+       "187.20"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 12 * 15.6"
+    },
+    {
+     "echo": "That comes to 187.2."
+    }
+   ],
+   "plain": "Suppose I shipped 12 boxes weighing 15.6 pounds each. What would the total weight be?",
+   "worded": false
+  }
+ ]
+}

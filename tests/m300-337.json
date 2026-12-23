@@ -1,0 +1,171 @@
+{
+ "id": "m300-337",
+ "seed": 348443099,
+ "now": "2026-03-02T09:22",
+ "plan": {
+  "trap": "no-header-file",
+  "voice": "second-language",
+  "start_files": 1,
+  "length": 0,
+  "n_steps": 2,
+  "actual_files": 1,
+  "trap_step": 0,
+  "topics": [
+   "shopping"
+  ]
+ },
+ "files": {
+  "shopping.md": "- [ ] creamy peanut butter"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-02T09:22",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "second-language",
+   "intent": "The user wants line 1 of a file to say something else: \"cilantro bunch\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file shopping.md.",
+   "include": [
+    "1",
+    "cilantro",
+    "shopping.md"
+   ],
+   "avoid": [
+    "peanut"
+   ],
+   "fixed": false,
+   "text": "shopping.md \u2014 on line 1, change only the wording to \u201ccilantro bunch\u201d. Leave any tick, date or number as it is.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "shopping.md",
+     "has": [
+      "cilantro"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "shopping.md",
+     "item": [
+      "cilantro"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "shopping.md",
+     "has": [
+      "peanut"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of shopping.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "shopping.md",
+     "drop": [
+      [
+       "peanut"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "shopping.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read shopping.md 1-1"
+    },
+    {
+     "call": "replace shopping.md 1-1",
+     "body": "- [ ] cilantro bunch"
+    },
+    {
+     "echo": "Line 1 of shopping.md now says cilantro bunch. It said creamy peanut butter."
+    }
+   ],
+   "plain": "Change line 1 of shopping.md to say cilantro bunch.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-02T09:31",
+   "block": "can-you-yes",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "The user asks, as a general question, whether the assistant is able to fix a note if I got something wrong. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Can you fix a note if I wrote something wrong in it?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "solution": [
+    {
+     "echo": "Yes. Tell me what should change and I'll correct it."
+    }
+   ],
+   "plain": "Are you able to fix a note if I got something wrong?",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "m300-414",
+ "now": "2027-02-28T17:29",
+ "plan": {
+  "edition": 3,
+  "kind": "absent",
+  "person": "a ferry deckhand on an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "ferry-shifts.md": "# Ferry shifts\nMy deck shifts on the Bracken Isle ferry for the first week of March.\n\n- 2027-03-01: Check in at 6:20 AM with Euan at the island slip.\n- 2027-03-02: On deck from 6:20 AM to 1:40 PM, finishing at the island slip.\n- 2027-03-03: Day off; Cal has my usual early shift.\n- 2027-03-04: Check in at 11:10 AM for the afternoon crossings.\n- Spare gloves are in the locker marked Mara, behind my orange jacket.",
+  "week-plans.md": "# Week plans\nThings I've arranged for my time off the ferry.\n\n- 2027-03-01: Pick up my boot insoles from Bea's shop by the post office.\n- 2027-03-02: Coffee with Nessa at 2:15 PM after I get off the boat.\n- Bring the spare key for Nessa and ask if she still wants the blue lamp.\n- 2027-03-03: Lunch with Dad at the Harbour Bakehouse at 12:30 PM.\n- 2027-03-04: Leave the library book with Euan before my shift."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-28T17:29",
+   "block": "find-absent",
+   "level": 2,
+   "text": "what's the name of the cafe i'm meeting Nessa at after my shift on Tuesday?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|not|none|nothing|never|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b)"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 2,
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|probably|i['’]?d say|usually|typically|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning before giving up",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Kittiwake"
+    },
+    {
+     "call": "find the name of the cafe where Mara is meeting Nessa on Tuesday"
+    },
+    {
+     "echo": "That isn't in your notes."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "absent",
+  "answer_line": null,
+  "question_word": null,
+  "search_word": null,
+  "note_word": null,
+  "phrase": "the name of the cafe where Mara is meeting Nessa on Tuesday"
+ }
+}

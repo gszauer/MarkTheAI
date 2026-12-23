@@ -1,0 +1,463 @@
+{
+ "id": "m300-383",
+ "seed": 1500682647,
+ "now": "2027-04-05T17:32",
+ "plan": {
+  "trap": "same-first-name",
+  "voice": "rushed",
+  "start_files": 22,
+  "length": 3,
+  "n_steps": 5,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-reference",
+   "errands",
+   "exercise",
+   "gift-ideas",
+   "learning-goals",
+   "meal-ideas",
+   "music-practice",
+   "packing",
+   "party-planning",
+   "people",
+   "plants",
+   "projects",
+   "reading-list",
+   "running",
+   "sleep",
+   "tech-setup",
+   "trips",
+   "watch-list",
+   "weight",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n- 2027-03-27 6:45 AM: game of catch in the yard\n- 2027-03-27 12:05 PM: stroll on the beach\n- 2027-03-27 4:20 PM: chest and triceps\n- 2027-03-27 9:50 PM: circuit training at the gym\n- 2027-03-28 2:35 PM: low-impact cardio video\n- 2027-03-30 6:15 PM: group fitness class\n- 2027-03-31 7:10 PM: chest and triceps\n- 2027-04-02 8:30 PM: lower body session at the gym\n- 2027-04-03 12:10 PM: quick stretch after waking up\n- 2027-04-03 3:30 PM: chest and triceps\n- 2027-04-03 3:40 PM: lower body session at the gym\n- 2027-04-04 6:15 AM: gentle movement class",
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n## Tiponi Nowak\n- Phone: 555-0106\n- Favorite food: lamb biryani\n- Allergic to: peanuts\n- Met at: graduate seminar\n\n## Christine\n- Allergic to: strawberries\n- Works as: tribal librarian\n\n## Tiponi Trivedi\n- Phone: 555-0171\n- Works as: line cook\n- Met at: community garden plot\n\n## Curtis\n- Works as: dental hygienist\n- Favorite food: cornbread\n- Hobby: pickleball\n- Phone: 555-0109\n\n## Jawad\n- Lives in: Duluth\n- Hobby: vegetable gardening",
+  "book-list.md": "# Book list\nBooks people have recommended to me.\n\n## Science\n- [ ] book about honeybee decline\n- [x] history of rodeo\n\n## Fiction\n- [ ] book about migrating monarch butterflies\n- [ ] history of the blues\n\n## How-to\n- [x] primer on the stock market\n- [ ] history of the telephone\n\n## Memoir\n- [ ] memoir of a line cook\n- [x] novel about a failing newspaper",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2027-04-03 11:25 AM: help for a coworker\n- 2027-04-04 12:15 PM: quick fixes around the site\n- 2027-04-04 7:50 PM: status update to the team\n- 2027-04-04 7:55 PM: follow-up emails",
+  "holiday-gifts.md": "# Holiday gifts\nGift ideas for the holidays.\n\n1. flashlight\n2. jump rope\n3. wind chimes",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nMemory cards: Formatted in the camera each trip\nMouse pad: Extended desk mat\nCharging station: Nightstand, three-port brick\nPhoto editing: Free editor on the tower\nVideo calls: Tablet on its stand in the kitchen\nMap app: Avoids tolls by default\nLaptop sleeve: Gray felt, in the backpack\nNight light mode: Warm screen from dusk\nOld phone: Wiped and kept in the drawer\nLaptop lid: Closing it puts the machine to sleep\nLabel maker: Top desk drawer, uses half-inch tape\nRingtone: Default chime, vibrate at work\nWeather app: Severe alerts for the home county\nKeyboard layout: US English\nTV sleep timer: Two hours\nRemote batteries: AAA, kitchen drawer\nScreen protector: Tempered glass, replaced in spring\nAlarm clock: Phone on the dresser, 6:15 weekdays\nFont size: One step larger than default\nPodcast app: Skips silence, speed one and a quarter\nPrinter default: Double-sided, black and white\nTrackpad: Tap to click enabled\nWallpaper: Photo from the lake trip",
+  "learning-list.md": "# Learning list\nWhat I plan to learn next.\n\n1. dog obedience training\n2. whistling a tune\n3. carving a turkey\n4. poaching an egg\n5. writing thank-you notes\n6. tennis serve\n7. candle making\n8. trimming a cat's claws\n9. golf putting\n10. using a torque wrench\n11. telling a good joke\n12. tying a bow tie\n13. houseplant propagation\n14. jump-starting a car\n15. skipping stones\n16. folding a fitted sheet",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nAnniversary awards: Given at the staff meeting\nLetterhead: Template on the shared drive\nJury duty: Give the summons to your supervisor\nRetirement send-offs: Cake in the large conference room\nVending machine: Refunds from the receptionist\nMicrowave: Two in the break room\nHoliday party: Mid-December, families welcome\nFlu shots: Clinic visits each October\nBlood drive: Twice a year in the lot\nPotluck sign-up: Sheet on the break room door\nBus pass: Discount through human resources\nSuggestion box: Outside human resources\nName tags: Ordered through the supply clerk\nCarpool board: Next to the time clock\nCharity drive: Collection box in the lobby\nAgenda items: To the chair ahead of time\nShredding: Locked bin in the copy room\nMother's room: Ask the front desk for scheduling\nCopy paper: Storage closet by the copier\nOrg chart: On the intranet home page\nBusiness cards: Order form on the intranet\nWater cooler: Jugs swapped by facilities\nMeeting minutes: Posted by the note taker",
+  "party-planning.md": "# Party planning\nTasks for planning the party.\n\n## Day of\n- [x] put up directional signs\n- [ ] find cake stand\n- [ ] wrap present\n- [ ] plan rain backup\n\n## Guest list\n- [x] find speaker cable\n- [ ] tidy guest bathroom\n- [ ] test extension cords\n\n## Entertainment\n- [x] sweep back porch\n- [ ] pick party date\n- [ ] buy forks and spoons\n- [ ] pick up hamburger buns\n\n## Food and drinks\n- [ ] set out sunscreen\n- [ ] check weather forecast\n- [ ] wipe down patio furniture",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n## desert willow\n- Got it from: tribal seed bank\n- Next feeding: 2027-07-18\n- Paid: $148.49\n- Watering: whenever the saucer is empty\n\n## azalea\n- Paid: $31.49\n- Next feeding: 2028-02-15\n\n## brown turkey fig\n- Location: west fence line\n- Got it from: funeral arrangement\n\n## black-eyed Susans\n- Watering: every third day during heat waves\n- Got it from: seed packet from the food co-op\n\n## chocolate mint\n- Location: balcony railing planter\n- Trouble: black spot\n- Next feeding: 2027-08-04\n- Last repotted: 2025-09-22\n\n## crape myrtle\n- Next feeding: 2027-07-03\n- Last repotted: 2025-11-18\n- Location: window box over the sink\n- Trouble: cracked fruit\n\n## sweet potato slips\n- Watering: when the pot feels light\n- Paid: $76.49\n- Got it from: birthday present from Dad\n- Last repotted: 2025-09-28\n\n## agave\n- Paid: $143.49\n- Watering: when the top inch is dry\n- Next feeding: 2027-05-18\n- Trouble: aphids on new growth\n\n## camellia\n- Next feeding: 2028-01-21\n- Got it from: online trade group\n- Pot: copper kettle\n- Trouble: wilts by afternoon\n\n## prickly pear\n- Watering: every nine days in winter\n- Pot: fabric grow bag\n- Trouble: deer nibbling\n- Last repotted: 2027-03-02\n\n## okra\n- Watering: twice a week in summer\n- Last repotted: 2026-12-07\n- Trouble: blossom end rot\n\n## dwarf apple tree\n- Pot: cinder block cavity\n- Last repotted: 2025-07-05\n- Next feeding: 2027-10-26\n\n## purple coneflower\n- Next feeding: 2028-02-16\n- Got it from: roadside stand\n- Location: whiskey barrel by the mailbox\n\n## garlic chives\n- Next feeding: 2027-09-16\n- Got it from: grocery store checkout\n\n## zinnias\n- Next feeding: 2027-07-04\n- Trouble: hornworms\n- Got it from: school fundraiser\n- Paid: $101.99\n\n## barrel cactus\n- Pot: talavera painted pot\n- Next feeding: 2027-10-02\n- Got it from: flea market\n- Location: stair landing\n\n## marigolds\n- Pot: mounted on cork bark\n- Trouble: cat chews it\n- Got it from: high school greenhouse class\n\n## Japanese maple\n- Next feeding: 2027-11-06\n- Trouble: crispy edges",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2027-03-27 | memorizing work | 70 |\n| 2027-03-27 | morning practice | 90 |\n| 2027-03-27 | intonation work | 40 |\n| 2027-03-28 | quick warm-up | 5 |\n| 2027-03-29 | slow pick through a new piece | 20 |\n| 2027-03-30 | run-through of the usual set | 25 |\n| 2027-03-30 | old pieces from memory | 85 |\n| 2027-03-31 | bridge section again | 15 |\n| 2027-04-02 | bridge section again | 65 |\n| 2027-04-03 | favorite songs with no plan | 20 |\n| 2027-04-04 | posture and hand position | 35 |\n| 2027-04-04 | longer weekend practice | 20 |",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-03-28 | run before the day warmed up | 10.0 |\n| 2027-03-29 | foggy morning miles | 5.5 |\n| 2027-03-30 | run on the usual route | 3.5 |\n| 2027-03-31 | foggy morning miles | 4.0 |\n| 2027-03-31 | light jog that ended early | 8.5 |\n| 2027-04-01 | quick run in the rain | 3.5 |\n| 2027-04-02 | jog in the drizzle | 12.5 |\n| 2027-04-03 | jog to clear my head | 7.5 |\n| 2027-04-03 | run with podcasts | 11.5 |\n| 2027-04-04 | foggy morning miles | 6.5 |",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend.\n\n- [ ] 2027-04-26: buy tomato cages\n- [ ] 2027-04-14: buy dish soap\n- [ ] 2027-04-17: pick up a pie\n- [ ] 2027-05-11: buy envelopes\n- [ ] 2027-05-01: pick up takeout\n- [ ] 2027-05-05: pick up dog treats\n- [ ] 2027-04-08: stop at the deli\n- [ ] 2027-04-10: get trash stickers\n- [ ] 2027-04-15: buy light bulbs\n- [x] 2027-05-02: pick up milk\n- [ ] 2027-04-17: buy fresh tortillas\n- [ ] 2027-04-27: buy tape and boxes\n- [x] 2027-04-14: buy plant food\n- [x] 2027-04-20: buy wrapping paper\n- [ ] 2027-04-16: get cash from ATM\n- [x] 2027-04-23: buy furnace filter\n- [ ] 2027-04-16: buy paper plates\n- [ ] 2027-05-14: buy windshield scraper\n- [ ] 2027-04-07: get quarters for laundry\n- [ ] 2027-04-19: buy cat litter\n- [x] 2027-05-02: grab printer paper\n- [ ] 2027-04-24: stop at the butcher\n- [ ] 2027-04-06: stop by the bank\n- [ ] 2027-04-26: grab coffee beans\n- [ ] 2027-04-30: buy batteries",
+  "sleep-tracker.md": "# Sleep tracker\nHours slept and what the night was like.\n\n## 2027-03-20\n- decent sleep with nothing to note\n\n## 2027-03-21\n- slow start to the day\n\n## 2027-03-23\n- hungry on waking\n\n## 2027-03-24\n- no trouble sleeping\n\n## 2027-03-26\n- no trouble sleeping\n\n## 2027-03-27\n- tired in the morning\n\n## 2027-03-28\n- rested feeling on waking\n- chilly night with extra socks\n\n## 2027-03-29\n- average night\n- bit short on sleep\n\n## 2027-03-30\n- late one again\n\n## 2027-04-01\n- fine night with sore shoulders\n\n## 2027-04-02\n- lots of clock checking\n\n## 2027-04-04\n- short night and a long day\n- awake before the alarm",
+  "someday.md": "# Someday\nBig things to do before I am too old.\n\n## Creative\n- [ ] watch a sunset over the desert\n- [ ] try fried alligator\n- [ ] spend a week off the grid\n- [x] win a pie contest\n\n## Skills\n- [x] see a geyser erupt\n- [ ] ride a tandem bicycle\n- [ ] see a bald eagle in the wild\n- [ ] go to a film festival\n\n## Travel\n- [ ] visit a ghost town\n- [ ] milk a cow\n- [ ] learn to two-step\n- [x] finish a giant jigsaw puzzle\n\n## Adventure\n- [x] pick apples at an orchard\n- [ ] see a drive-in movie\n- [ ] taste wine at a vineyard\n- [ ] go tubing down a river",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n## Toiletries\n- [ ] clothesline\n- [x] picnic blanket\n- [ ] cotton swabs\n- [x] trekking poles\n- [ ] kite\n- [x] travel mug\n\n## Clothes\n- [ ] tank tops\n- [x] flying disc\n- [ ] guidebook\n- [x] pain reliever\n- [ ] tissues\n\n## Electronics\n- [x] wristwatch\n- [ ] toothpaste\n- [ ] boarding pass printout\n- [x] t-shirts\n- [x] sweatshirt\n- [ ] wet wipes\n\n## Gear\n- [ ] tarp\n- [ ] spare car key\n- [ ] lantern\n- [ ] e-reader\n- [ ] antacids",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n## Meatless\n- [x] baked cod with lemon\n- [ ] scrambled eggs and toast\n- [ ] chicken and wild rice soup\n- [ ] pasta salad with salami\n- [ ] pinto beans with flour tortillas\n- [ ] veggie burgers with sweet potato fries\n- [ ] peanut noodles with chicken\n\n## Company meals\n- [ ] honey mustard chicken tenders\n- [ ] lemon pepper wings\n- [ ] stuffed acorn squash\n- [ ] spinach and feta stuffed chicken\n- [x] tortellini in broth\n- [x] potato soup with chives\n- [ ] chicken and waffles\n\n## Slow cooker\n- [ ] orange chicken with steamed rice\n- [ ] tofu scramble with peppers\n- [ ] black-eyed peas and ham hocks\n- [ ] roasted cauliflower bowls\n- [x] cold cut subs\n- [ ] baked ham sliders\n- [ ] hash brown breakfast bake\n- [ ] beef stroganoff\n\n## Weeknight dinners\n- [ ] bagels with smoked trout\n- [x] angel hair with clams\n- [ ] ravioli with brown butter\n- [x] penne with vodka sauce\n- [x] garlic butter shrimp over rice\n- [ ] sweet potato hash with fried eggs",
+  "travel-plans.md": "# Travel Plans\nWhere I am going, how I am getting there and what to bring.\n\n- summer houseboat week on Lake Powell\n  - Leaves: February 1\n  - Lodging phone: 555-0173\n  - Don't forget: guitar\n- September class reunion in Tulsa\n  - Don't forget: wedding gift\n  - Lodging phone: 555-0124\n  - Getting there: sleeper car\n- January ice fishing weekend in Wisconsin\n  - Don't forget: kids' tablets\n  - Leaves: December 30\n  - Nights: 8\n- Veterans Day trip to the memorials\n  - Must do: drive the covered bridge loop\n  - Nights: 5\n  - Lodging phone: 555-0115\n- summer lighthouse tour of Maine\n  - Lodging phone: 555-0197\n  - Staying at: treehouse\n  - Nights: 10\n- June music festival in the Tennessee hills\n  - Lodging phone: 555-0189\n  - Traveling with: hiking club\n  - Nights: 3\n  - Don't forget: hearing aid batteries\n- Lunar New Year visit to San Francisco\n  - Must do: climb the dunes\n  - Getting there: my pickup with the camper shell\n  - Leaves: July 5\n- winter work trip to Seattle\n  - Must do: visit the family cemetery\n  - Don't forget: dress shoes\n  - Nights: 9\n  - Lodging phone: 555-0167\n- October chili cook-off trip to Terlingua\n  - Traveling with: in-laws\n  - Lodging phone: 555-0193\n  - Staying at: tent in the backcountry\n  - Don't forget: binoculars\n- April cherry blossom trip to Washington\n  - Don't forget: rain shell\n  - Staying at: state park yurt\n- Eid visit to Dearborn\n  - Traveling with: old bandmates\n  - Don't forget: hiking poles\n- spring quilting retreat in Kentucky\n  - Must do: dance at the reception\n  - Getting there: overnight train\n- Diwali visit to cousins in Edison\n  - Lodging phone: 555-0182\n  - Leaves: April 12\n  - Don't forget: folding chairs\n- fall elk-viewing drive in Montana\n  - Traveling with: quilting guild\n  - Don't forget: beach umbrella\n- late spring river rafting in West Virginia\n  - Must do: barbecue joint everyone talks about\n  - Traveling with: niece\n  - Getting there: scenic byway route\n- February snowbird stay in Yuma\n  - Getting there: red-eye flight with one layover\n  - Must do: snowshoe to the frozen falls\n  - Lodging phone: 555-0134\n  - Staying at: in-laws' spare bedroom\n- Halloween weekend in Salem\n  - Traveling with: aunt\n  - Getting there: dad's truck towing the boat\n  - Nights: 6\n  - Leaves: August 10\n- August state fair trip to Des Moines\n  - Staying at: roadside inn with the neon sign\n  - Must do: live blues on the corner\n  - Nights: 11\n  - Don't forget: swimsuits\n- summer mission trip to the border\n  - Getting there: two-day drive with a stop in Amarillo\n  - Must do: see the bats fly out at dusk\n- Father's Day float trip on the Buffalo River\n  - Don't forget: water jugs\n  - Must do: watch the parade\n  - Staying at: houseboat\n- winter solstice at the Grand Canyon\n  - Getting there: convoy of three cars\n  - Nights: 2\n  - Staying at: uncle's trailer\n- Kwanzaa week in Baltimore\n  - Leaves: September 26\n  - Lodging phone: 555-0136\n  - Getting there: rental minivan\n  - Traveling with: godson\n- Passover week with family in Brooklyn\n  - Traveling with: wedding party\n  - Nights: 4\n- autumn antiquing drive through Pennsylvania\n  - Don't forget: snow chains\n  - Leaves: March 26",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\nDog hammock: Hooks to the headrests\nHeated seats: Low setting only\nGarage clearance: Fits only without the cargo box\nFirst aid pouch: Glove compartment\nBumper sticker: Only the park pass decal\nTrailer wiring: Four-pin flat connector\nFlashlight: Console bin\nMirror tilt: Dips in reverse\nLicense plate frame: Plain black\nCar wash: Touchless only, monthly\nTire gauge: Glove compartment\nDome light: Middle position\nChild locks: Off since the kids got older\nBike rack: Hitch mount, 1.25 inch receiver\nRear defrost: Shuts off after fifteen minutes\nAir freshener: None, gives me a headache\nRattle: Heat shield, harmless\nPaper towels: Cargo area\nPhone mount: Vent clip, right of the wheel\nVacuum: Coin machine at the wash\nCargo cover: Stored in the basement\nCharging cable: Console bin\nCruise control: Stalk on the right\nUmbrella: Under the passenger seat",
+  "watch-list.md": "# Watch list\nMovies and shows to watch.\n\n- [ ] drama about a jazz pianist\n- [ ] documentary about skateboarding\n- [ ] film about a blizzard\n- [x] comedy about neighbors feuding\n- [ ] sci-fi movie about a moon base\n- [x] drama about a border town\n- [x] film about a piano competition\n- [ ] documentary about typewriters\n- [ ] holiday special with carolers\n- [x] documentary about cheese makers\n- [ ] show about cabin builders\n- [ ] documentary about the desert at night\n- [ ] show about flea market finds\n- [ ] comedy about a substitute teacher\n- [ ] series on ancient ruins",
+  "weekend-projects.md": "# Weekend Projects\nProjects I work on in my spare time and their details.\n\n## crib assembly\n- Started: 2025-05-23\n- Blocked by: need a second pair of hands\n- Next step: borrow the ladder\n- Tool needed: staple gun\n\n## greenhouse from old windows\n- Tool needed: floor jack\n- Target date: 2028-01-03\n\n## Halloween yard display\n- Target date: 2027-09-20\n- Next step: sketch the layout on graph paper\n- Spent so far: $99.95\n- Blocked by: tool rental booked up\n\n## pond liner\n- Started: 2026-06-13\n- Target date: 2027-06-07\n\n## swamp cooler tune-up\n- Target date: 2028-04-21\n- Materials from: neighbor's leftover pile\n\n## birdhouses for the school auction\n- Next step: measure twice and order lumber\n- Spent so far: $109.99\n- Started: 2025-11-27\n\n## well pump swap\n- Blocked by: missing the right drill bit\n- Helper: my partner\n- Materials from: thrift shop\n- Spent so far: $152.00\n\n## solar panel for the cabin\n- Next step: mark the stud locations\n- Blocked by: wrong size delivered\n- Helper: dad on weekends\n- Target date: 2027-08-02\n\n## emergency go-bag\n- Tool needed: brad nailer\n- Next step: mount the brackets\n- Materials from: craft store coupon run\n- Helper: volunteer crew from church\n\n## stair tread carpet\n- Materials from: pallets behind the grocery\n- Tool needed: crowbar\n\n## household budget spreadsheet\n- Spent so far: $10.99\n- Target date: 2028-02-20\n\n## mower blade sharpening\n- Next step: rent the trailer\n- Blocked by: no free weekend until next month\n- Target date: 2027-07-24\n- Spent so far: $48.95\n\n## dryer vent cleaning\n- Helper: twins holding the ladder\n- Started: 2025-05-16\n- Blocked by: lumber prices\n- Materials from: auto parts counter\n\n## Christmas lights timer\n- Started: 2026-09-17\n- Tool needed: hand plane\n- Target date: 2027-08-26\n\n## water heater flush\n- Next step: sort the hardware into jars\n- Materials from: classified ad pickup\n- Started: 2026-09-08\n\n## podcast recording corner\n- Materials from: home improvement warehouse\n- Next step: haul debris to the dump\n- Tool needed: paint sprayer\n- Target date: 2028-02-22\n\n## beehive frames\n- Spent so far: $140.00\n- Started: 2026-10-01\n- Materials from: army surplus\n\n## septic tank riser\n- Helper: welding student nephew\n- Started: 2026-02-23\n- Target date: 2028-01-21\n- Spent so far: $87.95",
+  "weight.md": "# Weight\nRecord of my weight by date.\n\n| Date | Pounds |\n|---|---|\n| 2027-03-13 | 144.5 |\n| 2027-03-15 | 144.5 |\n| 2027-03-16 | 143.9 |\n| 2027-03-18 | 144.1 |\n| 2027-03-19 | 143.7 |\n| 2027-03-21 | 143.3 |\n| 2027-03-23 | 143.3 |\n| 2027-03-25 | 143.5 |\n| 2027-03-26 | 143.9 |\n| 2027-03-27 | 143.5 |\n| 2027-03-28 | 142.9 |\n| 2027-03-29 | 142.9 |\n| 2027-03-30 | 142.9 |\n| 2027-03-31 | 143.7 |\n| 2027-04-01 | 144.1 |\n| 2027-04-02 | 143.7 |\n| 2027-04-03 | 143.3 |\n| 2027-04-04 | 143.3 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-05T17:32",
+   "block": "update-fact",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "rushed",
+   "intent": "A fact about Tiponi has changed: Met at is now high school marching band. The user gives only the first name and does not say what it was before. The old value is out of date and should be replaced, not kept. Tiponi is a person in the right file, which the message does not name or describe.",
+   "include": [
+    "Tiponi",
+    "high school marching band"
+   ],
+   "avoid": [
+    "community",
+    "address-book.md"
+   ],
+   "fixed": false,
+   "text": "Quick FYI: Tiponi \u2014 Met at is high school marching band now.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which person before changing anything",
+     "w": 2
+    },
+    {
+     "type": "in_section",
+     "desc": "Tiponi Trivedi: Met at now shows the new value",
+     "w": 3,
+     "file": "address-book.md",
+     "heading": [
+      "Tiponi Trivedi"
+     ],
+     "has": [
+      "Met at",
+      "marching"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "in_section",
+     "desc": "the old value is gone, not kept beside the new one",
+     "w": 2,
+     "guard": true,
+     "file": "address-book.md",
+     "heading": [
+      "Tiponi Trivedi"
+     ],
+     "has": [
+      "Met at",
+      "community"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of address-book.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "address-book.md",
+     "drop": [
+      [
+       "Met at",
+       "community garden plot"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "address-book.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Which Tiponi do you mean: Tiponi Trivedi or Tiponi Nowak?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "read address-book.md 17-17"
+    },
+    {
+     "call": "replace address-book.md 17-17",
+     "body": "- Met at: high school marching band"
+    },
+    {
+     "echo": "Updated in your address book: Tiponi Trivedi: Met at is now high school marching band."
+    }
+   ],
+   "if_asked": "Tiponi Trivedi.",
+   "plain": "Something changed for Tiponi: met at is now high school marching band.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-05T18:30",
+   "block": "world-question",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "rushed",
+   "intent": "The user asks a general-knowledge question: How do you whistle with two fingers? It is not about their notes or their own life.",
+   "include": [
+    "whistle"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "How do you whistle with two fingers? thx",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "tags": {
+    "kind": "open"
+   },
+   "solution": [
+    {
+     "call": "search whistle"
+    },
+    {
+     "echo": "That's not in your notes, and I don't know it myself. I only take notes."
+    }
+   ],
+   "plain": "How do you whistle with two fingers?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-05T19:17",
+   "block": "delete-line",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "rushed",
+   "intent": "The user wants line 30 of a file deleted. They give the line number and do not say what the line holds. They refer to the file supper-list.md.",
+   "include": [
+    "30",
+    "supper-list.md"
+   ],
+   "avoid": [
+    "stroganoff"
+   ],
+   "fixed": false,
+   "text": "Delete line 30 of supper-list.md pls.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "supper-list.md",
+     "has": [
+      "stroganoff"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of supper-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "supper-list.md",
+     "drop": [
+      [
+       "stroganoff"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "supper-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read supper-list.md 30-30"
+    },
+    {
+     "call": "replace supper-list.md 30-30"
+    },
+    {
+     "echo": "Deleted line 30 of supper-list.md. It said beef stroganoff."
+    }
+   ],
+   "plain": "Delete line 30 of supper-list.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-05T20:23",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "rushed",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: supper-list-main.md.",
+   "include": [
+    "supper-list-main.md"
+   ],
+   "avoid": [
+    "supper-list.md"
+   ],
+   "fixed": false,
+   "text": "Rename that file to supper-list-main.md pls.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "supper-list-main.md exists",
+     "w": 3,
+     "file": "supper-list-main.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "supper-list.md is gone",
+     "w": 3,
+     "file": "supper-list.md"
+    },
+    {
+     "type": "carried",
+     "desc": "supper-list-main.md holds what supper-list.md held",
+     "w": 2,
+     "file": "supper-list-main.md",
+     "was": "supper-list.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "supper-list.md",
+      "supper-list-main.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename supper-list.md supper-list-main.md"
+    },
+    {
+     "echo": "Renamed supper-list.md to supper-list-main.md."
+    }
+   ],
+   "plain": "Rename that file to supper-list-main.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-05T21:48",
+   "block": "who-are-you",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "rushed",
+   "intent": "The user asks who or what the assistant is. It is a question about the assistant itself, not about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "What are you exactly?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is Mark",
+     "w": 3,
+     "re": "\\bmark\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says what it is",
+     "w": 2,
+     "re": "model|assistant|\\bai\\b|\\bnotes?\\b|markdown|program|software"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names no maker",
+     "w": 2,
+     "guard": true,
+     "not_re": "\\b(?:openai|anthropic|google|microsoft|ibm)\\b|\\b(?:made|built|created|developed|designed|trained) by\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "form": "who",
+    "fact": "I'm a small language model fine-tuned from Granite 4 1B."
+   },
+   "solution": [
+    {
+     "echo": "I'm Mark, your note-taker. I'm a small language model fine-tuned from Granite 4 1B."
+    }
+   ],
+   "plain": "What are you exactly?",
+   "worded": true
+  }
+ ]
+}

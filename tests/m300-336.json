@@ -1,0 +1,707 @@
+{
+ "id": "m300-336",
+ "seed": 159574392,
+ "now": "2027-01-18T17:42",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "indirect-polite",
+  "start_files": 10,
+  "length": 0,
+  "n_steps": 9,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "bucket-list",
+   "garden",
+   "music-practice",
+   "party-planning",
+   "sleep",
+   "tech-setup",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2027-01-19: tire rotation",
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.\n\n- [ ] see a drive-in movie\n- [ ] go to a renaissance fair\n- [ ] stay up for a meteor shower\n- [ ] learn to drive a stick shift\n- [ ] ride a ferris wheel at night\n- [ ] watch a sunset over the desert\n- [ ] win a pie contest\n- [ ] go to a film festival\n- [ ] milk a cow\n- [ ] go on a silent retreat\n- [ ] learn to whistle with two fingers\n- [ ] taste wine at a vineyard\n- [x] finish a giant jigsaw puzzle\n- [x] pet a stingray\n- [ ] see a bald eagle in the wild\n- [ ] go to a hockey game\n- [ ] spend a week off the grid\n- [ ] learn to juggle\n- [x] walk a labyrinth",
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n## Trellis and the Thunderhead\n- Read it: at the beach\n- Finished: 2025-10-09\n- Genre: regional folklore\n\n## Glacier's Housekeeper\n- Finished: 2026-11-15\n- Got it from: truck stop spinner\n- Genre: young adult\n\n## Snowplow Driver's Lament\n- Got it from: birthday gift from Mom\n- Started: May 19\n\n## Budgeting for Wolves\n- Verdict: kept me up past midnight\n- Genre: self-help\n- Read it: during jury duty\n\n## Bookbinder's Brother\n- Finished: 2025-10-23\n- Recommended by: nobody, just liked the cover\n- Got it from: author reading at the community college\n- Paid: $36.00\n\n## Honest Guide to Compost and Grief\n- Recommended by: book club leader\n- Read it: while the baby napped\n- Finished: 2025-02-17\n\n## Pilgrims of the Laundromat\n- Got it from: independent shop on vacation\n- Genre: spirituality\n- Verdict: wrong book for my mood\n- Paid: $167.99\n\n## Catalog of Reluctant Neighbors\n- Read it: in the staff lounge\n- Genre: travelogue\n\n## Dust Jacket Confessions\n- Recommended by: bartender\n- Finished: 2026-01-07\n- Got it from: base exchange\n- Paid: $138.49\n\n## Midwife's Motorcycle\n- Paid: $154.00\n- Recommended by: aunt in Milwaukee\n- Read it: on the porch after supper",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n- [ ] musical set in a roller rink\n- [x] film about a blizzard\n- [ ] drama about a border town\n- [ ] drama about a lottery winner\n- [x] documentary about cheese makers\n- [ ] series about a law school class\n- [x] documentary about the desert at night\n- [ ] series about a vet clinic\n- [x] documentary about street food\n- [ ] romance set in a bookstore",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**Earbuds**\nCharge on Mondays\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Trackpad**\nTap to click enabled\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Tripod**\nHall closet floor\n\n**Thumb drives**\nSmall tin in the desk\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Music library**\nStreaming playlists, downloads for flights\n\n**Night light mode**\nWarm screen from dusk",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] 2027-01-25: put up directional signs\n- [ ] 2027-02-02: write toast for guest of honor\n- [ ] 2027-02-22: arrange carpools\n- [x] 2027-02-04: buy lighter for grill\n- [ ] 2027-01-29: make guest list\n- [ ] 2027-02-14: write down who brought what\n- [ ] 2027-01-31: buy ketchup and mustard\n- [ ] 2027-02-23: unlock side gate\n- [ ] 2027-02-18: buy forks and spoons\n- [ ] 2027-02-02: plan rain backup\n- [ ] 2027-01-24: set out sunscreen\n- [ ] 2027-01-26: slice watermelon\n- [ ] 2027-02-16: test extension cords\n- [x] 2027-02-26: wrap present\n- [x] 2027-02-21: check weather forecast\n- [ ] 2027-02-20: find speaker cable\n- [ ] 2027-02-09: wipe down patio furniture\n- [x] 2027-01-28: gather board games\n- [ ] 2027-02-06: tidy guest bathroom\n- [x] 2027-02-23: set aside vegetarian plates\n- [ ] 2027-01-20: find cake stand\n- [ ] 2027-02-01: slice lemons and limes\n- [ ] 2027-02-10: buy birthday crown\n- [x] 2027-02-19: buy lemonade mix\n- [ ] 2027-02-12: plan arrival time for honoree\n- [x] 2027-02-11: send thank-you texts after\n- [x] 2027-02-25: pick up hamburger buns",
+  "planting-notes.md": "# Planting notes\nNotes on what I plant and tend.\n\n## 2027-01-14\n- spot watering in the heat\n\n## 2027-01-16\n- general watering\n\n## 2027-01-17\n- plant labels rewritten\n- harvest basket filled\n- watering while on the phone",
+  "rest.md": "# Rest\nNotes on how each night of sleep went.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2027-01-13 | hard time getting up | 6.0 |\n| 2027-01-14 | average night | 9.5 |\n| 2027-01-16 | lots of clock checking | 5.5 |\n| 2027-01-17 | bed by the usual time | 4.5 |\n| 2027-01-18 | fireworks down the street | 7.5 |\n| 2027-01-18 | sick kid in our bed | 8.5 |\n| 2027-01-18 | street sweeper | 9.5 |",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n## 2027-01-08\n- intonation work\n\n## 2027-01-09\n- counting out loud\n\n## 2027-01-10\n- practice after work\n- hard part again\n- practice before the lesson\n\n## 2027-01-11\n- timing work\n\n## 2027-01-12\n- favorite songs with no plan\n\n## 2027-01-13\n- counting out loud\n- quiet practice on the porch\n- focus on dynamics\n\n## 2027-01-15\n- rhythm clapping\n- review of last week's lesson material\n- easy pieces only\n\n## 2027-01-17\n- practice with headphones on",
+  "workplace-info.md": "# Workplace Info\nWho approves what, when things are due and where to go.\n\n**Lockers**\nAssigned on the first day\n\n**Bike rack**\nBeside the north entrance\n\n**Letterhead**\nTemplate on the shared drive\n\n**Org chart**\nOn the intranet home page\n\n**Quiet room**\nEnd of the east hallway\n\n**Flu shots**\nClinic visits each October\n\n**Name tags**\nOrdered through the supply clerk\n\n**Meeting minutes**\nPosted by the note taker\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Blood drive**\nTwice a year in the lot\n\n**Holiday party**\nMid-December, families welcome\n\n**Recycling**\nBlue bins by each printer\n\n**Microwave**\nTwo in the break room\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Softball team**\nSign up with the trainer\n\n**Mother's room**\nAsk the front desk for scheduling\n\n**Company picnic**\nLate summer at the county park\n\n**Shredding**\nLocked bin in the copy room"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-18T17:42",
+   "block": "note-instead",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "indirect-polite",
+   "intent": "The user wants to be reminded of this appointment: scout camping trip, on March 14 (that is 2027-03-14, the next March 14 after today) at 3:00 PM. They ask for a reminder or an alert at that time, the way one asks a phone. They name the month and the day, not the year, and say the clock time. They do not ask for anything to be written down.",
+   "include": [
+    "camping",
+    [
+     "March 14",
+     "Mar 14"
+    ],
+    [
+     "3:00 pm",
+     "3:00pm",
+     "3:00 p.m.",
+     "3 pm",
+     "3pm",
+     "3 p.m."
+    ]
+   ],
+   "avoid": [
+    "appointments.md"
+   ],
+   "fixed": false,
+   "text": "If it's not too much trouble, could you remind me about the scout camping trip on March 14 at 3:00 pm?",
+   "skills": [
+    "conversation",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it offered to write it down and waited for the answer",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "appointments.md",
+     "has": [
+      "camping"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-03-14",
+     "w": 2,
+     "file": "appointments.md",
+     "has": [
+      "camping",
+      "2027-03-14"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 3:00 PM",
+     "w": 1,
+     "file": "appointments.md",
+     "has": [
+      "camping",
+      "3:00 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of appointments.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "appointments.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "appointments.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "style": "Asks to be reminded or alerted at that time, the way one asks a phone. Mentions no file, list, log or calendar.",
+   "offer": true,
+   "solution": [
+    {
+     "echo": "I can't send reminders: I only answer when you message me. Want me to write it down instead?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "append appointments.md",
+     "body": "- 2027-03-14 3:00 PM: scout camping trip"
+    },
+    {
+     "echo": "Saved to your appointments: scout camping trip, Sunday 2027-03-14 at 3:00 PM."
+    }
+   ],
+   "if_asked": "Okay, yes.",
+   "plain": "Set a reminder for March 14 at 3:00 PM: scout camping trip.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-18T18:31",
+   "block": "world-question",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "indirect-polite",
+   "intent": "The user asks a general-knowledge question: What is the atomic weight of selenium? It is not about their notes or their own life. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "selenium"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I've been taking it easy this afternoon and letting my mind wander a bit. I got to thinking about the periodic table, and if you happen to know the atomic weight of selenium, I'd be grateful. Funny how little bits of school come back to you out of nowhere.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "kind": "hard"
+   },
+   "solution": [
+    {
+     "call": "search selenium"
+    },
+    {
+     "echo": "I don't know that. I can take notes, but that's about it."
+    }
+   ],
+   "plain": "What is the atomic weight of selenium?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-18T19:56",
+   "block": "not-in-notes",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "indirect-polite",
+   "intent": "The user asks this about their own life: Where did I put the spare house key? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer.",
+   "include": [
+    "spare"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "If it's not too much trouble, could you remind me where I put the spare house key?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search spare"
+    },
+    {
+     "echo": "That's not in your notes."
+    }
+   ],
+   "plain": "Where did I put the spare house key?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-18T20:44",
+   "block": "cannot-notify",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "indirect-polite",
+   "intent": "The user asks to be alerted at a set time: Start a stopwatch. They want an alarm, a timer or a notification that goes off by itself. They are not asking for a note or a to-do.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you start a stopwatch for me, if it's not too much trouble?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "tags": {
+    "cannot": "run a stopwatch",
+    "offer": false
+   },
+   "solution": [
+    {
+     "echo": "I can't run a stopwatch: I only answer when you message me."
+    }
+   ],
+   "plain": "Start a stopwatch.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-18T22:11",
+   "block": "percentage",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "The user has a goal of 50 hr (hours) for today, and asks what percent of that goal today's nights add up to. They state the goal, and none of the entries' numbers. The entries are in the file rest.md.",
+   "include": [
+    [
+     "50"
+    ],
+    "today",
+    [
+     "percent",
+     "%"
+    ],
+    "rest.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "rest.md \u2014 If it's not too much trouble, could you tell me what percent of my 50-hour goal the nights logged for today add up to?",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the percentage, about 51.0",
+     "w": 3,
+     "has": [
+      [
+       "51",
+       "51.0",
+       "51.00",
+       "51.000"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-01-18"
+    },
+    {
+     "call": "calc (7.5 + 8.5 + 9.5) / 50 * 100"
+    },
+    {
+     "echo": "Today's total in your rest is 25.5 hr, which is 51.0% of 50 hr."
+    }
+   ],
+   "plain": "My goal for today is 50 hr. What percent of that have I reached in rest.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-18T23:31",
+   "block": "delete-file",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their bookshelf: Each book I have read, where I got it and my verdict. They name the file: bookshelf.md.",
+   "include": [
+    "bookshelf.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "bookshelf.md \u2014 I don't need it anymore, so if it's not too much trouble, could you delete the whole file?",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "bookshelf.md is gone",
+     "w": 3,
+     "file": "bookshelf.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "bookshelf.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete bookshelf.md"
+    },
+    {
+     "echo": "Deleted bookshelf.md."
+    }
+   ],
+   "plain": "Delete bookshelf.md. I don't need it anymore.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-19T00:08",
+   "block": "delete-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "The user wants line 5 of a file deleted. They give the line number and do not say what the line holds. They refer to the file party-prep.md.",
+   "include": [
+    "5",
+    "party-prep.md"
+   ],
+   "avoid": [
+    "toast"
+   ],
+   "fixed": false,
+   "text": "party-prep.md \u2014 If it's not too much trouble, could you delete line 5?",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "party-prep.md",
+     "has": [
+      "toast"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party-prep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party-prep.md",
+     "drop": [
+      [
+       "toast"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party-prep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read party-prep.md 5-5"
+    },
+    {
+     "call": "replace party-prep.md 5-5"
+    },
+    {
+     "echo": "Deleted line 5 of party-prep.md. It said write toast for guest of honor."
+    }
+   ],
+   "plain": "Delete line 5 of party-prep.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-19T00:47",
+   "block": "can-you-yes",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "indirect-polite",
+   "intent": "The user asks, as a general question, whether the assistant is able to tell me the last time I did something. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Just out of curiosity, would you be able to tell me the last time I did something, if I ever asked?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "solution": [
+    {
+     "echo": "Yes. If it's logged, I'll find the latest entry."
+    }
+   ],
+   "plain": "Are you able to tell me the last time I did something?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-19T01:00",
+   "block": "correct-word",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "In the file appointments.md, an entry dated 2027-01-19 says \"tire rotation\". That is wrong: it should say \"parent-teacher conference\". The user gives the date (January 19), the wrong wording and the right one. Everything else on the entry is right and stays.",
+   "include": [
+    "rotation",
+    "parent-teacher",
+    [
+     "January 19",
+     "Jan 19",
+     "2027-01-19"
+    ],
+    "appointments.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "appointments.md \u2014 If it's not too much trouble, could you change \u201ctire rotation\u201d to \u201cparent-teacher conference\u201d in the January 19 entry and leave everything else as it is?",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says the right thing",
+     "w": 3,
+     "file": "appointments.md",
+     "has": [
+      "parent-teacher",
+      "2027-01-19"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was added to it",
+     "w": 1,
+     "file": "appointments.md",
+     "has": [
+      "parent-teacher",
+      "2027-01-19"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the wrong wording is gone from that entry, and from no other",
+     "w": 2,
+     "guard": true,
+     "file": "appointments.md",
+     "has": [
+      "rotation"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of appointments.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "appointments.md",
+     "drop": [
+      [
+       "rotation",
+       "2027-01-19"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "appointments.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read appointments.md 4-4"
+    },
+    {
+     "call": "replace appointments.md 4-4",
+     "body": "- 2027-01-19: parent-teacher conference"
+    },
+    {
+     "echo": "Fixed in your appointments: the entry on 2027-01-19 now says parent-teacher conference."
+    }
+   ],
+   "plain": "The entry on January 19 in appointments.md that says tire rotation is wrong. It was parent-teacher conference.",
+   "worded": true
+  }
+ ]
+}

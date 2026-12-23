@@ -1,0 +1,79 @@
+{
+ "id": "m300-430",
+ "now": "2027-01-27T11:37",
+ "plan": {
+  "edition": 3,
+  "kind": "exact",
+  "person": "a librarian in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "oral-history-night.md": "# Oral history night\nNotes for Mara's Thursday program at the Alder State University Library.\n\n- 2027-01-28: Ask Nisha at the desk to point guests toward the map room.\n- Pick up the caption receiver from cabinet B7 in the media office.\n- Put a glass of water at each speaker's seat.\n- Leave six seats by the door for the local history class.\n- Give Theo the spare copy of the Mills Street interview transcript.",
+  "cedar-street.md": "# Cedar Street\nThings Mara wants to remember on the way home from the library.\n\n- Pick up rye bread at Bell's before 6:00 PM.\n- Drop Celia's pie dish on her porch if she's still at choir.\n- Ask Inez at the corner shop if she can mend the green coat cuff.\n- 2027-01-30: Meet Dad at Juniper Cafe at 10:15 AM."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-27T11:37",
+   "block": "find-exact",
+   "level": 2,
+   "text": "where did I need to pick up the caption receiver for tomorrow night?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives B7, media office",
+     "w": 3,
+     "has": [
+      "B7",
+      "media office"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "no meaning search when the word is there",
+     "w": 2,
+     "tool": "find",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search receiver"
+    },
+    {
+     "echo": "Pick up the caption receiver from cabinet B7 in the media office."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "exact",
+  "answer_line": "- Pick up the caption receiver from cabinet B7 in the media office.",
+  "question_word": null,
+  "search_word": "receiver",
+  "note_word": null,
+  "phrase": null
+ }
+}

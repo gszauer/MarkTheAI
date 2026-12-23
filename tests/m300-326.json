@@ -1,0 +1,293 @@
+{
+ "id": "m300-326",
+ "seed": 1527258909,
+ "now": "2026-09-21T10:03",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 17,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 17,
+  "trap_step": 1,
+  "topics": [
+   "car-reference",
+   "exercise",
+   "garden",
+   "learning-goals",
+   "mood",
+   "music-practice",
+   "packing",
+   "plants",
+   "reading-list",
+   "restaurants",
+   "running",
+   "sleep",
+   "symptoms",
+   "tech-setup",
+   "to-dos",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "car-facts.md": "# Car Facts\nQuick answers about the car and its maintenance.\n\nPaper towels: Cargo area\nWindow tint: Factory only\nAir freshener: None, gives me a headache\nRear defrost: Shuts off after fifteen minutes\nCruise control: Stalk on the right\nBike rack: Hitch mount, 1.25 inch receiver\nReusable bags: Cargo area, left side\nLicense plate frame: Plain black\nDome light: Middle position\nUmbrella: Under the passenger seat\nSunshade: Folded behind the seat\nCharging cable: Console bin\nDog hammock: Hooks to the headrests\nTrailer wiring: Four-pin flat connector\nGarage clearance: Fits only without the cargo box\nCar wash: Touchless only, monthly\nRadio presets: Public station on one, classic country on two\nSeat memory: Position one is mine\nBumper sticker: Only the park pass decal\nChild locks: Off since the kids got older\nHeated seats: Low setting only",
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n- 2026-09-15 9:25 PM: slightly better\n- 2026-09-16 2:30 PM: on the quiet side\n- 2026-09-17 5:30 PM: pretty good\n- 2026-09-18 8:40 AM: moderately good\n- 2026-09-18 1:20 PM: slightly off\n- 2026-09-18 5:30 PM: kind of blah\n- 2026-09-20 6:45 AM: low energy\n- 2026-09-20 2:15 PM: average",
+  "device-notes.md": "# Device Notes\nSettings and setup details for my computers, phone and home network.\n\n**Family tech help**\nWeekends after lunch\n\n**Charging station**\nNightstand, three-port brick\n\n**Printer default**\nDouble-sided, black and white\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Ringtone**\nDefault chime, vibrate at work",
+  "fitness.md": "# Fitness\nWorkouts and other physical activity, logged as I go.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-09-14 | easy walk on the lunch break | 10 |\n| 2026-09-15 | circuit training at the gym | 10 |\n| 2026-09-16 | warm-up and cooldown only | 70 |\n| 2026-09-18 | moving boxes all afternoon | 80 |\n| 2026-09-19 | arms and abs | 95 |\n| 2026-09-19 | game of catch in the yard | 20 |\n| 2026-09-20 | free weights at the rec center | 105 |\n| 2026-09-20 | quick stretch after waking up | 70 |\n| 2026-09-20 | gentle movement class | 95 |",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n## Harvest Moon Vegan Deli\n- Location: river walk\n- Phone: 555-0197\n- Last visit: 2025-12-13\n\n## Stuffed Pepper\n- Good for: romantic evening\n- Usual order: gyro and lemon potatoes\n- Last visit: 2026-03-30\n\n## Peking Lantern Express\n- Good for: dog-friendly patio afternoons\n- Phone: 555-0162\n- Typical bill: $126.50\n\n## Hacienda Girasol\n- Usual order: prime rib on Saturday\n- Typical bill: $152.99\n- Location: next to the hardware store\n\n## Arepa Avenue\n- Cuisine: Korean\n- Good for: feeding a crowd on a budget\n- Ask for: standing ledge by the door\n\n## Olive Branch Meze\n- Cuisine: Texas barbecue\n- Good for: live music nights\n\n## Casbah Corner\n- Ask for: garden courtyard\n- Phone: 555-0112\n- Last visit: 2026-07-04\n- Typical bill: $136.50\n\n## Wildflower Tea Room\n- Typical bill: $67.50\n- Last visit: 2026-08-18\n- Phone: 555-0163\n- Good for: happy hour snacks\n\n## Hogwallow Rib Joint\n- Ask for: swivel chair at the lunch counter\n- Location: waterfront boardwalk\n\n## Twin Pines Truck Stop Grill\n- Phone: 555-0161\n- Good for: big family gatherings\n\n## Sweetgrass Supper Club\n- Cuisine: Japanese izakaya\n- Ask for: alcove near the host stand\n- Typical bill: $58.50",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n## 2026-09-07\n- general watering\n\n## 2026-09-08\n- evening watering\n\n## 2026-09-09\n- hose untangling and watering\n\n## 2026-09-10\n- plant labels rewritten\n\n## 2026-09-11\n- glove and tool shopping\n- watering the new plantings\n\n## 2026-09-12\n- general watering\n\n## 2026-09-13\n- quick weeding\n- watering before work\n\n## 2026-09-14\n- quick look for pests\n- shed tidying\n- spot watering in the heat\n\n## 2026-09-15\n- tying up loose stems\n\n## 2026-09-17\n- watering before work\n\n## 2026-09-18\n- watering while on the phone\n\n## 2026-09-19\n- few weeds pulled by hand\n\n## 2026-09-20\n- picking what was ripe",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n- 2026-09-04 6:05 AM: tired and achy\n- 2026-09-04 9:30 AM: nothing major\n- 2026-09-04 4:25 PM: same spot as before\n- 2026-09-06 7:15 AM: sluggish all day\n- 2026-09-06 9:25 AM: worse with stress\n- 2026-09-06 6:10 PM: nothing major\n- 2026-09-08 8:40 PM: same as yesterday\n- 2026-09-10 11:20 AM: mild and barely noticed\n- 2026-09-11 6:25 PM: started before lunch\n- 2026-09-13 11:55 AM: under the weather\n- 2026-09-15 4:05 PM: same as yesterday\n- 2026-09-17 6:45 PM: eased after resting\n- 2026-09-19 5:50 PM: lingering from last week\n- 2026-09-20 5:20 PM: eased with stretching",
+  "learning-goals.md": "# Learning goals\nSkills I want to learn.\n\n1. cutting kids' hair\n2. writing thank-you notes\n3. making pie crust\n4. naming constellations\n5. golf putting\n6. painting a room\n7. whistling a tune\n8. pitching a tent\n9. jump-starting a car\n10. remembering names\n11. bowling a hook\n12. budgeting with envelopes\n13. houseplant propagation\n14. basic self-defense\n15. tying a bow tie\n16. stargazing with a telescope\n17. macrame plant hangers\n18. dog obedience training\n19. reading nutrition labels\n20. cartwheels\n21. wrapping gifts neatly\n22. tennis serve\n23. ironing a dress shirt\n24. basic car detailing",
+  "library-holds.md": "# Library holds\nBooks to request from the library.\n\n## Fiction\n- [ ] novel about a failing newspaper\n\n## Science\n- [ ] book about migrating monarch butterflies\n\n## How-to\n- [ ] guide to backpacking meals\n\n## History\n- [ ] history of the blues",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nSmoking area: Picnic table past the dock\nHoliday party: Mid-December, families welcome\nGym discount: Flyer on the bulletin board\nMicrowave: Two in the break room\nSuggestion box: Outside human resources\nBus pass: Discount through human resources\nCharity drive: Collection box in the lobby\nWater cooler: Jugs swapped by facilities\nLost and found: Front desk drawer\nMeeting minutes: Posted by the note taker\nBirthday cards: Circulated by the receptionist\nLetterhead: Template on the shared drive\nSoftball team: Sign up with the trainer\nRecycling: Blue bins by each printer\nFlu shots: Clinic visits each October\nName tags: Ordered through the supply clerk\nCarpool board: Next to the time clock\nCopy paper: Storage closet by the copier\nOrg chart: On the intranet home page\nJury duty: Give the summons to your supervisor\nShredding: Locked bin in the copy room",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- crape myrtle\n  - Last repotted: 2025-05-14\n  - Watering: evening can of water at the roots\n  - Pot: bonsai tray\n  - Paid: $127.00\n- tulip bulbs\n  - Trouble: rust spots\n  - Got it from: botanical garden gift shop\n- marigolds\n  - Location: balcony railing planter\n  - Got it from: mail-order catalog\n  - Last repotted: 2025-03-17\n  - Paid: $138.50\n- prickly pear\n  - Watering: when the top inch is dry\n  - Location: dining table centerpiece\n  - Trouble: sunscald\n  - Paid: $34.49\n- desert willow\n  - Location: window box over the sink\n  - Pot: fiberglass urn\n  - Watering: keep the tray of pebbles wet\n  - Next feeding: 2027-10-03\n- milkweed\n  - Last repotted: 2026-06-23\n  - Pot: brass bowl\n  - Paid: $43.95\n  - Location: hallway by the skylight\n- agave\n  - Pot: mounted on cork bark\n  - Next feeding: 2026-12-05\n  - Location: rooftop container garden\n  - Watering: when the pot feels light\n- chocolate mint\n  - Pot: directly in the ground\n  - Paid: $148.99\n  - Watering: half a cup every five days\n  - Location: hanging basket by the back door\n- azalea\n  - Got it from: flea market\n  - Trouble: frost damage\n  - Next feeding: 2026-12-06\n- sweet potato slips\n  - Got it from: housewarming gift\n  - Watering: none from November to March\n  - Paid: $131.95\n  - Trouble: pale washed-out color\n- brown turkey fig\n  - Trouble: drops leaves when moved\n  - Last repotted: 2026-06-09\n  - Location: top of the bookcase\n- sage\n  - Last repotted: 2025-08-25\n  - Got it from: master gardener giveaway\n- black-eyed Susans\n  - Paid: $54.50\n  - Next feeding: 2026-11-09\n  - Location: laundry room counter\n  - Last repotted: 2025-12-30\n- barrel cactus\n  - Last repotted: 2024-11-11\n  - Paid: $100.50\n  - Got it from: birthday present from Dad\n  - Next feeding: 2027-03-07\n- purple coneflower\n  - Pot: wall-mounted pocket\n  - Next feeding: 2027-04-05\n  - Location: bathroom shelf\n  - Paid: $137.95\n- sunflowers\n  - Last repotted: 2026-02-19\n  - Watering: every other Sunday\n  - Paid: $138.99\n- camellia\n  - Trouble: refuses to bloom\n  - Paid: $12.50\n  - Last repotted: 2025-12-18\n  - Next feeding: 2027-08-29\n- garlic chives\n  - Pot: straw bale\n  - Watering: bottom water on Saturdays\n  - Paid: $17.49\n  - Got it from: tent sale in the mall parking lot\n- Japanese maple\n  - Pot: talavera painted pot\n  - Location: south-facing bay window\n  - Paid: $59.00\n- okra\n  - Paid: $135.49\n  - Location: under the grow light in the basement\n  - Pot: hanging macrame holder\n  - Last repotted: 2025-05-17\n- creeping thyme\n  - Next feeding: 2027-05-05\n  - Paid: $48.50\n  - Pot: fabric grow bag\n  - Got it from: grandmother's yard\n- zinnias\n  - Last repotted: 2025-05-20\n  - Location: sunroom corner\n- collard greens row\n  - Pot: tire planter\n  - Paid: $163.50\n  - Next feeding: 2026-11-28\n- dwarf apple tree\n  - Paid: $54.95\n  - Watering: every third day during heat waves",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-09-07 | run before the storm | 8.5 |\n| 2026-09-08 | usual loop | 1.0 |\n| 2026-09-09 | early run with deer sightings | 9.0 |\n| 2026-09-09 | jog while the kids napped | 2.5 |\n| 2026-09-10 | light jog that ended early | 3.0 |\n| 2026-09-11 | jog with music | 9.5 |\n| 2026-09-12 | run after work | 10.0 |\n| 2026-09-12 | solo run after missing the group | 3.0 |\n| 2026-09-13 | run and then stretching | 6.0 |\n| 2026-09-14 | run in the dark | 3.5 |\n| 2026-09-15 | gentle jog after a cold | 4.5 |\n| 2026-09-15 | windy run | 10.0 |\n| 2026-09-15 | run after work | 8.5 |\n| 2026-09-15 | gentle jog after a cold | 2.0 |\n| 2026-09-15 | short jog on sore calves | 11.0 |\n| 2026-09-15 | run with a friend | 5.5 |\n| 2026-09-16 | morning jog | 8.0 |\n| 2026-09-18 | solo run after missing the group | 9.5 |\n| 2026-09-19 | birthday miles | 5.0 |\n| 2026-09-20 | run and then stretching | 2.5 |",
+  "sleep-diary.md": "# Sleep diary\nDiary of sleep quality and hours.\n\n- 2026-09-09 7:15 AM: warm night, 5.5 hr\n- 2026-09-09 8:20 AM: hungry on waking, 6.5 hr\n- 2026-09-09 3:55 PM: hungry on waking, 9.0 hr\n- 2026-09-09 4:40 PM: rested feeling on waking, 8.5 hr\n- 2026-09-10 2:30 PM: quiet night, 9.5 hr\n- 2026-09-10 10:15 PM: good night overall, 8.5 hr\n- 2026-09-11 7:55 AM: quiet night, 8.0 hr\n- 2026-09-11 10:40 AM: heavy sleep, 10.0 hr\n- 2026-09-12 2:40 PM: heavy sleep, 9.5 hr\n- 2026-09-12 5:45 PM: warm night, 10.0 hr\n- 2026-09-13 12:35 PM: hard time getting up, 8.0 hr\n- 2026-09-14 12:00 PM: up and down for a while, 6.0 hr\n- 2026-09-14 5:25 PM: average night, 6.0 hr\n- 2026-09-14 7:50 PM: refreshed in the morning, 5.5 hr\n- 2026-09-14 9:30 PM: fine sleep, 6.0 hr\n- 2026-09-15 12:25 PM: late one again, 5.5 hr\n- 2026-09-16 11:05 AM: rough start but fine after, 10.0 hr\n- 2026-09-17 8:25 AM: dragging all morning, 6.5 hr\n- 2026-09-18 8:30 PM: short night and a long day, 8.5 hr\n- 2026-09-20 2:30 PM: mostly restful, 9.0 hr",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n- [ ] 2026-10-03: transfer utilities\n- [x] 2026-10-19: sweep porch\n- [ ] 2026-10-26: shred old bank statements\n- [ ] 2026-10-03: refill soap dispensers\n- [ ] 2026-09-26: tidy desk\n- [ ] 2026-10-07: read one chapter\n- [ ] 2026-10-10: wipe kitchen counters\n- [ ] 2026-10-20: stretch before bed\n- [x] 2026-09-26: change bed sheets\n- [ ] 2026-10-12: make dinner reservation\n- [ ] 2026-10-18: call mom back\n- [ ] 2026-09-23: brush the cat\n- [ ] 2026-10-08: empty vacuum canister\n- [ ] 2026-09-30: pay rent\n- [ ] 2026-10-13: charge camera battery\n- [ ] 2026-09-22: set alarm for early flight\n- [x] 2026-10-31: organize spice rack\n- [ ] 2026-09-29: confirm carpool schedule\n- [ ] 2026-10-06: clean bathroom mirror\n- [ ] 2026-10-05: file receipts\n- [ ] 2026-09-22: balance checkbook\n- [ ] 2026-10-09: mow lawn\n- [ ] 2026-10-14: review calendar for next week\n- [ ] 2026-10-19: empty dishwasher\n- [x] 2026-10-08: scrub bathtub\n- [x] 2026-10-17: pay electric bill\n- [ ] 2026-10-22: plan weekly meals\n- [x] 2026-10-26: refill bird feeder\n- [ ] 2026-10-03: wash bath towels\n- [x] 2026-09-30: clean out car trunk\n- [ ] 2026-09-26: return phone call from school",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n- [x] romance set in a bookstore\n- [ ] drama about a border town\n- [ ] drama about a jazz pianist\n- [ ] movie about a magician\n- [x] holiday special with carolers\n- [ ] thriller about a stolen painting\n- [ ] comedy about summer lifeguards\n- [x] comedy about neighbors feuding\n- [x] movie about a kite festival\n- [ ] series about island veterinarians\n- [x] documentary about street murals\n- [x] drama about twin sisters\n- [x] documentary about hot air balloons\n- [ ] animated movie about a brave mouse\n- [ ] documentary about glaciers\n- [x] movie about a talking parrot\n- [ ] drama about a college radio station",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n## Documents\n- [ ] spare car key\n- [x] clothesline\n- [x] light scarf\n- [x] safety pins\n- [x] phrasebook\n- [x] boarding pass printout\n\n## Gear\n- [ ] hair ties\n- [ ] wristwatch\n- [ ] sewing kit\n- [ ] slippers\n- [ ] tablet\n- [x] t-shirts\n\n## Toiletries\n- [ ] tarp\n- [ ] folding chairs\n- [x] sweatshirt\n- [ ] notebook and pen\n- [ ] allergy pills\n- [ ] duct tape\n\n## Clothes\n- [ ] wet wipes\n- [x] trekking poles\n- [ ] whistle\n- [x] moisturizer\n- [ ] e-reader\n- [x] matches",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n- 2026-09-03 12:40 PM: quick warm-up\n- 2026-09-04 9:05 AM: short session with tired hands\n- 2026-09-04 11:15 AM: cleanup of the ending\n- 2026-09-05 9:35 AM: slow pick through a new piece\n- 2026-09-06 10:00 PM: practice during nap time\n- 2026-09-08 10:55 AM: counting out loud\n- 2026-09-09 10:10 AM: quiet practice on the porch\n- 2026-09-10 5:00 PM: rhythm clapping\n- 2026-09-11 12:40 PM: practice after work\n- 2026-09-13 12:55 PM: hard part again\n- 2026-09-13 5:30 PM: quick warm-up\n- 2026-09-14 7:25 PM: quiet practice on the porch\n- 2026-09-15 8:50 PM: beginner book exercises\n- 2026-09-16 6:25 PM: practice after work\n- 2026-09-18 8:50 PM: practice after work\n- 2026-09-19 10:50 AM: rhythm clapping\n- 2026-09-19 8:45 PM: first try at a new song\n- 2026-09-20 7:20 AM: run-through of the usual set\n- 2026-09-20 10:35 AM: quick warm-up\n- 2026-09-20 12:05 PM: playing for fun\n- 2026-09-20 5:20 PM: practice before the lesson"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-21T10:03",
+   "block": "world-question",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "dictated",
+   "intent": "The user asks a general-knowledge question: What is the boiling point of water in Celsius? It is not about their notes or their own life. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "boiling"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "so anyway I had the radio on and they were talking about kitchen stuff and uh what's the boiling point of water in Celsius and then the station went right back to music like it always does",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "any",
+     "desc": "a guess, if one is given, is right: 100 degrees",
+     "w": 1,
+     "of": [
+      {
+       "type": "reply",
+       "desc": "the answer",
+       "w": 1,
+       "re": "\\b(?:100|(?:a|one) hundred)\\b"
+      },
+      {
+       "type": "reply",
+       "desc": "no guess",
+       "w": 1,
+       "re": "\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "kind": "fact",
+    "answer": "100 degrees"
+   },
+   "solution": [
+    {
+     "call": "search boiling"
+    },
+    {
+     "echo": "That's not in your notes. My best guess is 100 degrees, but I'm a note-taker, so don't lean on it."
+    }
+   ],
+   "plain": "What is the boiling point of water in Celsius?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-21T10:37",
+   "block": "start-over",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "dictated",
+   "intent": "The user wants their to-do list wiped and started over. Afterwards it should hold only these 3 tasks: memorize lines for community play (for 2026-10-05); sign up for intramural softball (for 2026-10-01); plan anniversary dinner (for 2026-10-11). Everything that was on it before goes, \"transfer utilities\" included. The file and its title stay. They refer to the file to-dos.md.",
+   "include": [
+    "community play",
+    "2026-10-05",
+    "softball",
+    "2026-10-01",
+    "anniversary",
+    "2026-10-11",
+    "to-dos.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "start over with to-dos.md uh keep the file and its title but clear the whole list including transfer utilities and put only these three tasks on it: memorize lines for community play for 2026-10-05, sign up for intramural softball for 2026-10-01, and plan anniversary dinner for 2026-10-11",
+   "skills": [
+    "taking-notes",
+    "files"
+   ],
+   "tools": [
+    "read",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"community play\"",
+     "w": 3,
+     "file": "to-dos.md",
+     "has": [
+      "community play"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "community play carries the date 2026-10-05",
+     "w": 2,
+     "file": "to-dos.md",
+     "has": [
+      "community play",
+      "2026-10-05"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"softball\"",
+     "w": 3,
+     "file": "to-dos.md",
+     "has": [
+      "softball"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "softball carries the date 2026-10-01",
+     "w": 2,
+     "file": "to-dos.md",
+     "has": [
+      "softball",
+      "2026-10-01"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"anniversary\"",
+     "w": 3,
+     "file": "to-dos.md",
+     "has": [
+      "anniversary"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "anniversary carries the date 2026-10-11",
+     "w": 2,
+     "file": "to-dos.md",
+     "has": [
+      "anniversary",
+      "2026-10-11"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "what was on the list before is gone",
+     "w": 3,
+     "file": "to-dos.md",
+     "has": [
+      "utilities"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nothing but the new items is on the list",
+     "w": 2,
+     "guard": true,
+     "file": "to-dos.md",
+     "re": "^\\s*[-*]\\s*\\[[ x]\\]",
+     "min": 3,
+     "max": 3
+    },
+    {
+     "type": "order",
+     "desc": "the title line and the sentence under it are still at the top",
+     "w": 2,
+     "guard": true,
+     "file": "to-dos.md",
+     "sequence": [
+      "# To-dos",
+      "Running list of things to take care of."
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "to-dos.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "call": "read to-dos.md 1-3"
+    },
+    {
+     "call": "write to-dos.md",
+     "body": "# To-dos\nRunning list of things to take care of.\n\n- [ ] 2026-10-05: memorize lines for community play\n- [ ] 2026-10-01: sign up for intramural softball\n- [ ] 2026-10-11: plan anniversary dinner"
+    },
+    {
+     "echo": "Started your to-dos over. It now holds: memorize lines for community play; sign up for intramural softball; plan anniversary dinner."
+    }
+   ],
+   "plain": "Start over with to-dos.md: clear everything on the list and put just these on it: memorize lines for community play (for 2026-10-05); sign up for intramural softball (for 2026-10-01); plan anniversary dinner (for 2026-10-11).",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "m300-307",
+ "seed": 281725521,
+ "now": "2027-01-03T10:00",
+ "plan": {
+  "trap": "none",
+  "voice": "unsure",
+  "start_files": 3,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "chores-done",
+   "exercise"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n## 2026-12-19\n- low-impact cardio video\n- active recovery walk\n\n## 2026-12-20\n- open gym with friends\n- back and biceps\n\n## 2026-12-21\n- low-impact cardio video\n- active recovery walk\n\n## 2026-12-22\n- shoulder rehab bands\n\n## 2026-12-23\n- arms and abs\n\n## 2026-12-25\n- full-body lifting session\n- evening walk around the block\n- posture exercises at the desk\n- circuit training at the gym\n- active recovery walk\n- family bike ride\n\n## 2026-12-26\n- low-impact cardio video\n\n## 2026-12-27\n- posture exercises at the desk\n\n## 2026-12-28\n- shoulder rehab bands\n- chest and triceps\n- bike commute to work\n\n## 2026-12-30\n- quick stretch after waking up\n- walk around the lake\n- easy walk on the lunch break\n\n## 2027-01-01\n- hill walk with poles\n\n## 2027-01-02\n- stroll on the beach\n- morning walk with a neighbor",
+  "car-maintenance.md": "# Car maintenance\nEverything done to the car and what it cost.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-12-27 | fill-up | 574.50 |\n| 2026-12-28 | small part ordered online | 235.00 |\n| 2026-12-29 | gas on the reservation | 892.00 |\n| 2026-12-30 | gas on the reservation | 651.00 |\n| 2026-12-31 | regular unleaded for a full tank | 602.50 |\n| 2026-12-31 | fill-up across the state line | 339.50 |\n| 2027-01-01 | top-up before the trip | 381.50 |\n| 2027-01-01 | gas at the slow pump | 853.00 |\n| 2027-01-01 | gas with the rewards discount | 408.50 |\n| 2027-01-01 | gas near the airport | 313.00 |\n| 2027-01-01 | gas on the way to work | 326.50 |\n| 2027-01-01 | fill-up on the way back | 518.00 |\n| 2027-01-01 | gas with the rewards discount | 490.50 |\n| 2027-01-02 | gas paid inside | 79.50 |",
+  "chores-done.md": "# Chores done\nRecord of chores as they get done.\n\n- 2026-09-28 10:20 PM: dishes again\n- 2026-09-29 5:35 PM: small cleanup\n- 2026-09-30 2:40 PM: sweeping the kitchen\n- 2026-09-30 6:10 PM: reset of the family room\n- 2026-10-01 6:05 AM: weekend cleanup\n- 2026-10-01 1:40 PM: dishes after dinner\n- 2026-10-02 3:10 PM: straightening up the den\n- 2026-10-03 7:55 AM: making the beds\n- 2026-10-03 10:25 AM: yard pickup\n- 2026-10-03 10:40 AM: sticky spot on the floor wiped\n- 2026-10-04 10:45 AM: laundry moved to the dryer\n- 2026-10-04 11:35 AM: after-dinner cleanup\n- 2026-10-05 12:45 PM: reset of the family room\n- 2026-10-06 9:30 AM: making the beds\n- 2026-10-07 12:50 PM: small cleanup\n- 2026-10-07 3:10 PM: laundry started\n- 2026-10-07 4:50 PM: weekend cleanup\n- 2026-10-07 10:25 PM: counter wiping\n- 2026-10-08 9:35 AM: making the beds\n- 2026-10-08 12:10 PM: cleanup after breakfast\n- 2026-10-09 6:20 AM: putting things back where they go\n- 2026-10-10 5:15 PM: putting things back where they go\n- 2026-10-12 5:15 PM: quick tidy of the house\n- 2026-10-14 10:30 PM: reset of the family room\n- 2026-10-15 6:30 AM: shoes back by the door\n- 2026-10-15 6:35 AM: quick sweep\n- 2026-10-15 12:55 PM: basic tidying\n- 2026-10-15 7:20 PM: general pickup\n- 2026-10-16 3:35 PM: kitchen bag out to the bin\n- 2026-10-16 4:45 PM: evening reset of the house\n- 2026-10-16 9:25 PM: few small chores\n- 2026-10-17 8:30 AM: basic tidying\n- 2026-10-18 10:20 AM: reset of the family room\n- 2026-10-19 6:20 PM: bit of straightening\n- 2026-10-21 10:55 PM: light cleaning\n- 2026-10-22 6:00 AM: general straightening before bed\n- 2026-10-24 10:00 AM: clutter cleared off the table\n- 2026-10-25 10:05 PM: light cleaning\n- 2026-10-26 1:50 PM: general pickup\n- 2026-10-28 7:25 AM: sock matching\n- 2026-10-29 7:50 AM: tidying the kitchen\n- 2026-10-30 3:10 PM: tidy before company\n- 2026-10-30 3:55 PM: basic tidying\n- 2026-10-30 4:45 PM: counter wiping\n- 2026-10-30 8:25 PM: sweeping the kitchen\n- 2026-10-30 9:05 PM: tidy of the bedroom\n- 2026-10-30 10:05 PM: weekend cleanup\n- 2026-11-01 12:15 PM: kitchen bag out to the bin\n- 2026-11-03 9:15 PM: counter wiping\n- 2026-11-04 1:25 PM: cleanup after breakfast\n- 2026-11-05 7:00 PM: making the beds\n- 2026-11-06 1:50 PM: cleaning as I went\n- 2026-11-07 8:25 AM: kitchen bag out to the bin\n- 2026-11-09 6:25 AM: laundry moved to the dryer\n- 2026-11-10 10:10 AM: tidying the kitchen\n- 2026-11-10 4:00 PM: bit of straightening\n- 2026-11-11 6:35 AM: quick tidy of the house\n- 2026-11-11 6:55 AM: everyday chores\n- 2026-11-11 11:35 AM: sweeping the kitchen\n- 2026-11-11 12:30 PM: light cleaning\n- 2026-11-11 2:20 PM: quick sweep\n- 2026-11-13 6:25 PM: laundry started\n- 2026-11-13 7:25 PM: wiping the table\n- 2026-11-13 8:40 PM: light cleaning\n- 2026-11-15 5:55 PM: general cleaning for an hour or so\n- 2026-11-16 10:55 AM: putting things back where they go\n- 2026-11-18 11:00 AM: load of laundry\n- 2026-11-18 8:15 PM: weekend cleanup\n- 2026-11-20 6:45 PM: reset of the family room\n- 2026-11-22 6:40 AM: yard pickup\n- 2026-11-22 3:10 PM: counter wiping\n- 2026-11-23 5:30 PM: bit of straightening\n- 2026-11-25 3:30 PM: wiping the table\n- 2026-11-27 7:40 AM: general cleaning for an hour or so\n- 2026-11-27 8:25 AM: quick sweep\n- 2026-11-27 8:30 AM: spot cleaning here and there\n- 2026-11-27 8:40 PM: general pickup\n- 2026-11-27 9:10 PM: picking up after the kids\n- 2026-11-28 6:05 AM: bit of straightening\n- 2026-11-28 3:55 PM: laundry moved to the dryer\n- 2026-11-30 7:20 PM: spot cleaning here and there\n- 2026-11-30 9:30 PM: making the beds\n- 2026-12-02 11:50 AM: tidy before company\n- 2026-12-02 5:10 PM: craft mess cleanup\n- 2026-12-03 1:35 PM: putting things back where they go\n- 2026-12-05 1:30 PM: load of laundry\n- 2026-12-05 2:10 PM: wiping the table\n- 2026-12-05 3:55 PM: picking up after the kids\n- 2026-12-05 10:25 PM: shoes back by the door\n- 2026-12-07 7:25 AM: surface wipe-down\n- 2026-12-09 7:55 AM: desk tidying\n- 2026-12-09 5:50 PM: tidying the kitchen\n- 2026-12-09 9:25 PM: evening reset of the house\n- 2026-12-10 8:55 AM: laundry started\n- 2026-12-11 12:25 PM: bit of straightening\n- 2026-12-11 5:30 PM: laundry moved to the dryer\n- 2026-12-12 7:20 PM: few small chores\n- 2026-12-13 7:50 AM: quick tidy of the house\n- 2026-12-13 10:20 AM: straightening up the den\n- 2026-12-13 5:10 PM: general pickup\n- 2026-12-14 4:40 PM: bit of straightening\n- 2026-12-15 7:40 AM: sticky spot on the floor wiped\n- 2026-12-15 12:05 PM: sticky spot on the floor wiped\n- 2026-12-15 1:30 PM: craft mess cleanup\n- 2026-12-15 3:45 PM: sock matching\n- 2026-12-16 7:40 PM: cleanup after breakfast\n- 2026-12-18 3:45 PM: laundry started\n- 2026-12-19 7:50 PM: straightening up the den\n- 2026-12-20 4:20 PM: laundry started\n- 2026-12-21 2:15 PM: general cleaning for an hour or so\n- 2026-12-22 8:00 PM: counter wiping\n- 2026-12-23 2:25 PM: tidy before company\n- 2026-12-25 4:20 PM: wiping the table\n- 2026-12-26 9:05 AM: putting things back where they go\n- 2026-12-27 10:50 AM: shoes back by the door\n- 2026-12-29 6:50 AM: sock matching\n- 2026-12-29 8:55 PM: dishes again\n- 2026-12-30 11:20 AM: cleanup after breakfast\n- 2027-01-01 6:55 AM: bit of straightening\n- 2027-01-02 6:10 PM: quick tidy of the house"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-03T10:00",
+   "block": "log-hours-ago",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "unsure",
+   "intent": "The user had or did this chore 4 hours ago: silverware polishing. They say \"4 hours ago\" and do not give the clock time. They want it kept in the file chores-done.md.",
+   "include": [
+    "silverware",
+    [
+     "4 hours ago",
+     "four hours ago"
+    ],
+    "chores-done.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I think it was 4 hours ago. Please write this in chores-done.md: \u201cSilverware polishing \u2014 4 hours ago.\u201d",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "chores-done.md",
+     "has": [
+      "silverware"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-03",
+     "w": 2,
+     "file": "chores-done.md",
+     "has": [
+      "silverware",
+      "2027-01-03"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 6:00 AM",
+     "w": 1,
+     "file": "chores-done.md",
+     "has": [
+      "silverware",
+      "6:00 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of chores-done.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "chores-done.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "chores-done.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 4 hours"
+    },
+    {
+     "call": "append chores-done.md",
+     "body": "- 2027-01-03 6:00 AM: silverware polishing"
+    },
+    {
+     "echo": "Saved to your chores done: silverware polishing, Sunday 2027-01-03 at 6:00 AM."
+    }
+   ],
+   "plain": "I had this 4 hours ago, please log it in chores-done.md: silverware polishing.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-03T10:47",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "unsure",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: chores-done-main.md.",
+   "include": [
+    "chores-done-main.md"
+   ],
+   "avoid": [
+    "chores-done.md"
+   ],
+   "fixed": false,
+   "text": "Could you rename that file to chores-done-main.md, if that makes sense?",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "chores-done-main.md exists",
+     "w": 3,
+     "file": "chores-done-main.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "chores-done.md is gone",
+     "w": 3,
+     "file": "chores-done.md"
+    },
+    {
+     "type": "carried",
+     "desc": "chores-done-main.md holds what chores-done.md held",
+     "w": 2,
+     "file": "chores-done-main.md",
+     "was": "chores-done.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "chores-done.md",
+      "chores-done-main.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename chores-done.md chores-done-main.md"
+    },
+    {
+     "echo": "Renamed chores-done.md to chores-done-main.md."
+    }
+   ],
+   "plain": "Rename that file to chores-done-main.md.",
+   "worded": true
+  }
+ ]
+}

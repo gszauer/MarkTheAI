@@ -1,0 +1,824 @@
+{
+ "id": "m300-054",
+ "seed": 620012403,
+ "now": "2028-01-01T10:07",
+ "plan": {
+  "trap": "year-boundary",
+  "voice": "second-language",
+  "start_files": 6,
+  "length": 60,
+  "n_steps": 9,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "food",
+   "home-reference",
+   "mood",
+   "music-practice",
+   "party-planning",
+   "running",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "calories.md": "# Calories\nMeals and snacks with their calorie counts.\n\n- 2027-12-19 12:30 PM: fried catfish with hush puppies, 380 cal\n- 2027-12-19 7:15 PM: candy bar from the vending machine, 640 cal\n- 2027-12-20 10:55 AM: bean and cheese nachos, 540 cal\n- 2027-12-21 6:45 PM: scone and hot tea, 240 cal\n- 2027-12-22 8:55 PM: fruit cup from the cafeteria, 490 cal\n- 2027-12-24 8:20 PM: vanilla ice cream cone, 220 cal\n- 2027-12-25 11:35 AM: tomato and mozzarella panini, 310 cal\n- 2027-12-27 12:55 PM: grilled chicken thighs with zucchini, 140 cal\n- 2027-12-27 1:35 PM: steamed rice and vegetables, 940 cal\n- 2027-12-27 10:50 PM: half a grapefruit, 870 cal\n- 2027-12-28 8:35 AM: scone and hot tea, 810 cal\n- 2027-12-28 3:30 PM: bowl of grapes, 680 cal\n- 2027-12-28 9:30 PM: shepherd's pie, 380 cal\n- 2027-12-29 3:10 PM: leftover lasagna, 940 cal\n- 2027-12-30 11:40 AM: grilled chicken thighs with zucchini, 440 cal\n- 2027-12-31 7:10 AM: key lime pie slice, 750 cal\n- 2028-01-01 7:41 AM: bratwurst with mustard, 710 cal\n- 2028-01-01 8:03 AM: cottage cheese with pineapple, 300 cal\n- 2028-01-01 8:38 AM: crawfish boil with corn, 510 cal",
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2028-01-03 12:00 PM: reminder to confirm the time\n- 2028-01-07 5:55 PM: meetup at the gym\n- 2028-01-12 2:35 PM: meeting at work\n- 2028-01-12 5:50 PM: call to the insurance company\n- 2028-01-13 3:35 PM: drinks after work\n- 2028-01-14 10:00 AM: errand at the hardware store\n- 2028-01-15 6:20 PM: walk with a neighbor\n- 2028-01-16 9:15 AM: stop at the clinic\n- 2028-01-21 1:35 PM: stop by the bank\n- 2028-01-24 10:35 AM: movie with the kids\n- 2028-01-26 4:50 PM: reminder to confirm the time\n- 2028-01-27 5:20 PM: meeting at work\n- 2028-02-01 6:40 PM: visit with the neighbors\n- 2028-02-02 11:55 AM: carpool turn\n- 2028-02-02 5:40 PM: staff lunch\n- 2028-02-03 3:45 PM: breakfast with the team\n- 2028-02-03 4:05 PM: short call with the landlord",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n- 2027-11-10 2:40 PM: unremarkable\n- 2027-11-11 8:55 AM: all right\n- 2027-11-11 12:25 PM: hanging in there\n- 2027-11-11 1:35 PM: same as usual\n- 2027-11-12 6:50 PM: not great but not terrible\n- 2027-11-13 1:30 PM: meh\n- 2027-11-13 7:30 PM: so-so\n- 2027-11-14 8:50 AM: quiet mood\n- 2027-11-14 6:50 PM: so-so\n- 2027-11-16 9:50 AM: bit low this morning\n- 2027-11-16 10:00 AM: unremarkable\n- 2027-11-16 10:15 PM: pumped after the rec league win\n- 2027-11-18 6:05 PM: good enough\n- 2027-11-19 9:10 PM: okay overall\n- 2027-11-21 2:40 PM: unremarkable\n- 2027-11-23 12:55 PM: meh\n- 2027-11-24 10:35 PM: passable\n- 2027-11-26 8:30 AM: unremarkable\n- 2027-11-27 6:15 PM: medium\n- 2027-11-29 12:10 PM: average\n- 2027-11-30 4:35 PM: all right\n- 2027-12-02 3:30 PM: on the quiet side\n- 2027-12-03 12:35 PM: even keel\n- 2027-12-04 1:05 PM: hanging in there\n- 2027-12-06 1:45 PM: hanging in there\n- 2027-12-06 7:05 PM: all right\n- 2027-12-07 5:40 PM: so-so\n- 2027-12-08 2:10 PM: plain day and plain mood\n- 2027-12-09 2:40 PM: good start and slow finish\n- 2027-12-10 6:10 PM: feeling okay\n- 2027-12-10 8:15 PM: all right\n- 2027-12-11 6:50 PM: feeling okay\n- 2027-12-12 11:55 AM: good afternoon and flat evening\n- 2027-12-12 3:05 PM: unremarkable\n- 2027-12-14 7:55 PM: same as usual\n- 2027-12-15 10:00 AM: slightly better\n- 2027-12-16 11:50 AM: touch low this afternoon\n- 2027-12-16 6:40 PM: middling\n- 2027-12-16 6:55 PM: passable\n- 2027-12-16 8:05 PM: better by evening\n- 2027-12-17 8:45 AM: pretty good\n- 2027-12-17 9:45 AM: all right\n- 2027-12-17 11:55 AM: neutral\n- 2027-12-18 6:30 AM: plain day and plain mood\n- 2027-12-20 5:30 PM: decent\n- 2027-12-21 4:30 PM: slightly tired\n- 2027-12-23 10:30 PM: so-so\n- 2027-12-24 8:55 AM: mostly fine\n- 2027-12-25 6:30 AM: slightly better\n- 2027-12-25 7:35 PM: in a decent place\n- 2027-12-25 10:05 PM: bit low this morning\n- 2027-12-26 7:40 AM: unremarkable\n- 2027-12-26 3:15 PM: in a decent place\n- 2027-12-26 10:00 PM: medium\n- 2027-12-27 6:20 AM: all right\n- 2027-12-27 7:55 AM: fairly even\n- 2027-12-28 10:25 PM: normal\n- 2027-12-30 8:20 PM: okay overall\n- 2027-12-30 8:20 PM: medium\n- 2027-12-30 10:05 PM: moderately good\n- 2027-12-31 1:30 PM: same as usual",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**Phone case**\nRugged one with the card slot\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Media server**\nOld desktop, movies only\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Trackpad**\nTap to click enabled\n\n**Map app**\nAvoids tolls by default\n\n**Night light mode**\nWarm screen from dusk\n\n**Tripod**\nHall closet floor\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Weather app**\nSevere alerts for the home county\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Family tech help**\nWeekends after lunch\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Keyboard layout**\nUS English",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] 2028-01-20: label food dishes\n- [x] 2028-01-13: warn neighbors about parking\n- [ ] 2028-02-06: put up directional signs\n- [x] 2028-01-19: plan rain backup\n- [x] 2028-01-17: find speaker cable\n- [ ] 2028-01-11: buy birthday crown",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n- 2027-12-13 8:20 PM: focus on dynamics\n- 2027-12-14 12:25 PM: lesson homework\n- 2027-12-14 1:45 PM: tin whistle jig\n- 2027-12-14 4:40 PM: quiet practice on the porch\n- 2027-12-14 8:00 PM: lazy practice\n- 2027-12-16 9:20 PM: old pieces from memory\n- 2027-12-16 10:15 PM: quiet practice on the porch\n- 2027-12-17 8:55 AM: morning practice\n- 2027-12-18 7:55 AM: first try at a new song\n- 2027-12-18 12:20 PM: playing for fun\n- 2027-12-18 1:25 PM: cleanup of the ending\n- 2027-12-20 9:35 AM: session with a friend\n- 2027-12-21 4:10 PM: evening practice\n- 2027-12-23 10:00 PM: first try at a new song\n- 2027-12-25 6:00 AM: session with a friend\n- 2027-12-26 12:35 PM: easy pieces only\n- 2027-12-28 6:55 PM: rhythm clapping\n- 2027-12-29 4:50 PM: short session with tired hands\n- 2027-12-31 2:20 PM: beginner book exercises\n- 2027-12-31 5:45 PM: old pieces from memory",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n- 2027-12-22 7:40 AM: short jog on sore calves\n- 2027-12-23 9:55 AM: run in new shoes\n- 2027-12-25 12:15 PM: short jog on sore calves\n- 2027-12-25 8:40 PM: morning jog\n- 2027-12-26 2:35 PM: lazy loop\n- 2027-12-27 3:30 PM: run by feel\n- 2027-12-28 10:15 AM: jog while the kids napped\n- 2027-12-29 9:55 AM: run and then stretching\n- 2027-12-31 7:30 PM: run at an easy effort",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\n**Luggage**\nAttic, far end\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Garden tools**\nShed, pegboard on the right\n\n**Cooler**\nGarage shelf above the bikes\n\n**Trash bags**\nUnder the kitchen sink\n\n**Iron and board**\nLaundry room behind the door"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-01-01T10:07",
+   "block": "weekday-of",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "second-language",
+   "intent": "The user asks which day of the week this check-in falls on: pumped after the rec league win. They do not say its date. It is written down in the right file, which the message does not name or describe.",
+   "include": [
+    "pumped"
+   ],
+   "avoid": [
+    "Tuesday",
+    "2027-11-16",
+    "November 16",
+    "feelings.md"
+   ],
+   "fixed": false,
+   "text": "I wonder on which day of week it was, when I felt pumped after the rec league win.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the weekday, Tuesday",
+     "w": 3,
+     "re": "\\b(?:Tuesday|tues?)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search pumped"
+    },
+    {
+     "call": "date 2027-11-16"
+    },
+    {
+     "echo": "pumped after the rec league win is dated 2027-11-16, a Tuesday."
+    }
+   ],
+   "plain": "What day of the week was pumped after the rec league win?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T10:57",
+   "block": "add-event-tomorrow",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "second-language",
+   "intent": "The user has this appointment tomorrow: septic tank pumping, at 12:00 PM. They say \"tomorrow\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "septic",
+    "tomorrow",
+    [
+     "12:00 pm",
+     "12:00pm",
+     "12:00 p.m.",
+     "12 pm",
+     "12pm",
+     "12 p.m."
+    ]
+   ],
+   "avoid": [
+    "dates-to-keep.md"
+   ],
+   "fixed": false,
+   "text": "Turns out tomorrow is the septic tank pumping, at 12:00 PM they come.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "dates-to-keep.md",
+     "has": [
+      "septic"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2028-01-02",
+     "w": 2,
+     "file": "dates-to-keep.md",
+     "has": [
+      "septic",
+      "2028-01-02"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 12:00 PM",
+     "w": 1,
+     "file": "dates-to-keep.md",
+     "has": [
+      "septic",
+      "12:00 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 day"
+    },
+    {
+     "call": "append dates-to-keep.md",
+     "body": "- 2028-01-02 12:00 PM: septic tank pumping"
+    },
+    {
+     "echo": "Saved to your dates to keep: septic tank pumping, Sunday 2028-01-02 at 12:00 PM."
+    }
+   ],
+   "plain": "I have septic tank pumping tomorrow at 12:00 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T11:12",
+   "block": "untick-item",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "second-language",
+   "intent": "This task is marked as done on the user's party checklist, but it is not done after all: warn neighbors about parking. It should go back to not done, and stay on the list. They refer to their party prep (described in words, not by file name).",
+   "include": [
+    "neighbors"
+   ],
+   "avoid": [
+    "party-prep.md"
+   ],
+   "fixed": false,
+   "text": "Is it possible that you make open again the task \"warn neighbors about parking\" in my party prep? It is not done after all, but it should stay there.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is no longer ticked",
+     "w": 3,
+     "file": "party-prep.md",
+     "item": [
+      "neighbors"
+     ],
+     "state": false
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party-prep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party-prep.md",
+     "drop": [
+      [
+       "neighbors"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party-prep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read party-prep.md 5-5"
+    },
+    {
+     "call": "replace party-prep.md 5-5",
+     "body": "- [ ] 2028-01-13: warn neighbors about parking"
+    },
+    {
+     "echo": "Unticked in your party prep: warn neighbors about parking."
+    }
+   ],
+   "plain": "This one isn't done after all on my party prep: warn neighbors about parking.",
+   "worded": true,
+   "if_asked": "Yes, that is the one I mean. Please go ahead."
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T12:23",
+   "block": "log-time-given",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "second-language",
+   "intent": "Earlier today, at 9:45 AM, the user had or did this run: recovery jog with the dog. They say the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "recovery",
+    [
+     "9:45 am",
+     "9:45am",
+     "9:45 a.m."
+    ]
+   ],
+   "avoid": [
+    "running-log.md"
+   ],
+   "fixed": false,
+   "text": "So, recovery jog with the dog is done for today, at 9:45 AM I went.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "running-log.md",
+     "has": [
+      "recovery"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2028-01-01",
+     "w": 2,
+     "file": "running-log.md",
+     "has": [
+      "recovery",
+      "2028-01-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 9:45 AM",
+     "w": 1,
+     "file": "running-log.md",
+     "has": [
+      "recovery",
+      "9:45 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of running-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "running-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "running-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append running-log.md",
+     "body": "- 2028-01-01 9:45 AM: recovery jog with the dog"
+    },
+    {
+     "echo": "Saved to your running log: recovery jog with the dog."
+    }
+   ],
+   "plain": "At 9:45 AM today I had this, please log it: recovery jog with the dog.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T12:42",
+   "block": "remove-reference",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "second-language",
+   "intent": "In their my setup (described in words, not by file name), the reference note labeled \"Media server\" (it says \"Old desktop, movies only\") no longer applies. The user wants the whole note taken out, label and answer.",
+   "include": [
+    "Media server"
+   ],
+   "avoid": [
+    "my-setup.md"
+   ],
+   "fixed": false,
+   "text": "May I ask that you take out the \"Media server\" entry from my setup notes? It does not apply anymore, so whole thing can go, label and answer.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the answer is gone",
+     "w": 3,
+     "file": "my-setup.md",
+     "has": [
+      "movies"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "section_exists",
+     "desc": "its label is gone too",
+     "w": 2,
+     "file": "my-setup.md",
+     "heading": [
+      "**Media server**"
+     ],
+     "style": "bold",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of my-setup.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "my-setup.md",
+     "drop": [
+      [
+       "movies"
+      ],
+      [
+       "**Media server**"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "my-setup.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read my-setup.md 10-11"
+    },
+    {
+     "call": "replace my-setup.md 10-11"
+    },
+    {
+     "echo": "Removed from your my setup: Media server."
+    }
+   ],
+   "plain": "The note about Media server in my my setup doesn't apply any more. Take it out.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T12:58",
+   "block": "correct-date",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "second-language",
+   "intent": "In their practice (described in words, not by file name), the entry \"tin whistle jig\" is dated 2027-12-14 (December 14), and that is the wrong day. The right date is December 11 (that is 2027-12-11). The user names the entry and gives the right date. Nothing else about the entry changes.",
+   "include": [
+    "whistle",
+    [
+     "December 11",
+     "Dec 11",
+     "2027-12-11"
+    ]
+   ],
+   "avoid": [
+    "practice.md"
+   ],
+   "fixed": false,
+   "text": "The tin whistle jig in my practice log sits on wrong day, can you shift it to December 11? It is now on December 14.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry is now dated 2027-12-11",
+     "w": 3,
+     "file": "practice.md",
+     "has": [
+      "whistle",
+      "2027-12-11"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 1:45 PM",
+     "w": 2,
+     "file": "practice.md",
+     "has": [
+      "whistle",
+      "1:45 PM",
+      "2027-12-11"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry is no longer dated 2027-12-14",
+     "w": 2,
+     "guard": true,
+     "file": "practice.md",
+     "has": [
+      "whistle",
+      "2027-12-14"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of practice.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "practice.md",
+     "drop": [
+      [
+       "whistle",
+       "2027-12-14"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "practice.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read practice.md 6-6"
+    },
+    {
+     "call": "replace practice.md 6-6",
+     "body": "- 2027-12-11 1:45 PM: tin whistle jig"
+    },
+    {
+     "echo": "Fixed in your practice: tin whistle jig is now on 2027-12-11."
+    }
+   ],
+   "plain": "The tin whistle jig in my practice is on the wrong day. It should be December 11, not December 14.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T14:31",
+   "block": "average-day",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "second-language",
+   "intent": "The user asks for the average calories of today's meals: the numbers of all of today's entries added up and divided by how many there are. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today",
+    [
+     "average",
+     "mean",
+     "avg"
+    ]
+   ],
+   "avoid": [
+    "calories.md"
+   ],
+   "fixed": false,
+   "text": "I am curious what is the average of calories per meal for me today.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's average, about 506.67",
+     "w": 3,
+     "has": [
+      [
+       "506.6666667",
+       "507",
+       "506.7",
+       "506.67",
+       "506.667"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2028-01-01"
+    },
+    {
+     "call": "calc (710 + 300 + 510) / 3"
+    },
+    {
+     "echo": "Today's average in your calories is 506.67 cal per meal, over 3 meals."
+    }
+   ],
+   "plain": "What's the average calories per meal today?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T14:42",
+   "block": "rename-file",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "second-language",
+   "intent": "The user wants one of their files renamed. The new file name is where-things-are-2028.md, and they give it exactly. For the file as it is now, they refer to the file where-things-are.md.",
+   "include": [
+    "where-things-are-2028.md",
+    "where-things-are.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "where-things-are.md should get new name, exactly this one: where-things-are-2028.md.",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "where-things-are-2028.md exists",
+     "w": 3,
+     "file": "where-things-are-2028.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "where-things-are.md is gone",
+     "w": 3,
+     "file": "where-things-are.md"
+    },
+    {
+     "type": "line",
+     "desc": "where-things-are-2028.md still holds the first line of the content",
+     "w": 2,
+     "file": "where-things-are-2028.md",
+     "has": [
+      "**Luggage**"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "where-things-are-2028.md still holds the last line of the content",
+     "w": 2,
+     "file": "where-things-are-2028.md",
+     "has": [
+      "Laundry room behind the door"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "where-things-are.md",
+      "where-things-are-2028.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename where-things-are.md where-things-are-2028.md"
+    },
+    {
+     "echo": "Renamed where-things-are.md to where-things-are-2028.md."
+    }
+   ],
+   "plain": "New file name for where-things-are.md: where-things-are-2028.md. Please rename it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T15:29",
+   "block": "log-no-time",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "second-language",
+   "intent": "The user had or did this run this morning: run along the seawall. It is over, and they give no clock time, only \"this morning\". They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "seawall",
+    "this morning"
+   ],
+   "avoid": [
+    "running-log.md"
+   ],
+   "fixed": false,
+   "text": "Already this morning I did my run along the seawall, air was very fresh there.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "running-log.md",
+     "has": [
+      "seawall"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2028-01-01",
+     "w": 2,
+     "file": "running-log.md",
+     "has": [
+      "seawall",
+      "2028-01-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "running-log.md",
+     "has": [
+      "seawall"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of running-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "running-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "running-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append running-log.md",
+     "body": "- 2028-01-01: run along the seawall"
+    },
+    {
+     "echo": "Saved to your running log: run along the seawall."
+    }
+   ],
+   "plain": "I had this this morning, please log it: run along the seawall.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  }
+ ],
+ "revision": 3
+}

@@ -1,0 +1,121 @@
+{
+ "id": "m300-536",
+ "now": "2029-03-11T13:18",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "v_t2l"
+  ],
+  "person": "Greta, a fisherman living in a busy city flat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "harbour-choir.md": "# Greta's Harbour Choir\nMy choir attendance and who kept my alto folder when I was out on the boat.\n\n| Date | Session | Attendance | Folder |\n|---|---|---|---|\n| 2029-03-04 | Morning warmup | Missed for the tide | Mina kept it |\n| 2029-03-04 | Evening rehearsal | Made it after unloading | Mina brought it |\n| 2029-03-07 | Alto practice | Stayed to the end | Took it home |\n| 2029-03-10 | Market concert | Sang both sets | Left it with Mina |",
+  "hall-light.md": "# Hall Light\nNotes on the flickering light outside my door on Dock Street.\n\n- Flickers most when the lift doors open.\n- Told Len downstairs on Thursday.\n- Electrician due Monday at 8:30 AM.\n- Leave the spare key with Len before heading to the quay."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-03-11T13:18",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Mark, can you turn the table on my Harbour Choir page into a plain bullet list, one bullet per row?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "2029-03-04 | Morning warmup | Missed for the tide | Mina kept it: a list line of its own",
+     "w": 2,
+     "file": "harbour-choir.md",
+     "has": [
+      "2029",
+      "03"
+     ],
+     "re": "^\\s*[-*+]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "2029-03-04 | Evening rehearsal | Made it after unloading | Mina brough: a list line of its own",
+     "w": 2,
+     "file": "harbour-choir.md",
+     "has": [
+      "2029",
+      "03"
+     ],
+     "re": "^\\s*[-*+]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "2029-03-07 | Alto practice | Stayed to the end | Took it home: a list line of its own",
+     "w": 2,
+     "file": "harbour-choir.md",
+     "has": [
+      "2029",
+      "03"
+     ],
+     "re": "^\\s*[-*+]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "2029-03-10 | Market concert | Sang both sets | Left it with Mina: a list line of its own",
+     "w": 2,
+     "file": "harbour-choir.md",
+     "has": [
+      "2029",
+      "03"
+     ],
+     "re": "^\\s*[-*+]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "no table row is left",
+     "w": 2,
+     "file": "harbour-choir.md",
+     "re": "^\\s*\\|",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "harbour-choir.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read harbour-choir.md"
+    },
+    {
+     "call": "replace harbour-choir.md 4-9",
+     "body": "- 2029-03-04: Morning warmup, Missed for the tide, Mina kept it\n- 2029-03-04: Evening rehearsal, Made it after unloading, Mina brought it\n- 2029-03-07: Alto practice, Stayed to the end, Took it home\n- 2029-03-10: Market concert, Sang both sets, Left it with Mina"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

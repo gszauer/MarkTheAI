@@ -1,0 +1,76 @@
+{
+ "id": "m300-175",
+ "seed": 1567086835,
+ "now": "2026-09-18T11:44",
+ "plan": {
+  "trap": "none",
+  "voice": "typos",
+  "start_files": 0,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-18T11:44",
+   "block": "shorten",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "typos",
+   "intent": "The user has written this paragraph for a message to other people and finds it too long. They want a much shorter version that still says the one thing that matters: the library is moving to Maple Street. They want nothing saved. The paragraph, word for word: \"I will do my best to keep everyone informed. Several of you have asked about it in the hallway. We talked it over at length before settling on this. For those who have been asking, the answer is that the library is moving to Maple Street. Nobody takes a change like this lightly. We are grateful for how well everyone has adapted.\"",
+   "include": [
+    "I will do my best to keep everyone informed. Several of you have asked about it in the hallway. We talked it over at length before settling on this. For those who have been asking, the answer is that the library is moving to Maple Street. Nobody takes a change like this lightly. We are grateful for how well everyone has adapted."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "this paragrpah in my draft is way too long for waht it actually says, the only thing that matters is that the library is moving to Maple Street: \"I will do my best to keep everyone informed. Several of you have asked about it in the hallway. We talked it over at length before settling on this. For those who have been asking, the answer is that the library is moving to Maple Street. Nobody takes a change like this lightly. We are grateful for how well everyone has adapted.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply keeps the key fact",
+     "w": 3,
+     "has": [
+      "Maple"
+     ]
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply has at most two thirds of the words (41 of 62)",
+     "w": 3,
+     "min": 4,
+     "max": 41,
+     "quoted": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Shorter: The library is moving to Maple Street."
+    }
+   ],
+   "plain": "This paragraph in my draft is far too long for what it says: \"I will do my best to keep everyone informed. Several of you have asked about it in the hallway. We talked it over at length before settling on this. For those who have been asking, the answer is that the library is moving to Maple Street. Nobody takes a change like this lightly. We are grateful for how well everyone has adapted.\"",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

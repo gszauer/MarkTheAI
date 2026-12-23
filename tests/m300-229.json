@@ -1,0 +1,198 @@
+{
+ "id": "m300-229",
+ "seed": 2144155216,
+ "now": "2027-09-20T13:38",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 22,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-reference",
+   "doctor-questions",
+   "food",
+   "garden",
+   "gift-ideas",
+   "learning-goals",
+   "meal-ideas",
+   "medication",
+   "mood",
+   "music-practice",
+   "party-planning",
+   "people",
+   "pets",
+   "recipes",
+   "running",
+   "symptoms",
+   "tech-setup",
+   "to-dos",
+   "watch-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n## Ashlyn\n- Works as: court interpreter\n- Phone: 555-0116\n- Met at: jury duty\n- Birthday: January 2\n\n## Hamza\n- Hobby: bonsai\n- Phone: 555-0152\n\n## Anwar\n- Phone: 555-0107\n- Favorite food: clam chowder\n- Hobby: metal detecting\n- Met at: farmers market stall\n\n## Ulysses\n- Hobby: restoring old radios\n- Phone: 555-0199\n- Lives in: Scranton\n- Favorite food: barbecue ribs\n\n## Duncan\n- Favorite food: split pea soup\n- Hobby: amateur astronomy\n- Met at: chess club\n\n## Damian\n- Met at: carpool to the plant\n- Hobby: crochet\n- Allergic to: mustard\n- Works as: grant writer\n\n## Eileen\n- Lives in: Fresno\n- Met at: cousin's wedding\n- Hobby: rock climbing\n\n## Zihan\n- Favorite food: green chile stew\n- Phone: 555-0105\n- Birthday: November 29\n- Works as: warehouse supervisor\n\n## Yetunde\n- Phone: 555-0177\n- Lives in: Flagstaff\n- Birthday: August 14\n- Works as: retired postal carrier\n\n## Ambrose\n- Lives in: Hilo\n- Met at: county fair\n- Works as: home health aide\n\n## Paulette\n- Birthday: August 3\n- Favorite food: gumbo\n\n## Charlotte\n- Allergic to: horse hair\n- Favorite food: cornbread\n- Phone: 555-0165\n\n## Sinead\n- Met at: trivia night\n- Hobby: tabletop role-playing games\n- Birthday: September 29",
+  "animal-notes.md": "# Animal Notes\nWhat I need to remember about each of our animals.\n\n- Truffle\n  - Age: 9\n  - Food: scratch grains and layer feed\n  - Last checkup: 2026-03-29\n  - Birthday: December 28\n- Wasabi\n  - Vet: Canyon Creek Pet Clinic\n  - Birthday: October 31\n  - Food: romaine and carrot tops\n- Socks\n  - Sitter: vet tech who does house calls\n  - Vet: Dr. Fitzgerald in the strip mall\n  - Age: 3\n  - Food: turkey stew topper\n- Smokey\n  - Sitter: youth club mentor\n  - Last checkup: 2026-12-04\n- Midnight\n  - Favorite spot: desk chair\n  - Age: 6\n  - Sitter: babysitter\n  - Vet: Granite Falls Animal Care\n- Mango\n  - Age: 5\n  - Sitter: groomer who also boards\n  - Kind: retired racing greyhound\n- Gumbo\n  - Food: raw frozen patties\n  - Sitter: doggy daycare downtown\n  - Favorite spot: fleece pouch\n  - Last checkup: 2027-07-07\n- Radar\n  - Birthday: March 9\n  - Food: puppy chow soaked in water\n  - Vet: Dr. Lindqvist at Lakeshore\n- Bagel\n  - Favorite spot: hammock in the cage\n  - Food: prescription urinary diet\n- Sparrow\n  - Kind: chocolate lab\n  - Age: 8\n  - Vet: Dr. Vasquez at the exotics practice\n- Blueberry\n  - Birthday: August 28\n  - Age: 4\n- Pistachio\n  - Age: 2\n  - Last checkup: 2025-11-05\n- Fennel\n  - Food: tropical flakes\n  - Birthday: April 9\n  - Last checkup: 2026-10-18\n- Copper\n  - Vet: feed store vaccine day\n  - Age: 11\n  - Kind: miniature dachshund\n- Pogo\n  - Vet: mobile vet who comes on Thursdays\n  - Kind: pygmy goat\n- Yeti\n  - Age: 12\n  - Birthday: September 1\n  - Sitter: friend from the climbing gym\n- Zucchini\n  - Age: 7\n  - Food: kitten wet food pouches\n  - Favorite spot: bathroom sink\n- Nutmeg\n  - Kind: fancy rat\n  - Food: dusted crickets\n  - Vet: Cedar Ridge Large and Small Animal\n- Pancake\n  - Last checkup: 2026-05-09\n  - Kind: calico kitten\n  - Vet: farm vet from two towns over\n- Snickerdoodle\n  - Sitter: upstairs tenant\n  - Favorite spot: sunny windowsill\n  - Birthday: August 21",
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2027-09-21 9:05 AM: phone call with the school\n- 2027-09-22 10:05 AM: staff lunch\n- 2027-09-25 4:50 PM: short call with the landlord\n- 2027-09-27 5:50 PM: lunch with a friend\n- 2027-09-28 12:05 PM: call with mom\n- 2027-09-28 12:45 PM: prescription pickup\n- 2027-09-29 6:45 PM: coffee with a coworker\n- 2027-09-30 2:05 PM: drinks after work\n- 2027-10-01 1:00 PM: early dismissal day\n- 2027-10-06 6:55 PM: follow-up visit",
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n- [ ] coffee mug\n- [ ] cheese board\n- [ ] apron\n- [ ] crossword book\n- [ ] restaurant gift certificate\n- [ ] coloring book\n- [ ] sidewalk chalk\n- [ ] flower bouquet\n- [x] scratch-off tickets\n- [ ] piggy bank\n- [ ] multi-tool\n- [ ] spice rack\n- [ ] cozy sweater\n- [ ] birdhouse\n- [ ] lip gloss\n- [ ] mittens\n- [ ] salt and pepper grinders\n- [x] magnet set\n- [x] wireless earbuds\n- [ ] photo album\n- [x] throw pillow\n- [ ] hand cream\n- [ ] oven mitts\n- [ ] potted orchid\n- [ ] car wash coupons\n- [x] jar of local honey\n- [ ] handwritten letter\n- [ ] flashlight\n- [ ] jump rope\n- [ ] tin of shortbread\n- [ ] bottle of maple syrup",
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n- [ ] pick party date\n- [x] find cake stand\n- [ ] set aside vegetarian plates\n- [ ] test extension cords\n- [ ] buy birthday crown\n- [ ] wrap present\n- [ ] buy lemonade mix\n- [ ] post photos to family group\n- [x] assign someone to greet at door\n- [x] tidy guest bathroom\n- [x] choose menu\n- [ ] put up directional signs\n- [x] borrow warming trays\n- [x] find speaker cable\n- [ ] send thank-you texts after\n- [ ] pick up hamburger buns\n- [ ] move cars out of driveway\n- [ ] write down who brought what",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n## 2027-09-17\n- meh\n- quiet mood\n- hanging in there\n\n## 2027-09-19\n- good afternoon and flat evening",
+  "finished-books.md": "# Finished Books\nBooks I have completed, with dates and impressions.\n\n## Midwife's Motorcycle\n- Verdict: keeper for the shelf\n- Genre: parenting guide\n- Read it: in the staff lounge\n- Paid: $152.49\n\n## Small Engines, Large Regrets\n- Read it: in the school pickup line\n- Genre: business and money\n- Paid: $148.99\n- Recommended by: bartender\n\n## Bookbinder's Brother\n- Finished: 2027-04-19\n- Recommended by: barista\n\n## Last Drive-In at Pronghorn Flats\n- Read it: in bed with a fever\n- Started: April 2\n- Paid: $41.95\n\n## Violinist of Switchback Canyon\n- Read it: during night feedings\n- Recommended by: cousin in the Navy\n\n## Tugboat Philosopher\n- Got it from: base exchange\n- Finished: 2026-03-05\n- Read it: on the commuter train\n- Verdict: preachy",
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n- 2027-09-09 2:35 PM: baked cod with lemon\n- 2027-09-09 9:10 PM: leftover lasagna\n- 2027-09-10 2:40 PM: roast beef on a kaiser roll\n- 2027-09-10 7:50 PM: toast with jam\n- 2027-09-11 6:10 PM: leftover lasagna\n- 2027-09-12 3:20 PM: banana on the way out the door\n- 2027-09-14 6:15 AM: spring rolls with peanut sauce\n- 2027-09-14 8:20 AM: latte and a blueberry muffin\n- 2027-09-14 9:45 PM: sloppy joes\n- 2027-09-15 7:15 AM: half a grapefruit\n- 2027-09-15 5:10 PM: potato casserole\n- 2027-09-16 8:05 AM: key lime pie slice\n- 2027-09-18 1:30 PM: ham and swiss on a roll\n- 2027-09-18 6:20 PM: teriyaki chicken bowl\n- 2027-09-19 10:15 AM: slice of banana bread\n- 2027-09-19 2:55 PM: fruit cup from the cafeteria",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n- 2027-09-18 3:45 PM: sweeping the walkway\n- 2027-09-19 9:10 PM: short session before dark\n- 2027-09-19 9:25 PM: filling the watering cans",
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\n**Wax**\nTwice a year\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Paper towels**\nCargo area\n\n**Radio presets**\nPublic station on one, classic country on two\n\n**Heated seats**\nLow setting only\n\n**Phone mount**\nVent clip, right of the wheel\n\n**Tire gauge**\nGlove compartment\n\n**Flashlight**\nConsole bin\n\n**Headlights**\nLeave on auto\n\n**Mirror tilt**\nDips in reverse\n\n**Garage clearance**\nFits only without the cargo box\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Vacuum**\nCoin machine at the wash\n\n**Sunshade**\nFolded behind the seat\n\n**Reusable bags**\nCargo area, left side\n\n**First aid pouch**\nGlove compartment\n\n**Window tint**\nFactory only\n\n**Charging cable**\nConsole bin\n\n**Umbrella**\nUnder the passenger seat\n\n**Dog hammock**\nHooks to the headrests\n\n**License plate frame**\nPlain black\n\n**Cruise control**\nStalk on the right",
+  "health-notes.md": "# Health notes\nNotes on how my body is feeling.\n\n- 2027-09-05 8:05 PM: better after water\n- 2027-09-06 11:15 AM: on and off all day\n- 2027-09-08 8:50 AM: nothing major\n- 2027-09-09 7:40 AM: started before lunch\n- 2027-09-09 5:40 PM: woke me up once\n- 2027-09-11 6:55 PM: mild and barely noticed\n- 2027-09-13 3:20 PM: noticeable after dinner\n- 2027-09-14 7:50 PM: on and off all day\n- 2027-09-15 6:15 AM: minor aches\n- 2027-09-15 7:25 AM: under the weather\n- 2027-09-15 2:05 PM: same spot as before\n- 2027-09-15 7:55 PM: general run-down feeling\n- 2027-09-15 8:20 PM: on and off all day\n- 2027-09-15 10:45 PM: worse with stress\n- 2027-09-16 8:50 PM: general malaise\n- 2027-09-17 8:05 PM: noticeable after dinner\n- 2027-09-18 8:45 AM: came on suddenly\n- 2027-09-18 3:35 PM: same spot as before\n- 2027-09-18 7:50 PM: worse in the morning and better later\n- 2027-09-19 12:10 PM: about the same\n- 2027-09-19 12:40 PM: faded by noon\n- 2027-09-19 4:20 PM: sensitive to noise\n- 2027-09-19 6:15 PM: mild discomfort that passed quickly",
+  "health-questions.md": "# Health questions\nHealth concerns to ask the doctor about.\n\n1. stiff fingers in winter\n2. ingrown hair bump\n3. loss of appetite\n4. dry eyes from screens\n5. dandruff shampoo recommendation\n6. jet lag tips\n7. hiccups that last hours\n8. salt intake\n9. popping shoulder joint\n10. telehealth follow-up option\n11. safe exercise after sixty\n12. updated medication list\n13. bug repellent safe for kids\n14. cracked heels\n15. daily water goal\n16. bruising easily\n17. sore calf after flights\n18. probiotic recommendation\n19. nausea on car rides\n20. next appointment date",
+  "kitchen-notes.md": "# Kitchen Notes\nNotes on the dishes I cook and how I make them.\n\n- huevos rancheros\n  - Occasion: harvest supper\n  - Secret ingredient: instant espresso powder\n  - Pairs with: chili crisp\n  - Source: slow cooker manual\n- pierogi filling\n  - Secret ingredient: pickle brine\n  - Cookware: waffle iron\n  - Last made: 2026-01-10\n  - Pairs with: steamed jasmine rice\n- chicken and dumplings\n  - Secret ingredient: sherry vinegar\n  - Batch cost: $146.95\n  - Serves: 10\n- wild rice hotdish\n  - Serves: 4\n  - Secret ingredient: celery salt\n- carrot cake\n  - Last made: 2027-07-28\n  - Batch cost: $133.95\n- sweet potato pie\n  - Cookware: carbon steel wok\n  - Serves: 3\n  - Pairs with: warm flour tortillas\n- falafel wraps\n  - Source: diner where I waited tables\n  - Last made: 2026-04-09\n  - Serves: 2\n- dill pickles\n  - Last made: 2026-12-24\n  - Source: mother-in-law's kitchen\n- strawberry rhubarb jam\n  - Serves: 12\n  - Secret ingredient: tamarind concentrate",
+  "medicine.md": "# Medicine\nLog of medicines and supplements I take.\n\n## 2027-08-30\n- dose when the alarm went off\n\n## 2027-08-31\n- tablet with dinner\n\n## 2027-09-01\n- dose taken with milk\n\n## 2027-09-02\n- tablet with dinner\n\n## 2027-09-03\n- evening pills\n\n## 2027-09-05\n- supplement with a snack\n\n## 2027-09-06\n- meds before leaving for work\n\n## 2027-09-07\n- morning dose with food\n- dose before the appointment\n\n## 2027-09-09\n- late-night dose\n\n## 2027-09-10\n- afternoon dose\n- pills with toast\n\n## 2027-09-12\n- vitamins with lunch\n- tablet with dinner\n\n## 2027-09-13\n- supplement with a snack\n\n## 2027-09-14\n- second dose of the day\n\n## 2027-09-15\n- regular prescription in the morning\n\n## 2027-09-17\n- evening pills\n\n## 2027-09-18\n- morning pills\n\n## 2027-09-19\n- dose before bed\n- last dose of the pack",
+  "menu-ideas.md": "# Menu ideas\nMeals to try on a night with time to cook.\n\n- [x] pinto beans with flour tortillas\n- [x] honey mustard chicken tenders\n- [ ] black-eyed peas and ham hocks\n- [ ] garlic butter shrimp over rice\n- [ ] chicken and waffles\n- [x] chicken lettuce wraps\n- [ ] chicken and wild rice soup\n- [ ] chicken kebabs with couscous\n- [ ] potato soup with chives\n- [ ] chicken salad on croissants\n- [ ] sausage and kale soup\n- [x] cold cut subs\n- [ ] bagels with smoked trout\n- [x] sesame noodles with cucumber\n- [ ] french toast and sausage links\n- [ ] tofu scramble with peppers\n- [x] vegetable soup with barley\n- [x] pork carnitas bowls\n- [ ] hash brown breakfast bake",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n- 2027-09-16 2:55 PM: practice before dinner\n- 2027-09-16 3:05 PM: practice in the garage\n- 2027-09-16 5:35 PM: intonation work\n- 2027-09-16 10:10 PM: next page of the technique book\n- 2027-09-16 10:35 PM: first try at a new song\n- 2027-09-17 10:20 AM: review of last week's lesson material\n- 2027-09-17 11:10 AM: tuning and a few songs\n- 2027-09-17 6:00 PM: practice before the lesson\n- 2027-09-18 9:10 AM: quick warm-up\n- 2027-09-19 9:15 AM: next page of the technique book\n- 2027-09-19 1:25 PM: late practice kept quiet",
+  "runs.md": "# Runs\nEvery run, with the distance.\n\n- 2027-09-10 2:30 PM: run after dinner\n- 2027-09-12 12:05 PM: jog with music\n- 2027-09-12 8:05 PM: jog with music\n- 2027-09-13 6:50 AM: run on icy sidewalks\n- 2027-09-13 4:10 PM: rest-day whim run\n- 2027-09-15 8:05 AM: run in new shoes\n- 2027-09-15 3:25 PM: jog to clear my head\n- 2027-09-17 5:50 PM: run with a side stitch\n- 2027-09-19 7:35 AM: easy miles with no watch\n- 2027-09-19 1:45 PM: jog in the drizzle\n- 2027-09-19 5:50 PM: run after work",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n## Personal\n- [ ] fold laundry\n\n## Finances\n- [ ] mow lawn\n\n## Work\n- [ ] shred old bank statements",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Font size**\nOne step larger than default\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Charging station**\nNightstand, three-port brick\n\n**Keyboard layout**\nUS English\n\n**Printer default**\nDouble-sided, black and white\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Map app**\nAvoids tolls by default\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Night light mode**\nWarm screen from dusk\n\n**Podcast app**\nSkips silence, speed one and a quarter",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n- [x] ironing a dress shirt\n- [x] basic car detailing\n- [ ] tennis serve\n- [x] jump-starting a car\n- [ ] throwing a curveball\n- [ ] painting a room\n- [ ] making pie crust\n- [x] naming constellations\n- [ ] cartwheels\n- [ ] budgeting with envelopes\n- [ ] houseplant propagation\n- [x] origami cranes\n- [ ] carving a turkey\n- [ ] keeping a daily journal\n- [x] golf putting\n- [ ] sketching faces\n- [ ] grilling steaks evenly\n- [ ] writing thank-you notes\n- [ ] hanging pictures level\n- [x] remembering names",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n1. film about a blizzard\n2. holiday special with carolers\n3. comedy about a family reunion\n4. show about flea market finds\n5. musical set in a roller rink\n6. comedy about a substitute teacher\n7. series about a suburban book club\n8. film about a mountain rescue\n9. movie about a kite festival\n10. documentary about the desert at night\n11. nature documentary on the Serengeti\n12. drama about twin sisters\n13. series about a law school class\n14. documentary about cheese makers\n15. series on ancient ruins\n16. comedy about a bad vacation\n17. comedy about neighbors feuding\n18. documentary about glaciers\n19. show about cabin builders\n20. drama about a border town\n21. comedy about summer lifeguards\n22. series about island veterinarians\n23. documentary about street food\n24. thriller about a stolen painting",
+  "work-done.md": "# Work done\nTasks I finished, by date.\n\n- 2027-09-15 8:55 AM: cleanup after the rush, 4.5 hr\n- 2027-09-15 5:05 PM: calendar cleanup, 5.5 hr\n- 2027-09-17 8:10 AM: routine tasks on the late shift, 5.5 hr\n- 2027-09-18 6:40 AM: notes from the weekly sync, 3.0 hr\n- 2027-09-18 9:30 PM: reading and research, 4.5 hr\n- 2027-09-18 10:45 PM: small fixes, 1.5 hr\n- 2027-09-19 6:55 AM: help for a coworker, 7.0 hr"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-20T13:38",
+   "block": "delete-file",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "tired",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their finished books: Books I have completed, with dates and impressions. They describe it in words, not by file name.",
+   "include": [],
+   "avoid": [
+    "finished-books.md"
+   ],
+   "fixed": false,
+   "text": "Could you delete the file with my finished books, the completed ones with dates and impressions? Don't need it anymore.",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "finished-books.md is gone",
+     "w": 3,
+     "file": "finished-books.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "finished-books.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete finished-books.md"
+    },
+    {
+     "echo": "Deleted finished-books.md."
+    }
+   ],
+   "plain": "Please delete the file for my finished books. I don't need it anymore.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-20T14:57",
+   "block": "untick-item",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "tired",
+   "intent": "This gift is marked as done on the user's gift list, but it is not done after all: wireless earbuds. It should go back to not done, and stay on the list. They refer to their birthday gifts (described in words, not by file name).",
+   "include": [
+    "earbuds"
+   ],
+   "avoid": [
+    "birthday-gifts.md"
+   ],
+   "fixed": false,
+   "text": "On my birthday gifts list, the wireless earbuds are ticked off but that's not actually done. Untick them and keep them on there.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is no longer ticked",
+     "w": 3,
+     "file": "birthday-gifts.md",
+     "item": [
+      "earbuds"
+     ],
+     "state": false
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of birthday-gifts.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "birthday-gifts.md",
+     "drop": [
+      [
+       "earbuds"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "birthday-gifts.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read birthday-gifts.md 22-22"
+    },
+    {
+     "call": "replace birthday-gifts.md 22-22",
+     "body": "- [ ] wireless earbuds"
+    },
+    {
+     "echo": "Unticked in your birthday gifts: wireless earbuds."
+    }
+   ],
+   "plain": "This one isn't done after all on my birthday gifts: wireless earbuds.",
+   "worded": true
+  }
+ ]
+}

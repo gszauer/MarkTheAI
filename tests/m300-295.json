@@ -1,0 +1,449 @@
+{
+ "id": "m300-295",
+ "seed": 469693556,
+ "now": "2026-05-20T10:14",
+ "plan": {
+  "trap": "none",
+  "voice": "lowercase",
+  "start_files": 10,
+  "length": 15,
+  "n_steps": 6,
+  "actual_files": 10,
+  "trap_step": 1,
+  "topics": [
+   "bucket-list",
+   "chores-done",
+   "gift-ideas",
+   "home-reference",
+   "plants",
+   "reading-list",
+   "subscriptions",
+   "tech-setup",
+   "trips",
+   "weight"
+  ]
+ },
+ "files": {
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n1. ride a ferris wheel at night\n2. finish a giant jigsaw puzzle\n3. learn to whistle with two fingers\n4. see a geyser erupt\n5. catch a foul ball\n6. ride in a helicopter\n7. learn to two-step\n8. go to a hockey game\n9. make a full dinner set on a pottery wheel\n10. try stand-up paddleboarding\n11. milk a cow\n12. go ice fishing\n13. taste wine at a vineyard\n14. walk across a suspension bridge\n15. see a bald eagle in the wild\n16. go on a silent retreat",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\n**Font size**\nOne step larger than default\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Memory cards**\nFormatted in the camera each trip\n\n**Printer default**\nDouble-sided, black and white\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**TV sleep timer**\nTwo hours\n\n**Dark mode**\nFollows the time of day\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Keyboard layout**\nUS English\n\n**Charging station**\nNightstand, three-port brick\n\n**Family tech help**\nWeekends after lunch\n\n**Laptop sleeve**\nGray felt, in the backpack",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n- sage\n  - Trouble: hornworms\n  - Last repotted: 2024-10-18\n  - Pot: recycled coffee can\n- Japanese maple\n  - Watering: only after the leaves droop\n  - Next feeding: 2026-09-20\n  - Paid: $42.95\n  - Pot: resin pot on casters\n- dwarf apple tree\n  - Location: living room mantel\n  - Got it from: botanical garden gift shop\n  - Pot: hanging macrame holder\n- garlic chives\n  - Last repotted: 2026-03-03\n  - Watering: every two weeks with distilled water\n- camellia\n  - Location: bathroom shelf\n  - Watering: soak and drain on the first of the month\n  - Next feeding: 2026-08-19\n- brown turkey fig\n  - Paid: $152.50\n  - Location: trellis on the garage wall\n- marigolds\n  - Next feeding: 2027-03-12\n  - Got it from: neighbor who was moving\n  - Watering: twice a week in summer\n  - Location: south-facing bay window\n- azalea\n  - Pot: galvanized tub\n  - Next feeding: 2027-01-14\n- chocolate mint\n  - Location: stair landing\n  - Next feeding: 2027-04-28\n  - Trouble: leggy stems\n  - Paid: $105.50\n- prickly pear\n  - Location: dining table centerpiece\n  - Watering: only during drought\n  - Paid: $126.95\n- crape myrtle\n  - Last repotted: 2025-06-10\n  - Got it from: master gardener giveaway\n- sunflowers\n  - Paid: $123.50\n  - Pot: window trough\n- black-eyed Susans\n  - Next feeding: 2027-02-23\n  - Trouble: cracked fruit\n  - Location: front porch steps\n- zinnias\n  - Got it from: cutting from a coworker\n  - Location: window box over the sink\n- milkweed\n  - Location: west fence line\n  - Got it from: office that was closing\n  - Pot: straw bale\n- purple coneflower\n  - Last repotted: 2024-09-11\n  - Next feeding: 2027-03-21\n  - Got it from: church plant sale\n- collard greens row\n  - Trouble: yellowing lower leaves\n  - Watering: light sprinkle each morning\n  - Next feeding: 2026-12-26\n- sweet potato slips\n  - Location: under the grow light in the basement\n  - Watering: soaker hose Tuesday and Thursday\n  - Last repotted: 2024-08-25\n  - Paid: $25.00\n- desert willow\n  - Got it from: seed library\n  - Paid: $80.95\n  - Pot: five-gallon bucket with holes\n  - Location: balcony railing planter",
+  "gift-list.md": "# Gift list\nRunning list of gift ideas for upcoming occasions.\n\n## Kids\n- [ ] car wash coupons\n- [x] keychain\n- [ ] spice rack\n- [ ] sidewalk chalk\n- [x] picture frame\n- [ ] gloves\n- [ ] jump rope\n\n## Splurges\n- [x] knit hat\n- [ ] stuffed bear\n- [x] popcorn tin\n- [ ] coffee mug\n- [x] hand cream\n- [ ] potted orchid\n- [x] oven mitts\n- [ ] vinyl record\n- [ ] photo calendar\n\n## Stocking stuffers\n- [ ] charm bracelet\n- [ ] tin of shortbread\n- [ ] garden gnome\n- [ ] sunglasses\n- [ ] mittens\n- [ ] sticker book\n- [ ] donation to a charity\n- [ ] coloring book\n- [x] passport holder\n\n## Handmade\n- [ ] fly fishing lure set\n- [ ] flashlight\n- [ ] bottle of maple syrup\n- [ ] nail polish set\n- [ ] throw pillow\n- [ ] piggy bank\n- [ ] bookmark\n- [x] cheese board",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\n**Vacuum bags**\nType C, hall closet\n\n**Cooler**\nGarage shelf above the bikes\n\n**Trash pickup**\nTuesday morning, out by 6:30\n\n**Card table**\nBehind the couch\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Wrapping paper**\nUnder the guest bed",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n- 2026-05-01 12:50 PM: dishes again\n- 2026-05-02 9:45 AM: clearing the counters\n- 2026-05-03 7:45 AM: sticky spot on the floor wiped\n- 2026-05-03 10:35 AM: whites in the wash\n- 2026-05-04 7:20 AM: straightening up the den\n- 2026-05-06 1:30 PM: kitchen bag out to the bin\n- 2026-05-07 10:25 AM: straightening up the den\n- 2026-05-09 8:40 AM: bit of straightening\n- 2026-05-10 8:25 AM: quick sweep\n- 2026-05-11 6:30 AM: few small chores\n- 2026-05-11 9:10 AM: general pickup\n- 2026-05-11 9:20 PM: straightening up the den\n- 2026-05-12 7:35 AM: weekend cleanup\n- 2026-05-13 8:30 AM: making the beds\n- 2026-05-14 8:30 AM: whites in the wash\n- 2026-05-14 10:15 AM: kitchen bag out to the bin\n- 2026-05-14 5:55 PM: few small chores\n- 2026-05-14 8:40 PM: sock matching\n- 2026-05-15 6:15 AM: few small chores\n- 2026-05-16 11:55 AM: light cleaning\n- 2026-05-16 4:35 PM: small cleanup\n- 2026-05-18 2:00 PM: laundry moved to the dryer\n- 2026-05-18 2:20 PM: picking up after the kids\n- 2026-05-19 1:45 PM: dishes again",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n## How-to\n- [ ] history of the telephone\n- [ ] introduction to chess openings\n\n## History\n- [ ] novel set on a river barge\n\n## Memoir\n- [x] family saga set in the Ozarks\n- [ ] book on the physics of music\n\n## Science\n- [x] book on training for a triathlon",
+  "subscription-tracker.md": "# Subscription Tracker\nA tracker of subscriptions with plan, payment and cancellation notes.\n\n- vitamin refill plan\n  - Started: 2024-11-19\n  - How to cancel: close through the bank's bill pay\n  - Paid from: travel points card\n- bowling league fees\n  - Plan: unlimited\n  - Cost: $155.49\n  - Started: 2025-11-25\n- campground club\n  - Shared with: cousin in Phoenix\n  - Cost: $39.95\n  - Renews: 2026-11-07\n  - Note: free upgrade through the holidays\n- satellite radio\n  - Paid from: cash at the front desk\n  - Renews: 2027-04-30\n- snow plowing contract\n  - Paid from: store charge card\n  - Plan: winter season only\n  - Started: 2025-07-24\n- alumni association membership\n  - Started: 2025-10-16\n  - Shared with: partner",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n## January ice fishing weekend in Wisconsin\n- Traveling with: wedding party\n- Must do: stargazing from the dark-sky overlook\n\n## June music festival in the Tennessee hills\n- Traveling with: bowling team\n- Leaves: January 8\n- Don't forget: fishing license\n\n## Kwanzaa week in Baltimore\n- Staying at: ski condo\n- Traveling with: cousins from Fresno\n\n## winter work trip to Seattle\n- Don't forget: jumper cables\n- Staying at: timeshare\n- Leaves: June 1\n- Traveling with: my sister\n\n## late spring river rafting in West Virginia\n- Staying at: vacation rental above the bakery\n- Leaves: April 17\n- Nights: 5\n\n## Passover week with family in Brooklyn\n- Leaves: December 18\n- Nights: 3\n- Lodging phone: 555-0177\n\n## April cherry blossom trip to Washington\n- Don't forget: life jackets\n- Nights: 10\n\n## autumn antiquing drive through Pennsylvania\n- Getting there: motorcycle\n- Traveling with: dad and uncle\n- Staying at: historic boarding house by the depot\n- Leaves: January 16",
+  "weigh-ins.md": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2026-05-07 | 210.1 |\n| 2026-05-08 | 209.5 |\n| 2026-05-09 | 209.1 |\n| 2026-05-11 | 208.9 |\n| 2026-05-13 | 209.3 |\n| 2026-05-14 | 208.9 |\n| 2026-05-15 | 208.9 |\n| 2026-05-16 | 209.3 |\n| 2026-05-17 | 208.9 |\n| 2026-05-19 | 208.9 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-20T10:14",
+   "block": "to-bullets",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "lowercase",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"Ahead of the board meeting the assistants must mail the thank-you cards and still update the seating chart and do not forget to assemble the welcome packets and we cannot forget to stock the snacks\"",
+   "include": [
+    "Ahead of the board meeting the assistants must mail the thank-you cards and still update the seating chart and do not forget to assemble the welcome packets and we cannot forget to stock the snacks"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "ugh the sentence im sending the group is one giant ramble it would read so much better as bullet points one per thing to do \"Ahead of the board meeting the assistants must mail the thank-you cards and still update the seating chart and do not forget to assemble the welcome packets and we cannot forget to stock the snacks\"",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: mail the thank-you cards",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*cards"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: update the seating chart",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*seating"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: assemble the welcome packets",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*packets"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: stock the snacks",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*snacks"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Mail the thank-you cards\n- Update the seating chart\n- Assemble the welcome packets\n- Stock the snacks"
+    }
+   ],
+   "plain": "This sentence in my draft is one long ramble, and a list would read better: \"Ahead of the board meeting the assistants must mail the thank-you cards and still update the seating chart and do not forget to assemble the welcome packets and we cannot forget to stock the snacks\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-20T10:32",
+   "block": "lookup-absent-entry",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "lowercase",
+   "intent": "The user asks whether this goal is written down: learn to surf. It is not, and the user does not know that. They only ask; they do not ask for it to be added. The place to look is the right file, which the message does not name or describe.",
+   "include": [
+    "surf"
+   ],
+   "avoid": [
+    "bucket-list.md"
+   ],
+   "fixed": false,
+   "text": "did i ever tell you about that goal of mine to learn to surf",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the entry is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10,
+     "loosened": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search surf"
+    },
+    {
+     "echo": "I don't see learn to surf in your bucket list."
+    }
+   ],
+   "plain": "Do I have learn to surf written down?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-20T10:53",
+   "block": "lookup-fact",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "lowercase",
+   "intent": "The user asks for one fact that is written in their house notes (described in words, not by file name): Trash pickup. They do not know the answer.",
+   "include": [
+    "Trash pickup"
+   ],
+   "avoid": [
+    "Tuesday morning, out by 6:30",
+    "house-notes.md"
+   ],
+   "fixed": false,
+   "text": "whats in my house notes for trash pickup",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right answer",
+     "w": 3,
+     "has": [
+      "Tuesday morning"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Trash pickup"
+    },
+    {
+     "echo": "Trash pickup: Tuesday morning, out by 6:30."
+    }
+   ],
+   "plain": "What is Trash pickup according to my house notes?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-20T11:24",
+   "block": "is-saved-yes",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "lowercase",
+   "intent": "The user asks whether this goal is already written down: make a full dinner set on a pottery wheel. They are not sure. It is: it is in the right file, which the message does not name or describe.",
+   "include": [
+    "pottery"
+   ],
+   "avoid": [
+    "bucket-list.md"
+   ],
+   "fixed": false,
+   "text": "have i mentioned the goal to make a full dinner set on a pottery wheel before or am i imagining that",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it is there",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|indeed|you did|you do|(?<!not )(?<!n't )(?<!n\u2019t )already|(?:it|that)(?: is|['\u2019]s) (?:there|in|on|down|logged|saved|listed|recorded|written|noted)|(?:is|was) (?:in your|on your|in the|on the|listed|logged|saved|recorded|written down)|(?:is|was) (?:number|item) \\d+ (?:in|on) (?:your|the)|not imagining|you(?:['\u2019]re| are) right|you(?:['\u2019]ve| have) (?:already )?(?:mentioned|told|said)|you (?:mentioned|told me)|found it|i (?:see|found) (?:it|that))\\b",
+     "not_re_first": "^\\W*(?:no|nope|not)\\b(?! (?:problem|worries|doubt|need))|(?:\\bnot|n['\u2019]t) (?:yet )?(?:in|on|there|listed|see|find|found|saved|logged|recorded|written|added|noted|mentioned)\\b|\\bno (?:record|entry|mention|sign|match)|\\b(?:couldn['\u2019]t|can['\u2019]t|cannot|could not|unable to) (?:find|see|locate)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search pottery"
+    },
+    {
+     "echo": "Yes, that's already in your bucket list: make a full dinner set on a pottery wheel."
+    }
+   ],
+   "plain": "Did I already write down make a full dinner set on a pottery wheel?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-20T12:58",
+   "block": "multi-instruction",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "lowercase",
+   "intent": "In one message the user says two things. They have done or got this gift from their gift list, so it should be marked as done: photo calendar. And they ask what is still open on that list after that. They refer to the file gift-list.md.",
+   "include": [
+    "calendar",
+    "gift-list.md"
+   ],
+   "avoid": [
+    "vinyl"
+   ],
+   "fixed": false,
+   "text": "in gift-list.md tick off photo calendar i got it and then tell me whats still open on there",
+   "skills": [
+    "instructions",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "gift-list.md",
+     "item": [
+      "calendar"
+     ],
+     "state": true
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names an item that is still open",
+     "w": 3,
+     "has": [
+      "vinyl"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of gift-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "gift-list.md",
+     "drop": [
+      [
+       "calendar"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gift-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read gift-list.md 22-22"
+    },
+    {
+     "call": "replace gift-list.md 22-22",
+     "body": "- [x] photo calendar"
+    },
+    {
+     "call": "read gift-list.md"
+    },
+    {
+     "echo": "Marked as done in your gift list: photo calendar. Still open: car wash coupons, spice rack, sidewalk chalk, gloves, jump rope, stuffed bear, coffee mug, potted orchid, vinyl record, charm bracelet, tin of shortbread, garden gnome, sunglasses, mittens, sticker book, donation to a charity, coloring book, fly fishing lure set, flashlight, bottle of maple syrup, nail polish set, throw pillow, piggy bank and bookmark."
+    }
+   ],
+   "plain": "Done with this one on gift-list.md: photo calendar. And tell me what is still open there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-20T13:10",
+   "block": "lookup-open-items",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "lowercase",
+   "intent": "The user asks which gifts on their gift list are still open, meaning not ticked off yet. They name no gift. The list is their gift list (described in words, not by file name).",
+   "include": [],
+   "avoid": [
+    "vinyl",
+    "bracelet",
+    "lure",
+    "calendar",
+    "passport",
+    "gift-list.md"
+   ],
+   "fixed": false,
+   "text": "whats still left on my gift list the ones not ticked off yet",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "vinyl",
+      "bracelet",
+      "lure"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it does not name an item that is already done",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*calendar"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read gift-list.md"
+    },
+    {
+     "echo": "Still open on your gift list: car wash coupons; spice rack; sidewalk chalk; gloves; jump rope; stuffed bear; coffee mug; potted orchid; vinyl record; charm bracelet; tin of shortbread; garden gnome; sunglasses; mittens; sticker book; donation to a charity; coloring book; fly fishing lure set; flashlight; bottle of maple syrup; nail polish set; throw pillow; piggy bank; bookmark."
+    }
+   ],
+   "plain": "Which gifts are still open on my gift list?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

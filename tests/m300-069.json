@@ -1,0 +1,105 @@
+{
+ "id": "m300-069",
+ "seed": 1163357988,
+ "now": "2027-05-22T07:51",
+ "plan": {
+  "trap": "none",
+  "voice": "indirect-polite",
+  "start_files": 3,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "learning-goals",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\nMirror tilt: Dips in reverse\nBike rack: Hitch mount, 1.25 inch receiver\nDome light: Middle position\nRattle: Heat shield, harmless\nLicense plate frame: Plain black\nHeated seats: Low setting only\nFirst aid pouch: Glove compartment\nRear defrost: Shuts off after fifteen minutes\nUmbrella: Under the passenger seat\nCargo cover: Stored in the basement\nFloor mats: Rubber set from November through April\nPhone mount: Vent clip, right of the wheel\nChild locks: Off since the kids got older\nCharging cable: Console bin\nCruise control: Stalk on the right\nTrailer wiring: Four-pin flat connector\nWax: Twice a year\nSeat memory: Position one is mine\nVacuum: Coin machine at the wash\nAir freshener: None, gives me a headache\nPaper towels: Cargo area",
+  "learning-list.md": "# Learning list\nWhat I plan to learn next.\n\n- [ ] composting",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n## Finances\n- [ ] scrub bathtub\n- [ ] change bed sheets\n\n## Home\n- [ ] return phone call from school\n- [x] pay water bill\n\n## Family\n- [ ] plan weekly meals\n- [ ] refill soap dispensers\n\n## Personal\n- [x] charge camera battery"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-22T07:51",
+   "block": "tick-item",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "indirect-polite",
+   "intent": "The user has done or got this skill from their learning list: composting. It should be marked as done. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "composting"
+   ],
+   "avoid": [
+    "learning-list.md"
+   ],
+   "fixed": false,
+   "text": "The frost on the windows this morning was quite a sight, if you'll pardon my mentioning it. Oh, and, if I may slip this in, I have at last learned composting, that skill I had been hoping to pick up; I believe I can call it done.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "learning-list.md",
+     "item": [
+      "composting"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of learning-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "learning-list.md",
+     "drop": [
+      [
+       "composting"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "learning-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read learning-list.md 4-4"
+    },
+    {
+     "call": "replace learning-list.md 4-4",
+     "body": "- [x] composting"
+    },
+    {
+     "echo": "Marked as done in your learning list: composting."
+    }
+   ],
+   "plain": "Done with this one: composting.",
+   "worded": true
+  }
+ ]
+}

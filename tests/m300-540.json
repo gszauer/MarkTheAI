@@ -1,0 +1,115 @@
+{
+ "id": "m300-540",
+ "now": "2029-03-02T10:29",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "r_sections"
+  ],
+  "person": "Sami, a barista living in a village",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "mill-bridge-picnic.md": "# Picnic by Mill Bridge\nPlans for Sami and Nessa’s picnic after the Saturday shift in Little Wren.\n\n## When and where\n- Meet Nessa outside the cafe at 1:40 PM on 2029-03-03\n- Take the footpath to the bench on the willow side of Mill Bridge\n\n## Food\n- Ask Mo to save two cheese scones before the morning rush\n- Fill the blue flask with coffee just before locking up\n\n## Bring\n- Old wool blanket from the hall peg\n- A tea towel to wrap the mugs in",
+  "choir.md": "# Village choir\nNotes for Sami’s first Thursday practice at the chapel.\n\n- Use the side door by the yew tree\n- Bea said to sit with the altos\n- Bring a pencil for marking the music\n- Ask Bea for a copy of The Water Is Wide"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-03-02T10:29",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you add a couple of things to the Mill Bridge picnic page? Nessa’s bringing apple slices, which is good because those scones are basically lunch on their own but I always fancy something sweet after, and remind me to bring the little folding knife from the kitchen drawer. I know the apples will already be sliced, I just want something to cut the scones with so we don’t get crumbs all over the blanket like last time.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- Nessa’s bringing apple slices: there",
+     "w": 3,
+     "file": "mill-bridge-picnic.md",
+     "re": "^\\s*[-*+]\\s+(?=.*\\bnessa’s)(?=.*\\bbringing).*$"
+    },
+    {
+     "type": "line",
+     "desc": "- Little folding knife from the kitchen drawer: there",
+     "w": 3,
+     "file": "mill-bridge-picnic.md",
+     "re": "^\\s*[-*+]\\s+(?=.*\\blittle)(?=.*\\bfolding).*$"
+    },
+    {
+     "type": "line",
+     "desc": "mill-bridge-picnic.md has 8 list and table lines",
+     "w": 2,
+     "file": "mill-bridge-picnic.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "mill-bridge-picnic.md",
+     "patterns": [
+      "^\\s*#{1,3}\\s*When\\ and\\ where\\s*$",
+      "^\\s*[-*+]\\s+Meet\\ Nessa\\ outside\\ the\\ cafe\\ at\\ 1:40\\ PM\\ on\\ 2029\\-03\\-03\\s*$",
+      "^\\s*[-*+]\\s+Take\\ the\\ footpath\\ to\\ the\\ bench\\ on\\ the\\ willow\\ side\\ of\\ Mill\\ Bridge\\s*$",
+      "^\\s*#{1,3}\\s*Food\\s*$",
+      "^\\s*[-*+]\\s+Ask\\ Mo\\ to\\ save\\ two\\ cheese\\ scones\\ before\\ the\\ morning\\ rush\\s*$",
+      "^\\s*[-*+]\\s+Fill\\ the\\ blue\\ flask\\ with\\ coffee\\ just\\ before\\ locking\\ up\\s*$",
+      "^\\s*[-*+]\\s+(?=.*\\bnessa’s)(?=.*\\bbringing).*$",
+      "^\\s*#{1,3}\\s*Bring\\s*$",
+      "^\\s*[-*+]\\s+Old\\ wool\\ blanket\\ from\\ the\\ hall\\ peg\\s*$",
+      "^\\s*[-*+]\\s+A\\ tea\\ towel\\ to\\ wrap\\ the\\ mugs\\ in\\s*$",
+      "^\\s*[-*+]\\s+(?=.*\\blittle)(?=.*\\bfolding).*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "mill-bridge-picnic.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read mill-bridge-picnic.md"
+    },
+    {
+     "call": "append mill-bridge-picnic.md",
+     "body": "- Little folding knife from the kitchen drawer"
+    },
+    {
+     "call": "insert mill-bridge-picnic.md 10",
+     "body": "- Nessa’s bringing apple slices"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

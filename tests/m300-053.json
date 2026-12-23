@@ -1,0 +1,136 @@
+{
+ "id": "m300-053",
+ "seed": 704613768,
+ "now": "2027-10-14T17:22",
+ "plan": {
+  "trap": "none",
+  "voice": "chatty",
+  "start_files": 13,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "bucket-list",
+   "car-log",
+   "car-reference",
+   "doctor-questions",
+   "garden",
+   "gift-ideas",
+   "medication",
+   "music-practice",
+   "plants",
+   "reading-sessions",
+   "shopping",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.\n\n## Creative\n- [ ] try a polar plunge\n- [ ] pick apples at an orchard\n\n## Skills\n- [ ] walk a labyrinth\n- [x] see a bald eagle in the wild\n\n## Family\n- [ ] see a play outdoors\n- [ ] send a message in a bottle\n\n## Travel\n- [ ] see a covered bridge\n- [ ] pet a stingray",
+  "doctor-visit.md": "# Doctor visit\nTopics to cover at the doctor's office.\n\n1. next appointment date\n2. dry eyes from screens\n3. bruising easily\n4. updated medication list\n5. advance directive paperwork\n6. telehealth follow-up option\n7. probiotic recommendation\n8. step count goal\n9. blood donor eligibility\n10. salt intake\n11. calcium chews",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n## 2027-10-11\n- supplement with a snack\n\n## 2027-10-12\n- meds before leaving for work\n\n## 2027-10-13\n- dose with a full glass of water\n- weekend dose after sleeping in",
+  "garage-record.md": "# Garage record\nService history and fuel for my car.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-10-08 | fill-up before the holiday | 248.50 |\n| 2027-10-08 | fill-up | 272.50 |\n| 2027-10-10 | gas before the ferry | 217.00 |\n| 2027-10-11 | minor garage labor | 56.50 |\n| 2027-10-13 | fluids topped up at home | 478.50 |\n| 2027-10-13 | misc parts from the auto store | 89.00 |",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n## 2027-09-28\n- few weeds pulled by hand\n\n## 2027-09-29\n- watering the pots\n\n## 2027-09-30\n- watering while on the phone\n- watering the pots\n- watering while on the phone\n\n## 2027-10-01\n- cleanup of spent plants\n\n## 2027-10-03\n- little bit of everything\n- hose repair\n\n## 2027-10-04\n- bucket of weeds to the bin\n\n## 2027-10-05\n- sweeping the walkway\n\n## 2027-10-06\n- filling the watering cans\n\n## 2027-10-07\n- watering after the dry spell\n\n## 2027-10-09\n- bed edges tidied\n- quick look for pests\n\n## 2027-10-10\n- filling the watering cans\n- shed tidying\n- morning walk-through\n- sweeping the walkway\n- bags of clippings hauled out\n\n## 2027-10-11\n- quick weeding\n\n## 2027-10-12\n- glove and tool shopping\n\n## 2027-10-13\n- general yard work",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n## Handmade\n- [ ] tin of shortbread\n- [ ] car wash coupons\n- [x] cozy sweater\n- [ ] jump rope\n\n## Experiences\n- [ ] nail polish set\n- [ ] gloves\n- [ ] stuffed bear\n- [x] throw pillow\n\n## Splurges\n- [ ] flashlight\n- [ ] donation to a charity\n- [ ] flower bouquet\n- [ ] playing cards\n\n## Stocking stuffers\n- [x] kite\n- [x] cheese board\n- [ ] sticker book\n- [ ] coloring book",
+  "green-things.md": "# Green Things\nA reference for the plants I am trying to keep alive.\n\n- milkweed\n  - Trouble: aphids on new growth\n  - Next feeding: 2028-08-10\n- azalea\n  - Location: laundry room counter\n  - Last repotted: 2026-03-14\n  - Got it from: flea market\n- agave\n  - Got it from: friend's wedding favor\n  - Next feeding: 2027-12-29\n  - Pot: galvanized tub\n  - Watering: sprinkler zone four\n- chocolate mint\n  - Trouble: root rot scare\n  - Last repotted: 2026-11-14\n  - Got it from: tent sale in the mall parking lot\n  - Pot: white plastic self-waterer\n- okra\n  - Last repotted: 2027-04-28\n  - Got it from: grocery store checkout\n  - Pot: fabric grow bag\n- marigolds\n  - Next feeding: 2028-01-26\n  - Pot: resin pot on casters\n  - Trouble: rust spots\n- dwarf apple tree\n  - Trouble: black spot\n  - Next feeding: 2028-06-01\n  - Watering: twice a week in summer\n  - Location: stair landing\n- garlic chives\n  - Pot: window trough\n  - Trouble: fungus gnats\n  - Next feeding: 2028-09-03\n  - Watering: every nine days in winter\n- desert willow\n  - Trouble: mealybugs\n  - Got it from: school fundraiser\n  - Watering: after the moisture meter reads two\n- black-eyed Susans\n  - Paid: $59.95\n  - Next feeding: 2028-06-02\n  - Location: cold frame behind the shed\n- creeping thyme\n  - Watering: evening can of water at the roots\n  - Got it from: botanical garden gift shop\n  - Paid: $157.99\n  - Trouble: gophers\n- zinnias\n  - Next feeding: 2028-05-10\n  - Location: hanging basket by the back door\n  - Trouble: thrips\n  - Paid: $48.50\n- prickly pear\n  - Got it from: neighbor who was moving\n  - Trouble: frost damage",
+  "reading.md": "# Reading\nRecord of my reading sessions.\n\n- 2027-10-04 5:20 PM: lunch-hour pages\n- 2027-10-05 7:55 AM: introduction and preface\n- 2027-10-05 8:30 PM: middle chapters at a good pace\n- 2027-10-06 2:55 PM: another chapter down\n- 2027-10-07 7:45 AM: pages at the coffee shop\n- 2027-10-07 9:20 AM: weekend reading catch-up\n- 2027-10-07 6:35 PM: reading past bedtime\n- 2027-10-08 12:10 PM: reading while dinner cooked\n- 2027-10-09 12:45 PM: reading on the back steps\n- 2027-10-09 10:00 PM: reading at the campsite\n- 2027-10-10 10:55 AM: introduction and preface\n- 2027-10-11 8:35 AM: reading on the back steps\n- 2027-10-11 2:15 PM: reading on my break\n- 2027-10-11 9:50 PM: dent in the paperback\n- 2027-10-13 10:20 AM: start of a new book\n- 2027-10-13 4:55 PM: prologue and first chapter",
+  "store-run.md": "# Store run\nRunning list of things we are out of.\n\n## Dairy\n- [ ] almonds\n- [ ] pretzels\n\n## Pantry\n- [ ] root beer\n- [x] kosher salt\n\n## Household\n- [x] tissues\n- [x] coffee filters\n\n## Produce\n- [ ] cinnamon",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n## Work\n- [ ] file receipts\n- [ ] pay rent\n- [ ] pack gym bag\n- [ ] empty dishwasher\n- [ ] charge camera battery\n\n## Finances\n- [ ] clean out car trunk\n- [ ] text babysitter\n- [ ] write grocery list\n- [ ] make dinner reservation\n- [ ] set alarm for early flight\n\n## Family\n- [x] brush the cat\n- [ ] organize spice rack\n- [x] plan weekly meals\n- [ ] dust bookshelves\n- [ ] feed sourdough starter\n\n## Personal\n- [ ] read one chapter\n- [x] balance checkbook\n- [ ] pull weeds\n- [ ] buy stamps",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2027-10-15 6:05 PM: meeting at work\n- 2027-10-18 11:00 AM: movie with the kids\n- 2027-10-19 8:50 AM: follow-up visit\n- 2027-10-21 4:10 PM: visit with the neighbors\n- 2027-10-21 6:45 PM: breakfast with the team",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\nSeat memory: Position one is mine\nLicense plate frame: Plain black\nCharging cable: Console bin\nBumper sticker: Only the park pass decal\nFloor mats: Rubber set from November through April\nWax: Twice a year\nCargo cover: Stored in the basement",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n- 2027-07-19 6:45 AM: tuning and a few songs\n- 2027-07-19 4:05 PM: play-along with recordings\n- 2027-07-20 8:45 PM: intonation work\n- 2027-07-22 12:10 PM: lesson homework\n- 2027-07-23 6:35 AM: hard part again\n- 2027-07-24 9:00 AM: longer weekend practice\n- 2027-07-24 12:50 PM: longer weekend practice\n- 2027-07-26 8:40 AM: bridge section again\n- 2027-07-26 5:25 PM: playing for the cat\n- 2027-07-27 8:45 AM: review of last week's lesson material\n- 2027-07-28 8:15 PM: bridge section again\n- 2027-07-28 8:30 PM: morning practice\n- 2027-07-28 9:45 PM: finger warm-ups\n- 2027-07-29 10:45 AM: morning practice\n- 2027-07-30 12:30 PM: short session with tired hands\n- 2027-07-30 2:15 PM: practice after work\n- 2027-07-31 2:25 PM: evening practice\n- 2027-08-01 2:55 PM: slow pick through a new piece\n- 2027-08-02 6:20 PM: practice before the lesson\n- 2027-08-03 10:10 PM: practice during nap time\n- 2027-08-04 10:20 PM: slow pick through a new piece\n- 2027-08-05 7:00 PM: tuning and a few songs\n- 2027-08-06 8:35 PM: run-through of the usual set\n- 2027-08-07 1:40 PM: playing for the cat\n- 2027-08-07 7:15 PM: play-along with recordings\n- 2027-08-08 7:35 AM: intonation work\n- 2027-08-08 12:55 PM: memorizing work\n- 2027-08-08 4:45 PM: bridge section again\n- 2027-08-09 8:20 AM: focus on dynamics\n- 2027-08-10 7:25 AM: practice before dinner\n- 2027-08-10 12:50 PM: favorite songs with no plan\n- 2027-08-11 12:50 PM: run-through with mistakes\n- 2027-08-13 11:15 AM: practice with headphones on\n- 2027-08-13 6:00 PM: easy pieces only\n- 2027-08-14 7:20 AM: morning practice\n- 2027-08-14 11:30 AM: cleanup of the ending\n- 2027-08-16 10:00 AM: easy pieces only\n- 2027-08-17 9:35 AM: lesson homework\n- 2027-08-19 2:25 PM: first try at a new song\n- 2027-08-19 6:05 PM: beginner book exercises\n- 2027-08-19 8:25 PM: late practice kept quiet\n- 2027-08-20 2:05 PM: easy pieces only\n- 2027-08-22 8:15 AM: practice with headphones on\n- 2027-08-22 8:45 AM: run-through of the usual set\n- 2027-08-22 9:50 PM: timing work\n- 2027-08-23 6:15 AM: practice before the lesson\n- 2027-08-23 2:30 PM: play-along with recordings\n- 2027-08-23 2:55 PM: rhythm clapping\n- 2027-08-25 11:20 AM: next page of the technique book\n- 2027-08-27 11:30 AM: repertoire review\n- 2027-08-29 9:50 AM: session with a friend\n- 2027-08-30 11:35 AM: easy pieces only\n- 2027-08-31 10:40 PM: slow practice with clean notes\n- 2027-09-01 6:25 AM: practice in the garage\n- 2027-09-01 7:40 AM: old pieces from memory\n- 2027-09-01 2:20 PM: posture and hand position\n- 2027-09-03 1:55 PM: review of last week's lesson material\n- 2027-09-04 10:45 AM: memorizing work\n- 2027-09-05 8:15 AM: quick warm-up\n- 2027-09-05 9:05 AM: memorizing work\n- 2027-09-05 5:50 PM: practice with headphones on\n- 2027-09-06 6:30 PM: practice after work\n- 2027-09-06 6:50 PM: evening practice\n- 2027-09-07 7:50 AM: focus on dynamics\n- 2027-09-08 10:35 AM: timing work\n- 2027-09-08 11:35 AM: beginner book exercises\n- 2027-09-09 1:20 PM: posture and hand position\n- 2027-09-10 1:20 PM: repertoire review\n- 2027-09-10 5:45 PM: play-along with recordings\n- 2027-09-10 7:45 PM: bridge section again\n- 2027-09-11 11:40 AM: review of last week's lesson material\n- 2027-09-12 6:40 PM: noodling around\n- 2027-09-13 7:45 AM: session with a friend\n- 2027-09-13 8:50 AM: easy pieces only\n- 2027-09-13 9:55 AM: morning practice\n- 2027-09-14 7:35 AM: run-through with mistakes\n- 2027-09-14 4:30 PM: practice in the garage\n- 2027-09-14 9:30 PM: lazy practice\n- 2027-09-16 7:30 AM: half session with interruptions\n- 2027-09-16 9:05 AM: practice with headphones on\n- 2027-09-17 2:45 PM: session with a friend\n- 2027-09-17 5:45 PM: rhythm clapping\n- 2027-09-18 6:50 AM: short session with tired hands\n- 2027-09-18 11:25 AM: rhythm clapping\n- 2027-09-20 4:05 PM: morning practice\n- 2027-09-20 5:20 PM: counting out loud\n- 2027-09-21 10:40 AM: tuning and a few songs\n- 2027-09-21 11:15 AM: run-through of the usual set\n- 2027-09-22 12:15 PM: focus on dynamics\n- 2027-09-22 4:20 PM: rhythm clapping\n- 2027-09-24 6:35 AM: hard part again\n- 2027-09-24 1:55 PM: counting out loud\n- 2027-09-24 2:40 PM: practice during nap time\n- 2027-09-24 7:15 PM: first try at a new song\n- 2027-09-24 7:55 PM: practice during nap time\n- 2027-09-25 8:20 AM: practice before dinner\n- 2027-09-27 9:50 PM: run-through with mistakes\n- 2027-09-28 6:45 PM: lazy practice\n- 2027-09-29 5:50 PM: easy pieces only\n- 2027-09-30 10:50 AM: memorizing work\n- 2027-10-02 7:30 AM: focus on dynamics\n- 2027-10-03 8:50 AM: longer weekend practice\n- 2027-10-04 8:45 AM: playing for the cat\n- 2027-10-04 10:10 AM: evening practice\n- 2027-10-04 8:45 PM: bridge section again\n- 2027-10-04 10:45 PM: practice after work\n- 2027-10-05 8:00 AM: longer weekend practice\n- 2027-10-06 9:45 AM: evening practice\n- 2027-10-06 9:50 AM: practice before dinner\n- 2027-10-06 1:35 PM: evening practice\n- 2027-10-07 6:00 PM: slow pick through a new piece\n- 2027-10-08 4:25 PM: run-through of the usual set\n- 2027-10-09 10:50 AM: session with a friend\n- 2027-10-09 4:45 PM: quiet practice on the porch\n- 2027-10-11 9:35 AM: hard part again\n- 2027-10-11 11:15 AM: practice before dinner\n- 2027-10-11 6:50 PM: session with a friend\n- 2027-10-11 9:50 PM: quick warm-up\n- 2027-10-11 10:20 PM: half session with interruptions\n- 2027-10-13 5:10 PM: finger warm-ups"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-14T17:22",
+   "block": "log-no-time",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "chatty",
+   "intent": "The user had or did this practice session this afternoon: sonatina first movement. It is over, and they give no clock time, only \"this afternoon\". They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "sonatina",
+    "this afternoon"
+   ],
+   "avoid": [
+    "woodshed.md"
+   ],
+   "fixed": false,
+   "text": "One of those cozy grey days today, where the light never really shifts, you know? I did manage to get some practice in this afternoon, though. Worked on the sonatina first movement, and now I'm just sitting here watching the rain.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "woodshed.md",
+     "has": [
+      "sonatina"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-10-14",
+     "w": 2,
+     "file": "woodshed.md",
+     "has": [
+      "sonatina",
+      "2027-10-14"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "woodshed.md",
+     "has": [
+      "sonatina"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of woodshed.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "woodshed.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "woodshed.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append woodshed.md",
+     "body": "- 2027-10-14: sonatina first movement"
+    },
+    {
+     "echo": "Saved to your woodshed: sonatina first movement."
+    }
+   ],
+   "plain": "I had this this afternoon, please log it: sonatina first movement.",
+   "worded": true
+  }
+ ]
+}

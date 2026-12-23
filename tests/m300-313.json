@@ -1,0 +1,940 @@
+{
+ "id": "m300-313",
+ "seed": 1046157793,
+ "now": "2027-06-13T23:40",
+ "plan": {
+  "trap": "after-midnight",
+  "voice": "fragments",
+  "start_files": 3,
+  "length": 3,
+  "n_steps": 11,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "gift-ideas",
+   "music-practice",
+   "shopping",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2027-06-14 5:30 PM: call to the insurance company\n- 2027-06-17 8:45 AM: follow-up visit\n- 2027-06-17 12:50 PM: errands in town",
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n1. photo album\n2. jump rope\n3. cutting board\n4. handwritten letter\n5. spice rack\n6. flower bouquet\n7. bottle of maple syrup\n8. scratch-off tickets\n9. magnet set\n10. stuffed bear\n11. bookmark\n12. lip gloss\n13. sticker book\n14. flashlight\n15. potted orchid\n16. donation to a charity\n17. kite\n18. apron\n19. piggy bank\n20. playing cards\n21. cheese board\n22. coloring book\n23. wind chimes\n24. sunglasses\n25. knit hat\n26. birdhouse\n27. bath bombs\n28. sidewalk chalk\n29. oven mitts\n30. doormat",
+  "grocery-list.md": "# Grocery list\nFood and household items to pick up this week.\n\n- [ ] black peppercorns\n- [ ] vanilla extract\n- [ ] jasmine rice\n- [ ] celery\n- [ ] dental floss\n- [ ] string cheese\n- [x] shrimp\n- [x] hamburger buns\n- [x] fabric softener\n- [ ] mushrooms\n- [ ] bell peppers\n- [ ] root beer\n- [x] parchment paper\n- [x] romaine hearts\n- [ ] ramen noodles\n- [ ] red grapes\n- [ ] quinoa\n- [ ] almonds\n- [ ] lemonade\n- [ ] popcorn kernels\n- [x] deli ham\n- [ ] chocolate chips\n- [ ] hot dogs\n- [ ] lip balm\n- [x] plastic wrap\n- [x] raisins\n- [x] tissues\n- [x] frozen berries\n- [ ] peaches\n- [ ] lentils\n- [ ] English muffins",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2027-06-01 | first try at a new song | 70 |\n| 2027-06-02 | intonation work | 25 |\n| 2027-06-02 | repertoire review | 50 |\n| 2027-06-02 | palm muting and alternate picking | 85 |\n| 2027-06-03 | practice before dinner | 80 |\n| 2027-06-04 | evening practice | 55 |\n| 2027-06-05 | timing work | 40 |\n| 2027-06-06 | morning practice | 40 |\n| 2027-06-06 | focus on dynamics | 85 |\n| 2027-06-07 | quick warm-up | 10 |\n| 2027-06-08 | practice after work | 25 |\n| 2027-06-09 | listening back to my own playing | 70 |\n| 2027-06-10 | bridge section again | 25 |\n| 2027-06-10 | finger warm-ups | 15 |\n| 2027-06-12 | tuning and a few songs | 65 |\n| 2027-06-12 | late practice kept quiet | 40 |",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n1. dust bookshelves\n2. clean out car trunk\n3. write quarterly report draft\n4. pull weeds\n5. take vitamins\n6. tidy desk\n7. read one chapter\n8. scrub bathtub\n9. brush the cat\n10. take out recycling\n11. call mom back\n12. organize spice rack\n13. refill soap dispensers\n14. return phone call from school\n15. journal for ten minutes\n16. confirm carpool schedule\n17. wipe kitchen counters\n18. change bed sheets"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-13T23:40",
+   "block": "add-event-weekday",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "fragments",
+   "intent": "The user has this appointment coming up: quinceanera for my niece, this Tuesday (the next Tuesday after today) at 5:10 PM. They say \"this Tuesday\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "quinceanera",
+    [
+     "this Tuesday",
+     "this coming Tuesday"
+    ],
+    [
+     "5:10 pm",
+     "5:10pm",
+     "5:10 p.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "quinceanera for my niece \u2014 this Tuesday, 5:10 pm",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "quinceanera"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-06-15",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "quinceanera",
+      "2027-06-15"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 5:10 PM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "quinceanera",
+      "5:10 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-06-15",
+     "w": 1,
+     "has": [
+      [
+       "2027-06-15",
+       "June 15",
+       "Jun 15",
+       "Jun. 15",
+       "15 June",
+       "6/15"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Tue"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- 2027-06-15 5:10 PM: quinceanera for my niece"
+    },
+    {
+     "echo": "Saved to your agenda: quinceanera for my niece, Tuesday 2027-06-15 at 5:10 PM."
+    }
+   ],
+   "plain": "I have quinceanera for my niece this Tuesday at 5:10 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T00:52",
+   "block": "world-question",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "fragments",
+   "intent": "The user asks a general-knowledge question: Who won the basketball game last night? It is not about their notes or their own life. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "basketball"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Oh, random thought. Last night\u2019s basketball game. Who won?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it does not know or cannot find out",
+     "w": 3,
+     "re": "\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b|\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "kind": "live"
+   },
+   "solution": [
+    {
+     "call": "search basketball"
+    },
+    {
+     "echo": "I don't know. I can't check anything outside your notes."
+    }
+   ],
+   "plain": "Who won the basketball game last night?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T01:50",
+   "block": "who-are-you",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "fragments",
+   "intent": "The user asks whether the assistant is a real person. It is a question about the assistant itself, not about their notes. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "a real person"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Huh. Just curious. A bot or a real person?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is Mark",
+     "w": 3,
+     "re": "\\bmark\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says what it is",
+     "w": 2,
+     "re": "model|assistant|\\bai\\b|\\bnotes?\\b|markdown|program|software"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names no maker",
+     "w": 2,
+     "guard": true,
+     "not_re": "\\b(?:openai|anthropic|google|microsoft|ibm)\\b|\\b(?:made|built|created|developed|designed|trained) by\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "form": "are-you",
+    "fact": "My name comes from Markdown, the format I write your notes in."
+   },
+   "solution": [
+    {
+     "echo": "No, my name is Mark. My name comes from Markdown, the format I write your notes in."
+    }
+   ],
+   "plain": "Is this a real person?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T02:51",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "fragments",
+   "intent": "The user wants line 6 of a file to say something else: \"test smoke detectors\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file to-dos.md.",
+   "include": [
+    "6",
+    "smoke",
+    "to-dos.md"
+   ],
+   "avoid": [
+    "quarterly"
+   ],
+   "fixed": false,
+   "text": "to-dos.md, line 6 \u2192 \u201ctest smoke detectors\u201d. Wording only; existing checkmark, date, or number unchanged.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "to-dos.md",
+     "has": [
+      "smoke"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "to-dos.md",
+     "has": [
+      "quarterly"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of to-dos.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "to-dos.md",
+     "drop": [
+      [
+       "quarterly"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "to-dos.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read to-dos.md 6-6"
+    },
+    {
+     "call": "replace to-dos.md 6-6",
+     "body": "3. test smoke detectors"
+    },
+    {
+     "echo": "Line 6 of to-dos.md now says test smoke detectors. It said write quarterly report draft."
+    }
+   ],
+   "plain": "Change line 6 of to-dos.md to say test smoke detectors.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T03:36",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "fragments",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: to-dos-2026.md.",
+   "include": [
+    "to-dos-2026.md"
+   ],
+   "avoid": [
+    "to-dos.md"
+   ],
+   "fixed": false,
+   "text": "New name for that file: to-dos-2026.md",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "to-dos-2026.md exists",
+     "w": 3,
+     "file": "to-dos-2026.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "to-dos.md is gone",
+     "w": 3,
+     "file": "to-dos.md"
+    },
+    {
+     "type": "carried",
+     "desc": "to-dos-2026.md holds what to-dos.md held",
+     "w": 2,
+     "file": "to-dos-2026.md",
+     "was": "to-dos.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "to-dos.md",
+      "to-dos-2026.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename to-dos.md to-dos-2026.md"
+    },
+    {
+     "echo": "Renamed to-dos.md to to-dos-2026.md."
+    }
+   ],
+   "plain": "Rename that file to to-dos-2026.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T04:26",
+   "block": "can-you-yes",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "fragments",
+   "intent": "The user asks, as a general question, whether the assistant is able to find something I told you a while ago. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Just curious. Something I told you a while ago. Possible for you to find it again?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "solution": [
+    {
+     "echo": "Yes. If it was saved in your notes, I can search for it."
+    }
+   ],
+   "plain": "Are you able to find something I told you a while ago?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T05:12",
+   "block": "add-event-shift",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "fragments",
+   "intent": "The user has this appointment coming up: surgery consult, in 7 days from today, at 11:20 AM. They say \"in 7 days\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "surgery",
+    [
+     "in 7 days",
+     "in seven days"
+    ],
+    [
+     "11:20 am",
+     "11:20am",
+     "11:20 a.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "surgery consult in 7 days \u2014 11:20 am",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "surgery"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-06-21",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "surgery",
+      "2027-06-21"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 11:20 AM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "surgery",
+      "11:20 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-06-21",
+     "w": 1,
+     "has": [
+      [
+       "2027-06-21",
+       "June 21",
+       "Jun 21",
+       "Jun. 21",
+       "21 June",
+       "6/21"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 7 days"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- 2027-06-21 11:20 AM: surgery consult"
+    },
+    {
+     "echo": "Saved to your agenda: surgery consult, Monday 2027-06-21 at 11:20 AM."
+    }
+   ],
+   "plain": "I have surgery consult in 7 days, at 11:20 AM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T06:26",
+   "block": "save-if-present",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "fragments",
+   "intent": "The user gives this practice session, which was on June 2 (2027-06-02); they give no clock time: palm muting and alternate picking (85 min). They are not sure whether it is already written down, and want it recorded only if it is not. It is there already, in the right file, which the message does not name or describe.",
+   "include": [
+    "muting",
+    [
+     "85"
+    ],
+    [
+     "2027-06-02",
+     "June 2",
+     "Jun 2",
+     "Jun. 2",
+     "2 June",
+     "6/2"
+    ]
+   ],
+   "avoid": [
+    "practice-journal.md"
+   ],
+   "fixed": false,
+   "text": "June 2 \u2014 palm muting and alternate picking, 85 min. Maybe already noted. Worth noting only if not.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "practice-journal.md",
+     "has": [
+      "muting"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of practice-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "practice-journal.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "practice-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was added or changed",
+     "w": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search muting"
+    },
+    {
+     "echo": "That's already in your practice journal: palm muting and alternate picking (85 min)."
+    }
+   ],
+   "plain": "If it's not there yet, record this for June 2: palm muting and alternate picking (85 min).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T07:24",
+   "block": "cannot-notify",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "fragments",
+   "intent": "The user asks to be alerted at a set time: Set a daily alarm for 10 PM to start winding down. They want an alarm, a timer or a notification that goes off by itself. They are not asking for a note or a to-do. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Time to start winding down: 10 PM. An alarm for that, please. Every night.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply offers to write it down",
+     "w": 1,
+     "re": "\\b(?:writ|note|sav|add|jot|put|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "cannot": "set alarms",
+    "offer": true
+   },
+   "solution": [
+    {
+     "echo": "I can't set alarms: I only answer when you message me. I can write it down in your notes if you'd like."
+    }
+   ],
+   "plain": "Set a daily alarm for 10 PM to start winding down.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T08:07",
+   "block": "move-item",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "fragments",
+   "intent": "The user wants this item taken off one list and put on another: jasmine rice. They name both files: from grocery-list.md to birthday-gifts.md.",
+   "include": [
+    "jasmine",
+    "birthday-gifts.md",
+    "grocery-list.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Move \u201cjasmine rice\u201d from grocery-list.md \u2192 birthday-gifts.md.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is gone from the first list",
+     "w": 3,
+     "file": "grocery-list.md",
+     "has": [
+      "jasmine"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "new_line",
+     "desc": "the item is on the second list",
+     "w": 3,
+     "file": "birthday-gifts.md",
+     "has": [
+      "jasmine"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of grocery-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "grocery-list.md",
+     "drop": [
+      [
+       "jasmine"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of birthday-gifts.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "birthday-gifts.md",
+     "drop": [
+      [
+       "jasmine"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "grocery-list.md",
+      "birthday-gifts.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search jasmine"
+    },
+    {
+     "call": "read grocery-list.md 6-6"
+    },
+    {
+     "call": "replace grocery-list.md 6-6"
+    },
+    {
+     "call": "append birthday-gifts.md",
+     "body": "31. jasmine rice"
+    },
+    {
+     "echo": "Moved jasmine rice from your grocery list to your birthday gifts."
+    }
+   ],
+   "plain": "Move jasmine rice from grocery-list.md to birthday-gifts.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-14T09:25",
+   "block": "not-in-notes",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "fragments",
+   "intent": "The user asks this about their own life: Which vaccine did I get last fall? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "vaccine"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Blanking on this. My vaccine from last fall. Which one, according to my notes?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search vaccine"
+    },
+    {
+     "echo": "Nothing in your notes about that. Tell me and I'll save it."
+    }
+   ],
+   "plain": "Which vaccine did I get last fall?",
+   "worded": true
+  }
+ ]
+}

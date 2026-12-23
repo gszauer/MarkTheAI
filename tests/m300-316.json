@@ -1,0 +1,134 @@
+{
+ "id": "m300-316",
+ "seed": 1483709908,
+ "now": "2027-12-05T10:34",
+ "plan": {
+  "trap": "crowded-day",
+  "voice": "rushed",
+  "start_files": 17,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "bucket-list",
+   "doctor-questions",
+   "exercise",
+   "food",
+   "gift-ideas",
+   "medication",
+   "music-practice",
+   "packing",
+   "pets",
+   "plants",
+   "shopping",
+   "symptoms",
+   "to-dos",
+   "trips",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n## Family\n- [x] learn to two-step\n- [x] go tubing down a river\n- [ ] make maple syrup from scratch\n- [ ] taste wine at a vineyard\n- [ ] go to a hockey game\n- [ ] see a play outdoors\n\n## Adventure\n- [ ] win a pie contest\n- [ ] fly first class once\n- [x] tour a state capitol\n- [ ] learn to make tamales\n- [ ] spend a night on a houseboat\n\n## Skills\n- [ ] see a drive-in movie\n- [ ] see a bald eagle in the wild\n- [ ] go ice fishing\n- [ ] ride a tandem bicycle\n- [ ] go on a silent retreat\n- [ ] milk a cow\n\n## Travel\n- [ ] win a trivia night\n- [ ] walk a labyrinth\n- [ ] ride a ferris wheel at night\n- [ ] ride in a helicopter\n- [ ] pan for gold",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n- 2027-11-12 2:00 PM: pills after the shower\n- 2027-11-13 8:55 PM: late dose after forgetting\n- 2027-11-14 3:25 PM: meds on the road\n- 2027-11-15 6:55 AM: late-night dose\n- 2027-11-15 9:40 AM: late-night dose\n- 2027-11-15 7:50 PM: evening meds an hour late\n- 2027-11-16 6:55 PM: bedtime dose\n- 2027-11-17 8:25 AM: tablet with dinner\n- 2027-11-17 10:15 PM: last dose of the pack\n- 2027-11-18 4:45 PM: early dose before the gym\n- 2027-11-20 5:05 PM: pills from the weekly organizer\n- 2027-11-21 9:30 PM: dose after brushing teeth\n- 2027-11-22 3:15 PM: dose when the alarm went off\n- 2027-11-23 8:00 AM: dose when the alarm went off\n- 2027-11-23 9:40 AM: dose with a full glass of water\n- 2027-11-23 5:55 PM: vitamins with lunch\n- 2027-11-24 10:05 PM: meds on the road\n- 2027-11-26 8:30 PM: pill with yogurt\n- 2027-11-28 6:25 AM: morning pills\n- 2027-11-29 8:10 PM: usual supplements\n- 2027-11-29 10:30 PM: late-night dose\n- 2027-11-30 1:30 PM: travel-day pills\n- 2027-12-01 3:00 PM: morning meds on schedule\n- 2027-12-02 3:45 PM: late-night dose\n- 2027-12-04 9:10 PM: weekend dose after sleeping in",
+  "exercise-log.md": "# Exercise log\nRecord of my exercise sessions by date.\n\n- 2027-11-27 2:40 PM: balance exercises\n- 2027-11-27 3:45 PM: stairs all day at work\n- 2027-11-27 7:40 PM: workout video in the living room\n- 2027-11-27 8:50 PM: playground time with the kids\n- 2027-11-28 6:15 AM: circuit training at the gym\n- 2027-11-28 6:30 AM: back and biceps\n- 2027-11-28 6:40 PM: morning walk with a neighbor\n- 2027-11-29 1:45 PM: game of catch in the yard\n- 2027-11-30 11:20 AM: active recovery walk\n- 2027-11-30 9:25 PM: weights with a trainer\n- 2027-12-01 8:05 PM: game of catch in the yard\n- 2027-12-02 10:50 AM: bike commute to work\n- 2027-12-04 8:15 AM: low-impact cardio video\n- 2027-12-04 10:50 AM: gentle movement class\n- 2027-12-04 12:10 PM: warm-up and cooldown only\n- 2027-12-04 12:20 PM: weekend hike with the scouts\n- 2027-12-04 5:55 PM: easy walk on the lunch break",
+  "health-questions.md": "# Health questions\nHealth concerns to ask the doctor about.\n\n- [x] shaky hands in the morning\n- [ ] dry eyes from screens\n- [ ] constant thirst\n- [x] sore gums\n- [x] dandruff shampoo recommendation\n- [x] ingrown hair bump\n- [ ] standing desk advice\n- [x] nausea on car rides\n- [ ] blood donor eligibility\n- [x] advance directive paperwork\n- [ ] brittle nails\n- [ ] salt intake\n- [ ] specialist wait times\n- [x] annual lab work\n- [ ] loss of appetite\n- [ ] step count goal\n- [ ] diet for high triglycerides\n- [ ] stiff fingers in winter\n- [ ] insurance pre-approval\n- [ ] sunscreen for sensitive skin",
+  "pets.md": "# Pets\nCare details for each of my pets.\n\n- Comet\n  - Birthday: March 28\n  - Kind: Maine coon\n  - Favorite spot: heating vent in the hallway\n  - Sitter: babysitter\n- Wasabi\n  - Favorite spot: behind the couch\n  - Food: dusted crickets\n- Gumbo\n  - Favorite spot: back seat of the truck\n  - Vet: Maplewood Cat Care\n- Blueberry\n  - Favorite spot: dog bed in the office\n  - Last checkup: 2027-07-17\n  - Birthday: April 21\n  - Kind: beagle mix\n- Midnight\n  - Vet: Harbor Street Veterinary\n  - Last checkup: 2026-12-08\n  - Age: 2\n  - Sitter: cousin on the east side\n- Pistachio\n  - Age: 6\n  - Kind: pygmy goat\n- Truffle\n  - Birthday: October 16\n  - Food: canned tuna flavor\n  - Favorite spot: closet shelf\n  - Kind: blue heeler\n- Pancake\n  - Food: romaine and carrot tops\n  - Last checkup: 2027-08-21\n- Nutmeg\n  - Kind: fancy rat\n  - Last checkup: 2027-08-15\n  - Food: goat mineral and alfalfa\n  - Vet: mobile vet who comes on Thursdays\n- Socks\n  - Last checkup: 2026-10-10\n  - Favorite spot: fleece pouch\n  - Sitter: coworker from the warehouse\n- Tugboat\n  - Sitter: college student from the co-op\n  - Vet: county low-cost clinic\n  - Birthday: August 18\n- Copper\n  - Food: prescription urinary diet\n  - Birthday: January 6\n  - Vet: feed store vaccine day\n- Mango\n  - Last checkup: 2026-11-27\n  - Favorite spot: desk chair\n  - Age: 3\n  - Kind: guinea pig\n- Yeti\n  - Vet: Willow Bend Animal Clinic\n  - Kind: corn snake\n- Radar\n  - Favorite spot: stair landing\n  - Age: 5\n  - Vet: Dr. Haddad at Summit\n  - Birthday: February 28\n- Fennel\n  - Favorite spot: foot of the bed\n  - Birthday: November 15\n  - Kind: golden retriever\n- Whiskers\n  - Age: 11\n  - Sitter: former roommate\n  - Birthday: April 15\n  - Last checkup: 2026-04-30\n- Pogo\n  - Sitter: neighbor across the hall\n  - Kind: leopard gecko\n  - Vet: Old Mill Road practice\n  - Birthday: March 29\n- Zucchini\n  - Vet: Dr. Vasquez at the exotics practice\n  - Favorite spot: empty bathtub\n  - Kind: African grey parrot\n- Smokey\n  - Vet: Dr. Lindqvist at Lakeshore\n  - Favorite spot: pile of clean towels\n  - Sitter: friend from the climbing gym\n  - Birthday: April 18\n- Jellybean\n  - Age: 7\n  - Favorite spot: front stoop\n  - Sitter: boarding kennel on the highway\n  - Food: bone broth over dry food",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- sunflowers\n  - Pot: plain terracotta\n  - Last repotted: 2026-10-31\n  - Watering: pint of water per week\n  - Got it from: farmers market seedling table\n- collard greens row\n  - Trouble: wilts by afternoon\n  - Paid: $73.99\n  - Last repotted: 2027-04-11\n- chocolate mint\n  - Pot: white plastic self-waterer\n  - Paid: $35.50\n- black-eyed Susans\n  - Trouble: scale insects\n  - Paid: $59.99\n  - Next feeding: 2028-03-18\n- agave\n  - Got it from: propagated from the original\n  - Last repotted: 2026-04-25",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n## 2027-11-21\n- practice before the lesson\n\n## 2027-11-22\n- tuning and a few songs\n- playing for fun\n- practice before dinner\n- session with a friend\n\n## 2027-11-24\n- late practice kept quiet\n\n## 2027-11-25\n- lazy practice\n- playing for fun\n\n## 2027-11-26\n- evening practice\n\n## 2027-11-27\n- quiet practice on the porch\n- half session with interruptions\n\n## 2027-11-28\n- rhythm clapping\n\n## 2027-11-29\n- morning practice\n\n## 2027-12-01\n- noodling around\n\n## 2027-12-03\n- review of last week's lesson material\n- memorizing work\n- slow practice with clean notes\n\n## 2027-12-04\n- practice before dinner",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n1. flashlight\n2. stuffed bear\n3. flower bouquet\n4. sticker book\n5. apron",
+  "shopping.md": "# Shopping list\nThings to buy on the next grocery run.\n\n## Produce\n- [ ] chocolate chips\n- [ ] root beer\n- [ ] cinnamon\n\n## Dairy\n- [ ] almonds\n- [x] tissues\n\n## Frozen\n- [ ] pork chops\n- [ ] hot dogs\n\n## Pantry\n- [ ] cotton swabs\n- [ ] peaches",
+  "symptom-diary.md": "# Symptom diary\nDiary of aches, pains and other symptoms.\n\n- 2027-11-24 11:35 AM: sluggish all day\n- 2027-11-25 11:30 AM: bothered me at work\n- 2027-11-26 12:55 PM: mild all afternoon\n- 2027-11-27 7:25 AM: settled down overnight\n- 2027-11-27 9:55 AM: mild but annoying\n- 2027-11-28 4:05 PM: lingering from last week\n- 2027-11-28 5:50 PM: eased with stretching\n- 2027-11-28 10:35 PM: started before lunch\n- 2027-11-29 2:50 PM: under the weather\n- 2027-12-01 12:15 PM: flare-up again\n- 2027-12-02 6:25 AM: mild and barely noticed\n- 2027-12-03 8:45 AM: mild discomfort that passed quickly\n- 2027-12-03 9:35 AM: low energy but otherwise okay\n- 2027-12-03 11:35 AM: general run-down feeling\n- 2027-12-04 10:00 AM: low energy but otherwise okay",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n- [ ] read one chapter\n- [ ] shred old bank statements\n- [ ] brush the cat\n- [x] water houseplants\n- [ ] mop kitchen floor\n- [x] review calendar for next week\n- [x] write grocery list\n- [x] pay electric bill\n- [ ] refill bird feeder\n- [ ] pay rent\n- [x] confirm carpool schedule\n- [ ] fold laundry",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n## Documents\n- [ ] windbreaker\n- [ ] whistle\n\n## Gear\n- [ ] face wash\n- [ ] chewing gum\n\n## Clothes\n- [x] matches\n- [ ] compass\n\n## Toiletries\n- [x] antacids\n- [ ] tarp",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2027-12-06 3:15 PM: library book return\n- 2027-12-11 10:40 AM: staff lunch\n- 2027-12-12 10:30 AM: walk with a neighbor\n- 2027-12-13 12:25 PM: visit to the office downtown\n- 2027-12-18 1:55 PM: playdate at the park\n- 2027-12-19 3:25 PM: family dinner at home\n- 2027-12-20 9:35 AM: quick checkup\n- 2027-12-21 2:40 PM: call with mom\n- 2027-12-22 5:35 PM: breakfast with the team\n- 2027-12-24 12:20 PM: lunch meeting\n- 2027-12-25 4:05 PM: early school pickup\n- 2027-12-28 2:00 PM: call with mom\n- 2027-12-30 1:30 PM: follow-up visit\n- 2028-01-04 10:15 AM: lunch meeting\n- 2028-01-06 8:50 AM: routine lab work\n- 2028-01-07 3:30 PM: phone call with the school\n- 2028-01-10 10:05 AM: family dinner at home\n- 2028-01-10 5:05 PM: paperwork drop-off",
+  "vacations.md": "# Vacations\nLodging, transport and to-do notes for family trips.\n\n- winter work trip to Seattle\n  - Traveling with: neighbors\n  - Leaves: September 6\n- April cherry blossom trip to Washington\n  - Lodging phone: 555-0181\n  - Traveling with: fishing buddies\n  - Getting there: company car\n  - Must do: old schoolhouse\n- Veterans Day trip to the memorials\n  - Don't forget: paper maps\n  - Must do: grandmother's church service\n- fall elk-viewing drive in Montana\n  - Leaves: October 29\n  - Must do: barbecue joint everyone talks about\n  - Lodging phone: 555-0147\n- February snowbird stay in Yuma\n  - Traveling with: partner\n  - Getting there: motorcycle\n  - Must do: dance at the reception\n- Eid visit to Dearborn\n  - Don't forget: bug spray\n  - Getting there: water taxi\n- Father's Day float trip on the Buffalo River\n  - Staying at: cabin with the green roof\n  - Lodging phone: 555-0112\n  - Leaves: August 5\n  - Nights: 2\n- late spring river rafting in West Virginia\n  - Traveling with: cousins from Fresno\n  - Leaves: February 21\n  - Lodging phone: 555-0192\n  - Don't forget: dog's vaccination papers\n- Halloween weekend in Salem\n  - Traveling with: in-laws\n  - Getting there: rideshare from the airport\n- summer houseboat week on Lake Powell\n  - Don't forget: folding chairs\n  - Traveling with: veterans' chapter\n- September class reunion in Tulsa\n  - Nights: 11\n  - Lodging phone: 555-0149\n- Diwali visit to cousins in Edison\n  - Lodging phone: 555-0178\n  - Don't forget: fishing license\n- Lunar New Year visit to San Francisco\n  - Getting there: borrowed station wagon\n  - Don't forget: earplugs\n- autumn antiquing drive through Pennsylvania\n  - Nights: 4\n  - Getting there: hybrid sedan\n  - Must do: visit the family cemetery\n- January ice fishing weekend in Wisconsin\n  - Traveling with: hiking club\n  - Lodging phone: 555-0172\n- winter solstice at the Grand Canyon\n  - Traveling with: wedding party\n  - Don't forget: hearing aid batteries",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n1. drama about a lottery winner\n2. romance set in a bookstore\n3. drama about twin sisters\n4. holiday special with carolers\n5. sci-fi movie about a moon base\n6. thriller set on a cargo ship\n7. series on ancient ruins\n8. documentary about hot air balloons\n9. series about a newsroom\n10. documentary about typewriters\n11. comedy about neighbors feuding\n12. movie about a kite festival\n13. show about cabin builders\n14. series about a law school class\n15. comedy about a bad vacation\n16. drama about a jazz pianist\n17. series about a suburban book club\n18. documentary about glaciers\n19. comedy about a pet psychic\n20. series about a vet clinic\n21. documentary about the postal service\n22. drama about a fishing boat crew\n23. documentary about skateboarding\n24. nature documentary on the Serengeti",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n- 2027-12-05: chili with cornbread, 950 cal\n- 2027-12-05 9:35 AM: handful of cashews, 200 cal\n- 2027-12-05 9:40 AM: beef jerky on the road, 600 cal\n- 2027-12-05 3:05 PM: tomato and mozzarella panini, 210 cal\n- 2027-12-05 4:15 PM: tomato and mozzarella panini, 810 cal\n- 2027-12-05 5:55 PM: clementine and a cheese stick, 510 cal\n- 2027-12-05 6:10 PM: vegetable lo mein, 490 cal\n- 2027-12-05 7:15 PM: shepherd's pie, 320 cal\n- 2027-12-05 9:40 PM: fried catfish with hush puppies, 140 cal",
+  "workplace-notes.md": "# Workplace Notes\nAnswers to the questions about work I keep having to look up.\n\n**Lockers**\nAssigned on the first day\n\n**Recycling**\nBlue bins by each printer\n\n**Carpool board**\nNext to the time clock\n\n**Water cooler**\nJugs swapped by facilities\n\n**Bus pass**\nDiscount through human resources\n\n**Org chart**\nOn the intranet home page\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Name tags**\nOrdered through the supply clerk\n\n**Letterhead**\nTemplate on the shared drive\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Quiet room**\nEnd of the east hallway\n\n**Whiteboard markers**\nSupply cabinet, top shelf"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-12-05T10:34",
+   "block": "delete-line",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "rushed",
+   "intent": "The user wants line 4 of a file deleted. They give the line number and do not say what the line holds. They refer to their what i ate (described in words, not by file name).",
+   "include": [
+    "4"
+   ],
+   "avoid": [
+    "cornbread",
+    "what-i-ate.md"
+   ],
+   "fixed": false,
+   "text": "Scratch line 4 from my food log pls. Thx.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "what-i-ate.md",
+     "has": [
+      "cornbread"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of what-i-ate.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "what-i-ate.md",
+     "drop": [
+      [
+       "cornbread"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "what-i-ate.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-i-ate.md 4-4"
+    },
+    {
+     "call": "replace what-i-ate.md 4-4"
+    },
+    {
+     "echo": "Deleted line 4 of what-i-ate.md. It said chili with cornbread."
+    }
+   ],
+   "plain": "Delete line 4 of my what i ate.",
+   "worded": true
+  }
+ ]
+}

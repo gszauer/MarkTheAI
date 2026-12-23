@@ -1,0 +1,140 @@
+{
+ "id": "m300-147",
+ "seed": 1231103,
+ "now": "2026-10-10T20:12",
+ "plan": {
+  "trap": "emoji-lines",
+  "voice": "formal",
+  "start_files": 4,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "food",
+   "home-reference",
+   "home-repairs",
+   "learning-goals"
+  ]
+ },
+ "files": {
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n- 2026-04-06 11:25 AM: garden salad with vinaigrette, 270 cal\n- 2026-04-08 6:30 AM: sloppy joes, 630 cal\n- 2026-04-09 10:20 AM: clementine and a cheese stick, 740 cal\n- 2026-04-10 5:00 PM: scone and hot tea, 300 cal\n- 2026-04-11 8:50 AM: handful of cashews, 190 cal\n- 2026-04-13 10:40 PM: bean and cheese nachos, 360 cal\n- 2026-04-14 11:20 AM: tomato and mozzarella panini, 590 cal\n- 2026-04-14 12:10 PM: slice of banana bread, 580 cal\n- 2026-04-14 5:25 PM: sloppy joes (!!), 150 cal\n- 2026-04-14 7:10 PM: potato casserole, 240 cal\n- 2026-04-15 9:05 AM: garden salad with vinaigrette \u2b50, 410 cal\n- 2026-04-15 12:35 PM: leftover lasagna, 150 cal\n- 2026-04-16 7:00 AM: half a grapefruit, 130 cal\n- 2026-04-17 9:25 AM: bean and cheese nachos, 370 cal\n- 2026-04-19 2:25 PM: leftover turkey and stuffing (!!), 420 cal\n- 2026-04-20 4:30 PM: ham and swiss on a roll, 650 cal\n- 2026-04-20 6:35 PM: leftover turkey and stuffing \u2014 ok, 880 cal\n- 2026-04-21 1:35 PM: pork chops with applesauce \u2705, 510 cal\n- 2026-04-21 8:45 PM: baked potato with chives, 810 cal\n- 2026-04-23 1:45 PM: pretzels and a pear \u2014 ok, 220 cal\n- 2026-04-24 4:20 PM: pork fried rice takeout, 310 cal\n- 2026-04-26 10:25 AM: key lime pie slice, 580 cal\n- 2026-04-27 7:20 AM: steamed rice and vegetables, 860 cal\n- 2026-04-27 9:35 AM: bean and cheese nachos, 220 cal\n- 2026-04-27 4:30 PM: clementine and a cheese stick, 660 cal\n- 2026-04-28 10:35 PM: watermelon wedges \ud83d\udd25, 830 cal\n- 2026-04-29 9:35 AM: latte and a blueberry muffin, 470 cal\n- 2026-04-29 8:40 PM: veggie burger with pickles, 770 cal\n- 2026-04-30 7:15 AM: steamed rice and vegetables, 200 cal\n- 2026-04-30 3:45 PM: steamed rice and vegetables (!!), 290 cal\n- 2026-05-01 8:45 AM: key lime pie slice \u2014 ok, 640 cal\n- 2026-05-01 4:35 PM: fried catfish with hush puppies, 550 cal\n- 2026-05-02 5:50 PM: sliced cucumbers with dill dip \u2b50, 280 cal\n- 2026-05-04 10:20 AM: tomato and mozzarella panini (!!), 580 cal\n- 2026-05-04 8:10 PM: handful of cashews, 350 cal\n- 2026-05-04 9:00 PM: black coffee and a glazed donut \u2014 ok, 850 cal\n- 2026-05-04 9:50 PM: half a grapefruit, 750 cal\n- 2026-05-05 4:15 PM: ham and swiss on a roll, 250 cal\n- 2026-05-06 12:15 PM: roast beef on a kaiser roll, 840 cal\n- 2026-05-06 1:15 PM: snack-size bag of chips, 210 cal\n- 2026-05-07 2:30 PM: beef jerky on the road, 350 cal\n- 2026-05-07 10:40 PM: shepherd's pie \u2705, 630 cal\n- 2026-05-08 11:05 AM: clementine and a cheese stick, 120 cal\n- 2026-05-08 8:00 PM: leftover lasagna, 90 cal\n- 2026-05-10 5:20 PM: banana on the way out the door, 870 cal\n- 2026-05-12 10:00 AM: garden salad with vinaigrette \ud83d\udd25, 470 cal\n- 2026-05-12 10:25 AM: pork chops with applesauce \u2014 ok, 430 cal\n- 2026-05-13 6:15 AM: spring rolls with peanut sauce, 930 cal\n- 2026-05-14 7:40 PM: garden salad with vinaigrette, 870 cal\n- 2026-05-15 8:15 PM: tomato and mozzarella panini \u2014 ok, 320 cal\n- 2026-05-15 10:35 PM: veggie burger with pickles (!!), 560 cal\n- 2026-05-16 3:20 PM: baked potato with chives \ud83d\udd25, 770 cal\n- 2026-05-17 6:45 AM: clementine and a cheese stick, 690 cal\n- 2026-05-17 8:15 AM: banana on the way out the door \u2014 ok, 320 cal\n- 2026-05-19 11:20 AM: vanilla ice cream cone, 390 cal\n- 2026-05-19 5:05 PM: baked cod with lemon, 160 cal\n- 2026-05-19 9:10 PM: bowl of grapes \u2705, 760 cal\n- 2026-05-20 6:45 PM: baked potato with chives \u2014 ok, 260 cal\n- 2026-05-21 7:40 PM: shepherd's pie, 340 cal\n- 2026-05-23 6:25 PM: fruit cup from the cafeteria, 660 cal\n- 2026-05-24 2:10 PM: veggie burger with pickles \u2b50, 700 cal\n- 2026-05-25 2:25 PM: buttered noodles \ud83d\udd25, 610 cal\n- 2026-05-25 7:40 PM: garden salad with vinaigrette \u2b50, 490 cal\n- 2026-05-26 11:00 AM: toast with jam \u2705, 940 cal\n- 2026-05-26 1:30 PM: pork fried rice takeout, 200 cal\n- 2026-05-27 5:30 PM: watermelon wedges, 250 cal\n- 2026-05-28 6:15 PM: watermelon wedges, 900 cal\n- 2026-05-29 7:35 AM: spring rolls with peanut sauce, 450 cal\n- 2026-05-29 9:05 PM: banana on the way out the door \ud83d\udd25, 310 cal\n- 2026-05-30 7:25 AM: clementine and a cheese stick, 350 cal\n- 2026-05-31 4:50 PM: watermelon wedges \ud83d\udd25, 100 cal\n- 2026-06-01 6:10 PM: leftover turkey and stuffing, 220 cal\n- 2026-06-03 6:35 AM: peach crisp with cream (!!), 560 cal\n- 2026-06-03 1:55 PM: leftover turkey and stuffing (!!), 770 cal\n- 2026-06-04 5:45 PM: peach crisp with cream, 720 cal\n- 2026-06-04 6:10 PM: key lime pie slice \u2b50, 930 cal\n- 2026-06-06 10:10 AM: shepherd's pie, 150 cal\n- 2026-06-08 7:15 AM: onion rings and a milkshake, 540 cal\n- 2026-06-08 7:50 AM: snack-size bag of chips, 770 cal\n- 2026-06-09 3:05 PM: bean and cheese nachos \u2705, 510 cal\n- 2026-06-11 1:10 PM: buttered noodles (!!), 130 cal\n- 2026-06-12 5:15 PM: vegetable lo mein \u2b50, 460 cal\n- 2026-06-13 11:55 AM: sloppy joes, 680 cal\n- 2026-06-14 9:25 AM: beef jerky on the road \u2b50, 410 cal\n- 2026-06-15 6:55 PM: baked cod with lemon (!!), 820 cal\n- 2026-06-17 4:40 PM: baked cod with lemon, 890 cal\n- 2026-06-17 9:20 PM: sesame noodles from the deli \u2b50, 450 cal\n- 2026-06-18 9:50 AM: chicken wings on game night \ud83d\udd25, 380 cal\n- 2026-06-18 12:50 PM: candy bar from the vending machine \u2014 ok, 760 cal\n- 2026-06-19 9:25 PM: beef jerky on the road, 420 cal\n- 2026-06-20 3:30 PM: scone and hot tea \u2014 ok, 300 cal\n- 2026-06-21 12:55 PM: beef jerky on the road, 410 cal\n- 2026-06-21 3:55 PM: black coffee and a glazed donut, 170 cal\n- 2026-06-22 7:35 PM: vegetable lo mein \u2014 ok, 700 cal\n- 2026-06-23 6:15 AM: tomato and mozzarella panini \u2014 ok, 770 cal\n- 2026-06-23 8:35 AM: scone and hot tea \ud83d\udd25, 670 cal\n- 2026-06-23 3:25 PM: veggie burger with pickles, 520 cal\n- 2026-06-23 10:00 PM: peach crisp with cream, 820 cal\n- 2026-06-24 10:05 AM: leftover turkey and stuffing, 600 cal\n- 2026-06-25 11:55 AM: leftover lasagna (!!), 940 cal\n- 2026-06-27 1:50 PM: handful of cashews \u2014 ok, 750 cal\n- 2026-06-28 5:20 PM: peach crisp with cream \u2b50, 830 cal\n- 2026-06-29 11:50 AM: leftover lasagna, 320 cal\n- 2026-06-30 12:40 PM: grilled chicken thighs with zucchini \u2014 ok, 90 cal\n- 2026-07-01 9:15 AM: teriyaki chicken bowl, 590 cal\n- 2026-07-01 9:40 AM: teriyaki chicken bowl, 890 cal\n- 2026-07-01 11:05 AM: cheese omelet with peppers, 390 cal\n- 2026-07-01 6:45 PM: sloppy joes, 240 cal\n- 2026-07-01 9:25 PM: pretzels and a pear (!!), 670 cal\n- 2026-07-02 7:20 AM: spring rolls with peanut sauce, 100 cal\n- 2026-07-02 8:45 PM: onion rings and a milkshake, 810 cal\n- 2026-07-03 2:05 PM: teriyaki chicken bowl, 230 cal\n- 2026-07-04 7:45 AM: banana on the way out the door, 390 cal\n- 2026-07-04 8:35 AM: spring rolls with peanut sauce, 450 cal\n- 2026-07-04 2:45 PM: teriyaki chicken bowl, 670 cal\n- 2026-07-05 7:10 AM: baked potato with chives, 270 cal\n- 2026-07-06 8:35 AM: buttered noodles \u2014 ok, 810 cal\n- 2026-07-07 7:10 AM: fried catfish with hush puppies, 470 cal\n- 2026-07-09 11:55 AM: teriyaki chicken bowl, 450 cal\n- 2026-07-10 8:40 AM: veggie burger with pickles, 180 cal\n- 2026-07-11 1:25 PM: buttered noodles \ud83d\udd25, 200 cal\n- 2026-07-12 8:20 AM: roast beef on a kaiser roll, 910 cal\n- 2026-07-12 9:55 AM: teriyaki chicken bowl, 100 cal\n- 2026-07-13 8:20 PM: vegetable lo mein \u2705, 800 cal\n- 2026-07-14 9:25 AM: tomato and mozzarella panini \u2b50, 120 cal\n- 2026-07-16 5:25 PM: toast with jam, 700 cal\n- 2026-07-17 9:55 AM: candy bar from the vending machine \u2014 ok, 940 cal\n- 2026-07-17 8:55 PM: leftover turkey and stuffing, 270 cal\n- 2026-07-18 2:35 PM: sesame noodles from the deli \u2014 ok, 100 cal\n- 2026-07-19 7:50 PM: ham and swiss on a roll, 890 cal\n- 2026-07-19 10:20 PM: black coffee and a glazed donut \u2014 ok, 170 cal\n- 2026-07-20 9:55 AM: pork chops with applesauce \u2b50, 500 cal\n- 2026-07-21 2:45 PM: pretzels and a pear, 120 cal\n- 2026-07-22 4:15 PM: cheese omelet with peppers, 830 cal\n- 2026-07-22 8:00 PM: buttered noodles, 670 cal\n- 2026-07-23 8:35 PM: potato casserole, 820 cal\n- 2026-07-24 11:15 AM: pork chops with applesauce, 640 cal\n- 2026-07-24 2:00 PM: veggie burger with pickles (!!), 90 cal\n- 2026-07-25 9:45 AM: garden salad with vinaigrette, 120 cal\n- 2026-07-26 1:15 PM: vegetable lo mein, 320 cal\n- 2026-07-28 6:20 AM: bean and cheese nachos, 910 cal\n- 2026-07-28 7:55 AM: handful of cashews, 800 cal\n- 2026-07-28 9:55 AM: grilled chicken thighs with zucchini, 380 cal\n- 2026-07-28 4:00 PM: baked cod with lemon, 190 cal\n- 2026-07-30 7:35 PM: sesame noodles from the deli \u2705, 760 cal\n- 2026-07-31 6:30 AM: black coffee and a glazed donut, 830 cal\n- 2026-07-31 9:55 AM: buttered noodles \u2705, 530 cal\n- 2026-07-31 12:40 PM: steamed rice and vegetables, 910 cal\n- 2026-07-31 2:40 PM: sloppy joes, 370 cal\n- 2026-07-31 7:00 PM: slice of banana bread, 680 cal\n- 2026-08-01 10:30 AM: pork fried rice takeout, 630 cal\n- 2026-08-03 9:30 AM: clementine and a cheese stick, 190 cal\n- 2026-08-03 12:50 PM: chicken wings on game night, 240 cal\n- 2026-08-05 1:55 PM: pretzels and a pear, 460 cal\n- 2026-08-06 7:25 PM: fruit cup from the cafeteria, 710 cal\n- 2026-08-06 8:30 PM: cheese omelet with peppers, 480 cal\n- 2026-08-07 1:45 PM: buttered noodles \u2014 ok, 240 cal\n- 2026-08-07 3:35 PM: veggie burger with pickles, 110 cal\n- 2026-08-09 10:40 PM: sesame noodles from the deli, 690 cal\n- 2026-08-10 12:15 PM: slice of banana bread (!!), 750 cal\n- 2026-08-11 9:20 AM: baked cod with lemon, 510 cal\n- 2026-08-12 1:05 PM: handful of cashews \ud83d\udd25, 670 cal\n- 2026-08-12 6:10 PM: baked cod with lemon, 840 cal\n- 2026-08-14 10:45 AM: latte and a blueberry muffin, 320 cal\n- 2026-08-15 9:20 AM: leftover lasagna, 340 cal\n- 2026-08-16 6:25 AM: bowl of grapes, 190 cal\n- 2026-08-16 12:25 PM: roast beef on a kaiser roll (!!), 250 cal\n- 2026-08-16 3:10 PM: vegetable lo mein, 630 cal\n- 2026-08-16 4:10 PM: half a grapefruit \u2014 ok, 210 cal\n- 2026-08-16 8:00 PM: banana on the way out the door, 430 cal\n- 2026-08-16 9:15 PM: baked cod with lemon \u2014 ok, 530 cal\n- 2026-08-17 6:20 AM: leftover lasagna \u2705, 260 cal\n- 2026-08-17 9:35 AM: teriyaki chicken bowl, 740 cal\n- 2026-08-17 3:30 PM: toast with jam \u2705, 880 cal\n- 2026-08-19 8:05 PM: buttered noodles, 540 cal\n- 2026-08-20 5:35 PM: chicken wings on game night, 550 cal\n- 2026-08-20 5:50 PM: beef jerky on the road \u2014 ok, 480 cal\n- 2026-08-21 11:15 AM: peach crisp with cream, 790 cal\n- 2026-08-21 1:00 PM: chicken wings on game night \u2705, 430 cal\n- 2026-08-22 11:00 AM: cheese omelet with peppers, 340 cal\n- 2026-08-22 8:35 PM: roast beef on a kaiser roll, 880 cal\n- 2026-08-22 10:15 PM: baked potato with chives, 740 cal\n- 2026-08-23 8:20 PM: key lime pie slice \u2705, 840 cal\n- 2026-08-25 9:50 AM: clementine and a cheese stick \u2014 ok, 770 cal\n- 2026-08-26 8:00 AM: potato casserole, 460 cal\n- 2026-08-26 9:20 AM: tomato and mozzarella panini, 730 cal\n- 2026-08-27 8:25 AM: pork fried rice takeout (!!), 520 cal\n- 2026-08-27 7:20 PM: scone and hot tea, 850 cal\n- 2026-08-28 10:05 AM: potato casserole, 340 cal\n- 2026-08-28 2:50 PM: sliced cucumbers with dill dip, 180 cal\n- 2026-08-29 1:15 PM: pretzels and a pear \u2014 ok, 280 cal\n- 2026-08-30 8:55 AM: garden salad with vinaigrette, 90 cal\n- 2026-08-30 1:35 PM: beef jerky on the road \ud83d\udd25, 80 cal\n- 2026-09-01 11:55 AM: tomato and mozzarella panini, 410 cal\n- 2026-09-02 9:40 AM: garden salad with vinaigrette \u2014 ok, 330 cal\n- 2026-09-03 7:55 AM: latte and a blueberry muffin \u2014 ok, 510 cal\n- 2026-09-04 5:40 PM: spring rolls with peanut sauce, 130 cal\n- 2026-09-04 8:50 PM: clementine and a cheese stick, 740 cal\n- 2026-09-06 8:00 AM: vegetable lo mein, 420 cal\n- 2026-09-06 12:05 PM: banana on the way out the door \u2b50, 460 cal\n- 2026-09-06 12:10 PM: scone and hot tea \u2b50, 610 cal\n- 2026-09-06 3:55 PM: fried catfish with hush puppies, 260 cal\n- 2026-09-06 8:35 PM: onion rings and a milkshake, 370 cal\n- 2026-09-07 11:50 AM: clementine and a cheese stick, 90 cal\n- 2026-09-08 9:45 AM: teriyaki chicken bowl \u2705, 480 cal\n- 2026-09-10 6:10 AM: baked cod with lemon, 280 cal\n- 2026-09-11 2:55 PM: teriyaki chicken bowl, 560 cal\n- 2026-09-11 8:00 PM: tomato and mozzarella panini \u2b50, 680 cal\n- 2026-09-12 8:35 AM: leftover turkey and stuffing (!!), 210 cal\n- 2026-09-14 11:05 AM: key lime pie slice, 120 cal\n- 2026-09-14 1:20 PM: black coffee and a glazed donut, 170 cal\n- 2026-09-14 1:55 PM: tomato and mozzarella panini (!!), 170 cal\n- 2026-09-14 2:10 PM: spring rolls with peanut sauce, 820 cal\n- 2026-09-14 2:55 PM: half a grapefruit, 190 cal\n- 2026-09-14 5:05 PM: snack-size bag of chips, 210 cal\n- 2026-09-15 2:50 PM: sesame noodles from the deli \u2705, 290 cal\n- 2026-09-16 1:30 PM: banana on the way out the door \u2b50, 500 cal\n- 2026-09-16 3:05 PM: shepherd's pie, 660 cal\n- 2026-09-18 9:15 AM: vegetable lo mein, 880 cal\n- 2026-09-18 11:20 AM: chicken wings on game night, 550 cal\n- 2026-09-19 9:40 AM: corn on the cob at the fair, 150 cal\n- 2026-09-20 8:25 AM: buttered noodles \u2b50, 680 cal\n- 2026-09-20 10:00 AM: pretzels and a pear, 860 cal\n- 2026-09-20 11:10 AM: toast with jam, 520 cal\n- 2026-09-20 10:15 PM: latte and a blueberry muffin, 310 cal\n- 2026-09-20 10:40 PM: spring rolls with peanut sauce \u2705, 120 cal\n- 2026-09-21 3:30 PM: snack-size bag of chips, 240 cal\n- 2026-09-23 10:45 AM: vegetable lo mein (!!), 570 cal\n- 2026-09-24 10:30 PM: latte and a blueberry muffin, 120 cal\n- 2026-09-25 6:15 AM: handful of cashews, 610 cal\n- 2026-09-25 7:20 AM: vegetable lo mein \ud83d\udd25, 930 cal\n- 2026-09-25 12:35 PM: teriyaki chicken bowl (!!), 470 cal\n- 2026-09-26 5:40 PM: clementine and a cheese stick, 210 cal\n- 2026-09-28 6:35 AM: buttered noodles, 180 cal\n- 2026-09-28 6:40 AM: tomato and mozzarella panini (!!), 370 cal\n- 2026-09-28 10:00 AM: chicken wings on game night \u2b50, 200 cal\n- 2026-09-29 11:05 AM: grilled chicken thighs with zucchini, 110 cal\n- 2026-09-29 6:35 PM: potato casserole, 660 cal\n- 2026-09-29 9:35 PM: half a grapefruit \u2b50, 510 cal\n- 2026-09-30 5:00 PM: sliced cucumbers with dill dip, 720 cal\n- 2026-09-30 7:00 PM: handful of cashews, 790 cal\n- 2026-10-02 7:30 AM: cheese omelet with peppers, 920 cal\n- 2026-10-02 8:10 AM: grilled chicken thighs with zucchini, 120 cal\n- 2026-10-03 10:10 AM: bowl of grapes \u2014 ok, 770 cal\n- 2026-10-05 12:35 PM: latte and a blueberry muffin, 600 cal\n- 2026-10-05 1:55 PM: vegetable lo mein, 420 cal\n- 2026-10-07 9:40 AM: sloppy joes \u2b50, 690 cal\n- 2026-10-08 8:35 AM: bean and cheese nachos, 550 cal\n- 2026-10-09 5:05 PM: banana on the way out the door, 360 cal\n- 2026-10-09 8:15 PM: peach crisp with cream, 380 cal",
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n1. oil garden shears\n2. sand rough spot on banister\n3. tighten loose chair screws\n4. repaint trim in nursery \ud83d\udd25",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\n**Umbrellas**\nStand by the front door\n\n**Spare keys for the car**\nHook by the fridge\n\n**Board games**\nLiving room cabinet\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Paper towels**\nPantry, top shelf\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Vacuum bags**\nType C, hall closet\n\n**Luggage**\nAttic, far end\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Spare light bulbs**\nLaundry cabinet, second shelf\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Dog leash**\nEntryway bench\n\n**Extension cords**\nOrange bin in the garage\n\n**Iron and board**\nLaundry room behind the door\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Passports**\nFire safe in the office",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n## Languages\n- [x] basic self-defense\n- [ ] skipping stones\n- [ ] soap making \u2014 ok\n- [ ] hanging pictures level\n\n## Hands-on\n- [ ] tennis serve\n- [ ] naming constellations \u2b50\n- [ ] houseplant propagation\n- [ ] dog obedience training\n\n## Music\n- [ ] folding a fitted sheet \u2705\n- [ ] trimming a cat's claws\n- [x] budgeting with envelopes\n- [ ] remembering names\n\n## Tech\n- [ ] grilling steaks evenly \u2014 ok\n- [x] whistling a tune\n- [x] cartwheels (!!)"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-10T20:12",
+   "block": "log-hours-ago",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user had or did this meal 50 minutes ago: baked ziti leftovers (270 cal). They say \"50 minutes ago\" and do not give the clock time. They want it kept in their eating (described in words, not by file name).",
+   "include": [
+    "ziti",
+    [
+     "50 minutes ago",
+     "50 min ago",
+     "50 mins ago"
+    ],
+    [
+     "270"
+    ]
+   ],
+   "avoid": [
+    "eating.md"
+   ],
+   "fixed": false,
+   "text": "Would you be able to enter a meal in my eating log? I had baked ziti leftovers, 270 cal, 50 minutes ago.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "eating.md",
+     "has": [
+      "ziti"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-10-10",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "ziti",
+      "2026-10-10"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 7:22 PM",
+     "w": 1,
+     "file": "eating.md",
+     "has": [
+      "ziti",
+      "7:22 PM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 270",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "ziti",
+      "270"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of eating.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "eating.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "eating.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 50 minutes"
+    },
+    {
+     "call": "append eating.md",
+     "body": "- 2026-10-10 7:22 PM: baked ziti leftovers, 270 cal"
+    },
+    {
+     "echo": "Saved to your eating: baked ziti leftovers (270 cal), Saturday 2026-10-10 at 7:22 PM."
+    }
+   ],
+   "plain": "I had this 50 minutes ago, please log it in my eating: baked ziti leftovers (270 cal).",
+   "worded": true
+  }
+ ]
+}

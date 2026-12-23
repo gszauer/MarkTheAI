@@ -1,0 +1,97 @@
+{
+ "id": "m300-470",
+ "now": "2027-10-12T09:45",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-table",
+  "sub": "full",
+  "person": "a ferry deckhand on an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "ferry-lost-property.md": "# Ferry lost property\nThis is Nessa's log of things she picks up while working deck on the ferry from Alder Island.\n\n| Date | Item | Found at | Left with |\n| --- | --- | --- | --- |\n| 2027-10-08 | Red scarf | Upper deck | Ticket office |\n| 2027-10-10 | Lunch tin | Bike rack | Skipper |",
+  "supper-at-mums.md": "# Supper at Mum's\nThings I said I'd bring over to Mum's place by the old island school.\n\n- The blue pie dish she lent me in August\n- A loaf from Iona's bakery if there's any left\n- The crossword from Saturday's paper\n- Her spare back door key, which is still in my coat"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-12T09:45",
+   "block": "markdown-ramble-table",
+   "level": 2,
+   "text": "Can you put a couple of things in the ferry lost property log? The café counter has the green umbrella I found under the stairwell. I swear I mopped those steps three times and they were still gritty by the time we tied up. Also by the stern rail there was a wool hat, which I gave to the purser. Nearly took that one home in my coat pocket without thinking.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for umbrella / stairwell / counter, each value in its column",
+     "w": 3,
+     "file": "ferry-lost-property.md",
+     "re": "^\\s*\\|\\s*2027\\-10\\-12\\s*\\|(?=[^|]*\\bumbrella)[^|]*\\|(?=[^|]*\\bstairwell)[^|]*\\|(?=[^|]*\\bcounter)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for wool / stern / purser, each value in its column",
+     "w": 3,
+     "file": "ferry-lost-property.md",
+     "re": "^\\s*\\|\\s*2027\\-10\\-12\\s*\\|(?=[^|]*\\bwool)[^|]*\\|(?=[^|]*\\bstern)[^|]*\\|(?=[^|]*\\bpurser)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "one new row for each record, and no more",
+     "w": 2,
+     "file": "ferry-lost-property.md",
+     "re": "^\\s*\\|",
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every row that was there is still there",
+     "w": 3,
+     "file": "ferry-lost-property.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "ferry-lost-property.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read ferry-lost-property.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append ferry-lost-property.md",
+     "body": "| 2027-10-12 | Green umbrella | Stairwell | Café counter |\n| 2027-10-12 | Wool hat | Stern rail | Purser |"
+    },
+    {
+     "echo": "Added them to the log."
+    }
+   ]
+  }
+ ]
+}

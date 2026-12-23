@@ -1,0 +1,82 @@
+{
+ "id": "m300-368",
+ "seed": 2051436028,
+ "now": "2027-08-09T13:49",
+ "plan": {
+  "trap": "none",
+  "voice": "rushed",
+  "start_files": 2,
+  "length": 500,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-09T13:49",
+   "block": "not-in-notes",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "rushed",
+   "intent": "The user asks this about their own life: When does my lease end? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer.",
+   "include": [
+    "lease"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "When does my lease end again? Thx",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search lease"
+    },
+    {
+     "echo": "I don't see anything about that in your notes."
+    }
+   ],
+   "plain": "When does my lease end?",
+   "worded": true
+  }
+ ]
+}

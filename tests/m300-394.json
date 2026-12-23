@@ -1,0 +1,194 @@
+{
+ "id": "m300-394",
+ "seed": 765410976,
+ "now": "2027-01-17T20:08",
+ "plan": {
+  "trap": "no-header-file",
+  "voice": "indirect-polite",
+  "start_files": 10,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "medication",
+   "mood",
+   "music-practice",
+   "packing",
+   "pets",
+   "running",
+   "shopping",
+   "tech-setup",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.\n\n- [ ] pet a stingray\n- [ ] see a bald eagle in the wild\n- [ ] learn to make tamales\n- [x] spend a night on a houseboat\n- [x] walk across a suspension bridge\n- [ ] watch a sunset over the desert\n- [x] spend a week off the grid\n- [x] ride a ferris wheel at night\n- [ ] catch a foul ball\n- [ ] learn to juggle\n- [ ] pan for gold\n- [x] win a trivia night",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nThumb drives: Small tin in the desk\nTrackpad: Tap to click enabled\nOld phone: Wiped and kept in the drawer\nPrinter default: Double-sided, black and white\nNight light mode: Warm screen from dusk\nTV picture mode: Movie mode, motion smoothing turned off\nDesk lamp: Dimmable, plugged into the monitor hub\nAlarm clock: Phone on the dresser, 6:15 weekdays",
+  "market-list.md": "# Market list\nWhat to bring home from the supermarket.\n\n## Pantry\n- [ ] lip balm\n- [x] cinnamon\n- [ ] chocolate chips\n- [ ] pretzels\n- [ ] black peppercorns\n\n## Dairy\n- [x] lentils\n- [ ] carrots\n- [x] bagels\n- [ ] mushrooms\n\n## Frozen\n- [ ] quinoa\n- [ ] tissues\n- [x] cucumbers\n- [x] root beer\n- [ ] cream cheese\n\n## Household\n- [x] coffee filters\n- [ ] romaine hearts\n- [ ] vanilla extract\n- [ ] deodorant",
+  "med-tracker.md": "# Med tracker\nTracker for doses, one line each.\n\n## 2027-01-15\n- dose before the appointment\n- daily capsule\n- dose after brushing teeth\n\n## 2027-01-16\n- evening meds an hour late\n- usual pills but early\n- morning pills\n- weekend dose after sleeping in",
+  "mileage.md": "| Date | Run | Miles |\n|---|---|---|\n| 2026-10-31 | weekend long run | 2.0 |\n| 2026-11-01 | solo run after missing the group | 2.0 |\n| 2026-11-02 | jog around the block | 11.0 |\n| 2026-11-03 | run on vacation | 5.5 |\n| 2026-11-04 | slow run on tired legs | 11.0 |\n| 2026-11-05 | run on the usual route | 3.5 |\n| 2026-11-05 | slow run on tired legs | 7.5 |\n| 2026-11-05 | evening jog in the park | 10.0 |\n| 2026-11-05 | solo run after missing the group | 12.0 |\n| 2026-11-05 | run with a side stitch | 9.5 |\n| 2026-11-06 | run with a side stitch | 4.0 |\n| 2026-11-07 | usual loop | 1.5 |\n| 2026-11-09 | lazy loop | 4.5 |\n| 2026-11-09 | run with a few pickups | 8.0 |\n| 2026-11-10 | run after dinner | 9.0 |\n| 2026-11-10 | jog while the kids napped | 5.0 |\n| 2026-11-10 | run in new shoes | 6.5 |\n| 2026-11-11 | run by feel | 7.5 |\n| 2026-11-11 | jog around the block | 13.0 |\n| 2026-11-12 | steady run and nothing special | 11.5 |\n| 2026-11-13 | lazy loop | 6.0 |\n| 2026-11-13 | run after work | 4.0 |\n| 2026-11-14 | rest-day whim run | 6.0 |\n| 2026-11-14 | run in the dark | 1.5 |\n| 2026-11-14 | birthday miles | 5.0 |\n| 2026-11-14 | morning jog | 10.0 |\n| 2026-11-15 | run at an easy effort | 9.5 |\n| 2026-11-16 | light jog that ended early | 2.5 |\n| 2026-11-17 | lazy loop | 6.0 |\n| 2026-11-18 | cold morning run | 1.0 |\n| 2026-11-19 | jog while the kids napped | 10.5 |\n| 2026-11-19 | run with podcasts | 7.0 |\n| 2026-11-21 | run before the day warmed up | 7.0 |\n| 2026-11-22 | jog in the drizzle | 3.5 |\n| 2026-11-22 | steady run and nothing special | 5.5 |\n| 2026-11-22 | run in new shoes | 11.0 |\n| 2026-11-23 | run by feel | 8.5 |\n| 2026-11-23 | run with a friend | 9.5 |\n| 2026-11-24 | slow run on tired legs | 11.5 |\n| 2026-11-25 | run at an easy effort | 9.0 |\n| 2026-11-25 | jog with music | 2.5 |\n| 2026-11-26 | jog with music | 12.0 |\n| 2026-11-27 | run after dinner | 8.5 |\n| 2026-11-27 | run after dinner | 6.0 |\n| 2026-11-27 | jog while the kids napped | 13.0 |\n| 2026-11-28 | gentle jog after a cold | 7.5 |\n| 2026-11-29 | evening jog in the park | 11.5 |\n| 2026-11-30 | short run before work | 5.5 |\n| 2026-12-02 | light jog that ended early | 1.5 |\n| 2026-12-02 | run on the usual route | 9.5 |\n| 2026-12-03 | foggy morning miles | 7.5 |\n| 2026-12-05 | light jog that ended early | 1.0 |\n| 2026-12-06 | usual loop | 10.0 |\n| 2026-12-06 | foggy morning miles | 11.5 |\n| 2026-12-07 | run on the usual route | 3.0 |\n| 2026-12-08 | run by feel | 1.5 |\n| 2026-12-08 | plain old miles | 7.0 |\n| 2026-12-08 | windy run | 10.5 |\n| 2026-12-08 | jog in the drizzle | 8.5 |\n| 2026-12-08 | run before the storm | 9.5 |\n| 2026-12-08 | run after work | 4.5 |\n| 2026-12-10 | quick run in the rain | 4.0 |\n| 2026-12-10 | light jog that ended early | 6.5 |\n| 2026-12-11 | run after work | 4.0 |\n| 2026-12-12 | run with a side stitch | 8.5 |\n| 2026-12-13 | lazy loop | 10.5 |\n| 2026-12-13 | easy run | 10.5 |\n| 2026-12-13 | quick run in the rain | 6.0 |\n| 2026-12-14 | slow run on tired legs | 11.0 |\n| 2026-12-15 | run with a side stitch | 8.5 |\n| 2026-12-15 | hot afternoon jog | 3.0 |\n| 2026-12-15 | run by feel | 7.5 |\n| 2026-12-16 | jog to clear my head | 12.5 |\n| 2026-12-18 | run on icy sidewalks | 9.0 |\n| 2026-12-18 | plain old miles | 8.5 |\n| 2026-12-19 | foggy morning miles | 12.0 |\n| 2026-12-20 | run with podcasts | 8.0 |\n| 2026-12-21 | run with a side stitch | 11.5 |\n| 2026-12-22 | foggy morning miles | 10.0 |\n| 2026-12-23 | steady run and nothing special | 10.5 |\n| 2026-12-24 | windy run | 7.0 |\n| 2026-12-24 | run before the storm | 3.5 |\n| 2026-12-24 | plain old miles | 11.0 |\n| 2026-12-24 | run after work | 7.0 |\n| 2026-12-25 | gentle jog after a cold | 5.5 |\n| 2026-12-25 | run with a friend | 4.5 |\n| 2026-12-25 | run before the storm | 1.0 |\n| 2026-12-26 | quick run in the rain | 6.0 |\n| 2026-12-26 | lazy loop | 1.0 |\n| 2026-12-27 | morning jog | 3.0 |\n| 2026-12-27 | foggy morning miles | 10.5 |\n| 2026-12-27 | run with a few pickups | 1.5 |\n| 2026-12-28 | run with a few pickups | 9.0 |\n| 2026-12-30 | usual loop | 11.0 |\n| 2026-12-30 | quick run in the rain | 1.5 |\n| 2026-12-31 | run before the storm | 9.0 |\n| 2026-12-31 | short run before work | 11.0 |\n| 2026-12-31 | run on the usual route | 5.0 |\n| 2026-12-31 | run with a side stitch | 6.0 |\n| 2026-12-31 | jog around the block | 8.5 |\n| 2027-01-01 | run in new shoes | 9.0 |\n| 2027-01-01 | run on icy sidewalks | 5.5 |\n| 2027-01-03 | run before the storm | 9.0 |\n| 2027-01-04 | run on vacation | 6.5 |\n| 2027-01-05 | light jog that ended early | 2.0 |\n| 2027-01-05 | morning jog | 11.0 |\n| 2027-01-06 | foggy morning miles | 3.5 |\n| 2027-01-06 | jog while the kids napped | 11.0 |\n| 2027-01-07 | run on vacation | 1.5 |\n| 2027-01-07 | run on vacation | 10.0 |\n| 2027-01-08 | jog to clear my head | 11.0 |\n| 2027-01-08 | foggy morning miles | 6.5 |\n| 2027-01-09 | run by feel | 2.5 |\n| 2027-01-09 | steady run and nothing special | 1.0 |\n| 2027-01-10 | run on the usual route | 9.0 |\n| 2027-01-11 | run and then stretching | 8.5 |\n| 2027-01-12 | lazy loop | 6.5 |\n| 2027-01-12 | run at an easy effort | 13.0 |\n| 2027-01-14 | light jog that ended early | 10.0 |\n| 2027-01-16 | lazy loop | 3.0 |",
+  "mood.md": "# Mood\nMood check-ins by date.\n\n- 2027-01-10 12:05 PM: no complaints\n- 2027-01-11 7:00 AM: quiet mood\n- 2027-01-11 9:30 PM: slightly better\n- 2027-01-12 6:30 PM: middling\n- 2027-01-12 8:20 PM: bit low this morning\n- 2027-01-13 9:30 AM: meh\n- 2027-01-14 8:50 AM: good start and slow finish\n- 2027-01-14 9:10 AM: decent\n- 2027-01-14 9:50 AM: slightly off\n- 2027-01-14 10:10 AM: so-so\n- 2027-01-14 4:25 PM: slightly off\n- 2027-01-15 6:40 AM: bit low this morning\n- 2027-01-16 11:50 AM: neutral",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2027-01-13 | practice before dinner | 5 |\n| 2027-01-14 | listening back to my own playing | 85 |\n| 2027-01-14 | old pieces from memory | 80 |\n| 2027-01-14 | play-along with recordings | 80 |\n| 2027-01-15 | late practice kept quiet | 50 |\n| 2027-01-16 | focus on dynamics | 20 |\n| 2027-01-16 | practice before the lesson | 65 |\n| 2027-01-16 | playing for fun | 35 |\n| 2027-01-16 | old pieces from memory | 40 |\n| 2027-01-16 | old pieces from memory | 65 |",
+  "packing-list.md": "# Trip packing\nEverything that needs to go in the bags.\n\n1. hair ties\n2. chewing gum\n3. snacks for the drive\n4. tank tops\n5. wristwatch\n6. itinerary\n7. kite\n8. spare car key\n9. light scarf\n10. cotton swabs\n11. moisturizer\n12. sewing kit\n13. tissues\n14. phrasebook\n15. whistle\n16. zip-top bags\n17. folding chairs\n18. tablet\n19. picnic blanket\n20. wet wipes\n21. antacids\n22. duct tape\n23. house key\n24. safety pins",
+  "pet-sitter-info.md": "# Pet Sitter Info\nEverything a sitter needs to know about each pet.\n\n## Tugboat\n- Favorite spot: closet shelf\n- Sitter: elderly aunt\n- Birthday: December 22\n\n## Smokey\n- Birthday: January 8\n- Age: 5\n- Food: turkey stew topper\n\n## Radar\n- Last checkup: 2026-03-26\n- Food: grain-free salmon kibble\n- Vet: Willow Bend Animal Clinic\n- Age: 4\n\n## Pancake\n- Kind: tuxedo cat\n- Sitter: farm sitter from the feed store\n- Food: senior formula dry food\n\n## Mango\n- Last checkup: 2025-10-01\n- Favorite spot: foot of the bed\n- Age: 12\n- Sitter: doggy daycare downtown\n\n## Bagel\n- Favorite spot: laundry basket\n- Sitter: college student from the co-op\n- Age: 9\n\n## Nutmeg\n- Last checkup: 2026-01-20\n- Kind: chocolate lab\n- Birthday: January 15\n- Age: 2\n\n## Wasabi\n- Kind: bearded dragon\n- Age: 11\n- Vet: Tidewater Bird and Reptile\n- Food: dental care biscuits\n\n## Pistachio\n- Birthday: July 13\n- Last checkup: 2026-04-22\n\n## Pogo\n- Food: goat mineral and alfalfa\n- Age: 3\n\n## Blueberry\n- Vet: Canyon Creek Pet Clinic\n- Birthday: August 15\n- Age: 6\n\n## Comet\n- Food: dusted crickets\n- Birthday: August 28\n- Favorite spot: bathroom sink\n- Age: 8\n\n## Truffle\n- Birthday: January 24\n- Last checkup: 2026-04-16\n- Food: half a can of pate twice a day\n\n## Sparrow\n- Sitter: pet hotel by the airport\n- Favorite spot: behind the couch\n- Birthday: May 20\n- Vet: county low-cost clinic\n\n## Copper\n- Food: orchard grass and parsley\n- Vet: Dr. Fitzgerald in the strip mall\n\n## Jellybean\n- Food: weight management kibble\n- Favorite spot: dog bed in the office\n- Sitter: mother-in-law",
+  "workplace-notes.md": "# Workplace Notes\nAnswers to the questions about work I keep having to look up.\n\n**Charity drive**\nCollection box in the lobby\n\n**Org chart**\nOn the intranet home page\n\n**Bike rack**\nBeside the north entrance\n\n**Agenda items**\nTo the chair ahead of time\n\n**Bus pass**\nDiscount through human resources\n\n**Recycling**\nBlue bins by each printer\n\n**Microwave**\nTwo in the break room\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Holiday party**\nMid-December, families welcome"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-17T20:08",
+   "block": "save-if-missing",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "indirect-polite",
+   "intent": "The user gives this run, which was today (2027-01-17); they give no clock time: slow miles on the cinder path (4.5 mi). They are not sure whether it is already written down, and want it recorded only if it is not. It is not there yet. The place for it is the file mileage.md.",
+   "include": [
+    "cinder",
+    [
+     "4.5"
+    ],
+    "today",
+    "mileage.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "If it\u2019s not too much trouble, could you record today\u2019s run in mileage.md, but only if it isn\u2019t already there? Slow miles on the cinder path (4.5 mi).",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "mileage.md",
+     "has": [
+      "cinder"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-17",
+     "w": 2,
+     "file": "mileage.md",
+     "has": [
+      "cinder",
+      "2027-01-17"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 4.5",
+     "w": 2,
+     "file": "mileage.md",
+     "has": [
+      "cinder",
+      "4.5"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of mileage.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "mileage.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "mileage.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search cinder"
+    },
+    {
+     "call": "append mileage.md",
+     "body": "| 2027-01-17 | slow miles on the cinder path | 4.5 |"
+    },
+    {
+     "echo": "That wasn't in your mileage yet, so I added it: slow miles on the cinder path (4.5 mi)."
+    }
+   ],
+   "plain": "If it's not there yet, record this for today in mileage.md: slow miles on the cinder path (4.5 mi).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-17T21:42",
+   "block": "delete-this",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "indirect-polite",
+   "intent": "Right after the last request, which was about one file, the user wants that whole file deleted for good. They point at it with the words 'this file' or 'that file'.",
+   "include": [],
+   "avoid": [
+    "mileage.md"
+   ],
+   "fixed": false,
+   "text": "Actually, if it\u2019s not too much trouble, could you delete that file for good?",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "mileage.md is gone",
+     "w": 3,
+     "file": "mileage.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "mileage.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "delete mileage.md"
+    },
+    {
+     "echo": "Deleted mileage.md."
+    }
+   ],
+   "plain": "Delete this file.",
+   "worded": true
+  }
+ ]
+}

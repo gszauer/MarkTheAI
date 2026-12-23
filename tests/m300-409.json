@@ -1,0 +1,87 @@
+{
+ "id": "m300-409",
+ "now": "2027-07-15T18:59",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a nurse on night shifts in a city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "kitchen-notes.md": "# Kitchen notes\nLittle things to remember about the kitchen at my place in Leeds.\n\n- Silver jug I boil water in for tea — Russell Hobbs, model 20460.\n- Spare water filter is behind the tea tins.\n- The oven clock is still ten minutes fast.\n- Receipt for the toaster is in the blue folder by the door.",
+  "ward-six-nights.md": "# Ward 6 nights\nMy July night shift notes for St James's.\n\n- 2027-07-15: Handover with Asha at 7:30 PM.\n- Pick up my clean scrubs from locker 18 before handover.\n- Pack leftover lentil soup and a spoon.\n- 2027-07-16: Take the 49 home after shift and put my phone on silent."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-15T18:59",
+   "block": "find-gap",
+   "level": 2,
+   "text": "what's the model number of my kettle again?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives 20460",
+     "w": 3,
+     "has": [
+      "20460"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search kettle"
+    },
+    {
+     "call": "find electric kettle product code"
+    },
+    {
+     "echo": "Silver jug I boil water in for tea — Russell Hobbs, model 20460."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- Silver jug I boil water in for tea — Russell Hobbs, model 20460.",
+  "question_word": "kettle",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "electric kettle product code"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "id": "m300-512",
+ "now": "2031-03-10T07:18",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "s_new"
+  ],
+  "person": "Jude, a swimming coach living in a farm",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "pump-house-set.md": "# Pump House Set\nMy bass cues and song order for Moth Radio’s Friday set at the old pump house in Fenwick.\n\n## Before doors\n- Leave the pool keys with Nessa after coaching\n- Pick up the bass from the farmhouse porch\n\n## First two\n- Start with Porch Light once Bea gives me the nod\n- Go straight into Tin Roof without stopping to talk\n\n## Middle\n- Tell the story about the escaped hens before Borrowed Gate\n- Keep the bass out of the first verse of Low Water\n\n## Last songs\n- Finish with Soft Ground and let Bea sing the last line alone\n- Save Kitchen Radio for an encore",
+  "rhubarb-crumble.md": "# Rhubarb Crumble\nThis is how Aunt Sal makes crumble with the rhubarb behind the farmhouse.\n\n- Cut the stalks into thumb-sized pieces.\n- Toss them with brown sugar and a little orange zest.\n- Rub cold butter into flour and stir in oats.\n- Bake until the fruit bubbles up at the edges."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2031-03-10T07:18",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you add an After the encore section at the end of my Pump House Set page? Thank Mo for doing sound, grab my spare lead from behind Bea’s amp, and bring the empty flask back to the farmhouse.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "## After the encore: there",
+     "w": 3,
+     "file": "pump-house-set.md",
+     "re": "^\\s*#{1,3}\\s*After\\ the\\ encore\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- Thank Mo for doing sound: there",
+     "w": 3,
+     "file": "pump-house-set.md",
+     "re": "^\\s*[-*+]\\s+(?=.*\\bthank)(?=.*\\bdoing).*$"
+    },
+    {
+     "type": "line",
+     "desc": "- Grab my spare lead from behind Bea’s amp: there",
+     "w": 3,
+     "file": "pump-house-set.md",
+     "re": "^\\s*[-*+]\\s+(?=.*\\bgrab)(?=.*\\bspare).*$"
+    },
+    {
+     "type": "line",
+     "desc": "- Bring the empty flask back to the farmhouse: there",
+     "w": 3,
+     "file": "pump-house-set.md",
+     "re": "^\\s*[-*+]\\s+(?=.*\\bbring)(?=.*\\bempty).*$"
+    },
+    {
+     "type": "line",
+     "desc": "pump-house-set.md has 11 list and table lines",
+     "w": 2,
+     "file": "pump-house-set.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 11,
+     "max": 11,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "pump-house-set.md",
+     "patterns": [
+      "^\\s*#{1,3}\\s*Before\\ doors\\s*$",
+      "^\\s*[-*+]\\s+Leave\\ the\\ pool\\ keys\\ with\\ Nessa\\ after\\ coaching\\s*$",
+      "^\\s*[-*+]\\s+Pick\\ up\\ the\\ bass\\ from\\ the\\ farmhouse\\ porch\\s*$",
+      "^\\s*#{1,3}\\s*First\\ two\\s*$",
+      "^\\s*[-*+]\\s+Start\\ with\\ Porch\\ Light\\ once\\ Bea\\ gives\\ me\\ the\\ nod\\s*$",
+      "^\\s*[-*+]\\s+Go\\ straight\\ into\\ Tin\\ Roof\\ without\\ stopping\\ to\\ talk\\s*$",
+      "^\\s*#{1,3}\\s*Middle\\s*$",
+      "^\\s*[-*+]\\s+Tell\\ the\\ story\\ about\\ the\\ escaped\\ hens\\ before\\ Borrowed\\ Gate\\s*$",
+      "^\\s*[-*+]\\s+Keep\\ the\\ bass\\ out\\ of\\ the\\ first\\ verse\\ of\\ Low\\ Water\\s*$",
+      "^\\s*#{1,3}\\s*Last\\ songs\\s*$",
+      "^\\s*[-*+]\\s+Finish\\ with\\ Soft\\ Ground\\ and\\ let\\ Bea\\ sing\\ the\\ last\\ line\\ alone\\s*$",
+      "^\\s*[-*+]\\s+Save\\ Kitchen\\ Radio\\ for\\ an\\ encore\\s*$",
+      "^\\s*#{1,3}\\s*After\\ the\\ encore\\s*$",
+      "^\\s*[-*+]\\s+(?=.*\\bthank)(?=.*\\bdoing).*$",
+      "^\\s*[-*+]\\s+(?=.*\\bgrab)(?=.*\\bspare).*$",
+      "^\\s*[-*+]\\s+(?=.*\\bbring)(?=.*\\bempty).*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "pump-house-set.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read pump-house-set.md"
+    },
+    {
+     "call": "append pump-house-set.md",
+     "body": "\n## After the encore\n- Thank Mo for doing sound\n- Grab my spare lead from behind Bea’s amp\n- Bring the empty flask back to the farmhouse"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

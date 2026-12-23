@@ -1,0 +1,327 @@
+{
+ "id": "m300-159",
+ "seed": 858782685,
+ "now": "2026-07-25T09:35",
+ "plan": {
+  "trap": "case-mismatch",
+  "voice": "formal",
+  "start_files": 8,
+  "length": 120,
+  "n_steps": 3,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "errands",
+   "home-reference",
+   "learning-goals",
+   "people",
+   "plants",
+   "restaurants",
+   "watch-list",
+   "weight"
+  ]
+ },
+ "files": {
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2026-07-26 8:25 AM: staff lunch\n- 2026-07-31 6:35 PM: playdate at the park\n- 2026-08-01 10:55 AM: early school pickup\n- 2026-08-06 10:50 AM: game night at home\n- 2026-08-09 5:40 PM: drop-in hours at the office\n- 2026-08-11 8:55 AM: library book return\n- 2026-08-11 4:45 PM: video call with the team\n- 2026-08-11 4:55 PM: prescription pickup\n- 2026-08-16 10:05 AM: errands in town\n- 2026-08-18 6:35 PM: carpool turn\n- 2026-08-21 1:20 PM: dinner out\n- 2026-08-22 12:00 PM: catch-up call\n- 2026-08-24 5:35 PM: prescription pickup\n- 2026-08-25 11:55 AM: follow-up visit\n- 2026-08-27 12:05 PM: reminder to confirm the time\n- 2026-08-28 2:20 PM: catch-up call\n- 2026-08-29 8:55 AM: lunch meeting\n- 2026-08-29 4:00 PM: carpool turn\n- 2026-08-30 10:10 AM: family dinner at home\n- 2026-08-30 6:35 PM: short call with the landlord\n- 2026-09-02 5:30 PM: stop at the clinic\n- 2026-09-03 8:15 AM: meetup at the gym\n- 2026-09-04 12:05 PM: early school pickup\n- 2026-09-09 3:50 PM: breakfast with the team\n- 2026-09-09 6:00 PM: drop-in hours at the office\n- 2026-09-14 11:35 AM: walkthrough with the contractor\n- 2026-09-19 8:30 AM: errand at the hardware store\n- 2026-09-24 10:40 AM: lunch with a friend\n- 2026-09-24 1:00 PM: prescription pickup\n- 2026-09-25 12:45 PM: dinner out\n- 2026-09-27 11:35 AM: playdate at the park\n- 2026-10-02 6:25 PM: playdate at the park\n- 2026-10-03 10:40 AM: package pickup at the counter\n- 2026-10-03 11:55 AM: phone call with the school\n- 2026-10-05 11:05 AM: errand at the hardware store\n- 2026-10-05 1:20 PM: drop-in hours at the office\n- 2026-10-08 5:15 PM: early pickup for the kids\n- 2026-10-10 5:45 PM: staff lunch\n- 2026-10-12 8:25 AM: early dismissal day\n- 2026-10-13 5:40 PM: meeting at work\n- 2026-10-14 8:45 AM: dinner out\n- 2026-10-19 9:55 AM: errand at the hardware store\n- 2026-10-20 3:25 PM: drinks after work\n- 2026-10-25 2:00 PM: movie with the kids\n- 2026-10-26 3:25 PM: staff lunch\n- 2026-10-26 6:25 PM: game night at home\n- 2026-10-27 11:15 AM: walk with a neighbor\n- 2026-10-28 10:45 AM: catch-up call\n- 2026-10-30 3:55 PM: meetup at the gym\n- 2026-10-30 4:45 PM: stop by the bank\n- 2026-11-04 4:25 PM: errands in town\n- 2026-11-07 10:45 AM: package pickup at the counter\n- 2026-11-10 10:45 AM: grocery pickup window\n- 2026-11-12 4:00 PM: early dismissal day\n- 2026-11-14 4:25 PM: dinner out\n- 2026-11-14 6:45 PM: family dinner at home\n- 2026-11-17 1:55 PM: call with mom\n- 2026-11-18 6:05 PM: walk with a neighbor\n- 2026-11-19 5:05 PM: lunch with a friend\n- 2026-11-20 10:15 AM: staff lunch\n- 2026-11-20 2:55 PM: lunch meeting\n- 2026-11-22 8:25 AM: catch-up call\n- 2026-11-25 4:55 PM: visit to the office downtown\n- 2026-11-28 12:55 PM: call to the insurance company\n- 2026-11-28 1:10 PM: game night at home\n- 2026-11-30 12:00 PM: meeting at work\n- 2026-11-30 1:35 PM: drop-in hours at the office\n- 2026-12-03 12:25 PM: rescheduled standing meeting\n- 2026-12-06 12:35 PM: visit to the office downtown\n- 2026-12-07 9:05 AM: stop at the clinic\n- 2026-12-08 3:20 PM: package pickup at the counter\n- 2026-12-09 11:35 AM: early dismissal day\n- 2026-12-10 8:55 AM: family dinner at home\n- 2026-12-15 8:40 AM: family dinner at home\n- 2026-12-18 11:55 AM: appointment downtown\n- 2026-12-18 4:00 PM: drinks after work\n- 2026-12-18 5:10 PM: visit with the neighbors\n- 2026-12-23 6:20 PM: routine lab work\n- 2026-12-24 10:25 AM: call with mom\n- 2026-12-26 5:40 PM: errands in town\n- 2026-12-31 1:25 PM: prescription pickup\n- 2027-01-03 12:55 PM: library book return\n- 2027-01-08 8:20 AM: catch-up call\n- 2027-01-09 3:05 PM: coffee with a coworker\n- 2027-01-11 8:30 AM: lunch with a friend\n- 2027-01-11 12:35 PM: family dinner at home\n- 2027-01-11 6:40 PM: call with mom\n- 2027-01-16 6:20 PM: coffee with a coworker\n- 2027-01-17 2:55 PM: coffee with a coworker\n- 2027-01-19 8:05 AM: early pickup for the kids\n- 2027-01-22 11:35 AM: walk with a neighbor\n- 2027-01-24 5:45 PM: drop-in hours at the office\n- 2027-01-25 5:10 PM: errands in town\n- 2027-01-26 1:40 PM: errands in town\n- 2027-01-26 4:35 PM: playdate at the park\n- 2027-01-27 3:25 PM: family dinner at home\n- 2027-01-30 10:35 AM: grocery pickup window\n- 2027-02-02 10:55 AM: coffee with a coworker\n- 2027-02-03 12:05 PM: phone call with the school\n- 2027-02-05 12:50 PM: routine lab work\n- 2027-02-07 12:05 PM: call with mom\n- 2027-02-12 2:20 PM: short call with the landlord\n- 2027-02-13 1:30 PM: meetup at the gym\n- 2027-02-14 5:35 PM: call with mom\n- 2027-02-15 6:55 PM: playdate at the park\n- 2027-02-20 5:20 PM: errand at the hardware store\n- 2027-02-25 8:30 AM: grocery pickup window\n- 2027-03-02 6:00 PM: weekly check-in call\n- 2027-03-03 11:30 AM: rescheduled standing meeting\n- 2027-03-03 5:25 PM: errand at the hardware store\n- 2027-03-08 11:15 AM: stop at the clinic\n- 2027-03-10 10:35 AM: paperwork drop-off\n- 2027-03-13 5:15 PM: rescheduled standing meeting\n- 2027-03-16 4:30 PM: meetup at the gym\n- 2027-03-21 5:30 PM: video call with the team\n- 2027-03-24 1:25 PM: early pickup for the kids\n- 2027-03-27 6:35 PM: quick checkup\n- 2027-03-28 3:55 PM: coffee with a coworker\n- 2027-03-28 4:05 PM: package pickup at the counter\n- 2027-03-29 5:30 PM: family dinner at home",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n## Sakura Bento Stop\n- Ask for: swivel chair at the lunch counter\n- Typical bill: $109.49\n\n## Borscht and Blini\n- Good for: late night after a shift\n- Ask for: family table in the sunroom\n- Cuisine: Filipino\n- Location: waterfront boardwalk\n\n## Blue Plate on Maine Street\n- Ask for: to-go shelf pickup\n- Location: inside the bowling alley\n- Usual order: chilaquiles verdes\n\n## Midnight Griddle\n- Good for: solo meal at the counter\n- Location: marina parking lot\n- Usual order: green chile cheeseburger\n\n## Harvest Moon Vegan Deli\n- Good for: quick weekday lunch\n- Ask for: round table for eight\n- Cuisine: Cuban\n- Usual order: crawfish boil for two\n\n## Sweetgrass Supper Club\n- Typical bill: $90.95\n- Phone: 555-0170\n\n## Baklava and Bean\n- Usual order: half rack with slaw\n- Location: back of the grocery on Elm\n- Last visit: 2025-10-15\n\n## Peking Lantern Express\n- Typical bill: $76.99\n- Usual order: fried catfish basket\n- Phone: 555-0160\n\n## Frybread Stand\n- Cuisine: Oaxacan\n- Usual order: potato and cheese pierogi\n- Good for: road trip stop\n- Typical bill: $10.95\n\n## Casbah Corner\n- Last visit: 2026-05-20\n- Typical bill: $81.50\n- Phone: 555-0112\n\n## Copper Ladle\n- Good for: takeout on rainy days\n- Phone: 555-0117\n- Ask for: quiet nook past the kitchen\n- Usual order: cachapa with queso\n\n## Arepa Avenue\n- Usual order: kalua pork with macaroni salad\n- Ask for: corner booth by the window\n- Phone: 555-0135\n- Typical bill: $136.49\n\n## Twin Pines Truck Stop Grill\n- Usual order: margherita with basil\n- Good for: book club dinners\n- Ask for: table under the mural\n\n## Olive Branch Meze\n- Last visit: 2024-10-26\n- Typical bill: $68.95\n\n## Mole Poblano House\n- Typical bill: $13.50\n- Ask for: alcove near the host stand\n- Usual order: spaghetti and meatballs\n- Phone: 555-0120\n\n## Buttermilk Junction\n- Usual order: pastrami on rye\n- Cuisine: farm-to-table American\n- Typical bill: $119.95\n- Ask for: patio table under the heater\n\n## Wildflower Tea Room\n- Phone: 555-0138\n- Usual order: ropa vieja\n- Location: upstairs over the bookstore\n- Good for: quiet reading over coffee\n\n## Hogwallow Rib Joint\n- Last visit: 2025-01-18\n- Usual order: lobster roll and chowder\n- Typical bill: $98.50\n\n## Lemongrass Porch\n- Cuisine: Italian American red sauce\n- Phone: 555-0115\n- Good for: big family gatherings\n- Usual order: mutton stew and frybread\n\n## Rusty Anchor Fish Fry\n- Ask for: sidewalk cafe chairs\n- Good for: feeding a crowd on a budget\n- Phone: 555-0188\n- Typical bill: $138.95\n\n## Dragonfly Thai Kitchen\n- Last visit: 2025-03-04\n- Location: industrial park by the brewery\n\n## Shawarma Station\n- Cuisine: New England seafood\n- Phone: 555-0105\n- Last visit: 2025-10-16\n\n## Stuffed Pepper\n- Phone: 555-0141\n- Typical bill: $54.95\n\n## Hacienda Girasol\n- Typical bill: $53.95\n- Location: historic square downtown\n- Ask for: standing ledge by the door",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Spare keys for the car**\nHook by the fridge\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Wrapping paper**\nUnder the guest bed\n\n**Trash bags**\nUnder the kitchen sink",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n- zinnias\n  - Trouble: bolting early\n  - Next feeding: 2027-02-02\n- barrel cactus\n  - Got it from: seed library\n  - Location: window box over the sink\n  - Paid: $16.99\n- creeping thyme\n  - Location: guest room dresser\n  - Next feeding: 2027-05-19\n- Japanese maple\n  - Watering: soak and drain on the first of the month\n  - Location: stair landing\n  - Got it from: tribal seed bank\n- dwarf apple tree\n  - Watering: once a month, sparingly\n  - Next feeding: 2027-03-05\n  - Last repotted: 2026-04-14\n- sunflowers\n  - Trouble: squirrels digging\n  - Watering: after the moisture meter reads two\n  - Last repotted: 2025-01-13\n- chocolate mint\n  - Last repotted: 2024-10-24\n  - Pot: fabric grow bag\n  - Got it from: hardware store clearance rack\n  - Location: raised bed by the fence\n- black-eyed Susans\n  - Last repotted: 2025-12-30\n  - Got it from: botanical garden gift shop\n  - Pot: straw bale\n  - Paid: $107.50\n- sage\n  - Paid: $165.95\n  - Next feeding: 2027-07-20\n  - Pot: half wine cask\n- camellia\n  - Last repotted: 2026-04-18\n  - Next feeding: 2026-11-13\n- garlic chives\n  - Got it from: flea market\n  - Watering: deep soak every Friday\n  - Trouble: scale insects\n  - Pot: galvanized tub\n- marigolds\n  - Got it from: division from my sister\n  - Next feeding: 2026-09-13\n  - Paid: $157.50\n  - Watering: overhead spray before breakfast\n- brown turkey fig\n  - Pot: teacup with a cracked handle\n  - Last repotted: 2026-03-06",
+  "queue.md": "# Queue\nShows and films queued up to watch.\n\n- [ ] documentary about cheese makers\n- [ ] movie about a snow day\n- [ ] comedy about a pet psychic\n- [x] movie about a talking parrot\n- [x] musical set in a roller rink\n- [ ] documentary about the desert at night\n- [x] show about flea market finds",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend.\n\n- [x] buy batteries\n- [ ] drop off mail\n- [ ] buy tomato cages",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n- [ ] pitching a tent\n- [x] tennis serve\n- [ ] tying a bow tie\n- [x] flower arranging\n- [ ] predicting weather from clouds\n- [ ] macrame plant hangers\n- [ ] splitting firewood\n- [x] soldering circuit boards\n- [x] woodworking dovetail joints\n- [ ] candle making\n- [ ] making pie crust\n- [ ] paddling a canoe\n- [ ] soap making\n- [x] dog obedience training\n- [ ] brewing pour-over coffee\n- [ ] trimming a cat's claws\n- [ ] skipping stones\n- [ ] cartwheels\n- [ ] wrapping gifts neatly\n- [ ] painting a room",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n- Piotr\n  - Works as: long-haul trucker\n  - Phone: 555-0181\n  - Birthday: July 30\n  - Favorite food: green chile stew\n- Megan\n  - Met at: chess club\n  - Favorite food: injera with lentils\n  - Hobby: watercolor painting\n  - Allergic to: adhesive bandages\n- Bradley\n  - Phone: 555-0113\n  - Allergic to: red food dye\n- Almaz\n  - Works as: barber\n  - Allergic to: birch pollen\n  - Favorite food: matzo ball soup\n- Emmett\n  - Allergic to: nickel\n  - Favorite food: fried catfish\n  - Met at: Army basic training\n  - Hobby: bonsai\n- Iolana\n  - Birthday: May 4\n  - Lives in: Laredo\n  - Hobby: salsa dancing\n- Arash\n  - Works as: home health aide\n  - Favorite food: barbecue ribs\n  - Met at: farmers market stall\n  - Birthday: March 21"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-25T09:35",
+   "block": "add-event-date",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "formal",
+   "intent": "The user has this appointment coming up: scout camping trip, on September 13 (that is 2026-09-13, the next September 13 after today) at 4:10 PM. They name the month and the day, not the year, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "camping",
+    [
+     "September 13",
+     "Sep 13"
+    ],
+    [
+     "4:10 pm",
+     "4:10pm",
+     "4:10 p.m."
+    ]
+   ],
+   "avoid": [
+    "appointments.md"
+   ],
+   "fixed": false,
+   "text": "Lately the mornings have grown noticeably cooler. The scout camping trip is coming up on September 13. It begins at 4:10 PM.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "appointments.md",
+     "has": [
+      "camping"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-09-13",
+     "w": 2,
+     "file": "appointments.md",
+     "has": [
+      "camping",
+      "2026-09-13"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 4:10 PM",
+     "w": 1,
+     "file": "appointments.md",
+     "has": [
+      "camping",
+      "4:10 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of appointments.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "appointments.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "appointments.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append appointments.md",
+     "body": "- 2026-09-13 4:10 PM: scout camping trip"
+    },
+    {
+     "echo": "Saved to your appointments: scout camping trip, Sunday 2026-09-13 at 4:10 PM."
+    }
+   ],
+   "plain": "I have scout camping trip on September 13 at 4:10 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-25T11:06",
+   "block": "clear-done",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "formal",
+   "intent": "The user wants every skill that is marked as done taken off their learning list. The ones that are still open stay. They refer to their want to learn (described in words, not by file name).",
+   "include": [],
+   "avoid": [
+    "want-to-learn.md"
+   ],
+   "fixed": false,
+   "text": "On my want to learn list, I would like every skill that is already ticked off to be cleared away, while the ones still open remain as they are.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "no ticked line remains",
+     "w": 3,
+     "file": "want-to-learn.md",
+     "re": "^\\s*[-*]\\s*\\[x\\]",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "dovetail was removed, not just unticked",
+     "w": 2,
+     "file": "want-to-learn.md",
+     "has": [
+      "dovetail"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "soldering was removed, not just unticked",
+     "w": 2,
+     "file": "want-to-learn.md",
+     "has": [
+      "soldering"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of want-to-learn.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "want-to-learn.md",
+     "drop": [
+      [
+       "[x]"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "want-to-learn.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 14 calls",
+     "w": 1,
+     "guard": true,
+     "max": 14
+    }
+   ],
+   "solution": [
+    {
+     "call": "read want-to-learn.md 1-23"
+    },
+    {
+     "call": "replace want-to-learn.md 17-17"
+    },
+    {
+     "call": "replace want-to-learn.md 11-12"
+    },
+    {
+     "call": "replace want-to-learn.md 7-7"
+    },
+    {
+     "call": "replace want-to-learn.md 5-5"
+    },
+    {
+     "echo": "Cleared 5 finished skills from your want to learn."
+    }
+   ],
+   "plain": "Clear out everything that's already ticked off in my want to learn. Keep what's still open.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-25T11:33",
+   "block": "make-table",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "formal",
+   "intent": "The user wants to start tracking their weigh-ins by date (pounds). They have never written them down before. Today's reading is 126.1 lb. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    [
+     "126.1"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "My scale read 126.1 lb today when I stepped on it. I have never kept track of my weigh-ins before, and I intend to keep track of them day by day from here on.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a line holds today's date and the number",
+     "w": 3,
+     "has": [
+      "2026-07-25",
+      [
+       "126.1"
+      ]
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the reading",
+     "w": 1,
+     "has": [
+      "2026-07-25",
+      [
+       "126.1"
+      ]
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make weight-tracker.md",
+     "body": "# Weight tracker\nTracker for my weight over time.\n\n| Date | Pounds |\n|---|---|\n| 2026-07-25 | 126.1 |"
+    },
+    {
+     "echo": "Started weight-tracker.md with today's weigh-in: 2026-07-25, 126.1 lb."
+    }
+   ],
+   "plain": "Today's weigh-in came to 126.1 lb. I have never kept my weigh-ins anywhere, and from now on I will.",
+   "worded": true
+  }
+ ]
+}

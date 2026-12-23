@@ -1,0 +1,204 @@
+{
+ "id": "m300-241",
+ "seed": 363688732,
+ "now": "2026-07-28T06:36",
+ "plan": {
+  "trap": "none",
+  "voice": "indirect-polite",
+  "start_files": 3,
+  "length": 3,
+  "n_steps": 2,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "chores-done",
+   "medication"
+  ]
+ },
+ "files": {
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\n**Spare key**\nKitchen hook, the one without buttons\n\n**Vacuum**\nCoin machine at the wash\n\n**Umbrella**\nUnder the passenger seat\n\n**Mirror tilt**\nDips in reverse",
+  "cleaning-log.md": "# Cleaning log\nLog of cleaning and other household jobs.\n\n## 2026-07-09\n- general pickup\n- dish rack and sponge sanitizing\n\n## 2026-07-10\n- after-dinner cleanup\n- sticky spot on the floor wiped\n- whites in the wash\n\n## 2026-07-12\n- picking up after the kids\n\n## 2026-07-13\n- bit of straightening\n\n## 2026-07-14\n- wiping the table\n\n## 2026-07-15\n- after-dinner cleanup\n\n## 2026-07-17\n- clutter cleared off the table\n- bit of straightening\n\n## 2026-07-18\n- general pickup\n\n## 2026-07-19\n- bit of straightening\n\n## 2026-07-20\n- sticky spot on the floor wiped\n- weekend cleanup\n- yard pickup\n\n## 2026-07-21\n- reset of the family room\n- general cleaning for an hour or so\n\n## 2026-07-22\n- putting things back where they go\n\n## 2026-07-23\n- general straightening before bed\n\n## 2026-07-24\n- clutter cleared off the table\n\n## 2026-07-25\n- clearing the counters\n\n## 2026-07-26\n- weekend cleanup\n- general straightening before bed\n- wiping the table\n\n## 2026-07-27\n- tidy before company\n- cleaning as I went\n- after-dinner cleanup\n- clearing the counters",
+  "medication-log.md": "# Medication log\nEach dose I take, with the date.\n\n## 2026-07-08\n- dose before the appointment\n\n## 2026-07-09\n- late-night dose\n\n## 2026-07-11\n- dose taken with milk\n\n## 2026-07-12\n- usual supplements\n\n## 2026-07-13\n- usual dose and nothing new\n\n## 2026-07-15\n- morning pills\n\n## 2026-07-16\n- dose taken with milk\n\n## 2026-07-17\n- morning pills\n\n## 2026-07-18\n- morning meds on schedule\n\n## 2026-07-19\n- regular prescription in the evening\n- dose before the appointment\n\n## 2026-07-20\n- dose before the appointment\n- tablet with dinner\n\n## 2026-07-21\n- supplement with a snack\n- half dose by mistake\n\n## 2026-07-23\n- evening meds an hour late\n\n## 2026-07-24\n- usual meds with dinner\n- pills with a snack\n\n## 2026-07-25\n- meds at the office\n- usual meds with dinner\n- pills at the kitchen counter\n\n## 2026-07-27\n- morning pills\n- pills with a snack"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-28T06:36",
+   "block": "lookup-two-files",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "indirect-polite",
+   "intent": "In one message the user asks two things. First, what their notes say about this: Spare key. Second, the date of this chore: dish rack and sponge sanitizing. They know neither answer. The two answers are in two different files. The message names or describes neither.",
+   "include": [
+    "Spare key",
+    "dish rack"
+   ],
+   "avoid": [
+    "Kitchen hook, the one without buttons",
+    "Kitchen hook",
+    "2026-07-09",
+    "July 9",
+    "cleaning-log.md",
+    "car-reference.md"
+   ],
+   "fixed": false,
+   "text": "The clouds have made quite a show of themselves this afternoon, I must say. Oh, and if it's not too much trouble, I was hoping to learn what you have about the Spare key, and also on which date the dish rack and sponge sanitizing was done.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the fact",
+     "w": 3,
+     "has": [
+      "Kitchen hook"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives the date",
+     "w": 3,
+     "has": [
+      [
+       "2026-07-09",
+       "July 9",
+       "Jul 9",
+       "Jul. 9",
+       "9 July",
+       "7/9",
+       "9th of July",
+       "9th July",
+       "9th of Jul"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Spare key"
+    },
+    {
+     "call": "search dish rack"
+    },
+    {
+     "echo": "Spare key: Kitchen hook, the one without buttons. dish rack and sponge sanitizing: 2026-07-09."
+    }
+   ],
+   "plain": "What is Spare key, and what date is dish rack and sponge sanitizing down for?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-28T07:03",
+   "block": "log-days-ago",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "indirect-polite",
+   "intent": "8 days ago the user had or did this chore: lunchbox scrubbing. They say \"8 days ago\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "lunchbox",
+    [
+     "8 days ago",
+     "eight days ago"
+    ]
+   ],
+   "avoid": [
+    "cleaning-log.md"
+   ],
+   "fixed": false,
+   "text": "Here's hoping this fog lifts before long, it has been hanging about the whole day. Oh, and if I may mention it, I did the lunchbox scrubbing 8 days ago.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"lunchbox\"",
+     "w": 3,
+     "file": "cleaning-log.md",
+     "has": [
+      "lunchbox"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "lunchbox sits under the heading 2026-07-20",
+     "w": 2,
+     "file": "cleaning-log.md",
+     "heading": [
+      "2026-07-20"
+     ],
+     "has": [
+      "lunchbox"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of cleaning-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "cleaning-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "cleaning-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 8 days"
+    },
+    {
+     "call": "read cleaning-log.md 35-38"
+    },
+    {
+     "call": "insert cleaning-log.md 38",
+     "body": "- lunchbox scrubbing"
+    },
+    {
+     "echo": "Saved to your cleaning log: lunchbox scrubbing, Monday 2026-07-20."
+    }
+   ],
+   "plain": "8 days ago I had this, please log it: lunchbox scrubbing.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  }
+ ],
+ "revision": 2
+}

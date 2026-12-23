@@ -1,0 +1,106 @@
+{
+ "id": "m300-503",
+ "now": "2026-09-09T14:05",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_bold"
+  ],
+  "person": "Keira, a student living in a farm",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "calls-to-make.md": "# Calls to make after class\nPeople I owe a call, with a note about what each one needs.\n\n1. Mum wants to know if my lab finishes in time for me to feed the calves on Thursday.\n2. Call Ben from my soil science class about sharing a lift to the field trip.\n3. Ask Mo at the feed store if she found my green notebook by the till.\n4. Call Gran back after supper and tell her how the plum jam turned out.\n5. Ring Leanne at the college library about the charger I left by the window."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-09T14:05",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you bold the Ben item on my Calls to make after class page?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "2. **Call Ben from my soil science class about sharing a lift to the f: there",
+     "w": 3,
+     "file": "calls-to-make.md",
+     "re": "^\\s*2[.)]\\s*\\*\\*Call\\ Ben\\ from\\ my\\ soil\\ science\\ class\\ about\\ sharing\\ a\\ lift\\ to\\ the\\ field\\ trip\\.\\*\\*\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "2. Call Ben from my soil science class about sharing a lift to the fie: no longer there",
+     "w": 3,
+     "file": "calls-to-make.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Call\\ Ben\\ from\\ my\\ soil\\ science\\ class\\ about\\ sharing\\ a\\ lift\\ to\\ the\\ field\\ trip\\.\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "calls-to-make.md has 5 list and table lines",
+     "w": 2,
+     "file": "calls-to-make.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 5,
+     "max": 5,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "calls-to-make.md",
+     "patterns": [
+      "^\\s*1[.)]\\s*Mum\\ wants\\ to\\ know\\ if\\ my\\ lab\\ finishes\\ in\\ time\\ for\\ me\\ to\\ feed\\ the\\ calves\\ on\\ Thursday\\.\\s*$",
+      "^\\s*2[.)]\\s*\\*\\*Call\\ Ben\\ from\\ my\\ soil\\ science\\ class\\ about\\ sharing\\ a\\ lift\\ to\\ the\\ field\\ trip\\.\\*\\*\\s*$",
+      "^\\s*3[.)]\\s*Ask\\ Mo\\ at\\ the\\ feed\\ store\\ if\\ she\\ found\\ my\\ green\\ notebook\\ by\\ the\\ till\\.\\s*$",
+      "^\\s*4[.)]\\s*Call\\ Gran\\ back\\ after\\ supper\\ and\\ tell\\ her\\ how\\ the\\ plum\\ jam\\ turned\\ out\\.\\s*$",
+      "^\\s*5[.)]\\s*Ring\\ Leanne\\ at\\ the\\ college\\ library\\ about\\ the\\ charger\\ I\\ left\\ by\\ the\\ window\\.\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "calls-to-make.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read calls-to-make.md"
+    },
+    {
+     "call": "replace calls-to-make.md 5-5",
+     "body": "2. **Call Ben from my soil science class about sharing a lift to the field trip.**"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

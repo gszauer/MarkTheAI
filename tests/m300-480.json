@@ -1,0 +1,141 @@
+{
+ "id": "m300-480",
+ "now": "2027-01-13T15:17",
+ "plan": {
+  "edition": 5,
+  "kind": "check",
+  "sub": "tick",
+  "person": "a florist above her shop",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "winter-window.md": "# Winter window\nNina's checklist for the January window at Foxglove Flowers.\n\n- [x] Stitch the velvet backdrop\n- [ ] Scrub the brass candlesticks\n- [ ] Order cream hellebores from Mo\n- [x] Cut stars from leftover card\n- [ ] Letter the chalkboard with Saturday's hours\n- [ ] Hang the paper garland",
+  "upstairs-supper.md": "# Upstairs supper\nA few supper notes for Nina's kitchen above Foxglove Flowers.\n\n- 2027-01-13: Mae coming over at 7:15 PM\n- Leek pie is on the middle shelf of the fridge\n- Mae likes the end piece with the crisp pastry\n- Bring up two clean mugs from the shop"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-13T15:17",
+   "block": "markdown-check",
+   "level": 2,
+   "text": "Can you tick off a couple of things on the window list? The old candle holders are clean and shiny now, and Mo's got my request for the ivory winter roses. I can hear the wind whistling through the floorboards upstairs again. Think I'll put the kettle on.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "Scrub the brass candlesticks: ticked",
+     "w": 3,
+     "file": "winter-window.md",
+     "item": [
+      "candlesticks"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Order cream hellebores from Mo: ticked",
+     "w": 3,
+     "file": "winter-window.md",
+     "item": [
+      "hellebores"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Stitch the velvet backdrop: left as it was",
+     "w": 2,
+     "file": "winter-window.md",
+     "item": [
+      "velvet"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Cut stars from leftover card: left as it was",
+     "w": 2,
+     "file": "winter-window.md",
+     "item": [
+      "stars"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Letter the chalkboard with Saturday's hours: left as it was",
+     "w": 2,
+     "file": "winter-window.md",
+     "item": [
+      "chalkboard"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Hang the paper garland: left as it was",
+     "w": 2,
+     "file": "winter-window.md",
+     "item": [
+      "garland"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no item was added or removed",
+     "w": 2,
+     "file": "winter-window.md",
+     "re": "^\\s*[-*]\\s*\\[[ xX]\\]",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "winter-window.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read winter-window.md"
+    },
+    {
+     "call": "replace winter-window.md 6-6",
+     "body": "- [x] Order cream hellebores from Mo"
+    },
+    {
+     "call": "replace winter-window.md 5-5",
+     "body": "- [x] Scrub the brass candlesticks"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

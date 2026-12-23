@@ -1,0 +1,85 @@
+{
+ "id": "m300-201",
+ "seed": 784291874,
+ "now": "2026-06-21T20:04",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 5,
+  "length": 3,
+  "n_steps": 1,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "gift-ideas",
+   "home-reference",
+   "trips",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n1. organ donor form\n2. bug repellent safe for kids\n3. chapped lips all winter\n4. motion sickness patches\n5. twitching eyelid\n6. dandruff shampoo recommendation\n7. calcium chews\n8. nausea on car rides\n9. sore gums\n10. telehealth follow-up option",
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n## Stocking stuffers\n- [x] nail polish set\n- [ ] cordless drill\n\n## Experiences\n- [x] bottle of maple syrup\n\n## Kids\n- [ ] spice rack",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\n**Extension cords**\nOrange bin in the garage\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Card table**\nBehind the couch\n\n**Wrapping paper**\nUnder the guest bed\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Candles and matches**\nDining room sideboard\n\n**Luggage**\nAttic, far end\n\n**Trash bags**\nUnder the kitchen sink\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Passports**\nFire safe in the office\n\n**Spare keys for the car**\nHook by the fridge\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Dog leash**\nEntryway bench\n\n**Board games**\nLiving room cabinet\n\n**Umbrellas**\nStand by the front door\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Spare light bulbs**\nLaundry cabinet, second shelf\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Garden tools**\nShed, pegboard on the right\n\n**Spare furnace filters**\nStacked beside the water heater",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n- Veterans Day trip to the memorials\n  - Leaves: June 14\n  - Traveling with: kids and the dog\n  - Staying at: church retreat center\n  - Getting there: company car\n- Eid visit to Dearborn\n  - Staying at: ski condo\n  - Getting there: rideshare from the airport\n  - Lodging phone: 555-0167\n  - Leaves: September 6\n- April cherry blossom trip to Washington\n  - Traveling with: my sister\n  - Getting there: standby tickets\n- winter work trip to Seattle\n  - Getting there: water taxi\n  - Lodging phone: 555-0142\n  - Traveling with: stepson\n  - Don't forget: dress shoes\n- October chili cook-off trip to Terlingua\n  - Leaves: February 13\n  - Staying at: pop-up camper\n  - Nights: 5\n  - Don't forget: jumper cables\n- Passover week with family in Brooklyn\n  - Don't forget: earplugs\n  - Nights: 2\n- Lunar New Year visit to San Francisco\n  - Staying at: hostel bunk room\n  - Nights: 6\n  - Must do: snowshoe to the frozen falls",
+  "watch-list.md": "# Watch list\nMovies and shows to watch.\n\n- [x] comedy about a family reunion\n- [ ] documentary about the desert at night\n- [ ] documentary about hot air balloons\n- [ ] sci-fi movie about a moon base\n- [ ] kids' movie about a treehouse\n- [ ] series about a small-town sheriff\n- [ ] comedy about a bad vacation\n- [x] film about a county fair\n- [ ] thriller set on a cargo ship\n- [x] drama about a fishing boat crew\n- [ ] series about a newsroom\n- [ ] musical set in a roller rink"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-21T20:04",
+   "block": "lookup-which-line",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "precise",
+   "intent": "The user asks which line this gift is written on: cordless drill. They want the line number. The entry is in the file birthday-gifts.md.",
+   "include": [
+    "drill",
+    "line",
+    "birthday-gifts.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "In birthday-gifts.md there is an entry for a cordless drill. Tell me the number of the line it is written on.",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the line number, 6",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:6)(?!(?!(?:st|nd|rd|th)\\b)\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search drill"
+    },
+    {
+     "echo": "cordless drill is on line 6 of birthday-gifts.md."
+    }
+   ],
+   "plain": "Which line of birthday-gifts.md has cordless drill?",
+   "worded": true
+  }
+ ]
+}

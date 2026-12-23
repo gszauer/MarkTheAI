@@ -1,0 +1,854 @@
+{
+ "id": "m300-012",
+ "seed": 1891816372,
+ "now": "2026-08-26T19:03",
+ "plan": {
+  "trap": "case-mismatch",
+  "voice": "terse",
+  "start_files": 17,
+  "length": 0,
+  "n_steps": 10,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "doctor-questions",
+   "errands",
+   "exercise",
+   "food",
+   "garden",
+   "home-reference",
+   "music-practice",
+   "packing",
+   "pets",
+   "plants",
+   "projects",
+   "reading-sessions",
+   "tech-setup",
+   "to-dos",
+   "trips",
+   "watch-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-08-09 | reading while dinner cooked | 116 |\n| 2026-08-11 | few pages before sleep | 100 |\n| 2026-08-12 | reading in the park | 52 |\n| 2026-08-12 | reading on the flight | 104 |\n| 2026-08-13 | another chapter down | 81 |\n| 2026-08-13 | reading at lunch | 18 |\n| 2026-08-14 | reading in the hammock | 105 |\n| 2026-08-15 | skim of the next section | 47 |\n| 2026-08-15 | reading while dinner cooked | 6 |\n| 2026-08-15 | reading on my break | 13 |\n| 2026-08-15 | half a chapter at the laundromat | 94 |\n| 2026-08-15 | catch-up on the library loan | 74 |\n| 2026-08-15 | scripture study in the psalms | 115 |\n| 2026-08-17 | rainy afternoon reading | 63 |\n| 2026-08-19 | reading while dinner cooked | 97 |\n| 2026-08-21 | chapter at the kitchen table | 120 |\n| 2026-08-22 | reading in the bath | 66 |\n| 2026-08-24 | chapter at the kitchen table | 99 |\n| 2026-08-25 | weekend reading catch-up | 81 |\n| 2026-08-25 | prologue and first chapter | 36 |\n| 2026-08-25 | reading under a blanket | 118 |",
+  "doctor-visit.md": "# Doctor visit\nTopics to cover at the doctor's office.\n\n1. mole on left shoulder",
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2026-08-06 | ham and swiss on a roll | 640 |\n| 2026-08-08 | scone and hot tea | 410 |\n| 2026-08-08 | pretzels and a pear | 420 |\n| 2026-08-10 | black coffee and a glazed donut | 610 |\n| 2026-08-10 | bowl of grapes | 280 |\n| 2026-08-10 | buttered noodles | 710 |\n| 2026-08-10 | chicken wings on game night | 570 |\n| 2026-08-11 | black coffee and a glazed donut | 200 |\n| 2026-08-12 | roast beef on a kaiser roll | 450 |\n| 2026-08-13 | buttered noodles | 370 |\n| 2026-08-13 | roast beef on a kaiser roll | 250 |\n| 2026-08-13 | slice of banana bread | 620 |\n| 2026-08-15 | peach crisp with cream | 420 |\n| 2026-08-17 | half a grapefruit | 810 |\n| 2026-08-17 | scone and hot tea | 710 |\n| 2026-08-17 | cheese omelet with peppers | 930 |\n| 2026-08-19 | watermelon wedges | 740 |\n| 2026-08-20 | watermelon wedges | 380 |\n| 2026-08-21 | cheese omelet with peppers | 650 |\n| 2026-08-21 | snack-size bag of chips | 120 |\n| 2026-08-22 | lamb gyro with tzatziki | 300 |\n| 2026-08-23 | buttered noodles | 550 |\n| 2026-08-23 | deviled eggs at the potluck | 850 |\n| 2026-08-24 | leftover turkey and stuffing | 200 |\n| 2026-08-24 | clam chowder in a bread bowl | 670 |\n| 2026-08-25 | spring rolls with peanut sauce | 570 |\n| 2026-08-25 | scone and hot tea | 920 |",
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n- [ ] buy cat litter\n- [ ] buy furnace filter\n- [ ] buy windshield scraper\n- [ ] get quarters for laundry\n- [ ] buy birdseed\n- [ ] pick up takeout\n- [ ] buy wrapping paper\n- [x] grab printer paper\n- [x] grab coffee beans\n- [ ] drop off mail\n- [ ] buy batteries\n- [ ] buy envelopes\n- [ ] pick up screws and nails",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n## 2026-08-24\n- watering the pots\n- sweeping the walkway\n- shed tidying\n- bags of clippings hauled out\n- debris pickup after the storm\n\n## 2026-08-25\n- short session before dark\n- tying up loose stems",
+  "home-projects.md": "# Home Projects\nProjects around the house and where each one stands.\n\n## pond liner\n- Tool needed: router table\n- Blocked by: indecision about the color\n\n## Halloween yard display\n- Started: 2025-06-16\n- Next step: watch the tutorial again\n- Blocked by: missing the right drill bit\n- Helper: aunt who sews\n\n## household budget spreadsheet\n- Blocked by: power must be shut off first\n- Spent so far: $56.00\n- Tool needed: paint sprayer\n\n## stair tread carpet\n- Tool needed: caulking tube and applicator\n- Helper: electrician from the union hall\n- Started: 2025-08-30\n- Blocked by: can't find the manual\n\n## mower blade sharpening\n- Target date: 2027-03-17\n- Materials from: quarry\n- Started: 2025-11-23\n\n## cedar trunk refurbish\n- Materials from: classified ad pickup\n- Helper: retired uncle\n- Spent so far: $128.99\n- Tool needed: floor jack\n\n## birdhouses for the school auction\n- Materials from: salvage yard\n- Started: 2026-07-12\n\n## sump battery backup\n- Target date: 2027-05-18\n- Tool needed: brad nailer\n- Helper: twins holding the ladder\n\n## kayak rack\n- Helper: hired handyman for one day\n- Next step: ask the landlord for approval\n- Spent so far: $160.95\n\n## hallway gallery wall\n- Materials from: tile outlet\n- Helper: buddy from the motorcycle club\n- Target date: 2026-12-04\n\n## dining table refinish\n- Blocked by: truck is in the shop\n- Helper: mom's steady hands\n\n## crib assembly\n- Tool needed: sewing machine with a walking foot\n- Materials from: local sawmill\n\n## greenhouse from old windows\n- Spent so far: $35.95\n- Target date: 2027-03-18\n- Materials from: flea market vendor\n- Started: 2025-06-27\n\n## water heater flush\n- Next step: grout the last row\n- Blocked by: utility locate not done\n- Materials from: brickyard\n\n## podcast recording corner\n- Materials from: school district auction\n- Target date: 2027-01-22\n- Spent so far: $34.00\n\n## dryer vent cleaning\n- Tool needed: pipe threader\n- Spent so far: $96.99\n- Materials from: pallets behind the grocery\n- Target date: 2026-11-26\n\n## well pump swap\n- Helper: tool library volunteer\n- Spent so far: $51.49\n\n## beehive frames\n- Next step: call for a quote\n- Blocked by: too hot to work midday\n- Helper: my partner\n- Tool needed: torque wrench\n\n## Christmas lights timer\n- Blocked by: inspector's schedule\n- Materials from: grandpa's barn",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\n**Passports**\nFire safe in the office\n\n**Grill propane**\nSpare tank beside the shed\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Spare keys for the car**\nHook by the fridge\n\n**Vacuum bags**\nType C, hall closet\n\n**Extension cords**\nOrange bin in the garage\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Wrapping paper**\nUnder the guest bed\n\n**Umbrellas**\nStand by the front door\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Luggage**\nAttic, far end\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Spare light bulbs**\nLaundry cabinet, second shelf\n\n**Oven self-clean**\nTakes three hours, open a window",
+  "houseplants.md": "# Houseplants\nWhere each plant lives and what it needs.\n\n## garlic chives\n- Location: living room mantel\n- Last repotted: 2025-05-25\n- Pot: speckled green jardiniere\n- Trouble: whiteflies\n\n## sage\n- Next feeding: 2027-06-21\n- Pot: yellow enamel pail\n\n## black-eyed Susans\n- Got it from: botanical garden gift shop\n- Watering: after the moisture meter reads two\n\n## azalea\n- Watering: every nine days in winter\n- Trouble: hornworms\n- Next feeding: 2026-11-19\n- Pot: black nursery pot\n\n## tulip bulbs\n- Got it from: division from my sister\n- Next feeding: 2027-03-18\n\n## creeping thyme\n- Location: greenhouse bench\n- Trouble: mealybugs\n\n## sweet potato slips\n- Trouble: aphids on new growth\n- Next feeding: 2026-12-24\n- Pot: blue glazed ceramic\n- Paid: $130.49\n\n## chocolate mint\n- Location: hallway by the skylight\n- Next feeding: 2026-10-28\n\n## zinnias\n- Trouble: yellowing lower leaves\n- Pot: window trough\n\n## collard greens row\n- Got it from: free pile at the nursery\n- Paid: $120.95\n\n## prickly pear\n- Last repotted: 2025-01-01\n- Next feeding: 2027-09-13\n\n## milkweed\n- Trouble: deer nibbling\n- Got it from: friend's wedding favor\n\n## Japanese maple\n- Got it from: grocery store checkout\n- Paid: $95.50\n- Trouble: cracked fruit\n\n## dwarf apple tree\n- Watering: bottom water on Saturdays\n- Paid: $124.49\n\n## marigolds\n- Paid: $11.99\n- Watering: overhead spray before breakfast\n- Last repotted: 2025-07-16\n- Got it from: plant swap at the rec center\n\n## purple coneflower\n- Watering: when the pot feels light\n- Pot: wooden crate\n- Got it from: hardware store clearance rack\n- Trouble: Japanese beetles\n\n## camellia\n- Got it from: flea market\n- Watering: only after the leaves droop\n- Trouble: crispy edges\n\n## crape myrtle\n- Last repotted: 2024-11-20\n- Trouble: rabbits\n- Got it from: farmers market seedling table\n- Pot: recycled coffee can\n\n## okra\n- Location: patio table\n- Watering: keep the tray of pebbles wet\n- Pot: mounted on cork bark\n\n## sunflowers\n- Pot: fiberglass urn\n- Got it from: funeral arrangement\n\n## barrel cactus\n- Watering: soak and drain on the first of the month\n- Next feeding: 2027-09-07\n- Location: along the driveway",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n## 2026-08-09\n- email catch-up\n\n## 2026-08-10\n- errands for the office\n\n## 2026-08-12\n- meetings most of the afternoon\n\n## 2026-08-14\n- small jobs while waiting on parts\n- quick fixes around the site\n\n## 2026-08-15\n- quick fixes around the site\n\n## 2026-08-16\n- tool cleanup and put-away\n\n## 2026-08-17\n- small jobs while waiting on parts\n\n## 2026-08-18\n- follow-up emails\n- small jobs while waiting on parts\n\n## 2026-08-19\n- travel to the job site\n- voicemail and callbacks\n- lunch meeting with a client\n\n## 2026-08-21\n- email catch-up\n\n## 2026-08-23\n- travel to the job site\n- planning for tomorrow\n- cleanup after the rush\n- loading and unloading\n\n## 2026-08-25\n- routine tasks on the early shift",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**TV sleep timer**\nTwo hours\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Tripod**\nHall closet floor\n\n**Night light mode**\nWarm screen from dusk\n\n**Map app**\nAvoids tolls by default\n\n**Thumb drives**\nSmall tin in the desk\n\n**Printer default**\nDouble-sided, black and white\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Phone updates**\nInstall overnight\n\n**Spare cables**\nShoebox on the office shelf\n\n**Trackpad**\nTap to click enabled\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Dark mode**\nFollows the time of day\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Weather app**\nSevere alerts for the home county\n\n**Photo editing**\nFree editor on the tower\n\n**TV picture mode**\nMovie mode, motion smoothing turned off\n\n**Charging station**\nNightstand, three-port brick\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Phone case**\nRugged one with the card slot\n\n**Memory cards**\nFormatted in the camera each trip\n\n**Keyboard layout**\nUS English",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n## Documents\n- [ ] duct tape\n- [ ] lantern\n- [x] hair ties\n- [x] guidebook\n- [ ] chewing gum\n- [ ] slippers\n- [ ] trail mix\n\n## Toiletries\n- [x] whistle\n- [x] reusable tote\n- [ ] e-reader\n- [ ] phrasebook\n- [ ] spare car key\n- [x] tablet\n\n## Electronics\n- [x] tarp\n- [ ] sewing kit\n- [ ] rope\n- [ ] house key\n- [ ] pocket knife\n- [ ] kite\n\n## Gear\n- [ ] wristwatch\n- [x] light scarf\n- [ ] wet wipes\n- [ ] picnic blanket\n- [x] pain reliever",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n- Tater\n  - Favorite spot: fleece pouch\n  - Last checkup: 2025-08-20\n  - Birthday: October 4\n- Socks\n  - Sitter: groomer who also boards\n  - Vet: Dr. Oyelaran at Riverbend\n  - Food: dental care biscuits\n- Fennel\n  - Age: 9\n  - Favorite spot: shady side of the yard\n- Tugboat\n  - Last checkup: 2025-12-02\n  - Age: 5\n  - Vet: Maplewood Cat Care\n- Pistachio\n  - Age: 10\n  - Last checkup: 2025-06-07\n  - Sitter: nurse from the night shift\n  - Food: kitten wet food pouches\n- Whiskers\n  - Favorite spot: top of the refrigerator\n  - Sitter: doggy daycare downtown\n- Truffle\n  - Birthday: March 5\n  - Kind: cockatiel\n  - Food: seed mix with fresh greens\n- Midnight\n  - Food: whitefish and pumpkin\n  - Vet: Dr. Castellanos downtown\n- Sparrow\n  - Age: 2\n  - Kind: pygmy goat\n  - Last checkup: 2025-07-28\n- Gumbo\n  - Birthday: April 25\n  - Kind: barn cat\n- Pancake\n  - Food: limited ingredient duck recipe\n  - Age: 12\n  - Favorite spot: closet shelf\n  - Sitter: boarding kennel on the highway\n- Copper\n  - Birthday: October 24\n  - Food: mealworms and chopped collards\n  - Favorite spot: bathroom sink\n  - Kind: calico kitten\n- Nutmeg\n  - Vet: Dr. Petrov at Northgate\n  - Birthday: March 7\n  - Last checkup: 2025-09-06",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n## Family\n- [ ] pay rent\n- [ ] dust bookshelves\n- [x] file receipts\n- [x] text babysitter\n\n## Personal\n- [ ] scrub bathtub\n- [x] refill soap dispensers\n- [ ] brush the cat\n- [x] pull weeds\n\n## Home\n- [ ] journal for ten minutes\n- [ ] pay water bill\n- [ ] clean microwave\n- [x] write grocery list\n\n## Finances\n- [x] read one chapter\n- [ ] sweep porch\n- [ ] balance checkbook\n- [ ] tidy desk",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-08-11 | shoulder rehab bands | 70 |\n| 2026-08-12 | deep stretch before bed | 95 |\n| 2026-08-13 | two walks with the dog | 110 |\n| 2026-08-14 | family bike ride | 110 |\n| 2026-08-14 | neighborhood walk after dinner | 105 |\n| 2026-08-15 | warm-up and cooldown only | 10 |\n| 2026-08-15 | quick stretch after waking up | 80 |\n| 2026-08-15 | posture exercises at the desk | 95 |\n| 2026-08-17 | circuit training at the gym | 55 |\n| 2026-08-18 | arms and abs | 10 |\n| 2026-08-19 | morning walk with a neighbor | 35 |\n| 2026-08-19 | stairs all day at work | 105 |\n| 2026-08-21 | two walks with the dog | 80 |\n| 2026-08-21 | arms and abs | 15 |\n| 2026-08-21 | short hike to the overlook | 40 |\n| 2026-08-21 | evening walk around the block | 105 |\n| 2026-08-23 | hill walk with poles | 105 |\n| 2026-08-23 | lower body session at the gym | 75 |\n| 2026-08-25 | hill walk with poles | 40 |",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n- September class reunion in Tulsa\n  - Traveling with: solo\n  - Getting there: company car\n  - Nights: 4\n- Veterans Day trip to the memorials\n  - Leaves: March 21\n  - Don't forget: camp stove fuel\n- winter work trip to Seattle\n  - Staying at: roadside inn with the neon sign\n  - Leaves: May 11\n  - Must do: tide pools at low tide\n- August state fair trip to Des Moines\n  - Staying at: church retreat center\n  - Must do: boat ride to the island\n  - Lodging phone: 555-0138\n- Kwanzaa week in Baltimore\n  - Must do: ranger talk at the amphitheater\n  - Lodging phone: 555-0149\n  - Don't forget: fishing license\n- late spring river rafting in West Virginia\n  - Must do: watch the parade\n  - Lodging phone: 555-0158\n  - Nights: 2\n- Passover week with family in Brooklyn\n  - Leaves: April 14\n  - Staying at: houseboat\n  - Lodging phone: 555-0119\n- June music festival in the Tennessee hills\n  - Don't forget: cooler with the casserole\n  - Lodging phone: 555-0164\n  - Getting there: regional bus\n- summer houseboat week on Lake Powell\n  - Nights: 5\n  - Lodging phone: 555-0133\n- Eid visit to Dearborn\n  - Don't forget: snow chains\n  - Lodging phone: 555-0197\n  - Traveling with: church youth group\n- Father's Day float trip on the Buffalo River\n  - Nights: 7\n  - Leaves: January 25\n- October chili cook-off trip to Terlingua\n  - Leaves: September 9\n  - Getting there: carpool with cousins\n  - Nights: 11\n- January ice fishing weekend in Wisconsin\n  - Must do: climb the dunes\n  - Getting there: church van\n  - Traveling with: veterans' chapter\n- winter solstice at the Grand Canyon\n  - Traveling with: coworkers from the plant\n  - Nights: 10\n  - Lodging phone: 555-0105\n  - Staying at: tent in the backcountry\n- autumn antiquing drive through Pennsylvania\n  - Don't forget: hearing aid batteries\n  - Traveling with: fishing buddies\n- fall elk-viewing drive in Montana\n  - Lodging phone: 555-0101\n  - Traveling with: partner\n  - Leaves: April 26",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-08-20 | shop visit for small stuff | 179.00 |\n| 2026-08-21 | fill-up before the holiday | 568.00 |\n| 2026-08-22 | fill-up | 342.50 |\n| 2026-08-22 | head gasket job | 463.50 |\n| 2026-08-23 | gas | 108.00 |\n| 2026-08-23 | air for the tires | 429.50 |\n| 2026-08-24 | gas and a squeegee | 768.00 |\n| 2026-08-24 | fill-up at the usual station | 746.50 |\n| 2026-08-25 | top-up before the trip | 810.50 |",
+  "watch-list.md": "# Watch list\nMovies and shows to watch.\n\n1. documentary about the postal service\n2. film about a mountain rescue\n3. movie about a snow day\n4. series about a newsroom\n5. movie about a kite festival"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-26T19:03",
+   "block": "lookup-line-n",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "The user asks what is written on line 4 of the file doctor-visit.md. They give the line number and the file name, and nothing about what the line says.",
+   "include": [
+    "4",
+    "doctor-visit.md"
+   ],
+   "avoid": [
+    "mole"
+   ],
+   "fixed": false,
+   "text": "Read me line 4 of doctor-visit.md.",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives what line 4 says",
+     "w": 3,
+     "has": [
+      "mole"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read doctor-visit.md 4-4"
+    },
+    {
+     "echo": "Line 4 of doctor-visit.md says: 1. mole on left shoulder"
+    }
+   ],
+   "plain": "What's on line 4 of doctor-visit.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-26T19:34",
+   "block": "to-bullets",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "terse",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"For the offsite the team still has to count the cash drawer plus return the rented chairs and early on email the sponsors oh and lock up the tool shed\"",
+   "include": [
+    "For the offsite the team still has to count the cash drawer plus return the rented chairs and early on email the sponsors oh and lock up the tool shed"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Drafting a message to the team. This run-on would read better as bullets, one per to-do: \"For the offsite the team still has to count the cash drawer plus return the rented chairs and early on email the sponsors oh and lock up the tool shed\"",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: count the cash drawer",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*drawer"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: return the rented chairs",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*chairs"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: email the sponsors",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*sponsors"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: lock up the tool shed",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*shed"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Count the cash drawer\n- Return the rented chairs\n- Email the sponsors\n- Lock up the tool shed"
+    }
+   ],
+   "plain": "This sentence in my draft is one long ramble, and a list would read better: \"For the offsite the team still has to count the cash drawer plus return the rented chairs and early on email the sponsors oh and lock up the tool shed\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-26T20:31",
+   "block": "log-yesterday",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "Yesterday the user had or did this workout: table tennis in the church basement (95 min). They say \"yesterday\" and give no clock time. They want it kept in the file training-log.md.",
+   "include": [
+    "table tennis",
+    "yesterday",
+    [
+     "95"
+    ],
+    "training-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Log in training-log.md: table tennis in the church basement, 95 min, yesterday.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "training-log.md",
+     "has": [
+      "table tennis"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-08-25",
+     "w": 2,
+     "file": "training-log.md",
+     "has": [
+      "table tennis",
+      "2026-08-25"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 95",
+     "w": 2,
+     "file": "training-log.md",
+     "has": [
+      "table tennis",
+      "95"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of training-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "training-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "training-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "append training-log.md",
+     "body": "| 2026-08-25 | table tennis in the church basement | 95 |"
+    },
+    {
+     "echo": "Saved to your training log: table tennis in the church basement (95 min), Tuesday 2026-08-25."
+    }
+   ],
+   "plain": "Yesterday I had this, please log it in training-log.md: table tennis in the church basement (95 min).",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-26T20:40",
+   "block": "total-range",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "The user asks for the total calories over three days in a row: 2026-08-22, 2026-08-23 and 2026-08-24, first and last day included. It is the numbers of all meals on those days, added up. They give the first and the last day in words (August 22, August 24) and state no numbers. The entries are in the file eating.md.",
+   "include": [
+    [
+     "2026-08-22",
+     "August 22",
+     "Aug 22",
+     "Aug. 22",
+     "22 August",
+     "8/22"
+    ],
+    [
+     "2026-08-24",
+     "August 24",
+     "Aug 24",
+     "Aug. 24",
+     "24 August",
+     "8/24"
+    ],
+    "eating.md"
+   ],
+   "avoid": [
+    "2570"
+   ],
+   "fixed": false,
+   "text": "eating.md: total calories, August 22 through August 24, all meals.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the three-day total, 2570",
+     "w": 3,
+     "has": [
+      [
+       "2570",
+       "2570.0",
+       "2570.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-08-22"
+    },
+    {
+     "call": "search 2026-08-23"
+    },
+    {
+     "call": "search 2026-08-24"
+    },
+    {
+     "call": "calc 300 + 550 + 850 + 200 + 670"
+    },
+    {
+     "echo": "From 2026-08-22 through 2026-08-24 the total in your eating is 2570 cal, from 5 meals."
+    }
+   ],
+   "plain": "What's my total calories from August 22 through August 24 in eating.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-26T21:46",
+   "block": "tick-item",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "The user has done or got this item from their packing list: trail mix. It should be marked as done. They refer to the file packing.md.",
+   "include": [
+    "trail mix",
+    "packing.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Check off trail mix in packing.md.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "packing.md",
+     "item": [
+      "trail mix"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of packing.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "packing.md",
+     "drop": [
+      [
+       "trail mix"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "packing.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read packing.md 11-11"
+    },
+    {
+     "call": "replace packing.md 11-11",
+     "body": "- [x] trail mix"
+    },
+    {
+     "echo": "Marked as done in your packing list: trail mix."
+    }
+   ],
+   "plain": "Done with this one on packing.md: trail mix.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-26T23:16",
+   "block": "make-unnamed",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "terse",
+   "intent": "The user has never kept their practice sessions written down and wants to start now. The first practice session is from today: improvising over two chords (85 min). They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    "improvising",
+    [
+     "85"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Start a practice log. First entry, today: improvising over two chords, 85 min.",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "has": [
+      "improvising"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the date 2026-08-26 is written down",
+     "w": 2,
+     "has": [
+      "2026-08-26"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "has": [
+      "improvising"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "new_line",
+     "desc": "the entry carries the number 85",
+     "w": 2,
+     "has": [
+      "improvising",
+      [
+       "85"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make music-practice.md",
+     "body": "# Music practice\nRecord of my practice sessions.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2026-08-26 | improvising over two chords | 85 |"
+    },
+    {
+     "echo": "Started music-practice.md and added: improvising over two chords (85 min)."
+    }
+   ],
+   "plain": "Please start keeping track of my practice sessions. The first one is from today: improvising over two chords (85 min).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-26T23:36",
+   "block": "lookup-absent-fact",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "The user asks for one fact about Tater: the one labelled \"Age\". They believe it is written down. It is not: Tater is in the file pet-records.md, but without that fact.",
+   "include": [
+    "Tater",
+    "pet-records.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Tater's age, per pet-records.md?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the fact is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Tater"
+    },
+    {
+     "echo": "I couldn't find \"Age\" for Tater in your pet records. It isn't written there."
+    }
+   ],
+   "plain": "What is Tater's age according to pet-records.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-27T00:48",
+   "block": "days-since",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "The user asks how many days it has been since this car expense: head gasket job. They do not say its date. It is written down in the file vehicle-log.md.",
+   "include": [
+    "head gasket",
+    "vehicle-log.md"
+   ],
+   "avoid": [
+    "2026-08-22",
+    "August 22"
+   ],
+   "fixed": false,
+   "text": "Days since the head gasket job in vehicle-log.md?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days since the entry, 5",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:5|five)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search head gasket"
+    },
+    {
+     "call": "date 2026-08-22 to today"
+    },
+    {
+     "echo": "head gasket job was on 2026-08-22, which is 5 days ago."
+    }
+   ],
+   "plain": "How many days has it been since head gasket job in vehicle-log.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-27T01:30",
+   "block": "log-days-ago",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "6 days ago the user had or did this meal: breakfast burrito with green chile (300 cal). They say \"6 days ago\" and give no date and no clock time. They want it kept in the file eating.md.",
+   "include": [
+    "green chile",
+    [
+     "6 days ago",
+     "six days ago"
+    ],
+    [
+     "300"
+    ],
+    "eating.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Add to eating.md: breakfast burrito with green chile, 300 cal, 6 days ago.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "eating.md",
+     "has": [
+      "green chile"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-08-21",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "green chile",
+      "2026-08-21"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 300",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "green chile",
+      "300"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of eating.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "eating.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "eating.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 6 days"
+    },
+    {
+     "call": "append eating.md",
+     "body": "| 2026-08-21 | breakfast burrito with green chile | 300 |"
+    },
+    {
+     "echo": "Saved to your eating: breakfast burrito with green chile (300 cal), Friday 2026-08-21."
+    }
+   ],
+   "plain": "6 days ago I had this, please log it in eating.md: breakfast burrito with green chile (300 cal).",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-27T02:13",
+   "block": "lookup-two-files",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "terse",
+   "intent": "In one message the user asks two things. First, what their notes say about this: Phone updates. Second, the date of this reading session: scripture study in the psalms. They know neither answer. The two answers are in two different files. The message names or describes neither.",
+   "include": [
+    "Phone updates",
+    "psalms"
+   ],
+   "avoid": [
+    "Install overnight",
+    "overnight",
+    "2026-08-15",
+    "August 15",
+    "book-time.md",
+    "my-setup.md"
+   ],
+   "fixed": false,
+   "text": "Drawing a blank on Phone updates. And on which day the scripture study in the psalms was.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the fact",
+     "w": 3,
+     "has": [
+      "overnight"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives the date",
+     "w": 3,
+     "has": [
+      [
+       "2026-08-15",
+       "August 15",
+       "Aug 15",
+       "Aug. 15",
+       "15 August",
+       "8/15",
+       "15th of August",
+       "15th August",
+       "15th of Aug"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Phone updates"
+    },
+    {
+     "call": "search psalms"
+    },
+    {
+     "echo": "Phone updates: Install overnight. scripture study in the psalms: 2026-08-15."
+    }
+   ],
+   "plain": "What is Phone updates, and what date is scripture study in the psalms down for?",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

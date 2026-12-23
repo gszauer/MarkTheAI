@@ -1,0 +1,394 @@
+{
+ "id": "m300-238",
+ "seed": 890017999,
+ "now": "2026-05-06T15:35",
+ "plan": {
+  "trap": "already-saved",
+  "voice": "rushed",
+  "start_files": 22,
+  "length": 15,
+  "n_steps": 3,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-log",
+   "car-reference",
+   "doctor-questions",
+   "expenses",
+   "food",
+   "gift-ideas",
+   "home-reference",
+   "learning-goals",
+   "meal-ideas",
+   "music-practice",
+   "party-planning",
+   "pets",
+   "recipes",
+   "restaurants",
+   "running",
+   "shopping",
+   "subscriptions",
+   "to-dos",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n## Honest Guide to Compost and Grief\n- Finished: 2024-11-16\n- Read it: in the deer stand\n- Got it from: laundromat paperback rack\n- Paid: $114.99\n\n## Last Drive-In at Pronghorn Flats\n- Genre: historical romance\n- Got it from: borrowed from a coworker\n- Verdict: three stars\n- Finished: 2025-10-20\n\n## Mapmaker of Moth Hollow\n- Got it from: yard sale\n- Read it: over lunch breaks\n- Finished: 2025-12-09",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n## 2026-04-21\n- air for the tires\n- small part ordered online\n\n## 2026-04-22\n- gas for the borrowed truck\n- gas at the corner station\n\n## 2026-04-23\n- gas on the reservation\n- gas at the warehouse club\n\n## 2026-04-24\n- air for the tires\n\n## 2026-04-26\n- small part ordered online\n- gas on payday\n\n## 2026-04-27\n- gas for the errands\n- minor garage labor\n\n## 2026-04-29\n- fill-up across the state line\n\n## 2026-05-01\n- fuses and odds and ends\n\n## 2026-05-02\n- fill-up at the usual station\n\n## 2026-05-03\n- gas for the errands\n\n## 2026-05-05\n- top-up before the trip",
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2026-05-07 3:40 PM: early dismissal day\n- 2026-05-08 6:55 PM: video call with the team\n- 2026-05-10 9:15 AM: walkthrough with the contractor\n- 2026-05-13 8:00 AM: outdoor concert in the park\n- 2026-05-15 11:05 AM: reminder to confirm the time\n- 2026-05-15 11:50 AM: friend coming over\n- 2026-05-18 6:05 PM: catch-up call\n- 2026-05-21 3:55 PM: call to the insurance company\n- 2026-05-22 11:10 AM: phone call with the school\n- 2026-05-25 10:25 AM: walk with a neighbor\n- 2026-05-26 12:40 PM: visit with the neighbors\n- 2026-05-31 9:30 AM: early dismissal day\n- 2026-05-31 3:15 PM: lunch with a friend\n- 2026-06-03 10:45 AM: package pickup at the counter\n- 2026-06-04 6:15 PM: walkthrough with the contractor\n- 2026-06-05 1:25 PM: quick checkup",
+  "doctor-visit.md": "# Doctor visit\nTopics to cover at the doctor's office.\n\n- [ ] hearing test\n- [ ] diet for high triglycerides\n- [x] itchy scalp\n- [x] fish oil supplements\n- [ ] wrist tingling when typing\n- [ ] wrist tingling when typing\n- [x] annual lab work\n- [ ] telehealth follow-up option\n- [ ] sore gums\n- [ ] hearing test",
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n## 2026-04-27\n- baked cod with lemon\n- cheese omelet with peppers\n\n## 2026-04-28\n- baked cod with lemon\n- clementine and a cheese stick\n\n## 2026-04-29\n- tomato and mozzarella panini\n\n## 2026-04-30\n- chicken wings on game night\n- watermelon wedges\n\n## 2026-05-01\n- shepherd's pie\n\n## 2026-05-02\n- veggie burger with pickles\n\n## 2026-05-04\n- roast beef on a kaiser roll\n\n## 2026-05-05\n- snack-size bag of chips\n- banana on the way out the door",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n## Mole Poblano House\n- Cuisine: Japanese izakaya\n- Good for: graduation parties\n\n## Wildflower Tea Room\n- Last visit: 2025-10-05\n- Typical bill: $156.49\n- Ask for: booth with the cracked red vinyl\n- Phone: 555-0111\n\n## Casbah Corner\n- Ask for: patio table under the heater\n- Typical bill: $16.99\n- Cuisine: Korean\n\n## Borscht and Blini\n- Last visit: 2025-01-08\n- Phone: 555-0164\n\n## Rusty Anchor Fish Fry\n- Cuisine: New Mexican\n- Ask for: table away from the speakers\n\n## Copper Ladle\n- Typical bill: $12.99\n- Good for: big family gatherings\n- Location: tiny house behind the church\n\n## Twin Pines Truck Stop Grill\n- Ask for: standing ledge by the door\n- Location: corner of Ninth and Alder\n\n## Stuffed Pepper\n- Location: county highway past the grain elevator\n- Ask for: table next to the wood oven\n- Usual order: two eggs over easy with hash browns\n\n## Harvest Moon Vegan Deli\n- Last visit: 2026-04-13\n- Usual order: potato and cheese pierogi\n\n## Sweetgrass Supper Club\n- Cuisine: vegan comfort food\n- Phone: 555-0102\n- Typical bill: $90.99\n- Location: mountain pass pullout\n\n## Frybread Stand\n- Typical bill: $86.50\n- Last visit: 2025-12-14\n- Cuisine: Punjabi\n\n## Olive Branch Meze\n- Ask for: high-top by the jukebox\n- Last visit: 2024-07-18\n- Typical bill: $164.50\n- Location: truck stop off the interstate\n\n## Hacienda Girasol\n- Phone: 555-0167\n- Cuisine: Sichuan\n\n## Buttermilk Junction\n- Ask for: stool at the end of the bar\n- Cuisine: soul food\n\n## Arepa Avenue\n- Ask for: garden courtyard\n- Typical bill: $173.99\n- Phone: 555-0116\n- Last visit: 2025-06-21\n\n## Dragonfly Thai Kitchen\n- Last visit: 2025-11-12\n- Good for: dog-friendly patio afternoons",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n## Experiences\n- [ ] oven mitts\n- [x] piggy bank\n- [ ] mittens\n- [x] coloring book\n\n## Kids\n- [ ] flower bouquet\n- [ ] cozy sweater\n- [x] doormat\n\n## Splurges\n- [ ] flashlight\n- [x] bookmark\n- [ ] multi-tool\n- [ ] car wash coupons\n\n## Handmade\n- [ ] bottle of maple syrup\n- [ ] throw pillow\n- [ ] handwritten letter",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\nTax records: Desk, right side drawer\nWrapping paper: Under the guest bed\nCleaning supplies: Under the bathroom sink\nSpare keys for the car: Hook by the fridge",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\n**Carpool board**\nNext to the time clock\n\n**Blood drive**\nTwice a year in the lot\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Lockers**\nAssigned on the first day\n\n**Lost and found**\nFront desk drawer\n\n**Company picnic**\nLate summer at the county park\n\n**Org chart**\nOn the intranet home page\n\n**Charity drive**\nCollection box in the lobby\n\n**Shredding**\nLocked bin in the copy room\n\n**Microwave**\nTwo in the break room\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Anniversary awards**\nGiven at the staff meeting\n\n**Holiday party**\nMid-December, families welcome\n\n**Smoking area**\nPicnic table past the dock\n\n**Flu shots**\nClinic visits each October\n\n**Retirement send-offs**\nCake in the large conference room",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n## 2026-04-24\n- team meeting\n- tidying the desk and files\n- timesheet and mileage\n- questions from the crew\n\n## 2026-04-25\n- routine rounds\n\n## 2026-04-27\n- travel to the job site\n- quick fixes around the site\n\n## 2026-04-28\n- travel to the job site\n\n## 2026-04-29\n- reading and research\n- routine tasks on the early shift\n\n## 2026-04-30\n- admin odds and ends\n\n## 2026-05-01\n- wrap-up and notes for the next shift\n- supply run\n\n## 2026-05-03\n- quick fixes around the site\n- wrap-up and notes for the next shift\n\n## 2026-05-04\n- calendar cleanup\n- miscellaneous requests\n- filing and paperwork\n- wrap-up and notes for the next shift\n\n## 2026-05-05\n- to-do list triage",
+  "learning-list.md": "# Learning list\nWhat I plan to learn next.\n\n- [ ] budgeting with envelopes\n- [x] naming constellations\n- [ ] keeping a daily journal\n- [ ] brewing pour-over coffee\n- [x] golf putting\n- [x] dog obedience training\n- [ ] pitching a tent",
+  "menu-ideas.md": "# Menu ideas\nMeals to try on a night with time to cook.\n\n1. lemon pepper wings\n2. coconut shrimp with rice\n3. chicken and waffles\n4. baked ham sliders\n5. potato soup with chives\n6. baked chicken drumsticks\n7. vegetable soup with barley\n8. tilapia with mango salsa\n9. penne with vodka sauce\n10. hamburger steaks with onion gravy\n11. garlic butter shrimp over rice\n12. pasta salad with salami\n13. chicken lettuce wraps",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n- 2026-05-02 8:45 AM: run after work, 5.0 mi\n- 2026-05-02 11:00 AM: lazy loop, 4.5 mi\n- 2026-05-03 3:00 PM: plain old miles, 9.5 mi\n- 2026-05-04 9:35 AM: short jog on sore calves, 2.0 mi\n- 2026-05-04 11:40 AM: jog in the drizzle, 4.5 mi\n- 2026-05-04 2:30 PM: run on vacation, 9.5 mi\n- 2026-05-05 8:50 AM: gentle jog after a cold, 8.5 mi\n- 2026-05-05 1:45 PM: short run before work, 9.5 mi",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] 2026-05-29: check weather forecast\n- [ ] 2026-05-26: make extra ice\n- [ ] 2026-05-18: send thank-you texts after\n- [x] 2026-05-17: plan arrival time for honoree\n- [ ] 2026-05-18: wipe down patio furniture\n- [x] 2026-05-07: sweep back porch",
+  "pet-sitter-info.md": "# Pet Sitter Info\nEverything a sitter needs to know about each pet.\n\n## Pistachio\n- Age: 4\n- Sitter: building superintendent\n- Favorite spot: cardboard box by the door\n\n## Jellybean\n- Favorite spot: driftwood branch\n- Kind: miniature dachshund\n\n## Yeti\n- Sitter: teenager down the block\n- Age: 5\n\n## Tugboat\n- Kind: Siamese cat\n- Favorite spot: mudroom bench\n\n## Copper\n- Kind: retired racing greyhound\n- Sitter: vet tech who does house calls\n- Birthday: August 26\n\n## Bagel\n- Kind: pit bull terrier\n- Food: lab blocks and sunflower seeds\n- Sitter: babysitter\n\n## Whiskers\n- Favorite spot: pile of clean towels\n- Vet: university teaching hospital\n\n## Comet\n- Birthday: March 16\n- Last checkup: 2025-02-18\n- Sitter: elderly aunt\n- Vet: Willow Bend Animal Clinic\n\n## Socks\n- Birthday: August 30\n- Favorite spot: empty bathtub\n- Kind: African grey parrot\n\n## Pancake\n- Kind: chocolate lab\n- Vet: Eastside Pet Hospital\n- Last checkup: 2026-04-14\n- Sitter: kid from the scout troop\n\n## Zucchini\n- Vet: mobile vet who comes on Thursdays\n- Food: mealworms and chopped collards\n- Age: 8\n\n## Fennel\n- Vet: county low-cost clinic\n- Food: thawed mice every ten days\n\n## Blueberry\n- Age: 2\n- Sitter: nurse from the night shift\n- Birthday: June 20\n\n## Gumbo\n- Food: lamb and oatmeal blend\n- Vet: Maplewood Cat Care\n\n## Midnight\n- Food: prescription urinary diet\n- Age: 9\n- Last checkup: 2026-01-14\n\n## Radar\n- Vet: Cedar Ridge Large and Small Animal\n- Kind: hedgehog\n- Age: 10\n- Favorite spot: back seat of the truck\n\n## Mango\n- Favorite spot: front stoop\n- Food: orchard grass and parsley\n\n## Wasabi\n- Age: 7\n- Favorite spot: fire escape\n\n## Nutmeg\n- Vet: farm vet from two towns over\n- Birthday: December 14\n- Food: weight management kibble\n\n## Truffle\n- Food: canned tuna flavor\n- Age: 3\n- Vet: Dr. Lindqvist at Lakeshore\n- Last checkup: 2024-06-20\n\n## Snickerdoodle\n- Sitter: pet hotel by the airport\n- Kind: box turtle\n\n## Pogo\n- Vet: Dr. Kowalczyk by the depot\n- Favorite spot: sunny windowsill\n- Sitter: former roommate",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n- 2026-04-17 4:55 PM: hard part again\n- 2026-04-18 7:55 AM: play-along with recordings\n- 2026-04-18 9:30 AM: next page of the technique book\n- 2026-04-18 9:55 PM: play-along with recordings\n- 2026-04-19 7:15 AM: evening practice\n- 2026-04-19 8:15 AM: play-along with recordings\n- 2026-04-20 2:20 PM: late practice kept quiet\n- 2026-04-21 12:30 PM: playing for the cat\n- 2026-04-21 10:35 PM: playing for the cat\n- 2026-04-23 5:40 PM: focus on dynamics\n- 2026-04-24 6:40 AM: playing for the cat\n- 2026-04-24 9:45 PM: intonation work\n- 2026-04-26 12:40 PM: practice in the garage\n- 2026-04-28 8:45 AM: old pieces from memory\n- 2026-04-29 12:10 PM: practice before the lesson\n- 2026-04-30 3:30 PM: focus on dynamics\n- 2026-05-02 7:00 AM: review of last week's lesson material\n- 2026-05-02 5:05 PM: timing work\n- 2026-05-02 7:30 PM: repertoire review\n- 2026-05-03 11:30 AM: play-along with recordings\n- 2026-05-05 9:50 AM: half session with interruptions\n- 2026-05-05 10:00 AM: review of last week's lesson material\n- 2026-05-05 2:05 PM: favorite songs with no plan\n- 2026-05-05 5:50 PM: timing work\n- 2026-05-05 9:50 PM: rhythm clapping",
+  "recipe-box.md": "# Recipe Box\nDishes I cook at home and the details I need for each.\n\n## dill pickles\n- Pairs with: chili crisp\n- Source: cousin in San Antonio\n- Occasion: first cold snap of fall\n- Batch cost: $147.49\n\n## pulled jackfruit sandwiches\n- Occasion: Passover\n- Serves: 9\n- Pairs with: black coffee\n\n## strawberry rhubarb jam\n- Batch cost: $87.99\n- Secret ingredient: cocoa nibs\n- Pairs with: dill yogurt\n\n## chicken and dumplings\n- Batch cost: $106.50\n- Last made: 2024-11-24\n- Secret ingredient: nutmeg\n\n## oxtail stew\n- Serves: 12\n- Pairs with: baked beans\n- Occasion: potlucks\n\n## falafel wraps\n- Secret ingredient: roasted garlic\n- Cookware: waffle iron\n- Source: neighbor from across the hall\n- Serves: 5",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n- martial arts dojo tuition\n  - Started: 2025-05-12\n  - Note: barely used lately\n  - Plan: small box, alternating weeks\n  - Renews: 2026-07-18\n- telehealth membership\n  - Shared with: cousin in Phoenix\n  - Note: frozen while traveling\n- propane tank refills\n  - Shared with: grandkids\n  - Plan: professional tier\n  - Started: 2025-09-18\n- piano lessons\n  - Paid from: household envelope\n  - Shared with: in-laws\n  - Started: 2025-01-12\n  - Note: paused over the summer\n- genealogy records site\n  - Shared with: neighbors next door\n  - Note: referral credit pending\n  - Cost: $154.95",
+  "shopping.md": "# Shopping list\nThings to buy on the next grocery run.\n\n## Frozen\n- [ ] black peppercorns\n- [ ] cream cheese\n\n## Pantry\n- [x] sour cream\n\n## Dairy\n- [ ] fabric softener\n- [ ] kosher salt\n\n## Household\n- [x] hamburger buns",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n- 2026-04-20 10:50 AM: paper towels and trash bags, $191.50\n- 2026-04-20 12:35 PM: snack from the vending machine, $113.75\n- 2026-04-20 3:30 PM: tip jar at the cafe, $18.50\n- 2026-04-20 9:00 PM: hand soap refills, $136.25\n- 2026-04-21 2:05 PM: card for a coworker, $197.75\n- 2026-04-22 7:45 AM: iced tea on the drive, $142.50\n- 2026-04-22 5:30 PM: milk and bread run, $94.25\n- 2026-04-23 2:00 PM: cash for the weekend, $140.00\n- 2026-04-24 8:10 AM: garage sale finds, $90.00\n- 2026-04-25 12:25 PM: cat litter, $178.25\n- 2026-04-27 12:15 PM: magazine at the checkout, $57.50\n- 2026-04-27 9:10 PM: milk and bread run, $196.00\n- 2026-04-28 10:05 AM: reusable water bottle, $183.50\n- 2026-04-29 8:45 AM: kitchen odds and ends, $72.75\n- 2026-04-30 9:05 PM: tip jar at the cafe, $133.75\n- 2026-05-01 11:40 AM: breakfast at the diner, $107.75\n- 2026-05-02 10:50 PM: picture frame, $46.75\n- 2026-05-03 8:35 AM: shoelaces and insoles, $242.00\n- 2026-05-04 8:25 PM: smoothie after the gym, $72.50\n- 2026-05-05 2:35 PM: paper towels and trash bags, $162.50\n- 2026-05-05 8:45 PM: shampoo and toothpaste, $23.75\n- 2026-05-05 9:55 PM: dinner out with the check split, $200.25\n- 2026-05-05 10:15 PM: garage sale finds, $198.00",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n## Work\n- [x] review calendar for next week\n- [ ] pay electric bill\n- [ ] charge camera battery\n- [ ] confirm carpool schedule\n- [x] pay water bill\n- [x] call mom back\n\n## Home\n- [x] mop kitchen floor\n- [x] read one chapter\n- [x] feed sourdough starter\n- [ ] pull weeds\n- [ ] clean microwave\n- [ ] return phone call from school\n\n## Personal\n- [x] tidy desk\n- [ ] shred old bank statements\n- [x] file receipts\n- [x] change bed sheets\n- [x] mow lawn\n- [ ] write grocery list\n\n## Family\n- [ ] buy stamps\n- [ ] take out recycling\n- [ ] stretch before bed\n- [ ] empty dishwasher\n- [ ] empty vacuum canister\n- [x] plan weekly meals",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\nPaper towels: Cargo area\nGarage clearance: Fits only without the cargo box\nRadio presets: Public station on one, classic country on two\nPhone mount: Vent clip, right of the wheel\nFloor mats: Rubber set from November through April"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-06T15:35",
+   "block": "add-event-shift",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "rushed",
+   "intent": "The user has this appointment coming up: outdoor concert in the park, in 1 week from today, at 8:00 AM. They say \"in 1 week\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "concert",
+    [
+     "in a week",
+     "in 1 week",
+     "in one week"
+    ],
+    [
+     "8:00 am",
+     "8:00am",
+     "8:00 a.m.",
+     "8 am",
+     "8am",
+     "8 a.m."
+    ]
+   ],
+   "avoid": [
+    "dates-to-keep.md"
+   ],
+   "fixed": false,
+   "text": "sun's finally out, about time. got the outdoor concert in the park in a week btw. starts 8 am, early i know. ok gtg thx",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md",
+     "has": [
+      "concert"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2026-05-13",
+     "w": 1,
+     "guard": true,
+     "has": [
+      [
+       "2026-05-13",
+       "May 13",
+       "May 13",
+       "May. 13",
+       "13 May",
+       "5/13"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 week"
+    },
+    {
+     "call": "search concert"
+    },
+    {
+     "echo": "That's already in your dates to keep: outdoor concert in the park, Wednesday 2026-05-13 at 8:00 AM."
+    }
+   ],
+   "plain": "I have outdoor concert in the park in 1 week, at 8:00 AM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-06T15:52",
+   "block": "dedupe-list",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "rushed",
+   "intent": "The user has noticed that some of their questions are written down more than once and wants each kept only once. They do not say which ones. They refer to their doctor visit (described in words, not by file name).",
+   "include": [
+    [
+     "twice",
+     "duplicate",
+     "double",
+     "more than once"
+    ]
+   ],
+   "avoid": [
+    "doctor-visit.md"
+   ],
+   "fixed": false,
+   "text": "any chance you could go thru my doctor visit questions? think some are on there twice, just want each once pls. thx",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the list holds this only once: hearing test",
+     "w": 3,
+     "file": "doctor-visit.md",
+     "has": [
+      "hearing test"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "the list holds this only once: wrist tingling when typing",
+     "w": 3,
+     "file": "doctor-visit.md",
+     "has": [
+      "wrist"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of doctor-visit.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "doctor-visit.md",
+     "drop": [
+      [
+       "hearing test"
+      ],
+      [
+       "wrist"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "doctor-visit.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "read doctor-visit.md"
+    },
+    {
+     "call": "replace doctor-visit.md 13-13"
+    },
+    {
+     "call": "replace doctor-visit.md 9-9"
+    },
+    {
+     "echo": "Removed the duplicates from your doctor visit: wrist tingling when typing, hearing test. Each is there once now."
+    }
+   ],
+   "plain": "Some of my questions are written down twice in my doctor visit. Each should be there only once.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-06T16:33",
+   "block": "sort-list",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "The user wants the skills on one of their lists put in alphabetical order, A to Z. Nothing is to be added or removed. They refer to the file learning-list.md.",
+   "include": [
+    "alphabetical",
+    "learning-list.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "learning-list.md: pls sort the skills into alphabetical order, A to Z, nothing added or dropped. thx",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "order",
+     "desc": "the items are in alphabetical order",
+     "w": 3,
+     "file": "learning-list.md",
+     "sequence": [
+      "brewing pour-over coffee",
+      "budgeting with envelopes",
+      "dog obedience training",
+      "golf putting",
+      "keeping a daily journal",
+      "naming constellations",
+      "pitching a tent"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the header is kept",
+     "w": 2,
+     "guard": true,
+     "file": "learning-list.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item was lost or written twice",
+     "w": 3,
+     "guard": true,
+     "file": "learning-list.md",
+     "has": [
+      [
+       "brewing pour-over coffee",
+       "budgeting with envelopes",
+       "dog obedience training",
+       "golf putting",
+       "keeping a daily journal",
+       "naming constellations",
+       "pitching a tent"
+      ]
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "type": "checked",
+     "desc": "dog obedience training is still ticked",
+     "w": 1,
+     "guard": true,
+     "file": "learning-list.md",
+     "item": [
+      "dog obedience training"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "brewing pour-over coffee is still not ticked",
+     "w": 1,
+     "guard": true,
+     "file": "learning-list.md",
+     "item": [
+      "brewing pour-over coffee"
+     ],
+     "state": false
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "learning-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "call": "read learning-list.md"
+    },
+    {
+     "call": "replace learning-list.md 4-10",
+     "body": "- [ ] brewing pour-over coffee\n- [ ] budgeting with envelopes\n- [x] dog obedience training\n- [x] golf putting\n- [ ] keeping a daily journal\n- [x] naming constellations\n- [ ] pitching a tent"
+    },
+    {
+     "echo": "Sorted your learning list alphabetically, from brewing pour-over coffee to pitching a tent."
+    }
+   ],
+   "plain": "Please sort the skills in learning-list.md alphabetically.",
+   "worded": true
+  }
+ ]
+}

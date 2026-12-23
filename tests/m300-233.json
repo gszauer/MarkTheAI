@@ -1,0 +1,184 @@
+{
+ "id": "m300-233",
+ "seed": 2120181437,
+ "now": "2027-03-23T11:31",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 17,
+  "length": 8,
+  "n_steps": 2,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-log",
+   "car-reference",
+   "errands",
+   "exercise",
+   "expenses",
+   "food",
+   "home-reference",
+   "learning-goals",
+   "mood",
+   "packing",
+   "pets",
+   "reading-list",
+   "recipes",
+   "restaurants",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n- 2027-03-11 4:30 PM: misc parts from the auto store, $311.50\n- 2027-03-12 7:30 AM: regular unleaded for a full tank, $409.00\n- 2027-03-12 3:05 PM: fill-up at the rest area, $384.00\n- 2027-03-13 5:25 PM: minor garage labor, $663.50\n- 2027-03-15 5:00 PM: gas near the airport, $313.50\n- 2027-03-16 8:20 AM: fill-up in the next town over, $716.50\n- 2027-03-17 8:05 PM: gas at the corner station, $807.00\n- 2027-03-18 1:10 PM: minor garage labor, $511.00\n- 2027-03-19 5:35 PM: fill-up with prices up again, $480.50\n- 2027-03-19 10:20 PM: fill-up at dawn, $491.50\n- 2027-03-20 8:10 PM: fill-up before the holiday, $243.50\n- 2027-03-21 7:50 AM: shop rags and hand cleaner, $152.50\n- 2027-03-22 6:05 AM: fill-up before the holiday, $442.50\n- 2027-03-22 1:45 PM: fill-up across the state line, $94.50\n- 2027-03-22 4:25 PM: fuses and odds and ends, $223.50\n- 2027-03-22 8:25 PM: quick check at the garage, $272.50",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n## frybread\n- Secret ingredient: brown butter\n- Source: food bank newsletter\n\n## gingerbread loaf\n- Serves: 7\n- Source: babysitter from childhood\n- Batch cost: $135.95\n- Cookware: pizza stone\n\n## huevos rancheros\n- Pairs with: braised cabbage\n- Serves: 9\n- Secret ingredient: crushed fennel seed\n\n## cinnamon rolls\n- Cookware: comal\n- Secret ingredient: mustard powder\n- Batch cost: $146.00\n- Occasion: family reunion\n\n## coconut curry\n- Last made: 2025-08-18\n- Cookware: roasting pan with a rack\n\n## chicken and dumplings\n- Serves: 3\n- Batch cost: $60.99\n- Source: county extension pamphlet\n\n## falafel wraps\n- Secret ingredient: toasted cumin seeds\n- Pairs with: black coffee\n- Source: my own trial and error\n- Cookware: enameled Dutch oven\n\n## tamale pie\n- Source: firehouse fundraiser booklet\n- Serves: 11\n- Last made: 2026-09-26\n\n## pulled jackfruit sandwiches\n- Source: church potluck cookbook\n- Batch cost: $115.00\n- Secret ingredient: sherry vinegar\n\n## split pea soup\n- Batch cost: $38.00\n- Secret ingredient: smoked paprika\n\n## elote salad\n- Last made: 2027-02-24\n- Occasion: hunting season opener\n- Secret ingredient: orange zest",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n## Socks\n- Sitter: boarding kennel on the highway\n- Vet: Sunflower Veterinary Co-op\n- Last checkup: 2026-07-12\n\n## Comet\n- Food: senior formula dry food\n- Age: 10\n\n## Fennel\n- Vet: Old Mill Road practice\n- Birthday: July 2\n- Food: lamb and oatmeal blend\n- Last checkup: 2026-05-21",
+  "expenses.md": "# Expenses\nWhat I spend, one line per purchase.\n\n- 2027-03-20 3:30 PM: lunch out with coworkers\n- 2027-03-20 10:50 PM: dinner out with the check split\n- 2027-03-21 1:20 PM: odds and ends from the drugstore\n- 2027-03-21 2:05 PM: drinks with friends\n- 2027-03-21 3:05 PM: breakfast at the diner\n- 2027-03-21 6:05 PM: toiletries for the trip\n- 2027-03-22 5:20 PM: reusable water bottle",
+  "fitness.md": "# Fitness\nWorkouts and other physical activity, logged as I go.\n\n## 2027-03-20\n- leaf raking for exercise\n\n## 2027-03-21\n- active recovery walk\n- two walks with the dog\n- playground time with the kids\n\n## 2027-03-22\n- swim with the kids at the pool",
+  "food-log.md": "# Food log\nWhat I eat each day, with times.\n\n- 2027-03-15 7:10 PM: half a grapefruit, 630 cal\n- 2027-03-16 12:45 PM: corn on the cob at the fair, 800 cal\n- 2027-03-17 8:25 AM: half a grapefruit, 410 cal\n- 2027-03-17 10:15 AM: latte and a blueberry muffin, 540 cal\n- 2027-03-18 5:45 PM: bowl of grapes, 610 cal\n- 2027-03-20 9:30 AM: fruit cup from the cafeteria, 640 cal\n- 2027-03-22 6:15 AM: vegetable lo mein, 410 cal\n- 2027-03-22 7:40 AM: banana on the way out the door, 470 cal\n- 2027-03-22 9:05 AM: black coffee and a glazed donut, 210 cal\n- 2027-03-22 10:35 AM: leftover turkey and stuffing, 200 cal\n- 2027-03-22 12:50 PM: potato casserole, 650 cal",
+  "home-info.md": "# Home Info\nFacts about the house that I look up again and again.\n\n**Passports**\nFire safe in the office\n\n**Iron and board**\nLaundry room behind the door\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Board games**\nLiving room cabinet\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Dog leash**\nEntryway bench\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Potting soil**\nShed floor\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Garden tools**\nShed, pegboard on the right\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Bird seed**\nMetal can in the garage\n\n**Candles and matches**\nDining room sideboard\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Extra blankets**\nChest at the foot of the guest bed",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n1. try fried alligator\n2. win a pie contest\n3. spend a week off the grid\n4. learn to juggle\n5. go to a hockey game\n6. ride a ferris wheel at night\n7. ride in a helicopter\n8. walk a labyrinth\n9. try stand-up paddleboarding\n10. ride a tandem bicycle\n11. visit a ghost town\n12. go on a silent retreat\n13. pet a stingray\n14. tour a state capitol\n15. see a drive-in movie\n16. pan for gold\n17. fly first class once\n18. watch a sunset over the desert\n19. finish a giant jigsaw puzzle\n20. visit a lavender farm\n21. go to a renaissance fair\n22. learn to drive a stick shift\n23. milk a cow\n24. pick apples at an orchard\n25. walk across a suspension bridge",
+  "mood-journal.md": "# Mood journal\nJournal of my moods and what was behind them.\n\n## 2027-03-02\n- middling\n- in a decent place\n\n## 2027-03-03\n- pretty good\n- good start and slow finish\n- fine ordinary day\n\n## 2027-03-04\n- somewhat tired but otherwise fine\n\n## 2027-03-05\n- plain day and plain mood\n\n## 2027-03-06\n- meh\n\n## 2027-03-07\n- decent\n\n## 2027-03-08\n- meh\n\n## 2027-03-10\n- decent\n- up and down\n\n## 2027-03-11\n- fine ordinary day\n\n## 2027-03-12\n- touch low this afternoon\n\n## 2027-03-13\n- normal\n\n## 2027-03-14\n- middling\n- low energy\n- good mood most of the day\n- good mood most of the day\n\n## 2027-03-15\n- good start and slow finish\n\n## 2027-03-17\n- passable\n- decent\n\n## 2027-03-18\n- up and down\n\n## 2027-03-19\n- same as usual\n- on the quiet side\n- tolerable\n\n## 2027-03-20\n- no complaints\n- middling\n\n## 2027-03-22\n- average\n- guilty about snapping at the kids",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n## Casbah Corner\n- Good for: team outings\n- Phone: 555-0143\n\n## Hogwallow Rib Joint\n- Phone: 555-0170\n- Last visit: 2025-05-10\n- Location: inside the bowling alley\n- Good for: gluten-free options\n\n## Sakura Bento Stop\n- Phone: 555-0196\n- Usual order: soup of the day and a grilled cheese\n- Typical bill: $52.99\n\n## Mole Poblano House\n- Cuisine: Venezuelan\n- Location: mountain pass pullout\n\n## Blue Plate on Maine Street\n- Cuisine: Turkish\n- Ask for: round table for eight\n- Last visit: 2025-10-21\n- Phone: 555-0116\n\n## Buttermilk Junction\n- Usual order: bibimbap in the stone bowl\n- Last visit: 2026-06-02\n- Ask for: stage-side seats\n\n## Twin Pines Truck Stop Grill\n- Location: truck stop off the interstate\n- Last visit: 2026-06-28",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend.\n\n- [ ] 2027-04-26: get newspaper\n- [ ] 2027-04-18: buy plant food\n- [ ] 2027-04-18: buy birdseed\n- [ ] 2027-04-15: pick up pizza on the way home\n- [ ] 2027-04-08: buy fresh tortillas\n- [x] 2027-03-31: deposit check at credit union\n- [ ] 2027-03-30: get lawn mower gas\n- [ ] 2027-04-04: buy envelopes\n- [ ] 2027-03-31: get duct tape\n- [ ] 2027-03-28: take boots to cobbler for resoling\n- [x] 2027-04-12: drop off mail",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n## Hands-on\n- [ ] origami cranes\n- [ ] candle making\n\n## Tech\n- [ ] hanging pictures level\n- [x] dog obedience training\n\n## Languages\n- [ ] paddling a canoe\n- [ ] poaching an egg\n\n## Outdoors\n- [ ] making pie crust\n- [x] trimming a cat's claws",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n- [ ] novel about a traveling circus\n- [ ] guide to tide pools of California\n- [x] primer on the stock market\n- [ ] guide to knitting sweaters\n- [ ] history of the county fair\n- [ ] history of rodeo\n- [ ] essay collection on fatherhood\n- [x] guide to houseplant care\n- [ ] guide to backpacking meals\n- [ ] short stories about suburban neighbors\n- [ ] biography of a frontier doctor\n- [ ] history of American barns\n- [ ] novel about a failing newspaper\n- [x] book about glaciers\n- [ ] guide to canning tomatoes\n- [x] novel about a small-town librarian\n- [x] book on training for a triathlon\n- [ ] book about honeybee decline\n- [x] mystery about a missing violin\n- [ ] family saga set in the Ozarks\n- [ ] cookbook of holiday cookies\n- [ ] book on learning to sail\n- [ ] biography of a suffragist\n- [x] novel set on a river barge\n- [ ] novel about rival florists",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n## Family\n- [x] drama about a fishing boat crew\n- [x] documentary about cheese makers\n- [ ] thriller about a stolen painting\n- [ ] documentary about the desert at night\n\n## Comedy\n- [ ] romance set in a bookstore\n- [x] show about flea market finds\n- [x] film about a blizzard\n- [ ] series on ancient ruins\n\n## Movies\n- [ ] holiday special with carolers\n- [ ] sci-fi movie about a moon base\n- [ ] series about island veterinarians\n- [ ] musical set in a roller rink\n\n## Documentaries\n- [x] drama about a college radio station\n- [ ] movie about a talking parrot\n- [ ] series about a vet clinic",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n1. cotton swabs\n2. chewing gum\n3. safety pins\n4. leggings\n5. wristwatch\n6. guidebook\n7. duct tape\n8. picnic blanket\n9. reusable tote\n10. tablet\n11. rope\n12. lantern\n13. notebook and pen\n14. matches\n15. whistle\n16. sweatshirt\n17. flying disc",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\n**Cargo cover**\nStored in the basement\n\n**Flashlight**\nConsole bin\n\n**Rattle**\nHeat shield, harmless\n\n**Wax**\nTwice a year\n\n**Sunshade**\nFolded behind the seat\n\n**Dog hammock**\nHooks to the headrests\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Paper towels**\nCargo area\n\n**Radio presets**\nPublic station on one, classic country on two\n\n**Rear defrost**\nShuts off after fifteen minutes\n\n**Reusable bags**\nCargo area, left side\n\n**Garage clearance**\nFits only without the cargo box\n\n**Headlights**\nLeave on auto\n\n**Cup holder insert**\nRemoves for cleaning\n\n**Vacuum**\nCoin machine at the wash\n\n**Child locks**\nOff since the kids got older\n\n**Seat memory**\nPosition one is mine\n\n**Charging cable**\nConsole bin\n\n**Floor mats**\nRubber set from November through April\n\n**License plate frame**\nPlain black\n\n**Mirror tilt**\nDips in reverse",
+  "workplace-notes.md": "# Workplace Notes\nAnswers to the questions about work I keep having to look up.\n\nRecycling: Blue bins by each printer\nOrg chart: On the intranet home page\nBlood drive: Twice a year in the lot\nCopy paper: Storage closet by the copier\nMother's room: Ask the front desk for scheduling\nCharity drive: Collection box in the lobby\nSuggestion box: Outside human resources\nPotluck sign-up: Sheet on the break room door\nQuiet room: End of the east hallway"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-23T11:31",
+   "block": "lookup-open-items",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "terse",
+   "intent": "The user asks which errands on their errand list are still open, meaning not ticked off yet. They name no errand. The list is their saturday errands (described in words, not by file name).",
+   "include": [],
+   "avoid": [
+    "pizza",
+    "cobbler",
+    "credit union",
+    "saturday-errands.md"
+   ],
+   "fixed": false,
+   "text": "Saturday errands, what's left on there?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "pizza",
+      "cobbler"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it does not name an item that is already done",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*credit\\ union"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read saturday-errands.md"
+    },
+    {
+     "echo": "Still open on your saturday errands: 2027-04-26: get newspaper; 2027-04-18: buy plant food; 2027-04-18: buy birdseed; 2027-04-15: pick up pizza on the way home; 2027-04-08: buy fresh tortillas; 2027-03-30: get lawn mower gas; 2027-04-04: buy envelopes; 2027-03-31: get duct tape; 2027-03-28: take boots to cobbler for resoling."
+    }
+   ],
+   "plain": "Which errands are still open on my saturday errands?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-23T12:28",
+   "block": "lookup-yesterday",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "terse",
+   "intent": "The user asks which check-ins they have written down for yesterday. They say \"yesterday\", give no date and do not name any check-in. The answer is in the file mood-journal.md.",
+   "include": [
+    "yesterday",
+    "mood-journal.md"
+   ],
+   "avoid": [
+    "guilty",
+    "2027-03-22",
+    "March 22"
+   ],
+   "fixed": false,
+   "text": "Show yesterday's check-ins from mood-journal.md.",
+   "skills": [
+    "answering",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry from yesterday",
+     "w": 3,
+     "has": [
+      "guilty"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "search 2027-03-22"
+    },
+    {
+     "echo": "Yesterday, 2027-03-22, your mood journal has: average; guilty about snapping at the kids."
+    }
+   ],
+   "plain": "What check-ins do I have down for yesterday in mood-journal.md?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

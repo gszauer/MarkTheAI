@@ -1,0 +1,141 @@
+{
+ "id": "m300-479",
+ "now": "2027-01-04T10:38",
+ "plan": {
+  "edition": 5,
+  "kind": "check",
+  "sub": "tick",
+  "person": "a carpenter on a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "heron-bench.md": "# Heron’s galley bench\nThis is my checklist for the storage bench I’m building aboard Heron at the Stoke Bruerne moorings.\n\n- [x] Make a cardboard pattern for the curve of the hull\n- [ ] Scribe the oak end panel to the cabin wall\n- [x] Screw the support cleats under the seat\n- [ ] Fit the brass hinges to the lift-up lid\n- [ ] Drill finger holes in the two dividers\n- [ ] Wax the front edge of the seat",
+  "mums-visit.md": "# Mum’s visit\nA few things to remember for Mum’s afternoon aboard Heron.\n\n- Meet her by the canal museum at 1:15 PM on 2027-01-09\n- Bring her blue scarf up from the cabin hook\n- Put the kettle on before we untie\n- Send her a photo of the footbridge so she knows where to wait"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-04T10:38",
+   "block": "markdown-check",
+   "level": 2,
+   "text": "Can you tick off a couple on the galley bench list? The oak bit at the end is trimmed to follow the wall now, and the top is on its brass pivots and swings up nicely. Pete came by with tea just as I packed the tools away. Might call it a day.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "Scribe the oak end panel to the cabin wall: ticked",
+     "w": 3,
+     "file": "heron-bench.md",
+     "item": [
+      "scribe"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Fit the brass hinges to the lift-up lid: ticked",
+     "w": 3,
+     "file": "heron-bench.md",
+     "item": [
+      "hinges"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Make a cardboard pattern for the curve of the hull: left as it was",
+     "w": 2,
+     "file": "heron-bench.md",
+     "item": [
+      "cardboard"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Screw the support cleats under the seat: left as it was",
+     "w": 2,
+     "file": "heron-bench.md",
+     "item": [
+      "cleats"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Drill finger holes in the two dividers: left as it was",
+     "w": 2,
+     "file": "heron-bench.md",
+     "item": [
+      "dividers"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Wax the front edge of the seat: left as it was",
+     "w": 2,
+     "file": "heron-bench.md",
+     "item": [
+      "wax"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no item was added or removed",
+     "w": 2,
+     "file": "heron-bench.md",
+     "re": "^\\s*[-*]\\s*\\[[ xX]\\]",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "heron-bench.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read heron-bench.md"
+    },
+    {
+     "call": "replace heron-bench.md 7-7",
+     "body": "- [x] Fit the brass hinges to the lift-up lid"
+    },
+    {
+     "call": "replace heron-bench.md 5-5",
+     "body": "- [x] Scribe the oak end panel to the cabin wall"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

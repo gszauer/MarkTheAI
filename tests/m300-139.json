@@ -1,0 +1,392 @@
+{
+ "id": "m300-139",
+ "seed": 1050211373,
+ "now": "2026-09-01T08:48",
+ "plan": {
+  "trap": "messy-whitespace",
+  "voice": "terse",
+  "start_files": 10,
+  "length": 60,
+  "n_steps": 4,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "chores-done",
+   "exercise",
+   "pets",
+   "plants",
+   "projects",
+   "restaurants",
+   "shopping",
+   "symptoms",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "body-log.md": "# Body log\nWhat I notice about my health each day.\n\n## 2026-07-25\n- eased after resting\n\n## 2026-07-26\n- under the weather\n\n- kind of queasy feeling\n- fine again by evening\n- flare-up again\n\n- came and went  \n\n## 2026-07-28\n- worse in the morning and better later\n\n\n## 2026-07-29\n- settled down overnight  \n\n## 2026-07-30\n- worse in the morning and better later\n\n## 2026-07-31\n- fine again by evening  \n- mild all afternoon\n- worse with stress\n\n## 2026-08-01\n- lingering from last week\n\n## 2026-08-02\n- noticeable after dinner\n\n## 2026-08-03\n- gone after a nap\n\n## 2026-08-04\n- better after water\n- off and on since the weekend  \n- slightly off all day\n- eased with stretching\n\n\n## 2026-08-05\n- started before lunch\n- same as yesterday\n\n## 2026-08-06\n- mild and barely noticed\n- worse after sitting\n\n## 2026-08-08\n- slight improvement\n- general malaise\n- slightly off all day\n\n## 2026-08-10\n- worse after sitting  \n- off and on since the weekend\n\n## 2026-08-11\n- slightly worse than usual\n- gone after a nap\n- faded by noon\n- lingering from last week  \n- started before lunch  \n\n## 2026-08-13\n- not quite myself\n\n- eased after resting\n\n## 2026-08-15\n- kind of queasy feeling\n\n\n## 2026-08-16\n- better after water\n\n\n## 2026-08-17\n- slight improvement\n- fine again by evening\n- woke me up once\n- mild but annoying\n\n## 2026-08-18\n- minor aches\n- settled down overnight\n- worse in the morning and better later\n\n## 2026-08-19\n- faded by noon\n\n## 2026-08-20\n- general malaise\n\n## 2026-08-21\n- flare-up again  \n\n## 2026-08-22\n- noticeable after dinner\n\n## 2026-08-23\n- rough morning\n- worse after sitting  \n- dizziness when standing up\n\n\n## 2026-08-25\n- noticeable after dinner\n\n## 2026-08-26\n- worse after sitting  \n- mild all afternoon\n\n\n## 2026-08-27\n- low energy but otherwise okay\n\n- came and went\n- sensitive to noise\n\n## 2026-08-28\n- nothing major\n\n## 2026-08-29\n- weak and tired\n\n## 2026-08-30\n- off and on since the weekend\n\n## 2026-08-31\n- nothing major",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2026-09-02 9:45 AM: lunch with a friend\n- 2026-09-03 4:45 PM: playdate at the park\n- 2026-09-03 5:05 PM: drop-in hours at the office\n- 2026-09-03 5:35 PM: call to the insurance company\n- 2026-09-06 4:30 PM: library book return\n- 2026-09-09 9:40 AM: walkthrough with the contractor\n- 2026-09-09 2:35 PM: meeting at work\n- 2026-09-10 2:30 PM: rescheduled standing meeting\n- 2026-09-13 8:30 AM: dinner out\n- 2026-09-16 6:40 PM: stop by the bank\n- 2026-09-18 12:00 PM: movie with the kids\n- 2026-09-19 2:05 PM: meeting at work\n- 2026-09-20 1:10 PM: game night at home\n- 2026-09-21 12:05 PM: call to the insurance company\n- 2026-09-23 3:45 PM: paperwork drop-off\n- 2026-09-24 3:10 PM: weekly check-in call\n- 2026-09-26 4:00 PM: video call with the team",
+  "cleaning-log.md": "# Cleaning log\nLog of cleaning and other household jobs.\n\n- 2026-08-25 10:45 PM: counter wiping\n- 2026-08-26 9:00 PM: spot cleaning here and there\n- 2026-08-27 7:00 AM: desk tidying\n- 2026-08-27 4:40 PM: everyday chores\n- 2026-08-28 7:10 PM: small cleanup\n- 2026-08-29 10:25 AM: straightening up the den\n- 2026-08-31 9:40 PM: sock matching",
+  "device-notes.md": "# Device Notes\nSettings and setup details for my computers, phone and home network.\n\n**Thumb drives**\nSmall tin in the desk\n\n**TV picture mode**\nMovie mode, motion smoothing turned off\n\n**TV sleep timer**\nTwo hours\n\n**Dark mode**\nFollows the time of day\n\n**Keyboard layout**\nUS English\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Map app**\nAvoids tolls by default\n\n**Earbuds**\nCharge on Mondays\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Old phone**\nWiped and kept in the drawer\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Printer default**\nDouble-sided, black and white\n\n**Phone case**\nRugged one with the card slot\n\n**Spare cables**\nShoebox on the office shelf\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Font size**\nOne step larger than default\n\n**Mouse pad**\nExtended desk mat\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Charging station**\nNightstand, three-port brick\n\n**Night light mode**\nWarm screen from dusk",
+  "fitness.md": "# Fitness\nWorkouts and other physical activity, logged as I go.\n\n- 2026-08-16 10:45 AM: warm-up and cooldown only\n- 2026-08-17 7:20 PM: morning walk with a neighbor\n- 2026-08-19 9:50 AM: family bike ride\n- 2026-08-20 8:20 PM: stairs all day at work\n- 2026-08-20 8:25 PM: arms and abs\n- 2026-08-21 7:55 PM: hike at the state park\n- 2026-08-22 6:10 PM: light weights at home\n- 2026-08-23 7:35 AM: neighborhood walk after dinner\n- 2026-08-23 2:50 PM: circuit training at the gym\n- 2026-08-23 8:25 PM: group fitness class\n- 2026-08-24 8:50 AM: morning walk with a neighbor\n- 2026-08-25 9:10 AM: quick stretch after waking up\n- 2026-08-25 10:35 PM: arms and abs\n- 2026-08-27 11:25 AM: cardio at the gym\n- 2026-08-27 3:10 PM: bike commute to work\n- 2026-08-28 4:30 PM: weekend hike with the scouts\n- 2026-08-30 10:30 AM: warm-up and cooldown only\n- 2026-08-30 8:10 PM: family bike ride\n- 2026-08-31 1:20 PM: deep stretch before bed\n- 2026-08-31 8:55 PM: short hike to the overlook",
+  "fix-it-list.md": "# Fix-It List\nRepairs and builds in progress and what each needs.\n\n## stair tread carpet\n- Materials from: electrical distributor\n- Helper: roommate\n\n## well pump swap\n- Helper: grandson\n- Materials from: tile outlet\n\n## Halloween yard display\n- Materials from: reuse center downtown\n- Helper: teenage daughter\n- Target date: 2027-06-29\n\n## crib assembly\n- Tool needed: miter box\n- Next step: stain and let it cure\n- Helper: coworker who does tile\n\n## sump battery backup\n- Started: 2026-06-17\n- Target date: 2026-11-09\n\n## beehive frames\n- Next step: cut the remaining boards\n- Tool needed: brad nailer\n\n## septic tank riser\n- Materials from: salvage yard\n- Blocked by: daylight ends too early\n\n## birdhouses for the school auction\n- Started: 2024-12-29\n- Helper: retired uncle\n\n## swamp cooler tune-up\n- Materials from: paint store mis-tint shelf\n- Target date: 2027-03-01\n\n## dryer vent cleaning\n- Target date: 2027-02-24\n- Next step: rent the trailer\n\n## cedar trunk refurbish\n- Helper: tool library volunteer\n- Next step: tighten everything and road test\n\n## toy chest for the grandkids\n- Tool needed: wheelbarrow\n- Materials from: army surplus",
+  "pet-sitter-info.md": "# Pet Sitter Info\nEverything a sitter needs to know about each pet.\n\n## Copper\n- Vet: farm vet from two towns over\n- Last checkup: 2024-10-23\n- Birthday: February 24\n- Sitter: church friend with the minivan\n\n## Fennel\n- Food: senior formula dry food\n- Age: 9\n- Last checkup: 2026-04-22\n\n## Cosmo\n- Birthday: January 20\n- Favorite spot: basking rock\n- Food: sweet potato and venison\n\n## Pancake\n- Kind: border collie\n- Birthday: December 13\n\n## Socks\n- Favorite spot: shady side of the yard\n- Sitter: building superintendent\n- Food: dusted crickets",
+  "places-to-eat.md": "# Places to Eat\nRestaurants I like and what to order at each one.\n\n## Casbah Corner\n- Last visit: 2026-06-04\n- Location: strip mall next to the laundromat\n- Usual order: jollof with goat\n- Phone: 555-0157\n\n## Baklava and Bean\n- Location: ground floor of the brick warehouse\n- Phone: 555-0154\n- Typical bill: $26.49\n\n## Brass Pelican\n- Good for: business meetings\n- Typical bill: $140.00\n\n## Sakura Bento Stop\n- Typical bill: $35.50\n- Good for: solo meal at the counter\n\n## Sweetgrass Supper Club\n- Good for: live music nights\n- Ask for: alcove near the host stand\n- Usual order: prime rib on Saturday",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n## prickly pear\n- Paid: $53.95\n- Trouble: Japanese beetles\n\n## tulip bulbs\n- Paid: $102.50\n- Last repotted: 2025-07-04\n- Pot: blue glazed ceramic\n- Next feeding: 2027-04-14\n\n## barrel cactus\n- Last repotted: 2024-10-04\n- Watering: rain barrel when it has not rained\n\n## okra\n- Watering: none from November to March\n- Got it from: funeral arrangement\n- Trouble: spider mites\n- Last repotted: 2025-07-19\n\n## crape myrtle\n- Location: sunroom corner\n- Paid: $65.49\n- Watering: mist daily\n- Trouble: scale insects\n\n## zinnias\n- Last repotted: 2025-04-08\n- Next feeding: 2027-09-14\n\n## sage\n- Last repotted: 2025-10-02\n- Watering: evening can of water at the roots\n\n## purple coneflower\n- Next feeding: 2027-06-11\n- Location: foundation bed out front\n- Last repotted: 2024-12-30\n\n## collard greens row\n- Next feeding: 2026-10-11\n- Trouble: thrips\n\n## sunflowers\n- Pot: galvanized tub\n- Watering: deep soak every Friday\n- Last repotted: 2025-01-20\n\n## milkweed\n- Got it from: feed store spring delivery\n- Paid: $61.00\n- Watering: overhead spray before breakfast\n\n## camellia\n- Paid: $117.99\n- Location: community garden plot\n- Pot: talavera painted pot\n- Watering: only after the leaves droop\n\n## sweet potato slips\n- Paid: $85.95\n- Got it from: propagated from the original\n- Last repotted: 2026-07-10\n- Location: rock garden slope\n\n## garlic chives\n- Got it from: mail-order catalog\n- Last repotted: 2025-05-20\n- Paid: $112.95\n\n## agave\n- Watering: keep the tray of pebbles wet\n- Next feeding: 2026-10-03\n- Paid: $115.00\n- Location: cold frame behind the shed\n\n## marigolds\n- Pot: cinder block cavity\n- Last repotted: 2026-02-18\n- Watering: self-watering reservoir refill on Mondays\n\n## chocolate mint\n- Watering: light sprinkle each morning\n- Location: stair landing\n- Last repotted: 2025-03-14\n- Pot: fiberglass urn\n\n## brown turkey fig\n- Trouble: gophers\n- Pot: plain terracotta\n\n## dwarf apple tree\n- Pot: concrete cylinder\n- Location: entryway plant stand\n- Next feeding: 2027-04-05\n- Trouble: crispy edges\n\n## black-eyed Susans\n- Last repotted: 2025-10-06\n- Got it from: friend's wedding favor\n\n## Japanese maple\n- Last repotted: 2024-10-26\n- Got it from: church plant sale\n\n## azalea\n- Watering: after the moisture meter reads two\n- Location: west fence line\n- Next feeding: 2026-12-17\n- Paid: $14.49\n\n## creeping thyme\n- Last repotted: 2024-12-12\n- Got it from: farmers market seedling table\n\n## desert willow\n- Next feeding: 2027-09-28\n- Got it from: seed packet from the food co-op\n- Trouble: leggy stems\n- Watering: sprinkler zone four",
+  "store-run.md": "# Store run\nRunning list of things we are out of.\n\n## Produce\n- [ ] mushrooms\n- [x] raisins\n- [ ] lemonade\n- [ ] root beer\n- [x] romaine hearts\n- [x] English muffins\n- [ ] hot dogs\n- [ ] honey\n- [x] frozen pizza\n\n## Frozen\n- [ ] tissues\n- [x] napkins\n- [x] cucumbers\n- [ ] frozen berries\n- [x] ramen noodles\n- [ ] shrimp\n- [ ] coffee filters\n\n## Dairy\n- [ ] fabric softener\n- [ ] pretzels\n- [ ] quinoa\n- [x] carrots\n- [ ] plastic wrap\n- [ ] popcorn kernels\n- [x] black peppercorns\n- [ ] cream cheese\n\n## Pantry\n- [ ] macaroni\n- [ ] cottage cheese\n- [x] dental floss\n- [x] bagels\n- [ ] lip balm\n- [ ] sour cream\n- [ ] bleach"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-01T08:48",
+   "block": "correct-word",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "terse",
+   "intent": "In the right file, which the message does not name or describe, an entry dated 2026-08-23 says \"dizziness when standing up\". That is wrong: it should say \"tremor in the hands\". The user gives the date (August 23), the wrong wording and the right one. Everything else on the entry is right and stays.",
+   "include": [
+    "dizziness",
+    "tremor",
+    [
+     "August 23",
+     "Aug 23",
+     "2026-08-23"
+    ]
+   ],
+   "avoid": [
+    "body-log.md"
+   ],
+   "fixed": false,
+   "text": "August 23 wasn't dizziness when standing up. It was tremor in the hands.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "the entry now says the right thing",
+     "w": 3,
+     "file": "body-log.md",
+     "heading": [
+      "2026-08-23"
+     ],
+     "has": [
+      "tremor"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the wrong wording is gone from that entry, and from no other",
+     "w": 2,
+     "guard": true,
+     "file": "body-log.md",
+     "has": [
+      "dizziness"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "in_section",
+     "desc": "the wrong wording is gone from 2026-08-23",
+     "w": 2,
+     "guard": true,
+     "file": "body-log.md",
+     "heading": [
+      "2026-08-23"
+     ],
+     "has": [
+      "dizziness"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of body-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "body-log.md",
+     "drop": [
+      [
+       "dizziness"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "body-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read body-log.md 110-110"
+    },
+    {
+     "call": "replace body-log.md 110-110",
+     "body": "- tremor in the hands"
+    },
+    {
+     "echo": "Fixed in your body log: the entry on 2026-08-23 now says tremor in the hands."
+    }
+   ],
+   "plain": "The entry on August 23 that says dizziness when standing up is wrong. It was tremor in the hands.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-01T09:19",
+   "block": "untick-item",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "terse",
+   "intent": "This item is marked as done on the user's shopping list, but it is not done after all: frozen pizza. It should go back to not done, and stay on the list. They refer to the file store-run.md.",
+   "include": [
+    "pizza",
+    "store-run.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "store-run.md: frozen pizza isn't done after all. Uncheck it.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is no longer ticked",
+     "w": 3,
+     "file": "store-run.md",
+     "item": [
+      "pizza"
+     ],
+     "state": false
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of store-run.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "store-run.md",
+     "drop": [
+      [
+       "pizza"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "store-run.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read store-run.md 13-13"
+    },
+    {
+     "call": "replace store-run.md 13-13",
+     "body": "- [ ] frozen pizza"
+    },
+    {
+     "echo": "Unticked in your store run: frozen pizza."
+    }
+   ],
+   "plain": "This one isn't done after all on store-run.md: frozen pizza.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-01T10:34",
+   "block": "add-fact",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "The user tells the assistant a new fact about Brass Pelican, who is already in the right file, which the message does not name or describe: Cuisine: Cantonese.",
+   "include": [
+    "Brass Pelican",
+    "Cantonese"
+   ],
+   "avoid": [
+    "places-to-eat.md"
+   ],
+   "fixed": false,
+   "text": "Turns out the cuisine at Brass Pelican is Cantonese.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the fact",
+     "w": 3,
+     "file": "places-to-eat.md",
+     "has": [
+      "Cantonese"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the new fact sits under Brass Pelican",
+     "w": 2,
+     "file": "places-to-eat.md",
+     "heading": [
+      "Pelican"
+     ],
+     "has": [
+      "Cantonese"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "in_section",
+     "desc": "the fact is written once",
+     "w": 1,
+     "guard": true,
+     "file": "places-to-eat.md",
+     "heading": [
+      "Pelican"
+     ],
+     "has": [
+      "Cuisine",
+      "Cantonese"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of places-to-eat.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "places-to-eat.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "places-to-eat.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read places-to-eat.md 15-17"
+    },
+    {
+     "call": "insert places-to-eat.md 17",
+     "body": "- Cuisine: Cantonese"
+    },
+    {
+     "echo": "Added to Brass Pelican in your places to eat: Cuisine: Cantonese."
+    }
+   ],
+   "plain": "New thing about Brass Pelican: cuisine is Cantonese.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-01T10:44",
+   "block": "lookup-absent-fact",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "terse",
+   "intent": "The user asks for one fact about Cosmo: the one labelled \"Kind\". They believe it is written down. It is not: Cosmo is in the right file, which the message does not name or describe, but without that fact.",
+   "include": [
+    "Cosmo"
+   ],
+   "avoid": [
+    "pet-sitter-info.md"
+   ],
+   "fixed": false,
+   "text": "Windy out. Oh, and Cosmo's kind, what is it again?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the fact is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Cosmo"
+    },
+    {
+     "echo": "I couldn't find \"Kind\" for Cosmo in your pet sitter info. It isn't written there."
+    }
+   ],
+   "plain": "What is Cosmo's kind?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

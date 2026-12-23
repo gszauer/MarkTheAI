@@ -1,0 +1,149 @@
+{
+ "id": "m300-030",
+ "seed": 2001794046,
+ "now": "2026-07-04T15:21",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 2,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "food"
+  ]
+ },
+ "files": {
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n- 2026-04-11 4:20 PM: baked cod with lemon, 950 cal\n- 2026-04-12 3:00 PM: onion rings and a milkshake, 180 cal\n- 2026-04-12 9:50 PM: toast with jam, 490 cal\n- 2026-04-13 8:40 AM: peach crisp with cream, 130 cal\n- 2026-04-13 3:10 PM: slice of banana bread, 540 cal\n- 2026-04-13 4:30 PM: banana on the way out the door, 450 cal\n- 2026-04-13 8:20 PM: black coffee and a glazed donut, 180 cal\n- 2026-04-14 8:35 PM: vegetable lo mein, 210 cal\n- 2026-04-15 11:00 AM: cheese omelet with peppers, 200 cal\n- 2026-04-15 9:00 PM: clementine and a cheese stick, 460 cal\n- 2026-04-15 10:10 PM: shepherd's pie, 830 cal\n- 2026-04-16 10:05 PM: key lime pie slice, 260 cal\n- 2026-04-17 7:45 PM: scone and hot tea, 340 cal\n- 2026-04-17 9:10 PM: roast beef on a kaiser roll, 470 cal\n- 2026-04-18 4:05 PM: sloppy joes, 350 cal\n- 2026-04-18 8:35 PM: candy bar from the vending machine, 110 cal\n- 2026-04-19 10:30 PM: chicken wings on game night, 690 cal\n- 2026-04-21 12:00 PM: steamed rice and vegetables, 540 cal\n- 2026-04-21 10:40 PM: peach crisp with cream, 170 cal\n- 2026-04-23 2:20 PM: sesame noodles from the deli, 650 cal\n- 2026-04-23 4:40 PM: chicken wings on game night, 890 cal\n- 2026-04-24 4:40 PM: banana on the way out the door, 640 cal\n- 2026-04-25 11:55 AM: teriyaki chicken bowl, 440 cal\n- 2026-04-26 2:30 PM: tomato and mozzarella panini, 440 cal\n- 2026-04-27 10:20 PM: black coffee and a glazed donut, 650 cal\n- 2026-04-28 6:05 AM: vegetable lo mein, 110 cal\n- 2026-04-29 8:30 AM: vegetable lo mein, 470 cal\n- 2026-04-29 1:35 PM: chicken wings on game night, 920 cal\n- 2026-04-29 9:20 PM: scone and hot tea, 520 cal\n- 2026-04-30 7:25 AM: veggie burger with pickles, 660 cal\n- 2026-05-01 7:45 AM: chicken wings on game night, 650 cal\n- 2026-05-02 10:20 PM: veggie burger with pickles, 830 cal\n- 2026-05-03 10:45 PM: roast beef on a kaiser roll, 80 cal\n- 2026-05-04 9:15 AM: key lime pie slice, 140 cal\n- 2026-05-05 8:05 AM: sloppy joes, 250 cal\n- 2026-05-05 1:45 PM: snack-size bag of chips, 560 cal\n- 2026-05-05 3:15 PM: slice of banana bread, 700 cal\n- 2026-05-05 6:30 PM: candy bar from the vending machine, 400 cal\n- 2026-05-05 9:30 PM: grilled chicken thighs with zucchini, 380 cal\n- 2026-05-05 10:35 PM: tomato and mozzarella panini, 220 cal\n- 2026-05-07 9:35 AM: toast with jam, 120 cal\n- 2026-05-08 8:00 PM: scone and hot tea, 490 cal\n- 2026-05-09 10:30 AM: steamed rice and vegetables, 180 cal\n- 2026-05-09 6:30 PM: banana on the way out the door, 210 cal\n- 2026-05-09 8:55 PM: tomato and mozzarella panini, 360 cal\n- 2026-05-10 6:20 AM: leftover lasagna, 860 cal\n- 2026-05-11 5:05 PM: handful of cashews, 390 cal\n- 2026-05-12 8:15 PM: slice of banana bread, 280 cal\n- 2026-05-14 12:30 PM: slice of banana bread, 400 cal\n- 2026-05-16 8:15 PM: roast beef on a kaiser roll, 150 cal\n- 2026-05-18 6:10 AM: snack-size bag of chips, 910 cal\n- 2026-05-18 11:25 AM: half a grapefruit, 690 cal\n- 2026-05-18 5:00 PM: teriyaki chicken bowl, 780 cal\n- 2026-05-20 7:30 AM: vegetable lo mein, 360 cal\n- 2026-05-21 7:45 AM: candy bar from the vending machine, 390 cal\n- 2026-05-22 9:45 AM: chicken wings on game night, 520 cal\n- 2026-05-23 12:20 PM: tomato and mozzarella panini, 130 cal\n- 2026-05-23 2:50 PM: slice of banana bread, 870 cal\n- 2026-05-23 7:55 PM: corn on the cob at the fair, 150 cal\n- 2026-05-23 9:10 PM: teriyaki chicken bowl, 110 cal\n- 2026-05-25 8:35 AM: fried catfish with hush puppies, 890 cal\n- 2026-05-25 8:15 PM: shepherd's pie, 900 cal\n- 2026-05-25 10:30 PM: potato casserole, 940 cal\n- 2026-05-27 11:55 AM: cheese omelet with peppers, 540 cal\n- 2026-05-27 5:55 PM: tomato and mozzarella panini, 510 cal\n- 2026-05-27 6:40 PM: leftover lasagna, 220 cal\n- 2026-05-29 1:40 PM: candy bar from the vending machine, 300 cal\n- 2026-05-29 6:50 PM: bean and cheese nachos, 570 cal\n- 2026-05-30 11:20 AM: shepherd's pie, 220 cal\n- 2026-05-30 1:55 PM: grilled chicken thighs with zucchini, 600 cal\n- 2026-05-31 4:20 PM: grilled chicken thighs with zucchini, 180 cal\n- 2026-06-01 9:05 AM: vanilla ice cream cone, 90 cal\n- 2026-06-02 1:15 PM: vanilla ice cream cone, 740 cal\n- 2026-06-02 7:45 PM: veggie burger with pickles, 310 cal\n- 2026-06-02 10:10 PM: teriyaki chicken bowl, 340 cal\n- 2026-06-03 8:15 AM: scone and hot tea, 650 cal\n- 2026-06-03 1:40 PM: handful of cashews, 740 cal\n- 2026-06-04 7:05 AM: roast beef on a kaiser roll, 650 cal\n- 2026-06-04 6:00 PM: shepherd's pie, 490 cal\n- 2026-06-04 6:40 PM: potato casserole, 820 cal\n- 2026-06-04 9:05 PM: chicken wings on game night, 520 cal\n- 2026-06-05 11:35 AM: buttered noodles, 780 cal\n- 2026-06-05 6:00 PM: vanilla ice cream cone, 430 cal\n- 2026-06-07 7:45 AM: onion rings and a milkshake, 920 cal\n- 2026-06-08 12:30 PM: spring rolls with peanut sauce, 390 cal\n- 2026-06-10 2:00 PM: leftover turkey and stuffing, 810 cal\n- 2026-06-10 9:10 PM: latte and a blueberry muffin, 490 cal\n- 2026-06-11 3:05 PM: roast beef on a kaiser roll, 940 cal\n- 2026-06-11 5:00 PM: half a grapefruit, 810 cal\n- 2026-06-11 6:00 PM: roast beef on a kaiser roll, 860 cal\n- 2026-06-13 5:45 PM: cheese omelet with peppers, 410 cal\n- 2026-06-13 8:10 PM: half a grapefruit, 80 cal\n- 2026-06-14 4:10 PM: black coffee and a glazed donut, 830 cal\n- 2026-06-15 10:25 AM: black coffee and a glazed donut, 570 cal\n- 2026-06-16 8:25 AM: peach crisp with cream, 290 cal\n- 2026-06-17 2:50 PM: sesame noodles from the deli, 650 cal\n- 2026-06-18 11:45 AM: veggie burger with pickles, 420 cal\n- 2026-06-19 9:20 AM: chicken wings on game night, 420 cal\n- 2026-06-20 6:25 PM: key lime pie slice, 640 cal\n- 2026-06-20 10:00 PM: grilled chicken thighs with zucchini, 740 cal\n- 2026-06-21 12:20 PM: chicken wings on game night, 420 cal\n- 2026-06-21 2:20 PM: garden salad with vinaigrette, 470 cal\n- 2026-06-22 7:00 AM: chicken wings on game night, 590 cal\n- 2026-06-22 3:40 PM: teriyaki chicken bowl, 570 cal\n- 2026-06-22 8:00 PM: sesame noodles from the deli, 940 cal\n- 2026-06-22 10:35 PM: baked cod with lemon, 850 cal\n- 2026-06-23 10:20 AM: key lime pie slice, 470 cal\n- 2026-06-23 6:30 PM: onion rings and a milkshake, 610 cal\n- 2026-06-23 7:45 PM: tomato and mozzarella panini, 730 cal\n- 2026-06-23 8:05 PM: slice of banana bread, 520 cal\n- 2026-06-25 8:05 AM: scone and hot tea, 650 cal\n- 2026-06-27 10:35 AM: chicken wings on game night, 750 cal\n- 2026-06-28 7:20 AM: roast beef on a kaiser roll, 340 cal\n- 2026-06-28 7:45 PM: spring rolls with peanut sauce, 650 cal\n- 2026-06-30 1:25 PM: pork chops with applesauce, 560 cal\n- 2026-06-30 6:55 PM: chicken wings on game night, 560 cal\n- 2026-06-30 7:55 PM: clementine and a cheese stick, 810 cal\n- 2026-07-02 8:15 AM: black coffee and a glazed donut, 890 cal\n- 2026-07-03 7:25 AM: spanakopita from the bakery, 330 cal\n- 2026-07-03 11:50 AM: shepherd's pie, 720 cal\n- 2026-07-03 2:20 PM: spring rolls with peanut sauce, 740 cal",
+  "garage-record.md": "# Garage record\nService history and fuel for my car.\n\n- 2026-06-21 4:25 PM: gas after the weekend drive, $691.50\n- 2026-06-22 7:40 PM: few gallons to get home, $50.00\n- 2026-06-24 11:50 AM: gas at the corner station, $173.00\n- 2026-06-24 6:25 PM: regular unleaded for a full tank, $162.00\n- 2026-06-25 1:35 PM: gas on the way to work, $378.50\n- 2026-06-26 10:25 AM: cheap gas out by the county road, $844.00\n- 2026-06-26 2:20 PM: gas at the corner station, $375.00\n- 2026-06-28 7:20 AM: gas for the borrowed truck, $168.50\n- 2026-06-29 11:25 AM: gas after the weekend drive, $66.00\n- 2026-06-30 10:10 AM: misc parts from the auto store, $663.00\n- 2026-06-30 10:25 AM: gas at the slow pump, $854.50\n- 2026-07-01 6:00 PM: fill-up at the usual station, $309.50\n- 2026-07-02 1:10 PM: gas on the reservation, $561.00\n- 2026-07-03 6:30 AM: tank filled at the grocery station, $466.00\n- 2026-07-04 3:29 PM: block heater cord, $837.50"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-04T15:21",
+   "block": "lookup-on-date",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "precise",
+   "intent": "The user asks which meals they have written down for one date, 2026-07-03. They say the date in words (July 3) and do not name any meal. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "2026-07-03",
+     "July 3",
+     "Jul 3",
+     "Jul. 3",
+     "3 July",
+     "7/3"
+    ]
+   ],
+   "avoid": [
+    "spanakopita",
+    "eating.md"
+   ],
+   "fixed": false,
+   "text": "I am wondering precisely which meals I ate on July 3; I cannot recall a single one of them.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry of that date",
+     "w": 3,
+     "has": [
+      "spanakopita"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-07-03"
+    },
+    {
+     "echo": "For 2026-07-03, your eating has: spanakopita from the bakery (330 cal) at 7:25 AM; shepherd's pie (720 cal) at 11:50 AM; spring rolls with peanut sauce (740 cal) at 2:20 PM."
+    }
+   ],
+   "plain": "What meals do I have down for July 3?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-04T15:45",
+   "block": "lookup-latest",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "precise",
+   "intent": "The user asks what the most recent car expense they logged is: the last one, by date and time. They do not say what it was or when. The answer is in the file garage-record.md.",
+   "include": [
+    [
+     "last",
+     "latest",
+     "most recent"
+    ],
+    "garage-record.md"
+   ],
+   "avoid": [
+    "block heater"
+   ],
+   "fixed": false,
+   "text": "In garage-record.md, find the most recent car expense, meaning the last one by date and time, and tell me what it is.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the most recent entry",
+     "w": 3,
+     "has": [
+      "block heater"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-07-04"
+    },
+    {
+     "echo": "The most recent car expense in your garage record is block heater cord ($837.50) at 3:29 PM, on 2026-07-04."
+    }
+   ],
+   "plain": "What was my most recent car expense in garage-record.md?",
+   "worded": true
+  }
+ ]
+}

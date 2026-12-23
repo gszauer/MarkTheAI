@@ -1,0 +1,170 @@
+{
+ "id": "m300-186",
+ "seed": 568717127,
+ "now": "2026-09-29T09:14",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 5,
+  "length": 3,
+  "n_steps": 2,
+  "actual_files": 5,
+  "trap_step": 1,
+  "topics": [
+   "appointments",
+   "home-repairs",
+   "packing",
+   "restaurants",
+   "subscriptions"
+  ]
+ },
+ "files": {
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2026-09-30 4:00 PM: catch-up call\n- 2026-10-02 3:50 PM: lunch meeting\n- 2026-10-07 11:20 AM: library book return\n- 2026-10-07 4:55 PM: routine lab work\n- 2026-10-08 2:25 PM: friend coming over\n- 2026-10-11 6:45 PM: rescheduled standing meeting\n- 2026-10-16 4:20 PM: call with mom\n- 2026-10-17 3:15 PM: walk with a neighbor\n- 2026-10-20 3:10 PM: errands in town\n- 2026-10-20 5:50 PM: quick checkup\n- 2026-10-23 8:10 AM: grocery pickup window\n- 2026-10-23 3:25 PM: dinner out\n- 2026-10-25 2:25 PM: lunch with a friend\n- 2026-10-28 1:40 PM: walkthrough with the contractor\n- 2026-11-02 11:15 AM: early school pickup\n- 2026-11-05 10:55 AM: dinner out\n- 2026-11-10 1:30 PM: meeting at work\n- 2026-11-12 9:50 AM: stop at the clinic\n- 2026-11-15 12:10 PM: reminder to confirm the time\n- 2026-11-20 9:45 AM: movie with the kids\n- 2026-11-25 1:40 PM: staff lunch",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n## Peking Lantern Express\n- Usual order: kalua pork with macaroni salad\n- Typical bill: $125.00\n- Ask for: seat at the chef's counter\n- Phone: 555-0189\n\n## Olive Branch Meze\n- Last visit: 2025-02-16\n- Typical bill: $154.50\n- Phone: 555-0149\n\n## Arepa Avenue\n- Usual order: green chile cheeseburger\n- Ask for: table near the fireplace\n- Phone: 555-0198\n\n## Midnight Griddle\n- Phone: 555-0115\n- Typical bill: $69.49\n- Cuisine: Cuban\n- Ask for: to-go shelf pickup\n\n## Sweetgrass Supper Club\n- Typical bill: $154.95\n- Location: east side near the stadium\n\n## Copper Ladle\n- Phone: 555-0144\n- Location: mountain pass pullout\n- Typical bill: $47.95\n\n## Hacienda Girasol\n- Typical bill: $7.00\n- Phone: 555-0127\n- Ask for: alcove near the host stand\n\n## Dragonfly Thai Kitchen\n- Typical bill: $114.99\n- Good for: catching up with an old friend\n\n## Blue Plate on Maine Street\n- Good for: team outings\n- Ask for: long communal table\n- Location: upstairs over the bookstore\n\n## Lemongrass Porch\n- Good for: live music nights\n- Phone: 555-0166\n- Last visit: 2026-04-30",
+  "maintenance.md": "# Maintenance\nRepairs and upkeep the house needs.\n\n- [ ] repaint garden bench\n- [ ] pull weeds along foundation\n- [x] repaint trim in nursery\n- [ ] restock spare fuses\n- [x] replace burnt-out lamp bulb\n- [ ] hang new curtain rod in den\n- [x] sand rough spot on banister\n- [ ] tighten loose bed frame bolts\n- [x] clean bathroom fan grille\n- [ ] fill nail holes in bedroom wall\n- [ ] rehang fallen pantry shelf\n- [ ] organize tool bench\n- [ ] paint front door\n- [ ] mount fire extinguisher in kitchen",
+  "packing-list.md": "# Trip packing\nEverything that needs to go in the bags.\n\n- [x] cotton swabs\n- [ ] rope\n- [ ] motion sickness tablets\n- [x] folding chairs",
+  "subscription-tracker.md": "# Subscription Tracker\nA tracker of subscriptions with plan, payment and cancellation notes.\n\n## union dues\n- Note: kids would revolt if it went away\n- How to cancel: member portal\n- Cost: $133.49\n\n## campground club\n- Paid from: side-gig account\n- Note: free upgrade through the holidays\n\n## snow plowing contract\n- How to cancel: mail back the card cut in half\n- Renews: 2027-07-20\n- Note: price went up in spring\n\n## boat slip rental\n- Note: referral credit pending\n- Renews: 2027-04-18\n- Plan: household of two\n- Shared with: wife\n\n## telehealth membership\n- Plan: ten classes per month\n- Renews: 2027-02-02\n- Cost: $142.00\n\n## piano lessons\n- Note: device limit is two\n- Renews: 2027-10-04\n- Started: 2025-01-09\n- Paid from: annual invoice\n\n## genealogy records site\n- Paid from: airline miles card\n- Cost: $146.99\n\n## website domain registration\n- How to cancel: ask the instructor\n- Cost: $131.95\n\n## podcast supporter tier\n- Started: 2024-11-01\n- Renews: 2026-11-05\n- Paid from: backup checking account\n- Plan: introductory half price\n\n## golf course twilight membership\n- Paid from: automatic bank draft\n- Plan: professional tier\n\n## professional association dues\n- Started: 2025-10-13\n- Cost: $145.49\n- Paid from: gift card balance\n\n## makerspace membership\n- Cost: $10.99\n- Started: 2025-05-29\n\n## kids' science kit box\n- Paid from: organizer bills me\n- Cost: $146.50"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-29T09:14",
+   "block": "small-talk",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "storyteller",
+   "intent": "The user makes a passing remark about how fast the week is going. It is small talk. They ask for nothing, mention nothing they would want kept, and do not ask a question about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "This morning I sat down convinced the week had barely started. Then I looked up and most of it is already behind me. Strange how fast this one is going.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Ha, I know what you mean."
+    }
+   ],
+   "plain": "Just noticing how fast the week is going.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-29T09:49",
+   "block": "reword-item",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "storyteller",
+   "intent": "The user wants one item on their packing list to read differently. Where it says \"motion sickness tablets\" it should now say \"travel-size shampoo\". It keeps its place on the list and everything else about it; only the wording changes. They refer to the file packing-list.md.",
+   "include": [
+    "motion sickness",
+    "shampoo",
+    "packing-list.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I've been rethinking what actually needs to go in the bag. In packing-list.md, reword the motion sickness tablets item so it says travel-size shampoo instead, and leave it right where it is.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item now has the new wording",
+     "w": 3,
+     "file": "packing-list.md",
+     "has": [
+      "shampoo"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "packing-list.md",
+     "item": [
+      "shampoo"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "packing-list.md",
+     "has": [
+      "motion sickness"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of packing-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "packing-list.md",
+     "drop": [
+      [
+       "motion sickness"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "packing-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read packing-list.md 6-6"
+    },
+    {
+     "call": "replace packing-list.md 6-6",
+     "body": "- [ ] travel-size shampoo"
+    },
+    {
+     "echo": "Changed in your trip packing: motion sickness tablets now reads travel-size shampoo."
+    }
+   ],
+   "plain": "One thing on packing-list.md should read differently: make motion sickness tablets say travel-size shampoo instead.",
+   "worded": true
+  }
+ ]
+}

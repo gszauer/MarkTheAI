@@ -1,0 +1,179 @@
+{
+ "id": "m300-058",
+ "seed": 1150089896,
+ "now": "2026-05-25T19:39",
+ "plan": {
+  "trap": "none",
+  "voice": "indirect-polite",
+  "start_files": 3,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "exercise",
+   "home-reference",
+   "weight"
+  ]
+ },
+ "files": {
+  "exercise-log.md": "# Exercise log\nRecord of my exercise sessions by date.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-05-11 | hill walk with poles | 15 |\n| 2026-05-11 | upper body session at the gym | 45 |\n| 2026-05-12 | neighborhood walk after dinner | 85 |\n| 2026-05-12 | circuit training at the gym | 20 |\n| 2026-05-12 | circuit training at the gym | 45 |\n| 2026-05-13 | workout video in the living room | 55 |\n| 2026-05-13 | playground time with the kids | 35 |\n| 2026-05-14 | walk to the store and back | 60 |\n| 2026-05-15 | leaf raking for exercise | 25 |\n| 2026-05-16 | cardio at the gym | 50 |\n| 2026-05-17 | back and biceps | 50 |\n| 2026-05-18 | stroll on the beach | 30 |\n| 2026-05-18 | chest and triceps | 120 |\n| 2026-05-18 | gentle movement class | 35 |\n| 2026-05-20 | weekend hike with the scouts | 80 |\n| 2026-05-20 | gentle movement class | 20 |\n| 2026-05-20 | cardio at the gym | 90 |\n| 2026-05-21 | family bike ride | 50 |\n| 2026-05-21 | free weights at the rec center | 35 |\n| 2026-05-21 | chest and triceps | 10 |\n| 2026-05-21 | neighborhood walk after dinner | 30 |\n| 2026-05-21 | quick stretch after waking up | 120 |\n| 2026-05-21 | posture exercises at the desk | 40 |\n| 2026-05-21 | light weights at home | 30 |\n| 2026-05-22 | playground time with the kids | 90 |\n| 2026-05-23 | shoulder rehab bands | 100 |\n| 2026-05-24 | upper body session at the gym | 85 |\n| 2026-05-24 | morning walk with a neighbor | 40 |\n| 2026-05-25 | leg day with lunges and leg press | 115 |\n| 2026-05-25 | handball at the outdoor court | 40 |\n| 2026-05-25 | cheer practice tumbling passes | 45 |",
+  "home-info.md": "# Home Info\nFacts about the house that I look up again and again.\n\nSewing kit: Hall closet, shoebox on the shelf\nOven self-clean: Takes three hours, open a window\nHoliday decorations: Attic, red totes on the right\nStamps and envelopes: Kitchen desk organizer\nDog leash: Entryway bench\nDehumidifier: Runs June through August, empty the bucket daily\nPhoto albums: Office bookcase, lowest shelf\nPotting soil: Shed floor\nGarden tools: Shed, pegboard on the right\nSpare furnace filters: Stacked beside the water heater\nCamping gear: Basement shelves, clear totes\nBatteries: Kitchen drawer left of the stove\nPaper towels: Pantry, top shelf\nCooler: Garage shelf above the bikes\nTax records: Desk, right side drawer\nIron and board: Laundry room behind the door",
+  "weight.md": "# Weight\nRecord of my weight by date.\n\n| Date | Pounds |\n|---|---|\n| 2026-05-10 | 168.0 |\n| 2026-05-11 | 168.8 |\n| 2026-05-12 | 169.6 |\n| 2026-05-13 | 170.4 |\n| 2026-05-15 | 170.2 |\n| 2026-05-17 | 171.0 |\n| 2026-05-18 | 171.4 |\n| 2026-05-19 | 171.0 |\n| 2026-05-20 | 171.4 |\n| 2026-05-21 | 171.6 |\n| 2026-05-22 | 172.0 |\n| 2026-05-24 | 172.0 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-25T19:39",
+   "block": "remove-reference",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "indirect-polite",
+   "intent": "In their home info (described in words, not by file name), the reference note labeled \"Dehumidifier\" (it says \"Runs June through August, empty the bucket daily\") no longer applies. The user wants the whole note taken out, label and answer.",
+   "include": [
+    "Dehumidifier"
+   ],
+   "avoid": [
+    "home-info.md"
+   ],
+   "fixed": false,
+   "text": "If it's not too much trouble, would you mind scratching the Dehumidifier note out of my home info? It no longer applies, so the whole thing can go, label and answer alike.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the answer is gone",
+     "w": 3,
+     "file": "home-info.md",
+     "has": [
+      "June through August"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of home-info.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "home-info.md",
+     "drop": [
+      [
+       "June through August"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "home-info.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read home-info.md 9-9"
+    },
+    {
+     "call": "replace home-info.md 9-9"
+    },
+    {
+     "echo": "Removed from your home info: Dehumidifier."
+    }
+   ],
+   "plain": "The note about Dehumidifier in my home info doesn't apply any more. Take it out.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-25T19:58",
+   "block": "average-day",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "indirect-polite",
+   "intent": "The user asks for the average minutes of today's workouts: the numbers of all of today's entries added up and divided by how many there are. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today",
+    [
+     "average",
+     "mean",
+     "avg"
+    ]
+   ],
+   "avoid": [
+    "exercise-log.md"
+   ],
+   "fixed": false,
+   "text": "I do hope you'll forgive me for wandering in with this while the wind rattles the windows so. I have been thinking about my workouts today, if I may. I would be ever so grateful to know how many minutes they came to on average, whenever you have a moment.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's average, about 66.67",
+     "w": 3,
+     "has": [
+      [
+       "66.66666667",
+       "67",
+       "66.7",
+       "66.67",
+       "66.667"
+      ]
+     ],
+     "unit": "min"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-05-25"
+    },
+    {
+     "call": "calc (115 + 40 + 45) / 3"
+    },
+    {
+     "echo": "Today's average in your exercise log is 66.67 min per workout, over 3 workouts."
+    }
+   ],
+   "plain": "What's the average minutes per workout today?",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

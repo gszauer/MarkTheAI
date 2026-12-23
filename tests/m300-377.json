@@ -1,0 +1,70 @@
+{
+ "id": "m300-377",
+ "seed": 1874240565,
+ "now": "2027-06-09T10:26",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 1,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-09T10:26",
+   "block": "what-can-you-do",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "formal",
+   "intent": "The user asks, in general, what the assistant can do for them or what it is for. They name no task and give nothing to save. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "It has been a rather quiet afternoon, the sort when the light changes before one notices how late it is. As I sit here watching the clouds pass, I find myself wondering what kinds of things I might ask you, though I have nothing particular in mind at the moment. There is something pleasant about letting an afternoon pass without much to show for it.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 3,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak|\\blists?\\b|\\blogs?\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names something it can do",
+     "w": 2,
+     "re": "\\b(?:sav|find|look|search|add|keep|track|remember|chang|tick|total|writ|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "solution": [
+    {
+     "echo": "I take notes for you. Tell me what you did, bought or planned and I'll write it down where it belongs. Later I can look it up, fix it, tick it off or total it."
+    }
+   ],
+   "plain": "What kinds of things can I ask you?",
+   "worded": true
+  }
+ ]
+}

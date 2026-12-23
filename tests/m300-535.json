@@ -1,0 +1,175 @@
+{
+ "id": "m300-535",
+ "now": "2029-08-17T16:59",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "v_l2t"
+  ],
+  "person": "Omar, a air traffic controller living in an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "harbour-market-jars.md": "# Harbour market jars\nJar sizes and prices for the preserves I sell with my sister Leila at the Saturday market on Alder Island.\n\n1. Seville orange marmalade: 220 g, £5\n2. Lemon marmalade: 220 g, £5\n3. Blackberry jam: 220 g, £5\n4. Damson jam: 220 g, £5\n5. Gooseberry jam: 220 g, £5\n6. Apple and ginger chutney: 300 g, £6\n7. Pear chutney: 300 g, £6\n8. Pickled red onions: 300 g, £6\n9. Crab apple jelly: 110 g, £3",
+  "tower-locker.md": "# Tower locker\nThings I leave in my locker at Alder airfield.\n\n- Spare glasses in the blue case\n- Thick socks for early shifts\n- Peppermint tea behind the mug\n- Birthday card from Niall tucked inside the door",
+  "mums-radio.md": "# Mum's radio\nWhat I found when I looked at Mum's kitchen radio.\n\n- The plug works in the other socket too\n- The crackle stops if I take my hand off the volume dial\n- The battery cover is in the cutlery drawer\n- Ask Dev if he still fixes these"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-08-17T16:59",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Mark, can you turn my Harbour market jars list into a table with the columns Preserve, Jar size and Price?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "a row of the column names asked for",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "re": "^\\s*\\|(?=.*\\bpreserve)(?=.*\\bjar\\ size)(?=.*\\bprice)"
+    },
+    {
+     "type": "line",
+     "desc": "Seville orange marmalade | 220 g | £5: a row of the table",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "has": [
+      "seville"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "Lemon marmalade | 220 g | £5: a row of the table",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "has": [
+      "lemon"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "Blackberry jam | 220 g | £5: a row of the table",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "has": [
+      "blackberry"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "Damson jam | 220 g | £5: a row of the table",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "has": [
+      "damson"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "Gooseberry jam | 220 g | £5: a row of the table",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "has": [
+      "gooseberry"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "Apple and ginger chutney | 300 g | £6: a row of the table",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "has": [
+      "apple"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "Pear chutney | 300 g | £6: a row of the table",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "has": [
+      "pear"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "Pickled red onions | 300 g | £6: a row of the table",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "has": [
+      "pickled"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "Crab apple jelly | 110 g | £3: a row of the table",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "has": [
+      "crab"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "no list line is left",
+     "w": 2,
+     "file": "harbour-market-jars.md",
+     "re": "^\\s*[-*+]\\s|^\\s*\\d+[.)]\\s",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "harbour-market-jars.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read harbour-market-jars.md"
+    },
+    {
+     "call": "replace harbour-market-jars.md 4-12",
+     "body": "| Preserve | Jar size | Price |\n|---|---|---|\n| Seville orange marmalade | 220 g | £5 |\n| Lemon marmalade | 220 g | £5 |\n| Blackberry jam | 220 g | £5 |\n| Damson jam | 220 g | £5 |\n| Gooseberry jam | 220 g | £5 |\n| Apple and ginger chutney | 300 g | £6 |\n| Pear chutney | 300 g | £6 |\n| Pickled red onions | 300 g | £6 |\n| Crab apple jelly | 110 g | £3 |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

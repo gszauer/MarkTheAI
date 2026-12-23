@@ -1,0 +1,80 @@
+{
+ "id": "m300-435",
+ "now": "2027-08-13T14:50",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "GB",
+   "asked": "gigabytes"
+  },
+  "person": "a librarian in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "oral-history-uploads.md": "# Oral History Uploads\nI keep track of what I send to the university archive from our Millbrook oral history collection.\n\n- 2027-07-20: Uploaded 3.5 GB of interviews with former mill workers.\n- 2027-07-22: Nora dropped off the signed release forms.\n- 2027-07-23: Uploaded 2 GB of interviews from the old market project.\n- 2027-07-28: Uploaded 4.25 GB of recordings from the campus radio reunion.\n- 2027-07-30: Sent Bea the corrected spelling of her grandfather’s name.\n- 2027-08-03: Uploaded 1.75 GB of interviews with retired library staff.\n- 2027-08-06: Uploaded 5 GB of recordings from the flood anniversary project.\n- 2027-08-11: Uploaded 2.5 GB of interviews about the old bus depot.",
+  "sunday-potluck.md": "# Sunday Potluck\nNotes for the potluck at Mina’s place on Alder Street.\n\n- Bring the lemon cake in the tin with the blue lid.\n- Pick up peaches from the stall by the footbridge.\n- Ask Mina if she still needs serving spoons.\n- Take a cardigan for sitting out on the porch."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-13T14:50",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How many gigabytes have I uploaded to the oral history archive so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 19 gigabytes",
+     "w": 3,
+     "has": [
+      [
+       "19"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search uploaded"
+    },
+    {
+     "call": "calc 3.5 + 2 + 4.25 + 1.75 + 5 + 2.5"
+    },
+    {
+     "echo": "19 gigabytes so far."
+    }
+   ]
+  }
+ ]
+}

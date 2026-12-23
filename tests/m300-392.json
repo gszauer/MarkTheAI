@@ -1,0 +1,198 @@
+{
+ "id": "m300-392",
+ "seed": 588126508,
+ "now": "2026-06-27T17:06",
+ "plan": {
+  "trap": "near-duplicate-entries",
+  "voice": "chatty",
+  "start_files": 5,
+  "length": 3,
+  "n_steps": 3,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "home-repairs",
+   "medication",
+   "plants",
+   "tech-setup",
+   "work-log"
+  ]
+ },
+ "files": {
+  "doses.md": "# Doses\nRecord of doses taken.\n\n## 2026-06-06\n- stool softener after surgery\n\n## 2026-06-23\n- stool softener after surgery\n\n## 2026-06-26\n- second dose of the day\n- meds before leaving for work\n- late-night dose\n- stool softener after surgery",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\nDesk lamp: Dimmable, plugged into the monitor hub\nMemory cards: Formatted in the camera each trip\nDark mode: Follows the time of day\nTripod: Hall closet floor\nLaptop lid: Closing it puts the machine to sleep\nScreen protector: Tempered glass, replaced in spring\nMusic library: Streaming playlists, downloads for flights\nRemote batteries: AAA, kitchen drawer\nTrackpad: Tap to click enabled",
+  "home-repairs.md": "# Home repairs\nThings around the house that need fixing.\n\n- [ ] replace worn doormat\n- [ ] sand rough spot on banister\n- [ ] repaint garden bench\n- [x] replace house numbers\n- [ ] replace burnt-out lamp bulb\n- [x] tighten loose bed frame bolts\n- [ ] fill nail holes in bedroom wall\n- [ ] hang new curtain rod in den\n- [ ] repaint rusty handrail\n- [ ] sweep out garage\n- [ ] stain picnic table\n- [x] pull weeds along foundation\n- [ ] hang coat hooks by entry\n- [ ] fix loose shelf bracket in pantry\n- [x] replace hallway night-light\n- [ ] pressure wash walkway\n- [ ] oil garden shears\n- [x] replace flashlight batteries\n- [ ] touch up wall paint in den\n- [ ] reglue loose wallpaper seam",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n## zinnias\n- Trouble: powdery mildew\n- Watering: once a month, sparingly\n- Location: foundation bed out front\n- Next feeding: 2027-02-22\n\n## marigolds\n- Location: office desk\n- Got it from: online trade group\n- Next feeding: 2027-02-20\n\n## chocolate mint\n- Next feeding: 2026-09-03\n- Trouble: root rot scare\n- Location: top of the bookcase\n\n## sunflowers\n- Pot: window trough\n- Trouble: mealybugs\n\n## creeping thyme\n- Next feeding: 2026-08-04\n- Location: balcony railing planter\n- Trouble: pale washed-out color\n\n## agave\n- Pot: galvanized tub\n- Location: north bedroom window\n- Trouble: slugs\n- Last repotted: 2025-02-18\n\n## prickly pear\n- Last repotted: 2025-12-28\n- Next feeding: 2026-11-02\n- Pot: straw bale\n- Paid: $180.49\n\n## sage\n- Next feeding: 2026-12-22\n- Watering: every other Sunday\n\n## collard greens row\n- Got it from: birthday present from Dad\n- Pot: five-gallon bucket with holes\n- Trouble: sunscald\n- Paid: $106.00\n\n## tulip bulbs\n- Next feeding: 2027-03-30\n- Watering: hand water until established\n- Location: greenhouse bench\n- Got it from: grandmother's yard\n\n## black-eyed Susans\n- Trouble: rust spots\n- Paid: $117.00\n- Next feeding: 2027-03-10\n- Location: side yard near the spigot\n\n## okra\n- Next feeding: 2026-08-02\n- Pot: peat starter cells\n\n## camellia\n- Trouble: yellowing lower leaves\n- Next feeding: 2026-09-24\n\n## brown turkey fig\n- Watering: bottom water on Saturdays\n- Paid: $158.49\n- Location: bathroom shelf\n\n## dwarf apple tree\n- Got it from: funeral arrangement\n- Next feeding: 2026-09-16\n- Watering: sprinkler zone four\n\n## milkweed\n- Got it from: mail-order catalog\n- Pot: blue glazed ceramic\n- Next feeding: 2027-07-02\n- Paid: $118.95\n\n## purple coneflower\n- Location: along the driveway\n- Last repotted: 2025-01-02\n\n## Japanese maple\n- Pot: speckled green jardiniere\n- Last repotted: 2025-10-31\n- Paid: $90.00",
+  "work-done.md": "# Work done\nTasks I finished, by date.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2026-06-17 | tidying the desk and files | 6.0 |\n| 2026-06-18 | tool cleanup and put-away | 2.5 |\n| 2026-06-18 | email catch-up | 4.0 |\n| 2026-06-20 | to-do list triage | 1.5 |\n| 2026-06-20 | help for a coworker | 4.0 |\n| 2026-06-21 | timesheet and mileage | 2.5 |\n| 2026-06-21 | tool cleanup and put-away | 5.5 |\n| 2026-06-21 | general shop work | 8.0 |\n| 2026-06-22 | cleanup after the rush | 2.0 |\n| 2026-06-23 | errands for the office | 5.0 |\n| 2026-06-23 | miscellaneous requests | 2.0 |\n| 2026-06-24 | errands for the office | 1.5 |\n| 2026-06-25 | routine rounds | 8.0 |\n| 2026-06-25 | brainstorming session | 6.0 |\n| 2026-06-26 | quick fixes around the site | 0.5 |\n| 2026-06-26 | notes from the weekly sync | 2.0 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-27T17:06",
+   "block": "lookup-on-date",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "chatty",
+   "intent": "The user asks which doses they have written down for one date, 2026-06-26. They say the date in words (June 26) and do not name any dose. The answer is in the file doses.md.",
+   "include": [
+    [
+     "2026-06-26",
+     "June 26",
+     "Jun 26",
+     "Jun. 26",
+     "26 June",
+     "6/26"
+    ],
+    "doses.md"
+   ],
+   "avoid": [
+    "softener"
+   ],
+   "fixed": false,
+   "text": "What doses do I have written down for June 26? Look in doses.md and tell me what I\u2019ve got listed for that day.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry of that date",
+     "w": 3,
+     "has": [
+      "softener"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-06-26"
+    },
+    {
+     "echo": "For 2026-06-26, your doses has: second dose of the day; meds before leaving for work; late-night dose; stool softener after surgery."
+    }
+   ],
+   "plain": "What doses do I have down for June 26 in doses.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-27T17:29",
+   "block": "delete-this",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "chatty",
+   "intent": "Right after the last request, which was about one file, the user wants that whole file deleted for good. They point at it with the words 'this file' or 'that file'.",
+   "include": [],
+   "avoid": [
+    "doses.md"
+   ],
+   "fixed": false,
+   "text": "Thanks! You can go ahead and delete this file for good now. I don\u2019t need to keep it around anymore.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "doses.md is gone",
+     "w": 3,
+     "file": "doses.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "doses.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "delete doses.md"
+    },
+    {
+     "echo": "Deleted doses.md."
+    }
+   ],
+   "plain": "You can delete this file now.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-27T18:53",
+   "block": "can-you-yes",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "chatty",
+   "intent": "The user asks, as a general question, whether the assistant is able to track my weight. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you tell me whether you\u2019re able to help me track my weight over time? I\u2019m just wondering if that\u2019s something you can do.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "solution": [
+    {
+     "echo": "Yes. Give me the number and I'll log it with the date."
+    }
+   ],
+   "plain": "Are you able to track my weight?",
+   "worded": true
+  }
+ ]
+}

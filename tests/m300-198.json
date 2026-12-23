@@ -1,0 +1,392 @@
+{
+ "id": "m300-198",
+ "seed": 588431404,
+ "now": "2027-01-10T10:42",
+ "plan": {
+  "trap": "odd-bullets",
+  "voice": "second-language",
+  "start_files": 10,
+  "length": 250,
+  "n_steps": 3,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "chores-done",
+   "expenses",
+   "food",
+   "garden",
+   "gift-ideas",
+   "home-repairs",
+   "pets",
+   "sleep",
+   "work-log"
+  ]
+ },
+ "files": {
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2027-01-11 4:55 PM: errands in town\n- 2027-01-14 1:20 PM: library book return\n- 2027-01-15 2:30 PM: early school pickup\n- 2027-01-15 2:55 PM: stop at the clinic\n- 2027-01-16 5:25 PM: lunch meeting\n- 2027-01-17 1:00 PM: rescheduled standing meeting\n- 2027-01-22 5:50 PM: drop-in hours at the office\n- 2027-01-25 1:35 PM: appointment downtown\n- 2027-01-25 5:30 PM: playdate at the park\n- 2027-01-27 6:40 PM: prescription pickup\n- 2027-01-30 2:25 PM: rescheduled standing meeting\n- 2027-01-30 2:30 PM: dinner out\n- 2027-01-31 1:10 PM: walk with a neighbor\n- 2027-02-01 10:15 AM: catch-up call\n- 2027-02-04 9:15 AM: call to the insurance company\n- 2027-02-09 11:55 AM: breakfast with the team\n- 2027-02-09 12:20 PM: errand at the hardware store\n- 2027-02-14 9:50 AM: walk with a neighbor\n- 2027-02-15 1:55 PM: errands in town\n- 2027-02-17 5:15 PM: carpool turn\n- 2027-02-20 10:20 AM: drop-in hours at the office\n- 2027-02-21 1:30 PM: walk with a neighbor\n- 2027-02-21 6:15 PM: video call with the team",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n## Smokey\n- Favorite spot: desk chair\n- Food: dusted crickets\n- Age: 5\n\n## Radar\n- Last checkup: 2026-03-18\n- Age: 12\n\n## Yeti\n- Sitter: neighbor with the chickens\n- Kind: orange shorthair cat\n- Food: senior formula dry food\n- Birthday: October 6\n\n## Truffle\n- Favorite spot: under the porch\n- Birthday: May 6\n\n## Wasabi\n- Last checkup: 2026-10-13\n- Birthday: July 29\n- Sitter: teenager down the block\n- Vet: Willow Bend Animal Clinic\n\n## Tugboat\n- Favorite spot: cardboard box by the door\n- Kind: parakeet\n\n## Bagel\n- Birthday: October 3\n- Favorite spot: basking rock\n- Sitter: elderly aunt\n- Last checkup: 2025-04-30\n\n## Whiskers\n- Age: 3\n- Last checkup: 2026-09-29\n- Kind: ferret\n\n## Jellybean\n- Birthday: November 15\n- Food: mealworms and chopped collards\n\n## Comet\n- Last checkup: 2026-02-12\n- Vet: Dr. Petrov at Northgate\n- Sitter: cousin on the east side\n\n## Mango\n- Food: hairball control dry mix\n- Vet: Dr. Vasquez at the exotics practice\n- Favorite spot: top of the refrigerator\n\n## Pogo\n- Birthday: April 12\n- Favorite spot: sunny windowsill\n- Kind: retired racing greyhound\n\n## Pistachio\n- Sitter: friend from the climbing gym\n- Kind: African grey parrot\n- Favorite spot: bookcase\n\n## Zucchini\n- Age: 8\n- Last checkup: 2025-07-21\n- Vet: Dr. Oyelaran at Riverbend\n- Sitter: best friend from high school\n\n## Fennel\n- Food: insect protein kibble\n- Kind: miniature dachshund\n\n## Pancake\n- Food: raw frozen patties\n- Last checkup: 2026-03-21\n- Sitter: neighbor across the hall\n- Favorite spot: back seat of the truck\n\n## Copper\n- Vet: mobile vet who comes on Thursdays\n- Age: 2\n\n## Nutmeg\n- Sitter: brother's girlfriend\n- Favorite spot: garden shed\n\n## Sparrow\n- Kind: corn snake\n- Last checkup: 2026-04-13\n\n## Socks\n- Food: seed mix with fresh greens\n- Vet: farm vet from two towns over\n\n## Snickerdoodle\n- Vet: Harbor Street Veterinary\n- Favorite spot: fleece pouch\n\n## Midnight\n- Food: orchard grass and parsley\n- Sitter: babysitter\n\n## Blueberry\n- Kind: beagle mix\n- Food: weight management kibble\n- Vet: county low-cost clinic\n- Last checkup: 2025-08-27\n\n## Gumbo\n- Favorite spot: hammock in the cage\n- Vet: Dr. Lindqvist at Lakeshore\n- Birthday: March 30",
+  "food-log.md": "# Food log\nWhat I eat each day, with times.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2027-01-01 | baked potato with chives | 530 |\n| 2027-01-01 | sesame noodles from the deli | 450 |\n| 2027-01-01 | fried catfish with hush puppies | 700 |\n| 2027-01-01 | spring rolls with peanut sauce | 860 |\n| 2027-01-01 | veggie burger with pickles | 710 |\n| 2027-01-02 | peach crisp with cream | 570 |\n| 2027-01-02 | vanilla ice cream cone | 260 |\n| 2027-01-03 | spring rolls with peanut sauce | 720 |\n| 2027-01-04 | sliced cucumbers with dill dip | 120 |\n| 2027-01-05 | baked cod with lemon | 820 |\n| 2027-01-06 | fruit cup from the cafeteria | 100 |\n| 2027-01-06 | slice of banana bread | 710 |\n| 2027-01-06 | pretzels and a pear | 500 |\n| 2027-01-06 | baked potato with chives | 130 |\n| 2027-01-07 | cheese omelet with peppers | 750 |\n| 2027-01-08 | sloppy joes | 810 |\n| 2027-01-09 | beef jerky on the road | 170 |\n| 2027-01-09 | key lime pie slice | 390 |\n| 2027-01-09 | tomato and mozzarella panini | 110 |\n| 2027-01-09 | vegetable lo mein | 260 |\n| 2027-01-09 | latte and a blueberry muffin | 660 |",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n## 2026-12-26\n- small cleanup by the shed\n\n## 2026-12-27\n- filling the watering cans\n- debris pickup after the storm\n- quick look for pests\n- tool cleanup\n- filling the watering cans\n\n## 2026-12-28\n- bed edges tidied\n\n## 2026-12-29\n- bed edges tidied\n\n## 2026-12-31\n- pots moved into the shade\n\n## 2027-01-01\n- twine and stakes restocked\n- twine and stakes restocked\n- tying up loose stems\n\n## 2027-01-02\n- hose untangling and watering\n- tidying of the beds\n\n## 2027-01-04\n- watering after the dry spell\n\n## 2027-01-05\n- general yard work\n- little bit of everything\n\n## 2027-01-06\n- debris pickup after the storm\n- hose repair\n\n## 2027-01-08\n- tying up loose stems\n\n## 2027-01-09\n- tidying of the beds\n- little bit of everything",
+  "housework.md": "# Housework\nWhat got cleaned or tidied and when.\n\n- 2026-12-30 6:40 AM: general cleaning for an hour or so\n- 2027-01-01 7:15 AM: picking up after the kids\n- 2027-01-01 6:15 PM: kitchen bag out to the bin\n- 2027-01-01 7:50 PM: evening reset of the house\n- 2027-01-02 5:10 PM: light cleaning\n- 2027-01-04 9:20 AM: whites in the wash\n- 2027-01-04 6:25 PM: sweeping the kitchen\n- 2027-01-04 8:55 PM: wiping the table\n- 2027-01-05 4:20 PM: wiping the table\n- 2027-01-05 9:55 PM: bit of straightening\n- 2027-01-07 4:40 PM: bit of straightening\n- 2027-01-07 6:35 PM: yard pickup\n- 2027-01-08 8:30 PM: surface wipe-down\n- 2027-01-09 9:30 PM: cleaning as I went",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n- 2026-12-29 2:00 PM: tidying the desk and files, 6.5 hr\n- 2026-12-31 7:00 AM: help for a coworker, 5.5 hr\n- 2027-01-01 6:40 AM: calendar cleanup, 8.0 hr\n- 2027-01-03 8:20 AM: filing and paperwork, 7.5 hr\n- 2027-01-04 7:10 AM: one-on-one with my boss, 1.5 hr\n- 2027-01-04 7:30 AM: prep for the week, 5.0 hr\n- 2027-01-04 11:35 AM: tool cleanup and put-away, 7.0 hr\n- 2027-01-06 6:25 AM: loading and unloading, 3.5 hr\n- 2027-01-06 4:05 PM: voicemail and callbacks, 2.0 hr\n- 2027-01-07 5:55 PM: to-do list triage, 4.5 hr\n- 2027-01-09 4:05 PM: help for a coworker, 8.0 hr\n- 2027-01-09 9:10 PM: lobster trap repairs, 4.0 hr",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n## Handmade\n- [ ] bookmark\n- [ ] bottle of maple syrup\n- [ ] jump rope\n- [x] nail polish set\n- [ ] garden gnome\n- [ ] jar of local honey\n\n## Splurges\n- [ ] birdhouse\n- [ ] cutting board\n- [x] crossword book\n- [ ] car wash coupons\n- [ ] gloves\n- [ ] flashlight\n\n## Stocking stuffers\n- [ ] throw pillow\n- [ ] multi-tool\n- [x] wind chimes\n- [ ] coloring book\n- [x] piggy bank\n- [x] yo-yo\n\n## Experiences\n- [x] restaurant gift certificate\n- [x] sunglasses\n- [x] playing cards\n- [ ] photo album\n- [ ] flower bouquet",
+  "repairs.md": "# Repairs\nRunning list of repairs to make.\n\n## Yard\n- [ ] replace trash can lid\n- [ ] replace shower curtain rod\n- [ ] replace cracked flowerpot\n- [x] sweep out garage\n\n## Plumbing\n- [x] pull weeds along foundation\n- [x] clean bathroom fan grille\n- [ ] reglue loose wallpaper seam\n- [ ] replace porch swing chain\n\n## Electrical\n- [ ] wipe down stove knobs\n- [x] stain picnic table\n- [ ] wash exterior windows\n- [ ] trim tree branch over roof\n\n## Interior\n- [ ] replace laundry room light cover\n- [ ] touch up wall paint in den\n- [ ] tighten loose bed frame bolts",
+  "sleep.md": "# Sleep\nNightly record of my sleep.\n\n* 2026-07-20 12:40 PM: refreshed in the morning, 4.5 hr\n* 2026-07-20 8:20 PM: average night, 6.0 hr\n* 2026-07-21 12:45 PM: good night overall, 7.0 hr\n* 2026-07-22 11:15 AM: rested feeling on waking, 8.5 hr\n* 2026-07-22 7:50 PM: okay sleep, 8.5 hr\n* 2026-07-22 8:20 PM: thirsty on waking, 8.5 hr\n* 2026-07-23 11:50 AM: bit short on sleep, 5.0 hr\n* 2026-07-23 8:45 PM: up too late again, 9.0 hr\n* 2026-07-24 6:55 AM: no trouble sleeping, 5.5 hr\n* 2026-07-24 1:20 PM: average night, 9.5 hr\n* 2026-07-25 1:25 PM: bed by the usual time, 6.0 hr\n* 2026-07-26 9:25 AM: rested feeling on waking, 6.5 hr\n* 2026-07-26 10:05 PM: fine night with sore shoulders, 4.5 hr\n* 2026-07-26 10:45 PM: up too late again, 6.5 hr\n* 2026-07-27 7:20 AM: up and down for a while, 5.0 hr\n* 2026-07-29 8:45 AM: fine sleep, 10.0 hr\n* 2026-07-31 11:55 AM: thirsty on waking, 8.0 hr\n* 2026-08-01 2:00 PM: better than the night before, 5.0 hr\n* 2026-08-01 9:40 PM: no trouble sleeping, 9.5 hr\n* 2026-08-01 9:40 PM: thirsty on waking, 9.0 hr\n* 2026-08-02 6:20 AM: hard time getting up, 6.5 hr\n* 2026-08-02 7:30 AM: hungry on waking, 4.5 hr\n* 2026-08-02 11:45 AM: late bedtime, 9.0 hr\n* 2026-08-02 1:40 PM: yawning all afternoon, 6.0 hr\n* 2026-08-02 2:30 PM: up too late again, 9.5 hr\n* 2026-08-02 7:00 PM: yawning all afternoon, 7.5 hr\n* 2026-08-03 6:40 AM: refreshed in the morning, 6.0 hr\n* 2026-08-03 1:00 PM: up too late again, 4.0 hr\n* 2026-08-03 5:15 PM: usual bedtime, 9.5 hr\n* 2026-08-03 5:35 PM: okay sleep, 5.5 hr\n* 2026-08-03 7:20 PM: slow start to the day, 7.5 hr\n* 2026-08-05 8:30 PM: late one again, 4.0 hr\n* 2026-08-06 2:30 PM: decent sleep with nothing to note, 9.0 hr\n* 2026-08-06 6:10 PM: normal night, 5.5 hr\n* 2026-08-07 1:30 PM: hard time getting up, 7.0 hr\n* 2026-08-08 7:50 AM: late one again, 7.0 hr\n* 2026-08-08 3:00 PM: bed by the usual time, 5.0 hr\n* 2026-08-08 7:10 PM: fine sleep, 5.0 hr\n* 2026-08-09 3:40 PM: hungry on waking, 8.0 hr\n* 2026-08-09 3:50 PM: in bed early and up early, 10.0 hr\n* 2026-08-09 5:20 PM: straight through until morning, 4.0 hr\n* 2026-08-10 7:45 AM: bed by the usual time, 6.5 hr\n* 2026-08-10 11:20 AM: no trouble sleeping, 6.0 hr\n* 2026-08-10 3:45 PM: usual bedtime, 5.0 hr\n* 2026-08-11 10:20 PM: good sleep for once, 6.5 hr\n* 2026-08-12 8:00 PM: mostly restful, 4.5 hr\n* 2026-08-13 10:45 PM: no trouble sleeping, 7.0 hr\n* 2026-08-15 12:50 PM: hungry on waking, 7.0 hr\n* 2026-08-15 3:25 PM: good night overall, 6.5 hr\n* 2026-08-17 6:15 PM: fitful sleep, 8.5 hr\n* 2026-08-18 1:30 PM: hard time getting up, 6.5 hr\n* 2026-08-19 5:15 PM: decent sleep with nothing to note, 5.0 hr\n* 2026-08-21 8:20 AM: no trouble sleeping, 8.5 hr\n* 2026-08-21 9:55 AM: good night overall, 8.5 hr\n* 2026-08-21 12:05 PM: some dreams I do not remember, 6.5 hr\n* 2026-08-21 4:20 PM: normal night, 7.5 hr\n* 2026-08-22 12:05 PM: up and down for a while, 4.0 hr\n* 2026-08-24 11:45 AM: up too late again, 6.5 hr\n* 2026-08-24 4:10 PM: rough start but fine after, 8.5 hr\n* 2026-08-24 9:30 PM: usual bedtime, 9.5 hr\n* 2026-08-25 10:20 PM: fine sleep, 7.5 hr\n* 2026-08-26 8:45 PM: no trouble sleeping, 6.5 hr\n* 2026-08-27 6:50 AM: average night, 9.5 hr\n* 2026-08-27 8:10 PM: yawning all afternoon, 10.0 hr\n* 2026-08-29 8:30 PM: rough start but fine after, 8.0 hr\n* 2026-08-31 6:35 PM: shallow sleep, 9.0 hr\n* 2026-09-01 7:40 AM: warm night, 7.5 hr\n* 2026-09-03 11:25 AM: short night and a long day, 7.0 hr\n* 2026-09-03 5:50 PM: hard time getting up, 7.5 hr\n* 2026-09-03 10:10 PM: one wake-up, 9.5 hr\n* 2026-09-03 10:25 PM: hungry on waking, 4.0 hr\n* 2026-09-04 10:25 AM: late one again, 9.0 hr\n* 2026-09-04 9:00 PM: straight through until morning, 6.5 hr\n* 2026-09-05 9:55 AM: slow start to the day, 8.0 hr\n* 2026-09-06 6:15 PM: decent sleep with nothing to note, 7.0 hr\n* 2026-09-07 11:25 AM: average night, 4.5 hr\n* 2026-09-07 2:40 PM: short night and a long day, 6.0 hr\n* 2026-09-08 12:15 PM: light sleep, 9.5 hr\n* 2026-09-10 10:40 AM: rested feeling on waking, 7.5 hr\n* 2026-09-11 8:45 AM: mostly restful, 4.5 hr\n* 2026-09-11 7:10 PM: fine night with sore shoulders, 6.0 hr\n* 2026-09-12 2:15 PM: refreshed in the morning, 4.0 hr\n* 2026-09-13 5:25 PM: shallow sleep, 6.0 hr\n* 2026-09-13 10:55 PM: rough start but fine after, 9.0 hr\n* 2026-09-14 7:55 AM: quiet night, 8.5 hr\n* 2026-09-15 7:50 PM: one wake-up, 4.0 hr\n* 2026-09-17 8:00 AM: thirsty on waking, 9.5 hr\n* 2026-09-18 7:45 AM: one wake-up, 7.5 hr\n* 2026-09-18 2:35 PM: lights out on time, 4.5 hr\n* 2026-09-19 7:35 AM: one wake-up, 9.0 hr\n* 2026-09-19 12:00 PM: average night, 10.0 hr\n* 2026-09-19 10:35 PM: slow start to the day, 9.0 hr\n* 2026-09-20 8:10 PM: one wake-up, 6.5 hr\n* 2026-09-22 1:05 PM: late bedtime, 9.0 hr\n* 2026-09-24 10:25 AM: hungry on waking, 4.5 hr\n* 2026-09-25 4:30 PM: good sleep for once, 7.5 hr\n* 2026-09-25 5:15 PM: up and down for a while, 6.5 hr\n* 2026-09-26 1:50 PM: late one again, 8.0 hr\n* 2026-09-26 3:00 PM: heavy sleep, 7.0 hr\n* 2026-09-27 9:45 AM: rested feeling on waking, 8.0 hr\n* 2026-09-29 12:40 PM: thirsty on waking, 9.5 hr\n* 2026-09-29 8:00 PM: bit short on sleep, 5.0 hr\n* 2026-09-30 7:25 AM: rough start but fine after, 7.0 hr\n* 2026-09-30 9:25 PM: rested feeling on waking, 8.0 hr\n* 2026-10-01 3:25 PM: late one again, 9.5 hr\n* 2026-10-03 6:05 AM: good night overall, 6.0 hr\n* 2026-10-03 9:30 AM: shallow sleep, 6.0 hr\n* 2026-10-03 10:50 AM: in bed early and up early, 4.0 hr\n* 2026-10-03 7:35 PM: hungry on waking, 5.5 hr\n* 2026-10-04 1:15 PM: better than the night before, 5.5 hr\n* 2026-10-06 6:50 PM: heavy sleep, 9.5 hr\n* 2026-10-07 7:10 AM: late bedtime, 5.5 hr\n* 2026-10-07 10:35 AM: decent sleep with nothing to note, 4.5 hr\n* 2026-10-08 10:15 AM: better than the night before, 10.0 hr\n* 2026-10-08 10:25 PM: warm night, 6.5 hr\n* 2026-10-10 12:10 PM: thirsty on waking, 5.0 hr\n* 2026-10-10 2:10 PM: up and down for a while, 5.5 hr\n* 2026-10-10 8:20 PM: no trouble sleeping, 5.0 hr\n* 2026-10-11 12:25 PM: tired in the morning, 8.5 hr\n* 2026-10-11 4:10 PM: refreshed in the morning, 9.5 hr\n* 2026-10-12 6:05 AM: average night, 7.0 hr\n* 2026-10-13 3:00 PM: rested feeling on waking, 6.5 hr\n* 2026-10-15 6:10 AM: thirsty on waking, 7.5 hr\n* 2026-10-15 6:45 AM: normal night, 10.0 hr\n* 2026-10-15 10:20 AM: no trouble sleeping, 6.5 hr\n* 2026-10-15 4:00 PM: hungry on waking, 5.5 hr\n* 2026-10-15 10:30 PM: in bed early and up early, 5.0 hr\n* 2026-10-17 8:40 PM: late bedtime, 9.0 hr\n* 2026-10-18 8:30 PM: chilly night with extra socks, 7.5 hr\n* 2026-10-19 2:25 PM: slow to fall asleep, 9.5 hr\n* 2026-10-21 7:55 PM: fine sleep, 5.0 hr\n* 2026-10-22 11:45 AM: hard time getting up, 8.5 hr\n* 2026-10-22 12:40 PM: better than the night before, 5.0 hr\n* 2026-10-23 6:30 AM: hungry on waking, 6.5 hr\n* 2026-10-23 5:50 PM: one wake-up, 9.5 hr\n* 2026-10-24 6:35 AM: shallow sleep, 8.0 hr\n* 2026-10-24 7:40 AM: up too late again, 9.0 hr\n* 2026-10-25 5:55 PM: hard time getting up, 8.5 hr\n* 2026-10-27 10:10 AM: tired in the morning, 6.5 hr\n* 2026-10-28 1:55 PM: normal night, 7.5 hr\n* 2026-10-29 6:00 AM: light sleep, 8.0 hr\n* 2026-10-29 6:40 AM: refreshed in the morning, 8.5 hr\n* 2026-10-29 11:45 AM: decent sleep with nothing to note, 7.5 hr\n* 2026-10-31 10:25 AM: up too late again, 4.0 hr\n* 2026-10-31 11:05 AM: good sleep for once, 10.0 hr\n* 2026-11-01 6:10 AM: mostly restful, 10.0 hr\n* 2026-11-02 2:00 PM: fitful sleep, 8.5 hr\n* 2026-11-03 8:20 AM: in bed early and up early, 10.0 hr\n* 2026-11-03 11:55 AM: rough start but fine after, 7.5 hr\n* 2026-11-03 1:00 PM: decent sleep with nothing to note, 9.0 hr\n* 2026-11-03 1:55 PM: one wake-up, 8.5 hr\n* 2026-11-05 5:50 PM: usual bedtime, 8.0 hr\n* 2026-11-06 8:00 PM: no trouble sleeping, 10.0 hr\n* 2026-11-07 8:50 PM: good night overall, 6.5 hr\n* 2026-11-08 12:45 PM: late one again, 4.5 hr\n* 2026-11-09 10:05 AM: some dreams I do not remember, 6.0 hr\n* 2026-11-10 6:55 PM: decent sleep with nothing to note, 9.0 hr\n* 2026-11-11 5:45 PM: awake before the alarm, 5.0 hr\n* 2026-11-11 6:25 PM: shallow sleep, 6.5 hr\n* 2026-11-12 6:55 AM: mostly restful, 8.5 hr\n* 2026-11-12 5:20 PM: no trouble sleeping, 9.5 hr\n* 2026-11-13 4:50 PM: average night, 8.0 hr\n* 2026-11-13 6:05 PM: hungry on waking, 5.0 hr\n* 2026-11-13 7:45 PM: late bedtime, 7.5 hr\n* 2026-11-13 8:40 PM: quiet night, 6.0 hr\n* 2026-11-13 10:50 PM: up too late again, 10.0 hr\n* 2026-11-14 7:50 PM: average night, 4.0 hr\n* 2026-11-15 6:15 AM: lots of clock checking, 7.0 hr\n* 2026-11-15 3:50 PM: refreshed in the morning, 4.5 hr\n* 2026-11-15 4:40 PM: slow start to the day, 6.0 hr\n* 2026-11-15 6:35 PM: some dreams I do not remember, 6.0 hr\n* 2026-11-15 9:10 PM: okay sleep, 10.0 hr\n* 2026-11-16 8:15 AM: one wake-up, 9.0 hr\n* 2026-11-17 5:25 PM: slow start to the day, 6.5 hr\n* 2026-11-17 10:20 PM: mostly restful, 4.5 hr\n* 2026-11-18 9:50 PM: good night overall, 8.0 hr\n* 2026-11-20 8:15 AM: hungry on waking, 6.5 hr\n* 2026-11-20 6:55 PM: in bed early and up early, 6.5 hr\n* 2026-11-22 10:50 AM: fine night with sore shoulders, 4.5 hr\n* 2026-11-22 8:00 PM: lights out on time, 5.0 hr\n* 2026-11-23 5:25 PM: hard time getting up, 7.5 hr\n* 2026-11-24 10:20 AM: slow to fall asleep, 9.0 hr\n* 2026-11-24 1:45 PM: bed by the usual time, 9.5 hr\n* 2026-11-25 12:45 PM: up and down for a while, 8.0 hr\n* 2026-11-25 5:35 PM: lights out on time, 9.0 hr\n* 2026-11-26 9:35 AM: fine night with sore shoulders, 5.0 hr\n* 2026-11-26 10:50 PM: short night and a long day, 8.0 hr\n* 2026-11-27 11:55 AM: heavy sleep, 8.5 hr\n* 2026-11-27 2:50 PM: up and down for a while, 8.5 hr\n* 2026-11-28 6:20 AM: hungry on waking, 5.0 hr\n* 2026-11-30 1:50 PM: better than the night before, 8.5 hr\n* 2026-12-01 8:35 AM: some dreams I do not remember, 5.5 hr\n* 2026-12-01 9:15 AM: average night, 8.5 hr\n* 2026-12-01 12:30 PM: in bed early and up early, 10.0 hr\n* 2026-12-01 9:15 PM: rough start but fine after, 9.0 hr\n* 2026-12-02 1:15 PM: bit short on sleep, 6.0 hr\n* 2026-12-03 7:40 AM: light sleep, 9.5 hr\n* 2026-12-04 8:25 AM: mostly restful, 6.5 hr\n* 2026-12-04 6:10 PM: one wake-up, 8.5 hr\n* 2026-12-05 3:40 PM: one wake-up, 8.5 hr\n* 2026-12-06 10:30 PM: warm night, 4.5 hr\n* 2026-12-07 12:45 PM: awake before the alarm, 6.0 hr\n* 2026-12-07 1:10 PM: late one again, 9.0 hr\n* 2026-12-08 8:10 AM: refreshed in the morning, 8.0 hr\n* 2026-12-08 5:35 PM: fitful sleep, 5.0 hr\n* 2026-12-08 10:40 PM: refreshed in the morning, 8.5 hr\n* 2026-12-09 8:30 AM: usual bedtime, 8.0 hr\n* 2026-12-10 8:30 AM: refreshed in the morning, 5.0 hr\n* 2026-12-10 1:05 PM: slow start to the day, 7.5 hr\n* 2026-12-11 6:15 AM: chilly night with extra socks, 9.0 hr\n* 2026-12-11 2:50 PM: hard time getting up, 9.0 hr\n* 2026-12-12 9:40 AM: rested feeling on waking, 4.0 hr\n* 2026-12-12 12:20 PM: bit short on sleep, 5.5 hr\n* 2026-12-12 4:55 PM: tired in the morning, 10.0 hr\n* 2026-12-13 10:25 AM: fine sleep, 9.5 hr\n* 2026-12-13 5:55 PM: bed by the usual time, 8.0 hr\n* 2026-12-14 9:05 AM: in bed early and up early, 4.5 hr\n* 2026-12-14 11:10 AM: okay sleep, 9.0 hr\n* 2026-12-15 12:35 PM: good sleep for once, 9.0 hr\n* 2026-12-15 4:25 PM: quiet night, 4.0 hr\n* 2026-12-17 6:00 AM: fine sleep, 8.0 hr\n* 2026-12-18 10:10 AM: up and down for a while, 4.0 hr\n* 2026-12-18 7:05 PM: light sleep, 7.0 hr\n* 2026-12-20 9:05 AM: late one again, 7.0 hr\n* 2026-12-21 12:00 PM: up and down for a while, 9.5 hr\n* 2026-12-21 12:45 PM: slow start to the day, 8.5 hr\n* 2026-12-21 9:05 PM: bed by the usual time, 8.0 hr\n* 2026-12-22 12:00 PM: dragging all morning, 7.0 hr\n* 2026-12-22 5:50 PM: slow to fall asleep, 10.0 hr\n* 2026-12-22 6:50 PM: up too late again, 10.0 hr\n* 2026-12-22 10:55 PM: some dreams I do not remember, 10.0 hr\n* 2026-12-23 9:40 AM: lights out on time, 8.0 hr\n* 2026-12-23 11:50 AM: up and down for a while, 5.5 hr\n* 2026-12-24 1:00 PM: refreshed in the morning, 4.5 hr\n* 2026-12-24 2:55 PM: refreshed in the morning, 8.0 hr\n* 2026-12-25 7:05 AM: decent sleep with nothing to note, 5.5 hr\n* 2026-12-26 2:30 PM: quiet night, 5.5 hr\n* 2026-12-27 6:50 AM: usual bedtime, 5.5 hr\n* 2026-12-27 7:50 AM: thirsty on waking, 8.0 hr\n* 2026-12-27 8:40 AM: short night and a long day, 4.5 hr\n* 2026-12-28 12:30 PM: slow start to the day, 7.5 hr\n* 2026-12-28 5:05 PM: fitful sleep, 7.0 hr\n* 2026-12-30 9:15 PM: thirsty on waking, 10.0 hr\n* 2027-01-01 7:45 PM: rested feeling on waking, 9.0 hr\n* 2027-01-02 10:10 AM: decent sleep with nothing to note, 4.5 hr\n* 2027-01-04 9:30 PM: light sleep, 9.5 hr\n* 2027-01-05 8:30 AM: no trouble sleeping, 4.0 hr\n* 2027-01-06 9:40 AM: okay sleep, 9.0 hr\n* 2027-01-08 6:20 PM: no trouble sleeping, 6.0 hr\n* 2027-01-09 5:55 PM: rough start but fine after, 4.0 hr",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n- 2026-12-28 6:05 PM: gum and mints, $171.25\n- 2026-12-29 7:00 AM: cash for the weekend, $109.75\n- 2026-12-29 8:50 AM: quick stop at the corner store, $13.00\n- 2026-12-29 9:50 AM: printer paper and ink, $33.75\n- 2026-12-29 10:10 AM: shoelaces and insoles, $91.00\n- 2026-12-29 10:55 AM: new phone case, $192.75\n- 2026-12-29 3:55 PM: few things at the dollar store, $143.50\n- 2026-12-29 7:30 PM: ice cream for the kids, $16.50\n- 2026-12-30 2:10 PM: cleaning supplies, $118.50\n- 2026-12-30 8:10 PM: ice cream for the kids, $22.75\n- 2026-12-31 6:50 AM: bottled water for the game, $32.25\n- 2027-01-01 7:50 AM: soup and salad lunch, $168.75\n- 2027-01-01 8:30 AM: shoelaces and insoles, $127.75\n- 2027-01-01 8:50 AM: printer paper and ink, $185.50\n- 2027-01-01 4:00 PM: birthday dinner for mom, $34.75\n- 2027-01-02 7:30 AM: ice cream for the kids, $11.50\n- 2027-01-02 12:05 PM: soup and salad lunch, $107.50\n- 2027-01-04 4:35 PM: breakfast at the diner, $51.25\n- 2027-01-05 3:25 PM: magazine at the checkout, $97.75\n- 2027-01-06 12:50 PM: wool hat and gloves, $231.50\n- 2027-01-06 3:45 PM: socks and underwear, $94.50\n- 2027-01-06 8:45 PM: online order of household things, $205.00\n- 2027-01-08 3:50 PM: socks and underwear, $77.25\n- 2027-01-09 11:50 AM: reusable water bottle, $98.25\n- 2027-01-09 9:50 PM: tip jar at the cafe, $68.75"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-10T10:42",
+   "block": "log-days-ago",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "second-language",
+   "intent": "7 days ago the user had or did this night: toddler climbing in (4.5 hr). They say \"7 days ago\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "toddler",
+    [
+     "7 days ago",
+     "seven days ago"
+    ],
+    [
+     "4.5"
+    ]
+   ],
+   "avoid": [
+    "sleep.md"
+   ],
+   "fixed": false,
+   "text": "Rain is not stopping here since morning, very grey everything. Oh, and 7 days ago I slept only 4.5 hr, because of toddler climbing in.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "sleep.md",
+     "has": [
+      "toddler"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-03",
+     "w": 2,
+     "file": "sleep.md",
+     "has": [
+      "toddler",
+      "2027-01-03"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "sleep.md",
+     "has": [
+      "toddler"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 4.5",
+     "w": 2,
+     "file": "sleep.md",
+     "has": [
+      "toddler",
+      "4.5"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of sleep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "sleep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sleep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 7 days"
+    },
+    {
+     "call": "append sleep.md",
+     "body": "* 2027-01-03: toddler climbing in, 4.5 hr"
+    },
+    {
+     "echo": "Saved to your sleep: toddler climbing in (4.5 hr), Sunday 2027-01-03."
+    }
+   ],
+   "plain": "7 days ago I had this, please log it: toddler climbing in (4.5 hr).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-10T11:30",
+   "block": "correct-date",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "second-language",
+   "intent": "In the right file, which the message does not name or describe, the entry \"lobster trap repairs\" is dated 2027-01-09 (January 9), and that is the wrong day. The right date is January 8 (that is 2027-01-08). The user names the entry and gives the right date. Nothing else about the entry changes.",
+   "include": [
+    "lobster",
+    [
+     "January 8",
+     "Jan 8",
+     "2027-01-08"
+    ]
+   ],
+   "avoid": [
+    "job-notes.md"
+   ],
+   "fixed": false,
+   "text": "The lobster trap repairs job, it was on January 8, not on January 9 like I said before.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry is now dated 2027-01-08",
+     "w": 3,
+     "file": "job-notes.md",
+     "has": [
+      "lobster",
+      "2027-01-08"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 9:10 PM",
+     "w": 2,
+     "file": "job-notes.md",
+     "has": [
+      "lobster",
+      "9:10 PM",
+      "2027-01-08"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 4.0",
+     "w": 2,
+     "file": "job-notes.md",
+     "has": [
+      "lobster",
+      "4.0",
+      "2027-01-08"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry is no longer dated 2027-01-09",
+     "w": 2,
+     "guard": true,
+     "file": "job-notes.md",
+     "has": [
+      "lobster",
+      "2027-01-09"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of job-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "job-notes.md",
+     "drop": [
+      [
+       "lobster",
+       "2027-01-09"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "job-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read job-notes.md 15-15"
+    },
+    {
+     "call": "replace job-notes.md 15-15",
+     "body": "- 2027-01-08 9:10 PM: lobster trap repairs, 4.0 hr"
+    },
+    {
+     "echo": "Fixed in your job notes: lobster trap repairs is now on 2027-01-08."
+    }
+   ],
+   "plain": "The lobster trap repairs is on the wrong day. It should be January 8, not January 9.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-10T13:03",
+   "block": "add-event-shift",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "second-language",
+   "intent": "The user has this appointment coming up: dermatologist skin check, in 1 week from today, at 8:50 AM. They say \"in 1 week\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "dermatologist",
+    [
+     "in a week",
+     "in 1 week",
+     "in one week"
+    ],
+    [
+     "8:50 am",
+     "8:50am",
+     "8:50 a.m."
+    ]
+   ],
+   "avoid": [
+    "appointments.md"
+   ],
+   "fixed": false,
+   "text": "The sun came back finally, I almost forgot how it looks. Whole morning I was only looking through the window. In a week I have the dermatologist skin check, at 8:50 AM, so let's hope the sky stays like this. The neighbors' cat is sleeping on our fence again. Very lazy day, it feels.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "appointments.md",
+     "has": [
+      "dermatologist"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-17",
+     "w": 2,
+     "file": "appointments.md",
+     "has": [
+      "dermatologist",
+      "2027-01-17"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:50 AM",
+     "w": 1,
+     "file": "appointments.md",
+     "has": [
+      "dermatologist",
+      "8:50 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of appointments.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "appointments.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "appointments.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-01-17",
+     "w": 1,
+     "has": [
+      [
+       "2027-01-17",
+       "January 17",
+       "Jan 17",
+       "Jan. 17",
+       "17 January",
+       "1/17"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 week"
+    },
+    {
+     "call": "append appointments.md",
+     "body": "- 2027-01-17 8:50 AM: dermatologist skin check"
+    },
+    {
+     "echo": "Saved to your appointments: dermatologist skin check, Sunday 2027-01-17 at 8:50 AM."
+    }
+   ],
+   "plain": "I have dermatologist skin check in 1 week, at 8:50 AM. Please keep track of it.",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

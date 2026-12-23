@@ -1,0 +1,141 @@
+{
+ "id": "m300-482",
+ "now": "2027-09-16T17:02",
+ "plan": {
+  "edition": 5,
+  "kind": "check",
+  "sub": "untick",
+  "person": "a carpenter on a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "tern-dinette.md": "# New bench for Tern\nMy checklist for building the dinette bench on Tern while I'm moored at Stoke Bruerne.\n\n- [x] Measure the wall beneath the porthole\n- [x] Collect the brass hinges from Priya\n- [x] Cut the plywood seat lid to width\n- [ ] Scribe the back rail to the cabin curve\n- [ ] Ease the front edge with the router\n- [ ] Brush oil onto the oak trim",
+  "sunday-lunch.md": "# Sunday lunch at Mo's\nThings to remember for lunch at my sister Mo's in Towcester.\n\n- 2027-09-19 at 12:30 PM\n- Bring the plum crumble in the blue dish\n- Pick up custard on Saturday\n- Bring Mo's crossword book back"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-16T17:02",
+   "block": "markdown-check",
+   "level": 2,
+   "text": "Can you untick two things on the Tern bench list? Priya didn't make it down to the boat, so I still haven't got the hinges. And I ticked off the seat lid by mistake—it still needs cutting to width.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "Collect the brass hinges from Priya: open again",
+     "w": 3,
+     "file": "tern-dinette.md",
+     "item": [
+      "hinges"
+     ],
+     "state": false
+    },
+    {
+     "type": "checked",
+     "desc": "Cut the plywood seat lid to width: open again",
+     "w": 3,
+     "file": "tern-dinette.md",
+     "item": [
+      "plywood"
+     ],
+     "state": false
+    },
+    {
+     "type": "checked",
+     "desc": "Measure the wall beneath the porthole: left as it was",
+     "w": 2,
+     "file": "tern-dinette.md",
+     "item": [
+      "porthole"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Scribe the back rail to the cabin curve: left as it was",
+     "w": 2,
+     "file": "tern-dinette.md",
+     "item": [
+      "scribe"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Ease the front edge with the router: left as it was",
+     "w": 2,
+     "file": "tern-dinette.md",
+     "item": [
+      "router"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Brush oil onto the oak trim: left as it was",
+     "w": 2,
+     "file": "tern-dinette.md",
+     "item": [
+      "oak"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no item was added or removed",
+     "w": 2,
+     "file": "tern-dinette.md",
+     "re": "^\\s*[-*]\\s*\\[[ xX]\\]",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "tern-dinette.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read tern-dinette.md"
+    },
+    {
+     "call": "replace tern-dinette.md 6-6",
+     "body": "- [ ] Cut the plywood seat lid to width"
+    },
+    {
+     "call": "replace tern-dinette.md 5-5",
+     "body": "- [ ] Collect the brass hinges from Priya"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

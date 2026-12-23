@@ -1,0 +1,113 @@
+{
+ "id": "m300-499",
+ "now": "2031-04-11T16:03",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_nest"
+  ],
+  "person": "Luca, a night porter living in a suburb",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "gifts-to-buy.md": "# Gifts to buy\nThings I want to pick up for people when the shops are open and I'm not asleep.\n\n- Lemon shortbread from Bell's for Mum's birthday\n- A big print crossword book for Uncle Nino\n- Purple handlebar streamers for Bea's new bike\n- A zinc plant pot for the mint on Rosa's back step\n- A tin of the smoky tea Dev likes on the early shift\n- A blue oven mitt for Dad, long enough to cover his wrist\n- A Foxgrove Picturehouse voucher for Mina and Jo's anniversary\n- A little torch for Cal to clip to his dog lead\n- A soft glasses case for Gran, nothing with a fiddly clasp\n- A bag of chocolate coffee beans for Maisie at reception",
+  "bedroom-curtain.md": "# Bedroom curtain\nNotes on keeping the bedroom dark after a night shift.\n\n- Light comes in at the top corner by the wardrobe.\n- The spare curtain clips are in the sewing tin.\n- The fabric shop by Foxgrove station sells blackout lining by the metre.\n- Check the width of the curtain before going."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2031-04-11T16:03",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Gifts to buy page, could you put the glasses case and the coffee beans under the zinc pot as sub-items?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- A soft glasses case for Gran, nothing with a fiddly clasp: there",
+     "w": 1.5,
+     "file": "gifts-to-buy.md",
+     "re": "^\\s+[-*+]\\s+A\\ soft\\ glasses\\ case\\ for\\ Gran,\\ nothing\\ with\\ a\\ fiddly\\ clasp\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- A bag of chocolate coffee beans for Maisie at reception: there",
+     "w": 1.5,
+     "file": "gifts-to-buy.md",
+     "re": "^\\s+[-*+]\\s+A\\ bag\\ of\\ chocolate\\ coffee\\ beans\\ for\\ Maisie\\ at\\ reception\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "gifts-to-buy.md has 10 list and table lines",
+     "w": 2,
+     "file": "gifts-to-buy.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 10,
+     "max": 10,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "gifts-to-buy.md",
+     "patterns": [
+      "^\\s*[-*+]\\s+Lemon\\ shortbread\\ from\\ Bell's\\ for\\ Mum's\\ birthday\\s*$",
+      "^\\s*[-*+]\\s+A\\ big\\ print\\ crossword\\ book\\ for\\ Uncle\\ Nino\\s*$",
+      "^\\s*[-*+]\\s+Purple\\ handlebar\\ streamers\\ for\\ Bea's\\ new\\ bike\\s*$",
+      "^\\s*[-*+]\\s+A\\ zinc\\ plant\\ pot\\ for\\ the\\ mint\\ on\\ Rosa's\\ back\\ step\\s*$",
+      "^\\s+[-*+]\\s+A\\ soft\\ glasses\\ case\\ for\\ Gran,\\ nothing\\ with\\ a\\ fiddly\\ clasp\\s*$",
+      "^\\s+[-*+]\\s+A\\ bag\\ of\\ chocolate\\ coffee\\ beans\\ for\\ Maisie\\ at\\ reception\\s*$",
+      "^\\s*[-*+]\\s+A\\ tin\\ of\\ the\\ smoky\\ tea\\ Dev\\ likes\\ on\\ the\\ early\\ shift\\s*$",
+      "^\\s*[-*+]\\s+A\\ blue\\ oven\\ mitt\\ for\\ Dad,\\ long\\ enough\\ to\\ cover\\ his\\ wrist\\s*$",
+      "^\\s*[-*+]\\s+A\\ Foxgrove\\ Picturehouse\\ voucher\\ for\\ Mina\\ and\\ Jo's\\ anniversary\\s*$",
+      "^\\s*[-*+]\\s+A\\ little\\ torch\\ for\\ Cal\\ to\\ clip\\ to\\ his\\ dog\\ lead\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "gifts-to-buy.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read gifts-to-buy.md"
+    },
+    {
+     "call": "replace gifts-to-buy.md 12-13"
+    },
+    {
+     "call": "insert gifts-to-buy.md 7",
+     "body": "  - A soft glasses case for Gran, nothing with a fiddly clasp\n  - A bag of chocolate coffee beans for Maisie at reception"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

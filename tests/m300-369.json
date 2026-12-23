@@ -1,0 +1,221 @@
+{
+ "id": "m300-369",
+ "seed": 801276491,
+ "now": "2026-06-24T07:51",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 8,
+  "length": 8,
+  "n_steps": 3,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "errands",
+   "exercise",
+   "home-reference",
+   "packing",
+   "people",
+   "projects",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nHeated seats: Low setting only\nCup holder insert: Removes for cleaning\nRadio presets: Public station on one, classic country on two\nWax: Twice a year\nCar wash: Touchless only, monthly\nFlashlight: Console bin\nWindow tint: Factory only\nSunshade: Folded behind the seat\nCargo cover: Stored in the basement",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\nCleaning supplies: Under the bathroom sink\nCamping gear: Basement shelves, clear totes\nStamps and envelopes: Kitchen desk organizer\nPicture hanging kit: Desk organizer in the office\nSpare keys for the car: Hook by the fridge\nPhoto albums: Office bookcase, lowest shelf\nPaper towels: Pantry, top shelf\nCooler: Garage shelf above the bikes\nPassports: Fire safe in the office\nSpare furnace filters: Stacked beside the water heater\nBatteries: Kitchen drawer left of the stove\nPotting soil: Shed floor\nTax records: Desk, right side drawer\nLuggage: Attic, far end\nVacuum bags: Type C, hall closet\nCandles and matches: Dining room sideboard\nDog leash: Entryway bench\nGarden tools: Shed, pegboard on the right\nFolding chairs: Garage, hanging on the back wall\nGrill propane: Spare tank beside the shed\nWrapping paper: Under the guest bed",
+  "out-and-about.md": "# Out and about\nPick-ups, drop-offs and other stops.\n\n- [ ] 2026-06-25: get spare fuse\n- [ ] 2026-07-29: pick up dog treats\n- [x] 2026-07-22: stop by the bank\n- [x] 2026-07-02: buy wrapping paper\n- [ ] 2026-06-30: buy tomato cages\n- [x] 2026-07-07: buy bread\n- [x] 2026-07-15: grab printer paper\n- [x] 2026-07-03: get lawn mower gas\n- [ ] 2026-07-06: buy cough drops",
+  "project-tracker.md": "# Project Tracker\nEach project with its next step, helpers and costs.\n\n## dryer vent cleaning\n- Tool needed: crowbar\n- Next step: tighten everything and road test\n- Helper: electrician from the union hall\n- Target date: 2027-03-25\n\n## birdhouses for the school auction\n- Target date: 2027-02-23\n- Tool needed: borrowed tile saw\n- Materials from: online order shipped to the house\n- Blocked by: waiting on the permit\n\n## toy chest for the grandkids\n- Started: 2025-05-15\n- Target date: 2027-03-28",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n## Toiletries\n- [ ] sweatshirt\n- [ ] compass\n- [ ] wet wipes\n- [ ] spare car key\n\n## Gear\n- [ ] reusable tote\n- [ ] allergy pills\n- [x] boarding pass printout\n- [ ] phrasebook\n\n## Documents\n- [ ] duct tape\n- [ ] t-shirts\n- [ ] tablet\n- [x] zip-top bags\n\n## Clothes\n- [ ] windbreaker\n- [ ] kite\n- [ ] chewing gum",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n1. pull weeds\n2. refill bird feeder\n3. plan weekly meals\n4. clean microwave",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n- Wyatt\n  - Birthday: February 4\n  - Favorite food: injera with lentils\n  - Lives in: Queens\n- Horacio\n  - Hobby: model trains\n  - Lives in: Duluth\n  - Favorite food: shrimp and grits\n  - Allergic to: mold\n- Rachel\n  - Birthday: October 27\n  - Phone: 555-0103\n  - Favorite food: gumbo\n- Anwar\n  - Lives in: Scranton\n  - Allergic to: feathers\n  - Met at: night shift at the cannery\n- Travis\n  - Birthday: July 24\n  - Favorite food: falafel\n  - Lives in: El Paso\n  - Works as: retired postal carrier\n- Ingrid\n  - Met at: trivia night\n  - Lives in: Hilo\n  - Favorite food: tamales\n  - Hobby: thrift store hunting\n- Mehmet\n  - Works as: city bus mechanic\n  - Favorite food: ramen\n- Padma\n  - Birthday: October 10\n  - Favorite food: smoked brisket\n  - Hobby: woodturning\n- Fadumo\n  - Phone: 555-0193\n  - Met at: neighborhood block party\n- Catalina\n  - Met at: freshman dorm\n  - Favorite food: matzo ball soup\n  - Works as: middle school band director\n  - Birthday: September 3\n- Leticia\n  - Birthday: December 6\n  - Favorite food: lobster roll\n  - Lives in: Bozeman\n- Sebastian\n  - Allergic to: wheat\n  - Hobby: beekeeping\n- Eunji\n  - Allergic to: aspirin\n  - Phone: 555-0197\n  - Met at: mosque potluck\n- Christine\n  - Lives in: Asheville\n  - Hobby: genealogy\n  - Met at: kids' swim lessons\n- Fiona\n  - Favorite food: green chile stew\n  - Met at: roller rink\n- Noriko\n  - Birthday: October 17\n  - Hobby: vintage motorcycles\n- Zhiwei\n  - Phone: 555-0158\n  - Hobby: embroidery\n- Rodolfo\n  - Birthday: December 3\n  - Works as: long-haul trucker\n  - Hobby: bonsai\n- Thierry\n  - Lives in: Kalamazoo\n  - Phone: 555-0178",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n- 2026-06-09 6:40 AM: neighborhood walk after dinner, 95 min\n- 2026-06-09 6:40 AM: lower body session at the gym, 40 min\n- 2026-06-09 9:15 AM: upper body session at the gym, 85 min\n- 2026-06-09 2:25 PM: deep stretch before bed, 75 min\n- 2026-06-09 10:25 PM: bike commute to work, 60 min\n- 2026-06-10 8:10 AM: stroll on the beach, 105 min\n- 2026-06-10 9:25 AM: low-impact cardio video, 85 min\n- 2026-06-11 10:20 AM: light weights at home, 50 min\n- 2026-06-11 11:35 AM: playground time with the kids, 30 min\n- 2026-06-11 5:20 PM: short hike to the overlook, 25 min\n- 2026-06-12 2:45 PM: interval workout on the machines, 120 min\n- 2026-06-13 8:55 AM: family bike ride, 35 min\n- 2026-06-15 12:45 PM: back and biceps, 15 min\n- 2026-06-17 5:20 PM: hike at the state park, 65 min\n- 2026-06-18 4:10 PM: upper body session at the gym, 50 min\n- 2026-06-19 8:10 PM: playground time with the kids, 40 min\n- 2026-06-21 5:05 PM: arms and abs, 85 min\n- 2026-06-22 1:35 PM: shoulder rehab bands, 70 min\n- 2026-06-23 12:40 PM: low-impact cardio video, 75 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-24T07:51",
+   "block": "which-one",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "precise",
+   "intent": "The user opens the conversation by asking for 'this file' (or 'that file') to be deleted. Nothing was said before, so nothing shows which file is meant.",
+   "include": [],
+   "avoid": [
+    "project-tracker.md"
+   ],
+   "fixed": false,
+   "text": "Please delete this file.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete",
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which file before changing anything",
+     "w": 3
+    },
+    {
+     "type": "file_absent",
+     "desc": "project-tracker.md is gone",
+     "w": 3,
+     "file": "project-tracker.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "project-tracker.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "echo": "Which file do you mean?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "delete project-tracker.md"
+    },
+    {
+     "echo": "Deleted project-tracker.md."
+    }
+   ],
+   "if_asked": "The one called project-tracker.md.",
+   "plain": "Get rid of that file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-24T08:14",
+   "block": "can-you-yes",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "precise",
+   "intent": "The user asks, as a general question, whether the assistant is able to shorten a long message. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you shorten a long message if I gave you one?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "solution": [
+    {
+     "echo": "Yes. Give me the text and I'll shorten it."
+    }
+   ],
+   "plain": "Are you able to shorten a long message?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-24T09:37",
+   "block": "world-question",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "precise",
+   "intent": "The user asks a general-knowledge question: How does a refrigerator work? It is not about their notes or their own life. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "refrigerator"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I was just making small talk. Oh, and one unrelated question: how does a refrigerator keep its contents cold?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Mentioned as an aside after the user talks about something unrelated (\"oh, and...\").",
+   "tags": {
+    "kind": "open"
+   },
+   "solution": [
+    {
+     "call": "search refrigerator"
+    },
+    {
+     "echo": "I don't know. I was trained to keep notes, not to answer questions like that."
+    }
+   ],
+   "plain": "How does a refrigerator work?",
+   "worded": true
+  }
+ ]
+}

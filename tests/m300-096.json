@@ -1,0 +1,222 @@
+{
+ "id": "m300-096",
+ "seed": 2047403682,
+ "now": "2026-08-19T23:50",
+ "plan": {
+  "trap": "after-midnight",
+  "voice": "chatty",
+  "start_files": 10,
+  "length": 500,
+  "n_steps": 2,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "doctor-questions",
+   "garden",
+   "meal-ideas",
+   "packing",
+   "projects",
+   "reading-list",
+   "tech-setup",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n## Tests\n- [x] popping shoulder joint\n- [ ] bruising easily\n- [ ] hiccups that last hours\n- [ ] organ donor form\n- [ ] probiotic recommendation\n- [ ] salt intake\n\n## Symptoms\n- [x] over-the-counter sleep aids\n- [x] blood donor eligibility\n- [ ] insurance pre-approval\n- [ ] ingrown hair bump\n- [ ] loss of appetite\n\n## Medications\n- [x] twitching eyelid\n- [x] nausea on car rides\n- [ ] jet lag tips\n- [ ] advance directive paperwork\n- [x] multivitamin for seniors\n\n## Referrals\n- [ ] metallic taste in mouth\n- [ ] compression socks for long flights\n- [x] telehealth follow-up option\n- [ ] dry eyes from screens\n- [ ] fish oil supplements",
+  "auto-expenses.md": "# Auto expenses\nWhat I spend on the car, by date.\n\n- 2025-08-04 6:30 PM: small part ordered online, $404.50\n- 2025-08-06 12:10 PM: ice scraper and air freshener, $9.00\n- 2025-08-07 10:20 AM: few gallons to get home, $343.50\n- 2025-08-07 8:00 PM: fuses and odds and ends, $69.00\n- 2025-08-08 10:10 AM: gas before the commute, $840.00\n- 2025-08-09 9:30 AM: few gallons to get home, $856.00\n- 2025-08-09 3:05 PM: fill-up, $561.00\n- 2025-08-10 6:20 PM: fuses and odds and ends, $784.50\n- 2025-08-10 6:25 PM: fill-up at the usual station, $866.00\n- 2025-08-11 11:00 AM: gas for the errands, $546.00\n- 2025-08-11 1:50 PM: gas on the way to work, $424.00\n- 2025-08-11 2:30 PM: fill-up at the usual station, $390.00\n- 2025-08-12 8:15 AM: quick stop for gas, $568.50\n- 2025-08-12 11:35 AM: shop rags and hand cleaner, $663.50\n- 2025-08-12 6:20 PM: misc parts from the auto store, $119.50\n- 2025-08-13 7:35 AM: gas in the rain, $275.00\n- 2025-08-13 10:00 AM: fill-up on the way back, $27.50\n- 2025-08-14 7:35 PM: fill-up in the next town over, $506.50\n- 2025-08-16 7:35 PM: fill-up with prices up again, $627.50\n- 2025-08-18 9:50 AM: fill-up at the usual station, $42.00\n- 2025-08-18 11:20 AM: shop rags and hand cleaner, $24.50\n- 2025-08-19 6:00 AM: fill-up near the highway, $518.50\n- 2025-08-19 10:40 AM: quick check at the garage, $359.50\n- 2025-08-19 3:25 PM: fill-up at the usual station, $549.00\n- 2025-08-19 6:35 PM: coin vacuum at the station, $724.50\n- 2025-08-19 8:15 PM: quick stop for gas, $541.50\n- 2025-08-21 9:40 AM: quick check at the garage, $738.50\n- 2025-08-21 9:45 AM: coin vacuum at the station, $234.50\n- 2025-08-21 10:00 AM: gas near the airport, $472.50\n- 2025-08-22 8:50 AM: shop visit for small stuff, $486.50\n- 2025-08-22 2:15 PM: fill-up across the state line, $371.00\n- 2025-08-22 8:50 PM: gas after the weekend drive, $485.00\n- 2025-08-23 7:15 AM: gas at the warehouse club, $861.00\n- 2025-08-24 8:30 AM: gas at the corner station, $635.00\n- 2025-08-24 4:35 PM: shop visit for small stuff, $875.50\n- 2025-08-25 10:40 AM: gas in the rain, $131.50\n- 2025-08-25 8:55 PM: top-up before the trip, $891.00\n- 2025-08-27 11:10 AM: fill-up at night, $381.00\n- 2025-08-29 7:15 PM: gas and a squeegee, $466.50\n- 2025-08-30 7:15 AM: gas, $558.50\n- 2025-08-30 12:55 PM: fill-up at dawn, $669.00\n- 2025-08-30 5:25 PM: fill-up at the usual station, $788.00\n- 2025-08-30 7:05 PM: cheap gas out by the county road, $281.00\n- 2025-08-30 7:45 PM: gas at the corner station, $377.00\n- 2025-08-31 10:05 PM: fill-up in the next town over, $104.50\n- 2025-09-01 5:05 PM: shop visit for small stuff, $370.00\n- 2025-09-01 5:55 PM: gas at the corner station, $300.50\n- 2025-09-02 5:45 PM: fill-up at night, $419.50\n- 2025-09-03 2:05 PM: gas near the airport, $128.00\n- 2025-09-03 3:30 PM: gas on the reservation, $460.50\n- 2025-09-03 5:10 PM: gas and a squeegee, $600.00\n- 2025-09-04 1:50 PM: fill-up with prices up again, $464.50\n- 2025-09-04 3:35 PM: fill-up at dawn, $682.50\n- 2025-09-05 9:15 PM: coin vacuum at the station, $670.50\n- 2025-09-07 8:35 PM: gas before the commute, $835.50\n- 2025-09-08 7:50 AM: fill-up at the usual station, $763.50\n- 2025-09-09 8:35 AM: gas at the warehouse club, $343.00\n- 2025-09-09 9:50 PM: fill-up with prices up again, $849.50\n- 2025-09-11 8:25 AM: regular unleaded for a full tank, $351.50\n- 2025-09-11 10:55 AM: small part ordered online, $125.50\n- 2025-09-13 7:50 AM: fill-up near the highway, $159.50\n- 2025-09-13 5:30 PM: quick check at the garage, $893.50\n- 2025-09-15 1:00 PM: top-up before the trip, $805.50\n- 2025-09-16 11:40 AM: gas before the ferry, $259.00\n- 2025-09-16 9:25 PM: fill-up on the way back, $29.00\n- 2025-09-18 12:10 PM: fill-up at the rest area, $845.50\n- 2025-09-20 12:10 PM: small part ordered online, $94.00\n- 2025-09-22 3:40 PM: gas before the commute, $71.00\n- 2025-09-23 2:30 PM: tank filled at the grocery station, $329.00\n- 2025-09-23 7:15 PM: fill-up before the holiday, $835.00\n- 2025-09-23 8:25 PM: fill-up at the rest area, $846.50\n- 2025-09-24 7:15 AM: quick check at the garage, $288.00\n- 2025-09-24 3:30 PM: fill-up at the rest area, $829.00\n- 2025-09-24 9:55 PM: gas on the reservation, $891.00\n- 2025-09-25 8:45 AM: gas before the commute, $579.00\n- 2025-09-25 3:40 PM: gas on payday, $104.00\n- 2025-09-25 4:05 PM: gas on payday, $857.50\n- 2025-09-26 6:30 AM: gas on the reservation, $245.50\n- 2025-09-27 8:50 PM: fuses and odds and ends, $61.50\n- 2025-09-28 10:50 AM: gas and a squeegee, $341.50\n- 2025-09-29 8:05 AM: fill-up across the state line, $686.00\n- 2025-09-29 12:20 PM: fill-up near the highway, $165.50\n- 2025-09-30 7:35 AM: gas for the borrowed truck, $308.50\n- 2025-10-02 5:50 PM: coin vacuum at the station, $514.00\n- 2025-10-03 6:50 AM: misc parts from the auto store, $574.00\n- 2025-10-03 12:00 PM: gas at the corner station, $754.00\n- 2025-10-04 7:15 AM: fill-up in the next town over, $630.00\n- 2025-10-04 10:00 AM: misc parts from the auto store, $70.50\n- 2025-10-04 1:30 PM: gas with the rewards discount, $417.50\n- 2025-10-04 1:45 PM: small part ordered online, $107.50\n- 2025-10-04 4:30 PM: gas after the weekend drive, $691.50\n- 2025-10-04 9:45 PM: ice scraper and air freshener, $814.00\n- 2025-10-06 4:25 PM: fill-up at the rest area, $577.50\n- 2025-10-08 8:45 PM: fill-up with prices up again, $807.00\n- 2025-10-09 2:45 PM: gas on the reservation, $519.50\n- 2025-10-09 3:50 PM: gas before the commute, $836.00\n- 2025-10-10 7:35 PM: small part ordered online, $802.00\n- 2025-10-10 10:05 PM: ice scraper and air freshener, $205.00\n- 2025-10-12 4:40 PM: gas at the slow pump, $251.00\n- 2025-10-13 3:00 PM: fill-up, $869.00\n- 2025-10-14 8:15 AM: gas at the warehouse club, $743.00\n- 2025-10-15 2:10 PM: fill-up near the highway, $830.50\n- 2025-10-15 6:00 PM: misc parts from the auto store, $741.00\n- 2025-10-17 8:25 AM: gas at the slow pump, $417.50\n- 2025-10-17 6:00 PM: fill-up with prices up again, $242.00\n- 2025-10-18 7:25 AM: gas before the ferry, $165.00\n- 2025-10-19 8:10 AM: fill-up, $804.00\n- 2025-10-21 8:40 AM: top-up before the trip, $438.50\n- 2025-10-22 10:50 PM: fill-up with prices up again, $369.00\n- 2025-10-23 1:55 PM: regular unleaded for a full tank, $540.50\n- 2025-10-24 9:50 AM: fill-up at dawn, $616.00\n- 2025-10-24 4:55 PM: coin vacuum at the station, $209.50\n- 2025-10-25 7:20 AM: shop visit for small stuff, $393.50\n- 2025-10-25 1:30 PM: small part ordered online, $855.00\n- 2025-10-25 3:20 PM: small part ordered online, $298.00\n- 2025-10-25 8:00 PM: fuses and odds and ends, $445.00\n- 2025-10-25 10:10 PM: gas and a squeegee, $245.00\n- 2025-10-26 3:05 PM: gas on the reservation, $102.50\n- 2025-10-28 10:15 PM: regular unleaded for a full tank, $424.50\n- 2025-10-29 1:20 PM: top-up before the trip, $189.00\n- 2025-10-30 4:45 PM: gas at the warehouse club, $289.50\n- 2025-10-30 6:20 PM: cheap gas out by the county road, $674.50\n- 2025-10-30 9:05 PM: small part ordered online, $710.50\n- 2025-10-30 9:15 PM: shop visit for small stuff, $675.00\n- 2025-10-31 11:15 AM: few gallons to get home, $69.00\n- 2025-11-01 8:40 AM: regular unleaded for a full tank, $655.50\n- 2025-11-01 3:25 PM: gas at the corner station, $570.50\n- 2025-11-01 7:15 PM: gas on payday, $214.00\n- 2025-11-03 7:00 AM: gas near the airport, $826.00\n- 2025-11-04 8:35 AM: gas at the corner station, $454.00\n- 2025-11-05 6:20 PM: shop rags and hand cleaner, $448.00\n- 2025-11-06 5:05 PM: gas at the warehouse club, $650.00\n- 2025-11-06 6:05 PM: gas on the reservation, $371.00\n- 2025-11-06 9:00 PM: small part ordered online, $618.50\n- 2025-11-08 8:55 AM: gas for the errands, $119.50\n- 2025-11-09 10:20 AM: gas paid inside, $895.50\n- 2025-11-10 6:25 AM: gas near the airport, $178.00\n- 2025-11-11 6:30 AM: fill-up at dawn, $304.50\n- 2025-11-13 8:05 AM: gas near the airport, $491.00\n- 2025-11-14 7:45 AM: small part ordered online, $480.00\n- 2025-11-15 8:45 AM: shop visit for small stuff, $819.50\n- 2025-11-15 6:00 PM: fill-up with prices up again, $855.50\n- 2025-11-16 10:25 AM: quick stop for gas, $738.00\n- 2025-11-16 3:35 PM: gas at the slow pump, $690.50\n- 2025-11-17 5:25 PM: small part ordered online, $123.00\n- 2025-11-18 3:05 PM: cheap gas out by the county road, $423.50\n- 2025-11-19 1:55 PM: gas before the commute, $288.50\n- 2025-11-19 3:45 PM: gas at the slow pump, $882.00\n- 2025-11-20 9:35 AM: fill-up at night, $249.50\n- 2025-11-20 6:45 PM: fill-up at the rest area, $318.50\n- 2025-11-22 5:50 PM: gas after the weekend drive, $161.50\n- 2025-11-24 7:15 AM: fill-up at dawn, $762.50\n- 2025-11-24 7:20 AM: gas at the slow pump, $420.00\n- 2025-11-25 10:50 AM: gas before the commute, $207.50\n- 2025-11-25 12:40 PM: fill-up at dawn, $133.00\n- 2025-11-26 5:50 PM: gas, $324.00\n- 2025-11-28 5:40 PM: minor garage labor, $638.50\n- 2025-11-29 8:25 AM: quick stop for gas, $646.50\n- 2025-11-29 9:25 AM: misc parts from the auto store, $127.00\n- 2025-11-29 1:05 PM: cheap gas out by the county road, $151.50\n- 2025-11-29 6:45 PM: gas at the warehouse club, $459.00\n- 2025-11-30 7:05 AM: gas after the weekend drive, $569.00\n- 2025-12-01 4:05 PM: gas in the rain, $771.50\n- 2025-12-03 7:00 AM: shop rags and hand cleaner, $557.50\n- 2025-12-03 2:00 PM: tank filled at the grocery station, $423.50\n- 2025-12-03 5:25 PM: gas on payday, $353.00\n- 2025-12-05 6:10 AM: fill-up across the state line, $308.00\n- 2025-12-05 5:15 PM: fill-up across the state line, $590.50\n- 2025-12-05 10:20 PM: gas on the reservation, $137.00\n- 2025-12-06 5:05 PM: fluids topped up at home, $895.00\n- 2025-12-06 10:50 PM: minor garage labor, $265.00\n- 2025-12-08 3:45 PM: quick check at the garage, $799.00\n- 2025-12-08 7:30 PM: gas with the rewards discount, $569.50\n- 2025-12-09 7:55 AM: gas on the reservation, $512.00\n- 2025-12-10 9:55 AM: coin vacuum at the station, $331.00\n- 2025-12-10 7:50 PM: gas on payday, $261.00\n- 2025-12-10 9:15 PM: fill-up, $215.00\n- 2025-12-12 5:05 PM: fuses and odds and ends, $879.50\n- 2025-12-14 9:05 AM: gas at the corner station, $45.00\n- 2025-12-14 4:20 PM: fill-up at night, $204.00\n- 2025-12-15 9:20 PM: fill-up at dawn, $870.50\n- 2025-12-15 10:40 PM: cheap gas out by the county road, $82.50\n- 2025-12-16 6:35 AM: fill-up in the next town over, $664.50\n- 2025-12-16 7:20 AM: shop rags and hand cleaner, $555.50\n- 2025-12-17 11:05 AM: gas, $52.50\n- 2025-12-19 7:15 AM: air for the tires, $451.50\n- 2025-12-19 10:00 PM: gas before the commute, $52.50\n- 2025-12-21 2:55 PM: minor garage labor, $185.50\n- 2025-12-22 11:00 AM: fill-up at night, $66.50\n- 2025-12-22 1:35 PM: full tank for the week, $313.00\n- 2025-12-22 8:05 PM: gas before the commute, $754.00\n- 2025-12-23 9:30 AM: small part ordered online, $75.00\n- 2025-12-24 9:40 AM: fuses and odds and ends, $32.50\n- 2025-12-24 10:55 AM: gas at the corner station, $563.50\n- 2025-12-24 4:00 PM: quick stop for gas, $301.00\n- 2025-12-26 4:35 PM: fill-up near the highway, $23.50\n- 2025-12-26 9:00 PM: gas on the reservation, $542.50\n- 2025-12-27 6:15 AM: fill-up at the usual station, $720.00\n- 2025-12-27 8:00 AM: fill-up across the state line, $411.50\n- 2025-12-27 3:40 PM: small part ordered online, $722.00\n- 2025-12-27 5:00 PM: few gallons to get home, $448.50\n- 2025-12-28 2:45 PM: few gallons to get home, $370.00\n- 2025-12-28 6:00 PM: gas and a squeegee, $203.50\n- 2025-12-28 6:50 PM: quick check at the garage, $822.00\n- 2025-12-29 9:15 AM: gas for the errands, $215.50\n- 2025-12-31 7:40 PM: gas for the borrowed truck, $593.00\n- 2026-01-01 7:45 AM: ice scraper and air freshener, $584.00\n- 2026-01-02 8:05 AM: coin vacuum at the station, $547.00\n- 2026-01-02 8:55 AM: small part ordered online, $705.50\n- 2026-01-03 8:45 PM: regular unleaded for a full tank, $433.00\n- 2026-01-05 6:55 AM: air for the tires, $722.50\n- 2026-01-05 8:00 PM: misc parts from the auto store, $375.00\n- 2026-01-06 8:15 PM: gas near the airport, $417.00\n- 2026-01-07 3:40 PM: fuses and odds and ends, $97.00\n- 2026-01-08 3:25 PM: fill-up at night, $163.50\n- 2026-01-08 3:30 PM: air for the tires, $375.50\n- 2026-01-08 6:55 PM: gas near the airport, $23.50\n- 2026-01-10 11:15 AM: fill-up with prices up again, $796.00\n- 2026-01-12 10:40 AM: fill-up at night, $446.00\n- 2026-01-12 3:10 PM: full tank for the week, $589.50\n- 2026-01-12 3:45 PM: gas in the rain, $417.50\n- 2026-01-13 7:45 AM: fill-up at the usual station, $388.50\n- 2026-01-13 11:35 AM: fill-up across the state line, $606.50\n- 2026-01-14 6:20 AM: fill-up, $405.00\n- 2026-01-14 8:25 AM: quick check at the garage, $538.00\n- 2026-01-14 10:15 AM: tank filled at the grocery station, $506.50\n- 2026-01-15 8:35 PM: gas for the errands, $58.50\n- 2026-01-17 10:40 PM: fill-up with prices up again, $85.50\n- 2026-01-18 1:20 PM: fill-up across the state line, $855.50\n- 2026-01-18 4:30 PM: small part ordered online, $518.50\n- 2026-01-19 3:00 PM: full tank for the week, $492.50\n- 2026-01-20 1:35 PM: fill-up on the way back, $570.00\n- 2026-01-20 3:55 PM: gas and a squeegee, $390.00\n- 2026-01-20 8:50 PM: top-up before the trip, $878.50\n- 2026-01-21 1:55 PM: gas for the borrowed truck, $611.50\n- 2026-01-22 7:00 AM: fill-up at dawn, $682.50\n- 2026-01-24 6:50 AM: coin vacuum at the station, $282.00\n- 2026-01-25 6:35 AM: gas in the rain, $521.50\n- 2026-01-25 5:55 PM: gas on the reservation, $193.00\n- 2026-01-25 9:40 PM: shop rags and hand cleaner, $83.00\n- 2026-01-25 10:15 PM: fill-up with prices up again, $204.00\n- 2026-01-26 5:35 PM: quick stop for gas, $679.00\n- 2026-01-27 6:20 PM: fill-up near the highway, $706.50\n- 2026-01-28 2:50 PM: gas for the borrowed truck, $73.00\n- 2026-01-30 6:35 PM: fill-up at night, $480.00\n- 2026-01-30 7:00 PM: gas on payday, $434.00\n- 2026-01-31 3:50 PM: gas at the warehouse club, $170.50\n- 2026-02-01 11:00 AM: gas near the airport, $198.00\n- 2026-02-02 7:15 PM: shop rags and hand cleaner, $116.50\n- 2026-02-02 7:45 PM: fill-up in the next town over, $721.50\n- 2026-02-02 9:45 PM: gas at the warehouse club, $838.50\n- 2026-02-03 6:45 AM: fill-up at night, $220.50\n- 2026-02-04 7:00 AM: coin vacuum at the station, $293.00\n- 2026-02-04 10:00 AM: gas in the rain, $84.00\n- 2026-02-04 9:20 PM: fluids topped up at home, $392.50\n- 2026-02-06 12:45 PM: quick check at the garage, $165.50\n- 2026-02-07 7:45 AM: fill-up at the rest area, $51.50\n- 2026-02-07 4:00 PM: fill-up at the rest area, $545.00\n- 2026-02-07 5:50 PM: fill-up, $613.50\n- 2026-02-07 7:45 PM: top-up before the trip, $97.50\n- 2026-02-08 8:20 PM: gas in the rain, $541.00\n- 2026-02-10 12:55 PM: gas after the weekend drive, $792.50\n- 2026-02-10 8:25 PM: fill-up near the highway, $884.00\n- 2026-02-11 12:35 PM: gas, $300.50\n- 2026-02-11 3:10 PM: misc parts from the auto store, $93.50\n- 2026-02-12 6:45 AM: fill-up at the usual station, $897.00\n- 2026-02-13 11:35 AM: gas, $577.00\n- 2026-02-14 6:15 PM: fuses and odds and ends, $526.50\n- 2026-02-15 4:40 PM: gas with the rewards discount, $537.50\n- 2026-02-17 12:30 PM: fill-up on the way back, $433.00\n- 2026-02-19 5:00 PM: tank filled at the grocery station, $95.00\n- 2026-02-19 7:45 PM: fill-up at the rest area, $404.50\n- 2026-02-19 8:10 PM: fill-up across the state line, $757.50\n- 2026-02-19 9:55 PM: gas at the corner station, $254.50\n- 2026-02-20 8:50 AM: fluids topped up at home, $70.50\n- 2026-02-21 12:00 PM: minor garage labor, $564.00\n- 2026-02-21 6:40 PM: small part ordered online, $403.50\n- 2026-02-22 12:55 PM: fill-up near the highway, $690.00\n- 2026-02-24 9:20 PM: full tank for the week, $820.50\n- 2026-02-25 12:20 PM: quick check at the garage, $621.50\n- 2026-02-27 6:45 AM: fill-up at night, $792.50\n- 2026-03-01 8:25 AM: gas for the borrowed truck, $119.00\n- 2026-03-02 6:35 AM: gas on payday, $336.00\n- 2026-03-02 8:30 AM: gas near the airport, $515.00\n- 2026-03-02 9:00 AM: gas for the borrowed truck, $789.00\n- 2026-03-02 3:35 PM: tank filled at the grocery station, $137.00\n- 2026-03-02 6:25 PM: gas paid inside, $440.50\n- 2026-03-02 6:40 PM: gas on the way to work, $144.00\n- 2026-03-04 6:20 AM: fill-up at the rest area, $450.50\n- 2026-03-04 10:55 AM: gas near the airport, $750.00\n- 2026-03-05 9:05 AM: shop visit for small stuff, $785.50\n- 2026-03-07 8:50 AM: gas on the way to work, $722.00\n- 2026-03-09 12:55 PM: misc parts from the auto store, $763.50\n- 2026-03-10 12:20 PM: shop rags and hand cleaner, $366.00\n- 2026-03-12 3:10 PM: ice scraper and air freshener, $236.50\n- 2026-03-13 6:15 AM: shop visit for small stuff, $60.00\n- 2026-03-13 8:55 AM: gas near the airport, $15.50\n- 2026-03-13 12:05 PM: small part ordered online, $438.50\n- 2026-03-13 3:10 PM: fill-up at dawn, $300.50\n- 2026-03-13 6:05 PM: gas at the warehouse club, $204.50\n- 2026-03-13 9:25 PM: gas and a squeegee, $780.00\n- 2026-03-14 10:50 AM: quick check at the garage, $741.00\n- 2026-03-15 3:50 PM: top-up before the trip, $294.00\n- 2026-03-16 1:15 PM: tank filled at the grocery station, $144.00\n- 2026-03-17 7:00 AM: gas for the borrowed truck, $75.00\n- 2026-03-18 7:00 PM: fuses and odds and ends, $133.00\n- 2026-03-20 6:05 AM: fill-up, $99.00\n- 2026-03-21 4:50 PM: quick stop for gas, $620.50\n- 2026-03-23 8:45 PM: cheap gas out by the county road, $475.50\n- 2026-03-24 9:25 AM: top-up before the trip, $456.50\n- 2026-03-25 5:10 PM: quick stop for gas, $161.00\n- 2026-03-26 4:55 PM: shop visit for small stuff, $495.50\n- 2026-03-28 8:10 AM: gas on payday, $248.50\n- 2026-03-29 4:05 PM: gas and a squeegee, $817.00\n- 2026-03-29 6:55 PM: ice scraper and air freshener, $197.50\n- 2026-03-30 4:30 PM: fill-up at the usual station, $339.50\n- 2026-03-31 10:30 AM: fill-up before the holiday, $71.50\n- 2026-03-31 3:10 PM: shop visit for small stuff, $351.50\n- 2026-03-31 4:40 PM: fuses and odds and ends, $633.50\n- 2026-04-02 7:10 PM: ice scraper and air freshener, $362.50\n- 2026-04-03 8:25 PM: tank filled at the grocery station, $46.50\n- 2026-04-04 10:50 AM: quick check at the garage, $775.00\n- 2026-04-04 11:15 AM: fluids topped up at home, $500.50\n- 2026-04-04 9:50 PM: gas before the commute, $617.50\n- 2026-04-05 10:15 AM: fill-up at night, $880.50\n- 2026-04-06 7:45 AM: fill-up on the way back, $571.50\n- 2026-04-06 8:20 AM: shop rags and hand cleaner, $812.00\n- 2026-04-06 7:15 PM: fill-up, $590.00\n- 2026-04-07 4:05 PM: few gallons to get home, $157.00\n- 2026-04-07 10:00 PM: shop visit for small stuff, $229.00\n- 2026-04-09 3:40 PM: quick stop for gas, $722.00\n- 2026-04-09 7:55 PM: gas near the airport, $621.00\n- 2026-04-10 10:55 AM: fill-up, $715.00\n- 2026-04-10 8:55 PM: ice scraper and air freshener, $556.00\n- 2026-04-12 10:55 PM: misc parts from the auto store, $311.50\n- 2026-04-13 10:55 AM: quick check at the garage, $658.00\n- 2026-04-14 4:25 PM: fluids topped up at home, $95.00\n- 2026-04-16 9:35 PM: shop visit for small stuff, $698.00\n- 2026-04-17 8:20 PM: small part ordered online, $574.50\n- 2026-04-18 6:15 PM: gas on the way to work, $291.00\n- 2026-04-20 7:45 AM: tank filled at the grocery station, $756.00\n- 2026-04-21 7:20 PM: gas before the ferry, $434.00\n- 2026-04-22 10:10 AM: fill-up at dawn, $644.50\n- 2026-04-23 11:20 AM: fill-up with prices up again, $407.00\n- 2026-04-24 8:00 AM: gas at the corner station, $842.50\n- 2026-04-26 6:00 AM: gas on the way to work, $413.00\n- 2026-04-26 1:25 PM: fill-up across the state line, $431.00\n- 2026-04-26 10:05 PM: shop rags and hand cleaner, $734.50\n- 2026-04-27 7:55 AM: fill-up at night, $272.00\n- 2026-04-27 3:55 PM: fill-up before the holiday, $818.50\n- 2026-04-29 9:15 AM: fuses and odds and ends, $684.50\n- 2026-04-29 11:10 AM: cheap gas out by the county road, $230.00\n- 2026-04-29 7:55 PM: ice scraper and air freshener, $788.00\n- 2026-04-29 9:10 PM: fill-up before the holiday, $43.00\n- 2026-04-30 8:35 AM: top-up before the trip, $823.00\n- 2026-04-30 11:20 AM: fill-up before the holiday, $651.00\n- 2026-05-01 8:25 AM: gas at the slow pump, $101.00\n- 2026-05-01 10:35 PM: gas on the way to work, $572.50\n- 2026-05-02 7:10 PM: gas for the errands, $800.50\n- 2026-05-02 8:15 PM: gas with the rewards discount, $611.00\n- 2026-05-03 5:55 PM: cheap gas out by the county road, $678.50\n- 2026-05-04 6:25 AM: fuses and odds and ends, $201.50\n- 2026-05-04 6:50 AM: tank filled at the grocery station, $665.50\n- 2026-05-06 6:20 AM: gas on payday, $447.50\n- 2026-05-06 1:10 PM: minor garage labor, $65.00\n- 2026-05-07 12:05 PM: minor garage labor, $618.50\n- 2026-05-07 9:30 PM: fuses and odds and ends, $719.00\n- 2026-05-09 12:50 PM: gas for the borrowed truck, $34.00\n- 2026-05-09 1:50 PM: quick check at the garage, $780.00\n- 2026-05-10 6:55 AM: gas and a squeegee, $493.00\n- 2026-05-11 7:05 AM: ice scraper and air freshener, $525.50\n- 2026-05-11 1:50 PM: gas and a squeegee, $479.50\n- 2026-05-12 9:55 AM: fill-up before the holiday, $226.00\n- 2026-05-12 8:45 PM: full tank for the week, $411.50\n- 2026-05-14 8:25 AM: fill-up across the state line, $68.00\n- 2026-05-14 9:20 PM: gas near the airport, $433.50\n- 2026-05-15 7:40 AM: fill-up across the state line, $398.50\n- 2026-05-15 9:50 AM: cheap gas out by the county road, $479.00\n- 2026-05-15 10:20 AM: shop rags and hand cleaner, $345.00\n- 2026-05-16 5:40 PM: quick stop for gas, $233.50\n- 2026-05-16 9:35 PM: gas at the slow pump, $757.00\n- 2026-05-17 12:05 PM: gas at the slow pump, $287.00\n- 2026-05-18 9:50 AM: fill-up, $486.00\n- 2026-05-19 6:50 AM: gas near the airport, $315.00\n- 2026-05-19 9:45 AM: shop visit for small stuff, $378.50\n- 2026-05-19 10:20 AM: coin vacuum at the station, $508.00\n- 2026-05-20 6:35 PM: quick stop for gas, $490.00\n- 2026-05-21 11:50 AM: full tank for the week, $169.50\n- 2026-05-21 2:00 PM: fill-up at night, $712.50\n- 2026-05-23 3:25 PM: gas at the slow pump, $465.50\n- 2026-05-24 9:25 AM: fluids topped up at home, $634.50\n- 2026-05-24 1:35 PM: shop rags and hand cleaner, $65.00\n- 2026-05-24 7:25 PM: fill-up at the rest area, $670.50\n- 2026-05-24 9:50 PM: gas at the warehouse club, $275.50\n- 2026-05-25 10:40 AM: full tank for the week, $102.00\n- 2026-05-25 2:55 PM: fill-up, $109.00\n- 2026-05-25 8:50 PM: fill-up with prices up again, $620.50\n- 2026-05-26 11:00 AM: misc parts from the auto store, $101.50\n- 2026-05-27 1:05 PM: fill-up at dawn, $396.00\n- 2026-05-28 4:45 PM: shop visit for small stuff, $69.00\n- 2026-05-28 6:25 PM: gas and a squeegee, $172.00\n- 2026-05-28 6:40 PM: fill-up at the usual station, $90.00\n- 2026-05-28 7:30 PM: ice scraper and air freshener, $151.50\n- 2026-05-29 2:55 PM: coin vacuum at the station, $601.00\n- 2026-05-29 4:50 PM: air for the tires, $699.50\n- 2026-05-30 12:05 PM: fill-up on the way back, $619.00\n- 2026-05-31 9:10 PM: gas and a squeegee, $419.00\n- 2026-06-02 10:35 AM: shop rags and hand cleaner, $606.00\n- 2026-06-03 10:20 AM: few gallons to get home, $798.00\n- 2026-06-04 9:30 AM: gas at the corner station, $167.50\n- 2026-06-04 3:25 PM: misc parts from the auto store, $572.00\n- 2026-06-04 8:55 PM: top-up before the trip, $499.50\n- 2026-06-05 1:15 PM: fill-up across the state line, $554.50\n- 2026-06-06 6:35 PM: gas before the commute, $867.50\n- 2026-06-07 3:25 PM: quick check at the garage, $135.00\n- 2026-06-08 11:10 AM: top-up before the trip, $871.00\n- 2026-06-09 8:05 AM: gas at the corner station, $56.50\n- 2026-06-09 9:30 AM: cheap gas out by the county road, $663.50\n- 2026-06-09 9:35 AM: fill-up at the usual station, $229.00\n- 2026-06-09 1:05 PM: fill-up on the way back, $209.50\n- 2026-06-09 9:20 PM: regular unleaded for a full tank, $51.00\n- 2026-06-11 12:10 PM: coin vacuum at the station, $310.50\n- 2026-06-11 6:20 PM: top-up before the trip, $157.00\n- 2026-06-12 7:05 PM: gas for the borrowed truck, $758.00\n- 2026-06-13 7:10 AM: fill-up on the way back, $214.50\n- 2026-06-14 12:15 PM: gas paid inside, $196.00\n- 2026-06-15 7:00 AM: gas before the ferry, $201.00\n- 2026-06-17 1:40 PM: gas paid inside, $635.50\n- 2026-06-17 2:55 PM: fill-up at the rest area, $613.50\n- 2026-06-18 6:00 AM: quick check at the garage, $586.50\n- 2026-06-18 10:05 PM: quick check at the garage, $236.00\n- 2026-06-19 9:25 AM: gas on the reservation, $639.00\n- 2026-06-19 8:05 PM: gas on the reservation, $255.50\n- 2026-06-21 7:25 AM: fill-up in the next town over, $329.00\n- 2026-06-23 7:50 AM: ice scraper and air freshener, $769.00\n- 2026-06-24 10:30 PM: gas for the borrowed truck, $733.00\n- 2026-06-26 4:25 PM: fill-up at dawn, $268.50\n- 2026-06-26 6:35 PM: fill-up at night, $527.50\n- 2026-06-27 11:10 AM: air for the tires, $651.00\n- 2026-06-29 11:30 AM: gas and a squeegee, $198.00\n- 2026-06-30 12:30 PM: fill-up at the usual station, $743.50\n- 2026-06-30 4:10 PM: gas with the rewards discount, $188.50\n- 2026-07-01 9:25 AM: quick check at the garage, $411.00\n- 2026-07-01 12:20 PM: gas on the way to work, $584.50\n- 2026-07-01 1:05 PM: quick stop for gas, $544.00\n- 2026-07-02 10:05 AM: fill-up across the state line, $557.00\n- 2026-07-03 7:35 AM: regular unleaded for a full tank, $288.50\n- 2026-07-04 7:35 PM: fill-up at the usual station, $873.50\n- 2026-07-05 9:25 PM: gas before the commute, $463.50\n- 2026-07-07 10:10 AM: quick stop for gas, $243.00\n- 2026-07-07 10:40 AM: gas before the commute, $498.00\n- 2026-07-08 9:40 AM: air for the tires, $39.00\n- 2026-07-09 11:00 AM: quick stop for gas, $769.00\n- 2026-07-09 2:40 PM: gas at the corner station, $67.00\n- 2026-07-10 11:30 AM: gas, $811.50\n- 2026-07-12 7:40 AM: gas on the reservation, $553.00\n- 2026-07-13 1:40 PM: small part ordered online, $496.00\n- 2026-07-14 1:55 PM: gas on the way to work, $757.50\n- 2026-07-14 3:40 PM: gas on the reservation, $146.00\n- 2026-07-15 1:55 PM: fill-up across the state line, $197.00\n- 2026-07-16 9:55 AM: shop rags and hand cleaner, $578.50\n- 2026-07-17 10:55 AM: fill-up at the usual station, $218.50\n- 2026-07-18 12:40 PM: minor garage labor, $660.50\n- 2026-07-19 6:40 AM: ice scraper and air freshener, $569.00\n- 2026-07-20 3:35 PM: coin vacuum at the station, $269.00\n- 2026-07-21 1:15 PM: gas at the slow pump, $749.50\n- 2026-07-21 1:15 PM: tank filled at the grocery station, $186.00\n- 2026-07-21 6:30 PM: minor garage labor, $454.50\n- 2026-07-22 4:30 PM: fill-up in the next town over, $492.50\n- 2026-07-23 9:10 AM: gas near the airport, $14.50\n- 2026-07-25 4:55 PM: fill-up on the way back, $47.50\n- 2026-07-26 5:50 PM: fill-up at night, $367.00\n- 2026-07-27 11:40 AM: gas on the reservation, $320.00\n- 2026-07-28 7:00 AM: fill-up in the next town over, $769.00\n- 2026-07-29 12:40 PM: small part ordered online, $196.00\n- 2026-07-30 11:40 AM: gas on payday, $563.50\n- 2026-07-30 3:40 PM: fuses and odds and ends, $856.00\n- 2026-07-30 3:45 PM: gas after the weekend drive, $133.50\n- 2026-07-30 6:15 PM: fill-up at the rest area, $474.00\n- 2026-07-31 9:40 PM: fill-up, $236.50\n- 2026-07-31 10:10 PM: gas and a squeegee, $462.50\n- 2026-08-01 7:10 PM: gas with the rewards discount, $169.00\n- 2026-08-01 8:20 PM: full tank for the week, $325.00\n- 2026-08-02 10:25 PM: gas on the way to work, $343.00\n- 2026-08-03 10:05 PM: fill-up across the state line, $394.50\n- 2026-08-04 7:15 PM: top-up before the trip, $899.50\n- 2026-08-05 8:30 PM: quick stop for gas, $595.50\n- 2026-08-06 6:35 AM: gas, $383.50\n- 2026-08-06 6:50 PM: misc parts from the auto store, $788.00\n- 2026-08-08 6:15 AM: fill-up at dawn, $421.00\n- 2026-08-08 7:10 AM: gas before the commute, $687.00\n- 2026-08-10 10:50 AM: gas before the ferry, $228.50\n- 2026-08-11 10:15 PM: fill-up in the next town over, $236.50\n- 2026-08-13 7:30 AM: misc parts from the auto store, $364.50\n- 2026-08-13 3:00 PM: fuses and odds and ends, $636.00\n- 2026-08-14 2:15 PM: fill-up across the state line, $178.50\n- 2026-08-14 5:25 PM: quick check at the garage, $47.50\n- 2026-08-16 9:45 AM: gas at the corner station, $760.50\n- 2026-08-16 7:45 PM: fill-up near the highway, $13.00\n- 2026-08-18 7:20 AM: wheel balance, $55.50\n- 2026-08-18 5:30 PM: cheap gas out by the county road, $631.50",
+  "fix-it-list.md": "# Fix-It List\nRepairs and builds in progress and what each needs.\n\n## mower blade sharpening\n- Tool needed: chalk line\n- Blocked by: power must be shut off first\n- Started: 2025-06-06\n- Target date: 2026-11-09\n\n## beehive frames\n- Started: 2025-07-10\n- Tool needed: paint sprayer\n- Next step: borrow the ladder\n\n## kayak rack\n- Tool needed: flatbed scanner\n- Target date: 2027-09-03\n- Materials from: nursery by the highway\n\n## well pump swap\n- Spent so far: $36.00\n- Tool needed: torque wrench\n- Helper: wife\n\n## household budget spreadsheet\n- Blocked by: inspector's schedule\n- Spent so far: $114.49\n- Target date: 2027-01-27\n\n## greenhouse from old windows\n- Blocked by: daylight ends too early\n- Started: 2025-08-13\n- Next step: test for leaks\n\n## swamp cooler tune-up\n- Blocked by: lumber prices\n- Tool needed: caulking tube and applicator\n\n## birdhouses for the school auction\n- Target date: 2027-02-13\n- Blocked by: kids' tournament season\n- Helper: old shop teacher\n\n## water heater flush\n- Next step: clear out the work area\n- Target date: 2027-04-20\n- Tool needed: wheelbarrow\n- Spent so far: $76.95\n\n## emergency go-bag\n- Next step: watch the tutorial again\n- Tool needed: crowbar\n\n## sump battery backup\n- Helper: kid next door for yard labor\n- Blocked by: frozen ground\n- Next step: order the replacement gasket\n\n## pond liner\n- Helper: grandson\n- Spent so far: $131.95\n\n## dryer vent cleaning\n- Target date: 2027-01-24\n- Tool needed: extension ladder\n\n## cedar trunk refurbish\n- Tool needed: brad nailer\n- Helper: tool library volunteer\n- Materials from: grandpa's barn\n- Next step: cut the remaining boards\n\n## Halloween yard display\n- Materials from: thrift shop\n- Blocked by: overtime at work\n\n## septic tank riser\n- Helper: neighbor who used to frame houses\n- Next step: haul debris to the dump\n\n## hallway gallery wall\n- Helper: brother-in-law with the truck\n- Started: 2025-05-24\n\n## podcast recording corner\n- Next step: seal the seams\n- Spent so far: $94.99\n- Target date: 2027-05-17\n\n## stair tread carpet\n- Helper: volunteer crew from church\n- Spent so far: $129.49\n- Materials from: plumbing wholesaler",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nDesk lamp: Dimmable, plugged into the monitor hub\nRingtone: Default chime, vibrate at work\nMusic library: Streaming playlists, downloads for flights\nMouse pad: Extended desk mat\nPhone case: Rugged one with the card slot\nScreen protector: Tempered glass, replaced in spring\nFont size: One step larger than default\nPrinter default: Double-sided, black and white\nLaptop sleeve: Gray felt, in the backpack\nEarbuds: Charge on Mondays\nMemory cards: Formatted in the camera each trip",
+  "library-holds.md": "# Library holds\nBooks to request from the library.\n\n## How-to\n- [x] thriller set on a cruise ship\n- [ ] book about glaciers\n\n## Fiction\n- [ ] history of the county fair\n\n## Memoir\n- [x] book on writing better emails\n\n## History\n- [ ] book about honeybee decline",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n1. baked chicken drumsticks\n2. black-eyed peas and ham hocks\n3. cold cut subs\n4. polenta with roasted tomatoes\n5. chicken lettuce wraps\n6. roasted cauliflower bowls\n7. potato soup with chives\n8. orange chicken with steamed rice\n9. angel hair with clams\n10. bagels with smoked trout\n11. spinach and feta stuffed chicken\n12. grilled chicken thighs with corn on the cob\n13. roasted vegetable grain bowls\n14. garlic butter shrimp over rice\n15. sesame noodles with cucumber",
+  "todo.md": "# To-do list\nTasks that still need doing.\n\n- [ ] pay rent\n- [ ] wipe kitchen counters\n- [ ] pack gym bag\n- [ ] organize spice rack\n- [x] refill soap dispensers\n- [x] dust bookshelves\n- [x] change bed sheets\n- [ ] read one chapter\n- [ ] balance checkbook\n- [ ] tidy desk\n- [ ] confirm carpool schedule\n- [ ] shred old bank statements\n- [ ] pull weeds\n- [ ] journal for ten minutes\n- [ ] check mailbox\n- [ ] brush the cat\n- [x] wash bath towels\n- [x] buy stamps\n- [ ] pay water bill",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2026-08-20 9:55 AM: prescription pickup\n- 2026-08-20 11:35 AM: early pickup for the kids\n- 2026-08-20 4:35 PM: reminder to confirm the time\n- 2026-08-23 5:55 PM: lunch meeting\n- 2026-08-28 10:35 AM: routine lab work\n- 2026-08-28 3:35 PM: appointment downtown\n- 2026-08-31 1:50 PM: breakfast with the team\n- 2026-09-01 11:05 AM: stop by the bank\n- 2026-09-06 8:10 AM: grocery pickup window\n- 2026-09-08 9:45 AM: routine lab work\n- 2026-09-08 2:00 PM: early school pickup\n- 2026-09-09 4:40 PM: follow-up visit\n- 2026-09-11 12:50 PM: paperwork drop-off\n- 2026-09-11 6:10 PM: video call with the team\n- 2026-09-12 3:35 PM: walkthrough with the contractor\n- 2026-09-14 5:40 PM: appointment downtown\n- 2026-09-15 12:00 PM: call with mom\n- 2026-09-17 5:40 PM: grocery pickup window\n- 2026-09-18 9:10 AM: rescheduled standing meeting\n- 2026-09-20 8:55 AM: routine lab work\n- 2026-09-20 11:40 AM: staff lunch\n- 2026-09-20 3:35 PM: staff lunch\n- 2026-09-21 6:25 PM: video call with the team\n- 2026-09-22 8:30 AM: meetup at the gym\n- 2026-09-25 10:50 AM: phone call with the school",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n1. matches\n2. sewing kit\n3. guidebook\n4. spare car key\n5. t-shirts\n6. trekking poles\n7. duct tape\n8. tablet\n9. light scarf\n10. boarding pass printout\n11. folding chairs\n12. wet wipes\n13. travel mug\n14. zip-top bags\n15. slippers\n16. clothesline\n17. safety pins\n18. phrasebook\n19. chewing gum\n20. wristwatch",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n## 2026-08-10\n- filling the watering cans\n- harvest basket filled\n\n## 2026-08-11\n- walk-through to check on everything\n\n## 2026-08-12\n- debris pickup after the storm\n- watering before work\n\n## 2026-08-13\n- hose untangling and watering\n- tidying of the beds\n\n## 2026-08-15\n- fence line cleanup\n- watering the hanging baskets\n- deadwood pickup after the wind\n\n## 2026-08-16\n- fence line cleanup\n\n## 2026-08-18\n- sweeping the walkway"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-19T23:50",
+   "block": "lookup-yesterday",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "chatty",
+   "intent": "The user asks which car expenses they have written down for yesterday. They say \"yesterday\", give no date and do not name any car expense. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "yesterday"
+   ],
+   "avoid": [
+    "balance",
+    "2026-08-18",
+    "August 18",
+    "auto-expenses.md"
+   ],
+   "fixed": false,
+   "text": "You would not believe the thunderstorm that rolled through here last night, the whole sky was lit up like a concert and I just sat by the window watching it. Oh, and while I've got you, I'm drawing a total blank on what I spent on the car yesterday.",
+   "skills": [
+    "answering",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry from yesterday",
+     "w": 3,
+     "has": [
+      "balance"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "search 2026-08-18"
+    },
+    {
+     "echo": "Yesterday, 2026-08-18, your auto expenses has: wheel balance ($55.50) at 7:20 AM; cheap gas out by the county road ($631.50) at 5:30 PM."
+    }
+   ],
+   "plain": "What car expenses do I have down for yesterday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-20T00:44",
+   "block": "add-event-weekday",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "chatty",
+   "intent": "The user has this appointment coming up: bar mitzvah, this Tuesday (the next Tuesday after today) at 4:10 PM. They say \"this Tuesday\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "bar mitzvah",
+    [
+     "this Tuesday",
+     "this coming Tuesday"
+    ],
+    [
+     "4:10 pm",
+     "4:10pm",
+     "4:10 p.m."
+    ]
+   ],
+   "avoid": [
+    "upcoming.md"
+   ],
+   "fixed": false,
+   "text": "It's finally cooled off a bit today, thank goodness, I was about ready to melt into the sidewalk. Oh, and by the way, there's the bar mitzvah this Tuesday at 4:10 PM, so that's coming right up.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "upcoming.md",
+     "has": [
+      "bar mitzvah"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-08-25",
+     "w": 2,
+     "file": "upcoming.md",
+     "has": [
+      "bar mitzvah",
+      "2026-08-25"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 4:10 PM",
+     "w": 1,
+     "file": "upcoming.md",
+     "has": [
+      "bar mitzvah",
+      "4:10 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of upcoming.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "upcoming.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "upcoming.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2026-08-25",
+     "w": 1,
+     "has": [
+      [
+       "2026-08-25",
+       "August 25",
+       "Aug 25",
+       "Aug. 25",
+       "25 August",
+       "8/25"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Tue"
+    },
+    {
+     "call": "append upcoming.md",
+     "body": "- 2026-08-25 4:10 PM: bar mitzvah"
+    },
+    {
+     "echo": "Saved to your upcoming: bar mitzvah, Tuesday 2026-08-25 at 4:10 PM."
+    }
+   ],
+   "plain": "I have bar mitzvah this Tuesday at 4:10 PM. Please keep track of it.",
+   "worded": true
+  }
+ ]
+}

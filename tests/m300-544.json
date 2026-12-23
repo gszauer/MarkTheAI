@@ -1,0 +1,107 @@
+{
+ "id": "m300-544",
+ "now": "2029-06-12T17:51",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "w_link"
+  ],
+  "person": "Greta, a air traffic controller living in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "films-for-my-days-off.md": "# Films for my days off\nFilms I want to catch when I'm off tower duty in Ithaca.\n\n- Local Hero with Dad next time he comes down from Rochester\n- Tampopo with Nina after dumplings in Collegetown\n- Wings of Desire if Cornell Cinema brings it back this fall\n- The Straight Story for a quiet night after the early shift\n- Apollo 13 with Jo, who says I'm not allowed to talk over the radio bits",
+  "porch-basil.md": "# Porch basil\nThings to remember about the basil on my back steps.\n\n- The purple basil came from Mara at the farmers market.\n- Move both pots off the top step before a storm.\n- Pick a handful for Nina on Thursday.\n- Leave the little watering jug by the kitchen door."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-06-12T17:51",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you link Tampopo on my Films for my days off page to https://www.criterion.com/films/28880-tampopo?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [Tampopo with Nina after dumplings in Collegetown](https://www.crite: there",
+     "w": 3,
+     "file": "films-for-my-days-off.md",
+     "re": "^\\s*[-*+]\\s+\\[Tampopo\\ with\\ Nina\\ after\\ dumplings\\ in\\ Collegetown\\]\\(https://www\\.criterion\\.com/films/28880\\-tampopo\\)\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- Tampopo with Nina after dumplings in Collegetown: no longer there",
+     "w": 3,
+     "file": "films-for-my-days-off.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Tampopo\\ with\\ Nina\\ after\\ dumplings\\ in\\ Collegetown\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "films-for-my-days-off.md has 5 list and table lines",
+     "w": 2,
+     "file": "films-for-my-days-off.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 5,
+     "max": 5,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "films-for-my-days-off.md",
+     "patterns": [
+      "^\\s*[-*+]\\s+Local\\ Hero\\ with\\ Dad\\ next\\ time\\ he\\ comes\\ down\\ from\\ Rochester\\s*$",
+      "^\\s*[-*+]\\s+\\[Tampopo\\ with\\ Nina\\ after\\ dumplings\\ in\\ Collegetown\\]\\(https://www\\.criterion\\.com/films/28880\\-tampopo\\)\\s*$",
+      "^\\s*[-*+]\\s+Wings\\ of\\ Desire\\ if\\ Cornell\\ Cinema\\ brings\\ it\\ back\\ this\\ fall\\s*$",
+      "^\\s*[-*+]\\s+The\\ Straight\\ Story\\ for\\ a\\ quiet\\ night\\ after\\ the\\ early\\ shift\\s*$",
+      "^\\s*[-*+]\\s+Apollo\\ 13\\ with\\ Jo,\\ who\\ says\\ I'm\\ not\\ allowed\\ to\\ talk\\ over\\ the\\ radio\\ bits\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "films-for-my-days-off.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read films-for-my-days-off.md"
+    },
+    {
+     "call": "replace films-for-my-days-off.md 5-5",
+     "body": "- [Tampopo with Nina after dumplings in Collegetown](https://www.criterion.com/films/28880-tampopo)"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

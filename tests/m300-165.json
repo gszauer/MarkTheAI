@@ -1,0 +1,252 @@
+{
+ "id": "m300-165",
+ "seed": 1479401914,
+ "now": "2027-07-17T14:52",
+ "plan": {
+  "trap": "key-in-two-files",
+  "voice": "terse",
+  "start_files": 2,
+  "length": 0,
+  "n_steps": 3,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "meal-ideas",
+   "plants"
+  ]
+ },
+ "files": {
+  "menu-ideas.md": "# Menu ideas\nMeals to try on a night with time to cook.\n\n## Slow cooker\n- [ ] meatloaf with mashed potatoes\n- [ ] pork tamales\n- [ ] black bean tacos",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n- black-eyed Susans\n  - Got it from: master gardener giveaway\n  - Trouble: cat chews it\n  - Watering: rain barrel when it has not rained\n- camellia\n  - Got it from: school fundraiser\n  - Next feeding: 2027-08-14\n- agave\n  - Trouble: root rot scare\n  - Paid: $33.50\n- prickly pear\n  - Watering: keep the tray of pebbles wet\n  - Next feeding: 2028-01-14\n- zinnias\n  - Trouble: leans toward the light\n  - Got it from: native plant society\n  - Watering: mist daily\n- creeping thyme\n  - Trouble: drops leaves when moved\n  - Got it from: cutting from a coworker\n  - Watering: sprinkler zone four\n- sunflowers\n  - Pot: recycled coffee can\n  - Paid: $146.50\n  - Next feeding: 2027-08-24\n  - Last repotted: 2026-06-12\n- tulip bulbs\n  - Trouble: pale washed-out color\n  - Pot: fiberglass urn\n- brown turkey fig\n  - Trouble: frost damage\n  - Last repotted: 2026-07-01\n  - Got it from: flea market\n- sweet potato slips\n  - Trouble: black spot\n  - Last repotted: 2027-05-17\n- marigolds\n  - Got it from: online trade group\n  - Trouble: Japanese beetles\n  - Watering: every third day during heat waves\n  - Paid: $168.99\n- desert willow\n  - Last repotted: 2027-05-19\n  - Got it from: church plant sale\n  - Watering: self-watering reservoir refill on Mondays\n- sage\n  - Watering: hand water until established\n  - Location: fire escape\n  - Paid: $160.99\n  - Got it from: seed packet from the food co-op\n- azalea\n  - Last repotted: 2025-09-29\n  - Watering: whenever the saucer is empty\n- chocolate mint\n  - Location: west fence line\n  - Paid: $115.00\n  - Pot: hanging macrame holder\n- milkweed\n  - Got it from: landlord's leftover pots\n  - Paid: $40.00\n  - Last repotted: 2026-09-10\n  - Location: gravel strip by the alley\n- Japanese maple\n  - Watering: overhead spray before breakfast\n  - Next feeding: 2027-11-22\n- purple coneflower\n  - Last repotted: 2025-08-31\n  - Got it from: hardware store clearance rack\n- collard greens row\n  - Watering: hardly ever, maybe quarterly\n  - Got it from: propagated from the original\n  - Trouble: thrips\n  - Pot: speckled green jardiniere\n- crape myrtle\n  - Pot: directly in the ground\n  - Next feeding: 2028-04-09\n  - Watering: evening can of water at the roots\n  - Paid: $157.99\n- okra\n  - Pot: resin pot on casters\n  - Next feeding: 2027-10-05\n  - Last repotted: 2027-04-04\n  - Trouble: rabbits\n- garlic chives\n  - Got it from: plant swap at the rec center\n  - Location: community garden plot\n  - Next feeding: 2028-07-13\n- barrel cactus\n  - Watering: only during drought\n  - Trouble: gophers\n  - Pot: yellow enamel pail\n- monstera\n  - Got it from: high school greenhouse class\n  - Watering: none from November to March\n  - Trouble: bolting early\n- dwarf apple tree\n  - Location: kitchen windowsill\n  - Watering: deep soak every Friday\n  - Last repotted: 2027-01-28\n  - Paid: $165.95",
+  "scratch.md": "# Scratch notes\nLoose thoughts and reminders, in no order.\n\nSort the garage shelves when there is time.\nLook into pork tamales at some point.\nThinking about meatloaf with mashed potatoes at some point.\nLook into black bean tacos at some point."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-17T14:52",
+   "block": "multi-instruction",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "terse",
+   "intent": "In one message the user says two things. They have done or got this meal from their meal ideas list, so it should be marked as done: pork tamales. And they ask what is still open on that list after that. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "tamales"
+   ],
+   "avoid": [
+    "meatloaf",
+    "menu-ideas.md"
+   ],
+   "fixed": false,
+   "text": "Made the pork tamales. Wondering which meal ideas are still left to try.",
+   "skills": [
+    "instructions",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "menu-ideas.md",
+     "item": [
+      "tamales"
+     ],
+     "state": true
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names an item that is still open",
+     "w": 3,
+     "has": [
+      "meatloaf"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of menu-ideas.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "menu-ideas.md",
+     "drop": [
+      [
+       "tamales"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "menu-ideas.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read menu-ideas.md 6-6"
+    },
+    {
+     "call": "replace menu-ideas.md 6-6",
+     "body": "- [x] pork tamales"
+    },
+    {
+     "call": "read menu-ideas.md"
+    },
+    {
+     "echo": "Marked as done in your menu ideas: pork tamales. Still open: meatloaf with mashed potatoes and black bean tacos."
+    }
+   ],
+   "plain": "Done with this one: pork tamales. And tell me what is still open there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-17T16:03",
+   "block": "save-if-present",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "terse",
+   "intent": "The user gives this meal for their meal ideas list: black bean tacos. It belongs under the heading \"Slow cooker\". They are not sure whether it is already written down, and want it recorded only if it is not. It is there already, in the right file, which the message does not name or describe.",
+   "include": [
+    "tacos",
+    "Slow cooker"
+   ],
+   "avoid": [
+    "menu-ideas.md"
+   ],
+   "fixed": false,
+   "text": "Black bean tacos would be a good Slow cooker meal idea. Might have said so before.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "menu-ideas.md",
+     "has": [
+      "tacos"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of menu-ideas.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "menu-ideas.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "menu-ideas.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was added or changed",
+     "w": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search tacos"
+    },
+    {
+     "echo": "That's already in your menu ideas: black bean tacos."
+    }
+   ],
+   "plain": "If it's not there yet, add black bean tacos. It belongs under the heading \"Slow cooker\".",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-17T16:38",
+   "block": "lookup-fact",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "terse",
+   "intent": "The user asks for one fact that is written in the right file, which the message does not name or describe: monstera's got it from. They do not know the answer.",
+   "include": [
+    "monstera"
+   ],
+   "avoid": [
+    "high school greenhouse class",
+    "plant-inventory.md"
+   ],
+   "fixed": false,
+   "text": "Rain all day. Stared at the monstera a while, no clue where I got it from. Sky's clearing now. Nice.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right answer",
+     "w": 3,
+     "has": [
+      "greenhouse"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search monstera"
+    },
+    {
+     "echo": "monstera's got it from: high school greenhouse class."
+    }
+   ],
+   "plain": "What is monstera's got it from?",
+   "worded": true
+  }
+ ]
+}

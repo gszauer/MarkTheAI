@@ -1,0 +1,282 @@
+{
+ "id": "m300-243",
+ "seed": 1066910480,
+ "now": "2026-09-03T15:22",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 13,
+  "length": 3,
+  "n_steps": 2,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "car-reference",
+   "home-reference",
+   "home-repairs",
+   "music-practice",
+   "plants",
+   "projects",
+   "running",
+   "shopping",
+   "sleep",
+   "tech-setup",
+   "watch-list",
+   "weight"
+  ]
+ },
+ "files": {
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\n**Sunshade**\nFolded behind the seat\n\n**Charging cable**\nConsole bin\n\n**Heated seats**\nLow setting only\n\n**Paper towels**\nCargo area\n\n**Wax**\nTwice a year\n\n**Rattle**\nHeat shield, harmless\n\n**Flashlight**\nConsole bin\n\n**Bike rack**\nHitch mount, 1.25 inch receiver",
+  "books-i-read.md": "# Books I Read\nA record of the books I have read with notes on each one.\n\n## Mapmaker of Moth Hollow\n- Read it: at the campsite\n- Finished: 2025-02-28\n\n## Embers in the Pecan Grove\n- Verdict: skimmed the middle\n- Recommended by: grandmother\n- Started: April 16\n- Finished: 2026-06-02\n\n## Sandhill Requiem\n- Read it: during jury duty\n- Started: September 5\n\n## Violinist of Switchback Canyon\n- Got it from: airport newsstand\n- Started: October 12\n- Finished: 2026-02-14\n\n## Catalog of Reluctant Neighbors\n- Paid: $92.49\n- Finished: 2026-02-24\n\n## Notes Toward a Slower Supper\n- Paid: $17.50\n- Got it from: borrowed from a coworker\n- Read it: on the commuter train\n\n## Budgeting for Wolves\n- Genre: craft how-to\n- Finished: 2026-06-08\n- Verdict: fine for a plane ride\n- Started: July 12\n\n## Tomorrow's Catfish\n- Got it from: little free library on the corner\n- Verdict: perfect ending\n- Recommended by: branch librarian\n\n## Pilgrims of the Laundromat\n- Started: February 14\n- Verdict: preachy\n\n## Bookbinder's Brother\n- Got it from: used bookstore downtown\n- Verdict: solid vacation paperback\n\n## Honest Guide to Compost and Grief\n- Genre: spirituality\n- Read it: at the beach\n- Paid: $79.50\n- Recommended by: gardening podcast\n\n## Tugboat Philosopher\n- Paid: $73.49\n- Verdict: underlined half of it\n\n## Dust Jacket Confessions\n- Started: May 10\n- Finished: 2024-10-14\n\n## Hail Damage Estimates\n- Verdict: beautiful sentences, thin plot\n- Genre: young adult\n- Recommended by: my supervisor\n- Started: October 18\n\n## Thirteen Bridges to Abilene\n- Genre: legal thriller\n- Verdict: will try the sequel\n- Got it from: publisher giveaway\n- Recommended by: rabbi",
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n- [ ] 2026-09-19: organize tool bench\n- [ ] 2026-09-27: sharpen mower blade\n- [ ] 2026-10-09: replace porch swing chain",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Tripod**\nHall closet floor\n\n**Earbuds**\nCharge on Mondays\n\n**Keyboard layout**\nUS English",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\n**Spare keys for the car**\nHook by the fridge\n\n**Potting soil**\nShed floor\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Pet carrier**\nBasement by the stairs\n\n**Board games**\nLiving room cabinet\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Paper towels**\nPantry, top shelf\n\n**Bird seed**\nMetal can in the garage\n\n**Cooler**\nGarage shelf above the bikes\n\n**Grill propane**\nSpare tank beside the shed\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Spare light bulbs**\nLaundry cabinet, second shelf\n\n**Iron and board**\nLaundry room behind the door\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Umbrellas**\nStand by the front door\n\n**Extension cords**\nOrange bin in the garage\n\n**Card table**\nBehind the couch\n\n**Luggage**\nAttic, far end",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n- [ ] documentary about hot air balloons\n- [ ] documentary about cheese makers\n- [ ] series on ancient ruins\n- [ ] drama about a college radio station\n- [x] documentary about typewriters\n- [ ] comedy about neighbors feuding\n- [ ] romance set in a bookstore\n- [ ] nature documentary on the Serengeti\n- [x] documentary about street food\n- [x] thriller about a stolen painting\n- [ ] documentary about skateboarding\n- [ ] documentary about street murals\n- [x] series about a small-town sheriff\n- [x] drama about a lottery winner\n- [ ] documentary about the desert at night\n- [ ] series about a law school class\n- [ ] drama about twin sisters\n- [ ] film about a mountain rescue\n- [ ] movie about a snow day\n- [ ] animated movie about a brave mouse\n- [ ] movie about a talking parrot\n- [ ] comedy about summer lifeguards\n- [x] holiday special with carolers\n- [ ] series about island veterinarians",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n## desert willow\n- Last repotted: 2024-12-08\n- Pot: fabric grow bag\n- Location: rooftop container garden\n\n## chocolate mint\n- Last repotted: 2026-03-12\n- Next feeding: 2027-08-18\n\n## sage\n- Trouble: rabbits\n- Watering: mist daily\n- Pot: mason jar of water\n- Last repotted: 2025-09-15\n\n## marigolds\n- Trouble: pale washed-out color\n- Next feeding: 2026-12-16\n- Got it from: hardware store clearance rack\n- Location: living room mantel\n\n## purple coneflower\n- Last repotted: 2024-12-21\n- Watering: after the moisture meter reads two\n- Got it from: estate sale\n- Location: foundation bed out front",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n- 2026-08-28 7:20 AM: run-through of the usual set, 20 min\n- 2026-08-28 8:55 AM: intonation work, 30 min\n- 2026-08-28 1:35 PM: half session with interruptions, 15 min\n- 2026-08-28 6:00 PM: practice before dinner, 10 min\n- 2026-08-28 9:10 PM: slow practice with clean notes, 80 min\n- 2026-08-28 9:15 PM: run-through with mistakes, 35 min\n- 2026-08-28 9:50 PM: intonation work, 25 min\n- 2026-08-29 6:10 AM: evening practice, 20 min\n- 2026-08-29 6:35 PM: old pieces from memory, 35 min\n- 2026-08-29 8:25 PM: favorite songs with no plan, 90 min\n- 2026-08-30 7:55 AM: evening practice, 40 min\n- 2026-08-30 8:10 AM: evening practice, 85 min\n- 2026-08-30 12:00 PM: next page of the technique book, 75 min\n- 2026-08-30 12:40 PM: practice in the garage, 85 min\n- 2026-08-30 3:40 PM: quick warm-up, 25 min\n- 2026-08-30 4:05 PM: review of last week's lesson material, 90 min\n- 2026-08-31 11:50 AM: run-through with mistakes, 15 min\n- 2026-08-31 3:45 PM: late practice kept quiet, 85 min\n- 2026-09-01 4:05 PM: review of last week's lesson material, 15 min\n- 2026-09-01 7:00 PM: timing work, 30 min\n- 2026-09-01 7:20 PM: cleanup of the ending, 85 min\n- 2026-09-02 12:15 PM: repertoire review, 65 min\n- 2026-09-02 2:20 PM: playing for the cat, 20 min",
+  "projects.md": "# Projects\nPersonal and home projects with status details for each.\n\n## water heater flush\n- Target date: 2027-04-22\n- Blocked by: wasp nest in the way\n\n## stair tread carpet\n- Tool needed: crowbar\n- Blocked by: kids' tournament season\n- Target date: 2027-08-26\n\n## pond liner\n- Spent so far: $90.00\n- Blocked by: tool rental booked up\n\n## sump battery backup\n- Spent so far: $99.00\n- Started: 2026-03-04\n- Next step: measure twice and order lumber\n- Tool needed: four-foot level",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-08-20 | run with a friend | 12.5 |\n| 2026-08-21 | birthday miles | 4.5 |\n| 2026-08-23 | run on icy sidewalks | 6.5 |\n| 2026-08-24 | jog with music | 10.5 |\n| 2026-08-26 | windy run | 13.0 |\n| 2026-08-26 | cold morning run | 10.0 |\n| 2026-08-26 | easy run | 5.0 |\n| 2026-08-27 | run and then stretching | 7.0 |\n| 2026-08-27 | evening jog in the park | 1.5 |\n| 2026-08-28 | jog around the block | 7.0 |\n| 2026-08-29 | evening jog in the park | 12.5 |\n| 2026-08-31 | solo run after missing the group | 9.0 |\n| 2026-09-02 | easy miles with no watch | 8.5 |",
+  "sleep-tracker.md": "# Sleep tracker\nHours slept and what the night was like.\n\n## 2026-08-29\n- late one again\n\n## 2026-08-30\n- in bed early and up early\n- hungry on waking\n- rough start but fine after\n- normal night\n\n## 2026-08-31\n- usual bedtime\n- lights out on time\n\n## 2026-09-01\n- better than the night before\n\n## 2026-09-02\n- yawning all afternoon",
+  "to-buy.md": "# To buy\nItems to get the next time someone goes shopping.\n\n1. plastic wrap\n2. fabric softener\n3. peaches\n4. kosher salt\n5. bagels\n6. tissues\n7. cotton swabs",
+  "weight-tracker.md": "# Weight tracker\nTracker for my weight over time.\n\n| Date | Pounds |\n|---|---|\n| 2026-08-28 | 160.3 |\n| 2026-08-29 | 159.9 |\n| 2026-08-30 | 159.9 |\n| 2026-09-01 | 159.3 |\n| 2026-09-02 | 159.3 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-03T15:22",
+   "block": "ramble-to-items",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "dictated",
+   "intent": "The user rambles: one long, wandering message about their day. Scattered through it are three separate repairs that belong on their repair list: replace pet door flap (for 2026-09-13); replace torn window screen (for 2026-09-26); replace cracked skylight seal (for 2026-09-05). They never ask for a list to be changed. Nothing else in the message is worth keeping.",
+   "include": [
+    "pet door",
+    "2026-09-13",
+    "window screen",
+    "2026-09-26",
+    "skylight",
+    "2026-09-05"
+   ],
+   "avoid": [
+    "fix-it.md"
+   ],
+   "fixed": false,
+   "text": "so today was um one of those days where I kept losing my train of thought and the first thing that hit me was the pet door flap needs replacing and that's for 2026-09-13 and then I was staring outside for a while watching the clouds and I saw the torn window screen which has to be replaced too that one's for 2026-09-26 and oh before it slips my mind again the cracked skylight seal needs replacing for 2026-09-05 and anyway the whole afternoon just kind of flew by you know",
+   "skills": [
+    "structure",
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"pet door\"",
+     "w": 3,
+     "file": "fix-it.md",
+     "has": [
+      "pet door"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "pet door carries the date 2026-09-13",
+     "w": 2,
+     "file": "fix-it.md",
+     "has": [
+      "pet door",
+      "2026-09-13"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"window screen\"",
+     "w": 3,
+     "file": "fix-it.md",
+     "has": [
+      "window screen"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "window screen carries the date 2026-09-26",
+     "w": 2,
+     "file": "fix-it.md",
+     "has": [
+      "window screen",
+      "2026-09-26"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"skylight\"",
+     "w": 3,
+     "file": "fix-it.md",
+     "has": [
+      "skylight"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "skylight carries the date 2026-09-05",
+     "w": 2,
+     "file": "fix-it.md",
+     "has": [
+      "skylight",
+      "2026-09-05"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "fix-it.md",
+     "has": [
+      [
+       "pet door",
+       "window screen",
+       "skylight"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of fix-it.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "fix-it.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "fix-it.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append fix-it.md",
+     "body": "- [ ] 2026-09-13: replace pet door flap\n- [ ] 2026-09-26: replace torn window screen\n- [ ] 2026-09-05: replace cracked skylight seal"
+    },
+    {
+     "echo": "Added to your fix-it list: replace pet door flap; replace torn window screen; replace cracked skylight seal."
+    }
+   ],
+   "plain": "What a day, I keep losing my train of thought. One thing hit me this morning: replace pet door flap (for 2026-09-13). Then, while I was staring out the window, another: replace torn window screen (for 2026-09-26). And before it slips my mind again: replace cracked skylight seal (for 2026-09-05). Anyway, the afternoon just flew by.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-03T15:54",
+   "block": "sort-list",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "dictated",
+   "intent": "The user wants the items on one of their lists put in alphabetical order, A to Z. Nothing is to be added or removed. They refer to the file to-buy.md.",
+   "include": [
+    "alphabetical",
+    "to-buy.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "and um the items in to-buy.md can you sort them so they're in alphabetical order like A to Z and don't add or take anything out just sort them",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "order",
+     "desc": "the items are in alphabetical order",
+     "w": 3,
+     "file": "to-buy.md",
+     "sequence": [
+      "bagels",
+      "cotton swabs",
+      "fabric softener",
+      "kosher salt",
+      "peaches",
+      "plastic wrap",
+      "tissues"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the header is kept",
+     "w": 2,
+     "guard": true,
+     "file": "to-buy.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item was lost or written twice",
+     "w": 3,
+     "guard": true,
+     "file": "to-buy.md",
+     "has": [
+      [
+       "bagels",
+       "cotton swabs",
+       "fabric softener",
+       "kosher salt",
+       "peaches",
+       "plastic wrap",
+       "tissues"
+      ]
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "to-buy.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "call": "read to-buy.md"
+    },
+    {
+     "call": "replace to-buy.md 4-10",
+     "body": "1. bagels\n2. cotton swabs\n3. fabric softener\n4. kosher salt\n5. peaches\n6. plastic wrap\n7. tissues"
+    },
+    {
+     "echo": "Sorted your to buy alphabetically, from bagels to tissues."
+    }
+   ],
+   "plain": "Please sort the items in to-buy.md alphabetically.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "m300-290",
+ "seed": 694609706,
+ "now": "2026-01-09T10:24",
+ "plan": {
+  "trap": "long-line-nearby",
+  "voice": "tired",
+  "start_files": 22,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "car-reference",
+   "errands",
+   "exercise",
+   "food",
+   "garden",
+   "home-repairs",
+   "learning-goals",
+   "medication",
+   "mood",
+   "packing",
+   "people",
+   "pets",
+   "reading-list",
+   "recipes",
+   "restaurants",
+   "tech-setup",
+   "to-dos",
+   "watch-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "book-journal.md": "# Book Journal\nMy journal of books read, one section per title.\n\n## Thirteen Bridges to Abilene\n- Recommended by: veterans' group\n- Paid: $35.49\n\n## Midwife's Motorcycle\n- Verdict: overhyped\n- Read it: at a library carrel\n- Started: August 16\n\n## Sandhill Requiem\n- Got it from: borrowed from a coworker\n- Genre: regional folklore\n- Started: June 29\n- Finished: 2024-04-11\n\n## Snowplow Driver's Lament\n- Paid: $14.99\n- Verdict: beautiful sentences, thin plot\n- Recommended by: my supervisor\n\n## Catalog of Reluctant Neighbors\n- Paid: $148.49\n- Started: May 19\n\n## Clockmaker's Stubborn Mule\n- Finished: 2025-06-21\n- Read it: at soccer practice\n\n## Mapmaker of Moth Hollow\n- Got it from: publisher giveaway\n- Read it: in the school pickup line\n- Started: January 14\n\n## Budgeting for Wolves\n- Finished: 2025-03-01\n- Verdict: slow start, strong finish\n\n## Trellis and the Thunderhead\n- Finished: 2025-08-26\n- Read it: while snowed in\n\n## Honest Guide to Compost and Grief\n- Recommended by: nobody, just liked the cover\n- Verdict: skimmed the middle\n- Finished: 2025-06-05\n\n## Last Drive-In at Pronghorn Flats\n- Read it: between fares in the cab\n- Got it from: union hall table\n- Started: July 25\n\n## Small Engines, Large Regrets\n- Paid: $74.99\n- Recommended by: gardening podcast\n- Got it from: hospital gift cart\n- Finished: 2025-07-10\n\n## Tomorrow's Catfish\n- Finished: 2024-03-13\n- Got it from: book club pick\n- Paid: $99.95\n\n## Dust Jacket Confessions\n- Read it: during night feedings\n- Recommended by: branch librarian\n- Paid: $134.49\n- Started: September 9\n\n## Pilgrims of the Laundromat\n- Read it: while recovering from surgery\n- Started: October 1\n- Got it from: e-reader daily deal\n- Paid: $54.00\n\n## Violinist of Switchback Canyon\n- Paid: $60.49\n- Started: February 3\n- Finished: 2024-05-12\n- Read it: on a long layover",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n## 2025-12-22\n- full tank for the week\n\n## 2025-12-23\n- gas at the slow pump\n\n## 2025-12-24\n- gas on the way to work\n\n## 2025-12-25\n- fill-up on the way back\n\n## 2025-12-26\n- gas\n\n## 2025-12-28\n- gas at the slow pump\n- gas with the rewards discount\n- gas\n\n## 2025-12-29\n- fuses and odds and ends\n\n## 2025-12-30\n- gas with the rewards discount\n- fill-up at the rest area\n\n## 2026-01-01\n- gas at the warehouse club\n- misc parts from the auto store\n- shop rags and hand cleaner\n\n## 2026-01-03\n- fill-up on the way back\n- gas on payday\n\n## 2026-01-04\n- fill-up before the holiday\n\n## 2026-01-06\n- gas in the rain\n- full tank for the week\n\n## 2026-01-08\n- gas at the slow pump",
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nRattle: Heat shield, harmless\nTrailer wiring: Four-pin flat connector\nSeat covers: Front pair, machine washable\nReusable bags: Cargo area, left side\nCar wash: Touchless only, monthly\nAir freshener: None, gives me a headache\nCruise control: Stalk on the right\nCup holder insert: Removes for cleaning\nFlashlight: Console bin\nLicense plate frame: Plain black\nWax: Twice a year\nDome light: Middle position\nRadio presets: Public station on one, classic country on two\nCharging cable: Console bin\nBumper sticker: Only the park pass decal\nPaper towels: Cargo area\nPhone mount: Vent clip, right of the wheel\nWindow tint: Factory only\nRear defrost: Shuts off after fifteen minutes",
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n## Seamus\n- Hobby: bonsai\n- Favorite food: gumbo\n- Met at: kids' swim lessons\n\n## Lucille\n- Works as: long-haul trucker\n- Birthday: January 11\n- Hobby: watercolor painting\n\n## Joost\n- Phone: 555-0140\n- Favorite food: injera with lentils\n- Works as: pharmacy technician\n- Hobby: model trains",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n- 2025-12-29 8:00 AM: regular prescription in the evening\n- 2025-12-29 7:45 PM: pills with a snack\n- 2025-12-29 8:35 PM: morning meds on schedule\n- 2025-12-30 10:10 AM: evening meds an hour late\n- 2025-12-30 1:50 PM: weekend dose after sleeping in\n- 2026-01-01 10:35 AM: vitamins with lunch\n- 2026-01-01 10:50 PM: noon dose\n- 2026-01-02 11:55 AM: evening meds an hour late\n- 2026-01-03 7:00 AM: travel-day pills\n- 2026-01-03 9:00 AM: pill with yogurt\n- 2026-01-05 10:20 AM: regular prescription in the morning\n- 2026-01-05 2:55 PM: everything taken on time\n- 2026-01-05 3:35 PM: dose when the alarm went off\n- 2026-01-06 6:30 PM: evening meds an hour late\n- 2026-01-07 5:40 PM: supplement with a snack\n- 2026-01-08 7:40 AM: evening pills\n- 2026-01-08 1:25 PM: pills at the kitchen counter",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n- sloppy joes\n  - Serves: 2\n  - Batch cost: $176.50\n  - Source: food bank newsletter\n- focaccia\n  - Occasion: playoff watch party\n  - Secret ingredient: soy sauce\n- granola\n  - Serves: 10\n  - Pairs with: vanilla ice cream\n- frybread\n  - Serves: 12\n  - Batch cost: $173.95\n  - Source: library cooking class\n  - Last made: 2024-05-31\n- coconut curry\n  - Batch cost: $76.99\n  - Serves: 8\n  - Pairs with: crusty bread\n- clam linguine\n  - Secret ingredient: nutritional yeast\n  - Serves: 6\n  - Batch cost: $117.99\n- deviled eggs\n  - Source: scout troop handout\n  - Serves: 5\n  - Secret ingredient: anchovy paste\n- elote salad\n  - Last made: 2025-01-06\n  - Serves: 9\n  - Cookware: air fryer\n- cinnamon rolls\n  - Serves: 4\n  - Source: stepdad's Sunday routine\n- pierogi filling\n  - Last made: 2024-07-20\n  - Occasion: tailgates\n  - Cookware: bundt pan\n- sweet potato pie\n  - Last made: 2025-02-05\n  - Occasion: Fourth of July cookout\n- oxtail stew\n  - Secret ingredient: toasted cumin seeds\n  - Occasion: New Year's Day\n  - Last made: 2025-08-22\n- dill pickles\n  - Batch cost: $162.49\n  - Pairs with: tortilla chips\n  - Serves: 7\n  - Cookware: toaster oven tray\n- carrot cake\n  - Last made: 2024-04-19\n  - Cookware: waffle iron\n  - Batch cost: $107.00\n  - Pairs with: baked beans\n- strawberry rhubarb jam\n  - Occasion: Eid al-Fitr\n  - Pairs with: steamed jasmine rice\n  - Last made: 2024-04-09\n  - Cookware: immersion blender\n- gingerbread loaf\n  - Cookware: rice cooker\n  - Last made: 2024-08-09\n  - Occasion: late-night cravings\n- falafel wraps\n  - Source: slow cooker manual\n  - Occasion: potlucks\n- split pea soup\n  - Batch cost: $143.95\n  - Pairs with: sparkling water with lemon\n  - Source: diner where I waited tables\n  - Serves: 11\n- chicken and dumplings\n  - Last made: 2024-05-14\n  - Cookware: loaf pan\n  - Serves: 3\n  - Pairs with: fresh salsa\n- tamale pie\n  - Serves: 10\n  - Secret ingredient: parmesan rind\n  - Batch cost: $25.99\n  - Pairs with: garlic toast\n- huevos rancheros\n  - Occasion: first cold snap of fall\n  - Serves: 5\n  - Source: mother-in-law's kitchen\n- pulled jackfruit sandwiches\n  - Occasion: game night\n  - Last made: 2025-10-03\n  - Cookware: mason jars\n  - Pairs with: apple cider\n- wild rice hotdish\n  - Secret ingredient: sherry vinegar\n  - Serves: 12\n- minestrone\n  - Source: PTA bake sale sheet\n  - Cookware: pizza stone\n  - Occasion: Friday fish fry",
+  "fitness.md": "# Fitness\nWorkouts and other physical activity, logged as I go.\n\n## 2026-01-05\n- open gym with friends\n- hike at the state park\n\n## 2026-01-06\n- chest and triceps\n\n## 2026-01-08\n- easy walk on the lunch break\n- moving boxes all afternoon",
+  "food-log.md": "# Food log\nWhat I eat each day, with times.\n\n## 2026-01-04\n- candy bar from the vending machine\n\n## 2026-01-05\n- black coffee and a glazed donut\n- chicken wings on game night\n- pork chops with applesauce\n\n## 2026-01-06\n- black coffee and a glazed donut\n\n## 2026-01-07\n- chicken wings on game night\n- candy bar from the vending machine\n\n## 2026-01-08\n- baked cod with lemon\n- pretzels and a pear\n- corn on the cob at the fair\n- teriyaki chicken bowl",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n- 2025-10-01 11:00 AM: general yard work\n- 2025-10-01 4:50 PM: planters rearranged on the porch and morning walk-through and yard waste to the curb and pots moved into the shade and hand watering the dry corner and bed edges tidied and spot watering in the heat and little bit of everything and shed tidying and watering before work and debris pickup after the storm and cleanup of spent plants and light cleanup and general watering and quick weeding and picking what was ripe and filling the watering cans and quick pass with the hoe and watering the new plantings and garden notes and planning and fence line cleanup and bucket of weeds to the bin and bags of clippings hauled out and deadwood pickup after the wind and watering the pots and puttering around the beds and general yard work and watering the hanging baskets and hose repair and quick look for pests\n- 2025-10-02 4:15 PM: few weeds pulled by hand\n- 2025-10-03 8:15 AM: harvest basket filled\n- 2025-10-05 6:40 AM: tying up loose stems\n- 2025-10-06 9:05 AM: light cleanup\n- 2025-10-07 5:35 PM: watering the new plantings\n- 2025-10-07 10:25 PM: quick pass with the hoe\n- 2025-10-08 9:05 AM: filling the watering cans\n- 2025-10-08 8:10 PM: glove and tool shopping\n- 2025-10-09 6:15 PM: spot watering in the heat\n- 2025-10-09 10:20 PM: bags of clippings hauled out\n- 2025-10-10 3:50 PM: spot watering in the heat\n- 2025-10-11 3:00 PM: evening watering\n- 2025-10-12 2:15 PM: general watering\n- 2025-10-13 10:30 PM: watering before work\n- 2025-10-15 7:50 AM: garden notes and planning\n- 2025-10-15 9:40 AM: sweeping the walkway\n- 2025-10-15 9:20 PM: general watering\n- 2025-10-17 3:45 PM: tidying of the beds\n- 2025-10-18 7:20 AM: pots moved into the shade\n- 2025-10-18 2:05 PM: general yard work\n- 2025-10-19 8:25 PM: fence line cleanup\n- 2025-10-21 12:40 PM: small cleanup by the shed\n- 2025-10-21 5:55 PM: plant labels rewritten\n- 2025-10-21 6:15 PM: tidying of the beds\n- 2025-10-22 7:10 AM: watering while on the phone\n- 2025-10-23 9:20 AM: quick look for pests\n- 2025-10-23 9:25 AM: pots moved into the shade\n- 2025-10-23 3:00 PM: general watering\n- 2025-10-23 3:35 PM: hose repair\n- 2025-10-23 3:50 PM: cleanup of spent plants\n- 2025-10-23 4:35 PM: tool cleanup\n- 2025-10-23 8:45 PM: sweeping the walkway\n- 2025-10-23 9:05 PM: few weeds pulled by hand\n- 2025-10-24 11:25 AM: watering before work\n- 2025-10-26 12:45 PM: watering while on the phone\n- 2025-10-26 5:05 PM: shed tidying\n- 2025-10-26 10:30 PM: few weeds pulled by hand\n- 2025-10-27 8:50 PM: quick weeding\n- 2025-10-29 6:15 AM: quick pass with the hoe\n- 2025-10-29 2:35 PM: yard waste to the curb\n- 2025-10-30 9:05 AM: evening watering\n- 2025-10-31 10:25 AM: hose repair\n- 2025-11-01 6:40 AM: cleanup of spent plants\n- 2025-11-03 12:20 PM: hose untangling and watering\n- 2025-11-05 7:10 PM: watering the new plantings\n- 2025-11-07 7:35 AM: short session before dark\n- 2025-11-08 12:30 PM: watering the pots\n- 2025-11-09 7:05 AM: cleanup of spent plants\n- 2025-11-09 1:30 PM: garden notes and planning\n- 2025-11-11 1:50 PM: bags of clippings hauled out\n- 2025-11-13 1:50 PM: general watering\n- 2025-11-13 4:15 PM: bed edges tidied\n- 2025-11-13 9:30 PM: quick pass with the hoe\n- 2025-11-14 12:30 PM: pots moved into the shade\n- 2025-11-14 5:35 PM: little bit of everything\n- 2025-11-15 10:05 AM: light cleanup\n- 2025-11-17 5:15 PM: glove and tool shopping\n- 2025-11-18 7:00 AM: small cleanup by the shed\n- 2025-11-19 3:00 PM: debris pickup after the storm\n- 2025-11-20 10:20 PM: short session before dark\n- 2025-11-21 2:40 PM: general watering\n- 2025-11-22 11:15 AM: cleanup of spent plants\n- 2025-11-22 6:55 PM: little bit of everything\n- 2025-11-23 6:00 AM: pots moved into the shade\n- 2025-11-24 10:40 PM: morning walk-through\n- 2025-11-25 2:15 PM: pots moved into the shade\n- 2025-11-27 7:00 AM: bucket of weeds to the bin\n- 2025-11-28 8:55 AM: twine and stakes restocked\n- 2025-11-29 11:55 AM: spot watering in the heat\n- 2025-11-29 10:50 PM: watering the hanging baskets\n- 2025-11-30 12:15 PM: watering after the dry spell\n- 2025-11-30 10:25 PM: garden notes and planning\n- 2025-12-02 4:10 PM: hose repair\n- 2025-12-03 11:50 AM: watering before work\n- 2025-12-03 2:30 PM: filling the watering cans\n- 2025-12-05 5:20 PM: bucket of weeds to the bin\n- 2025-12-07 6:10 AM: hose untangling and watering\n- 2025-12-09 11:05 AM: tool cleanup\n- 2025-12-09 12:40 PM: hose repair\n- 2025-12-09 5:40 PM: garden notes and planning\n- 2025-12-10 10:10 AM: light cleanup\n- 2025-12-11 11:00 AM: shed tidying\n- 2025-12-13 7:15 AM: few weeds pulled by hand\n- 2025-12-14 6:05 AM: general yard work\n- 2025-12-14 6:45 AM: tying up loose stems\n- 2025-12-15 7:55 PM: harvest basket filled\n- 2025-12-16 6:10 AM: quick pass with the hoe\n- 2025-12-17 1:30 PM: watering the hanging baskets\n- 2025-12-18 11:10 AM: picking what was ripe\n- 2025-12-18 3:10 PM: quick pass with the hoe\n- 2025-12-20 7:15 AM: small cleanup by the shed\n- 2025-12-20 8:15 AM: bags of clippings hauled out\n- 2025-12-20 2:35 PM: quick look for pests\n- 2025-12-21 7:00 AM: tidying of the beds\n- 2025-12-21 3:15 PM: evening watering\n- 2025-12-21 5:45 PM: fence line cleanup\n- 2025-12-23 10:25 PM: quick pass with the hoe\n- 2025-12-24 6:35 PM: little bit of everything\n- 2025-12-25 9:50 AM: quick pass with the hoe\n- 2025-12-26 4:45 PM: hand watering the dry corner\n- 2025-12-27 11:35 AM: bags of clippings hauled out\n- 2025-12-27 10:55 PM: walk-through to check on everything\n- 2025-12-28 6:25 AM: bucket of weeds to the bin\n- 2025-12-28 12:05 PM: filling the watering cans\n- 2025-12-28 4:55 PM: planters rearranged on the porch\n- 2025-12-29 9:05 AM: cleanup of spent plants\n- 2025-12-30 7:40 PM: general yard work\n- 2025-12-31 9:50 PM: garden notes and planning\n- 2026-01-01 10:50 AM: watering the new plantings\n- 2026-01-03 9:20 PM: walk-through to check on everything\n- 2026-01-04 10:05 AM: twine and stakes restocked\n- 2026-01-06 8:40 AM: debris pickup after the storm\n- 2026-01-06 9:05 PM: tool cleanup\n- 2026-01-07 6:20 PM: filling the watering cans\n- 2026-01-07 7:30 PM: yard waste to the curb\n- 2026-01-07 9:20 PM: watering after the dry spell\n- 2026-01-08 7:00 AM: twine and stakes restocked\n- 2026-01-08 11:30 AM: watering the new plantings\n- 2026-01-08 6:45 PM: hose untangling and watering",
+  "honey-do.md": "# Honey-do list\nFixes around the house to get to.\n\n- [x] clean bathroom fan grille\n- [x] sand rough spot on banister\n- [ ] touch up wall paint in den\n- [x] sharpen mower blade\n- [ ] clean ceiling vents\n- [ ] trim tree branch over roof\n- [ ] replace broken blind slats\n- [ ] organize tool bench\n- [ ] replace cracked flowerpot\n- [ ] fix loose shelf bracket in pantry\n- [ ] repaint rusty handrail\n- [x] replace burnt-out lamp bulb",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n- [x] milk a cow\n- [ ] learn to juggle\n- [x] see a covered bridge\n- [ ] walk across a suspension bridge\n- [ ] see a geyser erupt\n- [x] ride a tandem bicycle\n- [x] see a bald eagle in the wild\n- [ ] win a pie contest\n- [x] learn to two-step\n- [x] visit a ghost town",
+  "mood-journal.md": "# Mood journal\nJournal of my moods and what was behind them.\n\n- 2026-01-03 12:00 PM: decent\n- 2026-01-04 8:45 PM: all right\n- 2026-01-05 8:55 AM: slightly off\n- 2026-01-06 6:25 PM: better by evening\n- 2026-01-08 10:15 AM: neutral",
+  "movie-night.md": "# Movie night\nPicks for upcoming movie nights.\n\n- [x] kids' movie about a treehouse\n- [x] documentary about street murals\n- [x] series about island veterinarians\n- [ ] movie about a magician",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**Earbuds**\nCharge on Mondays\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**TV sleep timer**\nTwo hours\n\n**Photo editing**\nFree editor on the tower\n\n**Night light mode**\nWarm screen from dusk\n\n**Trackpad**\nTap to click enabled\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Charging station**\nNightstand, three-port brick\n\n**Video calls**\nTablet on its stand in the kitchen",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n- [ ] novel about a small-town librarian\n- [x] family saga set in the Ozarks\n- [x] history of rodeo\n- [x] biography of a suffragist\n- [ ] history of the county fair\n- [ ] mystery about a missing violin\n- [ ] novel about a traveling circus\n- [ ] history of American barns\n- [x] guide to tide pools of California\n- [x] memoir of growing up on a dairy farm\n- [ ] guide to knitting sweaters\n- [ ] book about honeybee decline\n- [ ] novel about a high school marching band\n- [ ] science book about volcanoes\n- [ ] children's book about a lost mitten\n- [ ] book on writing better emails\n- [ ] book about migrating monarch butterflies\n- [x] guide to composting at home\n- [ ] book on learning to sail\n- [ ] memoir of a line cook\n- [ ] book on the geology of canyons\n- [ ] primer on the stock market\n- [ ] book on the physics of music",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n- Fennel\n  - Last checkup: 2025-10-03\n  - Vet: Old Mill Road practice\n  - Sitter: vet tech who does house calls\n  - Age: 8\n- Radar\n  - Favorite spot: kitchen rug\n  - Kind: chihuahua\n  - Vet: Canyon Creek Pet Clinic\n  - Sitter: bird club volunteer\n- Sparrow\n  - Last checkup: 2025-08-06\n  - Vet: Harbor Street Veterinary\n  - Kind: leopard gecko\n- Mango\n  - Birthday: April 27\n  - Food: prescription urinary diet\n  - Sitter: babysitter\n- Zucchini\n  - Food: turkey stew topper\n  - Vet: Dr. Tran on Magnolia\n  - Favorite spot: sunny windowsill\n- Midnight\n  - Birthday: April 16\n  - Kind: blue heeler\n  - Sitter: coworker from the warehouse\n- Copper\n  - Kind: cockatiel\n  - Last checkup: 2024-08-04\n- Blueberry\n  - Last checkup: 2024-11-19\n  - Birthday: April 19\n- Yeti\n  - Favorite spot: empty bathtub\n  - Last checkup: 2025-02-02\n  - Age: 2\n  - Food: half a can of pate twice a day",
+  "restaurants.md": "# Restaurants\nPlaces I eat out, with notes on each.\n\n## Hogwallow Rib Joint\n- Last visit: 2025-10-28\n- Good for: holiday reservations\n- Usual order: lamb kebab platter\n\n## Lemongrass Porch\n- Typical bill: $170.00\n- Phone: 555-0111\n- Ask for: drive-up window\n- Usual order: drunken noodles\n\n## Olive Branch Meze\n- Good for: takeout on rainy days\n- Typical bill: $9.50\n- Ask for: banquette along the wall\n- Last visit: 2024-04-30\n\n## Peking Lantern Express\n- Cuisine: Polish\n- Usual order: carne asada burrito\n- Ask for: round table for eight\n\n## Sweetgrass Supper Club\n- Cuisine: Peruvian\n- Usual order: lumpia and pancit\n- Typical bill: $80.50\n\n## Frybread Stand\n- Phone: 555-0196\n- Last visit: 2025-06-13\n- Location: river walk\n\n## Copper Ladle\n- Usual order: fried catfish basket\n- Location: industrial park by the brewery\n\n## Dragonfly Thai Kitchen\n- Ask for: back room for groups\n- Cuisine: Hawaiian plate lunch\n- Last visit: 2025-04-15\n- Location: tiny house behind the church",
+  "stops.md": "# Stops to make\nPlaces I need to stop at this week.\n\n- [ ] pick up kids' snacks\n- [ ] buy tomato cages\n- [ ] pick up screws and nails\n- [ ] buy dish soap\n- [ ] buy sunscreen\n- [ ] buy windshield scraper\n- [ ] buy batteries\n- [x] buy fresh tortillas\n- [x] pick up a pie\n- [ ] pick up dog treats\n- [x] get cash from ATM\n- [ ] buy envelopes\n- [ ] buy wrapping paper\n- [ ] get duct tape\n- [x] get spare fuse\n- [ ] get shoelaces\n- [ ] pick up milk\n- [ ] buy charcoal\n- [ ] buy greeting cards\n- [ ] buy cough drops\n- [x] pick up bagels\n- [ ] buy light bulbs",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n## Home\n- [ ] review calendar for next week\n- [ ] pack gym bag\n\n## Family\n- [ ] mow lawn\n\n## Personal\n- [ ] stretch before bed\n- [x] shred old bank statements\n\n## Finances\n- [ ] scrub bathtub",
+  "timesheet.md": "# Timesheet\nHours I put into each piece of work.\n\n## 2026-01-02\n- questions from the crew\n- calendar cleanup\n- team meeting\n\n## 2026-01-04\n- small fixes\n- general maintenance\n\n## 2026-01-05\n- notes from the weekly sync\n\n## 2026-01-07\n- follow-up emails\n\n## 2026-01-08\n- project check-in\n- supply run",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n## Tech\n- [ ] jump rope tricks\n- [x] tennis serve\n- [ ] using a torque wrench\n- [ ] whistling a tune\n- [x] flower arranging\n- [ ] soap making\n\n## Outdoors\n- [ ] macrame plant hangers\n- [ ] basic car detailing\n- [x] keeping a daily journal\n- [ ] predicting weather from clouds\n- [ ] candle making\n\n## Hands-on\n- [ ] cutting kids' hair\n- [ ] telling a good joke\n- [ ] poaching an egg\n- [ ] naming constellations\n- [ ] remembering names\n\n## Music\n- [ ] painting a room\n- [ ] paddling a canoe\n- [ ] houseplant propagation\n- [x] brewing pour-over coffee\n- [ ] dog obedience training",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n## Documents\n- [ ] tablet\n- [ ] pocket knife\n- [ ] spare car key\n- [ ] guidebook\n\n## Toiletries\n- [ ] whistle\n- [ ] chewing gum\n- [ ] hair ties\n- [ ] wet wipes\n\n## Electronics\n- [x] boarding pass printout\n- [ ] notebook and pen\n- [ ] folding chairs\n- [ ] wristwatch\n\n## Clothes\n- [ ] pain reliever\n- [ ] clothesline\n- [ ] trekking poles\n- [ ] cotton swabs"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-01-09T10:24",
+   "block": "log-last-weekday",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "tired",
+   "intent": "Last Friday (the most recent Friday before today) the user had or did this garden task: fertilizer for the citrus pots. They say \"last Friday\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "citrus",
+    "last Friday"
+   ],
+   "avoid": [
+    "garden-log.md"
+   ],
+   "fixed": false,
+   "text": "Gave the citrus pots their fertilizer last Friday.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "garden-log.md",
+     "has": [
+      "citrus"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-01-02",
+     "w": 2,
+     "file": "garden-log.md",
+     "has": [
+      "citrus",
+      "2026-01-02"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "garden-log.md",
+     "has": [
+      "citrus"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of garden-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "garden-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "garden-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Fri"
+    },
+    {
+     "call": "append garden-log.md",
+     "body": "- 2026-01-02: fertilizer for the citrus pots"
+    },
+    {
+     "echo": "Saved to your garden log: fertilizer for the citrus pots, Friday 2026-01-02."
+    }
+   ],
+   "plain": "Last Friday I had this, please log it: fertilizer for the citrus pots.",
+   "worded": true
+  }
+ ]
+}

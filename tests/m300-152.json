@@ -1,0 +1,172 @@
+{
+ "id": "m300-152",
+ "seed": 1205715287,
+ "now": "2026-09-25T06:13",
+ "plan": {
+  "trap": "key-in-two-files",
+  "voice": "formal",
+  "start_files": 1,
+  "length": 0,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "errands",
+   "medication"
+  ]
+ },
+ "files": {
+  "med-tracker.md": "# Med tracker\nTracker for doses, one line each.\n\n## 2026-09-19\n- dose before the appointment\n- pills with toast\n- dose after brushing teeth\n- morning dose with food\n\n## 2026-09-21\n- noon dose\n\n## 2026-09-22\n- morning pills\n- evening meds an hour late\n- second dose of the day\n\n## 2026-09-23\n- pills at the kitchen counter\n\n## 2026-09-24\n- usual dose and nothing new",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-25T06:13",
+   "block": "lookup-absent-entry",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "formal",
+   "intent": "The user asks whether this errand is written down: get new license plate tags. It is not, and the user does not know that. They only ask; they do not ask for it to be added. The place to look is the right file, which the message does not name or describe.",
+   "include": [
+    "plate tags"
+   ],
+   "avoid": [
+    "saturday-errands.md"
+   ],
+   "fixed": false,
+   "text": "The traffic on the main road was unusually slow today, and I spent most of it looking at the bumpers ahead of me. That made me wonder whether the errand to get new license plate tags is something I have already told you about; do you have it from me? In any case, the roads cleared up nicely once the rain stopped. It is turning into a rather pleasant evening.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the entry is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10,
+     "loosened": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search plate tags"
+    },
+    {
+     "echo": "I don't see get new license plate tags in your saturday errands."
+    }
+   ],
+   "plain": "Do I have get new license plate tags written down?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-25T06:47",
+   "block": "log-yesterday",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "formal",
+   "intent": "Yesterday the user had or did this dose: ashwagandha capsule. They say \"yesterday\" and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "ashwagandha",
+    "yesterday"
+   ],
+   "avoid": [
+    "med-tracker.md"
+   ],
+   "fixed": false,
+   "text": "I must say, the evening news tonight was unusually dull. Oh, and I took an ashwagandha capsule yesterday.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"ashwagandha\"",
+     "w": 3,
+     "file": "med-tracker.md",
+     "has": [
+      "ashwagandha"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "ashwagandha sits under the heading 2026-09-24",
+     "w": 2,
+     "file": "med-tracker.md",
+     "heading": [
+      "2026-09-24"
+     ],
+     "has": [
+      "ashwagandha"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of med-tracker.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "med-tracker.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "med-tracker.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "read med-tracker.md 21-22"
+    },
+    {
+     "call": "insert med-tracker.md 22",
+     "body": "- ashwagandha capsule"
+    },
+    {
+     "echo": "Saved to your med tracker: ashwagandha capsule, Thursday 2026-09-24."
+    }
+   ],
+   "plain": "Yesterday I had this, please log it: ashwagandha capsule.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  }
+ ],
+ "revision": 5
+}

@@ -1,0 +1,524 @@
+{
+ "id": "m300-120",
+ "seed": 716585413,
+ "now": "2026-02-26T08:00",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 2,
+  "length": 120,
+  "n_steps": 6,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "food",
+   "home-repairs",
+   "mood",
+   "music-practice",
+   "packing"
+  ]
+ },
+ "files": {
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n- 2026-02-18 7:05 PM: half a grapefruit, 810 cal\n- 2026-02-19 8:30 PM: vegetable lo mein, 470 cal\n- 2026-02-21 6:55 AM: peach crisp with cream, 700 cal\n- 2026-02-22 6:45 PM: veggie burger with pickles, 320 cal\n- 2026-02-23 9:40 AM: garden salad with vinaigrette, 740 cal\n- 2026-02-23 5:00 PM: grilled chicken thighs with zucchini, 450 cal\n- 2026-02-23 8:20 PM: fruit cup from the cafeteria, 680 cal\n- 2026-02-24 2:05 PM: slice of banana bread, 160 cal\n- 2026-02-25 3:40 PM: potato casserole, 930 cal",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n## 2025-11-29\n- middling\n\n## 2025-11-30\n- touch low this afternoon\n- passable\n- low energy\n\n## 2025-12-02\n- feeling okay\n- touch low this afternoon\n\n## 2025-12-03\n- slightly tired\n\n## 2025-12-04\n- normal\n\n## 2025-12-06\n- on the quiet side\n\n## 2025-12-08\n- fine ordinary day\n- no complaints\n- middling\n\n## 2025-12-09\n- so-so\n\n## 2025-12-11\n- bit better than yesterday\n- slightly tired\n- good start and slow finish\n- quiet mood\n\n## 2025-12-12\n- good mood most of the day\n\n## 2025-12-13\n- passable\n- in a decent place\n- slightly better\n\n## 2025-12-14\n- medium\n\n## 2025-12-15\n- fairly even\n\n## 2025-12-16\n- low energy\n- feeling okay\n- bit low this morning\n\n## 2025-12-17\n- good mood most of the day\n\n## 2025-12-18\n- fairly even\n- normal\n\n## 2025-12-19\n- decent\n- somewhat tired but otherwise fine\n- good enough\n- same as usual\n\n## 2025-12-20\n- medium\n\n## 2025-12-21\n- pretty good\n- good start and slow finish\n\n## 2025-12-22\n- on the quiet side\n\n## 2025-12-23\n- unremarkable\n- in a decent place\n- mostly fine\n\n## 2025-12-24\n- no complaints\n\n## 2025-12-26\n- not great but not terrible\n- neutral\n- bit better than yesterday\n\n## 2025-12-27\n- normal\n- neutral\n- good mood most of the day\n\n## 2025-12-28\n- fair\n- unremarkable\n- fine ordinary day\n\n## 2025-12-29\n- mostly fine\n\n## 2025-12-31\n- good start and slow finish\n\n## 2026-01-01\n- kind of blah\n- on the quiet side\n\n## 2026-01-02\n- up and down\n- in a decent place\n\n## 2026-01-03\n- so-so\n\n## 2026-01-04\n- good mood most of the day\n- decent\n\n## 2026-01-05\n- fairly even\n\n## 2026-01-06\n- mostly fine\n\n## 2026-01-07\n- same as usual\n\n## 2026-01-08\n- good mood most of the day\n\n## 2026-01-09\n- hanging in there\n- bit low this morning\n- good enough\n\n## 2026-01-10\n- same as usual\n\n## 2026-01-11\n- fairly even\n\n## 2026-01-12\n- bit better than yesterday\n- slightly off\n\n## 2026-01-13\n- touch low this afternoon\n\n## 2026-01-14\n- kind of blah\n- even keel\n\n## 2026-01-15\n- unremarkable\n\n## 2026-01-17\n- even keel\n\n## 2026-01-18\n- mostly fine\n\n## 2026-01-19\n- passable\n\n## 2026-01-21\n- hard to say\n\n## 2026-01-22\n- plain day and plain mood\n\n## 2026-01-23\n- no complaints\n\n## 2026-01-24\n- good afternoon and flat evening\n\n## 2026-01-26\n- on the quiet side\n\n## 2026-01-27\n- bit low this morning\n\n## 2026-01-28\n- kind of blah\n\n## 2026-01-29\n- low energy\n\n## 2026-01-30\n- medium\n\n## 2026-02-01\n- pretty good\n- not great but not terrible\n\n## 2026-02-02\n- even keel\n- hard to say\n\n## 2026-02-03\n- feeling okay\n\n## 2026-02-05\n- hard to say\n\n## 2026-02-06\n- hanging in there\n\n## 2026-02-07\n- mostly fine\n- quiet mood\n- better by evening\n\n## 2026-02-08\n- on the quiet side\n- unremarkable\n\n## 2026-02-09\n- tolerable\n\n## 2026-02-11\n- quiet mood\n\n## 2026-02-12\n- better by evening\n- bit low this morning\n- okay overall\n- all right\n- okay overall\n- neutral\n- tolerable\n- good enough\n\n## 2026-02-13\n- slightly better\n- up and down\n\n## 2026-02-14\n- no complaints\n\n## 2026-02-15\n- decent\n\n## 2026-02-16\n- good start and slow finish\n\n## 2026-02-17\n- bit better than yesterday\n\n## 2026-02-18\n- better by evening\n\n## 2026-02-19\n- feeling okay\n\n## 2026-02-20\n- good enough\n\n## 2026-02-22\n- so-so\n\n## 2026-02-24\n- plain day and plain mood\n\n## 2026-02-25\n- low energy\n\n## 2026-02-26\n- skeptical after the team reorg\n- blue about the empty nest\n- jealous scrolling through vacation photos",
+  "house-projects.md": "# House projects\nRepair jobs waiting to be done at home.\n\n- [ ] 2026-03-07: restring clothesline\n- [ ] 2026-03-06: replace porch light bulb\n- [x] 2026-04-07: replace broken blind slats\n- [ ] 2026-03-21: anchor bookshelf to wall\n- [x] 2026-03-09: replace house numbers\n- [ ] 2026-03-25: replace burnt-out lamp bulb\n- [x] 2026-04-03: touch up wall paint in den\n- [ ] 2026-03-06: replace porch light bulb\n- [ ] 2026-02-27: replace hallway night-light\n- [ ] 2026-03-07: add felt pads to chair legs\n- [ ] 2026-03-20: repaint rusty handrail\n- [ ] 2026-03-03: tighten loose coat rack\n- [ ] 2026-03-07: restring clothesline\n- [ ] 2026-04-06: replace shower curtain rod",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n1. safety pins\n2. clothesline\n3. reusable tote\n4. wet wipes\n5. folding chairs",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n- 2026-02-09 7:05 PM: quick warm-up, 75 min\n- 2026-02-10 1:30 PM: longer weekend practice, 90 min\n- 2026-02-12 6:00 PM: practice after work, 35 min\n- 2026-02-14 3:15 PM: playing for fun, 65 min\n- 2026-02-14 7:45 PM: practice during nap time, 20 min\n- 2026-02-14 10:50 PM: lazy practice, 5 min\n- 2026-02-15 8:55 AM: lesson homework, 65 min\n- 2026-02-16 6:00 AM: rhythm clapping, 85 min\n- 2026-02-17 2:15 PM: practice with headphones on, 60 min\n- 2026-02-17 4:25 PM: evening practice, 10 min\n- 2026-02-17 7:50 PM: practice in the garage, 65 min\n- 2026-02-18 12:40 PM: quiet practice on the porch, 70 min\n- 2026-02-19 11:10 AM: morning practice, 90 min\n- 2026-02-19 1:20 PM: playing for fun, 80 min\n- 2026-02-19 7:00 PM: playing for the cat, 20 min\n- 2026-02-21 11:35 AM: old pieces from memory, 60 min\n- 2026-02-21 6:40 PM: half session with interruptions, 25 min\n- 2026-02-21 7:25 PM: practice during nap time, 5 min\n- 2026-02-23 9:45 AM: counting out loud, 20 min\n- 2026-02-24 7:00 AM: run-through with mistakes, 10 min\n- 2026-02-24 12:05 PM: tuning and a few songs, 35 min\n- 2026-02-24 12:10 PM: cleanup of the ending, 20 min\n- 2026-02-25 9:00 AM: intonation work, 25 min\n- 2026-02-26 6:35 AM: timpani tuning practice, 90 min\n- 2026-02-26 7:37 AM: ragtime left hand, 55 min\n- 2026-02-26 8:05 AM: tambourine and shaker patterns, 40 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-26T08:00",
+   "block": "lookup-count",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "dictated",
+   "intent": "The user asks how many check-ins are written down for today. They want a count, and name none of them. The answer is in their feelings (described in words, not by file name).",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "reorg",
+    "empty nest",
+    "jealous",
+    "feelings.md"
+   ],
+   "fixed": false,
+   "text": "um so in my feelings journal how many check-ins have I got down for today just the number is fine",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the count, 3",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:3|three)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-02-26"
+    },
+    {
+     "echo": "Your feelings has 3 for today, 2026-02-26: skeptical after the team reorg; blue about the empty nest; jealous scrolling through vacation photos."
+    }
+   ],
+   "plain": "How many check-ins do I have down for today in my feelings?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-26T08:08",
+   "block": "sort-list",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "dictated",
+   "intent": "The user wants the items on one of their lists put in alphabetical order, A to Z. Nothing is to be added or removed. They refer to their packing list (described in words, not by file name).",
+   "include": [
+    "alphabetical"
+   ],
+   "avoid": [
+    "packing.md"
+   ],
+   "fixed": false,
+   "text": "okay and my packing list could you like put everything on it in alphabetical order a to z don't add or drop anything",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "order",
+     "desc": "the items are in alphabetical order",
+     "w": 3,
+     "file": "packing.md",
+     "sequence": [
+      "clothesline",
+      "folding chairs",
+      "reusable tote",
+      "safety pins",
+      "wet wipes"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the header is kept",
+     "w": 2,
+     "guard": true,
+     "file": "packing.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item was lost or written twice",
+     "w": 3,
+     "guard": true,
+     "file": "packing.md",
+     "has": [
+      [
+       "clothesline",
+       "folding chairs",
+       "reusable tote",
+       "safety pins",
+       "wet wipes"
+      ]
+     ],
+     "min": 5,
+     "max": 5
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "packing.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "call": "read packing.md"
+    },
+    {
+     "call": "replace packing.md 4-8",
+     "body": "1. clothesline\n2. folding chairs\n3. reusable tote\n4. safety pins\n5. wet wipes"
+    },
+    {
+     "echo": "Sorted your packing list alphabetically, from clothesline to wet wipes."
+    }
+   ],
+   "plain": "Please sort the items in my packing list alphabetically.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-26T09:22",
+   "block": "total-day",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "dictated",
+   "intent": "The user asks for today's total minutes: the numbers of all of today's practice sessions, added up. They state no numbers themselves. The entries are in their practice journal (described in words, not by file name).",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "185",
+    "practice-journal.md"
+   ],
+   "fixed": false,
+   "text": "alright so my practice journal um what do today's sessions add up to in minutes like the total for today",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's total, 185",
+     "w": 3,
+     "has": [
+      [
+       "185",
+       "185.0",
+       "185.00"
+      ]
+     ],
+     "unit": "min"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-02-26"
+    },
+    {
+     "call": "calc 90 + 55 + 40"
+    },
+    {
+     "echo": "Today's total in your practice journal is 185 min, from 3 practice sessions."
+    }
+   ],
+   "plain": "What's my total minutes for today in my practice journal?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-26T10:32",
+   "block": "calc-no-files",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "dictated",
+   "intent": "The user imagines 12 boxes at 4.4 pounds each, and asks what that would come to altogether. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "12",
+     "twelve"
+    ],
+    [
+     "4.4"
+    ]
+   ],
+   "avoid": [
+    "52.8"
+   ],
+   "fixed": false,
+   "text": "hmm so I'm just wondering like if I were to ship 12 boxes and each one weighed 4.4 pounds what would that come to altogether",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 52.8",
+     "w": 3,
+     "has": [
+      [
+       "52.8",
+       "52.80"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 12 * 4.4"
+    },
+    {
+     "echo": "That comes to 52.8."
+    }
+   ],
+   "plain": "Suppose I shipped 12 boxes weighing 4.4 pounds each. What would the total weight be?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-26T10:43",
+   "block": "dedupe-list",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "dictated",
+   "intent": "The user has noticed that some of their repairs are written down more than once and wants each kept only once. They do not say which ones. They refer to their house projects (described in words, not by file name).",
+   "include": [
+    [
+     "twice",
+     "duplicate",
+     "double",
+     "more than once"
+    ]
+   ],
+   "avoid": [
+    "house-projects.md"
+   ],
+   "fixed": false,
+   "text": "so I was looking at my house projects and um some of the repairs are on there more than once can you clean that up so each one's only there one time",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the list holds this only once: restring clothesline",
+     "w": 3,
+     "file": "house-projects.md",
+     "has": [
+      "clothesline"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "the list holds this only once: replace porch light bulb",
+     "w": 3,
+     "file": "house-projects.md",
+     "has": [
+      "porch light"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of house-projects.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "house-projects.md",
+     "drop": [
+      [
+       "clothesline"
+      ],
+      [
+       "porch light"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "house-projects.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "read house-projects.md"
+    },
+    {
+     "call": "replace house-projects.md 16-16"
+    },
+    {
+     "call": "replace house-projects.md 11-11"
+    },
+    {
+     "echo": "Removed the duplicates from your house projects: 2026-03-06: replace porch light bulb, 2026-03-07: restring clothesline. Each is there once now."
+    }
+   ],
+   "plain": "Some of my repairs are written down twice in my house projects. Each should be there only once.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-26T10:45",
+   "block": "log-now",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "dictated",
+   "intent": "The user just now had or did this meal: stuffed bell peppers (120 cal). It is happening or just finished as they write, so they give no time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "bell peppers",
+    [
+     "120",
+     "120"
+    ]
+   ],
+   "avoid": [
+    "eating.md"
+   ],
+   "fixed": false,
+   "text": "mm so I just finished eating stuffed bell peppers and um turns out that was only 120 calories which is kind of wild",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "eating.md",
+     "has": [
+      "bell peppers"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-02-26",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "bell peppers",
+      "2026-02-26"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 10:45 AM",
+     "w": 1,
+     "file": "eating.md",
+     "has": [
+      "bell peppers",
+      "10:45 AM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 120",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "bell peppers",
+      "120"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of eating.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "eating.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "eating.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append eating.md",
+     "body": "- 2026-02-26 10:45 AM: stuffed bell peppers, 120 cal"
+    },
+    {
+     "echo": "Saved to your eating: stuffed bell peppers (120 cal)."
+    }
+   ],
+   "plain": "Just had this, please log it: stuffed bell peppers (120 cal).",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

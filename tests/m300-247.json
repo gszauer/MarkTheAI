@@ -1,0 +1,110 @@
+{
+ "id": "m300-247",
+ "seed": 1480289597,
+ "now": "2027-08-17T13:38",
+ "plan": {
+  "trap": "crowded-day",
+  "voice": "indirect-polite",
+  "start_files": 17,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "car-reference",
+   "exercise",
+   "expenses",
+   "food",
+   "garden",
+   "home-repairs",
+   "medication",
+   "party-planning",
+   "pets",
+   "plants",
+   "reading-list",
+   "reading-sessions",
+   "running",
+   "tech-setup",
+   "to-dos",
+   "weight"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n- 2027-08-03 7:25 AM: weights with a trainer, 105 min\n- 2027-08-05 8:45 AM: weekend hike with the scouts, 15 min\n- 2027-08-06 11:20 AM: playground time with the kids, 105 min\n- 2027-08-07 8:05 AM: leaf raking for exercise, 120 min\n- 2027-08-07 2:20 PM: cardio at the gym, 75 min\n- 2027-08-08 6:25 AM: evening walk around the block, 85 min\n- 2027-08-09 6:30 AM: easy walk on the lunch break, 90 min\n- 2027-08-11 4:00 PM: bike commute to work, 75 min\n- 2027-08-12 10:00 AM: low-impact cardio video, 35 min\n- 2027-08-12 5:45 PM: short hike to the overlook, 10 min\n- 2027-08-12 6:05 PM: back and biceps, 85 min\n- 2027-08-13 5:35 PM: easy swim with no clock, 105 min\n- 2027-08-14 3:40 PM: moving boxes all afternoon, 70 min\n- 2027-08-15 5:10 PM: morning walk with a neighbor, 70 min\n- 2027-08-15 7:20 PM: hill walk with poles, 30 min\n- 2027-08-16 6:45 AM: deep stretch before bed, 35 min\n- 2027-08-16 7:05 PM: deep stretch before bed, 100 min",
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n- Mapmaker of Moth Hollow\n  - Genre: memoir\n  - Verdict: underlined half of it\n  - Recommended by: daughter's English teacher\n  - Finished: 2026-01-02\n- Catalog of Reluctant Neighbors\n  - Read it: in the hammock\n  - Paid: $77.49\n- Carousel of Minor Saints\n  - Got it from: sister's hand-me-down box\n  - Paid: $81.00\n- Dust Jacket Confessions\n  - Paid: $15.00\n  - Recommended by: grandmother\n- Hail Damage Estimates\n  - Read it: between fares in the cab\n  - Recommended by: bookshop staff pick card\n- Tugboat Philosopher\n  - Finished: 2026-08-08\n  - Paid: $24.00\n  - Recommended by: yoga instructor\n- Honest Guide to Compost and Grief\n  - Verdict: laughed out loud\n  - Started: March 19\n  - Finished: 2026-12-04\n  - Got it from: college syllabus\n- Sandhill Requiem\n  - Recommended by: hiking buddy\n  - Finished: 2027-07-09\n  - Genre: food writing\n- Tomorrow's Catfish\n  - Verdict: lending it to everyone\n  - Genre: espionage thriller\n  - Got it from: audiobook app\n  - Started: December 16\n- Embers in the Pecan Grove\n  - Finished: 2026-12-19\n  - Recommended by: aunt in Milwaukee\n  - Verdict: gave up halfway\n- Notes Toward a Slower Supper\n  - Got it from: grandfather's attic\n  - Started: April 22\n- Violinist of Switchback Canyon\n  - Genre: narrative nonfiction\n  - Verdict: great narrator\n  - Got it from: base exchange\n  - Recommended by: cousin in the Navy\n- Trellis and the Thunderhead\n  - Recommended by: radio interview\n  - Paid: $112.99\n- Last Drive-In at Pronghorn Flats\n  - Recommended by: newspaper column\n  - Genre: parenting guide\n  - Paid: $111.50",
+  "books.md": "# Books\nBooks to pick up next.\n\n## Memoir\n- [x] history of the zipper\n- [ ] memoir of a line cook\n- [ ] story collection about night-shift workers\n- [ ] primer on the stock market\n- [ ] book of logic puzzles\n\n## Fiction\n- [ ] guide to home budgeting\n- [x] history of American barns\n- [ ] novel about rival florists\n- [ ] memoir of growing up on a dairy farm\n\n## How-to\n- [x] book on the geology of canyons\n- [x] novel set on a river barge\n- [ ] history of the county fair\n- [ ] novel about a small-town librarian\n\n## Science\n- [ ] short stories about suburban neighbors\n- [ ] book about migrating monarch butterflies\n- [x] essay collection on fatherhood\n- [ ] biography of a suffragist",
+  "calories.md": "# Calories\nMeals and snacks with their calorie counts.\n\n## 2027-08-16\n- spring rolls with peanut sauce\n- steamed rice and vegetables\n- ham and swiss on a roll",
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n1. replace trash can lid\n2. reglue loose wallpaper seam\n3. replace broken blind slats\n4. paint over water stain on ceiling\n5. repaint garden bench\n6. replace shower curtain rod\n7. add felt pads to chair legs",
+  "houseplants.md": "# Houseplants\nWhere each plant lives and what it needs.\n\n- crape myrtle\n  - Next feeding: 2028-07-04\n  - Last repotted: 2026-03-15\n- barrel cactus\n  - Trouble: deer nibbling\n  - Got it from: roadside stand\n- milkweed\n  - Location: hallway by the skylight\n  - Last repotted: 2026-12-30\n  - Next feeding: 2028-01-23\n  - Pot: concrete cylinder\n- sweet potato slips\n  - Watering: every nine days in winter\n  - Trouble: brown leaf tips\n  - Got it from: botanical garden gift shop\n- garlic chives\n  - Next feeding: 2028-08-30\n  - Watering: after the moisture meter reads two\n- brown turkey fig\n  - Location: whiskey barrel by the mailbox\n  - Last repotted: 2025-11-20\n  - Paid: $32.00\n- agave\n  - Paid: $96.99\n  - Got it from: free pile at the nursery\n  - Next feeding: 2027-12-12\n  - Pot: straw bale\n- zinnias\n  - Got it from: farmers market seedling table\n  - Paid: $127.99\n  - Watering: light sprinkle each morning\n- desert willow\n  - Next feeding: 2027-11-15\n  - Watering: only during drought\n- tulip bulbs\n  - Got it from: high school greenhouse class\n  - Trouble: Japanese beetles\n  - Next feeding: 2028-04-20\n- marigolds\n  - Next feeding: 2028-06-13\n  - Watering: three ice cubes each Wednesday\n  - Location: bathroom shelf\n  - Last repotted: 2025-09-24\n- azalea\n  - Watering: self-watering reservoir refill on Mondays\n  - Got it from: funeral arrangement\n  - Location: greenhouse bench\n  - Last repotted: 2025-10-17\n- dwarf apple tree\n  - Pot: copper kettle\n  - Got it from: office that was closing\n  - Location: trellis on the garage wall\n  - Paid: $60.99\n- sage\n  - Pot: mason jar of water\n  - Trouble: sunscald\n  - Watering: rain barrel when it has not rained\n  - Paid: $150.50\n- prickly pear\n  - Pot: wooden crate\n  - Paid: $30.49\n  - Last repotted: 2027-07-26\n  - Got it from: previous homeowner left it\n- okra\n  - Got it from: mail-order catalog\n  - Pot: white plastic self-waterer\n  - Location: rooftop container garden\n- black-eyed Susans\n  - Last repotted: 2026-11-25\n  - Pot: tire planter\n  - Trouble: spider mites\n  - Location: patio table\n- Japanese maple\n  - Next feeding: 2027-09-24\n  - Pot: peat starter cells\n  - Paid: $171.49\n  - Location: hanging basket by the back door\n- sunflowers\n  - Pot: cedar planter box\n  - Got it from: grandmother's yard\n  - Watering: whenever the saucer is empty",
+  "medication-log.md": "# Medication log\nEach dose I take, with the date.\n\n- 2027-08-06 8:45 AM: first dose from the new bottle\n- 2027-08-06 8:00 PM: dose with a full glass of water\n- 2027-08-07 1:20 PM: morning dose with food\n- 2027-08-07 3:15 PM: dose before the appointment\n- 2027-08-07 7:20 PM: bedtime dose\n- 2027-08-09 9:55 PM: travel-day pills\n- 2027-08-10 8:10 AM: weekend dose after sleeping in\n- 2027-08-10 1:10 PM: late dose after forgetting\n- 2027-08-12 5:00 PM: dose after brushing teeth\n- 2027-08-13 12:40 PM: morning pills\n- 2027-08-14 8:45 AM: tablet with dinner\n- 2027-08-15 4:30 PM: dose before bed\n- 2027-08-16 4:05 PM: dose taken with milk",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n## 2027-08-01\n- run with podcasts\n\n## 2027-08-02\n- run in the dark\n- evening jog in the park\n- run with a side stitch\n- run with a few pickups\n\n## 2027-08-03\n- run with a side stitch\n\n## 2027-08-04\n- run with a few pickups\n- run in new shoes\n\n## 2027-08-05\n- early run with deer sightings\n\n## 2027-08-06\n- cold morning run\n\n## 2027-08-08\n- jog while the kids napped\n- lazy loop\n\n## 2027-08-10\n- lazy loop\n\n## 2027-08-11\n- short jog on sore calves\n\n## 2027-08-12\n- relaxed run with a coworker\n\n## 2027-08-14\n- weekend long run\n- plain old miles\n- short run before work\n- short jog on sore calves\n- jog while the kids napped\n- run on vacation\n\n## 2027-08-15\n- birthday miles\n\n## 2027-08-16\n- steady run and nothing special",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\nMap app: Avoids tolls by default\nMusic library: Streaming playlists, downloads for flights\nTV sleep timer: Two hours\nRingtone: Default chime, vibrate at work\nCharging station: Nightstand, three-port brick\nScreen protector: Tempered glass, replaced in spring\nPrinter default: Double-sided, black and white\nDesk lamp: Dimmable, plugged into the monitor hub\nTV picture mode: Movie mode, motion smoothing turned off\nEarbuds: Charge on Mondays",
+  "party-checklist.md": "# Party checklist\nChecklist of things to do for the party.\n\n- [x] buy plastic cups\n- [ ] assign someone to greet at door\n- [ ] buy ketchup and mustard\n- [ ] buy extra toilet paper\n- [ ] wipe down patio furniture\n- [x] pick party date\n- [ ] buy forks and spoons\n- [ ] gather board games\n- [ ] chill drinks overnight\n- [x] post photos to family group\n- [x] unlock side gate\n- [ ] borrow warming trays\n- [x] set out hand towels\n- [ ] tidy guest bathroom\n- [x] set out sunscreen\n- [ ] brew sweet tea\n- [ ] choose menu\n- [ ] find speaker cable\n- [ ] wrap present\n- [ ] make extra ice",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n- Comet\n  - Vet: Tidewater Bird and Reptile\n  - Favorite spot: front stoop\n  - Age: 3\n  - Sitter: groomer who also boards\n- Nutmeg\n  - Birthday: July 12\n  - Kind: pit bull terrier\n- Tugboat\n  - Kind: chihuahua\n  - Birthday: October 15\n- Jellybean\n  - Favorite spot: fleece pouch\n  - Food: timothy hay and pellets\n- Snickerdoodle\n  - Favorite spot: sunny windowsill\n  - Vet: Dr. Abernathy near the fairgrounds\n  - Sitter: neighbor with the chickens\n- Pistachio\n  - Last checkup: 2027-07-01\n  - Birthday: October 10\n  - Age: 2\n- Copper\n  - Sitter: dog walker who comes at noon\n  - Last checkup: 2027-04-22\n  - Birthday: April 5\n  - Vet: Dr. Petrov at Northgate\n- Truffle\n  - Food: fresh-cooked beef delivery\n  - Sitter: babysitter\n- Sparrow\n  - Favorite spot: mudroom bench\n  - Sitter: elderly aunt\n  - Food: senior formula dry food\n  - Kind: tuxedo cat\n- Blueberry\n  - Food: mealworms and chopped collards\n  - Vet: Dr. Tran on Magnolia\n- Midnight\n  - Vet: shelter wellness program\n  - Favorite spot: hay loft\n- Fennel\n  - Food: seed mix with fresh greens\n  - Vet: Pine Barrens Veterinary Group\n  - Favorite spot: dog bed in the office\n- Pogo\n  - Last checkup: 2026-04-21\n  - Birthday: March 27\n- Bagel\n  - Food: large breed formula\n  - Birthday: May 6\n  - Last checkup: 2025-10-03\n  - Age: 12\n- Mango\n  - Favorite spot: shoulder perch\n  - Last checkup: 2025-11-24\n  - Food: bone broth over dry food\n- Pancake\n  - Age: 5\n  - Vet: Maplewood Cat Care\n- Smokey\n  - Birthday: December 29\n  - Kind: blue heeler\n  - Vet: Dr. Okonkwo at Prairie Paws\n  - Last checkup: 2027-01-23\n- Yeti\n  - Kind: betta fish\n  - Birthday: September 5\n  - Last checkup: 2026-05-08\n- Whiskers\n  - Food: canned tuna flavor\n  - Favorite spot: closet shelf\n  - Last checkup: 2026-10-30\n- Wasabi\n  - Vet: Canyon Creek Pet Clinic\n  - Kind: hedgehog\n  - Last checkup: 2025-11-08\n- Socks\n  - Food: half a can of pate twice a day\n  - Last checkup: 2027-06-02\n  - Sitter: mother-in-law\n  - Birthday: June 12\n- Gumbo\n  - Age: 10\n  - Food: hairball control dry mix\n  - Sitter: neighbor across the hall\n  - Favorite spot: driftwood branch",
+  "planting-notes.md": "# Planting notes\nNotes on what I plant and tend.\n\n## 2027-08-08\n- light cleanup\n- shed tidying\n- few weeds pulled by hand\n\n## 2027-08-09\n- puttering around the beds\n- tying up loose stems\n\n## 2027-08-10\n- plant labels rewritten\n\n## 2027-08-11\n- hand watering the dry corner\n\n## 2027-08-12\n- shed tidying\n- morning walk-through\n\n## 2027-08-13\n- yard waste to the curb\n\n## 2027-08-14\n- short session before dark\n\n## 2027-08-15\n- sweeping the walkway\n\n## 2027-08-16\n- tidying of the beds\n- general watering",
+  "reading.md": "# Reading\nRecord of my reading sessions.\n\n## 2027-08-14\n- slow going in a dense chapter\n- return to the book I set down\n\n## 2027-08-16\n- reading on the back steps\n- chapter during the kids' practice",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-07-10 | sandwich at the deli | 39.00 |\n| 2027-07-10 | iced tea on the drive | 203.75 |\n| 2027-07-10 | extra key cut at the kiosk | 164.50 |\n| 2027-07-10 | wool hat and gloves | 249.00 |\n| 2027-07-10 | small repair at the cobbler | 222.00 |\n| 2027-07-10 | tip jar at the cafe | 61.50 |\n| 2027-07-10 | picture frame | 91.75 |\n| 2027-07-12 | dinner out with the check split | 194.75 |\n| 2027-07-13 | toiletries for the trip | 91.50 |\n| 2027-07-14 | gift wrap and tape | 111.75 |\n| 2027-07-15 | reusable water bottle | 195.00 |\n| 2027-07-16 | ice cream for the kids | 62.00 |\n| 2027-07-18 | smoothie after the gym | 53.00 |\n| 2027-07-18 | picture frame | 88.75 |\n| 2027-07-18 | printer paper and ink | 197.00 |\n| 2027-07-18 | milk and bread run | 176.75 |\n| 2027-07-18 | printer paper and ink | 20.25 |\n| 2027-07-18 | snack from the vending machine | 27.50 |\n| 2027-07-19 | replacement umbrella | 168.00 |\n| 2027-07-19 | ice cream for the kids | 248.75 |\n| 2027-07-19 | tea and honey for a cold | 154.00 |\n| 2027-07-19 | cat litter | 136.75 |\n| 2027-07-19 | smoothie after the gym | 87.00 |\n| 2027-07-21 | small repair at the cobbler | 38.50 |\n| 2027-07-22 | small repair at the cobbler | 186.25 |\n| 2027-07-23 | card for a coworker | 217.75 |\n| 2027-07-23 | drinks with friends | 87.50 |\n| 2027-07-23 | milk and bread run | 91.50 |\n| 2027-07-23 | dinner out with the check split | 109.00 |\n| 2027-07-24 | souvenir magnet | 84.25 |\n| 2027-07-26 | gum and mints | 136.25 |\n| 2027-07-27 | souvenir magnet | 188.00 |\n| 2027-07-29 | breakfast at the diner | 148.75 |\n| 2027-07-31 | cash for the weekend | 49.25 |\n| 2027-08-01 | cleaning supplies | 171.50 |\n| 2027-08-03 | picture frame | 114.75 |\n| 2027-08-03 | toiletries for the trip | 215.25 |\n| 2027-08-04 | shoelaces and insoles | 168.50 |\n| 2027-08-04 | small repair at the cobbler | 203.25 |\n| 2027-08-05 | garage sale finds | 204.75 |\n| 2027-08-05 | souvenir magnet | 217.00 |\n| 2027-08-05 | few things at the dollar store | 140.50 |\n| 2027-08-06 | snack from the vending machine | 174.50 |\n| 2027-08-07 | online order of household things | 26.25 |\n| 2027-08-08 | donuts for the crew | 118.75 |\n| 2027-08-09 | printer paper and ink | 133.00 |\n| 2027-08-09 | magazine at the checkout | 36.25 |\n| 2027-08-09 | picture frame | 60.00 |\n| 2027-08-10 | drinks with friends | 179.00 |\n| 2027-08-10 | lunch out with coworkers | 189.75 |\n| 2027-08-10 | kitchen odds and ends | 34.00 |\n| 2027-08-11 | dinner out with the check split | 207.00 |\n| 2027-08-11 | school supplies | 160.25 |\n| 2027-08-11 | bowling with the grandkids | 232.00 |\n| 2027-08-11 | card for a coworker | 239.75 |\n| 2027-08-11 | donuts for the crew | 39.75 |\n| 2027-08-11 | wool hat and gloves | 43.00 |\n| 2027-08-11 | smoothie after the gym | 76.75 |\n| 2027-08-11 | shoelaces and insoles | 202.25 |\n| 2027-08-11 | odds and ends from the drugstore | 145.00 |\n| 2027-08-11 | kitchen odds and ends | 136.75 |\n| 2027-08-11 | dinner out with the check split | 139.75 |\n| 2027-08-12 | lunch out with coworkers | 6.00 |\n| 2027-08-12 | kitchen odds and ends | 72.50 |\n| 2027-08-13 | breakfast at the diner | 243.75 |\n| 2027-08-15 | picture frame | 230.75 |\n| 2027-08-15 | lunch out with coworkers | 110.00 |\n| 2027-08-15 | school supplies | 22.75 |\n| 2027-08-16 | school supplies | 155.75 |",
+  "task-list.md": "# Task list\nOpen tasks, checked off as they get done.\n\n- [x] empty vacuum canister\n- [ ] pay rent\n- [ ] pack gym bag",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\n**Bike rack**\nHitch mount, 1.25 inch receiver\n\n**Reusable bags**\nCargo area, left side\n\n**Air freshener**\nNone, gives me a headache\n\n**Headlights**\nLeave on auto\n\n**Cup holder insert**\nRemoves for cleaning\n\n**First aid pouch**\nGlove compartment\n\n**Seat covers**\nFront pair, machine washable",
+  "weight.md": "# Weight\nRecord of my weight by date.\n\n| Date | Pounds |\n|---|---|\n| 2027-08-06 | 149.9 |\n| 2027-08-07 | 149.3 |\n| 2027-08-08 | 149.7 |\n| 2027-08-09 | 149.7 |\n| 2027-08-10 | 150.1 |\n| 2027-08-11 | 150.5 |\n| 2027-08-12 | 151.3 |\n| 2027-08-13 | 150.7 |\n| 2027-08-14 | 151.5 |\n| 2027-08-15 | 152.3 |\n| 2027-08-16 | 152.1 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-17T13:38",
+   "block": "is-saved-yes",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "indirect-polite",
+   "intent": "The user asks whether this expense is already written down: bowling with the grandkids. They are not sure. It is: it is in the right file, which the message does not name or describe.",
+   "include": [
+    "bowling"
+   ],
+   "avoid": [
+    "spending-log.md"
+   ],
+   "fixed": false,
+   "text": "Forgive my rambling, but the light this evening has been quite lovely, all gold along the rooftops. If it is not too much trouble, I have been wondering whether I ever told you what I spent on bowling with the grandkids, as I truly cannot recall. The swallows have been swooping about the eaves as well. It is the sort of evening one wishes would last.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it is there",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|indeed|you did|you do|(?<!not )(?<!n't )(?<!n\u2019t )already|(?:it|that)(?: is|['\u2019]s) (?:there|in|on|down|logged|saved|listed|recorded|written|noted)|(?:is|was) (?:in your|on your|in the|on the|listed|logged|saved|recorded|written down)|(?:is|was) (?:number|item) \\d+ (?:in|on) (?:your|the)|not imagining|you(?:['\u2019]re| are) right|you(?:['\u2019]ve| have) (?:already )?(?:mentioned|told|said)|you (?:mentioned|told me)|found it|i (?:see|found) (?:it|that))\\b",
+     "not_re_first": "^\\W*(?:no|nope|not)\\b(?! (?:problem|worries|doubt|need))|(?:\\bnot|n['\u2019]t) (?:yet )?(?:in|on|there|listed|see|find|found|saved|logged|recorded|written|added|noted|mentioned)\\b|\\bno (?:record|entry|mention|sign|match)|\\b(?:couldn['\u2019]t|can['\u2019]t|cannot|could not|unable to) (?:find|see|locate)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search bowling"
+    },
+    {
+     "echo": "Yes, that's already in your spending log: bowling with the grandkids ($232.00), dated 2027-08-11."
+    }
+   ],
+   "plain": "Did I already write down bowling with the grandkids?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

@@ -1,0 +1,561 @@
+{
+ "id": "m300-039",
+ "seed": 1378593473,
+ "now": "2026-01-23T23:35",
+ "plan": {
+  "trap": "after-midnight",
+  "voice": "storyteller",
+  "start_files": 4,
+  "length": 15,
+  "n_steps": 7,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "food",
+   "home-repairs",
+   "learning-goals",
+   "packing",
+   "reading-sessions",
+   "weight"
+  ]
+ },
+ "files": {
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n- 2026-01-07 7:00 PM: reread of a favorite part, 57 pages\n- 2026-01-08 6:05 AM: reading in the bath, 65 pages\n- 2026-01-08 5:00 PM: another chapter down, 47 pages\n- 2026-01-09 8:45 AM: reading on my break, 79 pages\n- 2026-01-09 6:05 PM: start of a new book, 100 pages\n- 2026-01-11 3:40 PM: pages before work, 49 pages\n- 2026-01-12 7:35 AM: pages at the coffee shop, 89 pages\n- 2026-01-12 2:15 PM: rainy afternoon reading, 102 pages\n- 2026-01-13 6:45 PM: rainy afternoon reading, 99 pages\n- 2026-01-13 10:00 PM: middle chapters at a good pace, 75 pages\n- 2026-01-14 10:05 AM: reading until I dozed off, 58 pages\n- 2026-01-14 1:00 PM: reading past bedtime, 68 pages\n- 2026-01-15 10:50 AM: return to the book I set down, 80 pages\n- 2026-01-15 6:05 PM: prologue and first chapter, 43 pages\n- 2026-01-16 5:05 PM: introduction and preface, 70 pages\n- 2026-01-16 9:10 PM: pages in the waiting area, 75 pages\n- 2026-01-16 10:15 PM: quiet hour with a book, 119 pages\n- 2026-01-17 1:45 PM: reading by the window, 21 pages\n- 2026-01-18 9:00 AM: prologue and first chapter, 58 pages\n- 2026-01-18 4:20 PM: reading on the flight, 42 pages\n- 2026-01-18 9:25 PM: reading until I dozed off, 109 pages\n- 2026-01-19 6:55 AM: reread of a favorite part, 65 pages\n- 2026-01-20 5:55 PM: reading in the park, 93 pages\n- 2026-01-21 7:10 PM: reading under a blanket, 88 pages\n- 2026-01-22 6:50 AM: second look at the ending, 20 pages\n- 2026-01-22 7:55 AM: middle chapters at a good pace, 9 pages\n- 2026-01-22 8:00 AM: morning reading with coffee, 23 pages\n- 2026-01-22 9:40 AM: start of a new book, 59 pages\n- 2026-01-22 10:30 PM: pages in the waiting area, 95 pages\n- 2026-01-24 1:35 AM: history of the blues from the music shop, 79 pages\n- 2026-01-24 2:14 AM: commentary on the constitution, 115 pages\n- 2026-01-24 4:06 AM: book on training a puppy, 95 pages",
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n## 2026-01-17\n- peach crisp with cream\n- half a grapefruit\n\n## 2026-01-18\n- key lime pie slice\n- roast beef on a kaiser roll\n\n## 2026-01-19\n- bowl of grapes\n- fried catfish with hush puppies\n\n## 2026-01-20\n- sloppy joes\n\n## 2026-01-21\n- pork fried rice takeout\n\n## 2026-01-22\n- vanilla ice cream cone",
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n- [ ] 2026-01-24: replace flashlight batteries\n- [ ] 2026-02-11: sweep out garage\n- [ ] 2026-01-30: replace trash can lid\n- [ ] 2026-01-31: rehang fallen pantry shelf\n- [ ] 2026-03-04: add felt pads to chair legs\n- [ ] 2026-02-25: oil garden shears\n- [ ] 2026-01-25: replace hallway night-light\n- [ ] 2026-02-19: restock spare fuses\n- [ ] 2026-03-04: stain picnic table\n- [ ] 2026-02-11: replace stove burner drip pans\n- [x] 2026-02-04: trim tree branch over roof\n- [ ] 2026-02-13: replace burnt-out lamp bulb\n- [x] 2026-02-01: sand rough spot on banister\n- [ ] 2026-01-26: tighten loose stair railing\n- [ ] 2026-02-15: tighten loose bed frame bolts\n- [x] 2026-01-31: replace oven heating element\n- [x] 2026-02-09: patch drywall hole in hallway\n- [x] 2026-02-05: replace house numbers",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n- [ ] travel mug\n- [ ] sewing kit\n- [ ] face wash\n- [ ] pain reliever\n- [ ] tissues\n- [ ] safety pins\n- [ ] tablet\n- [ ] tarp\n- [x] reusable tote\n- [ ] allergy pills\n- [ ] spare car key\n- [x] clothesline\n- [ ] pocket knife\n- [x] trekking poles\n- [ ] tank tops\n- [x] slippers\n- [x] itinerary\n- [x] flying disc\n- [ ] toothpaste\n- [ ] whistle\n- [ ] wristwatch\n- [x] duct tape",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n1. soap making\n2. flower arranging\n3. jump rope tricks\n4. using a torque wrench\n5. origami cranes\n6. skipping stones\n7. basic car detailing\n8. splitting firewood\n9. cartwheels\n10. grilling steaks evenly\n11. bowling a hook\n12. ironing a dress shirt\n13. telling a good joke\n14. dog obedience training\n15. writing thank-you notes\n16. tying a bow tie\n17. throwing a curveball\n18. sketching faces\n19. predicting weather from clouds\n20. painting a room\n21. foraging edible mushrooms\n22. making pie crust\n23. macrame plant hangers\n24. carving a turkey\n25. tennis serve",
+  "weigh-ins.md": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2025-12-26 | 219.5 |\n| 2025-12-28 | 219.3 |\n| 2025-12-29 | 219.1 |\n| 2025-12-31 | 219.3 |\n| 2026-01-01 | 219.7 |\n| 2026-01-03 | 219.7 |\n| 2026-01-04 | 220.1 |\n| 2026-01-05 | 219.9 |\n| 2026-01-06 | 220.1 |\n| 2026-01-08 | 219.7 |\n| 2026-01-09 | 219.1 |\n| 2026-01-10 | 218.9 |\n| 2026-01-12 | 219.3 |\n| 2026-01-13 | 219.5 |\n| 2026-01-15 | 218.9 |\n| 2026-01-16 | 219.7 |\n| 2026-01-17 | 219.5 |\n| 2026-01-18 | 220.3 |\n| 2026-01-19 | 219.9 |\n| 2026-01-20 | 219.7 |\n| 2026-01-21 | 219.5 |\n| 2026-01-22 | 219.3 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-01-23T23:35",
+   "block": "days-until",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "storyteller",
+   "intent": "The user asks how many days it is from today until this repair is due: tighten loose stair railing. They do not say its date. It is written down, with its date, in the right file, which the message does not name or describe.",
+   "include": [
+    "railing"
+   ],
+   "avoid": [
+    "2026-01-26",
+    "January 26",
+    "fix-it.md"
+   ],
+   "fixed": false,
+   "text": "It's been drizzling all day and the street looks washed out. Oh, and I've been wondering how many days are left until tightening the loose stair railing comes due.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the entry, 3",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:3|three)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search railing"
+    },
+    {
+     "call": "date today to 2026-01-26"
+    },
+    {
+     "echo": "tighten loose stair railing is on 2026-01-26, which is 3 days from today."
+    }
+   ],
+   "plain": "How many days until tighten loose stair railing is due?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T00:16",
+   "block": "log-metric",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "storyteller",
+   "intent": "The user's weigh-in today came to 219.1 lb. They want today's reading recorded with the earlier ones, in a table of dates and numbers. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "219.1"
+    ]
+   ],
+   "avoid": [
+    "weigh-ins.md"
+   ],
+   "fixed": false,
+   "text": "Traffic was crawling on the way back, some kind of roadwork I think. Oh, and I stepped on the scale today: 219.1 lb.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "weigh-ins.md",
+     "has": [
+      "2026-01-24",
+      "219.1"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of weigh-ins.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "weigh-ins.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "weigh-ins.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append weigh-ins.md",
+     "body": "| 2026-01-24 | 219.1 |"
+    },
+    {
+     "echo": "Saved to your weigh-ins: 219.1 lb."
+    }
+   ],
+   "plain": "Today's weigh-in: 219.1 lb.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T01:11",
+   "block": "say-again",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "storyteller",
+   "intent": "The user mentions once more, in different words, the same thing they told the assistant in their previous message: 219.1 lb. It is not a second weigh-in. They are repeating themselves, as people do, and ask for nothing new.",
+   "include": [
+    [
+     "219.1"
+    ]
+   ],
+   "avoid": [
+    "weigh-ins.md"
+   ],
+   "fixed": false,
+   "text": "I know I only just told you this, but it's still on my mind: the scale read 219.1 lb today, the very same weigh-in.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "weigh-ins.md",
+     "has": [
+      "2026-01-24",
+      "219.1"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-01-24"
+    },
+    {
+     "echo": "Yes, that is already in your weigh-ins: 219.1 lb. I did not add it again."
+    }
+   ],
+   "plain": "Like I was saying a moment ago: 219.1 lb.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T01:59",
+   "block": "save-two-files",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "storyteller",
+   "intent": "In one message the user reports two unrelated things. One is a meal from earlier today, with no clock time: beef pho with extra basil. The other is a new item for their packing list: sundress. They name no file, list or log.",
+   "include": [
+    "beef pho",
+    "sundress"
+   ],
+   "avoid": [
+    "packing.md",
+    "eating.md"
+   ],
+   "fixed": false,
+   "text": "Two things have been rattling around since I got home. I ate beef pho with extra basil earlier today, and on a different subject, a sundress needs to go in my suitcase when I pack.",
+   "skills": [
+    "taking-notes",
+    "files",
+    "dates-times"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the meal",
+     "w": 3,
+     "file": "eating.md",
+     "has": [
+      "beef pho"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the item",
+     "w": 3,
+     "file": "packing.md",
+     "has": [
+      "sundress"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the meal sits under 2026-01-24",
+     "w": 2,
+     "file": "eating.md",
+     "heading": [
+      "2026-01-24"
+     ],
+     "has": [
+      "beef pho"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of eating.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "eating.md"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of packing.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "packing.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "eating.md",
+      "packing.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "append eating.md",
+     "body": "\n## 2026-01-24\n- beef pho with extra basil"
+    },
+    {
+     "call": "append packing.md",
+     "body": "- [ ] sundress"
+    },
+    {
+     "echo": "Saved to your eating: beef pho with extra basil. Added to your packing list: sundress."
+    }
+   ],
+   "plain": "Two things. From earlier today: beef pho with extra basil. And new: sundress.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T03:09",
+   "block": "lookup-which-line",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "storyteller",
+   "intent": "The user asks which line this skill is written on: foraging edible mushrooms. They want the line number. The entry is in their skill goals (described in words, not by file name).",
+   "include": [
+    "mushrooms",
+    "line"
+   ],
+   "avoid": [
+    "skill-goals.md"
+   ],
+   "fixed": false,
+   "text": "I'm going through my skill goals one at a time, so could you tell me which line foraging edible mushrooms is written on?",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the line number, 24",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:24)(?!(?!(?:st|nd|rd|th)\\b)\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search mushrooms"
+    },
+    {
+     "echo": "foraging edible mushrooms is on line 24 of skill-goals.md."
+    }
+   ],
+   "plain": "Which line of my skill goals has foraging edible mushrooms?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T04:23",
+   "block": "total-day",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "storyteller",
+   "intent": "The user asks for today's total pages: the numbers of all of today's reading sessions, added up. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "289",
+    "book-time.md"
+   ],
+   "fixed": false,
+   "text": "There's a nature documentary on in the background that I'm only half watching. Oh, and I'm curious how many pages I've read today in total, across all my reading.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's total, 289",
+     "w": 3,
+     "has": [
+      [
+       "289",
+       "289.0",
+       "289.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-01-24"
+    },
+    {
+     "call": "calc 79 + 115 + 95"
+    },
+    {
+     "echo": "Today's total in your book time is 289 pages, from 3 reading sessions."
+    }
+   ],
+   "plain": "What's my total pages for today?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T05:11",
+   "block": "clear-done",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "storyteller",
+   "intent": "The user wants every repair that is marked as done taken off their repair list. The ones that are still open stay. They refer to their fix-it list (described in words, not by file name).",
+   "include": [],
+   "avoid": [
+    "fix-it.md"
+   ],
+   "fixed": false,
+   "text": "A bunch of the repairs around here are finished and ticked off by now, and they're just cluttering things up. Go ahead and clear the done ones off my fix-it list, but leave whatever's still open.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "no ticked line remains",
+     "w": 3,
+     "file": "fix-it.md",
+     "re": "^\\s*[-*]\\s*\\[x\\]",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "drywall was removed, not just unticked",
+     "w": 2,
+     "file": "fix-it.md",
+     "has": [
+      "drywall"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "heating element was removed, not just unticked",
+     "w": 2,
+     "file": "fix-it.md",
+     "has": [
+      "heating element"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of fix-it.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "fix-it.md",
+     "drop": [
+      [
+       "[x]"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "fix-it.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read fix-it.md 1-21"
+    },
+    {
+     "call": "replace fix-it.md 19-21"
+    },
+    {
+     "call": "replace fix-it.md 16-16"
+    },
+    {
+     "call": "replace fix-it.md 14-14"
+    },
+    {
+     "echo": "Cleared 5 finished repairs from your fix-it list."
+    }
+   ],
+   "plain": "Clear out everything that's already ticked off in my fix-it list. Keep what's still open.",
+   "worded": true
+  }
+ ]
+}

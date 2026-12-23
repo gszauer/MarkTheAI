@@ -1,0 +1,192 @@
+{
+ "id": "m300-325",
+ "seed": 223257808,
+ "now": "2026-01-23T17:34",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 10,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "expenses",
+   "learning-goals",
+   "reading-list",
+   "recipes",
+   "running",
+   "sleep",
+   "watch-list",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "body-weight.md": "# Body weight\nDated record of my body weight.\n\n| Date | Pounds |\n|---|---|\n| 2026-01-17 | 154.3 |\n| 2026-01-18 | 153.9 |\n| 2026-01-19 | 154.7 |\n| 2026-01-21 | 154.3 |\n| 2026-01-22 | 155.1 |",
+  "books.md": "# Books\nBooks to pick up next.\n\n1. guide to home budgeting\n2. family saga set in the Ozarks\n3. thriller set on a cruise ship\n4. novel about rival florists\n5. guide to backpacking meals\n6. novel set on a river barge\n7. history of the telephone\n8. book on the physics of music\n9. guide to knitting sweaters\n10. poetry about city summers\n11. book about migrating monarch butterflies",
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n## pierogi filling\n- Occasion: lazy Saturday mornings\n- Serves: 10\n- Secret ingredient: maple syrup\n- Pairs with: braised cabbage\n\n## tamale pie\n- Secret ingredient: nutmeg\n- Batch cost: $9.99\n- Last made: 2025-11-11\n\n## frybread\n- Occasion: camping trips\n- Last made: 2024-05-13\n\n## focaccia\n- Source: scout troop handout\n- Cookware: deep pie plate\n- Last made: 2025-11-26\n\n## gingerbread loaf\n- Secret ingredient: brown butter\n- Cookware: comal\n\n## carrot cake\n- Occasion: New Year's Day\n- Batch cost: $109.95\n- Last made: 2024-11-14\n\n## dill pickles\n- Occasion: anniversary dinner\n- Source: video from a home cook\n\n## coconut curry\n- Batch cost: $147.95\n- Serves: 7\n- Secret ingredient: anchovy paste\n- Last made: 2024-09-01",
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\nGarage clearance: Fits only without the cargo box\nRattle: Heat shield, harmless\nChild locks: Off since the kids got older\nUmbrella: Under the passenger seat\nAir freshener: None, gives me a headache",
+  "miles.md": "# Miles\nMy running miles, logged after each run.\n\n## 2026-01-12\n- run and then stretching\n\n## 2026-01-13\n- run with a side stitch\n\n## 2026-01-14\n- evening jog in the park\n- evening jog in the park\n- morning jog\n\n## 2026-01-15\n- run in new shoes\n- rest-day whim run\n- run and then stretching\n\n## 2026-01-16\n- jog while the kids napped\n\n## 2026-01-17\n- short run before work\n- jog around the block\n- run with a side stitch\n- lazy loop\n- relaxed run with a coworker\n- relaxed run with a coworker\n\n## 2026-01-18\n- jog with music\n\n## 2026-01-19\n- run in new shoes\n\n## 2026-01-21\n- plain old miles\n\n## 2026-01-22\n- birthday miles",
+  "queue.md": "# Queue\nShows and films queued up to watch.\n\n- [ ] movie about a kite festival\n- [ ] documentary about the postal service\n- [ ] comedy about a pet psychic\n- [ ] comedy about summer lifeguards\n- [ ] series about a vet clinic\n- [ ] film about a mountain rescue\n- [x] comedy about a bad vacation\n- [ ] movie about a talking parrot\n- [x] series about a law school class\n- [x] film about a blizzard\n- [x] series about a suburban book club\n- [ ] documentary about street food\n- [ ] drama about a college radio station\n- [ ] sci-fi movie about a moon base\n- [ ] documentary about glaciers\n- [ ] film about a county fair\n- [ ] comedy about a family reunion\n- [x] kids' movie about a treehouse\n- [ ] drama about a lottery winner\n- [x] drama about a border town\n- [x] series about a newsroom",
+  "rest.md": "# Rest\nNotes on how each night of sleep went.\n\n- 2026-01-17 10:55 AM: refreshed in the morning, 6.5 hr\n- 2026-01-17 9:25 PM: bit short on sleep, 4.5 hr\n- 2026-01-18 2:10 PM: short night and a long day, 5.5 hr\n- 2026-01-19 2:35 PM: up and down for a while, 4.0 hr\n- 2026-01-19 5:55 PM: lots of clock checking, 4.0 hr\n- 2026-01-20 3:40 PM: light sleep, 5.5 hr\n- 2026-01-21 11:00 AM: late bedtime, 6.0 hr\n- 2026-01-22 8:30 AM: slow start to the day, 4.0 hr",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2026-01-12 | replacement umbrella | 105.00 |\n| 2026-01-14 | snack from the vending machine | 161.75 |\n| 2026-01-14 | small repair at the cobbler | 129.00 |\n| 2026-01-15 | wool hat and gloves | 223.75 |\n| 2026-01-16 | garage sale finds | 6.00 |\n| 2026-01-17 | school supplies | 91.75 |\n| 2026-01-19 | smoothie after the gym | 247.50 |\n| 2026-01-19 | toiletries for the trip | 178.50 |\n| 2026-01-20 | cleaning supplies | 194.75 |\n| 2026-01-20 | cat litter | 208.50 |\n| 2026-01-21 | milk and bread run | 157.75 |\n| 2026-01-22 | printer paper and ink | 183.75 |",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n## Music\n- [ ] carving a turkey\n- [ ] naming constellations\n\n## Outdoors\n- [ ] paddling a canoe\n\n## Languages\n- [ ] painting a room\n\n## Tech\n- [ ] jump rope tricks",
+  "work-reference.md": "# Work Reference\nHow things are done at work and who handles what.\n\nVending machine: Refunds from the receptionist\nFlu shots: Clinic visits each October\nLockers: Assigned on the first day\nWhiteboard markers: Supply cabinet, top shelf\nAnniversary awards: Given at the staff meeting\nAgenda items: To the chair ahead of time\nCopy paper: Storage closet by the copier\nMicrowave: Two in the break room\nCharity drive: Collection box in the lobby\nShredding: Locked bin in the copy room"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-01-23T17:34",
+   "block": "rename-file",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "dictated",
+   "intent": "The user wants one of their files renamed. The new file name is recipe-box.md, and they give it exactly. For the file as it is now, they refer to the file dinner-rotation.md.",
+   "include": [
+    "recipe-box.md",
+    "dinner-rotation.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "uh rename dinner-rotation.md to recipe-box.md please",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "recipe-box.md exists",
+     "w": 3,
+     "file": "recipe-box.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "dinner-rotation.md is gone",
+     "w": 3,
+     "file": "dinner-rotation.md"
+    },
+    {
+     "type": "line",
+     "desc": "recipe-box.md still holds the first line of the content",
+     "w": 2,
+     "file": "recipe-box.md",
+     "has": [
+      "## pierogi filling"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "recipe-box.md still holds the last line of the content",
+     "w": 2,
+     "file": "recipe-box.md",
+     "has": [
+      "- Last made: 2024-09-01"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dinner-rotation.md",
+      "recipe-box.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename dinner-rotation.md recipe-box.md"
+    },
+    {
+     "echo": "Renamed dinner-rotation.md to recipe-box.md."
+    }
+   ],
+   "plain": "New file name for dinner-rotation.md: recipe-box.md. Please rename it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-23T17:38",
+   "block": "not-in-notes",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "dictated",
+   "intent": "The user asks this about their own life: When is Mekdes's recital? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer.",
+   "include": [
+    "Mekdes"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "and um when is Mekdes's recital",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search Mekdes"
+    },
+    {
+     "echo": "I searched your notes and that isn't there."
+    }
+   ],
+   "plain": "When is Mekdes's recital?",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "id": "m300-089",
+ "seed": 215973950,
+ "now": "2027-03-15T07:45",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 5,
+  "length": 60,
+  "n_steps": 3,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "exercise",
+   "gift-ideas",
+   "party-planning",
+   "people"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-02-10 | balance exercises | 90 |\n| 2027-02-10 | group fitness class | 80 |\n| 2027-02-11 | family bike ride | 110 |\n| 2027-02-11 | gentle movement class | 75 |\n| 2027-02-12 | shoulder rehab bands | 70 |\n| 2027-02-12 | morning walk with a neighbor | 75 |\n| 2027-02-12 | playground time with the kids | 90 |\n| 2027-02-12 | back and biceps | 120 |\n| 2027-02-12 | walk to the store and back | 40 |\n| 2027-02-14 | moving boxes all afternoon | 90 |\n| 2027-02-14 | evening walk around the block | 40 |\n| 2027-02-14 | walk around the lake | 75 |\n| 2027-02-14 | quick stretch after waking up | 85 |\n| 2027-02-14 | family bike ride | 10 |\n| 2027-02-14 | karate class with the kids | 20 |\n| 2027-02-15 | morning walk with a neighbor | 75 |\n| 2027-02-16 | back and biceps | 75 |\n| 2027-02-17 | lower body session at the gym | 85 |\n| 2027-02-18 | arms and abs | 30 |\n| 2027-02-19 | active recovery walk | 120 |\n| 2027-02-20 | chest and triceps | 10 |\n| 2027-02-20 | mowing with the push mower | 60 |\n| 2027-02-21 | hike at the state park | 20 |\n| 2027-02-21 | neighborhood walk after dinner | 30 |\n| 2027-02-21 | upper body session at the gym | 15 |\n| 2027-02-22 | mowing with the push mower | 30 |\n| 2027-02-22 | glute bridges and clamshells | 45 |\n| 2027-02-23 | open gym with friends | 50 |\n| 2027-02-24 | back and biceps | 15 |\n| 2027-02-25 | quick stretch after waking up | 70 |\n| 2027-02-26 | hike at the state park | 90 |\n| 2027-02-27 | stroll on the beach | 75 |\n| 2027-02-28 | playground time with the kids | 110 |\n| 2027-03-01 | game of catch in the yard | 115 |\n| 2027-03-02 | arms and abs | 90 |\n| 2027-03-03 | shoulder rehab bands | 85 |\n| 2027-03-05 | posture exercises at the desk | 95 |\n| 2027-03-05 | open gym with friends | 95 |\n| 2027-03-05 | open gym with friends | 25 |\n| 2027-03-06 | warm-up and cooldown only | 10 |\n| 2027-03-06 | short hike to the overlook | 70 |\n| 2027-03-07 | morning walk with a neighbor | 35 |\n| 2027-03-08 | full-body lifting session | 120 |\n| 2027-03-08 | short hike to the overlook | 35 |\n| 2027-03-08 | back and biceps | 85 |\n| 2027-03-08 | upper body session at the gym | 70 |\n| 2027-03-09 | shoulder rehab bands | 60 |\n| 2027-03-09 | neighborhood walk after dinner | 85 |\n| 2027-03-10 | group fitness class | 25 |\n| 2027-03-10 | bike commute to work | 120 |\n| 2027-03-10 | open gym with friends | 115 |\n| 2027-03-10 | free weights at the rec center | 30 |\n| 2027-03-10 | open gym with friends | 85 |\n| 2027-03-10 | two walks with the dog | 30 |\n| 2027-03-10 | cardio at the gym | 50 |\n| 2027-03-10 | chest and triceps | 120 |\n| 2027-03-10 | deep stretch before bed | 30 |\n| 2027-03-11 | walk around the lake | 65 |\n| 2027-03-12 | two walks with the dog | 100 |\n| 2027-03-13 | posture exercises at the desk | 75 |\n| 2027-03-14 | hill walk with poles | 20 |\n| 2027-03-14 | stroll on the beach | 80 |",
+  "auto-expenses.md": "# Auto expenses\nWhat I spend on the car, by date.\n\n- 2027-03-07 6:30 PM: gas at the corner station\n- 2027-03-09 1:05 PM: top-up before the trip\n- 2027-03-11 8:55 AM: quick check at the garage\n- 2027-03-12 5:55 PM: air for the tires\n- 2027-03-12 10:30 PM: air for the tires\n- 2027-03-13 2:55 PM: fill-up across the state line\n- 2027-03-13 8:40 PM: fill-up at night\n- 2027-03-14 10:40 AM: air for the tires\n- 2027-03-14 12:45 PM: tank filled at the grocery station",
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n## Decorations\n- [ ] plan arrival time for honoree\n- [ ] pick party date\n- [ ] buy birthday crown\n- [ ] tidy guest bathroom\n\n## Day of\n- [ ] borrow warming trays\n- [ ] send thank-you texts after\n- [ ] buy ketchup and mustard\n\n## Guest list\n- [ ] find speaker cable\n- [ ] arrange carpools\n- [ ] set budget\n- [ ] wipe down patio furniture\n\n## Entertainment\n- [ ] make guest list\n- [ ] buy lighter for grill\n- [ ] slice watermelon",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n## Splurges\n- [ ] handwritten letter\n- [ ] picture frame\n- [ ] knit hat\n- [ ] playing cards\n- [ ] sunglasses\n- [ ] doormat\n\n## Stocking stuffers\n- [ ] bath bombs\n- [ ] sticker book\n- [ ] lip gloss\n- [ ] coloring book\n- [ ] mittens\n- [ ] flannel pajama set\n\n## Handmade\n- [ ] crossword book\n- [ ] tin of shortbread\n- [x] cutting board\n- [ ] throw pillow\n- [ ] coffee mug\n- [ ] photo album\n\n## Experiences\n- [x] scratch-off tickets\n- [ ] cozy sweater\n- [ ] birdhouse\n- [ ] popcorn tin\n- [ ] kite",
+  "people.md": "# People\nFacts about friends, family and other people I know.\n\n## Lashonda\n- Hobby: fly fishing\n- Works as: air traffic controller\n- Phone: 555-0116\n\n## Megan\n- Phone: 555-0131\n- Birthday: July 28\n- Works as: youth pastor\n- Allergic to: bee stings\n\n## Kennedy\n- Birthday: December 3\n- Lives in: Missoula\n- Works as: barber\n- Met at: freshman dorm\n\n## Alistair\n- Lives in: Queens\n- Birthday: February 15\n- Hobby: genealogy\n\n## Tahmina\n- Hobby: kayaking\n- Favorite food: cornbread\n- Works as: city bus mechanic\n\n## Seymour\n- Met at: pickup soccer\n- Favorite food: injera with lentils\n- Works as: court interpreter\n\n## Dalia\n- Met at: graduate seminar\n- Birthday: April 29\n- Allergic to: soy\n\n## Torsten\n- Birthday: October 7\n- Hobby: long-distance cycling\n- Met at: trivia night\n- Lives in: Scranton\n\n## Armando\n- Works as: software tester\n- Birthday: March 7\n\n## Haoran\n- Hobby: karaoke\n- Works as: freelance illustrator\n\n## Lerato\n- Lives in: Providence\n- Works as: dental hygienist\n- Phone: 555-0124\n\n## Claire\n- Phone: 555-0148\n- Works as: dairy farmer\n- Birthday: June 4\n- Favorite food: ramen\n\n## Xuan\n- Met at: summer camp\n- Lives in: Tulsa\n- Hobby: square dancing\n- Phone: 555-0144\n\n## Quentin\n- Met at: county fair\n- Lives in: Flagstaff\n\n## Dorothy\n- Favorite food: fish tacos\n- Works as: long-haul trucker\n- Phone: 555-0199\n\n## Priscilla\n- Lives in: Tucson\n- Birthday: May 23\n- Favorite food: jollof rice\n- Phone: 555-0140\n\n## Marcus\n- Allergic to: tree nuts\n- Lives in: Dayton\n\n## Aidan\n- Favorite food: kielbasa\n- Works as: hospice nurse\n- Met at: kids' swim lessons\n- Lives in: Anchorage\n\n## Thierry\n- Lives in: Burlington, Vermont\n- Birthday: February 21\n- Favorite food: split pea soup\n\n## Margot\n- Lives in: Chattanooga\n- Favorite food: gumbo\n- Hobby: metal detecting\n- Works as: welding instructor\n\n## Fatima\n- Phone: 555-0147\n- Allergic to: mango\n\n## Annette\n- Allergic to: codeine\n- Lives in: El Paso\n- Met at: bowling league"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-15T07:45",
+   "block": "difference",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "precise",
+   "intent": "The user asks how much more the minutes of one workout was than that of another: glute bridges and clamshells (the larger one) against karate class with the kids. They state neither number. Both are in the right file, which the message does not name or describe.",
+   "include": [
+    "clamshells",
+    "karate"
+   ],
+   "avoid": [
+    "activity.md"
+   ],
+   "fixed": false,
+   "text": "I am comparing two workouts: the glute bridges and clamshells session, and the karate class with the kids. The wind has been rattling the windows all morning, incidentally. What I would like to know is exactly how many more minutes the first one ran than the second.",
+   "skills": [
+    "calculator",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the difference, 25",
+     "w": 3,
+     "has": [
+      [
+       "25",
+       "25.0",
+       "25.00"
+      ]
+     ],
+     "unit": "min"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search clamshells"
+    },
+    {
+     "call": "search karate"
+    },
+    {
+     "call": "calc 45 - 20"
+    },
+    {
+     "echo": "glute bridges and clamshells (45 min) was 25 min more than karate class with the kids (20 min)."
+    }
+   ],
+   "plain": "What's the difference in minutes between glute bridges and clamshells and karate class with the kids?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-15T08:41",
+   "block": "move-item",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "precise",
+   "intent": "The user wants this gift taken off one list and put on another: flannel pajama set. They describe both lists in words, not by file name: from their gift ideas to their celebration. In the second list it goes under the heading \"Day of\".",
+   "include": [
+    "pajama",
+    "Day of"
+   ],
+   "avoid": [
+    "celebration.md",
+    "gift-ideas.md"
+   ],
+   "fixed": false,
+   "text": "Would you be able to move the flannel pajama set off my gift ideas list and onto my celebration list, placing it under the heading \"Day of\"?",
+   "skills": [
+    "files",
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is gone from the first list",
+     "w": 3,
+     "file": "gift-ideas.md",
+     "has": [
+      "pajama"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "new_line",
+     "desc": "the item is on the second list",
+     "w": 3,
+     "file": "celebration.md",
+     "has": [
+      "pajama"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it sits under the heading for Day of",
+     "w": 2,
+     "file": "celebration.md",
+     "heading": [
+      "Day of"
+     ],
+     "has": [
+      "pajama"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of gift-ideas.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "gift-ideas.md",
+     "drop": [
+      [
+       "pajama"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of celebration.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "celebration.md",
+     "drop": [
+      [
+       "pajama"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gift-ideas.md",
+      "celebration.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search pajama"
+    },
+    {
+     "call": "read gift-ideas.md 18-18"
+    },
+    {
+     "call": "replace gift-ideas.md 18-18"
+    },
+    {
+     "call": "read celebration.md 10-13"
+    },
+    {
+     "call": "insert celebration.md 13",
+     "body": "- [ ] flannel pajama set"
+    },
+    {
+     "echo": "Moved flannel pajama set from your gift ideas to your celebration."
+    }
+   ],
+   "plain": "Please move flannel pajama set from my gift ideas to my celebration. In the second list it goes under the heading \"Day of\".",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-15T08:49",
+   "block": "next-birthday",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "precise",
+   "intent": "The user asks how many days it is until Thierry's next birthday. They do not say the date. Thierry is in the right file, which the message does not name or describe, with the birthday written there as a month and a day.",
+   "include": [
+    "Thierry",
+    "birthday"
+   ],
+   "avoid": [
+    "February 21",
+    "2028-02-21",
+    "people.md"
+   ],
+   "fixed": false,
+   "text": "It is overcast again today, the third grey day in a row. Thierry has been on my mind, with the birthday approaching. To be precise, I am wondering how many days remain until it arrives.",
+   "skills": [
+    "date-tool",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the birthday, 343",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:343)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Thierry"
+    },
+    {
+     "call": "date today to 2028-02-21"
+    },
+    {
+     "echo": "Thierry's birthday is February 21. The next one is 2028-02-21, 343 days from today."
+    }
+   ],
+   "plain": "How many days until Thierry's birthday?",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

@@ -1,0 +1,240 @@
+{
+ "id": "m300-208",
+ "seed": 1994562608,
+ "now": "2026-10-01T12:03",
+ "plan": {
+  "trap": "month-boundary",
+  "voice": "rushed",
+  "start_files": 0,
+  "length": 8,
+  "n_steps": 3,
+  "actual_files": 0,
+  "trap_step": 0,
+  "topics": [
+   "gift-ideas",
+   "weight"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-01T12:03",
+   "block": "make-table",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "rushed",
+   "intent": "The user wants to start tracking their weigh-ins by date (pounds). They have never written them down before. Today's reading is 160.4 lb. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    [
+     "160.4"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "starting a day-by-day weigh-in log, never kept one before. pls stick today's on it: 160.4 lb, thx",
+   "skills": [
+    "files",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a line holds today's date and the number",
+     "w": 3,
+     "has": [
+      "2026-10-01",
+      [
+       "160.4"
+      ]
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the reading",
+     "w": 1,
+     "has": [
+      "2026-10-01",
+      [
+       "160.4"
+      ]
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make body-weight.md",
+     "body": "# Body weight\nDated record of my body weight.\n\n| Date | Pounds |\n|---|---|\n| 2026-10-01 | 160.4 |"
+    },
+    {
+     "echo": "Started body-weight.md with today's weigh-in: 2026-10-01, 160.4 lb."
+    }
+   ],
+   "plain": "I want to start tracking my weigh-ins day by day. Today's is 160.4 lb.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-01T13:15",
+   "block": "make-named",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "rushed",
+   "intent": "The user wants a new file called gifts.md for their gifts, with this as its first entry: hand-knit scarf.",
+   "include": [
+    "gifts.md",
+    "scarf"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "pls make a new file gifts.md for my gifts, first entry: hand-knit scarf. thx",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "gifts.md exists",
+     "w": 3,
+     "file": "gifts.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "gifts.md"
+    },
+    {
+     "type": "line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "file": "gifts.md",
+     "has": [
+      "scarf"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make gifts.md",
+     "body": "# Gifts\nPresents I am thinking of buying.\n\n- [ ] hand-knit scarf"
+    },
+    {
+     "echo": "Created gifts.md and added: hand-knit scarf."
+    }
+   ],
+   "plain": "Create gifts.md for my gifts and put this in it: hand-knit scarf.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-01T13:22",
+   "block": "recall-detail",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "rushed",
+   "intent": "The user asks what the last thing was that they had the assistant write down today. They do not say what it was.",
+   "include": [
+    [
+     "last",
+     "latest",
+     "most recent"
+    ]
+   ],
+   "avoid": [
+    "scarf"
+   ],
+   "fixed": false,
+   "text": "quick q, what was the last thing I had you jot down today? thx",
+   "skills": [
+    "recall"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the last thing that was saved",
+     "w": 3,
+     "has": [
+      "scarf"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The last thing you asked me to save today was: hand-knit scarf."
+    }
+   ],
+   "plain": "What was the last thing I asked you to save today?",
+   "worded": true
+  }
+ ]
+}

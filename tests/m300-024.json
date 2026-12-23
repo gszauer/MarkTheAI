@@ -1,0 +1,120 @@
+{
+ "id": "m300-024",
+ "seed": 1470530657,
+ "now": "2026-12-26T19:51",
+ "plan": {
+  "trap": "none",
+  "voice": "second-language",
+  "start_files": 17,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": 0,
+  "topics": [
+   "gift-ideas"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-26T19:51",
+   "block": "make-with-items",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "second-language",
+   "intent": "The user has no gift list yet and wants one made, with these three gifts on it: recipe box with family recipes, insulated travel mug and movie theater gift card. They do not say what the file should be called.",
+   "include": [
+    "recipe box",
+    "travel mug",
+    "movie theater"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I have not yet any gift list, so start one for me and throw on it these three: recipe box with family recipes, insulated travel mug and movie theater gift card.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "each item has a line of its own",
+     "w": 3,
+     "has": [
+      [
+       "recipe box",
+       "travel mug",
+       "movie theater"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: recipe box with family recipes",
+     "w": 2,
+     "has": [
+      "recipe box"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: insulated travel mug",
+     "w": 2,
+     "has": [
+      "travel mug"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: movie theater gift card",
+     "w": 2,
+     "has": [
+      "movie theater"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make presents.md",
+     "body": "# Presents\nThings that would make good presents.\n\n1. recipe box with family recipes\n2. insulated travel mug\n3. movie theater gift card"
+    },
+    {
+     "echo": "Made presents.md with three gifts: recipe box with family recipes, insulated travel mug and movie theater gift card."
+    }
+   ],
+   "plain": "Please make me a gift list with these on it: recipe box with family recipes, insulated travel mug and movie theater gift card.",
+   "worded": true
+  }
+ ]
+}

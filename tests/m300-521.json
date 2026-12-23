@@ -1,0 +1,111 @@
+{
+ "id": "m300-521",
+ "now": "2031-06-24T14:38",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_cell"
+  ],
+  "person": "Hana, a night porter living in a terraced house in a northern city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "doorstep-bakes.md": "# Hana's doorstep bakes\nOrders for the bakes I make in my terraced house in Leeds between night porter shifts.\n\n| Who ordered | What I'm baking |\n|---|---|\n| Nadia from next door | Orange and cardamom loaf |\n| Kev on reception | Ginger biscuits for the night desk |\n| Mo at the corner shop | Date and walnut loaf |\n| Leanne from the laundrette | Jam tarts for her dad |\n| Ruth from the choir | Lemon drizzle cake |\n| Sam at number twelve | Cheddar and chive scones |\n| Asha from work | Chocolate buns for her leaving do |\n| Mrs Bell across the street | Apple crumble cake |",
+  "spare-room-curtains.md": "# Spare room curtains\nMeasurements and reminders for putting up curtains so I can sleep after a shift.\n\n- Window recess is 112 cm wide.\n- The old rail is still behind the wardrobe.\n- Ask Niall if I can borrow his step stool.\n- Look for a thick pair at the Kirkgate Market fabric stall."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2031-06-24T14:38",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my doorstep bakes page, put Nadia and Imran as the customers for the cardamom order.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| Nadia and Imran | Orange and cardamom loaf |: there",
+     "w": 3,
+     "file": "doorstep-bakes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bnadia)(?=[^|]*\\bimran)[^|]*\\|(?=[^|]*\\borange)(?=[^|]*\\bcardamom)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Nadia from next door | Orange and cardamom loaf |: no longer there",
+     "w": 3,
+     "file": "doorstep-bakes.md",
+     "re": "^\\s*\\|\\s*Nadia\\ from\\ next\\ door\\s*\\|\\s*Orange\\ and\\ cardamom\\ loaf\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "doorstep-bakes.md has 10 list and table lines",
+     "w": 2,
+     "file": "doorstep-bakes.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 10,
+     "max": 10,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "doorstep-bakes.md",
+     "patterns": [
+      "^\\s*\\|\\s*Who\\ ordered\\s*\\|\\s*What\\ I'm\\ baking\\s*\\|\\s*$",
+      "^\\s*\\|(?=[^|]*\\bnadia)(?=[^|]*\\bimran)[^|]*\\|(?=[^|]*\\borange)(?=[^|]*\\bcardamom)[^|]*\\|\\s*$",
+      "^\\s*\\|\\s*Kev\\ on\\ reception\\s*\\|\\s*Ginger\\ biscuits\\ for\\ the\\ night\\ desk\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Mo\\ at\\ the\\ corner\\ shop\\s*\\|\\s*Date\\ and\\ walnut\\ loaf\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Leanne\\ from\\ the\\ laundrette\\s*\\|\\s*Jam\\ tarts\\ for\\ her\\ dad\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Ruth\\ from\\ the\\ choir\\s*\\|\\s*Lemon\\ drizzle\\ cake\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Sam\\ at\\ number\\ twelve\\s*\\|\\s*Cheddar\\ and\\ chive\\ scones\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Asha\\ from\\ work\\s*\\|\\s*Chocolate\\ buns\\ for\\ her\\ leaving\\ do\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Mrs\\ Bell\\ across\\ the\\ street\\s*\\|\\s*Apple\\ crumble\\ cake\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "doorstep-bakes.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read doorstep-bakes.md"
+    },
+    {
+     "call": "replace doorstep-bakes.md 6-6",
+     "body": "| Nadia and Imran | Orange and cardamom loaf |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

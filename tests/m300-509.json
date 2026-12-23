@@ -1,0 +1,102 @@
+{
+ "id": "m300-509",
+ "now": "2026-09-11T08:36",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "c_donesec"
+  ],
+  "person": "Gus, a pharmacist living in an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "north-cove-picnic.md": "# Saturday Picnic at North Cove\nGus's to-do list for a picnic with his sister Mara on Alder Island.\n\n- [x] Pick up two crab rolls from Nessa after the pharmacy closes\n- [ ] Fill the blue flask with lemon tea\n- [ ] Pack the old sailcloth to sit on\n- [x] Text Mara to meet by the North Cove steps at 1:15 PM",
+  "pharmacy-door.md": "# Pharmacy Door\nNotes on the latch at the Alder Island pharmacy.\n\n- The latch sticks worse after a damp night.\n- Jo has the spare key in the till drawer.\n- Len can look at it on 2026-09-15 at 8:30 AM.\n- Leave the side door unlocked while he's there.",
+  "mums-radio.md": "# Mum's Radio\nDetails for getting Mum's kitchen radio fixed.\n\n- It's the cream one with the cracked dial.\n- The sound cuts out when she turns the volume up.\n- Iona at the repair shop said to bring the plug too.\n- Mum wants it back before the Sunday choir broadcast."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-11T08:36",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my North Cove picnic list, can you move the ticked-off bits to a Done section at the bottom?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "## Done: there",
+     "w": 3,
+     "file": "north-cove-picnic.md",
+     "re": "^\\s*#{1,3}\\s*Done\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "north-cove-picnic.md has 4 list and table lines",
+     "w": 2,
+     "file": "north-cove-picnic.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "north-cove-picnic.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Fill\\ the\\ blue\\ flask\\ with\\ lemon\\ tea\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Pack\\ the\\ old\\ sailcloth\\ to\\ sit\\ on\\s*$",
+      "^\\s*#{1,3}\\s*Done\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Pick\\ up\\ two\\ crab\\ rolls\\ from\\ Nessa\\ after\\ the\\ pharmacy\\ closes\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Text\\ Mara\\ to\\ meet\\ by\\ the\\ North\\ Cove\\ steps\\ at\\ 1:15\\ PM\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "north-cove-picnic.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read north-cove-picnic.md"
+    },
+    {
+     "call": "insert north-cove-picnic.md 6",
+     "body": "\n## Done\n- [x] Pick up two crab rolls from Nessa after the pharmacy closes"
+    },
+    {
+     "call": "replace north-cove-picnic.md 4-4"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

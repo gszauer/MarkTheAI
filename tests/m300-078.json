@@ -1,0 +1,320 @@
+{
+ "id": "m300-078",
+ "seed": 1055053109,
+ "now": "2026-08-29T18:03",
+ "plan": {
+  "trap": "no-header-file",
+  "voice": "unsure",
+  "start_files": 6,
+  "length": 3,
+  "n_steps": 4,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "home-reference",
+   "home-repairs",
+   "symptoms",
+   "tech-setup",
+   "work-log"
+  ]
+ },
+ "files": {
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nBumper sticker: Only the park pass decal\nWax: Twice a year\nSunshade: Folded behind the seat\nRear defrost: Shuts off after fifteen minutes\nLicense plate frame: Plain black\nSeat memory: Position one is mine",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n- 2026-08-15 1:40 PM: rough morning\n- 2026-08-16 8:30 AM: general run-down feeling\n- 2026-08-17 11:40 AM: same spot as before\n- 2026-08-17 6:20 PM: mild but annoying\n- 2026-08-18 6:50 PM: nothing major\n- 2026-08-19 2:15 PM: lingering from last week\n- 2026-08-19 8:20 PM: mild all afternoon\n- 2026-08-20 10:20 AM: better after water\n- 2026-08-20 11:45 AM: fine again by evening\n- 2026-08-20 4:05 PM: woke me up once\n- 2026-08-21 10:15 AM: mild and barely noticed\n- 2026-08-21 2:45 PM: minor aches\n- 2026-08-21 3:25 PM: under the weather\n- 2026-08-21 4:40 PM: fine again by evening\n- 2026-08-22 1:30 PM: gone after a nap\n- 2026-08-23 6:25 PM: general run-down feeling\n- 2026-08-24 9:50 AM: mild all afternoon\n- 2026-08-25 7:25 AM: noticeable after dinner\n- 2026-08-25 7:30 AM: slight improvement\n- 2026-08-25 9:35 AM: general run-down feeling\n- 2026-08-25 5:35 PM: flare-up again\n- 2026-08-25 5:35 PM: mild but annoying\n- 2026-08-27 6:30 PM: gone after a nap\n- 2026-08-28 6:25 PM: on and off all day",
+  "home-repairs.md": "1. reglue loose wallpaper seam\n2. replace house numbers\n3. repaint rusty handrail",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\nPotting soil: Shed floor\nHoliday decorations: Attic, red totes on the right\nSpare keys for the car: Hook by the fridge\nGrill propane: Spare tank beside the shed\nWrapping paper: Under the guest bed\nGarden tools: Shed, pegboard on the right\nCleaning supplies: Under the bathroom sink\nVacuum bags: Type C, hall closet\nPet carrier: Basement by the stairs\nTrash bags: Under the kitchen sink\nBatteries: Kitchen drawer left of the stove\nExtra blankets: Chest at the foot of the guest bed",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nMusic library: Streaming playlists, downloads for flights\nRingtone: Default chime, vibrate at work\nWallpaper: Photo from the lake trip\nLaptop sleeve: Gray felt, in the backpack\nPrinter default: Double-sided, black and white\nSpare cables: Shoebox on the office shelf\nAlarm clock: Phone on the dresser, 6:15 weekdays\nEarbuds: Charge on Mondays\nFamily tech help: Weekends after lunch\nDark mode: Follows the time of day\nTV sleep timer: Two hours\nTV picture mode: Movie mode, motion smoothing turned off\nTrackpad: Tap to click enabled\nPhone case: Rugged one with the card slot\nVideo calls: Tablet on its stand in the kitchen\nScreen protector: Tempered glass, replaced in spring\nTripod: Hall closet floor\nPodcast app: Skips silence, speed one and a quarter\nMouse pad: Extended desk mat\nThumb drives: Small tin in the desk\nCamera: Mirrorless, charger in the camera bag\nDesk lamp: Dimmable, plugged into the monitor hub\nNight light mode: Warm screen from dusk\nRemote batteries: AAA, kitchen drawer",
+  "work-log.md": "# Work log\nWhat I worked on each day and for how long.\n\n## 2026-08-21\n- status update to the team\n\n## 2026-08-23\n- status update to the team\n\n## 2026-08-24\n- team meeting\n\n## 2026-08-25\n- small jobs while waiting on parts\n- routine tasks on the late shift\n\n## 2026-08-26\n- sorting the mail\n- phone calls and messages\n- errands for the office\n- brush clearing with the trail crew\n\n## 2026-08-27\n- routine rounds\n\n## 2026-08-28\n- cleanup after the rush\n- morning standup and follow-ups\n- errands for the office"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-29T18:03",
+   "block": "is-saved-no",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "unsure",
+   "intent": "The user asks whether this repair is already written down: fix loose doorknob. They are not sure. It is not. They only ask; they do not ask for it to be saved. The place to look is the file home-repairs.md.",
+   "include": [
+    "doorknob",
+    "home-repairs.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "home-repairs.md, um, I think I may have already written fix loose doorknob in there, but I'm not sure. Is it there? Only asking, if that makes sense.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says no, it is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search doorknob"
+    },
+    {
+     "echo": "No, fix loose doorknob is not in your home repairs."
+    }
+   ],
+   "plain": "Did I already write down fix loose doorknob in home-repairs.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-29T18:34",
+   "block": "lookup-on-date",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "unsure",
+   "intent": "The user asks which tasks they have written down for one date, 2026-08-26. They say the date in words (August 26) and do not name any task. The answer is in the file work-log.md.",
+   "include": [
+    [
+     "2026-08-26",
+     "August 26",
+     "Aug 26",
+     "Aug. 26",
+     "26 August",
+     "8/26"
+    ],
+    "work-log.md"
+   ],
+   "avoid": [
+    "brush"
+   ],
+   "fixed": false,
+   "text": "Look in work-log.md and tell me which tasks I have down for August 26, I think that's the day I mean.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry of that date",
+     "w": 3,
+     "has": [
+      "brush"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-08-26"
+    },
+    {
+     "echo": "For 2026-08-26, your work log has: sorting the mail; phone calls and messages; errands for the office; brush clearing with the trail crew."
+    }
+   ],
+   "plain": "What tasks do I have down for August 26 in work-log.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-29T20:00",
+   "block": "log-no-time",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "unsure",
+   "intent": "The user had or did this symptom this afternoon: hip soreness after the drive. It is over, and they give no clock time, only \"this afternoon\". They want it kept in the file health-journal.md.",
+   "include": [
+    "hip soreness",
+    "this afternoon",
+    "health-journal.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "health-journal.md should probably get this, I think: hip soreness after the drive, this afternoon.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "health-journal.md",
+     "has": [
+      "hip soreness"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-08-29",
+     "w": 2,
+     "file": "health-journal.md",
+     "has": [
+      "hip soreness",
+      "2026-08-29"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "health-journal.md",
+     "has": [
+      "hip soreness"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of health-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "health-journal.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "health-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append health-journal.md",
+     "body": "- 2026-08-29: hip soreness after the drive"
+    },
+    {
+     "echo": "Saved to your health journal: hip soreness after the drive."
+    }
+   ],
+   "plain": "I had this this afternoon, please log it in health-journal.md: hip soreness after the drive.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-29T20:53",
+   "block": "add-reference",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "unsure",
+   "intent": "The user gives a piece of reference information to keep in the right file, which the message does not name or describe. The label is \"Voicemail greeting\" and the answer is \"Recorded in January, suggests texting instead\".",
+   "include": [
+    "Voicemail greeting",
+    "Recorded in January, suggests texting instead"
+   ],
+   "avoid": [
+    "it-notes.md"
+   ],
+   "fixed": false,
+   "text": "So, I think this is right about the Voicemail greeting: Recorded in January, suggests texting instead.",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "it-notes.md",
+     "has": [
+      "January"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of it-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "it-notes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "it-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "new_line",
+     "desc": "the note carries its label",
+     "w": 2,
+     "file": "it-notes.md",
+     "has": [
+      "Voicemail greeting",
+      "January"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "append it-notes.md",
+     "body": "Voicemail greeting: Recorded in January, suggests texting instead"
+    },
+    {
+     "echo": "Saved to your it notes: Voicemail greeting: Recorded in January, suggests texting instead."
+    }
+   ],
+   "plain": "For future reference: Voicemail greeting: Recorded in January, suggests texting instead.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

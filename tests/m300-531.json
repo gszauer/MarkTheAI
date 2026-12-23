@@ -1,0 +1,107 @@
+{
+ "id": "m300-531",
+ "now": "2031-02-13T17:16",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_fixrows"
+  ],
+  "person": "Kemi, a receptionist at a gym living in a market town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "gym-invoices.md": "# Gym invoices\nI keep track of what I've checked on the supplier invoices at the Mill Lane gym.\n\n| Date | What | How many | Details |\n|---|---|---|---|\n| 2031-02-11 | Hand towels | 12 | Count matched delivery |\n| 2031-02-12 | Key fobs | 20 | Ollie approved payment |\n| 2031-02-13 | Yoga mats | 4 | One arrived torn |\n| 2031-02-13 | two Wall clocks | | Put in studio cupboard |",
+  "saturday-market.md": "# Saturday market\nThings I want to pick up in Market Harborough before Mum comes over.\n\n- Rhubarb from Jo's stall\n- Custard from the dairy counter\n- A birthday card for Auntie Bisi\n- Tulips if the flower stall is there"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2031-02-13T17:16",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Gym invoices — the amounts went in the wrong place today. First one’s right now though.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| 2031-02-13 | Wall clocks | 2 | Put in studio cupboard |: there",
+     "w": 3,
+     "file": "gym-invoices.md",
+     "re": "^\\s*\\|\\s*2031\\-02\\-13\\s*\\|\\s*Wall\\ clocks\\s*\\|\\s*(?:2|two)\\s*\\|\\s*Put\\ in\\ studio\\ cupboard\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2031-02-13 | two Wall clocks | | Put in studio cupboard |: no longer there",
+     "w": 3,
+     "file": "gym-invoices.md",
+     "re": "^\\s*\\|\\s*2031\\-02\\-13\\s*\\|\\s*two\\ Wall\\ clocks\\s*\\|\\s*\\|\\s*Put\\ in\\ studio\\ cupboard\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "gym-invoices.md has 6 list and table lines",
+     "w": 2,
+     "file": "gym-invoices.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "gym-invoices.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*What\\s*\\|\\s*How\\ many\\s*\\|\\s*Details\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-02\\-11\\s*\\|\\s*Hand\\ towels\\s*\\|\\s*(?:12|twelve)\\s*\\|\\s*Count\\ matched\\ delivery\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-02\\-12\\s*\\|\\s*Key\\ fobs\\s*\\|\\s*20\\s*\\|\\s*Ollie\\ approved\\ payment\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-02\\-13\\s*\\|\\s*Yoga\\ mats\\s*\\|\\s*(?:4|four)\\s*\\|\\s*One\\ arrived\\ torn\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-02\\-13\\s*\\|\\s*Wall\\ clocks\\s*\\|\\s*(?:2|two)\\s*\\|\\s*Put\\ in\\ studio\\ cupboard\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "gym-invoices.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read gym-invoices.md"
+    },
+    {
+     "call": "replace gym-invoices.md 9-9",
+     "body": "| 2031-02-13 | Wall clocks | 2 | Put in studio cupboard |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

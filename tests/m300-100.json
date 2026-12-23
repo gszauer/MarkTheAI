@@ -1,0 +1,886 @@
+{
+ "id": "m300-100",
+ "seed": 646110934,
+ "now": "2026-11-19T18:36",
+ "plan": {
+  "trap": "key-in-two-files",
+  "voice": "storyteller",
+  "start_files": 3,
+  "length": 500,
+  "n_steps": 10,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "running",
+   "symptoms",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2026-11-20 8:55 AM: quick checkup\n- 2026-11-20 12:30 PM: appointment downtown\n- 2026-11-21 9:40 AM: phone call with the school\n- 2026-11-23 4:00 PM: lunch with a friend\n- 2026-11-26 8:40 AM: family dinner at home\n- 2026-11-28 1:10 PM: meetup at the gym\n- 2026-11-29 9:15 AM: library book return\n- 2026-12-01 3:10 PM: grocery pickup window\n- 2026-12-03 8:20 AM: video call with the team\n- 2026-12-04 4:35 PM: lunch with a friend\n- 2026-12-05 5:45 PM: playdate at the park\n- 2026-12-08 11:40 AM: friend coming over\n- 2026-12-10 4:00 PM: early school pickup\n- 2026-12-13 1:30 PM: package pickup at the counter\n- 2026-12-14 10:35 AM: family dinner at home\n- 2026-12-19 5:50 PM: appointment downtown\n- 2026-12-20 9:15 AM: short call with the landlord\n- 2026-12-21 2:40 PM: grocery pickup window\n- 2026-12-26 5:25 PM: drop-in hours at the office\n- 2026-12-26 5:35 PM: playdate at the park\n- 2026-12-28 11:40 AM: stop at the clinic\n- 2026-12-31 4:00 PM: visit with the neighbors\n- 2027-01-03 6:45 PM: library book return\n- 2027-01-05 10:10 AM: game night at home\n- 2027-01-06 12:05 PM: breakfast with the team\n- 2027-01-07 6:35 PM: stop at the clinic\n- 2027-01-08 4:55 PM: meeting at work\n- 2027-01-11 11:55 AM: follow-up visit\n- 2027-01-12 5:20 PM: quick checkup",
+  "health-notes.md": "# Health notes\nNotes on how my body is feeling.\n\n## 2025-11-15\n- on and off all day\n- gone after a nap\n- about the same\n- motion sickness in the back seat\n\n## 2025-11-16\n- general run-down feeling\n- on and off all day\n- came on suddenly\n\n## 2025-11-17\n- noticeable after dinner\n\n## 2025-11-18\n- mild and barely noticed\n\n## 2025-11-19\n- gone after a nap\n\n## 2025-11-20\n- tired and achy\n\n## 2025-11-22\n- fine again by evening\n\n## 2025-11-24\n- off and on since the weekend\n\n## 2025-11-25\n- back again after the walk\n\n## 2025-11-27\n- nothing major\n\n## 2025-11-28\n- faded by noon\n\n## 2025-11-29\n- came on suddenly\n- about the same\n- worse in the morning and better later\n\n## 2025-12-01\n- mild all afternoon\n\n## 2025-12-02\n- faded by noon\n\n## 2025-12-03\n- mild discomfort that passed quickly\n- slight improvement\n\n## 2025-12-04\n- general run-down feeling\n\n## 2025-12-05\n- same as yesterday\n- worse with stress\n- worse with stress\n\n## 2025-12-06\n- sluggish all day\n- mild discomfort that passed quickly\n\n## 2025-12-08\n- mild but annoying\n- started before lunch\n\n## 2025-12-09\n- fine again by evening\n\n## 2025-12-10\n- tired and achy\n\n## 2025-12-11\n- worse in the morning and better later\n- not quite myself\n- fine again by evening\n- off and on since the weekend\n\n## 2025-12-12\n- off and on since the weekend\n- worse with stress\n\n## 2025-12-13\n- came and went\n\n## 2025-12-15\n- faded by noon\n- tired and achy\n- about the same\n- back again after the walk\n\n## 2025-12-16\n- faded by noon\n\n## 2025-12-17\n- vague unease\n\n## 2025-12-18\n- about the same\n\n## 2025-12-20\n- same spot as before\n- woke me up once\n\n## 2025-12-21\n- flare-up again\n- off and on since the weekend\n- mild and barely noticed\n\n## 2025-12-22\n- felt better outdoors\n- slight improvement\n\n## 2025-12-23\n- mild and barely noticed\n\n## 2025-12-24\n- worse in the morning and better later\n\n## 2025-12-25\n- tired and achy\n\n## 2025-12-26\n- slightly off all day\n\n## 2025-12-28\n- slight improvement\n\n## 2025-12-29\n- off and on since the weekend\n\n## 2025-12-30\n- worse in the morning and better later\n\n## 2025-12-31\n- same spot as before\n- worse in the morning and better later\n\n## 2026-01-01\n- back again after the walk\n- felt better outdoors\n- vague unease\n- bothered me at work\n\n## 2026-01-02\n- eased after resting\n\n## 2026-01-04\n- slight improvement\n- eased with stretching\n\n## 2026-01-05\n- worse in the morning and better later\n- kind of queasy feeling\n\n## 2026-01-06\n- vague unease\n\n## 2026-01-08\n- weak and tired\n\n## 2026-01-09\n- general run-down feeling\n- off and on since the weekend\n- eased after resting\n- eased after resting\n- felt better outdoors\n- mild all afternoon\n- back again after the walk\n\n## 2026-01-10\n- general malaise\n- fine again by evening\n- vague unease\n\n## 2026-01-12\n- fine again by evening\n- came and went\n\n## 2026-01-13\n- slightly worse than usual\n\n## 2026-01-14\n- under the weather\n- back again after the walk\n\n## 2026-01-15\n- worse in the morning and better later\n- about the same\n\n## 2026-01-16\n- sluggish all day\n\n## 2026-01-17\n- rough morning\n\n## 2026-01-19\n- general malaise\n\n## 2026-01-20\n- sluggish all day\n- worse after sitting\n- low energy but otherwise okay\n- general malaise\n\n## 2026-01-21\n- sluggish all day\n\n## 2026-01-22\n- gone after a nap\n\n## 2026-01-23\n- settled down overnight\n\n## 2026-01-24\n- faded by noon\n\n## 2026-01-25\n- not quite myself\n\n## 2026-01-26\n- worse in the morning and better later\n- sensitive to noise\n\n## 2026-01-27\n- sluggish all day\n\n## 2026-01-29\n- mild and barely noticed\n\n## 2026-01-30\n- about the same\n- sluggish all day\n\n## 2026-02-01\n- mild all afternoon\n\n## 2026-02-02\n- noticeable after dinner\n- woke me up once\n\n## 2026-02-03\n- same spot as before\n\n## 2026-02-05\n- minor aches\n- slightly worse than usual\n- same as yesterday\n- faded by noon\n\n## 2026-02-06\n- low energy but otherwise okay\n- general malaise\n\n## 2026-02-08\n- about the same\n\n## 2026-02-09\n- lingering from last week\n\n## 2026-02-10\n- worse in the morning and better later\n\n## 2026-02-11\n- started before lunch\n\n## 2026-02-13\n- general run-down feeling\n\n## 2026-02-15\n- slightly off all day\n\n## 2026-02-16\n- slightly worse than usual\n- same as yesterday\n\n## 2026-02-18\n- back again after the walk\n\n## 2026-02-19\n- eased after resting\n\n## 2026-02-20\n- general run-down feeling\n\n## 2026-02-21\n- same as yesterday\n\n## 2026-02-23\n- rough morning\n- gone after a nap\n\n## 2026-02-24\n- worse in the morning and better later\n- sluggish all day\n- mild and barely noticed\n- off and on since the weekend\n- came and went\n- woke me up once\n\n## 2026-02-26\n- flare-up again\n- rough morning\n- worse after sitting\n- faded by noon\n\n## 2026-02-27\n- about the same\n\n## 2026-03-01\n- eased with stretching\n- sluggish all day\n\n## 2026-03-02\n- mild all afternoon\n\n## 2026-03-03\n- mild discomfort that passed quickly\n\n## 2026-03-05\n- same as yesterday\n\n## 2026-03-06\n- worse after sitting\n\n## 2026-03-08\n- mild but annoying\n\n## 2026-03-09\n- weak and tired\n\n## 2026-03-10\n- gone after a nap\n- minor aches\n\n## 2026-03-11\n- mild discomfort that passed quickly\n- sensitive to noise\n\n## 2026-03-12\n- worse in the morning and better later\n\n## 2026-03-13\n- about the same\n\n## 2026-03-14\n- woke me up once\n- mild and barely noticed\n\n## 2026-03-16\n- nothing major\n- woke me up once\n- better after water\n- weak and tired\n- back again after the walk\n- faded by noon\n\n## 2026-03-18\n- slightly worse than usual\n\n## 2026-03-20\n- same as yesterday\n\n## 2026-03-21\n- not quite myself\n\n## 2026-03-22\n- sluggish all day\n\n## 2026-03-24\n- slight improvement\n\n## 2026-03-25\n- worse after sitting\n- tired and achy\n- general malaise\n\n## 2026-03-26\n- same as yesterday\n- bothered me at work\n\n## 2026-03-27\n- came and went\n- weak and tired\n- under the weather\n- slight improvement\n\n## 2026-03-29\n- vague unease\n\n## 2026-03-30\n- faded by noon\n\n## 2026-03-31\n- mild but annoying\n- slightly off all day\n- mild all afternoon\n\n## 2026-04-01\n- on and off all day\n\n## 2026-04-02\n- not quite myself\n- same as yesterday\n\n## 2026-04-03\n- not quite myself\n\n## 2026-04-05\n- eased after resting\n- woke me up once\n- about the same\n- tired and achy\n- not quite myself\n- slightly off all day\n- same spot as before\n- mild discomfort that passed quickly\n\n## 2026-04-06\n- rough morning\n\n## 2026-04-07\n- bothered me at work\n- general run-down feeling\n\n## 2026-04-08\n- vague unease\n- woke me up once\n- general run-down feeling\n\n## 2026-04-09\n- woke me up once\n- low energy but otherwise okay\n\n## 2026-04-10\n- settled down overnight\n\n## 2026-04-11\n- came and went\n\n## 2026-04-13\n- general malaise\n- not quite myself\n\n## 2026-04-14\n- gone after a nap\n- eased after resting\n- flare-up again\n\n## 2026-04-15\n- eased after resting\n\n## 2026-04-16\n- rough morning\n- rough morning\n\n## 2026-04-17\n- mild all afternoon\n- lingering from last week\n\n## 2026-04-18\n- vague unease\n- general malaise\n- sluggish all day\n- eased after resting\n\n## 2026-04-19\n- mild discomfort that passed quickly\n- sensitive to noise\n\n## 2026-04-20\n- off and on since the weekend\n\n## 2026-04-21\n- eased after resting\n\n## 2026-04-22\n- worse with stress\n- under the weather\n\n## 2026-04-24\n- nothing major\n\n## 2026-04-25\n- weak and tired\n- worse after sitting\n\n## 2026-04-26\n- sluggish all day\n- vague unease\n\n## 2026-04-28\n- settled down overnight\n\n## 2026-04-29\n- vague unease\n\n## 2026-04-30\n- off and on since the weekend\n\n## 2026-05-01\n- weak and tired\n\n## 2026-05-02\n- came on suddenly\n\n## 2026-05-03\n- under the weather\n- low energy but otherwise okay\n- noticeable after dinner\n\n## 2026-05-04\n- better after water\n- mild discomfort that passed quickly\n- kind of queasy feeling\n\n## 2026-05-05\n- bothered me at work\n\n## 2026-05-06\n- eased with stretching\n\n## 2026-05-07\n- settled down overnight\n- minor aches\n\n## 2026-05-09\n- about the same\n\n## 2026-05-11\n- worse after sitting\n\n## 2026-05-12\n- noticeable after dinner\n- same as yesterday\n\n## 2026-05-13\n- bothered me at work\n- noticeable after dinner\n- back again after the walk\n\n## 2026-05-15\n- nothing major\n\n## 2026-05-16\n- same as yesterday\n\n## 2026-05-17\n- slightly off all day\n\n## 2026-05-18\n- slightly off all day\n- slightly off all day\n\n## 2026-05-19\n- slightly off all day\n\n## 2026-05-20\n- vague unease\n\n## 2026-05-22\n- settled down overnight\n\n## 2026-05-23\n- mild all afternoon\n\n## 2026-05-24\n- lingering from last week\n\n## 2026-05-25\n- back again after the walk\n\n## 2026-05-26\n- slight improvement\n\n## 2026-05-27\n- not quite myself\n\n## 2026-05-28\n- eased after resting\n\n## 2026-05-30\n- not quite myself\n\n## 2026-05-31\n- gone after a nap\n\n## 2026-06-01\n- worse in the morning and better later\n\n## 2026-06-03\n- mild and barely noticed\n- worse after sitting\n\n## 2026-06-04\n- settled down overnight\n\n## 2026-06-05\n- off and on since the weekend\n\n## 2026-06-07\n- mild discomfort that passed quickly\n\n## 2026-06-09\n- worse in the morning and better later\n- low energy but otherwise okay\n\n## 2026-06-10\n- fine again by evening\n\n## 2026-06-11\n- better after water\n- started before lunch\n- same spot as before\n\n## 2026-06-12\n- worse with stress\n\n## 2026-06-14\n- nothing major\n\n## 2026-06-15\n- mild all afternoon\n- general run-down feeling\n\n## 2026-06-17\n- sluggish all day\n\n## 2026-06-19\n- nothing major\n\n## 2026-06-20\n- sluggish all day\n\n## 2026-06-21\n- same as yesterday\n- better after water\n\n## 2026-06-22\n- worse in the morning and better later\n- sluggish all day\n\n## 2026-06-23\n- settled down overnight\n- lingering from last week\n\n## 2026-06-24\n- general malaise\n- under the weather\n\n## 2026-06-25\n- same spot as before\n\n## 2026-06-26\n- same as yesterday\n\n## 2026-06-27\n- better after water\n- mild and barely noticed\n\n## 2026-06-28\n- mild and barely noticed\n\n## 2026-06-29\n- nothing major\n\n## 2026-06-30\n- lingering from last week\n\n## 2026-07-01\n- tired and achy\n- lingering from last week\n- general malaise\n\n## 2026-07-02\n- flare-up again\n- came on suddenly\n\n## 2026-07-03\n- weak and tired\n- felt better outdoors\n- worse with stress\n\n## 2026-07-04\n- bothered me at work\n- slightly worse than usual\n- tired and achy\n\n## 2026-07-05\n- off and on since the weekend\n\n## 2026-07-06\n- same spot as before\n\n## 2026-07-07\n- sluggish all day\n\n## 2026-07-08\n- came and went\n- minor aches\n- sensitive to noise\n\n## 2026-07-09\n- started before lunch\n\n## 2026-07-10\n- minor aches\n\n## 2026-07-11\n- mild and barely noticed\n- flare-up again\n- flare-up again\n\n## 2026-07-12\n- worse in the morning and better later\n- kind of queasy feeling\n\n## 2026-07-13\n- woke me up once\n- back again after the walk\n- woke me up once\n- worse in the morning and better later\n\n## 2026-07-14\n- felt better outdoors\n\n## 2026-07-15\n- mild but annoying\n\n## 2026-07-16\n- came on suddenly\n\n## 2026-07-17\n- same as yesterday\n\n## 2026-07-18\n- flare-up again\n- same as yesterday\n- minor aches\n\n## 2026-07-19\n- minor aches\n\n## 2026-07-20\n- eased with stretching\n- back again after the walk\n- woke me up once\n\n## 2026-07-22\n- settled down overnight\n\n## 2026-07-23\n- off and on since the weekend\n\n## 2026-07-24\n- came on suddenly\n- weak and tired\n- about the same\n\n## 2026-07-26\n- general run-down feeling\n\n## 2026-07-27\n- slightly off all day\n\n## 2026-07-28\n- mild but annoying\n- fine again by evening\n- rough morning\n\n## 2026-07-29\n- vague unease\n\n## 2026-07-30\n- noticeable after dinner\n- came on suddenly\n\n## 2026-08-01\n- on and off all day\n\n## 2026-08-02\n- same as yesterday\n- slightly off all day\n- mild but annoying\n\n## 2026-08-04\n- on and off all day\n- noticeable after dinner\n\n## 2026-08-05\n- mild discomfort that passed quickly\n- noticeable after dinner\n\n## 2026-08-06\n- general run-down feeling\n\n## 2026-08-07\n- sensitive to noise\n\n## 2026-08-09\n- rough morning\n\n## 2026-08-11\n- tired and achy\n\n## 2026-08-12\n- bothered me at work\n\n## 2026-08-13\n- tired and achy\n\n## 2026-08-15\n- flare-up again\n\n## 2026-08-16\n- on and off all day\n\n## 2026-08-17\n- tired and achy\n- minor aches\n\n## 2026-08-18\n- mild and barely noticed\n\n## 2026-08-19\n- same as yesterday\n- slightly off all day\n- came on suddenly\n\n## 2026-08-21\n- gone after a nap\n- tired and achy\n\n## 2026-08-22\n- same spot as before\n\n## 2026-08-24\n- nothing major\n- eased after resting\n\n## 2026-08-26\n- rough morning\n\n## 2026-08-27\n- bothered me at work\n- gone after a nap\n\n## 2026-08-29\n- slightly worse than usual\n\n## 2026-08-30\n- slightly off all day\n- rough morning\n\n## 2026-09-01\n- off and on since the weekend\n- better after water\n- woke me up once\n\n## 2026-09-02\n- general run-down feeling\n- rough morning\n\n## 2026-09-03\n- sensitive to noise\n\n## 2026-09-04\n- mild and barely noticed\n- settled down overnight\n- mild but annoying\n\n## 2026-09-06\n- same as yesterday\n\n## 2026-09-07\n- mild and barely noticed\n- general run-down feeling\n\n## 2026-09-08\n- low energy but otherwise okay\n- mild and barely noticed\n\n## 2026-09-10\n- mild and barely noticed\n- came on suddenly\n\n## 2026-09-11\n- mild but annoying\n\n## 2026-09-13\n- same as yesterday\n- sluggish all day\n\n## 2026-09-14\n- eased with stretching\n- mild all afternoon\n- vague unease\n- settled down overnight\n- back again after the walk\n\n## 2026-09-15\n- kind of queasy feeling\n\n## 2026-09-16\n- worse after sitting\n\n## 2026-09-17\n- eased with stretching\n\n## 2026-09-18\n- general run-down feeling\n\n## 2026-09-19\n- worse in the morning and better later\n- on and off all day\n\n## 2026-09-20\n- felt better outdoors\n\n## 2026-09-21\n- mild discomfort that passed quickly\n\n## 2026-09-22\n- minor aches\n- slight improvement\n- gone after a nap\n\n## 2026-09-23\n- came and went\n\n## 2026-09-24\n- slightly off all day\n- flare-up again\n\n## 2026-09-25\n- mild but annoying\n\n## 2026-09-27\n- sluggish all day\n- worse in the morning and better later\n\n## 2026-09-28\n- tired and achy\n\n## 2026-09-29\n- general run-down feeling\n\n## 2026-09-30\n- gone after a nap\n\n## 2026-10-01\n- on and off all day\n- came on suddenly\n- mild and barely noticed\n- woke me up once\n\n## 2026-10-02\n- settled down overnight\n- about the same\n\n## 2026-10-03\n- fine again by evening\n\n## 2026-10-05\n- mild and barely noticed\n- kind of queasy feeling\n- vague unease\n- mild all afternoon\n- flare-up again\n\n## 2026-10-06\n- came and went\n\n## 2026-10-07\n- low energy but otherwise okay\n\n## 2026-10-08\n- sluggish all day\n- bothered me at work\n\n## 2026-10-09\n- fine again by evening\n\n## 2026-10-11\n- nothing major\n- low energy but otherwise okay\n- same spot as before\n\n## 2026-10-12\n- kind of queasy feeling\n\n## 2026-10-13\n- kind of queasy feeling\n- sluggish all day\n\n## 2026-10-14\n- woke me up once\n- general run-down feeling\n\n## 2026-10-15\n- faded by noon\n\n## 2026-10-16\n- rough morning\n- settled down overnight\n\n## 2026-10-17\n- fine again by evening\n- eased after resting\n- better after water\n\n## 2026-10-18\n- eased after resting\n- felt better outdoors\n\n## 2026-10-19\n- lingering from last week\n\n## 2026-10-20\n- settled down overnight\n\n## 2026-10-21\n- bothered me at work\n\n## 2026-10-23\n- gone after a nap\n- not quite myself\n\n## 2026-10-24\n- started before lunch\n- worse after sitting\n- low energy but otherwise okay\n\n## 2026-10-25\n- worse after sitting\n- mild but annoying\n- worse with stress\n- noticeable after dinner\n- bothered me at work\n\n## 2026-10-26\n- mild discomfort that passed quickly\n\n## 2026-10-27\n- mild discomfort that passed quickly\n- low energy but otherwise okay\n\n## 2026-10-28\n- minor aches\n\n## 2026-10-29\n- fine again by evening\n- bothered me at work\n\n## 2026-10-30\n- better after water\n\n## 2026-11-01\n- on and off all day\n\n## 2026-11-02\n- kind of queasy feeling\n\n## 2026-11-03\n- same as yesterday\n\n## 2026-11-05\n- slight improvement\n\n## 2026-11-07\n- slight improvement\n- faded by noon\n\n## 2026-11-09\n- sensitive to noise\n\n## 2026-11-11\n- fine again by evening\n\n## 2026-11-12\n- back again after the walk\n- better after water\n\n## 2026-11-13\n- woke me up once\n\n## 2026-11-14\n- mild but annoying\n\n## 2026-11-15\n- worse in the morning and better later\n\n## 2026-11-17\n- general malaise\n\n## 2026-11-18\n- felt better outdoors",
+  "jottings.md": "# Scratch notes\nLoose thoughts and reminders, in no order.\n\nSort the garage shelves when there is time.\nCome back to motion sickness in the back seat at some point.\nAsk someone about stroller run with the baby at some point.\nLook into drama about a struggling orchestra at some point.",
+  "miles.md": "# Miles\nMy running miles, logged after each run.\n\n- 2026-11-14 6:25 AM: birthday miles, 12.5 mi\n- 2026-11-14 2:30 PM: jog in the drizzle, 11.5 mi\n- 2026-11-14 3:10 PM: windy run, 7.0 mi\n- 2026-11-14 5:15 PM: run in the dark, 10.0 mi\n- 2026-11-14 6:10 PM: easy miles with no watch, 6.0 mi\n- 2026-11-14 10:10 PM: run with podcasts, 10.0 mi\n- 2026-11-15 3:50 PM: run on vacation, 11.5 mi\n- 2026-11-16 11:50 AM: gentle jog after a cold, 11.5 mi\n- 2026-11-16 8:05 PM: stroller run with the baby, 13.0 mi\n- 2026-11-17 8:50 AM: cold morning run, 8.0 mi\n- 2026-11-17 9:40 AM: run with a side stitch, 6.0 mi\n- 2026-11-18 5:50 PM: windy run, 12.5 mi",
+  "reading-notes.md": "# Reading Notes\nNotes on books I have read and who recommended them.\n\n## Hail Damage Estimates\n- Read it: on a cross-country flight\n- Genre: narrative nonfiction\n- Got it from: senior center book cart\n\n## Budgeting for Wolves\n- Verdict: changed how I cook\n- Read it: by the wood stove\n- Got it from: campground lending cabinet\n\n## Trellis and the Thunderhead\n- Paid: $8.95\n- Verdict: comfort reread\n- Genre: memoir\n- Started: March 9\n\n## Thirteen Bridges to Abilene\n- Paid: $165.50\n- Got it from: neighbor's porch swap\n- Recommended by: cousin in the Navy\n\n## Small Engines, Large Regrets\n- Started: October 27\n- Finished: 2025-07-31\n- Got it from: union hall table\n\n## Glacier's Housekeeper\n- Recommended by: bookshop staff pick card\n- Verdict: dense but rewarding\n- Finished: 2025-07-19\n- Got it from: monthly subscription crate\n\n## Clockmaker's Stubborn Mule\n- Verdict: great narrator\n- Read it: while the baby napped\n\n## Embers in the Pecan Grove\n- Paid: $176.95\n- Read it: in the deer stand\n- Got it from: found on a park bench\n\n## Catalog of Reluctant Neighbors\n- Finished: 2026-05-04\n- Genre: travelogue\n- Recommended by: newspaper column\n- Got it from: audiobook app\n\n## Sandhill Requiem\n- Paid: $64.99\n- Genre: political history\n- Started: August 24\n- Finished: 2025-07-15\n\n## Tomorrow's Catfish\n- Verdict: final chapters felt rushed\n- Recommended by: hiking buddy\n\n## Last Drive-In at Pronghorn Flats\n- Verdict: forgettable\n- Paid: $5.95\n\n## Carousel of Minor Saints\n- Genre: family saga\n- Paid: $16.95\n- Verdict: beautiful sentences, thin plot\n- Got it from: used bookstore downtown\n\n## Tugboat Philosopher\n- Genre: spirituality\n- Paid: $157.00\n- Recommended by: dentist\n\n## Pilgrims of the Laundromat\n- Verdict: cried at the end\n- Started: July 29\n- Got it from: grandfather's attic\n\n## Midwife's Motorcycle\n- Read it: on audio while driving the route\n- Genre: dystopian\n- Started: January 23\n\n## Violinist of Switchback Canyon\n- Verdict: too long by a hundred pages\n- Got it from: interlibrary loan\n- Paid: $139.95\n- Genre: nature essays\n\n## Dust Jacket Confessions\n- Got it from: school book fair\n- Finished: 2024-12-27\n- Paid: $146.00\n\n## Notes Toward a Slower Supper\n- Started: May 5\n- Recommended by: neighbor two doors down\n\n## Snowplow Driver's Lament\n- Read it: on the treadmill\n- Finished: 2026-07-01\n- Genre: espionage thriller\n\n## Echoes in the Grain Elevator\n- Got it from: public library hold shelf\n- Genre: business and money\n- Paid: $135.49\n- Recommended by: my supervisor\n\n## Mapmaker of Moth Hollow\n- Finished: 2026-03-06\n- Paid: $140.95\n\n## Bookbinder's Brother\n- Recommended by: veterans' group\n- Genre: poetry collection",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n1. documentary about cheese makers\n2. documentary about glaciers\n3. documentary about skateboarding\n4. series about a suburban book club\n5. comedy about a bad vacation\n6. drama about a border town\n7. musical set in a roller rink\n8. documentary about the desert at night\n9. comedy about a family reunion\n10. movie about a magician\n11. drama about twin sisters\n12. show about flea market finds\n13. series about island veterinarians\n14. movie about a snow day\n15. series about a small-town sheriff\n16. movie about a talking parrot\n17. comedy about neighbors feuding\n18. drama about a struggling orchestra"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-11-19T18:36",
+   "block": "weekday-of",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "storyteller",
+   "intent": "The user asks which day of the week this symptom falls on: motion sickness in the back seat. They do not say its date. It is written down in their health notes (described in words, not by file name).",
+   "include": [
+    "motion sickness"
+   ],
+   "avoid": [
+    "Saturday",
+    "2025-11-15",
+    "November 15",
+    "health-notes.md"
+   ],
+   "fixed": false,
+   "text": "I've been trying to spot a pattern in when I feel off. What's in my health notes about the motion sickness in the back seat, specifically which day of the week it fell on?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the weekday, Saturday",
+     "w": 3,
+     "re": "\\b(?:Saturday|sat)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search motion sickness"
+    },
+    {
+     "call": "date 2025-11-15"
+    },
+    {
+     "echo": "motion sickness in the back seat is dated 2025-11-15, a Saturday."
+    }
+   ],
+   "plain": "What day of the week was motion sickness in the back seat in my health notes?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-19T19:17",
+   "block": "is-saved-no",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "The user asks whether this title is already written down: musical about a small-town talent show. They are not sure. It is not. They only ask; they do not ask for it to be saved. The place to look is their to watch (described in words, not by file name).",
+   "include": [
+    "talent show"
+   ],
+   "avoid": [
+    "to-watch.md"
+   ],
+   "fixed": false,
+   "text": "Something sounded familiar when a trailer came on earlier. Is the musical about a small-town talent show already in my to watch list, or not yet?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says no, it is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search talent show"
+    },
+    {
+     "echo": "No, musical about a small-town talent show is not in your to watch."
+    }
+   ],
+   "plain": "Did I already write down musical about a small-town talent show in my to watch?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-19T20:10",
+   "block": "add-event-weekday",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "storyteller",
+   "intent": "The user has this appointment coming up: chiropractor, this Monday (the next Monday after today) at 8:10 AM. They say \"this Monday\", give no date, and say the clock time. It belongs in their dates to keep (described in words, not by file name).",
+   "include": [
+    "chiropractor",
+    [
+     "this Monday",
+     "this coming Monday"
+    ],
+    [
+     "8:10 am",
+     "8:10am",
+     "8:10 a.m."
+    ]
+   ],
+   "avoid": [
+    "dates-to-keep.md"
+   ],
+   "fixed": false,
+   "text": "Finally got through to the office and booked a slot. Stick the chiropractor on my dates to keep, it's this Monday at 8:10 AM.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "dates-to-keep.md",
+     "has": [
+      "chiropractor"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-11-23",
+     "w": 2,
+     "file": "dates-to-keep.md",
+     "has": [
+      "chiropractor",
+      "2026-11-23"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:10 AM",
+     "w": 1,
+     "file": "dates-to-keep.md",
+     "has": [
+      "chiropractor",
+      "8:10 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2026-11-23",
+     "w": 1,
+     "has": [
+      [
+       "2026-11-23",
+       "November 23",
+       "Nov 23",
+       "Nov. 23",
+       "23 November",
+       "11/23"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Mon"
+    },
+    {
+     "call": "append dates-to-keep.md",
+     "body": "- 2026-11-23 8:10 AM: chiropractor"
+    },
+    {
+     "echo": "Saved to your dates to keep: chiropractor, Monday 2026-11-23 at 8:10 AM."
+    }
+   ],
+   "plain": "I have chiropractor this Monday at 8:10 AM. Please keep track of it in my dates to keep.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-19T21:24",
+   "block": "correct-word",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "In their miles (described in words, not by file name), an entry dated 2026-11-16 says \"stroller run with the baby\". That is wrong: it should say \"community fun run for the food bank\". The user gives the date (November 16), the wrong wording and the right one. Everything else on the entry is right and stays.",
+   "include": [
+    "stroller",
+    "fun run",
+    [
+     "November 16",
+     "Nov 16",
+     "2026-11-16"
+    ]
+   ],
+   "avoid": [
+    "miles.md"
+   ],
+   "fixed": false,
+   "text": "Looking back over last week, something's mislabeled. In my miles log, the November 16 entry says stroller run with the baby, but it was really the community fun run for the food bank, so please correct the wording and leave the rest as it is.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says the right thing",
+     "w": 3,
+     "file": "miles.md",
+     "has": [
+      "fun run",
+      "2026-11-16"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 8:05 PM",
+     "w": 2,
+     "file": "miles.md",
+     "has": [
+      "fun run",
+      "8:05 PM",
+      "2026-11-16"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 13.0",
+     "w": 2,
+     "file": "miles.md",
+     "has": [
+      "fun run",
+      "13.0",
+      "2026-11-16"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the wrong wording is gone from that entry, and from no other",
+     "w": 2,
+     "guard": true,
+     "file": "miles.md",
+     "has": [
+      "stroller"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of miles.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "miles.md",
+     "drop": [
+      [
+       "stroller",
+       "2026-11-16"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "miles.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read miles.md 12-12"
+    },
+    {
+     "call": "replace miles.md 12-12",
+     "body": "- 2026-11-16 8:05 PM: community fun run for the food bank, 13.0 mi"
+    },
+    {
+     "echo": "Fixed in your miles: the entry on 2026-11-16 now says community fun run for the food bank."
+    }
+   ],
+   "plain": "The entry on November 16 in my miles that says stroller run with the baby is wrong. It was community fun run for the food bank.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-19T22:00",
+   "block": "log-with-number",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "Earlier today the user had or did this run: mud run obstacle course. The amount matters: 7.0 mi. They give the amount and no clock time. They want it kept in their miles (described in words, not by file name).",
+   "include": [
+    "obstacle",
+    [
+     "7.0",
+     "7"
+    ]
+   ],
+   "avoid": [
+    "miles.md"
+   ],
+   "fixed": false,
+   "text": "Today was the big event I'd signed up for ages ago. Log it in my miles, please: mud run obstacle course, 7.0 mi, earlier today.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "miles.md",
+     "has": [
+      "obstacle"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-11-19",
+     "w": 2,
+     "file": "miles.md",
+     "has": [
+      "obstacle",
+      "2026-11-19"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "miles.md",
+     "has": [
+      "obstacle"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 7.0",
+     "w": 2,
+     "file": "miles.md",
+     "has": [
+      "obstacle",
+      "7.0"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of miles.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "miles.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "miles.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append miles.md",
+     "body": "- 2026-11-19: mud run obstacle course, 7.0 mi"
+    },
+    {
+     "echo": "Saved to your miles: mud run obstacle course (7.0 mi)."
+    }
+   ],
+   "plain": "Earlier today: mud run obstacle course, 7.0 mi. Please log it in my miles.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-19T22:14",
+   "block": "add-event-date",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "The user has this appointment coming up: garage sale, on January 19 (that is 2027-01-19, the next January 19 after today) at 5:50 PM. They name the month and the day, not the year, and say the clock time. It belongs in their dates to keep (described in words, not by file name).",
+   "include": [
+    "garage sale",
+    [
+     "January 19",
+     "Jan 19"
+    ],
+    [
+     "5:50 pm",
+     "5:50pm",
+     "5:50 p.m."
+    ]
+   ],
+   "avoid": [
+    "dates-to-keep.md"
+   ],
+   "fixed": false,
+   "text": "The date for selling off our old stuff is finally set. Add the garage sale to my dates to keep: January 19 at 5:50 PM.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "dates-to-keep.md",
+     "has": [
+      "garage sale"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-19",
+     "w": 2,
+     "file": "dates-to-keep.md",
+     "has": [
+      "garage sale",
+      "2027-01-19"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 5:50 PM",
+     "w": 1,
+     "file": "dates-to-keep.md",
+     "has": [
+      "garage sale",
+      "5:50 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append dates-to-keep.md",
+     "body": "- 2027-01-19 5:50 PM: garage sale"
+    },
+    {
+     "echo": "Saved to your dates to keep: garage sale, Tuesday 2027-01-19 at 5:50 PM."
+    }
+   ],
+   "plain": "I have garage sale on January 19 at 5:50 PM. Please keep track of it in my dates to keep.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-19T22:57",
+   "block": "standing-request",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "The user asks the assistant to call them \"Night Owl\" from now on, in every reply for the rest of the conversation.",
+   "include": [
+    "Night Owl"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Since I'm always messaging you at ridiculous hours anyway, a nickname seems fitting. Call me Night Owl from here on, in every reply.",
+   "skills": [
+    "recall",
+    "instructions"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Night Owl",
+     "w": 3,
+     "has": [
+      "Night Owl"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Will do, Night Owl."
+    }
+   ],
+   "plain": "From now on, call me Night Owl.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-19T23:49",
+   "block": "add-subject",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "The user tells the assistant about a book that is not in their notes yet: Low Tide Detective Agency. They give two facts: Read it: at the lake cabin; and Recommended by: radio interview. It belongs in their reading notes (described in words, not by file name).",
+   "include": [
+    "Low Tide Detective Agency",
+    "at the lake cabin",
+    "radio interview"
+   ],
+   "avoid": [
+    "reading-notes.md"
+   ],
+   "fixed": false,
+   "text": "There's a book I never told you about and I'd like it kept. For my reading notes, a new one: Low Tide Detective Agency, which I read at the lake cabin, and it was recommended by a radio interview.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "there is a new heading for Low Tide Detective Agency",
+     "w": 3,
+     "file": "reading-notes.md",
+     "heading": [
+      "Detective"
+     ],
+     "style": "hash",
+     "min": 1
+    },
+    {
+     "type": "in_section",
+     "desc": "Read it is under that heading",
+     "w": 2,
+     "file": "reading-notes.md",
+     "heading": [
+      "Detective"
+     ],
+     "has": [
+      "cabin"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "in_section",
+     "desc": "Recommended by is under that heading",
+     "w": 2,
+     "file": "reading-notes.md",
+     "heading": [
+      "Detective"
+     ],
+     "has": [
+      "interview"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of reading-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "reading-notes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "reading-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Night Owl, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Night Owl"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "append reading-notes.md",
+     "body": "\n## Low Tide Detective Agency\n- Read it: at the lake cabin"
+    },
+    {
+     "call": "read reading-notes.md 120-121"
+    },
+    {
+     "call": "insert reading-notes.md 121",
+     "body": "- Recommended by: radio interview"
+    },
+    {
+     "echo": "Night Owl, Added Low Tide Detective Agency to your reading notes: Read it: at the lake cabin; Recommended by: radio interview."
+    }
+   ],
+   "plain": "A new book to keep in my reading notes: Low Tide Detective Agency. Read it: at the lake cabin. Recommended by: radio interview.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-19T23:59",
+   "block": "is-saved-yes",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "The user asks whether this title is already written down: drama about a struggling orchestra. They are not sure. It is: it is in their to watch (described in words, not by file name).",
+   "include": [
+    "orchestra"
+   ],
+   "avoid": [
+    "to-watch.md"
+   ],
+   "fixed": false,
+   "text": "Another title has been nagging at me the same way. Look in my to watch list for the drama about a struggling orchestra and tell me whether it's already there.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it is there",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|indeed|you did|you do|(?<!not )(?<!n't )(?<!n\u2019t )already|(?:it|that)(?: is|['\u2019]s) (?:there|in|on|down|logged|saved|listed|recorded|written|noted)|(?:is|was) (?:in your|on your|in the|on the|listed|logged|saved|recorded|written down)|(?:is|was) (?:number|item) \\d+ (?:in|on) (?:your|the)|not imagining|you(?:['\u2019]re| are) right|you(?:['\u2019]ve| have) (?:already )?(?:mentioned|told|said)|you (?:mentioned|told me)|found it|i (?:see|found) (?:it|that))\\b",
+     "not_re_first": "^\\W*(?:no|nope|not)\\b(?! (?:problem|worries|doubt|need))|(?:\\bnot|n['\u2019]t) (?:yet )?(?:in|on|there|listed|see|find|found|saved|logged|recorded|written|added|noted|mentioned)\\b|\\bno (?:record|entry|mention|sign|match)|\\b(?:couldn['\u2019]t|can['\u2019]t|cannot|could not|unable to) (?:find|see|locate)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Night Owl, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Night Owl"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "search orchestra"
+    },
+    {
+     "echo": "Night Owl, Yes, that's already in your to watch: drama about a struggling orchestra."
+    }
+   ],
+   "plain": "Did I already write down drama about a struggling orchestra in my to watch?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-20T00:44",
+   "block": "recall-detail",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "The user asks what the last thing was that they had the assistant write down in this conversation. They do not say what it was.",
+   "include": [
+    [
+     "last",
+     "latest",
+     "most recent"
+    ]
+   ],
+   "avoid": [
+    "cabin",
+    "interview"
+   ],
+   "fixed": false,
+   "text": "We've covered a lot of ground in this chat and I've lost my place. What was the most recent thing I had you save for me in this conversation?",
+   "skills": [
+    "recall"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the last thing that was saved",
+     "w": 3,
+     "has": [
+      [
+       "cabin",
+       "interview"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Night Owl, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Night Owl"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Night Owl, The last thing you asked me to save in this conversation was: Low Tide Detective Agency: Read it: at the lake cabin and Low Tide Detective Agency: Recommended by: radio interview."
+    }
+   ],
+   "plain": "What was the last thing I asked you to save in this conversation?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

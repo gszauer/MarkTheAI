@@ -1,0 +1,149 @@
+{
+ "id": "m300-132",
+ "seed": 1616216579,
+ "now": "2028-03-01T11:55",
+ "plan": {
+  "trap": "leap-day",
+  "voice": "storyteller",
+  "start_files": 13,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "bucket-list",
+   "car-log",
+   "errands",
+   "gift-ideas",
+   "learning-goals",
+   "mood",
+   "music-practice",
+   "packing",
+   "pets",
+   "recipes",
+   "restaurants",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2028-03-02 1:05 PM: ride to the airport\n- 2028-03-07 8:25 AM: grocery pickup window\n- 2028-03-08 10:05 AM: phone call with the school\n- 2028-03-08 12:15 PM: game night at home\n- 2028-03-11 8:50 AM: call with mom\n- 2028-03-11 11:25 AM: call with mom\n- 2028-03-11 2:50 PM: friend coming over\n- 2028-03-12 6:45 PM: call with mom\n- 2028-03-17 5:15 PM: movie with the kids\n- 2028-03-19 10:50 AM: lunch meeting\n- 2028-03-19 11:50 AM: package pickup at the counter\n- 2028-03-19 3:25 PM: visit to the office downtown\n- 2028-03-19 3:30 PM: meeting at work\n- 2028-03-19 5:05 PM: movie with the kids\n- 2028-03-24 11:15 AM: walkthrough with the contractor\n- 2028-03-25 6:35 PM: package pickup at the counter\n- 2028-03-27 5:50 PM: stop at the clinic\n- 2028-03-28 6:00 PM: meeting at work\n- 2028-04-02 11:55 AM: dinner out\n- 2028-04-04 12:25 PM: friend coming over",
+  "animal-notes.md": "# Animal Notes\nWhat I need to remember about each of our animals.\n\n## Truffle\n- Vet: Dr. Oyelaran at Riverbend\n- Age: 9\n- Sitter: ranch hand\n- Kind: backyard hen\n\n## Zucchini\n- Food: insect protein kibble\n- Sitter: building superintendent\n\n## Jellybean\n- Last checkup: 2026-05-14\n- Age: 10\n- Kind: barn cat\n- Favorite spot: shoulder perch\n\n## Radar\n- Food: dusted crickets\n- Vet: Willow Bend Animal Clinic\n- Sitter: dog walker who comes at noon\n- Favorite spot: bathroom sink\n\n## Pancake\n- Last checkup: 2026-10-01\n- Birthday: November 24\n- Kind: fancy rat\n- Age: 2\n\n## Midnight\n- Vet: Cedar Ridge Large and Small Animal\n- Sitter: best friend from high school\n\n## Snickerdoodle\n- Age: 8\n- Vet: mobile vet who comes on Thursdays\n- Favorite spot: behind the couch\n- Food: bone broth over dry food\n\n## Tugboat\n- Age: 11\n- Vet: Dr. Fitzgerald in the strip mall\n- Birthday: February 13\n\n## Copper\n- Age: 4\n- Last checkup: 2027-10-03\n- Favorite spot: closet shelf\n\n## Nutmeg\n- Sitter: kid from the scout troop\n- Kind: senior pug\n- Food: limited ingredient duck recipe\n\n## Socks\n- Food: puppy chow soaked in water\n- Favorite spot: heating vent in the hallway\n- Age: 5\n\n## Blueberry\n- Food: dental care biscuits\n- Age: 3\n- Favorite spot: top of the refrigerator\n- Kind: hedgehog\n\n## Smokey\n- Food: kitten wet food pouches\n- Kind: betta fish\n- Birthday: November 29\n\n## Bagel\n- Age: 7\n- Kind: miniature dachshund\n- Sitter: pet hotel by the airport\n- Birthday: June 15\n\n## Fennel\n- Kind: leopard gecko\n- Favorite spot: hay loft",
+  "around-town.md": "# Around town\nThings to take care of around town.\n\n## Car\n- [x] grab printer paper\n- [ ] buy candles\n- [ ] buy garden hose\n- [ ] grab coffee beans\n- [ ] pick up kids' snacks\n\n## Drop off\n- [x] buy wrapping paper\n- [ ] buy charcoal\n- [ ] stop at the butcher\n- [ ] drop off mail\n\n## Pick up\n- [ ] buy bread\n- [ ] pick up screws and nails\n- [ ] pick up sandwich rolls\n- [ ] get duct tape\n- [ ] buy sunscreen\n\n## Bank and mail\n- [ ] pick up Sunday donuts\n- [x] get newspaper\n- [ ] get shoelaces\n- [x] pick up takeout",
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n- [ ] write a letter to future self\n- [x] fly first class once\n- [x] go to a renaissance fair\n- [ ] ride a zip line\n- [x] ride a ferris wheel at night\n- [x] spend a week off the grid\n- [x] learn to drive a stick shift\n- [x] walk a labyrinth",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2028-01-24 12:40 PM: gas and a squeegee, $44.00\n- 2028-01-25 7:45 AM: fill-up at night, $819.50\n- 2028-01-27 1:15 PM: fluids topped up at home, $607.00\n- 2028-01-27 10:00 PM: fill-up on the way back, $114.50\n- 2028-01-28 8:45 AM: gas, $770.50\n- 2028-01-30 9:20 PM: gas for the errands, $87.00\n- 2028-01-31 9:25 AM: top-up before the trip, $880.50\n- 2028-01-31 1:45 PM: gas, $794.00\n- 2028-02-02 8:00 AM: gas after the weekend drive, $802.00\n- 2028-02-03 11:00 AM: ice scraper and air freshener, $348.00\n- 2028-02-03 9:35 PM: gas paid inside, $631.00\n- 2028-02-05 6:45 AM: fill-up at the rest area, $203.00\n- 2028-02-05 6:55 AM: fill-up with prices up again, $306.00\n- 2028-02-05 10:25 AM: gas after the weekend drive, $165.00\n- 2028-02-05 2:15 PM: cheap gas out by the county road, $70.00\n- 2028-02-05 3:55 PM: gas after the weekend drive, $631.00\n- 2028-02-05 4:05 PM: minor garage labor, $484.50\n- 2028-02-05 9:30 PM: gas at the slow pump, $601.50\n- 2028-02-05 10:20 PM: few gallons to get home, $499.50\n- 2028-02-06 7:50 AM: fill-up on the way back, $593.00\n- 2028-02-06 2:25 PM: gas near the airport, $146.50\n- 2028-02-08 6:45 AM: gas after the weekend drive, $119.50\n- 2028-02-08 4:25 PM: gas in the rain, $40.00\n- 2028-02-10 7:20 AM: tank filled at the grocery station, $762.00\n- 2028-02-11 8:10 AM: fill-up at night, $826.50\n- 2028-02-11 10:35 AM: few gallons to get home, $278.00\n- 2028-02-12 12:35 PM: gas with the rewards discount, $516.00\n- 2028-02-12 10:40 PM: gas at the warehouse club, $799.50\n- 2028-02-13 1:45 PM: fill-up near the highway, $605.50\n- 2028-02-13 5:45 PM: fluids topped up at home, $212.00\n- 2028-02-14 10:25 AM: gas before the commute, $644.50\n- 2028-02-14 11:30 AM: shop rags and hand cleaner, $834.50\n- 2028-02-16 6:40 AM: ice scraper and air freshener, $681.00\n- 2028-02-16 3:35 PM: gas near the airport, $229.50\n- 2028-02-16 8:10 PM: fill-up before the holiday, $489.50\n- 2028-02-16 9:30 PM: gas and a squeegee, $167.00\n- 2028-02-17 7:25 AM: fill-up before the holiday, $204.00\n- 2028-02-17 11:25 AM: gas after the weekend drive, $131.50\n- 2028-02-18 5:40 PM: gas and a squeegee, $510.50\n- 2028-02-19 4:20 PM: fuses and odds and ends, $357.50\n- 2028-02-19 4:45 PM: full tank for the week, $784.50\n- 2028-02-19 4:50 PM: fluids topped up at home, $478.50\n- 2028-02-20 6:20 PM: fill-up with prices up again, $536.50\n- 2028-02-20 7:50 PM: fuses and odds and ends, $427.00\n- 2028-02-20 10:25 PM: fill-up at the rest area, $682.00\n- 2028-02-21 2:50 PM: minor garage labor, $376.00\n- 2028-02-22 2:05 PM: fill-up at the rest area, $745.00\n- 2028-02-23 7:35 PM: fill-up in the next town over, $683.00\n- 2028-02-24 10:35 AM: fluids topped up at home, $157.00\n- 2028-02-24 1:20 PM: misc parts from the auto store, $475.50\n- 2028-02-24 2:45 PM: top-up before the trip, $761.50\n- 2028-02-24 3:50 PM: gas at the slow pump, $664.50\n- 2028-02-24 4:40 PM: fill-up with prices up again, $549.50\n- 2028-02-25 8:10 AM: top-up before the trip, $282.00\n- 2028-02-25 7:40 PM: gas, $147.50\n- 2028-02-26 2:15 PM: regular unleaded for a full tank, $883.50\n- 2028-02-27 7:25 AM: gas at the corner station, $430.50\n- 2028-02-27 3:15 PM: fill-up at the rest area, $136.50\n- 2028-02-27 7:10 PM: gas on payday, $141.00\n- 2028-02-29 11:30 AM: gas paid inside, $392.00",
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n- 2028-02-13 5:20 PM: kind of blah\n- 2028-02-14 6:00 PM: better by evening\n- 2028-02-14 8:05 PM: moderately good\n- 2028-02-16 1:40 PM: same as usual\n- 2028-02-16 8:10 PM: slightly better\n- 2028-02-16 9:00 PM: bit better than yesterday\n- 2028-02-18 3:10 PM: better by evening\n- 2028-02-19 9:25 AM: quiet mood\n- 2028-02-20 5:00 PM: on the quiet side\n- 2028-02-22 3:00 PM: okay overall\n- 2028-02-24 2:20 PM: so-so\n- 2028-02-26 6:20 PM: middling\n- 2028-02-26 10:30 PM: neutral\n- 2028-02-27 7:55 AM: good start and slow finish\n- 2028-02-28 8:00 AM: no complaints\n- 2028-02-28 9:50 AM: good enough\n- 2028-02-28 5:45 PM: pretty good\n- 2028-02-28 10:20 PM: all right\n- 2028-02-29 10:45 PM: hanging in there",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n- falafel wraps\n  - Pairs with: baked beans\n  - Source: church potluck cookbook\n  - Last made: 2026-09-24\n- oxtail stew\n  - Last made: 2027-10-16\n  - Batch cost: $39.95\n  - Pairs with: kimchi\n- sloppy joes\n  - Secret ingredient: fresh ginger\n  - Serves: 4\n  - Source: county extension pamphlet\n  - Pairs with: coleslaw\n- dill pickles\n  - Serves: 11\n  - Occasion: camping trips\n- wild rice hotdish\n  - Last made: 2026-09-25\n  - Serves: 3\n  - Pairs with: cornbread muffins\n- sweet potato pie\n  - Last made: 2026-05-17\n  - Source: cousin in San Antonio\n  - Secret ingredient: dried ancho chile\n  - Occasion: tailgates\n- coconut curry\n  - Last made: 2027-11-04\n  - Secret ingredient: preserved lemon\n  - Occasion: New Year's Day\n- tamale pie\n  - Batch cost: $177.50\n  - Source: PTA bake sale sheet\n- chicken and dumplings\n  - Serves: 7\n  - Source: diner where I waited tables\n- pierogi filling\n  - Source: food bank newsletter\n  - Serves: 10\n  - Last made: 2027-12-08\n- granola\n  - Occasion: harvest supper\n  - Cookware: mason jars\n- carrot cake\n  - Serves: 6\n  - Secret ingredient: bay leaf\n  - Source: college roommate\n  - Last made: 2027-01-20\n- strawberry rhubarb jam\n  - Pairs with: sparkling water with lemon\n  - Batch cost: $160.99\n  - Occasion: Juneteenth\n- minestrone\n  - Batch cost: $6.95\n  - Source: old magazine clipping",
+  "get-done.md": "# Get it done\nJobs I keep meaning to finish.\n\n## Finances\n- [x] pay electric bill\n- [x] wipe kitchen counters\n- [x] write grocery list\n- [ ] clean microwave\n- [x] refill bird feeder\n- [x] pack gym bag\n\n## Work\n- [ ] return phone call from school\n- [x] check mailbox\n- [x] take vitamins\n- [ ] clean bathroom mirror\n- [ ] call mom back\n\n## Personal\n- [ ] pay water bill\n- [x] mop kitchen floor\n- [ ] empty dishwasher\n- [x] mow lawn\n- [ ] balance checkbook\n\n## Home\n- [x] change bed sheets\n- [ ] wash bath towels\n- [ ] buy stamps\n- [ ] tidy desk\n- [x] scrub bathtub",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n- 2028-02-10 9:35 AM: playing for the cat\n- 2028-02-11 12:55 PM: focus on dynamics\n- 2028-02-12 9:15 PM: half session with interruptions\n- 2028-02-13 9:00 PM: finger warm-ups\n- 2028-02-15 7:50 PM: longer weekend practice\n- 2028-02-16 9:15 PM: focus on dynamics\n- 2028-02-17 2:50 PM: practice during nap time\n- 2028-02-19 8:50 PM: noodling around\n- 2028-02-20 9:10 AM: lesson homework\n- 2028-02-20 4:00 PM: listening back to my own playing\n- 2028-02-21 12:05 PM: half session with interruptions\n- 2028-02-21 1:25 PM: repertoire review\n- 2028-02-21 6:55 PM: tuning and a few songs\n- 2028-02-23 12:10 PM: lesson homework\n- 2028-02-24 1:15 PM: hard part again\n- 2028-02-26 9:50 PM: tuning and a few songs\n- 2028-02-27 7:25 PM: rhythm clapping\n- 2028-02-28 10:05 AM: run-through with mistakes\n- 2028-02-28 3:35 PM: rhythm clapping\n- 2028-02-29 9:15 AM: late practice kept quiet\n- 2028-02-29 9:20 PM: practice during nap time",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n1. popcorn tin\n2. jar of local honey\n3. birdhouse\n4. sticker book\n5. cheese board\n6. flower bouquet\n7. jump rope\n8. coloring book\n9. sidewalk chalk\n10. stuffed bear\n11. picture frame\n12. potted orchid",
+  "restaurants.md": "# Restaurants\nPlaces I eat out, with notes on each.\n\n## Borscht and Blini\n- Last visit: 2026-04-16\n- Location: theater row\n\n## Olive Branch Meze\n- Good for: solo meal at the counter\n- Location: beach road by the pier\n\n## Dragonfly Thai Kitchen\n- Typical bill: $17.49\n- Location: marina parking lot\n\n## Sakura Bento Stop\n- Ask for: tatami room\n- Good for: quiet reading over coffee\n- Usual order: veggie plate and injera\n\n## Stuffed Pepper\n- Last visit: 2027-03-15\n- Location: strip mall next to the laundromat\n- Ask for: back room for groups\n\n## Arepa Avenue\n- Location: casino food court\n- Ask for: garden courtyard\n\n## Frybread Stand\n- Location: converted gas station\n- Phone: 555-0142\n- Cuisine: soul food\n- Ask for: stage-side seats\n\n## Hacienda Girasol\n- Good for: late night after a shift\n- Typical bill: $178.00\n- Phone: 555-0133\n- Last visit: 2027-05-04\n\n## Mole Poblano House\n- Good for: birthday dinners\n- Typical bill: $80.49\n- Location: old train depot\n- Last visit: 2027-01-09\n\n## Harvest Moon Vegan Deli\n- Ask for: table next to the wood oven\n- Location: suburban plaza with the big fountain\n- Phone: 555-0106",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n1. jump rope tricks\n2. hanging pictures level\n3. skipping stones\n4. carving a turkey\n5. cartooning\n6. golf putting\n7. writing thank-you notes\n8. cutting kids' hair\n9. stargazing with a telescope\n10. reading nutrition labels\n11. soap making\n12. brewing pour-over coffee\n13. houseplant propagation\n14. budgeting with envelopes",
+  "travel-checklist.md": "# Travel checklist\nChecklist of things to pack for travel.\n\n## Electronics\n- [ ] picnic blanket\n\n## Clothes\n- [ ] pain reliever\n\n## Gear\n- [ ] light scarf"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-03-01T11:55",
+   "block": "log-with-number",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "storyteller",
+   "intent": "Earlier today the user had or did this car expense: transmission fluid service. The amount matters: $782.50. They give the amount and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "transmission",
+    [
+     "782.50",
+     "782.5"
+    ]
+   ],
+   "avoid": [
+    "car-log.md"
+   ],
+   "fixed": false,
+   "text": "The car had been shifting rough for a while, so I finally took it in earlier today. I paid $782.50 for the transmission fluid service.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "car-log.md",
+     "has": [
+      "transmission"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2028-03-01",
+     "w": 2,
+     "file": "car-log.md",
+     "has": [
+      "transmission",
+      "2028-03-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "car-log.md",
+     "has": [
+      "transmission"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 782.50",
+     "w": 2,
+     "file": "car-log.md",
+     "has": [
+      "transmission",
+      "782.50"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of car-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "car-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "car-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append car-log.md",
+     "body": "- 2028-03-01: transmission fluid service, $782.50"
+    },
+    {
+     "echo": "Saved to your car log: transmission fluid service ($782.50)."
+    }
+   ],
+   "plain": "Earlier today: transmission fluid service, $782.50. Please log it.",
+   "worded": true
+  }
+ ]
+}

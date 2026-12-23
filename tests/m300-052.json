@@ -1,0 +1,224 @@
+{
+ "id": "m300-052",
+ "seed": 1951274901,
+ "now": "2027-10-14T17:46",
+ "plan": {
+  "trap": "none",
+  "voice": "chatty",
+  "start_files": 6,
+  "length": 60,
+  "n_steps": 2,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "chores-done",
+   "errands",
+   "reading-list",
+   "recipes",
+   "symptoms",
+   "trips"
+  ]
+ },
+ "files": {
+  "books.md": "# Books\nBooks to pick up next.\n\n## How-to\n- [ ] history of the telephone\n- [ ] novel set on a river barge\n- [ ] primer on the stock market\n- [x] mystery about a missing violin\n- [x] novel about a failing newspaper\n\n## History\n- [ ] novel about a small-town librarian\n- [ ] children's book about a lost mitten\n- [ ] handbook on public speaking\n- [ ] poetry about city summers\n- [ ] guide to composting at home\n\n## Science\n- [ ] book about honeybee decline\n- [ ] short stories about suburban neighbors\n- [ ] thriller set on a cruise ship\n- [ ] biography of a frontier doctor\n- [x] book about migrating monarch butterflies\n\n## Memoir\n- [ ] introduction to chess openings\n- [ ] guide to canning tomatoes\n- [ ] story collection about night-shift workers\n- [ ] book on the geology of canyons",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n## carrot cake\n- Secret ingredient: bacon drippings\n- Pairs with: sparkling water with lemon\n\n## granola\n- Occasion: weeknight dinner\n- Source: high school home ec binder\n- Pairs with: cornbread muffins\n\n## frybread\n- Batch cost: $59.49\n- Cookware: charcoal grill\n- Source: diner where I waited tables\n\n## deviled eggs\n- Pairs with: cucumber salad\n- Secret ingredient: crushed fennel seed\n- Occasion: late-night cravings\n- Batch cost: $99.50\n\n## coconut curry\n- Occasion: game night\n- Secret ingredient: cocoa nibs\n- Batch cost: $71.00\n- Source: stepdad's Sunday routine\n\n## focaccia\n- Pairs with: sour cream and chives\n- Secret ingredient: anchovy paste\n- Cookware: tortilla press\n\n## cinnamon rolls\n- Source: temple sisterhood collection\n- Occasion: tailgates\n- Secret ingredient: white miso\n\n## strawberry rhubarb jam\n- Secret ingredient: lard\n- Pairs with: lime wedges\n\n## sloppy joes\n- Cookware: glass casserole dish\n- Batch cost: $81.95\n\n## chicken and dumplings\n- Source: old magazine clipping\n- Serves: 12\n\n## minestrone\n- Last made: 2026-08-23\n- Serves: 3\n- Secret ingredient: nutmeg\n\n## pulled jackfruit sandwiches\n- Last made: 2027-07-12\n- Pairs with: whipped honey butter\n- Source: firehouse fundraiser booklet\n- Occasion: anniversary dinner",
+  "health-notes.md": "# Health notes\nNotes on how my body is feeling.\n\n- 2027-08-31 6:15 PM: settled down overnight\n- 2027-09-01 8:40 AM: sluggish all day\n- 2027-09-01 12:30 PM: mild and barely noticed\n- 2027-09-01 6:20 PM: same spot as before\n- 2027-09-02 10:25 PM: settled down overnight\n- 2027-09-03 9:40 PM: came on suddenly\n- 2027-09-05 8:05 PM: slightly worse than usual\n- 2027-09-06 12:05 PM: on and off all day\n- 2027-09-06 12:10 PM: rough morning\n- 2027-09-07 9:10 PM: slightly worse than usual\n- 2027-09-08 10:25 AM: worse in the morning and better later\n- 2027-09-09 6:25 AM: rough morning\n- 2027-09-09 6:50 AM: mild discomfort that passed quickly\n- 2027-09-10 8:40 AM: came on suddenly\n- 2027-09-10 12:45 PM: not quite myself\n- 2027-09-10 5:05 PM: faded by noon\n- 2027-09-12 9:20 AM: worse in the morning and better later\n- 2027-09-13 9:05 AM: lingering from last week\n- 2027-09-14 1:20 PM: mild but annoying\n- 2027-09-14 4:00 PM: slight improvement\n- 2027-09-15 11:30 AM: general malaise\n- 2027-09-15 6:15 PM: mild all afternoon\n- 2027-09-16 7:55 AM: flare-up again\n- 2027-09-18 7:45 PM: sensitive to noise\n- 2027-09-18 8:15 PM: under the weather\n- 2027-09-19 9:50 AM: mild all afternoon\n- 2027-09-20 9:50 AM: under the weather\n- 2027-09-21 11:00 AM: same as yesterday\n- 2027-09-23 2:10 PM: tired and achy\n- 2027-09-25 5:35 PM: mild and barely noticed\n- 2027-09-26 7:25 AM: lingering from last week\n- 2027-09-26 5:05 PM: settled down overnight\n- 2027-09-27 6:40 AM: same as yesterday\n- 2027-09-27 7:05 PM: worse after sitting\n- 2027-09-29 8:25 AM: not quite myself\n- 2027-09-29 10:40 AM: same spot as before\n- 2027-09-29 12:15 PM: eased after resting\n- 2027-09-30 1:45 PM: not quite myself\n- 2027-10-01 11:30 AM: rough morning\n- 2027-10-01 12:00 PM: mild discomfort that passed quickly\n- 2027-10-01 3:00 PM: started before lunch\n- 2027-10-01 8:50 PM: came on suddenly\n- 2027-10-02 6:50 AM: not quite myself\n- 2027-10-04 6:10 PM: under the weather\n- 2027-10-04 6:50 PM: came and went\n- 2027-10-04 8:00 PM: bothered me at work\n- 2027-10-05 2:25 PM: general run-down feeling\n- 2027-10-05 8:00 PM: mild discomfort that passed quickly\n- 2027-10-07 9:15 AM: came and went\n- 2027-10-08 2:05 PM: worse in the morning and better later\n- 2027-10-08 3:00 PM: vague unease\n- 2027-10-09 1:10 PM: on and off all day\n- 2027-10-10 10:45 AM: worse in the morning and better later\n- 2027-10-11 9:20 AM: mild but annoying\n- 2027-10-11 6:30 PM: mild discomfort that passed quickly\n- 2027-10-11 10:35 PM: slight improvement\n- 2027-10-12 9:10 AM: mild and barely noticed\n- 2027-10-12 9:35 PM: about the same\n- 2027-10-13 11:10 AM: mild discomfort that passed quickly\n- 2027-10-13 5:35 PM: settled down overnight\n- 2027-10-13 7:00 PM: night sweats",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n- 2027-09-30 6:30 PM: craft mess cleanup\n- 2027-10-02 7:10 PM: making the beds\n- 2027-10-02 9:10 PM: general straightening before bed\n- 2027-10-04 6:50 AM: craft mess cleanup\n- 2027-10-05 7:10 AM: general cleaning for an hour or so\n- 2027-10-05 7:50 PM: general cleaning for an hour or so\n- 2027-10-06 6:30 AM: yard pickup\n- 2027-10-06 6:55 AM: tidying the kitchen\n- 2027-10-06 6:55 AM: spot cleaning here and there\n- 2027-10-06 10:40 AM: quick sweep\n- 2027-10-07 11:15 AM: few small chores\n- 2027-10-08 9:20 AM: shoes back by the door\n- 2027-10-09 6:50 PM: cleaning as I went\n- 2027-10-10 12:45 PM: general cleaning for an hour or so\n- 2027-10-11 10:35 PM: wiping the table\n- 2027-10-12 6:55 AM: general cleaning for an hour or so\n- 2027-10-13 6:50 PM: quick sweep",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend.\n\n- [ ] 2027-11-03: buy candles\n- [x] 2027-11-03: pick up Sunday donuts\n- [x] 2027-11-12: pick up screws and nails\n- [ ] 2027-11-17: stop by the bank\n- [ ] 2027-11-01: buy charcoal\n- [ ] 2027-11-11: buy fresh tortillas\n- [x] 2027-11-14: get trash stickers\n- [x] 2027-10-18: pick up dog treats\n- [ ] 2027-11-05: buy wrapping paper\n- [ ] 2027-11-16: buy sunscreen\n- [ ] 2027-10-25: pick up a pie\n- [ ] 2027-11-03: buy furnace filter\n- [ ] 2027-10-30: buy bread\n- [ ] 2027-10-18: grab printer paper\n- [ ] 2027-10-27: buy garden hose\n- [ ] 2027-10-24: stop at the butcher",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n## January ice fishing weekend in Wisconsin\n- Getting there: bikes on the commuter rail\n- Lodging phone: 555-0159\n\n## fall elk-viewing drive in Montana\n- Nights: 2\n- Staying at: friend's couch\n- Traveling with: whole extended family\n\n## Veterans Day trip to the memorials\n- Don't forget: folding chairs\n- Must do: ranger talk at the amphitheater\n- Lodging phone: 555-0101\n- Getting there: one-way moving truck\n\n## Halloween weekend in Salem\n- Leaves: August 30\n- Must do: snowshoe to the frozen falls\n\n## Kwanzaa week in Baltimore\n- Must do: photo at the state line sign\n- Lodging phone: 555-0151\n\n## February snowbird stay in Yuma\n- Don't forget: prescription refills\n- Staying at: church retreat center\n- Must do: antique mall on the main drag\n- Nights: 11\n\n## Passover week with family in Brooklyn\n- Leaves: June 10\n- Nights: 7\n- Lodging phone: 555-0132\n\n## winter work trip to Seattle\n- Lodging phone: 555-0148\n- Getting there: two-day drive with a stop in Amarillo\n\n## winter solstice at the Grand Canyon\n- Nights: 8\n- Must do: drive the covered bridge loop\n- Leaves: June 12\n\n## August state fair trip to Des Moines\n- Getting there: snowmobile for the last mile\n- Nights: 3\n\n## autumn antiquing drive through Pennsylvania\n- Traveling with: niece\n- Staying at: casino resort\n- Getting there: rental minivan\n\n## late spring river rafting in West Virginia\n- Getting there: motorcycle\n- Traveling with: hiking club\n\n## September class reunion in Tulsa\n- Leaves: March 21\n- Don't forget: paper maps\n\n## Eid visit to Dearborn\n- Nights: 6\n- Staying at: cabin with the green roof\n- Must do: bonfire on the beach\n- Getting there: borrowed station wagon\n\n## Diwali visit to cousins in Edison\n- Don't forget: rain shell\n- Must do: climb the dunes\n- Getting there: my pickup with the camper shell\n\n## June music festival in the Tennessee hills\n- Lodging phone: 555-0193\n- Getting there: park-and-ride then light rail\n- Must do: flea market\n- Traveling with: my brother and his twins\n\n## spring quilting retreat in Kentucky\n- Don't forget: dress shoes\n- Staying at: vacation rental above the bakery\n\n## summer lighthouse tour of Maine\n- Don't forget: camp stove fuel\n- Must do: stargazing from the dark-sky overlook\n\n## summer houseboat week on Lake Powell\n- Lodging phone: 555-0138\n- Traveling with: cousins from Fresno\n- Don't forget: hearing aid batteries\n- Leaves: August 8\n\n## Lunar New Year visit to San Francisco\n- Nights: 12\n- Getting there: electric car with two charging stops\n- Don't forget: hand warmers\n\n## Father's Day float trip on the Buffalo River\n- Getting there: regional bus\n- Traveling with: kids and the dog\n\n## April cherry blossom trip to Washington\n- Don't forget: water jugs\n- Lodging phone: 555-0155\n- Staying at: hostel bunk room\n\n## October chili cook-off trip to Terlingua\n- Getting there: hybrid sedan\n- Staying at: forest service lookout tower\n- Don't forget: dog's vaccination papers\n- Nights: 4\n\n## graduation weekend in Atlanta\n- Staying at: college dorm guest suite\n- Getting there: standby tickets\n- Don't forget: spare tire check\n\n## summer mission trip to the border\n- Nights: 10\n- Must do: boat ride to the island"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-14T17:46",
+   "block": "correct-time",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "chatty",
+   "intent": "In the right file, which the message does not name or describe, the entry \"night sweats\" dated 2027-10-13 has the wrong clock time. It says 7:00 PM and should say 8:20 PM. The user gives the date (October 13), names the entry and gives the right time. Nothing else about the entry changes.",
+   "include": [
+    "sweats",
+    [
+     "October 13",
+     "Oct 13",
+     "2027-10-13"
+    ],
+    [
+     "8:20 pm",
+     "8:20pm",
+     "8:20 p.m."
+    ]
+   ],
+   "avoid": [
+    "health-notes.md"
+   ],
+   "fixed": false,
+   "text": "So I was thinking back on those night sweats from October 13, and you know what, they actually kicked in at 8:20 PM, not 7:00 PM like I'd told you.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 8:20 PM",
+     "w": 3,
+     "file": "health-notes.md",
+     "has": [
+      "sweats",
+      "8:20 PM",
+      "2027-10-13"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old time, 7:00 PM, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "health-notes.md",
+     "has": [
+      "sweats",
+      "2027-10-13",
+      "7:00 PM"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of health-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "health-notes.md",
+     "drop": [
+      [
+       "sweats",
+       "2027-10-13"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "health-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read health-notes.md 64-64"
+    },
+    {
+     "call": "replace health-notes.md 64-64",
+     "body": "- 2027-10-13 8:20 PM: night sweats"
+    },
+    {
+     "echo": "Fixed in your health notes: night sweats on 2027-10-13 is now at 8:20 PM."
+    }
+   ],
+   "plain": "About the night sweats on October 13: the time should be 8:20 PM, not 7:00 PM.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-14T19:08",
+   "block": "remove-fact",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "chatty",
+   "intent": "One fact about graduation weekend in Atlanta is no longer true and has nothing to replace it: Don't forget: spare tire check. The user wants that one fact taken out. The rest about graduation weekend in Atlanta stays. graduation weekend in Atlanta is a trip in their travel log (described in words, not by file name).",
+   "include": [
+    "graduation weekend in Atlanta",
+    "spare"
+   ],
+   "avoid": [
+    "travel-log.md"
+   ],
+   "fixed": false,
+   "text": "Okay, about graduation weekend in Atlanta in my travel log: the bit that says \"Don't forget: spare tire check\" isn't true anymore, so go ahead and take just that one line out and leave everything else about the trip as it is.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "graduation weekend in Atlanta no longer has that fact",
+     "w": 3,
+     "file": "travel-log.md",
+     "heading": [
+      "graduation"
+     ],
+     "has": [
+      "Don't forget",
+      "spare tire check"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of travel-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "travel-log.md",
+     "drop": [
+      [
+       "Don't forget",
+       "spare tire check"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "travel-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read travel-log.md 118-118"
+    },
+    {
+     "call": "replace travel-log.md 118-118"
+    },
+    {
+     "echo": "Removed from graduation weekend in Atlanta in your travel log: Don't forget: spare tire check."
+    }
+   ],
+   "plain": "Take this out of my travel log, it's no longer true for graduation weekend in Atlanta: don't forget, spare tire check.",
+   "worded": true
+  }
+ ]
+}

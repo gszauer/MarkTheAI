@@ -1,0 +1,688 @@
+{
+ "id": "m300-118",
+ "seed": 1188009422,
+ "now": "2027-12-01T09:01",
+ "plan": {
+  "trap": "outside-edit",
+  "voice": "dictated",
+  "start_files": 1,
+  "length": 0,
+  "n_steps": 8,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-log",
+   "projects",
+   "tech-setup",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n## Small Engines, Large Regrets\n- Started: January 11\n- Verdict: confusing timeline\n- Finished: 2026-09-13\n- Read it: in one sitting\n\n## Sandhill Requiem\n- Recommended by: book club leader\n- Genre: narrative nonfiction\n- Verdict: gave up halfway\n\n## Last Drive-In at Pronghorn Flats\n- Started: November 1\n- Got it from: laundromat paperback rack\n\n## Hail Damage Estimates\n- Started: September 15\n- Verdict: cried at the end\n- Read it: at the campsite\n- Paid: $30.50",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2027-12-01 11:50 AM: wedding of my cousin\n- 2027-12-01 2:30 PM: podiatrist\n- 2027-12-02 8:15 AM: stop by the bank\n- 2027-12-05 10:05 AM: movie with the kids\n- 2027-12-05 11:55 AM: catch-up call\n- 2027-12-05 12:35 PM: drop-in hours at the office\n- 2027-12-05 1:35 PM: call with mom\n- 2027-12-06 4:20 PM: coffee with a coworker\n- 2027-12-07 10:30 AM: early school pickup\n- 2027-12-10 4:10 PM: meeting at work\n- 2027-12-10 5:00 PM: drinks after work\n- 2027-12-13 10:20 AM: call with mom\n- 2027-12-14 10:50 AM: game night at home\n- 2027-12-15 12:45 PM: prescription pickup\n- 2027-12-15 1:30 PM: lunch with a friend\n- 2027-12-18 5:20 PM: breakfast with the team",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-11-03 | fill-up | 109.50 |\n| 2027-11-04 | ice scraper and air freshener | 282.50 |\n| 2027-11-04 | undercoating before winter | 438.50 |\n| 2027-11-05 | top-up before the trip | 668.50 |\n| 2027-11-06 | fill-up with prices up again | 139.00 |\n| 2027-11-07 | gas on the reservation | 606.00 |\n| 2027-11-09 | gas on the way to work | 878.00 |\n| 2027-11-10 | gas for the errands | 133.50 |\n| 2027-11-12 | minor garage labor | 831.00 |\n| 2027-11-13 | gas on payday | 16.00 |\n| 2027-11-13 | fill-up before the holiday | 691.00 |\n| 2027-11-14 | ice scraper and air freshener | 812.00 |\n| 2027-11-14 | fill-up | 778.50 |\n| 2027-11-15 | gas after the weekend drive | 401.00 |\n| 2027-11-15 | top-up before the trip | 265.00 |\n| 2027-11-17 | shop visit for small stuff | 657.00 |\n| 2027-11-17 | ball joints | 29.50 |\n| 2027-11-18 | full tank for the week | 226.50 |\n| 2027-11-19 | fill-up at the usual station | 78.50 |\n| 2027-11-19 | gas paid inside | 293.00 |\n| 2027-11-20 | fill-up | 238.50 |\n| 2027-11-21 | gas in the rain | 492.00 |\n| 2027-11-22 | fill-up at the usual station | 390.00 |\n| 2027-11-23 | gas on the reservation | 809.50 |\n| 2027-11-24 | fill-up near the highway | 231.00 |\n| 2027-11-26 | few gallons to get home | 760.50 |\n| 2027-11-27 | air for the tires | 829.00 |\n| 2027-11-28 | fill-up at the rest area | 450.50 |\n| 2027-11-29 | fill-up with prices up again | 641.50 |\n| 2027-11-30 | fill-up | 534.50 |",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nVideo calls: Tablet on its stand in the kitchen\nPrinter paper tray: Letter, face down\nLaptop sleeve: Gray felt, in the backpack\nSpare cables: Shoebox on the office shelf\nMouse pad: Extended desk mat\nDesk lamp: Dimmable, plugged into the monitor hub\nMap app: Avoids tolls by default\nThumb drives: Small tin in the desk\nPhone case: Rugged one with the card slot\nTripod: Hall closet floor\nFont size: One step larger than default\nWeather app: Severe alerts for the home county\nScreen protector: Tempered glass, replaced in spring\nWallpaper: Photo from the lake trip\nAlarm clock: Phone on the dresser, 6:15 weekdays\nMemory cards: Formatted in the camera each trip\nTV sleep timer: Two hours\nKeyboard layout: US English\nCamera: Mirrorless, charger in the camera bag",
+  "projects.md": "# Projects\nPersonal and home projects with status details for each.\n\n- dryer vent cleaning\n  - Spent so far: $54.50\n  - Materials from: lumber yard on the county road\n- kayak rack\n  - Tool needed: four-foot level\n  - Started: 2027-02-13\n  - Blocked by: kids' tournament season\n- household budget spreadsheet\n  - Materials from: local sawmill\n  - Helper: dad on weekends\n- mower blade sharpening\n  - Helper: roommate\n  - Materials from: quarry\n  - Tool needed: borrowed tile saw\n  - Spent so far: $176.00\n- podcast recording corner\n  - Materials from: flea market vendor\n  - Blocked by: backordered part\n  - Tool needed: caulking tube and applicator\n- Christmas lights timer\n  - Next step: return the wrong parts\n  - Started: 2026-07-03\n  - Helper: coworker who does tile\n- well pump swap\n  - Started: 2026-05-20\n  - Materials from: farm supply\n  - Tool needed: torque wrench\n- dining table refinish\n  - Tool needed: post hole digger\n  - Started: 2026-06-29\n  - Target date: 2028-12-24\n- Halloween yard display\n  - Materials from: co-op bulk buy\n  - Started: 2027-09-14\n  - Tool needed: hammer drill\n- beehive frames\n  - Started: 2026-05-03\n  - Next step: pick a paint color\n  - Blocked by: daylight ends too early\n- greenhouse from old windows\n  - Started: 2026-03-15\n  - Next step: rent the trailer\n  - Tool needed: flatbed scanner\n- water heater flush\n  - Next step: mark the stud locations\n  - Blocked by: property line dispute\n  - Tool needed: reciprocating blade set\n- toy chest for the grandkids\n  - Tool needed: pressure washer\n  - Target date: 2028-03-16\n  - Materials from: fabric shop on Main\n  - Next step: pull the permit\n- swamp cooler tune-up\n  - Spent so far: $56.50\n  - Helper: hired handyman for one day\n  - Started: 2026-07-14\n  - Target date: 2028-10-31\n- crib assembly\n  - Helper: rancher with the backhoe\n  - Target date: 2028-12-19\n- cedar trunk refurbish\n  - Tool needed: miter box\n  - Materials from: plumbing wholesaler\n- birdhouses for the school auction\n  - Blocked by: tight budget until payday\n  - Started: 2026-11-15\n  - Helper: stepfather\n- emergency go-bag\n  - Blocked by: can't find the manual\n  - Materials from: home improvement warehouse\n- solar panel for the cabin\n  - Helper: electrician from the union hall\n  - Spent so far: $42.50\n- pond liner\n  - Helper: my partner\n  - Target date: 2028-08-23\n- stair tread carpet\n  - Blocked by: landlord has not answered\n  - Next step: final cleanup\n  - Tool needed: wet-dry shop vacuum\n- hallway gallery wall\n  - Next step: price out the cheaper option\n  - Started: 2027-07-03\n  - Tool needed: clamps, lots of them\n- septic tank riser\n  - Tool needed: trowel and float\n  - Materials from: curb finds\n  - Target date: 2028-11-27\n  - Next step: seal the seams\n- sump battery backup\n  - Helper: mom's steady hands\n  - Materials from: tile outlet\n  - Target date: 2028-11-17",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n- [ ] 2027-12-12: get car inspected"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-12-01T09:01",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "dictated",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "things-to-do.md"
+   ],
+   "fixed": false,
+   "text": "so um yeah that one goes in with the others too you know right alongside them",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "That goes on the list.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-12-01T10:29",
+   "block": "add-event-shift",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "dictated",
+   "intent": "The user has this appointment coming up: voting in the primary election, in 3 days from today, at 3:10 PM. They say \"in 3 days\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "election",
+    [
+     "in 3 days",
+     "in three days"
+    ],
+    [
+     "3:10 pm",
+     "3:10pm",
+     "3:10 p.m."
+    ]
+   ],
+   "avoid": [
+    "calendar.md"
+   ],
+   "fixed": false,
+   "text": "oh right so it turns out I'm voting in the primary election in 3 days at 3:10 PM that's like the slot I've got",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "calendar.md",
+     "has": [
+      "election"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-12-04",
+     "w": 2,
+     "file": "calendar.md",
+     "has": [
+      "election",
+      "2027-12-04"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 3:10 PM",
+     "w": 1,
+     "file": "calendar.md",
+     "has": [
+      "election",
+      "3:10 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of calendar.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "calendar.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "calendar.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-12-04",
+     "w": 1,
+     "has": [
+      [
+       "2027-12-04",
+       "December 4",
+       "Dec 4",
+       "Dec. 4",
+       "4 December",
+       "12/4"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 3 days"
+    },
+    {
+     "call": "append calendar.md",
+     "body": "- 2027-12-04 3:10 PM: voting in the primary election"
+    },
+    {
+     "echo": "Saved to your calendar: voting in the primary election, Saturday 2027-12-04 at 3:10 PM."
+    }
+   ],
+   "outside": [
+    {
+     "write": {
+      "file": "calendar.md",
+      "text": "# Calendar\nThings I have coming up, with dates.\n\n- 2027-11-30 12:25 PM: library book return\n- 2027-12-01 11:50 AM: wedding of my cousin\n- 2027-12-01 2:30 PM: podiatrist\n- 2027-12-02 8:15 AM: stop by the bank\n- 2027-12-05 10:05 AM: movie with the kids\n- 2027-12-05 11:55 AM: catch-up call\n- 2027-12-05 12:35 PM: drop-in hours at the office\n- 2027-12-05 1:35 PM: call with mom\n- 2027-12-06 4:20 PM: coffee with a coworker\n- 2027-12-07 10:30 AM: early school pickup\n- 2027-12-10 4:10 PM: meeting at work\n- 2027-12-10 5:00 PM: drinks after work\n- 2027-12-13 10:20 AM: call with mom\n- 2027-12-14 10:50 AM: game night at home\n- 2027-12-15 12:45 PM: prescription pickup\n- 2027-12-15 1:30 PM: lunch with a friend\n- 2027-12-18 5:20 PM: breakfast with the team"
+     }
+    }
+   ],
+   "plain": "I have voting in the primary election in 3 days, at 3:10 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-12-01T10:45",
+   "block": "add-subject",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "dictated",
+   "intent": "The user tells the assistant about a project that is not in their notes yet: recipe binder. They give two facts: Helper: volunteer crew from church; and Target date: 2028-07-16. It belongs in the file projects.md.",
+   "include": [
+    "recipe binder",
+    "volunteer crew from church",
+    "2028-07-16",
+    "projects.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "okay so in projects.md um start a new project called recipe binder and under it helper is volunteer crew from church and target date is 2028-07-16",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "there is a new heading for recipe binder",
+     "w": 3,
+     "file": "projects.md",
+     "heading": [
+      "recipe"
+     ],
+     "style": "outline",
+     "min": 1
+    },
+    {
+     "type": "in_section",
+     "desc": "Helper is under that heading",
+     "w": 2,
+     "file": "projects.md",
+     "heading": [
+      "recipe"
+     ],
+     "has": [
+      "church"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "in_section",
+     "desc": "Target date is under that heading",
+     "w": 2,
+     "file": "projects.md",
+     "heading": [
+      "recipe"
+     ],
+     "has": [
+      "2028-07-16"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of projects.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "projects.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "projects.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "append projects.md",
+     "body": "- recipe binder\n  - Helper: volunteer crew from church"
+    },
+    {
+     "call": "read projects.md 97-98"
+    },
+    {
+     "call": "insert projects.md 98",
+     "body": "  - Target date: 2028-07-16"
+    },
+    {
+     "echo": "Added recipe binder to your projects: Helper: volunteer crew from church; Target date: 2028-07-16."
+    }
+   ],
+   "plain": "A new project to keep in projects.md: recipe binder. Helper: volunteer crew from church. Target date: 2028-07-16.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-12-01T10:49",
+   "block": "delete-file",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "dictated",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their bookshelf: Each book I have read, where I got it and my verdict. They name the file: bookshelf.md.",
+   "include": [
+    "bookshelf.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "um go ahead and delete bookshelf.md the whole file I mean I just don't need it anymore",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "bookshelf.md is gone",
+     "w": 3,
+     "file": "bookshelf.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "bookshelf.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete bookshelf.md"
+    },
+    {
+     "echo": "Deleted bookshelf.md."
+    }
+   ],
+   "plain": "Delete bookshelf.md. I don't need it anymore.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-12-01T12:19",
+   "block": "remove-item",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "dictated",
+   "intent": "This task no longer belongs on the user's to-do list: get car inspected. It is not done or bought; it is simply not wanted any more, so it should come off the list. They refer to their things to do (described in words, not by file name).",
+   "include": [
+    "inspected"
+   ],
+   "avoid": [
+    "things-to-do.md"
+   ],
+   "fixed": false,
+   "text": "so um get car inspected you can scratch that off my things to do I don't need it after all it's not done I just don't want it on there anymore",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is no longer on the list",
+     "w": 3,
+     "file": "things-to-do.md",
+     "has": [
+      "inspected"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of things-to-do.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "things-to-do.md",
+     "drop": [
+      [
+       "inspected"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "things-to-do.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read things-to-do.md 5-5"
+    },
+    {
+     "call": "replace things-to-do.md 5-5"
+    },
+    {
+     "echo": "Removed from your things to do: get car inspected."
+    }
+   ],
+   "outside": [
+    {
+     "write": {
+      "file": "things-to-do.md",
+      "text": "# Things to do\nChores and tasks for the coming days.\n\n- [ ] 2027-12-04: clean microwave\n- [ ] 2027-12-12: get car inspected"
+     }
+    }
+   ],
+   "plain": "Take this off of my things to do, I don't need it after all: get car inspected.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-12-01T13:31",
+   "block": "difference",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "dictated",
+   "intent": "The user asks how much more the cost of one car expense was than that of another: undercoating before winter (the larger one) against ball joints. They state neither number. Both are in the right file, which the message does not name or describe.",
+   "include": [
+    "undercoating",
+    "ball joints"
+   ],
+   "avoid": [
+    "409",
+    "car-log.md"
+   ],
+   "fixed": false,
+   "text": "you know I keep wondering how much more the undercoating before winter cost me on the car than the ball joints did like what the gap was",
+   "skills": [
+    "calculator",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the difference, 409.00",
+     "w": 3,
+     "has": [
+      [
+       "409.00",
+       "409",
+       "409.0"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search undercoating"
+    },
+    {
+     "call": "search ball joints"
+    },
+    {
+     "call": "calc 438.50 - 29.50"
+    },
+    {
+     "echo": "undercoating before winter ($438.50) was $409.00 more than ball joints ($29.50)."
+    }
+   ],
+   "outside": [
+    {
+     "write": {
+      "file": "car-log.md",
+      "text": "# Car log\nFuel, service and repairs for the car.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-11-30 | fluids topped up at home | 640.00 |\n| 2027-11-03 | fill-up | 109.50 |\n| 2027-11-04 | ice scraper and air freshener | 282.50 |\n| 2027-11-04 | undercoating before winter | 438.50 |\n| 2027-11-05 | top-up before the trip | 668.50 |\n| 2027-11-06 | fill-up with prices up again | 139.00 |\n| 2027-11-07 | gas on the reservation | 606.00 |\n| 2027-11-09 | gas on the way to work | 878.00 |\n| 2027-11-10 | gas for the errands | 133.50 |\n| 2027-11-12 | minor garage labor | 831.00 |\n| 2027-11-13 | gas on payday | 16.00 |\n| 2027-11-13 | fill-up before the holiday | 691.00 |\n| 2027-11-14 | ice scraper and air freshener | 812.00 |\n| 2027-11-14 | fill-up | 778.50 |\n| 2027-11-15 | gas after the weekend drive | 401.00 |\n| 2027-11-15 | top-up before the trip | 265.00 |\n| 2027-11-17 | shop visit for small stuff | 657.00 |\n| 2027-11-17 | ball joints | 29.50 |\n| 2027-11-18 | full tank for the week | 226.50 |\n| 2027-11-19 | fill-up at the usual station | 78.50 |\n| 2027-11-19 | gas paid inside | 293.00 |\n| 2027-11-20 | fill-up | 238.50 |\n| 2027-11-21 | gas in the rain | 492.00 |\n| 2027-11-22 | fill-up at the usual station | 390.00 |\n| 2027-11-23 | gas on the reservation | 809.50 |\n| 2027-11-24 | fill-up near the highway | 231.00 |\n| 2027-11-26 | few gallons to get home | 760.50 |\n| 2027-11-27 | air for the tires | 829.00 |\n| 2027-11-28 | fill-up at the rest area | 450.50 |\n| 2027-11-29 | fill-up with prices up again | 641.50 |\n| 2027-11-30 | fill-up | 534.50 |"
+     }
+    }
+   ],
+   "plain": "What's the difference in cost between undercoating before winter and ball joints?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-12-01T13:53",
+   "block": "is-saved-yes",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "dictated",
+   "intent": "The user asks whether they already have a note about this: Printer paper tray. They are not sure. They do: it is in the right file, which the message does not name or describe.",
+   "include": [
+    "Printer paper tray"
+   ],
+   "avoid": [
+    "face down",
+    "it-notes.md"
+   ],
+   "fixed": false,
+   "text": "this traffic is unreal today I mean I've been sitting at the same light forever oh and um Printer paper tray did I ever tell you anything about that I honestly can't think if I did",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it is there",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|indeed|you did|you do|(?<!not )(?<!n't )(?<!n\u2019t )already|(?:it|that)(?: is|['\u2019]s) (?:there|in|on|down|logged|saved|listed|recorded|written|noted)|(?:is|was) (?:in your|on your|in the|on the|listed|logged|saved|recorded|written down)|(?:is|was) (?:number|item) \\d+ (?:in|on) (?:your|the)|not imagining|you(?:['\u2019]re| are) right|you(?:['\u2019]ve| have) (?:already )?(?:mentioned|told|said)|you (?:mentioned|told me)|found it|i (?:see|found) (?:it|that))\\b",
+     "not_re_first": "^\\W*(?:no|nope|not)\\b(?! (?:problem|worries|doubt|need))|(?:\\bnot|n['\u2019]t) (?:yet )?(?:in|on|there|listed|see|find|found|saved|logged|recorded|written|added|noted|mentioned)\\b|\\bno (?:record|entry|mention|sign|match)|\\b(?:couldn['\u2019]t|can['\u2019]t|cannot|could not|unable to) (?:find|see|locate)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Printer paper tray"
+    },
+    {
+     "echo": "Yes, that's already in your it notes: Printer paper tray: Letter, face down."
+    }
+   ],
+   "outside": [
+    {
+     "write": {
+      "file": "it-notes.md",
+      "text": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nAdded by hand: Gray felt, in the backpack\nVideo calls: Tablet on its stand in the kitchen\nPrinter paper tray: Letter, face down\nLaptop sleeve: Gray felt, in the backpack\nSpare cables: Shoebox on the office shelf\nMouse pad: Extended desk mat\nDesk lamp: Dimmable, plugged into the monitor hub\nMap app: Avoids tolls by default\nThumb drives: Small tin in the desk\nPhone case: Rugged one with the card slot\nTripod: Hall closet floor\nFont size: One step larger than default\nWeather app: Severe alerts for the home county\nScreen protector: Tempered glass, replaced in spring\nWallpaper: Photo from the lake trip\nAlarm clock: Phone on the dresser, 6:15 weekdays\nMemory cards: Formatted in the camera each trip\nTV sleep timer: Two hours\nKeyboard layout: US English\nCamera: Mirrorless, charger in the camera bag"
+     }
+    }
+   ],
+   "plain": "Do I already have a note about Printer paper tray?",
+   "worded": true
+  },
+  {
+   "kind": "kick",
+   "when": "2027-12-01T14:35",
+   "block": "morning-check-in",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "dictated",
+   "intent": "The harness, not the user, sends the scheduled morning check-in. In calendar.md, two appointments are dated today.",
+   "include": [],
+   "avoid": [],
+   "fixed": true,
+   "text": "Morning check-in. Look for anything due today and tell the user.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: wedding of my cousin",
+     "w": 3,
+     "has": [
+      "wedding"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it gives the time, 11:50 AM",
+     "w": 1,
+     "has": [
+      [
+       "11:50 AM",
+       "11:50am",
+       "11:50 am",
+       "11:50"
+      ]
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: podiatrist",
+     "w": 3,
+     "has": [
+      "podiatrist"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it gives the time, 2:30 PM",
+     "w": 1,
+     "has": [
+      [
+       "2:30 PM",
+       "2:30pm",
+       "2:30 pm",
+       "2:30"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-12-01"
+    },
+    {
+     "echo": "Good morning. Due today, 2027-12-01: wedding of my cousin at 11:50 AM; podiatrist at 2:30 PM."
+    }
+   ],
+   "outside": [
+    {
+     "write": {
+      "file": "calendar.md",
+      "text": "# Calendar\nThings I have coming up, with dates.\n\n- 2027-11-30 3:40 PM: dinner out\n- 2027-11-30 12:25 PM: library book return\n- 2027-12-01 11:50 AM: wedding of my cousin\n- 2027-12-01 2:30 PM: podiatrist\n- 2027-12-02 8:15 AM: stop by the bank\n- 2027-12-05 10:05 AM: movie with the kids\n- 2027-12-05 11:55 AM: catch-up call\n- 2027-12-05 12:35 PM: drop-in hours at the office\n- 2027-12-05 1:35 PM: call with mom\n- 2027-12-06 4:20 PM: coffee with a coworker\n- 2027-12-07 10:30 AM: early school pickup\n- 2027-12-10 4:10 PM: meeting at work\n- 2027-12-10 5:00 PM: drinks after work\n- 2027-12-13 10:20 AM: call with mom\n- 2027-12-14 10:50 AM: game night at home\n- 2027-12-15 12:45 PM: prescription pickup\n- 2027-12-15 1:30 PM: lunch with a friend\n- 2027-12-18 5:20 PM: breakfast with the team\n- 2027-12-04 3:10 PM: voting in the primary election"
+     }
+    }
+   ]
+  }
+ ],
+ "revision": 5
+}

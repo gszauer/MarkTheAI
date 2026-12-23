@@ -1,0 +1,264 @@
+{
+ "id": "m300-114",
+ "seed": 2062601753,
+ "now": "2026-02-16T08:52",
+ "plan": {
+  "trap": "none",
+  "voice": "lowercase",
+  "start_files": 4,
+  "length": 0,
+  "n_steps": 3,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "home-reference",
+   "running",
+   "subscriptions"
+  ]
+ },
+ "files": {
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n## Tugboat Philosopher\n- Verdict: lending it to everyone\n- Recommended by: radio interview\n- Started: December 19\n\n## Budgeting for Wolves\n- Read it: at the beach\n- Verdict: three stars\n- Paid: $97.99\n\n## Mapmaker of Moth Hollow\n- Finished: 2025-10-27\n- Verdict: solid vacation paperback",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Grill propane**\nSpare tank beside the shed\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Bird seed**\nMetal can in the garage\n\n**Spare keys for the car**\nHook by the fridge\n\n**Trash bags**\nUnder the kitchen sink\n\n**Umbrellas**\nStand by the front door\n\n**Garden tools**\nShed, pegboard on the right\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Card table**\nBehind the couch\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Iron and board**\nLaundry room behind the door\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Tax records**\nDesk, right side drawer\n\n**Dog leash**\nEntryway bench\n\n**Luggage**\nAttic, far end\n\n**Board games**\nLiving room cabinet",
+  "miles.md": "# Miles\nMy running miles, logged after each run.",
+  "monthly-bills.md": "# Monthly Bills\nServices billed on a schedule and how each one is paid.\n\n- bowling league fees\n  - Renews: 2027-03-02\n  - Note: consider downgrading\n- golf course twilight membership\n  - Shared with: college-age daughter\n  - Paid from: airline miles card\n  - Note: need to update the card\n  - How to cancel: in person at the front desk\n- makerspace membership\n  - Shared with: whole household\n  - Cost: $119.99\n  - Renews: 2026-05-27\n  - Paid from: business account\n- professional association dues\n  - Renews: 2026-05-26\n  - Started: 2025-11-21\n  - Cost: $109.49\n  - Plan: standard, one device\n- telehealth membership\n  - Cost: $178.50\n  - How to cancel: ask the organizer to remove me\n- union dues\n  - Paid from: old card that needs updating\n  - Cost: $42.99\n  - How to cancel: turn off auto-renew in the dashboard\n  - Shared with: brother in Denver\n- martial arts dojo tuition\n  - Renews: 2026-08-16\n  - Note: quality has slipped\n  - Cost: $65.49\n  - How to cancel: online under account settings\n- genealogy records site\n  - Shared with: teenage son\n  - How to cancel: pause instead, up to three months\n  - Started: 2024-06-19\n  - Note: referral credit pending\n- alumni association membership\n  - Plan: ten classes per month\n  - Cost: $47.00\n  - Note: want to compare competitors\n- boat slip rental\n  - Shared with: nobody\n  - Renews: 2027-01-21\n  - Paid from: gift card balance\n- diaper delivery\n  - Shared with: team at work\n  - Plan: military discount\n- dance studio tuition\n  - Note: barely used lately\n  - Plan: bundle with phone service\n  - How to cancel: let the term lapse\n  - Shared with: best friend in Atlanta\n- propane tank refills\n  - Shared with: husband\n  - Paid from: backup checking account\n  - Started: 2024-03-25\n- symphony season tickets\n  - Paid from: health savings account\n  - Note: auto-renew is off\n  - How to cancel: form at the customer service counter\n  - Started: 2024-08-22\n- satellite radio\n  - Note: paused over the summer\n  - Shared with: in-laws\n- website domain registration\n  - Plan: senior rate\n  - How to cancel: HR benefits site\n  - Paid from: annual invoice\n- snow plowing contract\n  - Plan: off-peak hours only\n  - Started: 2024-09-11"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-16T08:52",
+   "block": "rename-file",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "lowercase",
+   "intent": "The user wants one of their files renamed. The new file name is books-read-home.md, and they give it exactly. For the file as it is now, they refer to the file books-read.md.",
+   "include": [
+    "books-read-home.md",
+    "books-read.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "rename books-read.md to books-read-home.md exactly like that",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "books-read-home.md exists",
+     "w": 3,
+     "file": "books-read-home.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "books-read.md is gone",
+     "w": 3,
+     "file": "books-read.md"
+    },
+    {
+     "type": "line",
+     "desc": "books-read-home.md still holds the first line of the content",
+     "w": 2,
+     "file": "books-read-home.md",
+     "has": [
+      "## Tugboat Philosopher"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "books-read-home.md still holds the last line of the content",
+     "w": 2,
+     "file": "books-read-home.md",
+     "has": [
+      "- Verdict: solid vacation paperback"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "books-read.md",
+      "books-read-home.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename books-read.md books-read-home.md"
+    },
+    {
+     "echo": "Renamed books-read.md to books-read-home.md."
+    }
+   ],
+   "plain": "New file name for books-read.md: books-read-home.md. Please rename it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-16T08:59",
+   "block": "proofread",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "lowercase",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"We need an independant anwser about the possession of the equiptment.\"",
+   "include": [
+    "We need an independant anwser about the possession of the equiptment."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "about to send this and the spelling looks wrong to me only want the clean sentence back nothing else \"We need an independant anwser about the possession of the equiptment.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "equipment",
+      "answer",
+      "independent"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the rest of the sentence is still there",
+     "w": 1,
+     "has": [
+      "about",
+      "need"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "equiptment",
+      "anwser",
+      "independant"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "We need an independent answer about the possession of the equipment."
+    }
+   ],
+   "plain": "The spelling in this sentence looks off to me, and I only need the fixed sentence back: \"We need an independant anwser about the possession of the equiptment.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-16T09:11",
+   "block": "log-last-weekday",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "lowercase",
+   "intent": "Last Wednesday (the most recent Wednesday before today) the user had or did this run: hill repeats on the cemetery road. They say \"last Wednesday\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "cemetery",
+    "last Wednesday"
+   ],
+   "avoid": [
+    "miles.md"
+   ],
+   "fixed": false,
+   "text": "its so foggy out i can barely see across the street lol oh and i ran hill repeats on the cemetery road last wednesday",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"cemetery\"",
+     "w": 3,
+     "file": "miles.md",
+     "has": [
+      "cemetery"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "cemetery sits under the heading 2026-02-11",
+     "w": 2,
+     "file": "miles.md",
+     "has": [
+      "cemetery"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of miles.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "miles.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "miles.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Wed"
+    },
+    {
+     "call": "append miles.md",
+     "body": "\n## 2026-02-11\n- hill repeats on the cemetery road"
+    },
+    {
+     "echo": "Saved to your miles: hill repeats on the cemetery road, Wednesday 2026-02-11."
+    }
+   ],
+   "plain": "Last Wednesday I had this, please log it: hill repeats on the cemetery road.",
+   "worded": true
+  }
+ ]
+}

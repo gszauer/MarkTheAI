@@ -1,0 +1,119 @@
+{
+ "id": "m300-537",
+ "now": "2029-06-05T16:32",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "r_list"
+  ],
+  "person": "Esme, a chef living in a farm",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "miso-vet.md": "# Miso at the vet\nNotes from Miso’s visit to Dr. Bell and what I need to do back at the farm.\n\n1. Saw Dr. Bell at Willow Vet on 2029-06-05 at 8:40 AM\n2. Miso kept shaking his head while I was kneading bread yesterday\n3. Dr. Bell found an ear infection and showed me how to put the drops in\n4. Give the drops as labeled and tick off each dose on the kitchen calendar\n5. Use the old blue towel to hold him and give him a treat afterward\n6. Keep him in the farmhouse tonight so I don't have to fish him out of the hayloft\n7. Call Dr. Bell if he stops eating or seems unsteady\n8. Ear check booked for 2029-06-12 at 9:15 AM before lunch prep",
+  "saturday-lunch.md": "# Saturday lunch at the farm\nWhat I’m making for the lunch in the old dairy.\n\n- Pea and mint soup in the little white bowls\n- Ask Ruth to bring her big board for the bread\n- Pick elderflowers for the cordial before breakfast\n- Save a bowl of soup for Len on the late milking shift",
+  "mum-apron.md": "# Apron for Mum\nDetails for the apron I’m sewing for Mum’s birthday.\n\n- Use the blue ticking from the hall cupboard\n- Copy the neck strap from my old work apron\n- Put the pocket on the left where she likes it\n- Wrap it in brown paper with the yellow ribbon"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-06-05T16:32",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you update Miso at the vet for me? I was halfway through peeling potatoes when I remembered I need to wash Miso’s bedding, so that wants to go on there. Len came in looking for a spoon and somehow went away with three. Oh and I need to put the vet’s number by the kitchen phone. I’ve had the same cup of tea on the windowsill since breakfast, honestly. The other thing for Miso is to set his carrier out the night before the ear check.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "9. Wash Miso’s bedding: there",
+     "w": 3,
+     "file": "miso-vet.md",
+     "re": "^\\s*9[.)]\\s*(?=.*\\bwash)(?=.*\\bmiso’s).*$"
+    },
+    {
+     "type": "line",
+     "desc": "10. Put the vet’s number by the kitchen phone: there",
+     "w": 3,
+     "file": "miso-vet.md",
+     "re": "^\\s*10[.)]\\s*(?=.*\\bvet’s)(?=.*\\bnumber).*$"
+    },
+    {
+     "type": "line",
+     "desc": "11. Set his carrier out the night before the ear check: there",
+     "w": 3,
+     "file": "miso-vet.md",
+     "re": "^\\s*11[.)]\\s*(?=.*\\bcarrier)(?=.*\\bnight).*$"
+    },
+    {
+     "type": "line",
+     "desc": "miso-vet.md has 11 list and table lines",
+     "w": 2,
+     "file": "miso-vet.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 11,
+     "max": 11,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "miso-vet.md",
+     "patterns": [
+      "^\\s*1[.)]\\s*Saw\\ Dr\\.\\ Bell\\ at\\ Willow\\ Vet\\ on\\ 2029\\-06\\-05\\ at\\ 8:40\\ AM\\s*$",
+      "^\\s*2[.)]\\s*Miso\\ kept\\ shaking\\ his\\ head\\ while\\ I\\ was\\ kneading\\ bread\\ yesterday\\s*$",
+      "^\\s*3[.)]\\s*Dr\\.\\ Bell\\ found\\ an\\ ear\\ infection\\ and\\ showed\\ me\\ how\\ to\\ put\\ the\\ drops\\ in\\s*$",
+      "^\\s*4[.)]\\s*Give\\ the\\ drops\\ as\\ labeled\\ and\\ tick\\ off\\ each\\ dose\\ on\\ the\\ kitchen\\ calendar\\s*$",
+      "^\\s*5[.)]\\s*Use\\ the\\ old\\ blue\\ towel\\ to\\ hold\\ him\\ and\\ give\\ him\\ a\\ treat\\ afterward\\s*$",
+      "^\\s*6[.)]\\s*Keep\\ him\\ in\\ the\\ farmhouse\\ tonight\\ so\\ I\\ don't\\ have\\ to\\ fish\\ him\\ out\\ of\\ the\\ hayloft\\s*$",
+      "^\\s*7[.)]\\s*Call\\ Dr\\.\\ Bell\\ if\\ he\\ stops\\ eating\\ or\\ seems\\ unsteady\\s*$",
+      "^\\s*8[.)]\\s*Ear\\ check\\ booked\\ for\\ 2029\\-06\\-12\\ at\\ 9:15\\ AM\\ before\\ lunch\\ prep\\s*$",
+      "^\\s*9[.)]\\s*(?=.*\\bwash)(?=.*\\bmiso’s).*$",
+      "^\\s*10[.)]\\s*(?=.*\\bvet’s)(?=.*\\bnumber).*$",
+      "^\\s*11[.)]\\s*(?=.*\\bcarrier)(?=.*\\bnight).*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "miso-vet.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read miso-vet.md"
+    },
+    {
+     "call": "append miso-vet.md",
+     "body": "9. Wash Miso’s bedding\n10. Put the vet’s number by the kitchen phone\n11. Set his carrier out the night before the ear check"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

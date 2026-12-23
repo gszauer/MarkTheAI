@@ -1,0 +1,260 @@
+{
+ "id": "m300-103",
+ "seed": 1361813022,
+ "now": "2027-02-26T13:44",
+ "plan": {
+  "trap": "outside-edit",
+  "voice": "storyteller",
+  "start_files": 13,
+  "length": 500,
+  "n_steps": 2,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "car-reference",
+   "exercise",
+   "expenses",
+   "garden",
+   "home-repairs",
+   "music-practice",
+   "plants",
+   "recipes",
+   "running",
+   "shopping",
+   "sleep",
+   "trips"
+  ]
+ },
+ "files": {
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nFloor mats: Rubber set from November through April\nCargo cover: Stored in the basement\nHeated seats: Low setting only\nBike rack: Hitch mount, 1.25 inch receiver\nFlashlight: Console bin\nRadio presets: Public station on one, classic country on two\nFirst aid pouch: Glove compartment\nGarage clearance: Fits only without the cargo box\nWax: Twice a year\nBumper sticker: Only the park pass decal\nAir freshener: None, gives me a headache\nTrailer wiring: Four-pin flat connector\nSeat covers: Front pair, machine washable\nTire gauge: Glove compartment\nChild locks: Off since the kids got older\nCar wash: Touchless only, monthly\nDog hammock: Hooks to the headrests\nDome light: Middle position\nCruise control: Stalk on the right\nRear defrost: Shuts off after fifteen minutes\nUmbrella: Under the passenger seat\nPaper towels: Cargo area\nWindow tint: Factory only",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n## gingerbread loaf\n- Batch cost: $97.49\n- Secret ingredient: instant espresso powder\n\n## cinnamon rolls\n- Occasion: Juneteenth\n- Secret ingredient: smoked paprika\n- Pairs with: pickled red onions\n\n## minestrone\n- Last made: 2025-06-15\n- Pairs with: warm flour tortillas\n- Occasion: tailgates\n\n## chicken and dumplings\n- Secret ingredient: white miso\n- Source: hospital cafeteria chef\n\n## strawberry rhubarb jam\n- Serves: 11\n- Last made: 2026-07-13\n- Source: friend's wedding shower\n\n## sweet potato pie\n- Secret ingredient: maple syrup\n- Serves: 12\n- Last made: 2025-10-30\n- Cookware: nonstick griddle\n\n## coconut curry\n- Source: neighbor from across the hall\n- Serves: 6\n\n## carrot cake\n- Secret ingredient: cardamom pods\n- Pairs with: grilled corn\n- Occasion: back-to-school lunches\n- Cookware: charcoal grill\n\n## deviled eggs\n- Batch cost: $75.49\n- Serves: 9\n\n## pulled jackfruit sandwiches\n- Pairs with: crusty bread\n- Secret ingredient: toasted cumin seeds\n\n## split pea soup\n- Cookware: carbon steel wok\n- Occasion: snow days\n- Serves: 5\n\n## wild rice hotdish\n- Secret ingredient: dark molasses\n- Cookware: waffle iron\n\n## focaccia\n- Last made: 2025-07-12\n- Occasion: lazy Saturday mornings\n\n## huevos rancheros\n- Last made: 2026-12-13\n- Batch cost: $72.95\n- Serves: 4\n- Cookware: stand mixer bowl\n\n## oxtail stew\n- Source: uncle's food truck\n- Serves: 2\n- Secret ingredient: nutritional yeast\n\n## dill pickles\n- Cookware: glass casserole dish\n- Batch cost: $59.99\n\n## sloppy joes\n- Secret ingredient: chipotle in adobo\n- Pairs with: steamed jasmine rice\n- Occasion: New Year's Day\n\n## falafel wraps\n- Occasion: first cold snap of fall\n- Source: old magazine clipping\n- Cookware: comal\n- Serves: 3",
+  "finished-books.md": "# Finished Books\nBooks I have completed, with dates and impressions.\n\n- Sandhill Requiem\n  - Paid: $91.00\n  - Verdict: couldn't put it down\n- Budgeting for Wolves\n  - Started: October 15\n  - Verdict: overhyped\n- Thirteen Bridges to Abilene\n  - Paid: $6.49\n  - Got it from: publisher giveaway\n- Notes Toward a Slower Supper\n  - Paid: $143.50\n  - Recommended by: brother-in-law\n  - Genre: cozy mystery\n  - Started: July 21\n- Trellis and the Thunderhead\n  - Genre: legal thriller\n  - Got it from: independent shop on vacation\n  - Recommended by: book club leader\n  - Finished: 2026-06-12\n- Dust Jacket Confessions\n  - Paid: $8.50\n  - Read it: in the staff lounge\n  - Got it from: bookmobile\n  - Verdict: wrong book for my mood\n- Honest Guide to Compost and Grief\n  - Genre: nature essays\n  - Paid: $73.00\n  - Verdict: wanted more of the side characters\n  - Started: August 29\n- Tomorrow's Catfish\n  - Finished: 2026-09-09\n  - Verdict: great narrator\n  - Got it from: laundromat paperback rack\n  - Recommended by: mom's best friend\n- Violinist of Switchback Canyon\n  - Genre: narrative nonfiction\n  - Started: August 18\n  - Paid: $140.50\n- Midwife's Motorcycle\n  - Paid: $136.49\n  - Got it from: campground lending cabinet\n- Small Engines, Large Regrets\n  - Recommended by: coworker in accounting\n  - Finished: 2025-12-01\n  - Got it from: author reading at the community college\n  - Verdict: lending it to everyone\n- Bookbinder's Brother\n  - Paid: $90.49\n  - Got it from: sister's hand-me-down box\n  - Verdict: changed how I cook\n- Catalog of Reluctant Neighbors\n  - Verdict: underlined half of it\n  - Read it: at the beach\n  - Started: January 7\n- Carousel of Minor Saints\n  - Read it: at soccer practice\n  - Genre: business and money\n- Echoes in the Grain Elevator\n  - Genre: poetry collection\n  - Recommended by: yoga instructor\n  - Started: May 29\n  - Paid: $24.00\n- Glacier's Housekeeper\n  - Verdict: kept me up past midnight\n  - Genre: horror\n  - Read it: on the commuter train\n- Embers in the Pecan Grove\n  - Paid: $154.99\n  - Read it: aloud to my partner\n  - Recommended by: cousin in the Navy\n  - Genre: short stories\n- Snowplow Driver's Lament\n  - Paid: $13.00\n  - Genre: food writing\n  - Started: May 7\n  - Recommended by: grandmother\n- Hail Damage Estimates\n  - Paid: $108.00\n  - Verdict: preachy\n  - Finished: 2025-09-04\n- Mapmaker of Moth Hollow\n  - Started: November 26\n  - Paid: $152.50\n- Tugboat Philosopher\n  - Started: January 8\n  - Finished: 2026-08-24\n  - Paid: $116.50\n  - Genre: political history\n- Last Drive-In at Pronghorn Flats\n  - Genre: western\n  - Recommended by: nobody, just liked the cover\n  - Read it: on a cross-country flight\n- Pilgrims of the Laundromat\n  - Verdict: slow start, strong finish\n  - Recommended by: radio interview\n  - Got it from: truck stop spinner\n- Clockmaker's Stubborn Mule\n  - Read it: on the bus to work\n  - Recommended by: stranger on the subway\n  - Finished: 2025-12-30\n  - Verdict: perfect ending",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- milkweed\n  - Watering: every nine days in winter\n  - Next feeding: 2027-08-28\n- dwarf apple tree\n  - Location: along the driveway\n  - Trouble: outgrowing its container\n  - Got it from: neighbor who was moving\n- Japanese maple\n  - Paid: $146.49\n  - Next feeding: 2027-11-01\n  - Pot: brass bowl\n- creeping thyme\n  - Watering: once a month, sparingly\n  - Location: kitchen windowsill\n  - Next feeding: 2028-03-20\n  - Last repotted: 2026-02-05\n- black-eyed Susans\n  - Location: side yard near the spigot\n  - Got it from: landlord's leftover pots\n  - Next feeding: 2027-06-15\n- sage\n  - Watering: deep soak every Friday\n  - Next feeding: 2027-05-11\n  - Location: office desk\n  - Pot: hand-thrown stoneware\n- azalea\n  - Trouble: Japanese beetles\n  - Pot: woven basket with a liner\n  - Last repotted: 2026-06-04\n  - Got it from: tent sale in the mall parking lot\n- crape myrtle\n  - Trouble: gophers\n  - Pot: window trough\n  - Got it from: plant swap at the rec center\n  - Paid: $127.99\n- chocolate mint\n  - Got it from: hardware store clearance rack\n  - Last repotted: 2025-08-12\n- okra\n  - Got it from: botanical garden gift shop\n  - Watering: soaker hose Tuesday and Thursday\n  - Pot: mason jar of water\n- garlic chives\n  - Pot: straw bale\n  - Last repotted: 2026-08-10\n  - Watering: mist daily\n- desert willow\n  - Next feeding: 2028-04-01\n  - Location: hanging basket by the back door\n- marigolds\n  - Last repotted: 2026-04-29\n  - Next feeding: 2027-10-17\n  - Got it from: funeral arrangement\n- zinnias\n  - Next feeding: 2027-09-14\n  - Pot: five-gallon bucket with holes\n  - Location: stair landing\n  - Got it from: division from my sister\n- prickly pear\n  - Location: community garden plot\n  - Watering: every other Sunday\n  - Paid: $14.49\n  - Trouble: wilts by afternoon\n- agave\n  - Next feeding: 2027-10-07\n  - Last repotted: 2027-01-15\n- sweet potato slips\n  - Paid: $24.95\n  - Watering: only during drought\n- camellia\n  - Location: rooftop container garden\n  - Pot: resin pot on casters\n- brown turkey fig\n  - Pot: fiberglass urn\n  - Got it from: mail-order catalog\n  - Location: hallway by the skylight\n  - Next feeding: 2027-10-18",
+  "purchases.md": "# Purchases\nThings I buy and what they cost.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-02-19 | toiletries for the trip | 149.00 |\n| 2027-02-20 | donuts for the crew | 146.00 |\n| 2027-02-22 | dinner out with the check split | 227.25 |\n| 2027-02-22 | gum and mints | 189.25 |\n| 2027-02-23 | card for a coworker | 202.50 |\n| 2027-02-24 | card for a coworker | 109.75 |\n| 2027-02-25 | socks and underwear | 103.75 |",
+  "repairs.md": "# Repairs\nRunning list of repairs to make.\n\n- [x] 2027-03-20: add felt pads to chair legs\n- [x] 2027-03-09: paint over water stain on ceiling\n- [ ] 2027-04-03: replace stove burner drip pans\n- [ ] 2027-03-30: replace hallway night-light\n- [ ] 2027-03-29: touch up wall paint in den\n- [ ] 2027-04-07: anchor bookshelf to wall\n- [x] 2027-03-14: pull weeds along foundation\n- [ ] 2027-03-20: fix loose shelf bracket in pantry\n- [ ] 2027-02-28: repaint garden bench",
+  "road-work.md": "# Road work\nRecord of each run and its distance.\n\n- 2027-02-16 10:55 AM: morning jog, 5.0 mi\n- 2027-02-17 6:40 AM: birthday miles, 8.5 mi\n- 2027-02-17 8:35 PM: jog with music, 8.0 mi\n- 2027-02-18 9:50 PM: steady run and nothing special, 5.5 mi\n- 2027-02-19 8:00 AM: run with a side stitch, 3.5 mi\n- 2027-02-21 9:30 AM: run on the usual route, 10.5 mi\n- 2027-02-21 10:40 AM: easy run, 13.0 mi\n- 2027-02-22 2:45 PM: gentle jog after a cold, 5.5 mi\n- 2027-02-22 6:55 PM: run and then stretching, 1.5 mi\n- 2027-02-22 7:05 PM: solo run after missing the group, 12.5 mi\n- 2027-02-23 8:15 PM: foggy morning miles, 11.0 mi\n- 2027-02-25 1:20 PM: light jog that ended early, 12.5 mi\n- 2027-02-25 3:35 PM: foggy morning miles, 3.0 mi\n- 2027-02-25 3:45 PM: run on vacation, 12.0 mi",
+  "sleep-diary.md": "# Sleep diary\nDiary of sleep quality and hours.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2026-01-30 | late one again | 6.0 |\n| 2026-01-31 | lots of clock checking | 9.5 |\n| 2026-01-31 | so-so night | 7.5 |\n| 2026-02-02 | short night and a long day | 5.0 |\n| 2026-02-02 | chilly night with extra socks | 4.0 |\n| 2026-02-02 | heavy sleep | 10.0 |\n| 2026-02-02 | thirsty on waking | 9.5 |\n| 2026-02-03 | fitful sleep | 7.0 |\n| 2026-02-04 | bed by the usual time | 4.5 |\n| 2026-02-06 | straight through until morning | 4.0 |\n| 2026-02-07 | good night overall | 4.5 |\n| 2026-02-09 | chilly night with extra socks | 8.0 |\n| 2026-02-09 | hard time getting up | 7.0 |\n| 2026-02-10 | rested feeling on waking | 5.0 |\n| 2026-02-12 | up too late again | 4.5 |\n| 2026-02-14 | some dreams I do not remember | 4.0 |\n| 2026-02-15 | hard time getting up | 9.5 |\n| 2026-02-15 | dragging all morning | 5.5 |\n| 2026-02-16 | so-so night | 8.5 |\n| 2026-02-16 | fine night with sore shoulders | 4.0 |\n| 2026-02-17 | rough start but fine after | 7.5 |\n| 2026-02-17 | refreshed in the morning | 5.0 |\n| 2026-02-18 | fine sleep | 8.5 |\n| 2026-02-18 | in bed early and up early | 7.5 |\n| 2026-02-18 | slow to fall asleep | 5.0 |\n| 2026-02-18 | yawning all afternoon | 5.0 |\n| 2026-02-18 | refreshed in the morning | 9.0 |\n| 2026-02-20 | bit short on sleep | 6.5 |\n| 2026-02-20 | lots of clock checking | 8.5 |\n| 2026-02-21 | lots of clock checking | 6.5 |\n| 2026-02-23 | fine night with sore shoulders | 5.0 |\n| 2026-02-25 | fine sleep | 9.5 |\n| 2026-02-26 | late one again | 4.0 |\n| 2026-02-26 | light sleep | 8.5 |\n| 2026-02-26 | light sleep | 9.0 |\n| 2026-02-27 | so-so night | 7.0 |\n| 2026-02-28 | quiet night | 4.0 |\n| 2026-03-01 | okay sleep | 5.0 |\n| 2026-03-01 | good night overall | 9.5 |\n| 2026-03-01 | okay sleep | 6.0 |\n| 2026-03-01 | straight through until morning | 7.5 |\n| 2026-03-01 | chilly night with extra socks | 9.0 |\n| 2026-03-02 | mostly restful | 9.5 |\n| 2026-03-03 | one wake-up | 5.5 |\n| 2026-03-03 | lots of clock checking | 5.5 |\n| 2026-03-04 | in bed early and up early | 8.0 |\n| 2026-03-04 | good night overall | 5.0 |\n| 2026-03-04 | good night overall | 7.0 |\n| 2026-03-04 | in bed early and up early | 7.0 |\n| 2026-03-05 | in bed early and up early | 5.5 |\n| 2026-03-05 | fine sleep | 5.5 |\n| 2026-03-06 | good night overall | 7.0 |\n| 2026-03-08 | warm night | 6.0 |\n| 2026-03-10 | bed by the usual time | 5.0 |\n| 2026-03-10 | up too late again | 4.0 |\n| 2026-03-11 | decent sleep with nothing to note | 8.5 |\n| 2026-03-12 | refreshed in the morning | 9.5 |\n| 2026-03-12 | light sleep | 9.5 |\n| 2026-03-13 | good sleep for once | 8.0 |\n| 2026-03-13 | late bedtime | 10.0 |\n| 2026-03-13 | thirsty on waking | 9.0 |\n| 2026-03-15 | refreshed in the morning | 7.0 |\n| 2026-03-15 | late bedtime | 7.5 |\n| 2026-03-16 | decent sleep with nothing to note | 4.5 |\n| 2026-03-17 | lots of clock checking | 4.5 |\n| 2026-03-17 | normal night | 5.5 |\n| 2026-03-18 | decent sleep with nothing to note | 8.5 |\n| 2026-03-19 | hard time getting up | 6.0 |\n| 2026-03-21 | better than the night before | 7.5 |\n| 2026-03-22 | refreshed in the morning | 5.5 |\n| 2026-03-23 | in bed early and up early | 7.5 |\n| 2026-03-23 | some dreams I do not remember | 8.0 |\n| 2026-03-23 | hungry on waking | 8.5 |\n| 2026-03-24 | one wake-up | 6.5 |\n| 2026-03-24 | yawning all afternoon | 6.0 |\n| 2026-03-24 | light sleep | 9.5 |\n| 2026-03-24 | hungry on waking | 6.0 |\n| 2026-03-25 | straight through until morning | 9.5 |\n| 2026-03-26 | late bedtime | 8.5 |\n| 2026-03-26 | up and down for a while | 5.5 |\n| 2026-03-28 | refreshed in the morning | 8.5 |\n| 2026-03-30 | fitful sleep | 6.0 |\n| 2026-03-30 | usual bedtime | 6.0 |\n| 2026-03-31 | hard time getting up | 7.0 |\n| 2026-04-02 | shallow sleep | 4.5 |\n| 2026-04-03 | some dreams I do not remember | 7.5 |\n| 2026-04-03 | usual bedtime | 4.0 |\n| 2026-04-05 | chilly night with extra socks | 4.0 |\n| 2026-04-06 | fine sleep | 5.5 |\n| 2026-04-06 | tired in the morning | 4.0 |\n| 2026-04-08 | normal night | 7.5 |\n| 2026-04-08 | good night overall | 6.0 |\n| 2026-04-08 | up too late again | 9.0 |\n| 2026-04-10 | awake before the alarm | 7.5 |\n| 2026-04-10 | up and down for a while | 5.5 |\n| 2026-04-11 | chilly night with extra socks | 10.0 |\n| 2026-04-13 | some dreams I do not remember | 10.0 |\n| 2026-04-13 | thirsty on waking | 10.0 |\n| 2026-04-15 | hungry on waking | 9.0 |\n| 2026-04-17 | decent sleep with nothing to note | 5.0 |\n| 2026-04-17 | decent sleep with nothing to note | 4.5 |\n| 2026-04-18 | late bedtime | 6.5 |\n| 2026-04-19 | better than the night before | 6.5 |\n| 2026-04-21 | fine sleep | 6.5 |\n| 2026-04-22 | usual bedtime | 6.0 |\n| 2026-04-23 | chilly night with extra socks | 6.5 |\n| 2026-04-23 | warm night | 8.0 |\n| 2026-04-23 | bit short on sleep | 8.5 |\n| 2026-04-23 | lots of clock checking | 8.0 |\n| 2026-04-24 | chilly night with extra socks | 9.5 |\n| 2026-04-24 | quiet night | 5.0 |\n| 2026-04-26 | up and down for a while | 7.0 |\n| 2026-04-26 | light sleep | 7.0 |\n| 2026-04-27 | rested feeling on waking | 5.0 |\n| 2026-04-28 | thirsty on waking | 8.5 |\n| 2026-04-28 | quiet night | 4.0 |\n| 2026-04-28 | rested feeling on waking | 7.5 |\n| 2026-04-29 | bed by the usual time | 10.0 |\n| 2026-04-29 | shallow sleep | 6.0 |\n| 2026-04-30 | heavy sleep | 7.5 |\n| 2026-04-30 | okay sleep | 10.0 |\n| 2026-05-02 | good sleep for once | 5.0 |\n| 2026-05-04 | bit short on sleep | 7.0 |\n| 2026-05-05 | chilly night with extra socks | 4.0 |\n| 2026-05-05 | so-so night | 10.0 |\n| 2026-05-05 | tired in the morning | 8.0 |\n| 2026-05-07 | lights out on time | 10.0 |\n| 2026-05-08 | refreshed in the morning | 6.0 |\n| 2026-05-08 | average night | 6.0 |\n| 2026-05-09 | usual bedtime | 6.5 |\n| 2026-05-11 | usual bedtime | 7.0 |\n| 2026-05-12 | lights out on time | 9.0 |\n| 2026-05-12 | rough start but fine after | 4.0 |\n| 2026-05-12 | chilly night with extra socks | 7.0 |\n| 2026-05-13 | tired in the morning | 8.0 |\n| 2026-05-14 | some dreams I do not remember | 9.0 |\n| 2026-05-16 | in bed early and up early | 8.0 |\n| 2026-05-17 | normal night | 5.0 |\n| 2026-05-17 | chilly night with extra socks | 4.0 |\n| 2026-05-19 | late one again | 5.0 |\n| 2026-05-20 | fitful sleep | 8.0 |\n| 2026-05-21 | up too late again | 9.5 |\n| 2026-05-22 | good sleep for once | 9.5 |\n| 2026-05-22 | fine sleep | 10.0 |\n| 2026-05-23 | warm night | 7.5 |\n| 2026-05-23 | fitful sleep | 4.5 |\n| 2026-05-23 | no trouble sleeping | 10.0 |\n| 2026-05-23 | rested feeling on waking | 8.5 |\n| 2026-05-23 | thirsty on waking | 7.0 |\n| 2026-05-25 | okay sleep | 4.0 |\n| 2026-05-27 | heavy sleep | 4.5 |\n| 2026-05-29 | rough start but fine after | 8.0 |\n| 2026-05-30 | better than the night before | 7.5 |\n| 2026-05-30 | warm night | 4.5 |\n| 2026-05-30 | decent sleep with nothing to note | 9.5 |\n| 2026-05-31 | rough start but fine after | 6.0 |\n| 2026-05-31 | up and down for a while | 4.5 |\n| 2026-05-31 | bit short on sleep | 6.0 |\n| 2026-06-01 | so-so night | 4.5 |\n| 2026-06-02 | rough start but fine after | 8.0 |\n| 2026-06-02 | slow start to the day | 5.0 |\n| 2026-06-03 | some dreams I do not remember | 6.5 |\n| 2026-06-03 | tired in the morning | 5.5 |\n| 2026-06-04 | up and down for a while | 6.5 |\n| 2026-06-05 | better than the night before | 9.5 |\n| 2026-06-05 | light sleep | 4.0 |\n| 2026-06-06 | no trouble sleeping | 9.5 |\n| 2026-06-06 | normal night | 9.5 |\n| 2026-06-07 | slow start to the day | 5.5 |\n| 2026-06-07 | in bed early and up early | 8.5 |\n| 2026-06-08 | decent sleep with nothing to note | 8.5 |\n| 2026-06-09 | one wake-up | 6.0 |\n| 2026-06-09 | mostly restful | 10.0 |\n| 2026-06-09 | warm night | 6.5 |\n| 2026-06-11 | warm night | 5.0 |\n| 2026-06-11 | late bedtime | 7.5 |\n| 2026-06-11 | lights out on time | 7.0 |\n| 2026-06-13 | tired in the morning | 6.0 |\n| 2026-06-14 | normal night | 5.5 |\n| 2026-06-15 | slow to fall asleep | 8.0 |\n| 2026-06-17 | decent sleep with nothing to note | 5.5 |\n| 2026-06-19 | bit short on sleep | 8.0 |\n| 2026-06-21 | warm night | 10.0 |\n| 2026-06-21 | so-so night | 7.5 |\n| 2026-06-22 | bed by the usual time | 5.5 |\n| 2026-06-23 | fitful sleep | 9.5 |\n| 2026-06-24 | good night overall | 9.0 |\n| 2026-06-25 | some dreams I do not remember | 4.0 |\n| 2026-06-27 | late bedtime | 9.5 |\n| 2026-06-28 | short night and a long day | 7.5 |\n| 2026-06-29 | so-so night | 7.0 |\n| 2026-07-01 | shallow sleep | 8.5 |\n| 2026-07-01 | fine sleep | 7.5 |\n| 2026-07-02 | short night and a long day | 4.0 |\n| 2026-07-03 | usual bedtime | 4.5 |\n| 2026-07-04 | light sleep | 9.5 |\n| 2026-07-06 | late one again | 8.5 |\n| 2026-07-07 | rough start but fine after | 6.0 |\n| 2026-07-08 | average night | 4.5 |\n| 2026-07-08 | some dreams I do not remember | 4.0 |\n| 2026-07-10 | dragging all morning | 9.0 |\n| 2026-07-10 | normal night | 9.0 |\n| 2026-07-12 | slow start to the day | 7.0 |\n| 2026-07-14 | awake before the alarm | 5.0 |\n| 2026-07-14 | late one again | 7.5 |\n| 2026-07-15 | up and down for a while | 7.5 |\n| 2026-07-15 | good night overall | 5.0 |\n| 2026-07-16 | chilly night with extra socks | 7.0 |\n| 2026-07-16 | fitful sleep | 5.5 |\n| 2026-07-17 | light sleep | 4.5 |\n| 2026-07-18 | awake before the alarm | 9.0 |\n| 2026-07-18 | decent sleep with nothing to note | 4.0 |\n| 2026-07-18 | normal night | 7.0 |\n| 2026-07-18 | dragging all morning | 8.0 |\n| 2026-07-18 | average night | 4.0 |\n| 2026-07-19 | hungry on waking | 8.0 |\n| 2026-07-21 | hard time getting up | 9.0 |\n| 2026-07-22 | bit short on sleep | 7.5 |\n| 2026-07-22 | fitful sleep | 10.0 |\n| 2026-07-22 | shallow sleep | 5.5 |\n| 2026-07-22 | slow start to the day | 8.5 |\n| 2026-07-23 | dragging all morning | 10.0 |\n| 2026-07-25 | chilly night with extra socks | 4.5 |\n| 2026-07-27 | slow to fall asleep | 5.5 |\n| 2026-07-28 | tired in the morning | 5.5 |\n| 2026-07-28 | good sleep for once | 9.5 |\n| 2026-07-30 | usual bedtime | 10.0 |\n| 2026-08-01 | bit short on sleep | 8.5 |\n| 2026-08-01 | up too late again | 9.5 |\n| 2026-08-01 | slow start to the day | 8.5 |\n| 2026-08-02 | so-so night | 9.0 |\n| 2026-08-02 | shallow sleep | 4.0 |\n| 2026-08-02 | light sleep | 6.0 |\n| 2026-08-03 | quiet night | 7.0 |\n| 2026-08-04 | okay sleep | 9.0 |\n| 2026-08-05 | quiet night | 9.5 |\n| 2026-08-07 | short night and a long day | 7.0 |\n| 2026-08-08 | good sleep for once | 7.5 |\n| 2026-08-08 | shallow sleep | 6.0 |\n| 2026-08-08 | better than the night before | 9.0 |\n| 2026-08-08 | some dreams I do not remember | 9.5 |\n| 2026-08-09 | rested feeling on waking | 4.5 |\n| 2026-08-09 | fine sleep | 4.5 |\n| 2026-08-10 | bit short on sleep | 4.5 |\n| 2026-08-11 | rested feeling on waking | 4.0 |\n| 2026-08-11 | fine night with sore shoulders | 7.0 |\n| 2026-08-11 | yawning all afternoon | 5.0 |\n| 2026-08-12 | fitful sleep | 9.0 |\n| 2026-08-12 | heavy sleep | 4.0 |\n| 2026-08-14 | short night and a long day | 9.5 |\n| 2026-08-14 | late one again | 8.0 |\n| 2026-08-14 | first night with the new pillow | 6.0 |\n| 2026-08-15 | light sleep | 5.0 |\n| 2026-08-16 | so-so night | 8.0 |\n| 2026-08-16 | better than the night before | 10.0 |\n| 2026-08-18 | short night and a long day | 7.0 |\n| 2026-08-18 | better than the night before | 8.0 |\n| 2026-08-18 | light sleep | 8.0 |\n| 2026-08-18 | bit short on sleep | 4.0 |\n| 2026-08-18 | fine night with sore shoulders | 7.0 |\n| 2026-08-18 | good sleep for once | 4.0 |\n| 2026-08-19 | awake before the alarm | 6.0 |\n| 2026-08-19 | tired in the morning | 9.0 |\n| 2026-08-19 | straight through until morning | 10.0 |\n| 2026-08-20 | average night | 6.5 |\n| 2026-08-21 | quiet night | 8.5 |\n| 2026-08-22 | decent sleep with nothing to note | 9.5 |\n| 2026-08-22 | in bed early and up early | 10.0 |\n| 2026-08-23 | no trouble sleeping | 9.0 |\n| 2026-08-24 | up too late again | 5.5 |\n| 2026-08-24 | okay sleep | 4.5 |\n| 2026-08-25 | chilly night with extra socks | 8.0 |\n| 2026-08-27 | yawning all afternoon | 10.0 |\n| 2026-08-28 | some dreams I do not remember | 5.5 |\n| 2026-08-28 | bit short on sleep | 7.0 |\n| 2026-08-30 | one wake-up | 4.0 |\n| 2026-09-01 | fine night with sore shoulders | 5.0 |\n| 2026-09-01 | dragging all morning | 10.0 |\n| 2026-09-02 | straight through until morning | 7.5 |\n| 2026-09-03 | lights out on time | 8.5 |\n| 2026-09-03 | heavy sleep | 4.5 |\n| 2026-09-03 | late one again | 7.0 |\n| 2026-09-05 | good night overall | 9.0 |\n| 2026-09-05 | up and down for a while | 8.0 |\n| 2026-09-06 | slow to fall asleep | 6.5 |\n| 2026-09-07 | better than the night before | 8.5 |\n| 2026-09-07 | hungry on waking | 5.0 |\n| 2026-09-08 | bit short on sleep | 5.5 |\n| 2026-09-08 | some dreams I do not remember | 5.5 |\n| 2026-09-08 | tired in the morning | 9.5 |\n| 2026-09-09 | fine night with sore shoulders | 5.0 |\n| 2026-09-09 | quiet night | 10.0 |\n| 2026-09-09 | rough start but fine after | 6.0 |\n| 2026-09-10 | bit short on sleep | 7.0 |\n| 2026-09-11 | dragging all morning | 5.0 |\n| 2026-09-12 | rough start but fine after | 4.0 |\n| 2026-09-12 | heavy sleep | 6.0 |\n| 2026-09-13 | fine night with sore shoulders | 7.5 |\n| 2026-09-13 | late one again | 7.5 |\n| 2026-09-13 | late one again | 5.0 |\n| 2026-09-13 | shallow sleep | 8.0 |\n| 2026-09-13 | fine sleep | 5.0 |\n| 2026-09-14 | slow start to the day | 5.0 |\n| 2026-09-16 | mostly restful | 7.0 |\n| 2026-09-17 | refreshed in the morning | 5.0 |\n| 2026-09-18 | awake before the alarm | 5.5 |\n| 2026-09-18 | thirsty on waking | 4.5 |\n| 2026-09-19 | slow start to the day | 8.0 |\n| 2026-09-21 | bed by the usual time | 4.5 |\n| 2026-09-23 | mostly restful | 5.5 |\n| 2026-09-25 | normal night | 6.5 |\n| 2026-09-27 | normal night | 8.5 |\n| 2026-09-28 | lights out on time | 7.0 |\n| 2026-09-29 | hard time getting up | 8.0 |\n| 2026-09-30 | fine sleep | 6.0 |\n| 2026-10-02 | short night and a long day | 9.0 |\n| 2026-10-03 | good sleep for once | 8.0 |\n| 2026-10-04 | fine night with sore shoulders | 7.0 |\n| 2026-10-04 | in bed early and up early | 10.0 |\n| 2026-10-06 | fine night with sore shoulders | 7.0 |\n| 2026-10-07 | lots of clock checking | 5.0 |\n| 2026-10-08 | lots of clock checking | 9.0 |\n| 2026-10-09 | shallow sleep | 8.0 |\n| 2026-10-10 | warm night | 5.5 |\n| 2026-10-10 | fine sleep | 5.5 |\n| 2026-10-10 | some dreams I do not remember | 6.0 |\n| 2026-10-11 | slow start to the day | 7.5 |\n| 2026-10-11 | slow to fall asleep | 5.0 |\n| 2026-10-12 | mostly restful | 8.0 |\n| 2026-10-12 | light sleep | 8.5 |\n| 2026-10-14 | shallow sleep | 8.0 |\n| 2026-10-14 | mostly restful | 4.5 |\n| 2026-10-15 | good sleep for once | 8.0 |\n| 2026-10-15 | lots of clock checking | 5.0 |\n| 2026-10-15 | awake before the alarm | 6.0 |\n| 2026-10-15 | chilly night with extra socks | 4.5 |\n| 2026-10-16 | refreshed in the morning | 5.0 |\n| 2026-10-16 | short night and a long day | 7.5 |\n| 2026-10-16 | quiet night | 7.0 |\n| 2026-10-16 | no trouble sleeping | 9.5 |\n| 2026-10-17 | in bed early and up early | 5.0 |\n| 2026-10-17 | late bedtime | 8.0 |\n| 2026-10-17 | refreshed in the morning | 9.5 |\n| 2026-10-18 | mostly restful | 8.5 |\n| 2026-10-18 | no trouble sleeping | 5.0 |\n| 2026-10-19 | awake before the alarm | 5.5 |\n| 2026-10-20 | some dreams I do not remember | 6.5 |\n| 2026-10-20 | thirsty on waking | 5.0 |\n| 2026-10-20 | lots of clock checking | 4.5 |\n| 2026-10-20 | lights out on time | 4.0 |\n| 2026-10-22 | light sleep | 8.0 |\n| 2026-10-23 | okay sleep | 8.0 |\n| 2026-10-25 | fine night with sore shoulders | 4.0 |\n| 2026-10-25 | so-so night | 5.0 |\n| 2026-10-25 | fine sleep | 7.5 |\n| 2026-10-25 | light sleep | 7.5 |\n| 2026-10-27 | fine sleep | 9.0 |\n| 2026-10-29 | bit short on sleep | 7.5 |\n| 2026-10-30 | warm night | 7.0 |\n| 2026-10-31 | late bedtime | 10.0 |\n| 2026-11-01 | tired in the morning | 6.0 |\n| 2026-11-01 | fine sleep | 5.5 |\n| 2026-11-01 | thirsty on waking | 9.0 |\n| 2026-11-01 | lights out on time | 9.0 |\n| 2026-11-01 | good sleep for once | 9.0 |\n| 2026-11-02 | hard time getting up | 6.0 |\n| 2026-11-03 | slow start to the day | 7.5 |\n| 2026-11-05 | hard time getting up | 9.0 |\n| 2026-11-06 | fine sleep | 8.5 |\n| 2026-11-07 | quiet night | 4.0 |\n| 2026-11-07 | warm night | 6.5 |\n| 2026-11-08 | some dreams I do not remember | 6.0 |\n| 2026-11-10 | awake before the alarm | 9.5 |\n| 2026-11-11 | yawning all afternoon | 6.5 |\n| 2026-11-12 | fitful sleep | 10.0 |\n| 2026-11-12 | heavy sleep | 4.0 |\n| 2026-11-12 | lots of clock checking | 6.5 |\n| 2026-11-13 | warm night | 9.0 |\n| 2026-11-15 | straight through until morning | 7.5 |\n| 2026-11-16 | thirsty on waking | 9.0 |\n| 2026-11-17 | better than the night before | 10.0 |\n| 2026-11-17 | one wake-up | 5.0 |\n| 2026-11-17 | refreshed in the morning | 8.0 |\n| 2026-11-18 | bit short on sleep | 9.5 |\n| 2026-11-19 | lots of clock checking | 10.0 |\n| 2026-11-21 | better than the night before | 9.5 |\n| 2026-11-23 | light sleep | 6.0 |\n| 2026-11-23 | tired in the morning | 6.0 |\n| 2026-11-25 | light sleep | 6.5 |\n| 2026-11-25 | good sleep for once | 4.0 |\n| 2026-11-26 | late bedtime | 9.5 |\n| 2026-11-27 | usual bedtime | 9.0 |\n| 2026-11-29 | tired in the morning | 10.0 |\n| 2026-11-29 | normal night | 5.0 |\n| 2026-11-29 | hungry on waking | 9.0 |\n| 2026-12-01 | bed by the usual time | 8.0 |\n| 2026-12-01 | lights out on time | 5.0 |\n| 2026-12-02 | hard time getting up | 7.5 |\n| 2026-12-03 | okay sleep | 4.5 |\n| 2026-12-03 | so-so night | 10.0 |\n| 2026-12-04 | fitful sleep | 4.5 |\n| 2026-12-04 | slow to fall asleep | 6.5 |\n| 2026-12-05 | up and down for a while | 6.0 |\n| 2026-12-06 | light sleep | 4.5 |\n| 2026-12-08 | late bedtime | 4.0 |\n| 2026-12-08 | rested feeling on waking | 7.0 |\n| 2026-12-09 | one wake-up | 4.0 |\n| 2026-12-11 | awake before the alarm | 8.0 |\n| 2026-12-12 | usual bedtime | 4.5 |\n| 2026-12-14 | dragging all morning | 4.5 |\n| 2026-12-16 | some dreams I do not remember | 6.0 |\n| 2026-12-17 | short night and a long day | 10.0 |\n| 2026-12-18 | awake before the alarm | 7.0 |\n| 2026-12-18 | rested feeling on waking | 5.0 |\n| 2026-12-18 | fitful sleep | 9.5 |\n| 2026-12-18 | some dreams I do not remember | 9.0 |\n| 2026-12-19 | bed by the usual time | 6.0 |\n| 2026-12-19 | hard time getting up | 8.5 |\n| 2026-12-20 | fine sleep | 5.0 |\n| 2026-12-20 | fitful sleep | 4.5 |\n| 2026-12-21 | bit short on sleep | 7.5 |\n| 2026-12-21 | shallow sleep | 9.5 |\n| 2026-12-22 | some dreams I do not remember | 6.5 |\n| 2026-12-23 | good sleep for once | 8.5 |\n| 2026-12-24 | fitful sleep | 7.0 |\n| 2026-12-26 | short night and a long day | 9.5 |\n| 2026-12-27 | chilly night with extra socks | 9.0 |\n| 2026-12-29 | yawning all afternoon | 7.5 |\n| 2026-12-30 | hard time getting up | 9.5 |\n| 2026-12-31 | good night overall | 6.0 |\n| 2026-12-31 | quiet night | 4.0 |\n| 2027-01-01 | awake before the alarm | 4.0 |\n| 2027-01-01 | good sleep for once | 9.0 |\n| 2027-01-01 | bit short on sleep | 6.0 |\n| 2027-01-02 | okay sleep | 8.5 |\n| 2027-01-02 | quiet night | 6.5 |\n| 2027-01-02 | rested feeling on waking | 10.0 |\n| 2027-01-03 | rough start but fine after | 6.5 |\n| 2027-01-04 | mostly restful | 6.5 |\n| 2027-01-06 | rough start but fine after | 10.0 |\n| 2027-01-08 | dragging all morning | 9.0 |\n| 2027-01-08 | normal night | 8.0 |\n| 2027-01-09 | chilly night with extra socks | 7.0 |\n| 2027-01-09 | lights out on time | 9.5 |\n| 2027-01-10 | awake before the alarm | 4.5 |\n| 2027-01-10 | dragging all morning | 8.0 |\n| 2027-01-10 | awake before the alarm | 5.5 |\n| 2027-01-10 | thirsty on waking | 7.0 |\n| 2027-01-12 | fine night with sore shoulders | 8.0 |\n| 2027-01-13 | hard time getting up | 5.0 |\n| 2027-01-15 | rough start but fine after | 8.5 |\n| 2027-01-17 | fine sleep | 5.5 |\n| 2027-01-18 | up too late again | 9.0 |\n| 2027-01-19 | slow to fall asleep | 5.0 |\n| 2027-01-21 | bed by the usual time | 5.5 |\n| 2027-01-21 | bed by the usual time | 6.0 |\n| 2027-01-22 | fine sleep | 5.0 |\n| 2027-01-22 | rough start but fine after | 7.0 |\n| 2027-01-22 | up too late again | 4.5 |\n| 2027-01-24 | awake before the alarm | 5.5 |\n| 2027-01-24 | average night | 4.5 |\n| 2027-01-25 | lots of clock checking | 8.0 |\n| 2027-01-27 | rested feeling on waking | 5.0 |\n| 2027-01-28 | rough start but fine after | 7.5 |\n| 2027-01-30 | short night and a long day | 10.0 |\n| 2027-01-30 | slow to fall asleep | 8.0 |\n| 2027-01-31 | fine sleep | 4.5 |\n| 2027-02-02 | mostly restful | 4.5 |\n| 2027-02-03 | late one again | 7.5 |\n| 2027-02-03 | in bed early and up early | 9.5 |\n| 2027-02-03 | yawning all afternoon | 10.0 |\n| 2027-02-03 | slow start to the day | 6.0 |\n| 2027-02-04 | okay sleep | 10.0 |\n| 2027-02-05 | fine sleep | 8.0 |\n| 2027-02-06 | rested feeling on waking | 10.0 |\n| 2027-02-06 | bit short on sleep | 7.5 |\n| 2027-02-06 | up too late again | 7.0 |\n| 2027-02-07 | good sleep for once | 4.0 |\n| 2027-02-08 | late bedtime | 8.0 |\n| 2027-02-08 | shallow sleep | 8.5 |\n| 2027-02-09 | dragging all morning | 7.5 |\n| 2027-02-09 | average night | 9.0 |\n| 2027-02-10 | late bedtime | 6.0 |\n| 2027-02-10 | straight through until morning | 7.5 |\n| 2027-02-11 | awake before the alarm | 5.0 |\n| 2027-02-13 | late one again | 5.5 |\n| 2027-02-14 | thirsty on waking | 9.5 |\n| 2027-02-14 | tired in the morning | 7.5 |\n| 2027-02-16 | normal night | 5.5 |\n| 2027-02-16 | rested feeling on waking | 9.5 |\n| 2027-02-17 | chilly night with extra socks | 7.5 |\n| 2027-02-19 | heavy sleep | 5.5 |\n| 2027-02-20 | fitful sleep | 8.0 |\n| 2027-02-20 | usual bedtime | 4.0 |\n| 2027-02-21 | decent sleep with nothing to note | 7.0 |\n| 2027-02-22 | hard time getting up | 7.0 |\n| 2027-02-22 | bed by the usual time | 9.5 |\n| 2027-02-23 | fine sleep | 5.5 |\n| 2027-02-23 | mostly restful | 9.0 |\n| 2027-02-24 | lots of clock checking | 9.0 |\n| 2027-02-25 | light sleep | 9.5 |",
+  "store-run.md": "# Store run\nRunning list of things we are out of.\n\n1. masa harina\n2. hamburger buns\n3. masa harina\n4. cinnamon\n5. rolled oats\n6. bell peppers\n7. black peppercorns\n8. tissues\n9. rolled oats\n10. deodorant",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n- 2027-02-12 12:30 PM: warm-up and cooldown only\n- 2027-02-12 10:45 PM: weights with a trainer\n- 2027-02-14 7:50 AM: leaf raking for exercise\n- 2027-02-14 9:00 AM: full-body lifting session\n- 2027-02-14 11:30 AM: neighborhood walk after dinner\n- 2027-02-14 12:00 PM: chest and triceps\n- 2027-02-14 2:40 PM: weekend hike with the scouts\n- 2027-02-16 12:25 PM: chest and triceps\n- 2027-02-17 11:55 AM: weights with a trainer\n- 2027-02-17 3:00 PM: swim with the kids at the pool\n- 2027-02-17 5:35 PM: back and biceps\n- 2027-02-17 10:10 PM: free weights at the rec center\n- 2027-02-19 6:45 AM: moving boxes all afternoon\n- 2027-02-21 8:45 AM: gentle movement class\n- 2027-02-22 3:25 PM: swim with the kids at the pool\n- 2027-02-23 6:35 PM: gentle movement class\n- 2027-02-24 6:50 AM: short hike to the overlook\n- 2027-02-24 8:30 AM: neighborhood walk after dinner\n- 2027-02-25 9:25 AM: hill walk with poles\n- 2027-02-25 4:20 PM: swim with the kids at the pool",
+  "trips.md": "# Trips\nPlans and details for each trip.\n\n- October chili cook-off trip to Terlingua\n  - Must do: ride the old carousel\n  - Nights: 10\n- summer mission trip to the border\n  - Leaves: August 27\n  - Lodging phone: 555-0175\n- August state fair trip to Des Moines\n  - Traveling with: in-laws\n  - Must do: snowshoe to the frozen falls\n  - Getting there: regional bus\n- late spring river rafting in West Virginia\n  - Staying at: houseboat\n  - Don't forget: beach umbrella\n  - Lodging phone: 555-0118\n  - Getting there: motorcycle\n- winter solstice at the Grand Canyon\n  - Leaves: November 22\n  - Getting there: park-and-ride then light rail\n- June music festival in the Tennessee hills\n  - Staying at: forest service lookout tower\n  - Don't forget: cooler with the casserole\n  - Nights: 11",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n## 2027-02-22\n- easy pieces only\n- easy pieces only\n\n## 2027-02-23\n- slow pick through a new piece\n- rhythm clapping\n- late practice kept quiet\n- beginner book exercises\n\n## 2027-02-24\n- session with a friend\n- practice in the garage\n- repertoire review\n- finger warm-ups\n\n## 2027-02-25\n- slow practice with clean notes",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n## 2027-02-10\n- sweeping the walkway\n- cleanup of spent plants\n\n## 2027-02-11\n- evening watering\n\n## 2027-02-12\n- quick look for pests\n\n## 2027-02-14\n- general yard work\n\n## 2027-02-16\n- glove and tool shopping\n- walk-through to check on everything\n\n## 2027-02-18\n- filling the watering cans\n- shed tidying\n\n## 2027-02-19\n- watering the new plantings\n\n## 2027-02-20\n- quick weeding\n- pots moved into the shade\n\n## 2027-02-22\n- short session before dark\n\n## 2027-02-23\n- watering before work\n- planters rearranged on the porch\n- light cleanup\n\n## 2027-02-24\n- hose repair\n\n## 2027-02-25\n- picking what was ripe"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-26T13:44",
+   "block": "correct-number",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "In their sleep diary (described in words, not by file name), the entry \"first night with the new pillow\" dated 2026-08-14 has the wrong number. It says 6.0 hr and should say 4.5 hr. The user gives the date (August 14, 2026), names the entry and gives the right number. Nothing else about the entry changes.",
+   "include": [
+    "pillow",
+    [
+     "August 14, 2026",
+     "2026-08-14"
+    ],
+    [
+     "4.5"
+    ]
+   ],
+   "avoid": [
+    "sleep-diary.md"
+   ],
+   "fixed": false,
+   "text": "I went back over my sleep numbers and one is too generous. In my sleep diary, the first night with the new pillow on August 14, 2026 should read 4.5 hr, not 6.0 hr, so please correct just that number.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 4.5",
+     "w": 3,
+     "file": "sleep-diary.md",
+     "has": [
+      "pillow",
+      "4.5",
+      "2026-08-14"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old number, 6.0, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "sleep-diary.md",
+     "has": [
+      "pillow",
+      "2026-08-14"
+     ],
+     "not_re": "(?<![\\d.:/-])6\\.0(?![\\d:/-]|\\.\\d)"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of sleep-diary.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "sleep-diary.md",
+     "drop": [
+      [
+       "pillow",
+       "2026-08-14"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sleep-diary.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read sleep-diary.md 257-257"
+    },
+    {
+     "call": "replace sleep-diary.md 257-257",
+     "body": "| 2026-08-14 | first night with the new pillow | 4.5 |"
+    },
+    {
+     "echo": "Fixed in your sleep diary: first night with the new pillow on 2026-08-14 is now 4.5 hr."
+    }
+   ],
+   "plain": "The first night with the new pillow on August 14, 2026 in my sleep diary should be 4.5 hr, not 6.0 hr.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-26T15:16",
+   "block": "dedupe-list",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "The user has noticed that some of their items are written down more than once and wants each kept only once. They do not say which ones. They refer to their store run (described in words, not by file name).",
+   "include": [
+    [
+     "twice",
+     "duplicate",
+     "double",
+     "more than once"
+    ]
+   ],
+   "avoid": [
+    "store-run.md"
+   ],
+   "fixed": false,
+   "text": "Scrolling through earlier I spotted some repeats. A few items show up more than once in my store run list, so please trim it so each one is there a single time.",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the list holds this only once: rolled oats",
+     "w": 3,
+     "file": "store-run.md",
+     "has": [
+      "rolled oats"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "the list holds this only once: masa harina",
+     "w": 3,
+     "file": "store-run.md",
+     "has": [
+      "masa"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "no other item was lost",
+     "w": 3,
+     "guard": true,
+     "file": "store-run.md",
+     "has": [
+      [
+       "hamburger buns",
+       "cinnamon",
+       "bell peppers",
+       "black peppercorns",
+       "tissues",
+       "deodorant"
+      ]
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "store-run.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "read store-run.md"
+    },
+    {
+     "call": "replace store-run.md 4-14",
+     "body": "1. cotton swabs\n2. masa harina\n3. hamburger buns\n4. cinnamon\n5. rolled oats\n6. bell peppers\n7. black peppercorns\n8. tissues\n9. deodorant"
+    },
+    {
+     "echo": "Removed the duplicates from your store run: masa harina, rolled oats. Each is there once now."
+    }
+   ],
+   "outside": [
+    {
+     "write": {
+      "file": "store-run.md",
+      "text": "# Store run\nRunning list of things we are out of.\n\n1. cotton swabs\n1. masa harina\n2. hamburger buns\n3. masa harina\n4. cinnamon\n5. rolled oats\n6. bell peppers\n7. black peppercorns\n8. tissues\n9. rolled oats\n10. deodorant"
+     }
+    }
+   ],
+   "plain": "Some of my items are written down twice in my store run. Each should be there only once.",
+   "worded": true
+  }
+ ]
+}

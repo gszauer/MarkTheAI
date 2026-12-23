@@ -1,0 +1,511 @@
+{
+ "id": "m300-282",
+ "seed": 2143440352,
+ "now": "2027-06-10T09:02",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 5,
+  "length": 120,
+  "n_steps": 5,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-reference",
+   "doctor-questions",
+   "reading-sessions",
+   "restaurants"
+  ]
+ },
+ "files": {
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\nAir freshener: None, gives me a headache\nWindow tint: Factory only\nCharging cable: Console bin\nWax: Twice a year\nSeat covers: Front pair, machine washable\nDome light: Middle position\nCargo cover: Stored in the basement\nRadio presets: Public station on one, classic country on two\nChild locks: Off since the kids got older",
+  "dining-notes.md": "# Dining Notes\nWhat I know about the restaurants I go to.\n\n- Arepa Avenue\n  - Usual order: soup of the day and a grilled cheese\n  - Phone: 555-0115\n- Twin Pines Truck Stop Grill\n  - Usual order: lomo saltado\n  - Location: suburban plaza with the big fountain\n- Lemongrass Porch\n  - Cuisine: Thai\n  - Typical bill: $129.00\n  - Last visit: 2025-10-25\n  - Good for: anniversary splurge\n- Harvest Moon Vegan Deli\n  - Last visit: 2026-10-24\n  - Good for: wheelchair-accessible seating\n- Casbah Corner\n  - Typical bill: $76.50\n  - Phone: 555-0143\n  - Cuisine: Turkish\n  - Good for: big family gatherings\n- Buttermilk Junction\n  - Last visit: 2026-04-10\n  - Cuisine: Greek\n  - Ask for: family table in the sunroom\n  - Usual order: kalua pork with macaroni salad\n- Sweetgrass Supper Club\n  - Location: foot of the ski hill\n  - Good for: hangover cure\n  - Typical bill: $40.49\n  - Usual order: drunken noodles\n- Wildflower Tea Room\n  - Cuisine: vegan comfort food\n  - Good for: dessert only\n  - Typical bill: $157.50\n  - Location: tiny house behind the church\n- Rusty Anchor Fish Fry\n  - Phone: 555-0148\n  - Cuisine: Vietnamese\n  - Usual order: lamb kebab platter\n- Olive Branch Meze\n  - Good for: feeding a crowd on a budget\n  - Usual order: chilaquiles verdes\n- Frybread Stand\n  - Typical bill: $148.95\n  - Location: airport frontage road\n- Sakura Bento Stop\n  - Ask for: booth with the cracked red vinyl\n  - Cuisine: Midwestern supper club\n- Hacienda Girasol\n  - Last visit: 2025-09-30\n  - Phone: 555-0138\n  - Location: food truck lot on Mill Avenue\n  - Usual order: gyro and lemon potatoes\n- Midnight Griddle\n  - Good for: catching up with an old friend\n  - Last visit: 2026-05-12\n  - Location: reservation trading post\n- Shawarma Station\n  - Good for: live music nights\n  - Last visit: 2025-12-22\n- Dragonfly Thai Kitchen\n  - Phone: 555-0188\n  - Location: theater row\n  - Ask for: picnic table in the shade\n- Stuffed Pepper\n  - Last visit: 2026-04-08\n  - Phone: 555-0118\n- Hogwallow Rib Joint\n  - Good for: solo meal at the counter\n  - Usual order: mapo tofu, medium spicy\n  - Ask for: round table for eight\n- Copper Ladle\n  - Cuisine: Oaxacan\n  - Usual order: cachapa with queso\n  - Last visit: 2025-11-24\n- Borscht and Blini\n  - Usual order: doner plate\n  - Phone: 555-0186\n  - Last visit: 2026-05-07\n  - Cuisine: soul food\n- Blue Plate on Maine Street\n  - Cuisine: farm-to-table American\n  - Good for: breakfast after church\n  - Last visit: 2026-07-26\n  - Typical bill: $80.99\n- Mole Poblano House\n  - Phone: 555-0150\n  - Location: next to the hardware store\n  - Ask for: table near the fireplace\n- Baklava and Bean\n  - Usual order: margherita with basil\n  - Location: university district\n- Saffron Lantern\n  - Ask for: table next to the wood oven\n  - Last visit: 2026-08-30\n  - Cuisine: Italian American red sauce\n- Peking Lantern Express\n  - Usual order: chicken shawarma wrap\n  - Last visit: 2026-08-14\n  - Good for: happy hour snacks",
+  "doctor-visit.md": "# Doctor visit\nTopics to cover at the doctor's office.\n\n## Referrals\n- [ ] standing desk advice\n- [ ] updated medication list\n- [ ] sunscreen for sensitive skin\n- [ ] stiff fingers in winter\n- [ ] heartburn after dinner\n\n## Tests\n- [ ] popping shoulder joint\n- [ ] compression socks for long flights\n- [x] twitching eyelid\n- [ ] bug repellent safe for kids\n\n## Prevention\n- [ ] leg cramps at night\n- [ ] over-the-counter sleep aids\n- [ ] organ donor form\n- [ ] sore gums\n- [ ] brittle nails\n\n## Medications\n- [ ] specialist wait times\n- [x] diet for high triglycerides\n- [ ] salt intake",
+  "reading-log.md": "# Reading log\nWhat I read in each sitting and how many pages.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2027-03-21 | skim of the next section | 82 |\n| 2027-03-21 | start of a new book | 112 |\n| 2027-03-22 | half a chapter at the laundromat | 87 |\n| 2027-03-23 | introduction and preface | 26 |\n| 2027-03-23 | half a chapter at the laundromat | 52 |\n| 2027-03-23 | rainy afternoon reading | 52 |\n| 2027-03-23 | another chapter down | 64 |\n| 2027-03-24 | reading past bedtime | 25 |\n| 2027-03-26 | reading on my break | 47 |\n| 2027-03-26 | reading in the bath | 107 |\n| 2027-03-27 | quiet hour with a book | 86 |\n| 2027-03-28 | lunch-hour pages | 59 |\n| 2027-03-29 | chapter on the couch | 84 |\n| 2027-03-30 | reading on the flight | 69 |\n| 2027-03-30 | return to the book I set down | 104 |\n| 2027-03-30 | weekend reading catch-up | 37 |\n| 2027-03-30 | reading until I dozed off | 65 |\n| 2027-03-30 | reading on the bus | 56 |\n| 2027-04-01 | reading on my break | 77 |\n| 2027-04-01 | prologue and first chapter | 9 |\n| 2027-04-03 | reading on the bus | 42 |\n| 2027-04-04 | reading under a blanket | 89 |\n| 2027-04-05 | chapter during the kids' practice | 105 |\n| 2027-04-05 | start of a new book | 97 |\n| 2027-04-06 | reading on my break | 42 |\n| 2027-04-08 | skim of the next section | 18 |\n| 2027-04-08 | pages in the waiting area | 76 |\n| 2027-04-09 | return to the book I set down | 75 |\n| 2027-04-10 | rainy afternoon reading | 117 |\n| 2027-04-10 | quick read before the meeting | 81 |\n| 2027-04-10 | second look at the ending | 11 |\n| 2027-04-11 | pages before work | 73 |\n| 2027-04-12 | skim of the next section | 85 |\n| 2027-04-13 | chapter on the couch | 65 |\n| 2027-04-13 | chapter on the couch | 9 |\n| 2027-04-13 | few pages before sleep | 67 |\n| 2027-04-13 | start of a new book | 84 |\n| 2027-04-15 | rest of the chapter I started | 19 |\n| 2027-04-15 | reading on the front stoop | 88 |\n| 2027-04-15 | reread of a favorite part | 93 |\n| 2027-04-17 | reading on the flight | 120 |\n| 2027-04-18 | rest of the chapter I started | 104 |\n| 2027-04-19 | reading on my break | 48 |\n| 2027-04-20 | chapter at the kitchen table | 36 |\n| 2027-04-21 | reading on the front stoop | 87 |\n| 2027-04-21 | morning reading with coffee | 82 |\n| 2027-04-22 | another chapter down | 101 |\n| 2027-04-22 | few pages before sleep | 71 |\n| 2027-04-23 | quick read before the meeting | 19 |\n| 2027-04-23 | reading until I dozed off | 109 |\n| 2027-04-23 | rest of the chapter I started | 36 |\n| 2027-04-24 | rainy afternoon reading | 74 |\n| 2027-04-24 | half a chapter at the laundromat | 42 |\n| 2027-04-24 | reading in the bath | 62 |\n| 2027-04-25 | chapter during the kids' practice | 36 |\n| 2027-04-25 | reading past bedtime | 50 |\n| 2027-04-27 | skim of the next section | 89 |\n| 2027-04-29 | reading on the bus | 116 |\n| 2027-04-30 | reading on my break | 109 |\n| 2027-04-30 | weekend reading catch-up | 38 |\n| 2027-05-02 | morning reading with coffee | 70 |\n| 2027-05-03 | chapter on the couch | 72 |\n| 2027-05-03 | quiet hour with a book | 18 |\n| 2027-05-03 | another chapter down | 69 |\n| 2027-05-03 | reading at the campsite | 33 |\n| 2027-05-03 | reading at lunch | 14 |\n| 2027-05-04 | reading on the front stoop | 15 |\n| 2027-05-06 | bit of the current novel | 40 |\n| 2027-05-06 | weekend reading catch-up | 27 |\n| 2027-05-07 | dent in the paperback | 7 |\n| 2027-05-08 | bit of the current novel | 66 |\n| 2027-05-09 | pages before work | 13 |\n| 2027-05-09 | middle chapters at a good pace | 13 |\n| 2027-05-09 | skim of the next section | 115 |\n| 2027-05-10 | reading under a blanket | 106 |\n| 2027-05-12 | reading at lunch | 42 |\n| 2027-05-13 | introduction and preface | 84 |\n| 2027-05-14 | prologue and first chapter | 37 |\n| 2027-05-14 | introduction and preface | 26 |\n| 2027-05-15 | reading in the park | 70 |\n| 2027-05-16 | second look at the ending | 8 |\n| 2027-05-16 | slow going in a dense chapter | 56 |\n| 2027-05-17 | reading at the campsite | 55 |\n| 2027-05-17 | few pages before sleep | 119 |\n| 2027-05-18 | reading on the front stoop | 8 |\n| 2027-05-19 | start of a new book | 71 |\n| 2027-05-19 | rest of the chapter I started | 109 |\n| 2027-05-20 | reading on my break | 22 |\n| 2027-05-22 | pages before work | 68 |\n| 2027-05-22 | morning reading with coffee | 76 |\n| 2027-05-22 | reading in the bath | 102 |\n| 2027-05-22 | prologue and first chapter | 9 |\n| 2027-05-24 | reading on the flight | 39 |\n| 2027-05-24 | return to the book I set down | 109 |\n| 2027-05-24 | pages before work | 62 |\n| 2027-05-25 | reading under a blanket | 10 |\n| 2027-05-25 | pages in the waiting area | 61 |\n| 2027-05-25 | dent in the paperback | 91 |\n| 2027-05-27 | reading while dinner cooked | 95 |\n| 2027-05-29 | reading while dinner cooked | 104 |\n| 2027-05-29 | reread of a favorite part | 14 |\n| 2027-05-29 | lunch-hour pages | 59 |\n| 2027-05-30 | prologue and first chapter | 45 |\n| 2027-05-30 | bit of the current novel | 31 |\n| 2027-06-01 | reading at the campsite | 89 |\n| 2027-06-01 | pages before work | 80 |\n| 2027-06-01 | reading in the park | 25 |\n| 2027-06-02 | reading on the bus | 47 |\n| 2027-06-04 | skim of the next section | 83 |\n| 2027-06-04 | slow going in a dense chapter | 67 |\n| 2027-06-04 | reading by the window | 12 |\n| 2027-06-04 | late-night pages | 107 |\n| 2027-06-04 | reading on the flight | 69 |\n| 2027-06-04 | reading aloud to the family | 91 |\n| 2027-06-04 | quiet hour with a book | 93 |\n| 2027-06-05 | reading on the front stoop | 117 |\n| 2027-06-07 | slow going in a dense chapter | 117 |\n| 2027-06-07 | start of a new book | 53 |\n| 2027-06-09 | skim of the next section | 81 |\n| 2027-06-09 | reading by the window | 29 |",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2027-06-11 5:50 PM: game night at home\n- 2027-06-13 3:25 PM: walk with a neighbor\n- 2027-06-13 4:20 PM: game night at home\n- 2027-06-14 11:45 AM: stop by the bank\n- 2027-06-19 11:30 AM: call with mom\n- 2027-06-20 3:10 PM: reminder to confirm the time\n- 2027-06-20 4:10 PM: game night at home\n- 2027-06-21 12:40 PM: errand at the hardware store\n- 2027-06-22 1:25 PM: grocery pickup window\n- 2027-06-25 1:20 PM: staff lunch\n- 2027-06-27 5:20 PM: early school pickup\n- 2027-06-30 11:10 AM: quick checkup\n- 2027-06-30 3:55 PM: carpool turn\n- 2027-07-01 3:35 PM: phone call with the school\n- 2027-07-02 10:40 AM: short call with the landlord\n- 2027-07-02 2:35 PM: call with mom\n- 2027-07-03 11:50 AM: movie with the kids\n- 2027-07-08 9:55 AM: walk with a neighbor\n- 2027-07-11 8:35 AM: routine lab work\n- 2027-07-16 11:00 AM: catch-up call\n- 2027-07-21 3:10 PM: meetup at the gym\n- 2027-07-22 11:05 AM: visit with the neighbors\n- 2027-07-27 12:30 PM: call to the insurance company"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-10T09:02",
+   "block": "log-with-number",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "storyteller",
+   "intent": "Earlier today the user had or did this reading session: magazine article on coral reefs. The amount matters: 98 pages. They give the amount and no clock time. They want it kept in the file reading-log.md.",
+   "include": [
+    "coral",
+    [
+     "98"
+    ],
+    "reading-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "reading-log.md is where this belongs: I had a quiet stretch earlier today and read a magazine article on coral reefs, 98 pages in all, so enter that there.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "reading-log.md",
+     "has": [
+      "coral"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-06-10",
+     "w": 2,
+     "file": "reading-log.md",
+     "has": [
+      "coral",
+      "2027-06-10"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 98",
+     "w": 2,
+     "file": "reading-log.md",
+     "has": [
+      "coral",
+      "98"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of reading-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "reading-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "reading-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append reading-log.md",
+     "body": "| 2027-06-10 | magazine article on coral reefs | 98 |"
+    },
+    {
+     "echo": "Saved to your reading log: magazine article on coral reefs (98 pages)."
+    }
+   ],
+   "plain": "Earlier today: magazine article on coral reefs, 98 pages. Please log it in reading-log.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-10T10:32",
+   "block": "remove-subject",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "storyteller",
+   "intent": "The user no longer wants anything kept about Saffron Lantern. All of it should go: the heading and every fact under it. Saffron Lantern is a restaurant in their dining notes (described in words, not by file name).",
+   "include": [
+    "Saffron Lantern"
+   ],
+   "avoid": [
+    "dining-notes.md"
+   ],
+   "fixed": false,
+   "text": "I've been tidying up which places I care to keep track of, and Saffron Lantern isn't one of them anymore. Could you take it out of my dining notes completely, the heading and everything under it?",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "the heading for Saffron Lantern is gone",
+     "w": 3,
+     "file": "dining-notes.md",
+     "heading": [
+      "Saffron"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Ask for went with it",
+     "w": 2,
+     "file": "dining-notes.md",
+     "has": [
+      "Ask for",
+      "table next to the wood oven"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Last visit went with it",
+     "w": 2,
+     "file": "dining-notes.md",
+     "has": [
+      "Last visit",
+      "2026-08-30"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Cuisine went with it",
+     "w": 2,
+     "file": "dining-notes.md",
+     "has": [
+      "Cuisine",
+      "Italian American red sauce"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dining-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dining-notes.md",
+     "drop": [
+      [
+       "- Saffron Lantern"
+      ],
+      [
+       "- Ask for: table next to the wood oven"
+      ],
+      [
+       "- Last visit: 2026-08-30"
+      ],
+      [
+       "- Cuisine: Italian American red sauce"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dining-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read dining-notes.md 95-98"
+    },
+    {
+     "call": "replace dining-notes.md 95-98"
+    },
+    {
+     "echo": "Removed Saffron Lantern from your dining notes, with everything under it."
+    }
+   ],
+   "plain": "Remove Saffron Lantern from my dining notes entirely, heading and all.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-10T11:39",
+   "block": "delete-file",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "storyteller",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their auto reference: Sizes, capacities and how-to notes for the car. They describe it in words, not by file name.",
+   "include": [],
+   "avoid": [
+    "auto-reference.md"
+   ],
+   "fixed": false,
+   "text": "Those car reference notes of mine, the auto reference with the sizes, capacities and how-to bits, have outlived their usefulness. Would you delete that whole file for me? I don't need it anymore.",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "auto-reference.md is gone",
+     "w": 3,
+     "file": "auto-reference.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "auto-reference.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete auto-reference.md"
+    },
+    {
+     "echo": "Deleted auto-reference.md."
+    }
+   ],
+   "plain": "Please delete the file for my auto reference. I don't need it anymore.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-10T13:13",
+   "block": "add-event-shift",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "storyteller",
+   "intent": "The user has this appointment coming up: memorial service, in 3 weeks from today, at 12:30 PM. They say \"in 3 weeks\", give no date, and say the clock time. It belongs in their upcoming (described in words, not by file name).",
+   "include": [
+    "memorial",
+    [
+     "in 3 weeks",
+     "in three weeks"
+    ],
+    [
+     "12:30 pm",
+     "12:30pm",
+     "12:30 p.m."
+    ]
+   ],
+   "avoid": [
+    "upcoming.md"
+   ],
+   "fixed": false,
+   "text": "There's a memorial service I'll be attending, and I don't want it slipping past me. It's in 3 weeks at 12:30 PM, so could you get it onto my upcoming list?",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "upcoming.md",
+     "has": [
+      "memorial"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-07-01",
+     "w": 2,
+     "file": "upcoming.md",
+     "has": [
+      "memorial",
+      "2027-07-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 12:30 PM",
+     "w": 1,
+     "file": "upcoming.md",
+     "has": [
+      "memorial",
+      "12:30 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of upcoming.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "upcoming.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "upcoming.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-07-01",
+     "w": 1,
+     "has": [
+      [
+       "2027-07-01",
+       "July 1",
+       "Jul 1",
+       "Jul. 1",
+       "1 July",
+       "7/1"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 3 weeks"
+    },
+    {
+     "call": "append upcoming.md",
+     "body": "- 2027-07-01 12:30 PM: memorial service"
+    },
+    {
+     "echo": "Saved to your upcoming: memorial service, Thursday 2027-07-01 at 12:30 PM."
+    }
+   ],
+   "plain": "I have memorial service in 3 weeks, at 12:30 PM. Please keep track of it in my upcoming.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-10T13:30",
+   "block": "multi-instruction",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "storyteller",
+   "intent": "In one message the user says two things. They have done or got this question from their list of questions for the doctor, so it should be marked as done: leg cramps at night. And they ask what is still open on that list after that. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "cramps"
+   ],
+   "avoid": [
+    "heartburn",
+    "doctor-visit.md"
+   ],
+   "fixed": false,
+   "text": "I had been meaning to raise the leg cramps at night with the doctor, and I have now asked, so that question is settled. I do wonder which of my other questions for the doctor are still waiting.",
+   "skills": [
+    "instructions",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "doctor-visit.md",
+     "item": [
+      "cramps"
+     ],
+     "state": true
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names an item that is still open",
+     "w": 3,
+     "has": [
+      "heartburn"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of doctor-visit.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "doctor-visit.md",
+     "drop": [
+      [
+       "cramps"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "doctor-visit.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read doctor-visit.md 18-18"
+    },
+    {
+     "call": "replace doctor-visit.md 18-18",
+     "body": "- [x] leg cramps at night"
+    },
+    {
+     "call": "read doctor-visit.md"
+    },
+    {
+     "echo": "Marked as done in your doctor visit: leg cramps at night. Still open: standing desk advice, updated medication list, sunscreen for sensitive skin, stiff fingers in winter, heartburn after dinner, popping shoulder joint, compression socks for long flights, bug repellent safe for kids, over-the-counter sleep aids, organ donor form, sore gums, brittle nails, specialist wait times and salt intake."
+    }
+   ],
+   "plain": "Done with this one: leg cramps at night. And tell me what is still open there.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "id": "m300-149",
+ "seed": 356969965,
+ "now": "2027-03-25T21:51",
+ "plan": {
+  "trap": "case-mismatch",
+  "voice": "precise",
+  "start_files": 22,
+  "length": 8,
+  "n_steps": 2,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "chores-done",
+   "doctor-questions",
+   "errands",
+   "food",
+   "home-reference",
+   "mood",
+   "party-planning",
+   "people",
+   "plants",
+   "reading-list",
+   "recipes",
+   "restaurants",
+   "running",
+   "shopping",
+   "to-dos",
+   "trips",
+   "watch-list",
+   "weight",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n## Layla\n- Favorite food: dumplings\n- Hobby: bass guitar\n- Met at: quilting guild\n- Allergic to: avocado\n\n## Mohan\n- Lives in: Flagstaff\n- Phone: 555-0139\n\n## Jaroslav\n- Met at: farmers market stall\n- Allergic to: bee stings\n- Favorite food: chicken adobo\n- Phone: 555-0121\n\n## Nicolas\n- Hobby: metal detecting\n- Works as: union electrician\n\n## Mehmet\n- Hobby: rock climbing\n- Lives in: Lubbock\n\n## Omar\n- Allergic to: adhesive bandages\n- Favorite food: injera with lentils\n\n## Julius\n- Met at: night shift at the cannery\n- Allergic to: wheat\n- Hobby: calligraphy\n- Phone: 555-0146\n\n## Nadine\n- Hobby: sourdough baking\n- Phone: 555-0128\n- Met at: commuter ferry\n\n## Domingo\n- Phone: 555-0159\n- Met at: citizenship class\n- Favorite food: peach cobbler\n- Hobby: marathon training\n\n## Gwendolyn\n- Birthday: February 16\n- Hobby: fly fishing\n- Phone: 555-0147\n- Lives in: Wichita\n\n## Genevieve\n- Phone: 555-0105\n- Allergic to: kiwi\n- Hobby: crossword puzzles\n- Lives in: Duluth\n\n## Lucille\n- Phone: 555-0129\n- Hobby: woodturning\n- Allergic to: mustard\n\n## Nkechi\n- Lives in: Anchorage\n- Hobby: bonsai\n- Phone: 555-0136\n\n## Jyoti\n- Birthday: November 17\n- Hobby: stand-up comedy\n- Works as: kindergarten teacher\n\n## Kimberly\n- Lives in: Queens\n- Allergic to: peanuts\n\n## Youngmi\n- Phone: 555-0156\n- Hobby: genealogy\n- Met at: church choir\n- Lives in: El Paso\n\n## Nikolai\n- Works as: welding instructor\n- Allergic to: nickel\n\n## Kennedy\n- Works as: middle school band director\n- Favorite food: pierogi\n- Met at: volunteer fire department",
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n1. sore calf after flights\n2. brittle nails\n3. ingrown hair bump\n4. sunscreen for sensitive skin\n5. bruising easily\n6. multivitamin for seniors\n7. loss of appetite\n8. over-the-counter sleep aids\n9. salt intake\n10. cracked heels\n11. caffeine limits\n12. blood donor eligibility\n13. bug repellent safe for kids\n14. specialist wait times\n15. hiccups that last hours\n16. diet for high triglycerides\n17. compression socks for long flights\n18. new pharmacy address\n19. telehealth follow-up option\n20. sore gums\n21. daily water goal",
+  "body-weight.md": "# Body weight\nDated record of my body weight.\n\n| Date | Pounds |\n|---|---|\n| 2027-03-11 | 152.9 |\n| 2027-03-13 | 152.5 |\n| 2027-03-14 | 152.3 |\n| 2027-03-16 | 153.1 |\n| 2027-03-17 | 152.5 |\n| 2027-03-18 | 152.5 |\n| 2027-03-19 | 152.7 |\n| 2027-03-21 | 152.9 |\n| 2027-03-23 | 152.3 |\n| 2027-03-24 | 152.1 |",
+  "book-list.md": "# Book list\nBooks people have recommended to me.\n\n## Fiction\n- [ ] biography of a suffragist\n- [x] guide to canning tomatoes\n- [ ] history of the blues\n- [x] book about honeybee decline\n\n## How-to\n- [ ] novel about a traveling circus\n- [ ] book on the physics of music\n- [x] family saga set in the Ozarks\n\n## Memoir\n- [x] history of the telephone\n- [ ] book about coral reefs\n- [ ] memoir of growing up on a dairy farm\n\n## History\n- [ ] guide to composting at home\n- [ ] book of logic puzzles\n- [ ] book on writing better emails",
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n## Snowplow Driver's Lament\n- Verdict: donated it afterward\n- Genre: western\n- Paid: $153.49\n\n## Clockmaker's Stubborn Mule\n- Finished: 2025-09-08\n- Genre: travelogue\n- Got it from: estate auction carton\n\n## Sandhill Requiem\n- Verdict: too long by a hundred pages\n- Got it from: e-reader daily deal\n\n## Hail Damage Estimates\n- Verdict: cried at the end\n- Genre: cozy mystery\n- Paid: $34.00\n\n## Violinist of Switchback Canyon\n- Got it from: author reading at the community college\n- Genre: spirituality\n- Finished: 2026-07-26\n- Read it: in one sitting\n\n## Bookbinder's Brother\n- Started: April 23\n- Verdict: will try the sequel\n- Got it from: borrowed from a coworker\n- Finished: 2026-11-23\n\n## Dust Jacket Confessions\n- Paid: $126.00\n- Read it: at the kitchen table before dawn\n\n## Last Drive-In at Pronghorn Flats\n- Recommended by: bookshop staff pick card\n- Finished: 2026-04-13\n\n## Pilgrims of the Laundromat\n- Read it: in the deer stand\n- Paid: $88.49\n- Genre: philosophy\n\n## Echoes in the Grain Elevator\n- Started: October 5\n- Got it from: birthday gift from Mom\n- Genre: space opera\n- Finished: 2025-08-04\n\n## Notes Toward a Slower Supper\n- Started: June 11\n- Read it: while snowed in\n\n## Embers in the Pecan Grove\n- Started: January 16\n- Verdict: dense but rewarding\n\n## Tomorrow's Catfish\n- Recommended by: online review thread\n- Genre: magical realism\n\n## Thirteen Bridges to Abilene\n- Started: September 26\n- Paid: $89.00\n- Genre: regional folklore\n\n## Carousel of Minor Saints\n- Got it from: college syllabus\n- Read it: during night feedings\n- Recommended by: stranger on the subway\n\n## Small Engines, Large Regrets\n- Recommended by: knitting circle\n- Genre: short stories\n- Paid: $98.50\n- Verdict: lending it to everyone\n\n## Glacier's Housekeeper\n- Verdict: best of the year\n- Paid: $19.99\n- Read it: aloud to my partner\n\n## Midwife's Motorcycle\n- Got it from: hospital gift cart\n- Verdict: keeper for the shelf\n- Recommended by: hiking buddy",
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n- 2027-03-04 8:55 AM: tolerable\n- 2027-03-06 9:05 PM: slightly better\n- 2027-03-08 2:35 PM: even keel\n- 2027-03-08 3:35 PM: fair\n- 2027-03-10 9:15 PM: fairly even\n- 2027-03-11 9:10 PM: on the quiet side\n- 2027-03-12 6:55 AM: meh\n- 2027-03-13 10:15 AM: plain day and plain mood\n- 2027-03-15 6:25 AM: pretty good\n- 2027-03-17 6:40 PM: all right\n- 2027-03-19 5:20 PM: neutral\n- 2027-03-20 9:10 AM: quiet mood\n- 2027-03-21 9:30 PM: slightly tired\n- 2027-03-22 1:45 PM: neutral\n- 2027-03-22 6:40 PM: pretty good\n- 2027-03-22 9:05 PM: somewhat tired but otherwise fine\n- 2027-03-23 2:20 PM: even keel\n- 2027-03-24 9:50 PM: not great but not terrible",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n## deviled eggs\n- Cookware: ramekins\n- Batch cost: $153.99\n\n## focaccia\n- Pairs with: sparkling water with lemon\n- Secret ingredient: cardamom pods\n- Source: high school home ec binder\n- Batch cost: $82.95\n\n## falafel wraps\n- Occasion: Thanksgiving\n- Batch cost: $171.99\n\n## pulled jackfruit sandwiches\n- Source: hospital cafeteria chef\n- Cookware: pizza stone\n- Occasion: graduation open house\n- Last made: 2026-09-11\n\n## split pea soup\n- Serves: 4\n- Cookware: glass casserole dish\n- Last made: 2025-09-30\n\n## sweet potato pie\n- Source: diner where I waited tables\n- Batch cost: $71.00\n- Pairs with: cornbread muffins\n- Last made: 2027-01-05\n\n## tamale pie\n- Last made: 2026-11-17\n- Batch cost: $115.99\n- Pairs with: coleslaw\n\n## pierogi filling\n- Last made: 2027-02-06\n- Source: old magazine clipping\n- Serves: 9\n\n## carrot cake\n- Secret ingredient: lard\n- Cookware: loaf pan\n- Last made: 2025-11-26\n\n## minestrone\n- Batch cost: $88.99\n- Source: PTA bake sale sheet\n- Occasion: first cold snap of fall\n\n## elote salad\n- Source: friend's wedding shower\n- Last made: 2027-02-28\n- Occasion: harvest supper\n\n## granola\n- Secret ingredient: mustard powder\n- Cookware: ceramic tagine\n- Serves: 6\n\n## sloppy joes\n- Secret ingredient: dried ancho chile\n- Source: cousin in San Antonio\n\n## clam linguine\n- Serves: 2\n- Source: newspaper holiday insert\n\n## frybread\n- Source: county extension pamphlet\n- Secret ingredient: parmesan rind\n- Occasion: Juneteenth\n- Serves: 11\n\n## oxtail stew\n- Serves: 5\n- Batch cost: $169.99\n- Cookware: springform pan\n- Secret ingredient: pickle brine",
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2027-03-26 12:20 PM: drinks after work\n- 2027-03-27 10:30 AM: weekly check-in call\n- 2027-03-28 9:40 AM: drop-in hours at the office\n- 2027-04-02 6:45 PM: follow-up visit\n- 2027-04-05 1:50 PM: stop at the clinic",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n## Lemongrass Porch\n- Typical bill: $174.49\n- Ask for: family table in the sunroom\n\n## Copper Ladle\n- Location: foot of the ski hill\n- Ask for: window seat facing the river\n- Usual order: pupusas revueltas\n- Last visit: 2025-09-30\n\n## Wildflower Tea Room\n- Ask for: back room for groups\n- Location: upstairs over the bookstore\n\n## Casbah Corner\n- Location: ferry terminal\n- Good for: post-hike refuel\n- Last visit: 2025-10-29\n\n## Blue Plate on Maine Street\n- Ask for: table near the fireplace\n- Location: theater row\n- Cuisine: New England seafood\n- Good for: watching the game\n\n## Mole Poblano House\n- Typical bill: $7.50\n- Phone: 555-0180\n- Last visit: 2025-05-28\n- Cuisine: Japanese izakaya\n\n## Arepa Avenue\n- Good for: birthday dinners\n- Last visit: 2025-08-29\n- Cuisine: Italian American red sauce\n- Ask for: corner booth by the window\n\n## Frybread Stand\n- Ask for: quiet nook past the kitchen\n- Location: inside the bowling alley\n- Phone: 555-0169\n- Last visit: 2026-01-09\n\n## Stuffed Pepper\n- Ask for: picnic table in the shade\n- Usual order: two eggs over easy with hash browns\n\n## Midnight Griddle\n- Phone: 555-0183\n- Location: converted gas station\n- Usual order: spaghetti and meatballs\n\n## Borscht and Blini\n- Location: industrial park by the brewery\n- Phone: 555-0137\n- Cuisine: Thai\n- Ask for: tatami room\n\n## Buttermilk Junction\n- Last visit: 2025-11-07\n- Ask for: seat at the chef's counter\n- Good for: team outings\n\n## Sweetgrass Supper Club\n- Usual order: veggie plate and injera\n- Good for: road trip stop\n- Typical bill: $6.00",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Wrapping paper**\nUnder the guest bed\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Passports**\nFire safe in the office",
+  "home-upkeep.md": "# Home upkeep\nRunning record of work done around the house.\n\n## 2027-03-06\n- cleaning as I went\n\n## 2027-03-07\n- bit of straightening\n\n## 2027-03-08\n- sweeping the kitchen\n- yard pickup\n\n## 2027-03-10\n- light cleaning\n\n## 2027-03-12\n- everyday chores\n\n## 2027-03-13\n- general straightening before bed\n\n## 2027-03-15\n- cleaning as I went\n- morning dishes\n- sock matching\n\n## 2027-03-17\n- counter wiping\n- reset of the family room\n\n## 2027-03-18\n- picking up after the kids\n\n## 2027-03-19\n- general pickup\n- morning dishes\n\n## 2027-03-20\n- yard pickup\n- load of laundry\n- weekend cleanup\n\n## 2027-03-21\n- after-dinner cleanup\n\n## 2027-03-22\n- spot cleaning here and there\n\n## 2027-03-24\n- few small chores\n- yard pickup",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2027-03-16 | tool cleanup and put-away | 1.5 |\n| 2027-03-17 | loading and unloading | 3.5 |\n| 2027-03-18 | timesheet and mileage | 4.5 |\n| 2027-03-18 | small fixes | 3.5 |\n| 2027-03-18 | sorting the mail | 7.5 |\n| 2027-03-18 | help for a coworker | 1.0 |\n| 2027-03-18 | team meeting | 6.5 |\n| 2027-03-18 | training a new coworker | 7.5 |\n| 2027-03-20 | miscellaneous requests | 4.5 |\n| 2027-03-21 | miscellaneous requests | 4.0 |\n| 2027-03-22 | meetings most of the afternoon | 4.0 |\n| 2027-03-23 | supply run | 3.5 |\n| 2027-03-23 | phone calls and messages | 3.0 |\n| 2027-03-24 | reading and research | 3.0 |",
+  "miles.md": "# Miles\nMy running miles, logged after each run.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-03-06 | run on the usual route | 8.0 |\n| 2027-03-06 | usual loop | 2.0 |\n| 2027-03-08 | rest-day whim run | 4.0 |\n| 2027-03-09 | short jog on sore calves | 2.0 |\n| 2027-03-09 | birthday miles | 3.0 |\n| 2027-03-10 | run with a few pickups | 7.5 |\n| 2027-03-11 | jog with music | 9.5 |\n| 2027-03-11 | run on vacation | 3.0 |\n| 2027-03-12 | birthday miles | 13.0 |\n| 2027-03-13 | run in the dark | 5.5 |\n| 2027-03-15 | jog with music | 2.5 |\n| 2027-03-15 | windy run | 11.0 |\n| 2027-03-15 | run at an easy effort | 4.0 |\n| 2027-03-16 | evening jog in the park | 11.0 |\n| 2027-03-18 | jog to clear my head | 3.5 |\n| 2027-03-19 | jog to clear my head | 12.5 |\n| 2027-03-19 | gentle jog after a cold | 13.0 |\n| 2027-03-20 | foggy morning miles | 13.0 |\n| 2027-03-20 | jog with music | 12.0 |\n| 2027-03-20 | weekend long run | 6.5 |\n| 2027-03-21 | lazy loop | 5.5 |\n| 2027-03-21 | run by feel | 8.5 |\n| 2027-03-22 | jog with music | 12.0 |\n| 2027-03-24 | jog around the block | 9.0 |",
+  "party-checklist.md": "# Party checklist\nChecklist of things to do for the party.\n\n## Entertainment\n- [x] test extension cords\n- [ ] make guest list\n- [ ] clear fridge space\n- [x] make extra ice\n\n## Day of\n- [ ] find speaker cable\n- [ ] empty dishwasher beforehand\n- [ ] arrange carpools\n- [x] send thank-you texts after\n\n## Decorations\n- [ ] tidy guest bathroom\n- [ ] check weather forecast\n- [ ] assign someone to greet at door\n- [ ] buy ketchup and mustard\n\n## Food and drinks\n- [ ] plan arrival time for honoree\n- [x] buy birthday crown\n- [ ] gather board games",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n## desert willow\n- Watering: sprinkler zone four\n- Got it from: propagated from the original\n\n## azalea\n- Got it from: division from my sister\n- Watering: rain barrel when it has not rained\n- Trouble: squirrels digging\n\n## tulip bulbs\n- Location: side yard near the spigot\n- Last repotted: 2025-08-05\n- Pot: brass bowl\n- Trouble: brown leaf tips\n\n## agave\n- Last repotted: 2026-11-01\n- Paid: $172.95\n- Pot: directly in the ground\n- Got it from: housewarming gift\n\n## milkweed\n- Got it from: feed store spring delivery\n- Watering: hand water until established\n- Paid: $52.95\n- Last repotted: 2025-12-26\n\n## zinnias\n- Last repotted: 2026-04-03\n- Location: hanging basket by the back door\n- Watering: self-watering reservoir refill on Mondays\n- Trouble: rabbits\n\n## creeping thyme\n- Trouble: cracked fruit\n- Location: community garden plot\n- Next feeding: 2028-03-14\n\n## crape myrtle\n- Next feeding: 2027-07-17\n- Pot: speckled green jardiniere\n\n## black-eyed Susans\n- Location: entryway plant stand\n- Pot: tire planter\n- Got it from: hardware store clearance rack\n\n## Japanese maple\n- Trouble: fungus gnats\n- Next feeding: 2027-10-16\n- Got it from: cutting from a coworker\n- Pot: plain terracotta\n\n## camellia\n- Location: office desk\n- Last repotted: 2026-09-03",
+  "stops.md": "# Stops to make\nPlaces I need to stop at this week.\n\n## Drop off\n- [ ] pick up milk\n- [ ] buy plant food\n- [x] buy candles\n- [ ] get newspaper\n- [x] buy charcoal\n- [ ] buy windshield scraper\n\n## Pick up\n- [ ] buy bread\n- [ ] get spare fuse\n- [x] grab coffee beans\n- [ ] buy cat litter\n- [ ] buy batteries\n- [ ] buy fresh tortillas\n\n## Appointments\n- [ ] buy greeting cards\n- [ ] buy birdseed\n- [x] buy garden hose\n- [x] buy tomato cages\n- [x] pick up screws and nails\n- [x] pick up takeout\n\n## Bank and mail\n- [ ] buy dish soap\n- [x] grab printer paper\n- [ ] pick up bagels\n- [ ] buy light bulbs\n- [x] get cash from ATM\n- [ ] pick up a pie",
+  "store-run.md": "# Store run\nRunning list of things we are out of.\n\n1. cream cheese\n2. sour cream\n3. carrots\n4. root beer\n5. coffee filters\n6. cucumbers\n7. cottage cheese\n8. glass cleaner\n9. celery\n10. broccoli crowns\n11. dental floss\n12. lentils\n13. hamburger buns\n14. black peppercorns\n15. bell peppers\n16. cinnamon\n17. vanilla extract\n18. kosher salt\n19. red grapes\n20. plastic wrap\n21. deodorant\n22. lip balm\n23. lemons",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n1. mow lawn\n2. shred old bank statements\n3. check mailbox\n4. balance checkbook\n5. clean out car trunk\n6. take vitamins\n7. wash bath towels\n8. journal for ten minutes\n9. charge camera battery\n10. empty vacuum canister\n11. water houseplants\n12. pull weeds\n13. pay water bill\n14. call mom back\n15. tidy desk\n16. make dinner reservation\n17. organize spice rack\n18. refill bird feeder\n19. pay electric bill\n20. write grocery list",
+  "vacations.md": "# Vacations\nLodging, transport and to-do notes for family trips.\n\n- Veterans Day trip to the memorials\n  - Lodging phone: 555-0160\n  - Nights: 8\n  - Leaves: August 21\n- September class reunion in Tulsa\n  - Nights: 3\n  - Leaves: October 8\n  - Getting there: direct morning flight\n- Father's Day float trip on the Buffalo River\n  - Lodging phone: 555-0104\n  - Must do: stargazing from the dark-sky overlook\n- winter solstice at the Grand Canyon\n  - Leaves: March 10\n  - Don't forget: garment bag\n  - Getting there: red-eye flight with one layover\n  - Must do: old schoolhouse\n- fall elk-viewing drive in Montana\n  - Nights: 4\n  - Lodging phone: 555-0184\n- winter work trip to Seattle\n  - Don't forget: passport cards\n  - Leaves: July 22\n- summer lighthouse tour of Maine\n  - Leaves: January 12\n  - Must do: barbecue joint everyone talks about\n- April cherry blossom trip to Washington\n  - Nights: 5\n  - Lodging phone: 555-0195\n  - Don't forget: folding chairs\n  - Traveling with: college roommates\n- summer mission trip to the border\n  - Getting there: regional bus\n  - Don't forget: sunscreen\n  - Staying at: cruise ship stateroom\n- summer houseboat week on Lake Powell\n  - Staying at: forest service lookout tower\n  - Must do: photo at the state line sign\n  - Traveling with: church youth group\n- Eid visit to Dearborn\n  - Nights: 11\n  - Traveling with: bowling team\n  - Staying at: tent in the backcountry\n- January ice fishing weekend in Wisconsin\n  - Nights: 9\n  - Staying at: college dorm guest suite\n  - Getting there: convoy of three cars\n- October chili cook-off trip to Terlingua\n  - Getting there: motorcycle\n  - Must do: pie at the diner\n- late spring river rafting in West Virginia\n  - Must do: eat boiled peanuts\n  - Getting there: one-way moving truck\n  - Don't forget: paper maps\n  - Leaves: September 7\n- Passover week with family in Brooklyn\n  - Nights: 7\n  - Traveling with: in-laws\n- spring quilting retreat in Kentucky\n  - Leaves: December 2\n  - Staying at: roadside inn with the neon sign",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n## Family\n- [x] movie about a snow day\n- [x] drama about a border town\n\n## Comedy\n- [ ] series about a newsroom\n- [ ] thriller set on a cargo ship\n\n## Series\n- [x] holiday special with carolers\n- [ ] series about a vet clinic\n\n## Movies\n- [ ] movie about a magician\n- [x] show about cabin builders",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n- 2027-03-20 9:30 PM: corn on the cob at the fair, 830 cal\n- 2027-03-21 8:00 AM: tomato and mozzarella panini, 870 cal\n- 2027-03-21 8:55 AM: chicken wings on game night, 450 cal\n- 2027-03-21 9:35 AM: toast with jam, 640 cal\n- 2027-03-21 11:05 AM: baked cod with lemon, 360 cal\n- 2027-03-22 7:55 AM: cheese omelet with peppers, 820 cal\n- 2027-03-23 10:05 PM: buttered noodles, 930 cal\n- 2027-03-24 11:20 AM: corn on the cob at the fair, 120 cal",
+  "work-cheat-sheet.md": "# Work Cheat Sheet\nQuick answers about processes and deadlines at work.\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Holiday party**\nMid-December, families welcome\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Water cooler**\nJugs swapped by facilities"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-25T21:51",
+   "block": "save-if-missing",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "precise",
+   "intent": "The user gives this title for their watch list: anime about a ramen shop. It belongs under the heading \"Movies\". They are not sure whether it is already written down, and want it recorded only if it is not. It is not there yet. The place for it is the right file, which the message does not name or describe.",
+   "include": [
+    "ramen",
+    "Movies"
+   ],
+   "avoid": [
+    "watchlist.md"
+   ],
+   "fixed": false,
+   "text": "I intend to watch the anime about a ramen shop, which counts under MOVIES. I may or may not have told you about it before; one mention of it is enough.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "watchlist.md",
+     "has": [
+      "ramen"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it sits under the heading for Movies",
+     "w": 2,
+     "file": "watchlist.md",
+     "heading": [
+      "Movies"
+     ],
+     "has": [
+      "ramen"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of watchlist.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "watchlist.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "watchlist.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search ramen"
+    },
+    {
+     "call": "read watchlist.md 16-18"
+    },
+    {
+     "call": "insert watchlist.md 18",
+     "body": "- [ ] anime about a ramen shop"
+    },
+    {
+     "echo": "That wasn't in your watchlist yet, so I added it: anime about a ramen shop."
+    }
+   ],
+   "plain": "If it's not there yet, add anime about a ramen shop. It belongs under the heading \"Movies\".",
+   "worded": true,
+   "twist": {
+    "from": "Movies",
+    "to": "MOVIES"
+   }
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-25T22:48",
+   "block": "to-bullets",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "precise",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"Ahead of the board meeting the assistants must check the weather forecast and last post the detour notices and then set up the folding tables and next assemble the welcome packets\"",
+   "include": [
+    "Ahead of the board meeting the assistants must check the weather forecast and last post the detour notices and then set up the folding tables and next assemble the welcome packets"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "One sentence in the message I am drafting to the group runs on far too long, and it would read better as bullet points, one for each thing to do: \"Ahead of the board meeting the assistants must check the weather forecast and last post the detour notices and then set up the folding tables and next assemble the welcome packets\"",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: check the weather forecast",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*forecast"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: post the detour notices",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*detour"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: set up the folding tables",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*tables"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: assemble the welcome packets",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*packets"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Check the weather forecast\n- Post the detour notices\n- Set up the folding tables\n- Assemble the welcome packets"
+    }
+   ],
+   "plain": "This sentence in my draft is one long ramble, and a list would read better: \"Ahead of the board meeting the assistants must check the weather forecast and last post the detour notices and then set up the folding tables and next assemble the welcome packets\"",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "m300-533",
+ "now": "2027-10-09T13:23",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_total"
+  ],
+  "person": "Cora, a chef living in a mountain town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "october-kitchen-invoices.md": "# October Kitchen Invoices\nWhat I billed for lodge suppers and drop-off meals around Silverton this October.\n\n| Client | Order | Dollars | Payment |\n|---|---|---|---|\n| Mara at Pine Lodge | Elk stew supper | 420 | Paid |\n| Silverton Library | Apple hand pies | 96 | Paid |\n| Animas Guide Co | Trail lunches | 180 | Sent |\n| June Bell | Birthday lasagna | 135 | Paid |\n| Red Mountain Inn | Green chile breakfast | 260 | Sent |\n| Nina Ortiz | Freezer soup bundle | 84 | Draft |\n| Silverton Pottery Club | Harvest potluck bread | 72 | Sent |\n| Cal at Switchback Cabins | Cabin welcome cookies | 110 | Draft |",
+  "grandmas-quilt.md": "# Grandma's Quilt\nA few notes for fixing the quilt Grandma Ruth made me.\n\n- The blue corner is the one coming loose.\n- Spare fabric is in the tea tin on the sewing shelf.\n- Ask Aunt Jo how Grandma hid the stitches along the edge.\n- Use the kitchen table for the mending so the cat stays off it."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-09T13:23",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you add a total row at the bottom of my October Kitchen Invoices table with all the amounts in the Dollars column added up?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a total row of 1357",
+     "w": 4,
+     "file": "october-kitchen-invoices.md",
+     "has": [
+      "total",
+      "1357"
+     ],
+     "re": "^\\s*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "one row is added",
+     "w": 2,
+     "file": "october-kitchen-invoices.md",
+     "re": "^\\s*\\|",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "october-kitchen-invoices.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read october-kitchen-invoices.md"
+    },
+    {
+     "call": "calc 420 + 96 + 180 + 135 + 260 + 84 + 72 + 110"
+    },
+    {
+     "call": "append october-kitchen-invoices.md",
+     "body": "| Total | | 1357 | |"
+    },
+    {
+     "echo": "Added a total row: 1357."
+    }
+   ]
+  }
+ ]
+}

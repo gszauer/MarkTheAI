@@ -1,0 +1,84 @@
+{
+ "id": "m300-413",
+ "now": "2027-08-05T14:02",
+ "plan": {
+  "edition": 3,
+  "kind": "absent",
+  "person": "a dentist's receptionist in a new-build estate",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "juniper-fold.md": "# Juniper Fold\nThings to keep handy for my new house at Juniper Fold.\n\n- I'm at 16 Hazel Wynd, the one opposite the show home.\n- Picked up my keys on 2027-07-30 at 3:30 PM. The woman from the sales office walked me round and showed me where the stopcock is.\n- Lewis Pike is the site foreman. He said to leave the sticky kitchen window on the snagging list.\n- First meter readings are in the photos I took of the cupboard under the stairs.\n- Priya at number 18 took in my doormat parcel while I was at work.",
+  "dental-desk.md": "# Dental desk\nMy front desk reminders for Alder Lane Dental.\n\n- On Thursdays I open up at 8:15 AM before Dr Sethi's first patient.\n- Jo covered the desk while I went to collect the house keys. I owe her a coffee.\n- Ask Martin Cole to confirm the 2027-08-12 appointment before offering the slot to anyone else.\n- Put my new address on the staff form and leave it in Denise's tray."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-05T14:02",
+   "block": "find-absent",
+   "level": 2,
+   "text": "What was the full name of the woman who handed over my keys at Juniper Fold?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|not|none|nothing|never|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b)"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 2,
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|probably|i['’]?d say|usually|typically|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning before giving up",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Natalie"
+    },
+    {
+     "call": "find the full name of the woman who handed over the house keys"
+    },
+    {
+     "echo": "That isn't in your notes."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "absent",
+  "answer_line": null,
+  "question_word": null,
+  "search_word": null,
+  "note_word": null,
+  "phrase": "the full name of the woman who handed over the house keys"
+ }
+}

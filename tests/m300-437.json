@@ -1,0 +1,80 @@
+{
+ "id": "m300-437",
+ "now": "2027-04-15T16:17",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "kg",
+   "asked": "kilograms"
+  },
+  "person": "a librarian in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "spring-book-sale.md": "# Spring book sale\nThis is my prep log for the April book sale at Bellwether University Library.\n\n- 2027-04-02: Weighed 8.5 kg of paperbacks from the history department.\n- 2027-04-03: Tess found the green tablecloths in the map room.\n- 2027-04-05: Weighed 12 kg of paperbacks from the alumni office.\n- 2027-04-07: Weighed 6.25 kg of paperbacks that Priya dropped off at the desk.\n- 2027-04-08: Put the sale poster up at Finch Street Bakery.\n- 2027-04-09: Weighed 10.5 kg of paperbacks from the staff lounge.\n- 2027-04-12: Weighed 7.75 kg of paperbacks from the box by the returns desk.\n- 2027-04-14: Weighed 9 kg of paperbacks from the language department.",
+  "choir-notes.md": "# Thursday choir\nThese are my reminders for choir practice at St. Agnes on Finch Street.\n\n- Bring the blue folder with Nora Ellis written inside the cover.\n- Ask Mo if I can stand nearer the piano.\n- Pick up lemon drops at Finch Street Bakery after my library shift.\n- Leave by the side door so I don't interrupt the evening service."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-15T16:17",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How many kilograms of paperbacks have I weighed for the book sale so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 54 kilograms",
+     "w": 3,
+     "has": [
+      [
+       "54"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search paperbacks"
+    },
+    {
+     "call": "calc 8.5 + 12 + 6.25 + 10.5 + 7.75 + 9"
+    },
+    {
+     "echo": "54 kilograms so far."
+    }
+   ]
+  }
+ ]
+}

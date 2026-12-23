@@ -1,0 +1,95 @@
+{
+ "id": "m300-224",
+ "seed": 1881793378,
+ "now": "2027-06-26T19:54",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 3,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "expenses",
+   "packing",
+   "subscriptions"
+  ]
+ },
+ "files": {
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n- 2027-06-14 9:45 PM: quick stop at the corner store, $248.00\n- 2027-06-15 8:40 PM: printer paper and ink, $230.00\n- 2027-06-16 11:10 AM: cleaning supplies, $79.75\n- 2027-06-17 10:55 AM: extra key cut at the kiosk, $215.25\n- 2027-06-17 5:45 PM: cleaning supplies, $169.00\n- 2027-06-17 6:15 PM: cash for the weekend, $234.00\n- 2027-06-18 6:25 AM: card for a coworker, $47.50\n- 2027-06-19 9:15 PM: burger and a shake, $84.50\n- 2027-06-20 1:20 PM: gum and mints, $180.25\n- 2027-06-20 5:25 PM: magazine at the checkout, $7.25\n- 2027-06-22 2:10 PM: online order of household things, $156.50\n- 2027-06-22 7:20 PM: sandwich at the deli, $33.75\n- 2027-06-22 8:55 PM: replacement umbrella, $133.50\n- 2027-06-22 9:35 PM: online order of household things, $41.00\n- 2027-06-23 6:30 AM: gum and mints, $248.00\n- 2027-06-23 4:35 PM: printer paper and ink, $79.50\n- 2027-06-25 8:25 AM: ice cream for the kids, $129.25\n- 2027-06-25 7:30 PM: reusable water bottle, $138.00",
+  "subscriptions.md": "# Subscriptions\nEvery subscription and membership I pay for, with its details.\n\n## snow plowing contract\n- Note: referral credit pending\n- Paid from: annual invoice\n- Shared with: partner\n\n## boat slip rental\n- How to cancel: email the billing office\n- Renews: 2028-02-10\n- Plan: plus tier with guest passes\n- Shared with: best friend in Atlanta\n\n## campground club\n- How to cancel: kiosk in the lobby\n- Shared with: small group from church\n- Cost: $154.49\n- Plan: student discount\n\n## professional association dues\n- Cost: $29.00\n- How to cancel: certified letter\n- Renews: 2027-07-31\n\n## golf course twilight membership\n- Shared with: roommates\n- Renews: 2028-02-12\n\n## website domain registration\n- Note: forgot I had this\n- How to cancel: mail back the card cut in half\n- Shared with: brother in Denver\n\n## dance studio tuition\n- Shared with: fiance\n- Note: auto-renew is off\n- Plan: winter season only\n\n## symphony season tickets\n- Renews: 2028-04-08\n- How to cancel: thirty days written notice\n- Note: decide by end of quarter",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n- [ ] house key\n- [ ] windbreaker\n- [ ] tissues\n- [ ] kite\n- [x] compass\n- [x] matches\n- [ ] itinerary\n- [ ] cotton swabs\n- [ ] sweatshirt\n- [ ] phrasebook\n- [ ] picnic blanket\n- [ ] reusable tote\n- [ ] tablet\n- [x] snacks for the drive\n- [ ] face wash"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-26T19:54",
+   "block": "add-item",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "formal",
+   "intent": "The user wants this item on their packing list: hand warmers. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "hand warmers"
+   ],
+   "avoid": [
+    "trip-gear.md"
+   ],
+   "fixed": false,
+   "text": "The forecast on the television this evening was rather dramatic, with a great deal of talk about a cold front. It occurred to me that I will want hand warmers in my luggage for the trip. The presenter seemed almost pleased about the frost. I must say the weather maps have become quite elaborate.",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "trip-gear.md",
+     "has": [
+      "hand warmers"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of trip-gear.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "trip-gear.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "trip-gear.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append trip-gear.md",
+     "body": "- [ ] hand warmers"
+    },
+    {
+     "echo": "Saved to your trip gear: hand warmers."
+    }
+   ],
+   "plain": "Add hand warmers.",
+   "worded": true
+  }
+ ]
+}

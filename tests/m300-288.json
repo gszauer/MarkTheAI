@@ -1,0 +1,154 @@
+{
+ "id": "m300-288",
+ "seed": 52617799,
+ "now": "2026-03-02T23:45",
+ "plan": {
+  "trap": "after-midnight",
+  "voice": "typos",
+  "start_files": 8,
+  "length": 250,
+  "n_steps": 2,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "garden",
+   "mood",
+   "reading-sessions",
+   "subscriptions",
+   "symptoms",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n- 2026-02-23 7:30 PM: no complaints\n- 2026-02-24 8:20 AM: hanging in there\n- 2026-02-25 9:15 AM: in a decent place\n- 2026-02-26 8:25 AM: average\n- 2026-02-26 1:15 PM: good afternoon and flat evening\n- 2026-02-26 3:30 PM: hard to say\n- 2026-02-27 5:25 PM: fine ordinary day\n- 2026-02-27 6:40 PM: good enough\n- 2026-02-27 7:20 PM: not great but not terrible\n- 2026-03-01 11:10 AM: somewhat tired but otherwise fine\n- 2026-03-01 1:50 PM: moderately good\n- 2026-03-01 1:55 PM: good enough\n- 2026-03-01 10:40 PM: normal",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n## 2025-08-01\n- watering after the dry spell\n- bed edges tidied\n- plant labels rewritten\n- few weeds pulled by hand\n- mowing and edging\n\n## 2025-08-02\n- twine and stakes restocked\n\n## 2025-08-03\n- watering the hanging baskets\n- picking what was ripe\n\n## 2025-08-05\n- bags of clippings hauled out\n- deadwood pickup after the wind\n\n## 2025-08-07\n- tying up loose stems\n\n## 2025-08-09\n- morning walk-through\n\n## 2025-08-10\n- bucket of weeds to the bin\n\n## 2025-08-11\n- glove and tool shopping\n- puttering around the beds\n- tool cleanup\n\n## 2025-08-12\n- shed tidying\n\n## 2025-08-14\n- debris pickup after the storm\n\n## 2025-08-15\n- twine and stakes restocked\n\n## 2025-08-16\n- garden notes and planning\n- watering the pots\n\n## 2025-08-17\n- watering the new plantings\n\n## 2025-08-18\n- fence line cleanup\n\n## 2025-08-19\n- little bit of everything\n\n## 2025-08-20\n- quick pass with the hoe\n- deadwood pickup after the wind\n\n## 2025-08-22\n- harvest basket filled\n\n## 2025-08-23\n- few weeds pulled by hand\n\n## 2025-08-25\n- short session before dark\n- general yard work\n\n## 2025-08-26\n- harvest basket filled\n- cleanup of spent plants\n\n## 2025-08-27\n- morning walk-through\n\n## 2025-08-29\n- walk-through to check on everything\n\n## 2025-08-31\n- planters rearranged on the porch\n\n## 2025-09-01\n- general watering\n\n## 2025-09-02\n- fence line cleanup\n\n## 2025-09-04\n- tidying of the beds\n\n## 2025-09-06\n- short session before dark\n\n## 2025-09-07\n- picking what was ripe\n- bed edges tidied\n\n## 2025-09-09\n- garden notes and planning\n\n## 2025-09-10\n- tying up loose stems\n\n## 2025-09-12\n- cleanup of spent plants\n\n## 2025-09-14\n- glove and tool shopping\n\n## 2025-09-15\n- filling the watering cans\n\n## 2025-09-16\n- bags of clippings hauled out\n- general watering\n\n## 2025-09-17\n- watering the pots\n\n## 2025-09-19\n- watering before work\n\n## 2025-09-20\n- filling the watering cans\n\n## 2025-09-21\n- watering after the dry spell\n\n## 2025-09-22\n- planters rearranged on the porch\n- light cleanup\n- watering after the dry spell\n\n## 2025-09-23\n- evening watering\n- fence line cleanup\n- hand watering the dry corner\n\n## 2025-09-25\n- bucket of weeds to the bin\n\n## 2025-09-27\n- hand watering the dry corner\n\n## 2025-09-29\n- light cleanup\n\n## 2025-09-30\n- quick pass with the hoe\n- spot watering in the heat\n\n## 2025-10-01\n- planters rearranged on the porch\n\n## 2025-10-03\n- watering while on the phone\n\n## 2025-10-04\n- garden notes and planning\n- garden notes and planning\n- watering before work\n- watering before work\n\n## 2025-10-05\n- watering while on the phone\n\n## 2025-10-06\n- few weeds pulled by hand\n\n## 2025-10-07\n- watering while on the phone\n\n## 2025-10-08\n- walk-through to check on everything\n- filling the watering cans\n\n## 2025-10-09\n- short session before dark\n\n## 2025-10-11\n- glove and tool shopping\n- bucket of weeds to the bin\n- tidying of the beds\n\n## 2025-10-13\n- few weeds pulled by hand\n\n## 2025-10-14\n- general watering\n\n## 2025-10-15\n- deadwood pickup after the wind\n\n## 2025-10-17\n- tidying of the beds\n\n## 2025-10-18\n- filling the watering cans\n\n## 2025-10-19\n- watering the pots\n\n## 2025-10-20\n- pots moved into the shade\n- shed tidying\n\n## 2025-10-21\n- shed tidying\n- quick weeding\n\n## 2025-10-23\n- walk-through to check on everything\n\n## 2025-10-24\n- cleanup of spent plants\n- bags of clippings hauled out\n\n## 2025-10-25\n- yard waste to the curb\n- yard waste to the curb\n\n## 2025-10-26\n- watering before work\n\n## 2025-10-27\n- pots moved into the shade\n- general yard work\n- planters rearranged on the porch\n- quick pass with the hoe\n\n## 2025-10-28\n- quick pass with the hoe\n\n## 2025-10-29\n- little bit of everything\n\n## 2025-10-31\n- quick pass with the hoe\n- tying up loose stems\n- watering the pots\n\n## 2025-11-01\n- quick pass with the hoe\n\n## 2025-11-03\n- plant labels rewritten\n\n## 2025-11-04\n- watering while on the phone\n- yard waste to the curb\n\n## 2025-11-05\n- general watering\n- tidying of the beds\n- quick look for pests\n\n## 2025-11-06\n- watering the pots\n\n## 2025-11-07\n- glove and tool shopping\n\n## 2025-11-08\n- quick pass with the hoe\n- picking what was ripe\n\n## 2025-11-09\n- puttering around the beds\n- hose untangling and watering\n\n## 2025-11-10\n- harvest basket filled\n- glove and tool shopping\n- deadwood pickup after the wind\n- tidying of the beds\n\n## 2025-11-12\n- bed edges tidied\n\n## 2025-11-13\n- deadwood pickup after the wind\n\n## 2025-11-14\n- garden notes and planning\n- filling the watering cans\n- deadwood pickup after the wind\n- twine and stakes restocked\n\n## 2025-11-15\n- sweeping the walkway\n- short session before dark\n- picking what was ripe\n- brussels sprouts staking\n\n## 2025-11-17\n- planters rearranged on the porch\n\n## 2025-11-19\n- walk-through to check on everything\n- bucket of weeds to the bin\n\n## 2025-11-20\n- hand watering the dry corner\n- watering the new plantings\n\n## 2025-11-22\n- watering while on the phone\n\n## 2025-11-24\n- short session before dark\n- harvest basket filled\n\n## 2025-11-25\n- cleanup of spent plants\n- morning walk-through\n\n## 2025-11-26\n- planters rearranged on the porch\n- hand watering the dry corner\n\n## 2025-11-28\n- watering after the dry spell\n\n## 2025-11-29\n- twine and stakes restocked\n\n## 2025-11-30\n- tying up loose stems\n- bucket of weeds to the bin\n\n## 2025-12-01\n- sweeping the walkway\n\n## 2025-12-02\n- twine and stakes restocked\n\n## 2025-12-03\n- general yard work\n\n## 2025-12-04\n- deadwood pickup after the wind\n\n## 2025-12-05\n- sweeping the walkway\n\n## 2025-12-07\n- watering the new plantings\n\n## 2025-12-08\n- light cleanup\n\n## 2025-12-10\n- cleanup of spent plants\n\n## 2025-12-11\n- hose untangling and watering\n\n## 2025-12-12\n- watering after the dry spell\n\n## 2025-12-13\n- deadwood pickup after the wind\n\n## 2025-12-14\n- walk-through to check on everything\n\n## 2025-12-16\n- watering the new plantings\n\n## 2025-12-18\n- watering the new plantings\n\n## 2025-12-19\n- quick weeding\n\n## 2025-12-20\n- planters rearranged on the porch\n\n## 2025-12-21\n- light cleanup\n\n## 2025-12-22\n- quick pass with the hoe\n- watering the new plantings\n\n## 2025-12-23\n- filling the watering cans\n\n## 2025-12-24\n- quick look for pests\n\n## 2025-12-25\n- picking what was ripe\n\n## 2025-12-27\n- pots moved into the shade\n\n## 2025-12-29\n- quick look for pests\n\n## 2025-12-30\n- picking what was ripe\n\n## 2025-12-31\n- debris pickup after the storm\n\n## 2026-01-01\n- debris pickup after the storm\n- quick weeding\n\n## 2026-01-02\n- short session before dark\n\n## 2026-01-03\n- quick weeding\n\n## 2026-01-05\n- bucket of weeds to the bin\n\n## 2026-01-06\n- quick look for pests\n- quick weeding\n\n## 2026-01-07\n- walk-through to check on everything\n\n## 2026-01-09\n- little bit of everything\n\n## 2026-01-10\n- general watering\n- tying up loose stems\n- pots moved into the shade\n- watering the pots\n- quick pass with the hoe\n\n## 2026-01-11\n- quick pass with the hoe\n\n## 2026-01-13\n- watering while on the phone\n- yard waste to the curb\n\n## 2026-01-14\n- spot watering in the heat\n- sweeping the walkway\n\n## 2026-01-15\n- deadwood pickup after the wind\n\n## 2026-01-17\n- deadwood pickup after the wind\n- yard waste to the curb\n\n## 2026-01-18\n- watering while on the phone\n\n## 2026-01-19\n- tying up loose stems\n\n## 2026-01-20\n- bags of clippings hauled out\n\n## 2026-01-21\n- bucket of weeds to the bin\n- little bit of everything\n- general watering\n\n## 2026-01-23\n- glove and tool shopping\n- pots moved into the shade\n\n## 2026-01-24\n- quick weeding\n- watering after the dry spell\n- glove and tool shopping\n- picking what was ripe\n\n## 2026-01-26\n- plant labels rewritten\n- little bit of everything\n\n## 2026-01-27\n- plant labels rewritten\n\n## 2026-01-28\n- yard waste to the curb\n\n## 2026-01-29\n- pots moved into the shade\n- cleanup of spent plants\n\n## 2026-01-30\n- hand watering the dry corner\n\n## 2026-02-01\n- light cleanup\n- few weeds pulled by hand\n- general yard work\n- bucket of weeds to the bin\n\n## 2026-02-02\n- morning walk-through\n\n## 2026-02-03\n- filling the watering cans\n\n## 2026-02-05\n- hand watering the dry corner\n- hose untangling and watering\n\n## 2026-02-06\n- evening watering\n\n## 2026-02-07\n- twine and stakes restocked\n\n## 2026-02-08\n- debris pickup after the storm\n- glove and tool shopping\n\n## 2026-02-10\n- walk-through to check on everything\n- debris pickup after the storm\n\n## 2026-02-11\n- sweeping the walkway\n\n## 2026-02-13\n- bags of clippings hauled out\n\n## 2026-02-14\n- hose untangling and watering\n\n## 2026-02-15\n- watering the new plantings\n\n## 2026-02-17\n- harvest basket filled\n\n## 2026-02-19\n- small cleanup by the shed\n\n## 2026-02-20\n- cleanup of spent plants\n\n## 2026-02-21\n- few weeds pulled by hand\n- glove and tool shopping\n\n## 2026-02-22\n- morning walk-through\n\n## 2026-02-23\n- watering the pots\n- hose untangling and watering\n- hose untangling and watering\n\n## 2026-02-25\n- evening watering\n\n## 2026-02-27\n- hose repair\n- watering the hanging baskets\n- watering while on the phone\n- harvest basket filled\n\n## 2026-03-01\n- shed tidying\n- spot watering in the heat\n- glove and tool shopping\n- shed tidying\n- bed edges tidied\n- quick weeding\n- plant labels rewritten",
+  "monthly-bills.md": "# Monthly Bills\nServices billed on a schedule and how each one is paid.\n\n- martial arts dojo tuition\n  - Note: consider downgrading\n  - Renews: 2026-04-25\n  - Plan: individual\n- podcast supporter tier\n  - Paid from: health savings account\n  - Cost: $8.99\n  - How to cancel: notify the treasurer\n- genealogy records site\n  - Note: switch to annual to save\n  - Shared with: neighbors next door\n  - How to cancel: return the equipment first\n- telehealth membership\n  - How to cancel: email the billing office\n  - Shared with: nephew at trade school\n- union dues\n  - Started: 2026-02-01\n  - How to cancel: anytime, no fee\n  - Note: forgot I had this\n  - Paid from: money order\n- boat slip rental\n  - Paid from: partner's card\n  - Shared with: husband\n  - Started: 2024-04-26\n- website domain registration\n  - Shared with: grandpa\n  - How to cancel: before the fifth of the month\n- professional association dues\n  - Paid from: business account\n  - Note: billing date moved to the fifteenth\n  - Started: 2025-05-06\n- golf course twilight membership\n  - Renews: 2026-12-27\n  - Started: 2025-08-11\n  - Paid from: personal debit card\n  - Shared with: best friend in Atlanta\n- fitness tracker premium tier\n  - Paid from: flexible spending account\n  - Shared with: coworker carpool\n  - Renews: 2026-05-07\n  - Cost: $34.99\n- campground club\n  - Renews: 2027-03-14\n  - Shared with: in-laws\n  - Paid from: travel points card\n- snow plowing contract\n  - Plan: plus tier with guest passes\n  - Note: free upgrade through the holidays\n  - Paid from: online wallet balance\n  - How to cancel: fax, believe it or not\n- dance studio tuition\n  - Note: rate locked until next year\n  - Started: 2025-11-07\n- symphony season tickets\n  - Plan: bundle with phone service\n  - Paid from: employer reimbursement\n  - How to cancel: form at the customer service counter\n- satellite radio\n  - Renews: 2026-11-19\n  - How to cancel: let the term lapse\n  - Cost: $15.95\n- vitamin refill plan\n  - Renews: 2027-04-05\n  - Cost: $7.95\n- diaper delivery\n  - Cost: $118.95\n  - Paid from: store charge card\n  - Note: using it more in winter\n  - Plan: punch card, pay per visit\n- propane tank refills\n  - Plan: ten classes per month\n  - Shared with: landlord\n  - Renews: 2026-09-01",
+  "pages-read.md": "# Pages read\nPages I read, session by session.\n\n- 2026-02-10 6:40 AM: quick read before the meeting\n- 2026-02-10 2:10 PM: reading in the car at pickup\n- 2026-02-11 10:00 AM: reread of a favorite part\n- 2026-02-12 6:05 AM: pages at the coffee shop\n- 2026-02-14 8:50 PM: second look at the ending\n- 2026-02-15 7:15 AM: reading at the campsite\n- 2026-02-15 9:30 AM: return to the book I set down\n- 2026-02-16 7:20 AM: reading at the campsite\n- 2026-02-17 5:35 PM: another chapter down\n- 2026-02-18 10:15 AM: reread of a favorite part\n- 2026-02-19 6:50 AM: morning reading with coffee\n- 2026-02-19 9:15 PM: another chapter down\n- 2026-02-19 9:25 PM: reading under a blanket\n- 2026-02-20 8:55 PM: reading until I dozed off\n- 2026-02-22 8:25 AM: reading until I dozed off\n- 2026-02-22 11:35 AM: chapter during the kids' practice\n- 2026-02-22 9:25 PM: weekend reading catch-up\n- 2026-02-24 4:05 PM: reading until I dozed off\n- 2026-02-25 12:20 PM: another chapter down\n- 2026-02-26 1:25 PM: reread of a favorite part\n- 2026-02-27 11:15 AM: reading on the front stoop\n- 2026-02-27 3:40 PM: chapter during the kids' practice\n- 2026-03-01 9:25 PM: reading at lunch",
+  "scale.md": "# Scale\nWhat the scale says each morning.\n\n| Date | Pounds |\n|---|---|\n| 2026-02-13 | 199.9 |\n| 2026-02-15 | 200.7 |\n| 2026-02-16 | 200.5 |\n| 2026-02-18 | 199.9 |\n| 2026-02-19 | 199.9 |\n| 2026-02-20 | 200.3 |\n| 2026-02-22 | 200.3 |\n| 2026-02-23 | 200.7 |\n| 2026-02-24 | 201.5 |\n| 2026-02-25 | 200.9 |\n| 2026-02-27 | 200.5 |\n| 2026-02-28 | 200.5 |\n| 2026-03-01 | 200.7 |",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2026-03-03 2:50 PM: quick checkup\n- 2026-03-03 6:30 PM: lunch meeting\n- 2026-03-05 3:45 PM: phone call with the school\n- 2026-03-06 1:45 PM: call with mom\n- 2026-03-07 4:30 PM: video call with the team\n- 2026-03-12 9:10 AM: early pickup for the kids\n- 2026-03-14 2:45 PM: weekly check-in call\n- 2026-03-16 10:20 AM: early dismissal day\n- 2026-03-17 11:15 AM: drinks after work",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n- 2026-02-13 7:45 AM: started before lunch\n- 2026-02-14 6:15 AM: slightly worse than usual\n- 2026-02-14 7:40 AM: mild but annoying\n- 2026-02-14 8:50 PM: worse in the morning and better later\n- 2026-02-14 9:10 PM: general malaise\n- 2026-02-15 2:50 PM: weak and tired\n- 2026-02-16 7:50 AM: flare-up again\n- 2026-02-17 8:45 PM: worse in the morning and better later\n- 2026-02-18 7:15 AM: low energy but otherwise okay\n- 2026-02-18 1:35 PM: mild discomfort that passed quickly\n- 2026-02-19 4:30 PM: better after water\n- 2026-02-20 1:45 PM: about the same\n- 2026-02-21 8:25 PM: worse with stress\n- 2026-02-23 8:05 AM: about the same\n- 2026-02-24 2:35 PM: about the same\n- 2026-02-25 10:25 PM: came and went\n- 2026-02-26 7:15 PM: better after water\n- 2026-02-27 7:00 AM: lingering from last week\n- 2026-02-28 7:20 PM: under the weather\n- 2026-03-01 6:20 AM: general malaise\n- 2026-03-01 9:05 AM: flare-up again\n- 2026-03-01 10:40 AM: settled down overnight",
+  "work-reference.md": "# Work Reference\nHow things are done at work and who handles what.\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Company picnic**\nLate summer at the county park\n\n**Quiet room**\nEnd of the east hallway\n\n**Carpool board**\nNext to the time clock\n\n**Agenda items**\nTo the chair ahead of time\n\n**Lockers**\nAssigned on the first day\n\n**Microwave**\nTwo in the break room\n\n**Softball team**\nSign up with the trainer\n\n**Bus pass**\nDiscount through human resources\n\n**Shredding**\nLocked bin in the copy room\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Copy paper**\nStorage closet by the copier\n\n**Lost and found**\nFront desk drawer\n\n**Smoking area**\nPicnic table past the dock\n\n**Water cooler**\nJugs swapped by facilities\n\n**Letterhead**\nTemplate on the shared drive\n\n**Charity drive**\nCollection box in the lobby\n\n**Vending machine**\nRefunds from the receptionist\n\n**Holiday party**\nMid-December, families welcome\n\n**Flu shots**\nClinic visits each October\n\n**Suggestion box**\nOutside human resources"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-02T23:45",
+   "block": "weekday-of",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "typos",
+   "intent": "The user asks which day of the week this garden task falls on: brussels sprouts staking. They do not say its date. It is written down in the right file, which the message does not name or describe.",
+   "include": [
+    "sprouts"
+   ],
+   "avoid": [
+    "Saturday",
+    "2025-11-15",
+    "November 15",
+    "garden-journal.md"
+   ],
+   "fixed": false,
+   "text": "teh traffic was awful today, sat behind a bus for ages. oh and the brussels sprouts staking in the garden, wich day of the week was that?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the weekday, Saturday",
+     "w": 3,
+     "re": "\\b(?:Saturday|sat)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search sprouts"
+    },
+    {
+     "call": "date 2025-11-15"
+    },
+    {
+     "echo": "brussels sprouts staking is dated 2025-11-15, a Saturday."
+    }
+   ],
+   "plain": "What day of the week was brussels sprouts staking?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T00:28",
+   "block": "is-saved-yes",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "typos",
+   "intent": "The user asks whether this garden task is already written down: mowing and edging. They are not sure. It is: it is in the right file, which the message does not name or describe.",
+   "include": [
+    "edging"
+   ],
+   "avoid": [
+    "garden-journal.md"
+   ],
+   "fixed": false,
+   "text": "not sure I ever told you abuot the mowing and edging in the yard, migth have, cant say",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it is there",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|indeed|you did|you do|(?<!not )(?<!n't )(?<!n\u2019t )already|(?:it|that)(?: is|['\u2019]s) (?:there|in|on|down|logged|saved|listed|recorded|written|noted)|(?:is|was) (?:in your|on your|in the|on the|listed|logged|saved|recorded|written down)|(?:is|was) (?:number|item) \\d+ (?:in|on) (?:your|the)|not imagining|you(?:['\u2019]re| are) right|you(?:['\u2019]ve| have) (?:already )?(?:mentioned|told|said)|you (?:mentioned|told me)|found it|i (?:see|found) (?:it|that))\\b",
+     "not_re_first": "^\\W*(?:no|nope|not)\\b(?! (?:problem|worries|doubt|need))|(?:\\bnot|n['\u2019]t) (?:yet )?(?:in|on|there|listed|see|find|found|saved|logged|recorded|written|added|noted|mentioned)\\b|\\bno (?:record|entry|mention|sign|match)|\\b(?:couldn['\u2019]t|can['\u2019]t|cannot|could not|unable to) (?:find|see|locate)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search edging"
+    },
+    {
+     "echo": "Yes, that's already in your garden journal: mowing and edging, dated 2025-08-01."
+    }
+   ],
+   "plain": "Did I already write down mowing and edging?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

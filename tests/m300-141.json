@@ -1,0 +1,227 @@
+{
+ "id": "m300-141",
+ "seed": 101986526,
+ "now": "2027-07-05T15:55",
+ "plan": {
+  "trap": "messy-whitespace",
+  "voice": "rushed",
+  "start_files": 17,
+  "length": 3,
+  "n_steps": 2,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "errands",
+   "exercise",
+   "expenses",
+   "home-reference",
+   "mood",
+   "music-practice",
+   "packing",
+   "party-planning",
+   "people",
+   "pets",
+   "projects",
+   "reading-sessions",
+   "shopping",
+   "tech-setup",
+   "to-dos",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n- 2027-06-14 8:50 AM: rainy afternoon reading\n- 2027-06-15 11:15 AM: pages in the waiting area\n- 2027-06-15 2:00 PM: quiet hour with a book\n- 2027-06-16 10:00 AM: reading while dinner cooked\n- 2027-06-17 8:55 AM: reading in the bath\n- 2027-06-17 9:10 PM: morning reading with coffee\n- 2027-06-18 8:25 AM: weekend reading catch-up\n- 2027-06-18 10:40 PM: half a chapter at the laundromat\n- 2027-06-19 10:50 PM: introduction and preface\n- 2027-06-20 2:15 PM: reading under a blanket\n- 2027-06-21 7:55 AM: pages in the waiting area\n- 2027-06-21 10:20 AM: weekend reading catch-up\n- 2027-06-21 7:20 PM: pages in the waiting area\n- 2027-06-23 3:55 PM: pages at the coffee shop\n- 2027-06-25 9:25 AM: reading while dinner cooked\n- 2027-06-25 5:45 PM: return to the book I set down\n- 2027-06-26 6:55 AM: quick read before the meeting\n- 2027-06-27 8:20 AM: reading on the back steps\n- 2027-06-29 7:00 PM: quick read before the meeting\n- 2027-07-01 10:20 PM: chapter at the kitchen table\n- 2027-07-02 6:30 PM: start of a new book\n- 2027-07-03 4:35 PM: rest of the chapter I started\n- 2027-07-04 5:35 PM: reading while dinner cooked",
+  "books-i-read.md": "# Books I Read\nA record of the books I have read with notes on each one.\n\n## Tugboat Philosopher\n- Started: April 25\n- Paid: $85.50\n\n## Glacier's Housekeeper\n- Verdict: solid vacation paperback\n- Read it: aloud to my partner\n- Finished: 2026-10-14\n- Genre: business and money\n\n## Bookbinder's Brother\n- Started: January 21\n- Verdict: cried at the end\n\n## Hail Damage Estimates\n- Genre: dystopian\n- Verdict: skimmed the middle\n- Read it: while the baby napped",
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n- 2027-06-16 11:50 AM: good afternoon and flat evening\n- 2027-06-17 10:25 AM: average\n- 2027-06-17 10:50 PM: hanging in there\n- 2027-06-18 10:55 AM: hanging in there\n- 2027-06-19 9:00 AM: bit low this morning\n- 2027-06-21 8:50 AM: medium\n- 2027-06-22 9:45 PM: slightly off\n- 2027-06-23 12:20 PM: decent\n- 2027-06-25 9:20 PM: tolerable\n- 2027-06-26 2:35 PM: middling\n- 2027-06-27 9:55 AM: in a decent place\n- 2027-06-29 9:20 AM: fine ordinary day\n- 2027-06-30 6:10 PM: okay overall\n- 2027-07-02 7:45 AM: even keel\n- 2027-07-02 10:05 AM: good enough\n- 2027-07-02 5:45 PM: okay overall\n- 2027-07-02 5:45 PM: slightly better\n- 2027-07-02 6:05 PM: middling\n- 2027-07-04 6:10 PM: middling",
+  "expenses.md": "# Expenses\nWhat I spend, one line per purchase.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-06-25 | milk and bread run | 121.00 |\n| 2027-06-26 | school supplies | 216.75 |\n| 2027-06-27 | cleaning supplies | 187.00 |\n| 2027-06-28 | lunch out with coworkers | 173.75 |\n| 2027-06-28 | toiletries for the trip | 102.75 |\n| 2027-06-29 | tip jar at the cafe | 19.75 |\n| 2027-06-30 | dinner out with the check split | 92.50 |\n| 2027-06-30 | bottled water for the game | 72.00 |\n| 2027-07-01 | soup and salad lunch | 153.00 |\n| 2027-07-01 | souvenir magnet | 6.25 |\n| 2027-07-01 | breakfast at the diner | 178.25 |\n| 2027-07-01 | lunch out with coworkers | 149.00 |\n| 2027-07-02 | magazine at the checkout | 153.00 |\n| 2027-07-04 | birthday dinner for mom | 148.25 |",
+  "groceries.md": "# Groceries\nWhat we need from the store.\n\n1. black peppercorns\n2. quinoa\n3. pork chops\n4. glass cleaner\n5. broccoli crowns\n6. cucumbers\n7. sour cream\n8. chocolate chips\n9. popcorn kernels\n10. honey\n11. pretzels\n12. fish sticks",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Spare keys for the car**\nHook by the fridge\n\n**Board games**\nLiving room cabinet\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Vacuum bags**\nType C, hall closet\n\n**Garden tools**\nShed, pegboard on the right\n\n**Luggage**\nAttic, far end\n\n**Passports**\nFire safe in the office",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nCharging station: Nightstand, three-port brick\nTrackpad: Tap to click enabled\nPrinter default: Double-sided, black and white\nMusic library: Streaming playlists, downloads for flights\nLaptop sleeve: Gray felt, in the backpack\nTripod: Hall closet floor\nEarbuds: Charge on Mondays\nTV sleep timer: Two hours\nWeather app: Severe alerts for the home county",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nOrg chart: On the intranet home page\nMother's room: Ask the front desk for scheduling\nFlu shots: Clinic visits each October\nBirthday cards: Circulated by the receptionist\nSuggestion box: Outside human resources\nSmoking area: Picnic table past the dock\nBlood drive: Twice a year in the lot\nRecycling: Blue bins by each printer\nHoliday party: Mid-December, families welcome\nBus pass: Discount through human resources\nWhiteboard markers: Supply cabinet, top shelf\nBusiness cards: Order form on the intranet\nPotluck sign-up: Sheet on the break room door\nAgenda items: To the chair ahead of time\nCharity drive: Collection box in the lobby\nBike rack: Beside the north entrance\nSoftball team: Sign up with the trainer\nQuiet room: End of the east hallway",
+  "party-checklist.md": "# Party checklist\nChecklist of things to do for the party.\n\n- [x] 2027-07-15: empty dishwasher beforehand\n- [ ] 2027-07-23: pick party date\n- [ ] 2027-08-01: send thank-you texts after\n- [ ] 2027-07-28: buy extra toilet paper\n- [ ] 2027-08-10: buy birthday crown\n- [ ] 2027-07-30: clear fridge space\n- [ ] 2027-07-29: gather board games\n- [ ] 2027-07-31: set up kids' craft corner\n- [x] 2027-07-15: brew sweet tea\n- [ ] 2027-07-31: arrange carpools\n- [ ] 2027-07-29: slice lemons and limes\n- [ ] 2027-07-27: make guest list\n- [ ] 2027-07-10: buy lemonade mix",
+  "people-i-know.md": "# People I Know\nOne section per person with the facts I want to remember.\n\n\n- Geeta\n  - Works as: barber  \n  - Favorite food: jollof rice  \n  - Allergic to: dairy\n  - Phone: 555-0110\n\n- Casimir\n  - Birthday: October 22\n  - Lives in: Omaha\n  - Allergic to: ragweed  \n- Brandon  \n  - Birthday: June 2\n  - Phone: 555-0139\n- Thabo\n  - Works as: home health aide\n  - Birthday: September 20\n- Broderick\n  - Works as: welding instructor\n  - Phone: 555-0167\n  - Hobby: watercolor painting\n  - Met at: neighborhood block party",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n- Fennel\n  - Last checkup: 2025-11-01\n  - Favorite spot: behind the couch\n- Snickerdoodle\n  - Favorite spot: empty bathtub\n  - Kind: cockatiel\n  - Vet: Old Mill Road practice\n- Blueberry\n  - Vet: Dr. Okonkwo at Prairie Paws\n  - Age: 9\n  - Kind: lop-eared rabbit\n- Sparrow\n  - Age: 4\n  - Vet: Tidewater Bird and Reptile\n  - Favorite spot: screened lanai\n  - Birthday: June 18\n- Comet\n  - Kind: pygmy goat\n  - Vet: Dr. Kowalczyk by the depot\n  - Food: insect protein kibble\n  - Birthday: March 17\n- Wasabi\n  - Age: 3\n  - Vet: Dr. Castellanos downtown\n  - Birthday: March 30\n- Radar\n  - Sitter: landlord's daughter\n  - Last checkup: 2027-04-26\n  - Vet: Dr. Oyelaran at Riverbend\n  - Kind: golden retriever\n- Tugboat\n  - Vet: emergency clinic by the interstate\n  - Age: 7\n  - Sitter: elderly aunt\n  - Birthday: February 15\n- Whiskers\n  - Birthday: October 19\n  - Food: thawed mice every ten days\n  - Vet: Dr. Fitzgerald in the strip mall\n- Yeti\n  - Vet: county low-cost clinic\n  - Sitter: grandparents in the country\n  - Favorite spot: hay loft\n- Copper\n  - Birthday: June 2\n  - Sitter: exotic pet boarding service\n- Midnight\n  - Age: 10\n  - Sitter: upstairs tenant\n  - Last checkup: 2027-05-31",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n- 2027-06-20 8:25 AM: old pieces from memory\n- 2027-06-22 7:15 AM: focus on dynamics\n- 2027-06-22 10:55 AM: run-through with mistakes\n- 2027-06-22 1:00 PM: easy pieces only\n- 2027-06-23 1:05 PM: evening practice\n- 2027-06-24 2:35 PM: half session with interruptions\n- 2027-06-26 8:50 AM: lazy practice\n- 2027-06-26 12:50 PM: lesson homework\n- 2027-06-26 5:45 PM: quick warm-up\n- 2027-06-26 8:00 PM: practice during nap time\n- 2027-06-27 8:25 AM: noodling around\n- 2027-06-27 3:05 PM: finger warm-ups\n- 2027-06-29 1:20 PM: practice in the garage\n- 2027-06-30 7:40 PM: morning practice\n- 2027-07-01 7:30 AM: playing for the cat\n- 2027-07-03 6:05 PM: focus on dynamics\n- 2027-07-04 7:25 PM: easy pieces only\n- 2027-07-04 10:10 PM: morning practice",
+  "projects.md": "# Projects\nPersonal and home projects with status details for each.\n\n- dryer vent cleaning\n  - Spent so far: $138.49\n  - Blocked by: daylight ends too early\n  - Target date: 2027-08-07\n  - Materials from: pallets behind the grocery\n- hallway gallery wall\n  - Blocked by: tool rental booked up\n  - Spent so far: $108.00\n  - Started: 2025-08-25\n  - Helper: kid next door for yard labor\n- crib assembly\n  - Materials from: thrift shop\n  - Spent so far: $103.99\n- podcast recording corner\n  - Blocked by: wrong size delivered\n  - Helper: hardware store clerk\n  - Materials from: school district auction\n  - Tool needed: borrowed tile saw\n- toy chest for the grandkids\n  - Helper: hired handyman for one day\n  - Target date: 2028-05-01\n- household budget spreadsheet\n  - Started: 2026-05-27\n  - Spent so far: $172.99\n  - Materials from: tool library\n- pond liner\n  - Blocked by: store is out of stock\n  - Tool needed: wet-dry shop vacuum\n  - Next step: pull the permit\n  - Helper: plumber cousin\n- solar panel for the cabin\n  - Materials from: quarry\n  - Next step: call for a quote\n  - Started: 2027-01-07\n- sump battery backup\n  - Tool needed: wheelbarrow\n  - Spent so far: $20.49\n- beehive frames\n  - Tool needed: pipe threader\n  - Helper: welding student nephew\n- septic tank riser\n  - Helper: online forum regulars\n  - Materials from: fabric shop on Main\n  - Started: 2025-10-01\n  - Blocked by: too hot to work midday\n- Halloween yard display\n  - Spent so far: $50.99\n  - Next step: rent the trailer\n  - Target date: 2027-11-21\n  - Blocked by: landlord has not answered\n- well pump swap\n  - Materials from: classified ad pickup\n  - Tool needed: chainsaw\n  - Target date: 2027-10-21\n  - Started: 2025-12-08\n- cedar trunk refurbish\n  - Next step: ask the landlord for approval\n  - Materials from: nursery by the highway\n  - Blocked by: back injury flaring up\n  - Target date: 2027-10-14\n- Christmas lights timer\n  - Started: 2026-05-19\n  - Next step: borrow the ladder\n  - Target date: 2028-02-01\n  - Tool needed: soldering iron\n- kayak rack\n  - Materials from: farm supply\n  - Tool needed: reciprocating blade set\n- water heater flush\n  - Started: 2026-10-10\n  - Helper: mom's steady hands\n  - Spent so far: $156.99\n  - Blocked by: nothing, just procrastination\n- swamp cooler tune-up\n  - Helper: friend from the makerspace\n  - Blocked by: muddy yard\n  - Tool needed: four-foot level\n- birdhouses for the school auction\n  - Next step: pour the footing\n  - Materials from: electrical distributor\n- stair tread carpet\n  - Helper: old shop teacher\n  - Target date: 2028-03-30\n  - Started: 2027-01-09\n  - Next step: mount the brackets\n- emergency go-bag\n  - Next step: photograph the before state\n  - Helper: my partner\n  - Materials from: craft store coupon run\n- dining table refinish\n  - Blocked by: HOA approval\n  - Spent so far: $48.00\n  - Target date: 2028-03-15\n- greenhouse from old windows\n  - Spent so far: $21.99\n  - Tool needed: caulking tube and applicator\n  - Next step: haul debris to the dump\n- mower blade sharpening\n  - Next step: sketch the layout on graph paper\n  - Helper: aunt who sews\n  - Target date: 2028-06-30",
+  "stops.md": "# Stops to make\nPlaces I need to stop at this week.\n\n1. buy furnace filter\n2. pick up bagels\n3. pick up a pie\n4. buy cough drops\n5. buy bread\n6. grab coffee beans\n7. buy wrapping paper\n8. buy dish soap\n9. pick up dog treats\n10. buy garden hose\n11. stop by the bank\n12. get trash stickers\n13. pick up Sunday donuts\n14. buy sunscreen\n15. buy tomato cages",
+  "task-list.md": "# Task list\nOpen tasks, checked off as they get done.\n\n1. set alarm for early flight\n2. pay water bill\n3. clean microwave\n4. wipe kitchen counters\n5. buy stamps\n6. review calendar for next week\n7. change bed sheets\n8. empty vacuum canister\n9. take out recycling\n10. text babysitter\n11. read one chapter\n12. take vitamins\n13. confirm carpool schedule\n14. stretch before bed\n15. journal for ten minutes",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n- 2027-06-25 3:35 PM: back and biceps, 20 min\n- 2027-06-26 5:05 PM: evening walk around the block, 70 min\n- 2027-06-26 9:25 PM: low-impact cardio video, 100 min\n- 2027-06-27 2:45 PM: moving boxes all afternoon, 45 min\n- 2027-06-28 10:45 PM: gentle movement class, 115 min\n- 2027-06-29 11:00 AM: evening walk around the block, 15 min\n- 2027-06-29 10:35 PM: leaf raking for exercise, 90 min\n- 2027-06-30 9:00 AM: balance exercises, 85 min\n- 2027-06-30 8:00 PM: hill walk with poles, 80 min\n- 2027-07-01 7:10 PM: mowing with the push mower, 95 min\n- 2027-07-02 10:05 AM: stairs all day at work, 35 min\n- 2027-07-04 6:35 AM: game of catch in the yard, 95 min",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n- [x] tissues\n- [x] whistle\n- [x] reusable tote\n- [ ] t-shirts\n- [ ] clothesline"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-05T15:55",
+   "block": "next-birthday",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "rushed",
+   "intent": "The user asks how many days it is until Casimir's next birthday. They do not say the date. Casimir is in their people i know (described in words, not by file name), with the birthday written there as a month and a day.",
+   "include": [
+    "Casimir",
+    "birthday"
+   ],
+   "avoid": [
+    "October 22",
+    "2027-10-22",
+    "people-i-know.md"
+   ],
+   "fixed": false,
+   "text": "Could you check my people i know for Casimir, how many days till the birthday? thx",
+   "skills": [
+    "date-tool",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the birthday, 109",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:109)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Casimir"
+    },
+    {
+     "call": "date today to 2027-10-22"
+    },
+    {
+     "echo": "Casimir's birthday is October 22. The next one is 2027-10-22, 109 days from today."
+    }
+   ],
+   "plain": "How many days until Casimir's birthday in my people i know?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-05T17:05",
+   "block": "remove-subject",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "rushed",
+   "intent": "The user no longer wants anything kept about Brandon. All of it should go: the heading and every fact under it. Brandon is a person in their people i know (described in words, not by file name).",
+   "include": [
+    "Brandon"
+   ],
+   "avoid": [
+    "people-i-know.md"
+   ],
+   "fixed": false,
+   "text": "Also would you mind dropping Brandon from my people i know completely, heading and everything under it, pls",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "the heading for Brandon is gone",
+     "w": 3,
+     "file": "people-i-know.md",
+     "heading": [
+      "Brandon"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Birthday went with it",
+     "w": 2,
+     "file": "people-i-know.md",
+     "has": [
+      "Birthday",
+      "June 2"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Phone went with it",
+     "w": 2,
+     "file": "people-i-know.md",
+     "has": [
+      "Phone",
+      "555-0139"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of people-i-know.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "people-i-know.md",
+     "drop": [
+      [
+       "- Brandon"
+      ],
+      [
+       "- Birthday: June 2"
+      ],
+      [
+       "- Phone: 555-0139"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "people-i-know.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read people-i-know.md 15-17"
+    },
+    {
+     "call": "replace people-i-know.md 15-17"
+    },
+    {
+     "echo": "Removed Brandon from your people i know, with everything under it."
+    }
+   ],
+   "plain": "Remove Brandon from my people i know entirely, heading and all.",
+   "worded": true
+  }
+ ]
+}

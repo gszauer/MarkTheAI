@@ -1,0 +1,347 @@
+{
+ "id": "m300-127",
+ "seed": 1807426713,
+ "now": "2027-05-22T12:20",
+ "plan": {
+  "trap": "outside-edit",
+  "voice": "dictated",
+  "start_files": 22,
+  "length": 30,
+  "n_steps": 4,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "car-reference",
+   "chores-done",
+   "exercise",
+   "expenses",
+   "garden",
+   "home-reference",
+   "learning-goals",
+   "medication",
+   "music-practice",
+   "people",
+   "plants",
+   "reading-list",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "running",
+   "shopping",
+   "subscriptions",
+   "watch-list",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\nRadio presets: Public station on one, classic country on two\nBumper sticker: Only the park pass decal\nWax: Twice a year\nFloor mats: Rubber set from November through April\nSeat covers: Front pair, machine washable\nLicense plate frame: Plain black\nFlashlight: Console bin\nCruise control: Stalk on the right\nTire gauge: Glove compartment\nGarage clearance: Fits only without the cargo box\nCargo cover: Stored in the basement\nSunshade: Folded behind the seat\nVacuum: Coin machine at the wash\nHeadlights: Leave on auto\nCar wash: Touchless only, monthly\nPhone mount: Vent clip, right of the wheel\nSeat memory: Position one is mine\nWindow tint: Factory only\nAir freshener: None, gives me a headache\nBike rack: Hitch mount, 1.25 inch receiver\nDog hammock: Hooks to the headrests\nDome light: Middle position\nHeated seats: Low setting only\nCup holder insert: Removes for cleaning\nCharging cable: Console bin",
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n## 2027-05-11\n- reading under a blanket\n\n## 2027-05-12\n- reading in the park\n- pages before work\n\n## 2027-05-13\n- introduction and preface\n- catch-up on the library loan\n\n## 2027-05-14\n- weekend reading catch-up\n\n## 2027-05-15\n- catch-up on the library loan\n\n## 2027-05-17\n- dent in the paperback\n- reading on the bus\n\n## 2027-05-18\n- quick read before the meeting\n\n## 2027-05-19\n- morning reading with coffee\n- pages in the waiting area\n- reading past bedtime\n- catch-up on the library loan\n- reading until I dozed off\n- middle chapters at a good pace\n\n## 2027-05-20\n- reading in the bath\n\n## 2027-05-21\n- reading until I dozed off\n- prologue and first chapter",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n## 2027-05-17\n- meds on the road\n\n## 2027-05-19\n- chewable after lunch\n- pills at the kitchen counter\n- pills at the kitchen counter\n- daily capsule\n\n## 2027-05-20\n- pills with a snack\n- saline rinse\n\n## 2027-05-21\n- evening pills",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n## Sakura Bento Stop\n- Good for: holiday reservations\n- Usual order: lamb kebab platter\n- Ask for: upstairs balcony\n\n## Blue Plate on Maine Street\n- Good for: wheelchair-accessible seating\n- Last visit: 2025-10-03\n\n## Peking Lantern Express\n- Cuisine: Vietnamese\n- Ask for: side porch swing\n- Typical bill: $43.50\n\n## Sweetgrass Supper Club\n- Ask for: sidewalk cafe chairs\n- Good for: team outings\n- Usual order: ropa vieja\n\n## Olive Branch Meze\n- Cuisine: Hawaiian plate lunch\n- Good for: hangover cure\n- Usual order: half rack with slaw\n- Typical bill: $19.49\n\n## Dragonfly Thai Kitchen\n- Ask for: swivel chair at the lunch counter\n- Last visit: 2025-08-16\n\n## Buttermilk Junction\n- Good for: kids who are picky\n- Location: basement of the arts center\n- Usual order: lobster roll and chowder\n\n## Midnight Griddle\n- Cuisine: Japanese izakaya\n- Ask for: table under the mural\n\n## Stuffed Pepper\n- Location: reservation trading post\n- Usual order: prime rib on Saturday\n- Phone: 555-0176\n\n## Mole Poblano House\n- Phone: 555-0147\n- Last visit: 2027-02-02",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\nExtension cords: Orange bin in the garage\nGrill propane: Spare tank beside the shed\nGarden tools: Shed, pegboard on the right\nTax records: Desk, right side drawer\nStamps and envelopes: Kitchen desk organizer\nCard table: Behind the couch\nLuggage: Attic, far end\nExtra blankets: Chest at the foot of the guest bed\nPicture hanging kit: Desk organizer in the office\nCamping gear: Basement shelves, clear totes\nSewing kit: Hall closet, shoebox on the shelf\nPassports: Fire safe in the office\nOven self-clean: Takes three hours, open a window\nHoliday decorations: Attic, red totes on the right\nCleaning supplies: Under the bathroom sink\nFolding chairs: Garage, hanging on the back wall\nCandles and matches: Dining room sideboard\nVacuum bags: Type C, hall closet\nSpare light bulbs: Laundry cabinet, second shelf\nCooler: Garage shelf above the bikes\nPet carrier: Basement by the stairs\nPaper towels: Pantry, top shelf\nUmbrellas: Stand by the front door\nBird seed: Metal can in the garage\nBatteries: Kitchen drawer left of the stove\nSpare furnace filters: Stacked beside the water heater\nBoard games: Living room cabinet\nPhoto albums: Office bookcase, lowest shelf\nLeftover paint cans: Under the cellar stairs on the plywood rack\nIron and board: Laundry room behind the door\nWrapping paper: Under the guest bed",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n## 2027-05-04\n- putting things back where they go\n\n## 2027-05-05\n- cleaning as I went\n\n## 2027-05-06\n- dishes after dinner\n- quick tidy of the house\n\n## 2027-05-07\n- desk tidying\n\n## 2027-05-09\n- darks in the wash\n\n## 2027-05-11\n- tidying the kitchen\n- light cleaning\n\n## 2027-05-13\n- after-dinner cleanup\n\n## 2027-05-14\n- laundry started\n\n## 2027-05-16\n- weekend cleanup\n\n## 2027-05-18\n- basic tidying\n- shoes back by the door\n- general cleaning for an hour or so\n\n## 2027-05-19\n- bit of straightening\n- sticky spot on the floor wiped\n- darks in the wash\n\n## 2027-05-20\n- small cleanup\n\n## 2027-05-21\n- cleaning as I went",
+  "kitchen-notes.md": "# Kitchen Notes\nNotes on the dishes I cook and how I make them.\n\n- strawberry rhubarb jam\n  - Batch cost: $114.95\n  - Secret ingredient: sesame oil\n  - Source: stepdad's Sunday routine\n- cinnamon rolls\n  - Source: firehouse fundraiser booklet\n  - Cookware: pellet smoker\n  - Batch cost: $36.99\n- carrot cake\n  - Last made: 2026-11-21\n  - Serves: 2\n  - Batch cost: $5.00\n- frybread\n  - Last made: 2026-09-20\n  - Source: babysitter from childhood\n- falafel wraps\n  - Last made: 2027-03-12\n  - Cookware: comal\n  - Occasion: potlucks\n- pulled jackfruit sandwiches\n  - Last made: 2025-07-13\n  - Occasion: New Year's Day\n  - Cookware: mason jars\n  - Secret ingredient: toasted cumin seeds\n- chicken and dumplings\n  - Last made: 2026-04-21\n  - Occasion: Juneteenth\n  - Source: farmers market vendor\n  - Cookware: roasting pan with a rack\n- split pea soup\n  - Secret ingredient: tamarind concentrate\n  - Serves: 10\n  - Occasion: church bake sale\n- minestrone\n  - Cookware: enameled Dutch oven\n  - Secret ingredient: fresh ginger\n  - Occasion: tailgates\n- huevos rancheros\n  - Source: high school home ec binder\n  - Pairs with: braised cabbage\n  - Last made: 2026-06-23\n  - Secret ingredient: dash of cinnamon\n- oxtail stew\n  - Secret ingredient: star anise\n  - Serves: 7\n- deviled eggs\n  - Last made: 2025-09-06\n  - Source: church potluck cookbook\n  - Serves: 5\n  - Pairs with: hot sauce on the side\n- clam linguine\n  - Secret ingredient: cocoa nibs\n  - Occasion: Christmas Eve\n  - Cookware: saucepan with a lid\n  - Serves: 12\n- sweet potato pie\n  - Batch cost: $125.49\n  - Pairs with: mashed potatoes\n  - Occasion: lazy Saturday mornings\n- dill pickles\n  - Last made: 2027-04-29\n  - Secret ingredient: maple syrup\n  - Serves: 11\n  - Cookware: ceramic tagine\n- pierogi filling\n  - Source: hospital cafeteria chef\n  - Batch cost: $53.95\n  - Last made: 2027-02-27\n- focaccia\n  - Batch cost: $81.99\n  - Cookware: pressure cooker\n  - Secret ingredient: dark molasses\n  - Serves: 4\n- coconut curry\n  - Cookware: cast iron skillet\n  - Last made: 2025-08-22\n- tamale pie\n  - Serves: 6\n  - Batch cost: $172.99\n  - Cookware: loaf pan\n- wild rice hotdish\n  - Serves: 9\n  - Pairs with: grilled corn\n  - Secret ingredient: soy sauce\n- sloppy joes\n  - Source: library cooking class\n  - Secret ingredient: lard\n  - Batch cost: $24.99\n  - Serves: 8",
+  "ledger.md": "# Ledger\nPayments and purchases with their amounts.\n\n- 2027-05-06 7:15 PM: dinner out with the check split, $12.00\n- 2027-05-07 1:50 PM: shampoo and toothpaste, $123.75\n- 2027-05-09 11:00 AM: kitchen odds and ends, $181.75\n- 2027-05-11 12:15 PM: reusable water bottle, $205.50\n- 2027-05-12 6:50 AM: souvenir magnet, $3.50\n- 2027-05-12 10:00 PM: dinner out with the check split, $153.00\n- 2027-05-13 10:20 PM: wool hat and gloves, $126.50\n- 2027-05-14 8:20 AM: gift wrap and tape, $227.75\n- 2027-05-16 10:15 AM: gift wrap and tape, $21.75\n- 2027-05-16 7:30 PM: ice cream for the kids, $14.00\n- 2027-05-17 10:25 AM: soup and salad lunch, $81.75\n- 2027-05-17 10:30 PM: bottled water for the game, $195.25\n- 2027-05-19 10:20 AM: shoelaces and insoles, $56.00\n- 2027-05-21 6:10 PM: milk and bread run, $39.50",
+  "library-holds.md": "# Library holds\nBooks to request from the library.\n\n- [ ] memoir of growing up on a dairy farm\n- [ ] book on writing better emails\n- [x] guide to home budgeting\n- [ ] guide to houseplant care\n- [x] biography of a frontier doctor\n- [x] book on learning to sail\n- [ ] history of the telephone\n- [ ] essay collection on fatherhood\n- [ ] guide to backpacking meals\n- [x] novel about a traveling circus\n- [ ] novel about a high school marching band\n- [ ] book about migrating monarch butterflies\n- [x] book on the physics of music\n- [ ] poetry about city summers",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nMother's room: Ask the front desk for scheduling\nWater cooler: Jugs swapped by facilities\nBike rack: Beside the north entrance\nWhiteboard markers: Supply cabinet, top shelf\nBus pass: Discount through human resources\nGym discount: Flyer on the bulletin board\nAgenda items: To the chair ahead of time\nSoftball team: Sign up with the trainer\nSmoking area: Picnic table past the dock\nLetterhead: Template on the shared drive\nCharity drive: Collection box in the lobby\nCopy paper: Storage closet by the copier\nLockers: Assigned on the first day\nLost and found: Front desk drawer\nOrg chart: On the intranet home page\nPotluck sign-up: Sheet on the break room door",
+  "people-i-know.md": "# People I Know\nOne section per person with the facts I want to remember.\n\n- Ruben\n  - Lives in: Wichita\n  - Met at: old apartment building\n  - Birthday: May 19\n  - Hobby: beekeeping\n- Iolana\n  - Lives in: Mobile, Alabama\n  - Phone: 555-0191\n  - Works as: veterinary assistant\n  - Birthday: July 19\n- Asif\n  - Works as: city bus mechanic\n  - Favorite food: chicken adobo\n  - Met at: jury duty",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n## collard greens row\n- Trouble: blossom end rot\n- Location: top of the bookcase\n\n## camellia\n- Next feeding: 2027-07-04\n- Got it from: estate sale\n- Trouble: powdery mildew\n- Location: community garden plot\n\n## sunflowers\n- Next feeding: 2028-01-04\n- Location: entryway plant stand\n\n## garlic chives\n- Watering: overhead spray before breakfast\n- Paid: $165.49\n- Pot: copper kettle\n- Trouble: brown leaf tips\n\n## crape myrtle\n- Got it from: cutting from a coworker\n- Watering: self-watering reservoir refill on Mondays\n\n## dwarf apple tree\n- Paid: $111.00\n- Trouble: whiteflies\n\n## zinnias\n- Got it from: seed packet from the food co-op\n- Next feeding: 2027-07-03\n- Pot: bonsai tray\n- Trouble: refuses to bloom\n\n## sweet potato slips\n- Trouble: gophers\n- Got it from: school fundraiser\n- Last repotted: 2026-10-03\n- Watering: twice a week in summer\n\n## chocolate mint\n- Last repotted: 2026-06-03\n- Next feeding: 2028-04-19\n\n## creeping thyme\n- Trouble: frost damage\n- Location: raised bed by the fence\n- Next feeding: 2028-02-18\n- Last repotted: 2025-08-28\n\n## sage\n- Pot: talavera painted pot\n- Last repotted: 2026-01-01\n\n## Japanese maple\n- Last repotted: 2025-07-26\n- Got it from: funeral arrangement\n\n## marigolds\n- Watering: every third day during heat waves\n- Trouble: mealybugs\n- Paid: $77.49\n\n## tulip bulbs\n- Pot: hanging macrame holder\n- Last repotted: 2025-08-04\n- Next feeding: 2027-08-11\n- Paid: $106.00\n\n## purple coneflower\n- Watering: whenever the saucer is empty\n- Location: fire escape\n- Last repotted: 2027-04-17\n- Paid: $12.50\n\n## milkweed\n- Watering: after the moisture meter reads two\n- Paid: $116.00\n- Last repotted: 2027-03-31\n\n## prickly pear\n- Last repotted: 2026-09-22\n- Got it from: farmers market seedling table\n- Next feeding: 2027-08-12",
+  "planting-notes.md": "# Planting notes\nNotes on what I plant and tend.\n\n- 2027-05-09 4:25 PM: planters rearranged on the porch\n- 2027-05-10 9:35 PM: watering the new plantings\n- 2027-05-11 8:05 AM: garden notes and planning\n- 2027-05-11 4:20 PM: harvest basket filled\n- 2027-05-12 8:10 PM: hose repair\n- 2027-05-12 10:10 PM: planters rearranged on the porch\n- 2027-05-13 6:15 PM: general watering\n- 2027-05-14 4:40 PM: twine and stakes restocked\n- 2027-05-15 6:20 PM: planters rearranged on the porch\n- 2027-05-16 8:35 AM: cleanup of spent plants\n- 2027-05-17 3:55 PM: quick pass with the hoe\n- 2027-05-18 10:55 AM: filling the watering cans\n- 2027-05-19 5:45 PM: general watering\n- 2027-05-19 9:30 PM: tying up loose stems\n- 2027-05-20 8:10 AM: planters rearranged on the porch\n- 2027-05-21 7:35 PM: quick weeding",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n- 2027-05-15 7:05 PM: run-through of the usual set, 50 min\n- 2027-05-16 6:20 AM: practice before dinner, 40 min\n- 2027-05-16 9:00 PM: playing for fun, 85 min\n- 2027-05-17 4:10 PM: lazy practice, 40 min\n- 2027-05-17 4:25 PM: quiet practice on the porch, 55 min\n- 2027-05-17 6:40 PM: longer weekend practice, 85 min\n- 2027-05-18 4:30 PM: morning practice, 90 min\n- 2027-05-20 7:55 AM: noodling around, 25 min\n- 2027-05-20 9:30 PM: run-through of the usual set, 85 min\n- 2027-05-21 8:35 PM: favorite songs with no plan, 30 min\n- 2027-05-21 8:45 PM: listening back to my own playing, 75 min\n- 2027-05-21 9:45 PM: play-along with recordings, 50 min",
+  "queue.md": "# Queue\nShows and films queued up to watch.\n\n## Comedy\n- [ ] sci-fi movie about a moon base\n- [x] comedy about a pet psychic\n- [ ] film about a piano competition\n- [ ] holiday special with carolers\n- [x] documentary about skateboarding\n- [ ] film about a mountain rescue\n- [ ] comedy about a bad vacation\n\n## Movies\n- [ ] series on ancient ruins\n- [ ] movie about a kite festival\n- [ ] drama about a jazz pianist\n- [ ] kids' movie about a treehouse\n- [ ] series about a vet clinic\n- [x] drama about twin sisters\n\n## Documentaries\n- [ ] series about island veterinarians\n- [x] film about a blizzard\n- [x] documentary about glaciers\n- [ ] movie about a talking parrot\n- [ ] series about a small-town sheriff\n- [ ] drama about a fishing boat crew\n\n## Series\n- [x] show about flea market finds\n- [x] documentary about hot air balloons\n- [ ] comedy about a substitute teacher\n- [x] movie about a magician\n- [ ] drama about a college radio station\n- [ ] drama about a lottery winner",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n- makerspace membership\n  - Renews: 2028-01-11\n  - Started: 2027-05-01\n  - How to cancel: pause instead, up to three months\n- credit monitoring\n  - Paid from: annual invoice\n  - Plan: sliding scale\n  - Renews: 2028-01-06\n- kids' science kit box\n  - Plan: punch card, pay per visit\n  - How to cancel: skip the renewal\n- telehealth membership\n  - Started: 2027-03-27\n  - How to cancel: tell the driver\n  - Paid from: airline miles card",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n## 2027-05-18\n- run in the dark\n\n## 2027-05-19\n- easy run\n- run with a side stitch\n- cold morning run\n\n## 2027-05-21\n- steady run and nothing special",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n## Hands-on\n- [x] grilling steaks evenly\n- [ ] candle making\n- [ ] tying a bow tie\n- [ ] trimming a cat's claws\n\n## Music\n- [ ] remembering names\n- [ ] tennis serve\n- [x] dog obedience training\n\n## Languages\n- [ ] budgeting with envelopes\n- [ ] keeping a daily journal\n- [ ] flower arranging\n- [ ] naming constellations\n\n## Outdoors\n- [ ] pitching a tent\n- [ ] macrame plant hangers\n- [ ] houseplant propagation",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2027-05-23 5:05 PM: drinks after work\n- 2027-05-28 10:25 AM: lunch meeting\n- 2027-06-02 10:05 AM: lunch meeting\n- 2027-06-02 11:20 AM: library book return",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-05-18 | fill-up on the way back | 861.00 |\n| 2027-05-18 | air for the tires | 691.00 |\n| 2027-05-20 | fill-up across the state line | 867.50 |\n| 2027-05-21 | small part ordered online | 213.50 |",
+  "work-done.md": "# Work done\nTasks I finished, by date.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2027-05-14 | to-do list triage | 7.5 |\n| 2027-05-14 | prep for the week | 2.5 |\n| 2027-05-15 | routine rounds | 2.5 |\n| 2027-05-15 | phone calls and messages | 0.5 |\n| 2027-05-15 | sorting the mail | 8.0 |\n| 2027-05-15 | odds and ends at the shop | 1.5 |\n| 2027-05-16 | supply run | 4.0 |\n| 2027-05-17 | quick fixes around the site | 5.5 |\n| 2027-05-17 | lunch meeting with a client | 7.0 |\n| 2027-05-17 | tidying the desk and files | 4.0 |\n| 2027-05-18 | routine rounds | 6.0 |\n| 2027-05-18 | calendar cleanup | 4.5 |\n| 2027-05-20 | voicemail and callbacks | 1.5 |\n| 2027-05-21 | tidying the desk and files | 7.5 |",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-05-08 | mowing with the push mower | 80 |\n| 2027-05-09 | active recovery walk | 110 |\n| 2027-05-10 | balance exercises | 65 |\n| 2027-05-11 | two walks with the dog | 40 |\n| 2027-05-12 | leaf raking for exercise | 95 |\n| 2027-05-12 | evening walk around the block | 105 |\n| 2027-05-13 | active recovery walk | 20 |\n| 2027-05-15 | arms and abs | 75 |\n| 2027-05-16 | family bike ride | 60 |\n| 2027-05-16 | two walks with the dog | 15 |\n| 2027-05-16 | hill walk with poles | 65 |\n| 2027-05-16 | weekend hike with the scouts | 75 |\n| 2027-05-17 | back and biceps | 95 |\n| 2027-05-17 | leaf raking for exercise | 55 |\n| 2027-05-18 | easy walk on the lunch break | 10 |\n| 2027-05-18 | open gym with friends | 10 |\n| 2027-05-18 | chest and triceps | 15 |\n| 2027-05-19 | stroll on the beach | 120 |\n| 2027-05-19 | light weights at home | 10 |\n| 2027-05-20 | gentle movement class | 120 |\n| 2027-05-21 | evening walk around the block | 30 |\n| 2027-05-21 | mowing with the push mower | 80 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-22T12:20",
+   "block": "lookup-two-files",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "dictated",
+   "intent": "In one message the user asks two things. First, what their notes say about this: Leftover paint cans. Second, the date of this dose: saline rinse. They know neither answer. The two answers are in two different files. The message names or describes neither.",
+   "include": [
+    "Leftover paint cans",
+    "saline"
+   ],
+   "avoid": [
+    "Under the cellar stairs on the plywood rack",
+    "plywood",
+    "2027-05-20",
+    "May 20",
+    "doses.md",
+    "house-notes.md"
+   ],
+   "fixed": false,
+   "text": "man it has been pouring here since I woke up and the street's basically a river I've just been standing at the window watching it um anyway I was trying to think what the deal was with the Leftover paint cans like what I told you about those and also what day it was I did the saline rinse because I can't place it and yeah it's supposed to keep up all night so that's fun",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the fact",
+     "w": 3,
+     "has": [
+      "plywood"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives the date",
+     "w": 3,
+     "has": [
+      [
+       "2027-05-20",
+       "May 20",
+       "May 20",
+       "May. 20",
+       "20 May",
+       "5/20",
+       "20th of May",
+       "20th May",
+       "20th of May"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Leftover paint cans"
+    },
+    {
+     "call": "search saline"
+    },
+    {
+     "echo": "Leftover paint cans: Under the cellar stairs on the plywood rack. saline rinse: 2027-05-20."
+    }
+   ],
+   "plain": "What is Leftover paint cans, and what date is saline rinse down for?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-22T13:24",
+   "block": "make-unnamed",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "dictated",
+   "intent": "The user has no shopping list yet and wants one started, with this item as the first thing on it: ground turkey. They do not say what the file should be called.",
+   "include": [
+    "turkey"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "okay so we're out of ground turkey and um I've never had anything going for what to pick up at the store so that'd be the very first thing",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "has": [
+      "turkey"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make market-list.md",
+     "body": "# Market list\nWhat to bring home from the supermarket.\n\n1. ground turkey"
+    },
+    {
+     "echo": "Started market-list.md and added: ground turkey."
+    }
+   ],
+   "plain": "I have no shopping list yet, and the first thing for one would be ground turkey.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-22T13:51",
+   "block": "to-bullets",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "dictated",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"To set up the new office the IT group has to pick up the banners and besides that mail the thank-you cards and later check the weather forecast and lock up the tool shed\"",
+   "include": [
+    "To set up the new office the IT group has to pick up the banners and besides that mail the thank-you cards and later check the weather forecast and lock up the tool shed"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "this one sentence in the message I'm sending out um it just goes on and on you know and it'd honestly read way better as bullet points one for each thing to do \"To set up the new office the IT group has to pick up the banners and besides that mail the thank-you cards and later check the weather forecast and lock up the tool shed\"",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: pick up the banners",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*banners"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: mail the thank-you cards",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*cards"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: check the weather forecast",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*forecast"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: lock up the tool shed",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*shed"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Pick up the banners\n- Mail the thank-you cards\n- Check the weather forecast\n- Lock up the tool shed"
+    }
+   ],
+   "plain": "This sentence in my draft is one long ramble, and a list would read better: \"To set up the new office the IT group has to pick up the banners and besides that mail the thank-you cards and later check the weather forecast and lock up the tool shed\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-22T14:33",
+   "block": "recall-detail",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "dictated",
+   "intent": "The user asks what the first thing was that they had the assistant write down today. They do not say what it was. They put it as having lost track, not as a direct question.",
+   "include": [
+    "first"
+   ],
+   "avoid": [
+    "turkey"
+   ],
+   "fixed": false,
+   "text": "um I've totally lost track of what the very first thing was that I had you hang onto for me today",
+   "skills": [
+    "recall"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the first thing that was saved",
+     "w": 3,
+     "has": [
+      "turkey"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The first thing you asked me to save today was: ground turkey."
+    }
+   ],
+   "plain": "I have lost track of the first thing I had you write down today.",
+   "worded": true
+  }
+ ]
+}

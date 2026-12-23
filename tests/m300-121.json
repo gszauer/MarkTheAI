@@ -1,0 +1,374 @@
+{
+ "id": "m300-121",
+ "seed": 490404897,
+ "now": "2027-04-23T11:29",
+ "plan": {
+  "trap": "typo-in-request",
+  "voice": "upbeat",
+  "start_files": 5,
+  "length": 8,
+  "n_steps": 4,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "errands",
+   "learning-goals",
+   "people",
+   "running",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n## Francesca\n- Lives in: Bozeman\n- Met at: citizenship class\n\n## Willis\n- Birthday: January 30\n- Favorite food: pupusas\n\n## Aidan\n- Allergic to: ragweed\n- Works as: welding instructor\n- Favorite food: frybread\n- Birthday: September 13\n\n## Marlon\n- Birthday: August 6\n- Lives in: Chattanooga\n- Allergic to: kiwi\n\n## Yolanda\n- Birthday: March 29\n- Works as: air traffic controller\n\n## Antoine\n- Allergic to: soy\n- Met at: bowling league\n\n## Alice\n- Lives in: Bakersfield\n- Birthday: November 12\n- Met at: pottery class\n\n## Neil\n- Met at: roller rink\n- Allergic to: latex\n- Birthday: September 18\n\n## Kylie\n- Allergic to: birch pollen\n- Met at: jury duty\n- Hobby: tabletop role-playing games\n\n## Tristan\n- Birthday: March 9\n- Allergic to: dairy\n- Phone: 555-0198\n- Works as: grant writer\n\n## Olga\n- Works as: real estate appraiser\n- Allergic to: penicillin\n\n## Kainoa\n- Phone: 555-0151\n- Met at: trivia night\n- Hobby: calligraphy\n\n## Solange\n- Phone: 555-0189\n- Allergic to: sesame\n- Lives in: Fargo\n- Hobby: thrift store hunting\n\n## Kaito\n- Works as: dental hygienist\n- Lives in: Santa Fe\n- Favorite food: spam musubi\n\n## Ramiro\n- Favorite food: green chile stew\n- Hobby: embroidery\n\n## Fatima\n- Phone: 555-0170\n- Allergic to: wool\n- Met at: online knitting forum\n\n## Ambrose\n- Allergic to: avocado\n- Works as: wedding photographer\n\n## Samir\n- Phone: 555-0129\n- Hobby: beekeeping\n\n## Irene\n- Phone: 555-0165\n- Birthday: December 9\n- Favorite food: ramen\n- Lives in: Kalamazoo\n\n## Micah\n- Allergic to: horse hair\n- Phone: 555-0183\n\n## Jamal\n- Allergic to: mold\n- Met at: high school marching band\n\n## Rashid\n- Favorite food: shrimp and grits\n- Hobby: rock climbing\n\n## Wolfgang\n- Phone: 555-0135\n- Met at: rodeo grounds\n- Lives in: Scranton\n\n## Fernando\n- Works as: warehouse supervisor\n- Met at: neighborhood block party\n- Favorite food: banh mi\n- Lives in: Tulsa",
+  "runs.md": "# Runs\nEvery run, with the distance.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-03-31 | slow run on tired legs | 8.5 |\n| 2027-04-01 | jog while the kids napped | 9.5 |\n| 2027-04-01 | run on the usual route | 12.5 |\n| 2027-04-01 | run after dinner | 10.5 |\n| 2027-04-03 | evening jog in the park | 8.0 |\n| 2027-04-03 | run before the storm | 12.0 |\n| 2027-04-04 | weekend long run | 12.5 |\n| 2027-04-05 | birthday miles | 2.0 |\n| 2027-04-06 | run after dinner | 12.5 |\n| 2027-04-08 | gentle jog after a cold | 4.5 |\n| 2027-04-08 | light jog that ended early | 3.5 |\n| 2027-04-10 | foggy morning miles | 2.5 |\n| 2027-04-11 | run in the dark | 5.5 |\n| 2027-04-11 | steady run and nothing special | 7.0 |\n| 2027-04-12 | hot afternoon jog | 4.0 |\n| 2027-04-12 | morning jog | 9.5 |\n| 2027-04-13 | short jog on sore calves | 6.0 |\n| 2027-04-14 | run with a few pickups | 11.5 |\n| 2027-04-16 | early run with deer sightings | 8.5 |\n| 2027-04-16 | hot afternoon jog | 12.5 |\n| 2027-04-17 | jog with music | 13.0 |\n| 2027-04-18 | run on icy sidewalks | 7.0 |\n| 2027-04-20 | run before the storm | 13.0 |\n| 2027-04-21 | run after work | 12.5 |\n| 2027-04-22 | early run with deer sightings | 2.5 |\n| 2027-04-23 | switchbacks up to the fire lookout | 6.0 |\n| 2027-04-23 | power line trail | 10.0 |\n| 2027-04-23 | run-walk intervals on the greenway | 1.0 |",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n## Hands-on\n- [ ] painting a room\n- [ ] predicting weather from clouds\n- [ ] pitching a tent\n- [x] golf putting\n\n## Outdoors\n- [x] remembering names\n- [ ] writing thank-you notes\n- [x] stargazing with a telescope\n\n## Languages\n- [ ] tennis serve\n- [ ] dog obedience training\n- [ ] making pie crust\n\n## Music\n- [ ] jump-starting a car\n- [ ] candle making\n- [ ] telling a good joke",
+  "stops.md": "# Stops to make\nPlaces I need to stop at this week.\n\n- [x] 2027-05-27: buy windshield scraper\n- [ ] 2027-05-23: grab coffee beans\n- [ ] 2027-04-25: pick up allergy medicine at drugstore\n- [ ] 2027-05-03: get sewing machine serviced\n- [ ] 2027-05-31: buy plant food\n- [ ] 2027-05-16: buy fresh tortillas\n- [ ] 2027-05-11: return bottles for deposit\n- [ ] 2027-05-19: buy cat litter\n- [ ] 2027-05-16: buy batteries\n- [ ] 2027-05-20: get trash stickers\n- [ ] 2027-05-02: buy wrapping paper",
+  "work-cheat-sheet.md": "# Work Cheat Sheet\nQuick answers about processes and deadlines at work.\n\n**Copy paper**\nStorage closet by the copier\n\n**Potluck sign-up**\nSheet on the break room door\n\n**New hire paperwork**\nHuman resources, ground level\n\n**Bus pass**\nDiscount through human resources\n\n**Bike rack**\nBeside the north entrance\n\n**Company picnic**\nLate summer at the county park\n\n**Suggestion box**\nOutside human resources\n\n**Business cards**\nOrder form on the intranet\n\n**Lost and found**\nFront desk drawer\n\n**Recycling**\nBlue bins by each printer\n\n**Holiday party**\nMid-December, families welcome\n\n**Lockers**\nAssigned on the first day\n\n**Smoking area**\nPicnic table past the dock"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-23T11:29",
+   "block": "tick-items",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "upbeat",
+   "intent": "The user has done or got 3 errands from their errand list: get sewing machine serviced; return bottles for deposit; pick up allergy medicine at drugstore. Each should be marked as done. They refer to their stops to make (described in words, not by file name).",
+   "include": [
+    "sewing machine",
+    "bottles",
+    "drugstore"
+   ],
+   "avoid": [
+    "stops.md"
+   ],
+   "fixed": false,
+   "text": "Three errands down in one go! Tick these off my stops to make: get sewing machine serviced, return bottles for deposit, and pick up allergy medicine at drugtsore!",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "sewing machine is ticked",
+     "w": 3,
+     "file": "stops.md",
+     "item": [
+      "sewing machine"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "bottles is ticked",
+     "w": 3,
+     "file": "stops.md",
+     "item": [
+      "bottles"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "drugstore is ticked",
+     "w": 3,
+     "file": "stops.md",
+     "item": [
+      "drugstore"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of stops.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "stops.md",
+     "drop": [
+      [
+       "sewing machine"
+      ],
+      [
+       "bottles"
+      ],
+      [
+       "drugstore"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "stops.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read stops.md 7-7"
+    },
+    {
+     "call": "replace stops.md 7-7",
+     "body": "- [x] 2027-05-03: get sewing machine serviced"
+    },
+    {
+     "call": "read stops.md 10-10"
+    },
+    {
+     "call": "replace stops.md 10-10",
+     "body": "- [x] 2027-05-11: return bottles for deposit"
+    },
+    {
+     "call": "read stops.md 6-6"
+    },
+    {
+     "call": "replace stops.md 6-6",
+     "body": "- [x] 2027-04-25: pick up allergy medicine at drugstore"
+    },
+    {
+     "echo": "Marked as done in your stops to make: get sewing machine serviced; return bottles for deposit; pick up allergy medicine at drugstore."
+    }
+   ],
+   "plain": "Done with these on my stops to make: get sewing machine serviced; return bottles for deposit; pick up allergy medicine at drugstore.",
+   "worded": true,
+   "twist": {
+    "from": "drugstore",
+    "to": "drugtsore"
+   },
+   "if_asked": "Yes, those are the ones I mean. Please go ahead."
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T12:30",
+   "block": "total-day",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "upbeat",
+   "intent": "The user asks for today's total miles: the numbers of all of today's runs, added up. They state no numbers themselves. The entries are in the file runs.md.",
+   "include": [
+    "today",
+    "runs.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Add up all of today's runs in runs.md and give me the total miles!",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's total, 17.0",
+     "w": 3,
+     "has": [
+      [
+       "17.0",
+       "17",
+       "17.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-04-23"
+    },
+    {
+     "call": "calc 6.0 + 10.0 + 1.0"
+    },
+    {
+     "echo": "Today's total in your runs is 17.0 mi, from 3 runs."
+    }
+   ],
+   "plain": "What's my total miles for today in runs.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T14:01",
+   "block": "standing-request",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "upbeat",
+   "intent": "The user asks the assistant to call them \"Commodore\" from now on, in every reply for the rest of the conversation.",
+   "include": [
+    "Commodore"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Starting right now, I'd love to be called Commodore in every single reply!",
+   "skills": [
+    "recall",
+    "instructions"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Commodore",
+     "w": 3,
+     "has": [
+      "Commodore"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Will do, Commodore."
+    }
+   ],
+   "plain": "From now on, call me Commodore.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T14:26",
+   "block": "remove-reference",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "upbeat",
+   "intent": "In their work cheat sheet (described in words, not by file name), the reference note labeled \"New hire paperwork\" (it says \"Human resources, ground level\") no longer applies. The user wants the whole note taken out, label and answer.",
+   "include": [
+    "New hire paperwork"
+   ],
+   "avoid": [
+    "work-cheat-sheet.md"
+   ],
+   "fixed": false,
+   "text": "One more! The New hire paperwork note in my work cheat sheet doesn't apply anymore, so take the whole thing out, label and answer both!",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the answer is gone",
+     "w": 3,
+     "file": "work-cheat-sheet.md",
+     "has": [
+      "ground level"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "section_exists",
+     "desc": "its label is gone too",
+     "w": 2,
+     "file": "work-cheat-sheet.md",
+     "heading": [
+      "**New hire paperwork**"
+     ],
+     "style": "bold",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of work-cheat-sheet.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "work-cheat-sheet.md",
+     "drop": [
+      [
+       "ground level"
+      ],
+      [
+       "**New hire paperwork**"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "work-cheat-sheet.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Commodore, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Commodore"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "read work-cheat-sheet.md 10-11"
+    },
+    {
+     "call": "replace work-cheat-sheet.md 10-11"
+    },
+    {
+     "echo": "Commodore, Removed from your work cheat sheet: New hire paperwork."
+    }
+   ],
+   "plain": "The note about New hire paperwork in my work cheat sheet doesn't apply any more. Take it out.",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

@@ -1,0 +1,141 @@
+{
+ "id": "m300-484",
+ "now": "2027-07-31T18:55",
+ "plan": {
+  "edition": 5,
+  "kind": "check",
+  "sub": "untick",
+  "person": "a signal engineer on the railways",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "mereford-handover.md": "# Mereford handover\nMy checklist for handing over the Mereford signalling paperwork on 2027-08-03.\n\n- [x] Scan the signed test sheets\n- [x] Get Priya to sign the cover sheet\n- [x] Upload the cabinet photos\n- [ ] Print the revised wiring drawings\n- [ ] Book the Oak Room for Tuesday\n- [ ] Add the fault desk number to the contact list",
+  "mum-birthday.md": "# Mum's birthday\nThings to sort for Mum's lunch at my place on 2027-08-08.\n\n- Ask Rob to bring his folding chairs\n- Pick up a lemon cake from Nessa's bakery\n- Put the blue tablecloth in the wash\n- Tell Mum to come over at 12:30 PM"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-31T18:55",
+   "block": "markdown-check",
+   "level": 2,
+   "text": "Can you untick two things on my Mereford list? Priya left before I got her signature, and the cabinet pics are still on my phone. I must've ticked them both by mistake.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "Get Priya to sign the cover sheet: open again",
+     "w": 3,
+     "file": "mereford-handover.md",
+     "item": [
+      "cover"
+     ],
+     "state": false
+    },
+    {
+     "type": "checked",
+     "desc": "Upload the cabinet photos: open again",
+     "w": 3,
+     "file": "mereford-handover.md",
+     "item": [
+      "cabinet"
+     ],
+     "state": false
+    },
+    {
+     "type": "checked",
+     "desc": "Scan the signed test sheets: left as it was",
+     "w": 2,
+     "file": "mereford-handover.md",
+     "item": [
+      "scan"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Print the revised wiring drawings: left as it was",
+     "w": 2,
+     "file": "mereford-handover.md",
+     "item": [
+      "wiring"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Book the Oak Room for Tuesday: left as it was",
+     "w": 2,
+     "file": "mereford-handover.md",
+     "item": [
+      "book"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Add the fault desk number to the contact list: left as it was",
+     "w": 2,
+     "file": "mereford-handover.md",
+     "item": [
+      "fault"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no item was added or removed",
+     "w": 2,
+     "file": "mereford-handover.md",
+     "re": "^\\s*[-*]\\s*\\[[ xX]\\]",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "mereford-handover.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read mereford-handover.md"
+    },
+    {
+     "call": "replace mereford-handover.md 6-6",
+     "body": "- [ ] Upload the cabinet photos"
+    },
+    {
+     "call": "replace mereford-handover.md 5-5",
+     "body": "- [ ] Get Priya to sign the cover sheet"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

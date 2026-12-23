@@ -1,0 +1,81 @@
+{
+ "id": "m300-448",
+ "now": "2027-07-29T16:46",
+ "plan": {
+  "edition": 4,
+  "kind": "convert",
+  "units": {
+   "log": "seconds",
+   "asked": "minutes",
+   "per": 60
+  },
+  "person": "a carpenter on a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "willow-wren-bench-log.md": "# Willow Wren bench log\nThis is what I've been up to at the little workbench in the bow.\n\n- 2027-07-19: 40 seconds stropping the chisel for the galley shelf.\n- 2027-07-20: 55 seconds stropping the plane iron before trimming the hatch.\n- 2027-07-21: Moved the oak offcuts under the dinette to keep them dry.\n- 2027-07-22: 35 seconds stropping the small chisel for the drawer latch.\n- 2027-07-24: 50 seconds stropping the plane iron for Mae's cupboard door.\n- 2027-07-25: Found the missing marking knife behind the tea tin.\n- 2027-07-26: 65 seconds stropping the chisel after cleaning up the oak joints.\n- 2027-07-28: 25 seconds stropping the plane iron before easing the washboard.",
+  "market-list.md": "# Market list\nThese are the bits I want to pick up in Stone.\n\n- Oatcakes from the bakery by the square.\n- Smoked cheddar for lunch on Willow Wren.\n- A bag of pears if they feel ripe.\n- Peppermint tea for when Mae comes over."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-29T16:46",
+   "block": "units-convert",
+   "level": 2,
+   "text": "How many minutes of stropping have I logged so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 4.5 minutes",
+     "w": 3,
+     "has": [
+      [
+       "4.5"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search stropping"
+    },
+    {
+     "call": "calc (40 + 55 + 35 + 50 + 65 + 25) / 60"
+    },
+    {
+     "echo": "4.5 minutes so far."
+    }
+   ]
+  }
+ ]
+}

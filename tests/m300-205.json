@@ -1,0 +1,398 @@
+{
+ "id": "m300-205",
+ "seed": 109878125,
+ "now": "2027-01-01T07:56",
+ "plan": {
+  "trap": "year-boundary",
+  "voice": "unsure",
+  "start_files": 13,
+  "length": 500,
+  "n_steps": 4,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "car-reference",
+   "food",
+   "garden",
+   "home-reference",
+   "home-repairs",
+   "mood",
+   "music-practice",
+   "packing",
+   "pets",
+   "reading-list",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "books.md": "# Books\nBooks to pick up next.\n\n1. book on writing better emails\n2. biography of a suffragist\n3. handbook on public speaking\n4. guide to canning tomatoes\n5. history of American barns\n6. children's book about a lost mitten\n7. guide to home budgeting\n8. novel about a small-town librarian\n9. family saga set in the Ozarks\n10. history of the blues\n11. poetry about city summers\n12. book on learning to sail\n13. book about migrating monarch butterflies\n14. book about glaciers\n15. science book about volcanoes\n16. essay collection on fatherhood",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-12-17 | quick check at the garage | 267.00 |\n| 2026-12-17 | fill-up across the state line | 327.50 |\n| 2026-12-18 | shop rags and hand cleaner | 362.50 |\n| 2026-12-18 | gas after the weekend drive | 750.00 |\n| 2026-12-18 | top-up before the trip | 496.00 |\n| 2026-12-19 | fill-up across the state line | 41.00 |\n| 2026-12-21 | gas near the airport | 828.50 |\n| 2026-12-22 | few gallons to get home | 595.00 |\n| 2026-12-24 | gas and a squeegee | 334.00 |\n| 2026-12-24 | gas | 623.00 |\n| 2026-12-24 | gas at the corner station | 73.50 |\n| 2026-12-25 | gas before the commute | 193.50 |\n| 2026-12-26 | shop rags and hand cleaner | 327.00 |\n| 2026-12-26 | gas with the rewards discount | 75.00 |\n| 2026-12-26 | gas for the borrowed truck | 821.50 |\n| 2026-12-28 | fuses and odds and ends | 741.50 |\n| 2026-12-29 | gas at the slow pump | 384.50 |\n| 2026-12-29 | gas after the weekend drive | 159.50 |\n| 2026-12-30 | gas before the ferry | 135.00 |\n| 2026-12-31 | fluids topped up at home | 642.00 |",
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nUmbrella: Under the passenger seat\nFlashlight: Console bin\nHeated seats: Low setting only\nRadio presets: Public station on one, classic country on two\nRear defrost: Shuts off after fifteen minutes\nFirst aid pouch: Glove compartment\nChild locks: Off since the kids got older\nFloor mats: Rubber set from November through April\nBike rack: Hitch mount, 1.25 inch receiver\nTrailer wiring: Four-pin flat connector\nWindow tint: Factory only\nMirror tilt: Dips in reverse\nCup holder insert: Removes for cleaning\nSunshade: Folded behind the seat\nPhone mount: Vent clip, right of the wheel\nCruise control: Stalk on the right\nSeat memory: Position one is mine\nPaper towels: Cargo area\nCar wash: Touchless only, monthly\nBumper sticker: Only the park pass decal\nDog hammock: Hooks to the headrests\nCharging cable: Console bin",
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n## 2026-12-22\n- moderately good\n- fine ordinary day\n- even keel\n\n## 2026-12-23\n- normal\n- no complaints\n\n## 2026-12-24\n- neutral\n- slightly off\n\n## 2026-12-25\n- average\n- fairly even\n- good enough\n- low energy\n- meh\n\n## 2026-12-26\n- low energy\n- kind of blah\n- fair\n\n## 2026-12-27\n- neutral\n\n## 2026-12-28\n- fair\n- tolerable\n- slightly off\n\n## 2026-12-29\n- fine ordinary day\n\n## 2026-12-31\n- not great but not terrible\n- good start and slow finish\n- average\n- good afternoon and flat evening",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n## Jellybean\n- Food: dental care biscuits\n- Age: 4\n- Kind: gray tabby cat\n\n## Zucchini\n- Vet: Dr. Fitzgerald in the strip mall\n- Food: thawed mice every ten days\n- Favorite spot: garden shed\n\n## Truffle\n- Kind: betta fish\n- Vet: Dr. Castellanos downtown\n- Food: weight management kibble\n- Age: 2\n\n## Whiskers\n- Kind: lop-eared rabbit\n- Sitter: former roommate\n- Vet: Eastside Pet Hospital\n\n## Tugboat\n- Vet: Dr. Petrov at Northgate\n- Favorite spot: sunny windowsill\n- Last checkup: 2025-12-22\n\n## Comet\n- Favorite spot: driftwood branch\n- Age: 8\n\n## Smokey\n- Age: 5\n- Food: raw frozen patties\n\n## Snickerdoodle\n- Kind: standard poodle\n- Vet: Dr. Abernathy near the fairgrounds\n\n## Pistachio\n- Vet: Dr. Lindqvist at Lakeshore\n- Food: canned tuna flavor\n- Last checkup: 2026-03-14\n\n## Yeti\n- Vet: Dr. Okonkwo at Prairie Paws\n- Food: puppy chow soaked in water\n- Favorite spot: shady side of the yard\n- Age: 12\n\n## Sparrow\n- Vet: Bayou Animal Wellness\n- Kind: tuxedo cat",
+  "food-log.md": "# Food log\nWhat I eat each day, with times.\n\n## 2025-12-30\n- key lime pie slice\n\n## 2025-12-31\n- toast with jam\n- jambalaya with andouille\n\n## 2026-01-02\n- black coffee and a glazed donut\n- baked potato with chives\n\n## 2026-01-04\n- onion rings and a milkshake\n\n## 2026-01-05\n- bowl of grapes\n\n## 2026-01-06\n- leftover turkey and stuffing\n\n## 2026-01-07\n- onion rings and a milkshake\n- vanilla ice cream cone\n\n## 2026-01-08\n- slice of banana bread\n- leftover lasagna\n\n## 2026-01-10\n- potato casserole\n- bowl of grapes\n\n## 2026-01-11\n- baked potato with chives\n\n## 2026-01-12\n- teriyaki chicken bowl\n- pretzels and a pear\n- half a grapefruit\n\n## 2026-01-13\n- clementine and a cheese stick\n\n## 2026-01-14\n- sesame noodles from the deli\n\n## 2026-01-15\n- leftover lasagna\n\n## 2026-01-16\n- shepherd's pie\n- buttered noodles\n\n## 2026-01-17\n- grilled chicken thighs with zucchini\n- toast with jam\n\n## 2026-01-19\n- leftover turkey and stuffing\n\n## 2026-01-20\n- tomato and mozzarella panini\n- slice of banana bread\n\n## 2026-01-21\n- watermelon wedges\n\n## 2026-01-22\n- snack-size bag of chips\n- scone and hot tea\n- baked potato with chives\n- slice of banana bread\n- candy bar from the vending machine\n\n## 2026-01-24\n- key lime pie slice\n\n## 2026-01-26\n- cheese omelet with peppers\n- banana on the way out the door\n\n## 2026-01-27\n- snack-size bag of chips\n\n## 2026-01-29\n- leftover lasagna\n- fried catfish with hush puppies\n- peach crisp with cream\n\n## 2026-01-31\n- sloppy joes\n\n## 2026-02-01\n- fruit cup from the cafeteria\n\n## 2026-02-03\n- corn on the cob at the fair\n- teriyaki chicken bowl\n\n## 2026-02-04\n- bowl of grapes\n- veggie burger with pickles\n\n## 2026-02-05\n- roast beef on a kaiser roll\n- potato casserole\n- corn on the cob at the fair\n- half a grapefruit\n\n## 2026-02-06\n- pork chops with applesauce\n- vegetable lo mein\n\n## 2026-02-07\n- onion rings and a milkshake\n\n## 2026-02-08\n- chicken wings on game night\n\n## 2026-02-10\n- toast with jam\n\n## 2026-02-12\n- onion rings and a milkshake\n\n## 2026-02-13\n- bean and cheese nachos\n- tomato and mozzarella panini\n- buttered noodles\n\n## 2026-02-14\n- potato casserole\n- fried catfish with hush puppies\n- pretzels and a pear\n\n## 2026-02-16\n- chicken wings on game night\n\n## 2026-02-17\n- sloppy joes\n\n## 2026-02-18\n- cheese omelet with peppers\n\n## 2026-02-19\n- latte and a blueberry muffin\n\n## 2026-02-20\n- bean and cheese nachos\n\n## 2026-02-21\n- pork fried rice takeout\n\n## 2026-02-22\n- pretzels and a pear\n\n## 2026-02-23\n- teriyaki chicken bowl\n\n## 2026-02-24\n- pretzels and a pear\n- pork fried rice takeout\n\n## 2026-02-25\n- spring rolls with peanut sauce\n\n## 2026-02-26\n- peach crisp with cream\n\n## 2026-02-27\n- teriyaki chicken bowl\n- ham and swiss on a roll\n- baked cod with lemon\n- onion rings and a milkshake\n\n## 2026-02-28\n- garden salad with vinaigrette\n\n## 2026-03-01\n- chicken wings on game night\n\n## 2026-03-03\n- shepherd's pie\n- scone and hot tea\n- toast with jam\n- sesame noodles from the deli\n\n## 2026-03-04\n- pork fried rice takeout\n\n## 2026-03-06\n- veggie burger with pickles\n\n## 2026-03-08\n- latte and a blueberry muffin\n\n## 2026-03-09\n- leftover turkey and stuffing\n\n## 2026-03-11\n- baked cod with lemon\n\n## 2026-03-12\n- sloppy joes\n\n## 2026-03-13\n- pretzels and a pear\n- bean and cheese nachos\n- steamed rice and vegetables\n- chicken wings on game night\n\n## 2026-03-14\n- teriyaki chicken bowl\n\n## 2026-03-16\n- scone and hot tea\n\n## 2026-03-17\n- garden salad with vinaigrette\n\n## 2026-03-18\n- half a grapefruit\n\n## 2026-03-19\n- steamed rice and vegetables\n- cheese omelet with peppers\n- garden salad with vinaigrette\n- baked cod with lemon\n\n## 2026-03-20\n- teriyaki chicken bowl\n- pretzels and a pear\n\n## 2026-03-21\n- half a grapefruit\n- black coffee and a glazed donut\n\n## 2026-03-22\n- key lime pie slice\n\n## 2026-03-23\n- slice of banana bread\n\n## 2026-03-24\n- buttered noodles\n\n## 2026-03-25\n- candy bar from the vending machine\n- scone and hot tea\n- clementine and a cheese stick\n\n## 2026-03-26\n- slice of banana bread\n- leftover turkey and stuffing\n- vanilla ice cream cone\n- bowl of grapes\n- black coffee and a glazed donut\n\n## 2026-03-27\n- beef jerky on the road\n- grilled chicken thighs with zucchini\n\n## 2026-03-28\n- sliced cucumbers with dill dip\n- cheese omelet with peppers\n- candy bar from the vending machine\n\n## 2026-03-29\n- black coffee and a glazed donut\n- garden salad with vinaigrette\n- bowl of grapes\n\n## 2026-03-30\n- onion rings and a milkshake\n\n## 2026-04-01\n- sliced cucumbers with dill dip\n\n## 2026-04-02\n- vanilla ice cream cone\n- leftover turkey and stuffing\n\n## 2026-04-03\n- beef jerky on the road\n- half a grapefruit\n\n## 2026-04-04\n- black coffee and a glazed donut\n\n## 2026-04-05\n- handful of cashews\n\n## 2026-04-07\n- baked potato with chives\n- pork chops with applesauce\n- grilled chicken thighs with zucchini\n\n## 2026-04-09\n- latte and a blueberry muffin\n- roast beef on a kaiser roll\n\n## 2026-04-10\n- toast with jam\n\n## 2026-04-12\n- pretzels and a pear\n\n## 2026-04-14\n- steamed rice and vegetables\n- ham and swiss on a roll\n- tomato and mozzarella panini\n\n## 2026-04-15\n- bean and cheese nachos\n- sloppy joes\n\n## 2026-04-17\n- toast with jam\n- chicken wings on game night\n\n## 2026-04-19\n- snack-size bag of chips\n- veggie burger with pickles\n- veggie burger with pickles\n\n## 2026-04-20\n- teriyaki chicken bowl\n- onion rings and a milkshake\n\n## 2026-04-21\n- leftover lasagna\n- slice of banana bread\n- tomato and mozzarella panini\n\n## 2026-04-22\n- leftover turkey and stuffing\n\n## 2026-04-24\n- half a grapefruit\n- leftover turkey and stuffing\n\n## 2026-04-25\n- shepherd's pie\n\n## 2026-04-26\n- toast with jam\n\n## 2026-04-27\n- vanilla ice cream cone\n\n## 2026-04-28\n- tomato and mozzarella panini\n\n## 2026-04-29\n- key lime pie slice\n\n## 2026-04-30\n- onion rings and a milkshake\n\n## 2026-05-01\n- fruit cup from the cafeteria\n- snack-size bag of chips\n- bean and cheese nachos\n- potato casserole\n\n## 2026-05-02\n- peach crisp with cream\n\n## 2026-05-04\n- grilled chicken thighs with zucchini\n\n## 2026-05-05\n- sloppy joes\n- shepherd's pie\n\n## 2026-05-07\n- veggie burger with pickles\n- corn on the cob at the fair\n\n## 2026-05-08\n- bowl of grapes\n\n## 2026-05-09\n- pretzels and a pear\n\n## 2026-05-10\n- vanilla ice cream cone\n\n## 2026-05-12\n- peach crisp with cream\n\n## 2026-05-14\n- toast with jam\n\n## 2026-05-15\n- baked cod with lemon\n\n## 2026-05-16\n- clementine and a cheese stick\n\n## 2026-05-18\n- banana on the way out the door\n- tomato and mozzarella panini\n\n## 2026-05-19\n- clementine and a cheese stick\n- half a grapefruit\n\n## 2026-05-20\n- clementine and a cheese stick\n\n## 2026-05-21\n- pork chops with applesauce\n- chicken wings on game night\n- pork chops with applesauce\n\n## 2026-05-22\n- vegetable lo mein\n\n## 2026-05-24\n- pork fried rice takeout\n- handful of cashews\n\n## 2026-05-25\n- steamed rice and vegetables\n\n## 2026-05-26\n- scone and hot tea\n- watermelon wedges\n\n## 2026-05-27\n- spring rolls with peanut sauce\n- cheese omelet with peppers\n\n## 2026-05-28\n- latte and a blueberry muffin\n\n## 2026-05-30\n- scone and hot tea\n- watermelon wedges\n- garden salad with vinaigrette\n\n## 2026-05-31\n- sliced cucumbers with dill dip\n\n## 2026-06-01\n- toast with jam\n\n## 2026-06-02\n- corn on the cob at the fair\n\n## 2026-06-04\n- snack-size bag of chips\n\n## 2026-06-06\n- key lime pie slice\n\n## 2026-06-07\n- black coffee and a glazed donut\n- grilled chicken thighs with zucchini\n- grilled chicken thighs with zucchini\n- handful of cashews\n\n## 2026-06-09\n- bean and cheese nachos\n- scone and hot tea\n\n## 2026-06-10\n- buttered noodles\n\n## 2026-06-11\n- snack-size bag of chips\n\n## 2026-06-12\n- fruit cup from the cafeteria\n- pretzels and a pear\n\n## 2026-06-13\n- grilled chicken thighs with zucchini\n- veggie burger with pickles\n\n## 2026-06-14\n- ham and swiss on a roll\n\n## 2026-06-16\n- fruit cup from the cafeteria\n\n## 2026-06-17\n- pork fried rice takeout\n\n## 2026-06-18\n- cheese omelet with peppers\n- latte and a blueberry muffin\n- slice of banana bread\n- clementine and a cheese stick\n- key lime pie slice\n- potato casserole\n\n## 2026-06-20\n- snack-size bag of chips\n- steamed rice and vegetables\n\n## 2026-06-21\n- corn on the cob at the fair\n- pork chops with applesauce\n- latte and a blueberry muffin\n\n## 2026-06-22\n- peach crisp with cream\n\n## 2026-06-23\n- half a grapefruit\n- black coffee and a glazed donut\n\n## 2026-06-24\n- handful of cashews\n\n## 2026-06-26\n- handful of cashews\n\n## 2026-06-28\n- potato casserole\n\n## 2026-06-29\n- pretzels and a pear\n- spring rolls with peanut sauce\n\n## 2026-06-30\n- leftover lasagna\n- banana on the way out the door\n- fried catfish with hush puppies\n- peach crisp with cream\n- veggie burger with pickles\n\n## 2026-07-02\n- grilled chicken thighs with zucchini\n- peach crisp with cream\n\n## 2026-07-03\n- baked cod with lemon\n\n## 2026-07-04\n- steamed rice and vegetables\n\n## 2026-07-05\n- scone and hot tea\n- grilled chicken thighs with zucchini\n\n## 2026-07-06\n- snack-size bag of chips\n- bowl of grapes\n\n## 2026-07-07\n- latte and a blueberry muffin\n- vegetable lo mein\n\n## 2026-07-08\n- tomato and mozzarella panini\n\n## 2026-07-09\n- sliced cucumbers with dill dip\n\n## 2026-07-10\n- teriyaki chicken bowl\n\n## 2026-07-11\n- bowl of grapes\n\n## 2026-07-12\n- baked cod with lemon\n- vanilla ice cream cone\n\n## 2026-07-13\n- fruit cup from the cafeteria\n- peach crisp with cream\n\n## 2026-07-15\n- slice of banana bread\n\n## 2026-07-16\n- roast beef on a kaiser roll\n\n## 2026-07-17\n- teriyaki chicken bowl\n\n## 2026-07-18\n- snack-size bag of chips\n\n## 2026-07-20\n- handful of cashews\n\n## 2026-07-21\n- potato casserole\n- spring rolls with peanut sauce\n- half a grapefruit\n\n## 2026-07-22\n- black coffee and a glazed donut\n\n## 2026-07-24\n- tomato and mozzarella panini\n\n## 2026-07-25\n- teriyaki chicken bowl\n- pork fried rice takeout\n\n## 2026-07-26\n- beef jerky on the road\n- candy bar from the vending machine\n\n## 2026-07-27\n- roast beef on a kaiser roll\n- baked potato with chives\n\n## 2026-07-28\n- ham and swiss on a roll\n- black coffee and a glazed donut\n\n## 2026-07-29\n- beef jerky on the road\n- buttered noodles\n\n## 2026-07-30\n- spring rolls with peanut sauce\n\n## 2026-07-31\n- handful of cashews\n- pretzels and a pear\n- toast with jam\n- spring rolls with peanut sauce\n\n## 2026-08-01\n- spring rolls with peanut sauce\n- teriyaki chicken bowl\n- handful of cashews\n- chicken wings on game night\n\n## 2026-08-02\n- garden salad with vinaigrette\n- tomato and mozzarella panini\n\n## 2026-08-03\n- fruit cup from the cafeteria\n\n## 2026-08-04\n- spring rolls with peanut sauce\n\n## 2026-08-06\n- buttered noodles\n\n## 2026-08-07\n- scone and hot tea\n\n## 2026-08-08\n- bowl of grapes\n\n## 2026-08-10\n- cheese omelet with peppers\n\n## 2026-08-11\n- vanilla ice cream cone\n- garden salad with vinaigrette\n- spring rolls with peanut sauce\n\n## 2026-08-13\n- cheese omelet with peppers\n- scone and hot tea\n\n## 2026-08-14\n- pork chops with applesauce\n\n## 2026-08-15\n- sesame noodles from the deli\n- peach crisp with cream\n\n## 2026-08-16\n- candy bar from the vending machine\n\n## 2026-08-17\n- leftover turkey and stuffing\n\n## 2026-08-19\n- watermelon wedges\n\n## 2026-08-20\n- key lime pie slice\n\n## 2026-08-21\n- teriyaki chicken bowl\n\n## 2026-08-22\n- fried catfish with hush puppies\n\n## 2026-08-23\n- sliced cucumbers with dill dip\n\n## 2026-08-24\n- baked cod with lemon\n- handful of cashews\n\n## 2026-08-25\n- latte and a blueberry muffin\n\n## 2026-08-26\n- scone and hot tea\n- beef jerky on the road\n- bean and cheese nachos\n\n## 2026-08-27\n- pork fried rice takeout\n\n## 2026-08-29\n- sloppy joes\n- half a grapefruit\n\n## 2026-08-30\n- pork chops with applesauce\n\n## 2026-08-31\n- grilled chicken thighs with zucchini\n\n## 2026-09-01\n- clementine and a cheese stick\n\n## 2026-09-02\n- fruit cup from the cafeteria\n\n## 2026-09-03\n- latte and a blueberry muffin\n- shepherd's pie\n\n## 2026-09-04\n- chicken wings on game night\n- fruit cup from the cafeteria\n\n## 2026-09-05\n- spring rolls with peanut sauce\n- handful of cashews\n\n## 2026-09-06\n- steamed rice and vegetables\n- pork fried rice takeout\n\n## 2026-09-07\n- potato casserole\n- onion rings and a milkshake\n\n## 2026-09-08\n- vegetable lo mein\n\n## 2026-09-09\n- roast beef on a kaiser roll\n- baked potato with chives\n\n## 2026-09-10\n- leftover turkey and stuffing\n\n## 2026-09-12\n- corn on the cob at the fair\n- beef jerky on the road\n- watermelon wedges\n\n## 2026-09-13\n- baked cod with lemon\n- teriyaki chicken bowl\n- bowl of grapes\n\n## 2026-09-14\n- latte and a blueberry muffin\n\n## 2026-09-15\n- cheese omelet with peppers\n\n## 2026-09-16\n- tomato and mozzarella panini\n- shepherd's pie\n- bean and cheese nachos\n- latte and a blueberry muffin\n\n## 2026-09-18\n- corn on the cob at the fair\n- sesame noodles from the deli\n- ham and swiss on a roll\n\n## 2026-09-19\n- veggie burger with pickles\n\n## 2026-09-20\n- latte and a blueberry muffin\n\n## 2026-09-21\n- key lime pie slice\n- vanilla ice cream cone\n\n## 2026-09-22\n- steamed rice and vegetables\n\n## 2026-09-23\n- buttered noodles\n\n## 2026-09-25\n- tomato and mozzarella panini\n- corn on the cob at the fair\n\n## 2026-09-26\n- ham and swiss on a roll\n- ham and swiss on a roll\n- key lime pie slice\n- latte and a blueberry muffin\n\n## 2026-09-27\n- onion rings and a milkshake\n- grilled chicken thighs with zucchini\n- latte and a blueberry muffin\n\n## 2026-09-28\n- spring rolls with peanut sauce\n\n## 2026-09-29\n- shepherd's pie\n\n## 2026-10-01\n- fruit cup from the cafeteria\n- ham and swiss on a roll\n\n## 2026-10-02\n- shepherd's pie\n\n## 2026-10-03\n- bowl of grapes\n- cheese omelet with peppers\n\n## 2026-10-04\n- peach crisp with cream\n\n## 2026-10-06\n- vanilla ice cream cone\n- candy bar from the vending machine\n\n## 2026-10-08\n- clementine and a cheese stick\n- toast with jam\n- onion rings and a milkshake\n- bean and cheese nachos\n- potato casserole\n- ham and swiss on a roll\n- tomato and mozzarella panini\n\n## 2026-10-09\n- roast beef on a kaiser roll\n\n## 2026-10-10\n- pretzels and a pear\n- handful of cashews\n- banana on the way out the door\n- shepherd's pie\n\n## 2026-10-12\n- roast beef on a kaiser roll\n\n## 2026-10-13\n- banana on the way out the door\n\n## 2026-10-14\n- steamed rice and vegetables\n\n## 2026-10-15\n- toast with jam\n\n## 2026-10-17\n- leftover turkey and stuffing\n\n## 2026-10-18\n- buttered noodles\n\n## 2026-10-20\n- latte and a blueberry muffin\n- half a grapefruit\n\n## 2026-10-22\n- candy bar from the vending machine\n\n## 2026-10-23\n- shepherd's pie\n- leftover lasagna\n- spring rolls with peanut sauce\n- steamed rice and vegetables\n- sloppy joes\n\n## 2026-10-25\n- chicken wings on game night\n\n## 2026-10-26\n- roast beef on a kaiser roll\n\n## 2026-10-27\n- ham and swiss on a roll\n\n## 2026-10-29\n- ham and swiss on a roll\n- veggie burger with pickles\n- shepherd's pie\n\n## 2026-10-30\n- steamed rice and vegetables\n\n## 2026-10-31\n- bean and cheese nachos\n- spring rolls with peanut sauce\n\n## 2026-11-01\n- tomato and mozzarella panini\n\n## 2026-11-03\n- onion rings and a milkshake\n\n## 2026-11-04\n- garden salad with vinaigrette\n\n## 2026-11-05\n- veggie burger with pickles\n- sliced cucumbers with dill dip\n- peach crisp with cream\n- leftover lasagna\n\n## 2026-11-07\n- baked potato with chives\n- watermelon wedges\n\n## 2026-11-08\n- cheese omelet with peppers\n- roast beef on a kaiser roll\n- tomato and mozzarella panini\n- pork fried rice takeout\n- leftover turkey and stuffing\n\n## 2026-11-10\n- half a grapefruit\n- fried catfish with hush puppies\n\n## 2026-11-11\n- pork fried rice takeout\n\n## 2026-11-12\n- banana on the way out the door\n\n## 2026-11-13\n- chicken wings on game night\n\n## 2026-11-14\n- sloppy joes\n\n## 2026-11-15\n- chicken wings on game night\n\n## 2026-11-17\n- sloppy joes\n- watermelon wedges\n- snack-size bag of chips\n\n## 2026-11-18\n- half a grapefruit\n\n## 2026-11-19\n- corn on the cob at the fair\n\n## 2026-11-20\n- roast beef on a kaiser roll\n- veggie burger with pickles\n\n## 2026-11-21\n- pork fried rice takeout\n\n## 2026-11-22\n- spring rolls with peanut sauce\n\n## 2026-11-23\n- teriyaki chicken bowl\n\n## 2026-11-24\n- veggie burger with pickles\n\n## 2026-11-26\n- half a grapefruit\n- shepherd's pie\n\n## 2026-11-27\n- black coffee and a glazed donut\n- slice of banana bread\n- watermelon wedges\n\n## 2026-11-28\n- leftover turkey and stuffing\n\n## 2026-11-29\n- key lime pie slice\n\n## 2026-11-30\n- vegetable lo mein\n- snack-size bag of chips\n- sloppy joes\n- vanilla ice cream cone\n- candy bar from the vending machine\n- veggie burger with pickles\n\n## 2026-12-01\n- sliced cucumbers with dill dip\n- bowl of grapes\n- sloppy joes\n\n## 2026-12-02\n- roast beef on a kaiser roll\n- key lime pie slice\n- pretzels and a pear\n- sesame noodles from the deli\n\n## 2026-12-04\n- snack-size bag of chips\n\n## 2026-12-05\n- roast beef on a kaiser roll\n\n## 2026-12-06\n- clementine and a cheese stick\n\n## 2026-12-07\n- spring rolls with peanut sauce\n\n## 2026-12-08\n- candy bar from the vending machine\n- scone and hot tea\n- watermelon wedges\n\n## 2026-12-09\n- roast beef on a kaiser roll\n- bean and cheese nachos\n- leftover lasagna\n\n## 2026-12-10\n- garden salad with vinaigrette\n\n## 2026-12-11\n- handful of cashews\n- chicken wings on game night\n\n## 2026-12-12\n- steamed rice and vegetables\n\n## 2026-12-14\n- teriyaki chicken bowl\n\n## 2026-12-16\n- bean and cheese nachos\n\n## 2026-12-18\n- roast beef on a kaiser roll\n\n## 2026-12-20\n- shepherd's pie\n\n## 2026-12-21\n- chicken wings on game night\n- spring rolls with peanut sauce\n- garden salad with vinaigrette\n\n## 2026-12-22\n- vanilla ice cream cone\n- bowl of grapes\n\n## 2026-12-23\n- leftover lasagna\n\n## 2026-12-24\n- snack-size bag of chips\n\n## 2026-12-26\n- toast with jam\n\n## 2026-12-28\n- sesame noodles from the deli\n- ham and swiss on a roll\n\n## 2026-12-29\n- tomato and mozzarella panini\n\n## 2026-12-30\n- bean and cheese nachos\n\n## 2026-12-31\n- pork chops with applesauce",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n## 2026-12-28\n- debris pickup after the storm\n\n## 2026-12-29\n- small cleanup by the shed\n- watering the new plantings\n\n## 2026-12-31\n- hose untangling and watering\n- glove and tool shopping",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\nFolding chairs: Garage, hanging on the back wall\nPhoto albums: Office bookcase, lowest shelf\nExtra blankets: Chest at the foot of the guest bed\nDog leash: Entryway bench\nTax records: Desk, right side drawer\nStamps and envelopes: Kitchen desk organizer\nVacuum bags: Type C, hall closet\nGrill propane: Spare tank beside the shed\nGarden tools: Shed, pegboard on the right\nSpare light bulbs: Laundry cabinet, second shelf\nHoliday decorations: Attic, red totes on the right\nOven self-clean: Takes three hours, open a window",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n- 2026-12-17 6:30 AM: cleanup of the ending, 5 min\n- 2026-12-17 4:30 PM: noodling around, 10 min\n- 2026-12-19 8:20 AM: late practice kept quiet, 55 min\n- 2026-12-20 8:00 AM: posture and hand position, 40 min\n- 2026-12-20 11:25 AM: old pieces from memory, 75 min\n- 2026-12-21 11:25 AM: practice with headphones on, 60 min\n- 2026-12-21 1:10 PM: bridge section again, 85 min\n- 2026-12-22 8:00 PM: playing for fun, 55 min\n- 2026-12-23 9:05 PM: practice in the garage, 30 min\n- 2026-12-25 8:40 AM: intonation work, 5 min\n- 2026-12-26 12:40 PM: playing for fun, 35 min\n- 2026-12-27 6:45 PM: timing work, 5 min\n- 2026-12-28 6:20 AM: listening back to my own playing, 85 min\n- 2026-12-29 11:40 AM: first try at a new song, 60 min\n- 2026-12-31 7:15 AM: practice with headphones on, 5 min\n- 2026-12-31 7:30 AM: favorite songs with no plan, 10 min\n- 2027-01-01 6:21 AM: ear training with intervals, 50 min\n- 2027-01-01 7:42 AM: bagpipe chanter practice, 35 min\n- 2027-01-01 8:02 AM: chromatic scale with hands together, 15 min",
+  "repairs.md": "# Repairs\nRunning list of repairs to make.\n\n1. stain picnic table\n2. organize tool bench\n3. hang new curtain rod in den\n4. wash exterior windows\n5. replace burnt-out lamp bulb\n6. reglue loose wallpaper seam\n7. restock spare fuses\n8. replace hallway night-light\n9. tighten loose chair screws\n10. touch up wall paint in den\n11. tighten loose curtain bracket\n12. paint over water stain on ceiling\n13. pull weeds along foundation\n14. add felt pads to chair legs\n15. rehang fallen pantry shelf",
+  "travel-checklist.md": "# Travel checklist\nChecklist of things to pack for travel.\n\n1. duct tape\n2. printed hotel confirmation\n3. t-shirts\n4. matches\n5. bug spray\n6. bug spray\n7. tissues\n8. printed hotel confirmation",
+  "weigh-ins.md": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2026-12-23 | 141.6 |\n| 2026-12-25 | 141.0 |\n| 2026-12-27 | 141.0 |\n| 2026-12-29 | 140.4 |\n| 2026-12-30 | 140.4 |\n| 2026-12-31 | 140.6 |",
+  "workplace-info.md": "# Workplace Info\nWho approves what, when things are due and where to go.\n\n**Lost and found**\nFront desk drawer\n\n**Smoking area**\nPicnic table past the dock\n\n**Anniversary awards**\nGiven at the staff meeting\n\n**Name tags**\nOrdered through the supply clerk\n\n**Microwave**\nTwo in the break room\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Bus pass**\nDiscount through human resources\n\n**Business cards**\nOrder form on the intranet\n\n**Recycling**\nBlue bins by each printer\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Water cooler**\nJugs swapped by facilities\n\n**Vending machine**\nRefunds from the receptionist\n\n**Org chart**\nOn the intranet home page\n\n**Flu shots**\nClinic visits each October\n\n**Company picnic**\nLate summer at the county park\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Birthday cards**\nCirculated by the receptionist"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-01T07:56",
+   "block": "log-explicit-date",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "unsure",
+   "intent": "On December 21 (that is 2026-12-21, within the past six weeks) the user had or did this meal: waffles with whipped cream. They name the month and the day, not the year, and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "waffles",
+    [
+     "December 21",
+     "Dec 21"
+    ]
+   ],
+   "avoid": [
+    "food-log.md"
+   ],
+   "fixed": false,
+   "text": "It's been so grey all week, I think the sun has just given up on us. Oh, and I ate waffles with whipped cream on December 21, if that's worth mentioning.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"waffles\"",
+     "w": 3,
+     "file": "food-log.md",
+     "has": [
+      "waffles"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "waffles sits under the heading 2026-12-21",
+     "w": 2,
+     "file": "food-log.md",
+     "heading": [
+      "2026-12-21"
+     ],
+     "has": [
+      "waffles"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of food-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "food-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "food-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-log.md 1064-1067"
+    },
+    {
+     "call": "insert food-log.md 1067",
+     "body": "- waffles with whipped cream"
+    },
+    {
+     "echo": "Saved to your food log: waffles with whipped cream, Monday 2026-12-21."
+    }
+   ],
+   "plain": "On December 21 I had this, please log it: waffles with whipped cream.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-01T08:26",
+   "block": "save-if-present",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "unsure",
+   "intent": "The user gives this meal, which was on December 31, 2025 (2025-12-31); they give no clock time: jambalaya with andouille. They are not sure whether it is already written down, and want it recorded only if it is not. It is there already, in the right file, which the message does not name or describe.",
+   "include": [
+    "jambalaya",
+    [
+     "2025-12-31",
+     "December 31",
+     "Dec 31",
+     "Dec. 31",
+     "31 December",
+     "12/31"
+    ],
+    "2025"
+   ],
+   "avoid": [
+    "food-log.md"
+   ],
+   "fixed": false,
+   "text": "Not sure I ever told you this, but I ate jambalaya with andouille on December 31, 2025. I think I might have, if that makes sense.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "food-log.md",
+     "has": [
+      "jambalaya"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of food-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "food-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "food-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was added or changed",
+     "w": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search jambalaya"
+    },
+    {
+     "echo": "That's already in your food log: jambalaya with andouille."
+    }
+   ],
+   "plain": "If it's not there yet, record this for December 31, 2025: jambalaya with andouille.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-01T08:28",
+   "block": "dedupe-list",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "unsure",
+   "intent": "The user has noticed that some of their items are written down more than once and wants each kept only once. They do not say which ones. They refer to the file travel-checklist.md.",
+   "include": [
+    [
+     "twice",
+     "duplicate",
+     "double",
+     "more than once"
+    ],
+    "travel-checklist.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Go through travel-checklist.md and keep each item just once, since I think a few of them might be in there twice, if that makes sense.",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the list holds this only once: bug spray",
+     "w": 3,
+     "file": "travel-checklist.md",
+     "has": [
+      "bug spray"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "the list holds this only once: printed hotel confirmation",
+     "w": 3,
+     "file": "travel-checklist.md",
+     "has": [
+      "hotel confirmation"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "no other item was lost",
+     "w": 3,
+     "guard": true,
+     "file": "travel-checklist.md",
+     "has": [
+      [
+       "duct tape",
+       "t-shirts",
+       "matches",
+       "tissues"
+      ]
+     ],
+     "min": 4,
+     "max": 4
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "travel-checklist.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "read travel-checklist.md"
+    },
+    {
+     "call": "replace travel-checklist.md 4-11",
+     "body": "1. duct tape\n2. printed hotel confirmation\n3. t-shirts\n4. matches\n5. bug spray\n6. tissues"
+    },
+    {
+     "echo": "Removed the duplicates from your travel checklist: bug spray, printed hotel confirmation. Each is there once now."
+    }
+   ],
+   "plain": "Some of my items are written down twice in travel-checklist.md. Each should be there only once.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-01T08:35",
+   "block": "percentage",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "unsure",
+   "intent": "The user has a goal of 200 min (minutes) for today, and asks what percent of that goal today's practice sessions add up to. They state the goal, and none of the entries' numbers. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "200"
+    ],
+    "today",
+    [
+     "percent",
+     "%"
+    ]
+   ],
+   "avoid": [
+    "practice-journal.md"
+   ],
+   "fixed": false,
+   "text": "This drizzle doesn't seem to want to stop, I think it's been going since dawn. Oh, and I was aiming for 200 min of practice today, so I guess I'm wondering what percent of that I've actually reached.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the percentage, about 50.0",
+     "w": 3,
+     "has": [
+      [
+       "50",
+       "50.0",
+       "50.00",
+       "50.000"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-01-01"
+    },
+    {
+     "call": "calc (50 + 35 + 15) / 200 * 100"
+    },
+    {
+     "echo": "Today's total in your practice journal is 100 min, which is 50.0% of 200 min."
+    }
+   ],
+   "plain": "My goal for today is 200 min. What percent of that have I reached?",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

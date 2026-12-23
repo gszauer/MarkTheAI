@@ -1,0 +1,288 @@
+{
+ "id": "m300-177",
+ "seed": 1850387513,
+ "now": "2026-03-10T19:45",
+ "plan": {
+  "trap": "none",
+  "voice": "upbeat",
+  "start_files": 0,
+  "length": 3,
+  "n_steps": 4,
+  "actual_files": 0,
+  "trap_step": 2,
+  "topics": [
+   "watch-list"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-10T19:45",
+   "block": "calc-no-files",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "upbeat",
+   "intent": "The user supposes a budget of 160 dollars, of which 40.75 and 43.00 would be used up. They ask how much would be left. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "160"
+    ],
+    [
+     "40.75"
+    ],
+    [
+     "43.00",
+     "43"
+    ]
+   ],
+   "avoid": [
+    "76.25"
+   ],
+   "fixed": false,
+   "text": "Daydreaming here! If I gave myself a budget of 160 dollars and 40.75 and 43.00 of it went out the door, I wonder how much I'd still have to play with!",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 76.25",
+     "w": 3,
+     "has": [
+      [
+       "76.25"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 160 - 40.75 - 43.00"
+    },
+    {
+     "echo": "That comes to 76.25."
+    }
+   ],
+   "plain": "Say I had a budget of 160 dollars and spent 40.75 and 43.00. How much would be left?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-10T19:55",
+   "block": "date-no-files",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "upbeat",
+   "intent": "The user asks how many days there are from the coming Monday (the first Monday after today) to 2026-07-17, which they say in words (July 17). No file is involved, and nothing is to be saved.",
+   "include": [
+    "Monday",
+    [
+     "2026-07-17",
+     "July 17",
+     "Jul 17",
+     "Jul. 17",
+     "17 July",
+     "7/17"
+    ]
+   ],
+   "avoid": [
+    "2026-03-16",
+    "March 16"
+   ],
+   "fixed": false,
+   "text": "Ooh, I wonder how many days there are between this coming Monday and July 17!",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days between the two dates, 123",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:123)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Mon"
+    },
+    {
+     "call": "date 2026-03-16 to 2026-07-17"
+    },
+    {
+     "echo": "The coming Monday is 2026-03-16. From then to 2026-07-17 is 123 days."
+    }
+   ],
+   "plain": "How many days are there from this coming Monday to July 17?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-10T21:15",
+   "block": "make-named",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "upbeat",
+   "intent": "The user wants a new file called queue.md for their titles, with this as its first entry: documentary about a spelling bee.",
+   "include": [
+    "queue.md",
+    "spelling bee"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Let's make a brand new file named queue.md for my titles, and its first entry should read: documentary about a spelling bee!",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "queue.md exists",
+     "w": 3,
+     "file": "queue.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "queue.md"
+    },
+    {
+     "type": "line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "file": "queue.md",
+     "has": [
+      "spelling bee"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make queue.md",
+     "body": "# Queue\nShows and films queued up to watch.\n\n1. documentary about a spelling bee"
+    },
+    {
+     "echo": "Created queue.md and added: documentary about a spelling bee."
+    }
+   ],
+   "plain": "Create queue.md for my titles and put this in it: documentary about a spelling bee.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-10T22:48",
+   "block": "is-saved-no",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "upbeat",
+   "intent": "The user asks whether this title is already written down: drama about a fading country singer. They are not sure. It is not. They only ask; they do not ask for it to be saved. The place to look is the right file, which the message does not name or describe.",
+   "include": [
+    "country singer"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Twangy old tunes are on the radio this afternoon and I love it! Now that drama about a fading country singer is stuck in my head. Did I ever tell you I wanted to watch that one, or is it news to you?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says no, it is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10,
+     "loosened": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search country singer"
+    },
+    {
+     "echo": "No, drama about a fading country singer is not in your queue."
+    }
+   ],
+   "plain": "Did I already write down drama about a fading country singer?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

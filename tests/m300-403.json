@@ -1,0 +1,87 @@
+{
+ "id": "m300-403",
+ "now": "2027-01-27T12:27",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a signal engineer on the railways",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "hallway-jobs.md": "# Hallway jobs\nMeasurements and bits to pick up for the hall at home in Spondon.\n\n- Back door recess, side to side: 86 cm.\n- Leave room for the skirting when choosing a shoe bench.\n- Take the brass hook to Patel's to match the screws.\n- Jo wants to keep the peg nearest the kitchen for her work bag.",
+  "signals-week.md": "# Signals week\nMy reminders for the signalling team at Derby this week.\n\n- 2027-01-27, 8:30 AM: tea with Imran before the handover.\n- Ask Beth for a fresh copy of the site drawings.\n- Pick up my spare gloves from the drying room.\n- Leave the borrowed locker key in an envelope marked Sam Pritchard."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-27T12:27",
+   "block": "find-gap",
+   "level": 2,
+   "text": "How wide was the alcove by the back door again?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives 86 cm",
+     "w": 3,
+     "has": [
+      "86 cm"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search alcove"
+    },
+    {
+     "call": "find width of the nook beside the rear entrance"
+    },
+    {
+     "echo": "Back door recess, side to side: 86 cm."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- Back door recess, side to side: 86 cm.",
+  "question_word": "alcove",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "width of the nook beside the rear entrance"
+ }
+}

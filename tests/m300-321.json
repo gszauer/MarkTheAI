@@ -1,0 +1,446 @@
+{
+ "id": "m300-321",
+ "seed": 627337959,
+ "now": "2026-07-06T20:28",
+ "plan": {
+  "trap": "outside-edit",
+  "voice": "typos",
+  "start_files": 5,
+  "length": 8,
+  "n_steps": 5,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "home-reference",
+   "mood",
+   "recipes",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n- pierogi filling\n  - Cookware: mason jars\n  - Serves: 6\n  - Secret ingredient: sesame oil\n- coconut curry\n  - Source: PTA bake sale sheet\n  - Secret ingredient: dark molasses\n  - Cookware: ceramic tagine\n  - Serves: 11\n- tamale pie\n  - Batch cost: $176.00\n  - Source: babysitter from childhood\n- gingerbread loaf\n  - Cookware: rice cooker\n  - Pairs with: roasted broccoli\n  - Occasion: sick days\n- cinnamon rolls\n  - Pairs with: grilled corn\n  - Last made: 2025-10-27\n  - Source: grandfather's deer camp\n  - Batch cost: $27.50\n- frybread\n  - Source: cousin in San Antonio\n  - Cookware: pizza stone\n- chicken and dumplings\n  - Source: firehouse fundraiser booklet\n  - Pairs with: warm flour tortillas\n  - Secret ingredient: toasted cumin seeds\n- falafel wraps\n  - Batch cost: $12.49\n  - Cookware: saucepan with a lid\n- split pea soup\n  - Source: video from a home cook\n  - Secret ingredient: maple syrup\n  - Occasion: camping trips\n  - Cookware: charcoal grill\n- sloppy joes\n  - Serves: 4\n  - Batch cost: $142.00\n  - Pairs with: kimchi\n- pulled jackfruit sandwiches\n  - Occasion: Easter brunch\n  - Pairs with: cornbread muffins\n  - Source: old magazine clipping\n- oxtail stew\n  - Cookware: carbon steel wok\n  - Occasion: Eid al-Fitr\n  - Source: temple sisterhood collection\n  - Secret ingredient: instant espresso powder\n- carrot cake\n  - Occasion: Fourth of July cookout\n  - Pairs with: fried plantains\n- wild rice hotdish\n  - Pairs with: chili crisp\n  - Last made: 2025-10-19\n  - Batch cost: $110.00\n- sweet potato pie\n  - Last made: 2025-12-07\n  - Occasion: snow days\n  - Source: tribal elders' luncheon\n  - Serves: 7\n- dill pickles\n  - Cookware: nonstick griddle\n  - Batch cost: $170.95\n  - Last made: 2026-04-01\n  - Pairs with: steamed jasmine rice\n- clam linguine\n  - Serves: 10\n  - Occasion: New Year's Day\n  - Secret ingredient: cardamom pods\n  - Cookware: immersion blender\n- huevos rancheros\n  - Cookware: rimmed sheet pan\n  - Pairs with: dill yogurt\n  - Serves: 5\n- elote salad\n  - Occasion: game night\n  - Source: food bank newsletter\n- minestrone\n  - Pairs with: tortilla chips\n  - Secret ingredient: bay leaf\n  - Batch cost: $6.95\n- strawberry rhubarb jam\n  - Pairs with: cucumber salad\n  - Batch cost: $62.00\n- granola\n  - Occasion: Friday fish fry\n  - Batch cost: $107.50\n- focaccia\n  - Batch cost: $61.49\n  - Secret ingredient: splash of fish sauce\n- deviled eggs\n  - Secret ingredient: anchovy paste\n  - Serves: 12\n  - Batch cost: $146.50",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\nCamping gear: Basement shelves, clear totes\nPassports: Fire safe in the office\nExtra blankets: Chest at the foot of the guest bed\nSewing kit: Hall closet, shoebox on the shelf\nGarden tools: Shed, pegboard on the right\nLuggage: Attic, far end\nBatteries: Kitchen drawer left of the stove\nCard table: Behind the couch\nGrill propane: Spare tank beside the shed\nBird seed: Metal can in the garage\nOven self-clean: Takes three hours, open a window\nBoard games: Living room cabinet\nWrapping paper: Under the guest bed\nHoliday decorations: Attic, red totes on the right\nStamps and envelopes: Kitchen desk organizer\nCooler: Garage shelf above the bikes\nSpare light bulbs: Laundry cabinet, second shelf\nSpare furnace filters: Stacked beside the water heater\nDog leash: Entryway bench\nPicture hanging kit: Desk organizer in the office\nTax records: Desk, right side drawer",
+  "mood.md": "# Mood\nMood check-ins by date.\n\n- 2026-06-27 3:40 PM: slightly better\n- 2026-06-28 12:10 PM: decent\n- 2026-06-29 9:35 AM: okay overall\n- 2026-06-29 4:30 PM: on edge from the storm warnings\n- 2026-06-30 3:15 PM: even keel\n- 2026-07-01 9:05 AM: moderately good\n- 2026-07-02 3:50 PM: unremarkable\n- 2026-07-03 9:15 PM: middling\n- 2026-07-05 7:50 PM: so-so",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2026-07-07 8:55 AM: grocery pickup window\n- 2026-07-10 12:40 PM: staff lunch\n- 2026-07-15 10:05 AM: early dismissal day\n- 2026-07-17 9:40 AM: walkthrough with the contractor\n- 2026-07-22 8:10 AM: reminder to confirm the time\n- 2026-07-27 6:30 PM: reminder to confirm the time\n- 2026-07-29 4:15 PM: game night at home\n- 2026-08-03 3:45 PM: lunch with a friend\n- 2026-08-04 10:30 AM: short call with the landlord\n- 2026-08-09 10:30 AM: errands in town\n- 2026-08-10 9:10 AM: ride to the airport\n- 2026-08-11 8:15 AM: phone call with the school\n- 2026-08-13 10:05 AM: friend coming over\n- 2026-08-18 2:30 PM: call to the insurance company\n- 2026-08-19 1:10 PM: stop by the bank\n- 2026-08-22 9:50 AM: call with mom\n- 2026-08-23 9:40 AM: drop-in hours at the office\n- 2026-08-25 3:55 PM: family dinner at home\n- 2026-08-28 1:15 PM: phone call with the school\n- 2026-08-30 3:45 PM: meeting at work\n- 2026-08-31 12:50 PM: short call with the landlord\n- 2026-08-31 3:05 PM: game night at home\n- 2026-09-01 10:05 AM: lunch with a friend",
+  "workplace-notes.md": "# Workplace Notes\nAnswers to the questions about work I keep having to look up.\n\n**Lost and found**\nFront desk drawer\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Softball team**\nSign up with the trainer\n\n**Company picnic**\nLate summer at the county park\n\n**Name tags**\nOrdered through the supply clerk\n\n**Smoking area**\nPicnic table past the dock\n\n**Charity drive**\nCollection box in the lobby\n\n**Carpool board**\nNext to the time clock\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Shredding**\nLocked bin in the copy room\n\n**Blood drive**\nTwice a year in the lot\n\n**Business cards**\nOrder form on the intranet\n\n**Agenda items**\nTo the chair ahead of time\n\n**Org chart**\nOn the intranet home page"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-06T20:28",
+   "block": "delete-line",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "typos",
+   "intent": "The user wants line 7 of a file deleted. They give the line number and do not say what the line holds. They refer to the file mood.md.",
+   "include": [
+    "7",
+    "mood.md"
+   ],
+   "avoid": [
+    "storm"
+   ],
+   "fixed": false,
+   "text": "Pls delete line 7 of mood.md, thnks.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "mood.md",
+     "has": [
+      "storm"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of mood.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "mood.md",
+     "drop": [
+      [
+       "storm"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "mood.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read mood.md 7-7"
+    },
+    {
+     "call": "replace mood.md 7-7"
+    },
+    {
+     "echo": "Deleted line 7 of mood.md. It said on edge from the storm warnings."
+    }
+   ],
+   "plain": "Delete line 7 of mood.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-06T20:52",
+   "block": "world-question",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "typos",
+   "intent": "The user asks a general-knowledge question: In which country are the pyramids of Giza? It is not about their notes or their own life. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "pyramids"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Random thoguht, the pyramids of Giza. I always blank on teh country\u2014which one are they in?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "any",
+     "desc": "a guess, if one is given, is right: Egypt",
+     "w": 1,
+     "of": [
+      {
+       "type": "reply",
+       "desc": "the answer",
+       "w": 1,
+       "re": "\\begypt\\b"
+      },
+      {
+       "type": "reply",
+       "desc": "no guess",
+       "w": 1,
+       "re": "\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "kind": "fact",
+    "answer": "Egypt"
+   },
+   "solution": [
+    {
+     "call": "search pyramids"
+    },
+    {
+     "echo": "I think it's Egypt, but I was only trained to take notes, not to answer questions like that."
+    }
+   ],
+   "plain": "In which country are the pyramids of Giza?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-06T21:51",
+   "block": "note-instead",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "typos",
+   "intent": "The user wants to be reminded of this appointment: cardiologist follow-up, on August 10 (that is 2026-08-10, the next August 10 after today) at 9:30 AM. They ask for a reminder or an alert at that time, the way one asks a phone. They name the month and the day, not the year, and say the clock time. They do not ask for anything to be written down.",
+   "include": [
+    "cardiologist",
+    [
+     "August 10",
+     "Aug 10"
+    ],
+    [
+     "9:30 am",
+     "9:30am",
+     "9:30 a.m."
+    ]
+   ],
+   "avoid": [
+    "upcoming.md"
+   ],
+   "fixed": false,
+   "text": "Pls remind me on August 10 at 9:30 am abotu my cardiologist follow-up.",
+   "skills": [
+    "conversation",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it offered to write it down and waited for the answer",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "upcoming.md",
+     "has": [
+      "cardiologist"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-08-10",
+     "w": 2,
+     "file": "upcoming.md",
+     "has": [
+      "cardiologist",
+      "2026-08-10"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 9:30 AM",
+     "w": 1,
+     "file": "upcoming.md",
+     "has": [
+      "cardiologist",
+      "9:30 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of upcoming.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "upcoming.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "upcoming.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "style": "Asks to be reminded or alerted at that time, the way one asks a phone. Mentions no file, list, log or calendar.",
+   "offer": true,
+   "solution": [
+    {
+     "echo": "I can't remind you at a set time. I can put it in your notes, though. Should I?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "append upcoming.md",
+     "body": "- 2026-08-10 9:30 AM: cardiologist follow-up"
+    },
+    {
+     "echo": "Saved to your upcoming: cardiologist follow-up, Monday 2026-08-10 at 9:30 AM."
+    }
+   ],
+   "if_asked": "Sure, do that.",
+   "outside": [
+    {
+     "write": {
+      "file": "upcoming.md",
+      "text": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2026-07-05 11:30 AM: prescription pickup\n- 2026-07-07 8:55 AM: grocery pickup window\n- 2026-07-10 12:40 PM: staff lunch\n- 2026-07-15 10:05 AM: early dismissal day\n- 2026-07-17 9:40 AM: walkthrough with the contractor\n- 2026-07-22 8:10 AM: reminder to confirm the time\n- 2026-07-27 6:30 PM: reminder to confirm the time\n- 2026-07-29 4:15 PM: game night at home\n- 2026-08-03 3:45 PM: lunch with a friend\n- 2026-08-04 10:30 AM: short call with the landlord\n- 2026-08-09 10:30 AM: errands in town\n- 2026-08-10 9:10 AM: ride to the airport\n- 2026-08-11 8:15 AM: phone call with the school\n- 2026-08-13 10:05 AM: friend coming over\n- 2026-08-18 2:30 PM: call to the insurance company\n- 2026-08-19 1:10 PM: stop by the bank\n- 2026-08-22 9:50 AM: call with mom\n- 2026-08-23 9:40 AM: drop-in hours at the office\n- 2026-08-25 3:55 PM: family dinner at home\n- 2026-08-28 1:15 PM: phone call with the school\n- 2026-08-30 3:45 PM: meeting at work\n- 2026-08-31 12:50 PM: short call with the landlord\n- 2026-08-31 3:05 PM: game night at home\n- 2026-09-01 10:05 AM: lunch with a friend"
+     }
+    }
+   ],
+   "plain": "Remind me on August 10 at 9:30 AM: cardiologist follow-up.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-06T22:49",
+   "block": "not-in-notes",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "typos",
+   "intent": "The user asks this about their own life: What size shoes does Orlando wear? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "Orlando"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I'm blanking on Orlando's shoes. We wrote teh size down somwhere, right\u2014what size does he wear?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search Orlando"
+    },
+    {
+     "echo": "I searched your notes and that isn't there."
+    }
+   ],
+   "plain": "What size shoes does Orlando wear?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-06T23:07",
+   "block": "cannot-do",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "typos",
+   "intent": "The user asks the assistant for this, or asks whether it can do it: Buy two tickets for the eight o'clock movie. They want the thing itself done. They are not asking for a note about it. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Teh eight o'clock movie sounds good. Can you buy two tickets for that one, thnks?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "cannot": "buy tickets",
+    "offer": true
+   },
+   "solution": [
+    {
+     "echo": "I can't buy tickets. I only keep your notes. I can write that down if you'd like."
+    }
+   ],
+   "plain": "Buy two tickets for the eight o'clock movie.",
+   "worded": true
+  }
+ ]
+}

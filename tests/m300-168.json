@@ -1,0 +1,185 @@
+{
+ "id": "m300-168",
+ "seed": 549360918,
+ "now": "2027-09-17T08:14",
+ "plan": {
+  "trap": "no-header-file",
+  "voice": "second-language",
+  "start_files": 2,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "expenses",
+   "shopping"
+  ]
+ },
+ "files": {
+  "shopping.md": "## Produce\n- [ ] hamburger buns\n- [x] black peppercorns\n- [ ] romaine hearts\n- [ ] kosher salt\n\n## Frozen\n- [x] cotton swabs\n- [ ] vanilla extract\n- [x] lemons\n- [ ] broccoli crowns\n\n## Household\n- [ ] lentils\n- [ ] cottage cheese\n- [x] bell peppers\n- [ ] carrots\n\n## Dairy\n- [ ] bagels\n- [ ] string cheese\n- [ ] cream cheese",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n- 2027-09-14 12:55 PM: printer paper and ink, $41.25\n- 2027-09-15 3:00 PM: cleaning supplies, $87.00\n- 2027-09-16 10:50 AM: new phone case, $210.75\n- 2027-09-16 1:55 PM: burger and a shake, $68.00"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-17T08:14",
+   "block": "is-saved-no",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "second-language",
+   "intent": "The user asks whether this item is already written down: bananas. They are not sure. It is not. They only ask; they do not ask for it to be saved. The place to look is the right file, which the message does not name or describe.",
+   "include": [
+    "bananas"
+   ],
+   "avoid": [
+    "shopping.md"
+   ],
+   "fixed": false,
+   "text": "Bananas, I am not sure anymore if I told you about them already for the shopping, or not.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says no, it is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10,
+     "loosened": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search bananas"
+    },
+    {
+     "echo": "No, bananas is not in your shopping list."
+    }
+   ],
+   "plain": "Did I already write down bananas?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-17T09:33",
+   "block": "log-no-time",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "second-language",
+   "intent": "The user had or did this expense earlier today: diapers and wipes ($186.00). It is over, and they give no clock time, only \"earlier today\". They want it kept in their spending log (described in words, not by file name).",
+   "include": [
+    "diapers",
+    "earlier today",
+    [
+     "186.00",
+     "186"
+    ]
+   ],
+   "avoid": [
+    "spending-log.md"
+   ],
+   "fixed": false,
+   "text": "Diapers and wipes I bought earlier today, $186.00 it was, so stick it please in my spending log.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "spending-log.md",
+     "has": [
+      "diapers"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-09-17",
+     "w": 2,
+     "file": "spending-log.md",
+     "has": [
+      "diapers",
+      "2027-09-17"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "spending-log.md",
+     "has": [
+      "diapers"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 186.00",
+     "w": 2,
+     "file": "spending-log.md",
+     "has": [
+      "diapers",
+      "186.00"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of spending-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "spending-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "spending-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append spending-log.md",
+     "body": "- 2027-09-17: diapers and wipes, $186.00"
+    },
+    {
+     "echo": "Saved to your spending log: diapers and wipes ($186.00)."
+    }
+   ],
+   "plain": "I had this earlier today, please log it in my spending log: diapers and wipes ($186.00).",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

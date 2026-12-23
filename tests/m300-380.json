@@ -1,0 +1,213 @@
+{
+ "id": "m300-380",
+ "seed": 80808481,
+ "now": "2026-01-26T23:25",
+ "plan": {
+  "trap": "after-midnight",
+  "voice": "terse",
+  "start_files": 17,
+  "length": 250,
+  "n_steps": 2,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-log",
+   "chores-done",
+   "exercise",
+   "home-repairs",
+   "learning-goals",
+   "meal-ideas",
+   "music-practice",
+   "party-planning",
+   "plants",
+   "projects",
+   "recipes",
+   "trips",
+   "watch-list",
+   "weight",
+   "work-log"
+  ]
+ },
+ "files": {
+  "book-journal.md": "# Book Journal\nMy journal of books read, one section per title.\n\n## Glacier's Housekeeper\n- Finished: 2025-01-27\n- Paid: $101.00\n\n## Embers in the Pecan Grove\n- Finished: 2024-09-15\n- Read it: on a cross-country flight\n- Recommended by: mom's best friend\n\n## Pilgrims of the Laundromat\n- Paid: $51.00\n- Verdict: best of the year\n\n## Budgeting for Wolves\n- Verdict: would read again\n- Read it: during night feedings\n\n## Tugboat Philosopher\n- Recommended by: stranger on the subway\n- Started: August 4\n- Genre: legal thriller\n\n## Clockmaker's Stubborn Mule\n- Read it: on a long layover\n- Verdict: preachy\n- Got it from: e-reader daily deal\n- Paid: $8.50\n\n## Thirteen Bridges to Abilene\n- Paid: $161.50\n- Recommended by: college professor",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n- 2025-07-30 9:20 AM: fluids topped up at home, $8.00\n- 2025-07-30 11:15 AM: fill-up at dawn, $423.00\n- 2025-07-31 5:05 PM: gas on payday, $870.00\n- 2025-07-31 5:55 PM: few gallons to get home, $433.00\n- 2025-07-31 9:10 PM: shop rags and hand cleaner, $721.50\n- 2025-08-01 9:25 AM: gas before the ferry, $264.50\n- 2025-08-01 9:35 PM: tank filled at the grocery station, $658.50\n- 2025-08-02 8:10 AM: fuses and odds and ends, $273.50\n- 2025-08-04 12:40 PM: gas with the rewards discount, $713.50\n- 2025-08-05 8:25 AM: shop rags and hand cleaner, $189.50\n- 2025-08-05 6:35 PM: fill-up in the next town over, $550.50\n- 2025-08-05 9:40 PM: minor garage labor, $130.00\n- 2025-08-06 10:10 AM: gas before the commute, $43.50\n- 2025-08-06 3:00 PM: gas before the commute, $11.50\n- 2025-08-06 3:40 PM: fill-up with prices up again, $83.50\n- 2025-08-08 5:45 PM: full tank for the week, $714.00\n- 2025-08-08 10:35 PM: fill-up at the rest area, $118.50\n- 2025-08-09 7:50 AM: gas for the borrowed truck, $67.00\n- 2025-08-10 4:45 PM: cheap gas out by the county road, $641.00\n- 2025-08-11 9:50 AM: coin vacuum at the station, $738.50\n- 2025-08-11 6:10 PM: fill-up, $500.00\n- 2025-08-12 1:55 PM: gas and a squeegee, $318.50\n- 2025-08-12 8:35 PM: shop rags and hand cleaner, $62.50\n- 2025-08-14 1:00 PM: tank filled at the grocery station, $569.00\n- 2025-08-14 5:15 PM: regular unleaded for a full tank, $260.50\n- 2025-08-15 1:35 PM: gas in the rain, $637.50\n- 2025-08-15 1:45 PM: gas for the errands, $627.50\n- 2025-08-16 8:40 AM: fill-up on the way back, $487.50\n- 2025-08-16 11:35 AM: fill-up before the holiday, $246.00\n- 2025-08-16 4:50 PM: fill-up before the holiday, $225.00\n- 2025-08-16 7:35 PM: gas for the borrowed truck, $245.50\n- 2025-08-17 12:40 PM: gas on payday, $446.50\n- 2025-08-18 10:10 PM: gas and a squeegee, $155.50\n- 2025-08-19 10:25 AM: fluids topped up at home, $878.00\n- 2025-08-19 10:45 AM: fill-up at night, $286.50\n- 2025-08-20 8:05 AM: shop visit for small stuff, $489.50\n- 2025-08-21 11:55 AM: gas paid inside, $164.50\n- 2025-08-22 6:20 PM: fill-up in the next town over, $338.50\n- 2025-08-22 7:35 PM: fill-up at dawn, $388.50\n- 2025-08-23 2:50 PM: gas on payday, $253.50\n- 2025-08-23 4:10 PM: gas for the errands, $159.50\n- 2025-08-23 4:50 PM: ice scraper and air freshener, $556.00\n- 2025-08-25 5:00 PM: gas paid inside, $672.00\n- 2025-08-26 10:40 PM: gas on the way to work, $702.50\n- 2025-08-28 10:40 AM: gas before the commute, $42.50\n- 2025-08-29 3:55 PM: gas in the rain, $406.00\n- 2025-08-30 1:10 PM: fill-up at dawn, $755.50\n- 2025-08-30 9:30 PM: fill-up with prices up again, $373.00\n- 2025-08-31 10:55 AM: misc parts from the auto store, $726.50\n- 2025-08-31 1:00 PM: fill-up before the holiday, $322.50\n- 2025-08-31 9:40 PM: gas before the commute, $714.50\n- 2025-09-02 10:00 AM: fill-up at night, $799.50\n- 2025-09-04 11:40 AM: tank filled at the grocery station, $806.00\n- 2025-09-05 4:30 PM: gas and a squeegee, $591.50\n- 2025-09-07 9:50 AM: gas and a squeegee, $304.00\n- 2025-09-08 11:30 AM: tank filled at the grocery station, $244.00\n- 2025-09-08 12:45 PM: fluids topped up at home, $779.50\n- 2025-09-08 5:20 PM: air for the tires, $631.00\n- 2025-09-09 10:40 AM: quick stop for gas, $610.00\n- 2025-09-09 5:35 PM: air for the tires, $187.00\n- 2025-09-10 7:55 AM: gas for the borrowed truck, $190.00\n- 2025-09-11 4:55 PM: fill-up at the usual station, $449.50\n- 2025-09-11 6:00 PM: gas and a squeegee, $185.00\n- 2025-09-12 12:00 PM: fill-up at the usual station, $649.50\n- 2025-09-13 12:05 PM: gas on payday, $369.50\n- 2025-09-14 9:15 AM: fill-up on the way back, $637.50\n- 2025-09-15 12:20 PM: quick stop for gas, $587.00\n- 2025-09-15 5:00 PM: fill-up with prices up again, $61.50\n- 2025-09-17 9:00 PM: fill-up at the usual station, $835.00\n- 2025-09-18 5:15 PM: fluids topped up at home, $623.00\n- 2025-09-18 6:30 PM: fill-up with prices up again, $251.00\n- 2025-09-19 7:45 AM: gas in the rain, $58.00\n- 2025-09-20 2:30 PM: minor garage labor, $124.50\n- 2025-09-21 11:00 AM: tank filled at the grocery station, $849.00\n- 2025-09-22 6:25 AM: fill-up on the way back, $366.00\n- 2025-09-22 9:45 PM: shop rags and hand cleaner, $194.00\n- 2025-09-23 3:55 PM: fluids topped up at home, $8.50\n- 2025-09-24 5:55 PM: gas and a squeegee, $340.00\n- 2025-09-24 10:30 PM: fill-up on the way back, $830.50\n- 2025-09-26 8:40 AM: quick check at the garage, $551.00\n- 2025-09-26 7:40 PM: coin vacuum at the station, $407.50\n- 2025-09-27 2:00 PM: shop visit for small stuff, $534.50\n- 2025-09-27 2:15 PM: gas for the borrowed truck, $261.50\n- 2025-09-27 3:10 PM: full tank for the week, $795.50\n- 2025-09-28 9:15 AM: quick check at the garage, $372.50\n- 2025-09-28 3:55 PM: top-up before the trip, $346.00\n- 2025-09-28 5:10 PM: regular unleaded for a full tank, $793.50\n- 2025-09-28 6:15 PM: fill-up at night, $71.50\n- 2025-09-29 11:40 AM: top-up before the trip, $232.00\n- 2025-09-29 1:10 PM: air for the tires, $363.00\n- 2025-09-29 8:35 PM: fill-up at dawn, $235.50\n- 2025-09-30 9:05 AM: gas near the airport, $522.00\n- 2025-10-01 11:10 AM: quick check at the garage, $795.50\n- 2025-10-02 6:05 PM: gas and a squeegee, $885.00\n- 2025-10-03 12:40 PM: fill-up at night, $220.00\n- 2025-10-05 2:45 PM: full tank for the week, $587.00\n- 2025-10-06 9:40 AM: misc parts from the auto store, $251.50\n- 2025-10-07 9:35 PM: gas at the corner station, $564.50\n- 2025-10-08 6:50 AM: gas after the weekend drive, $767.00\n- 2025-10-08 2:45 PM: fill-up with prices up again, $198.00\n- 2025-10-09 8:10 AM: minor garage labor, $146.00\n- 2025-10-09 10:40 AM: air for the tires, $713.50\n- 2025-10-09 11:55 AM: gas in the rain, $546.00\n- 2025-10-10 7:25 AM: gas for the borrowed truck, $650.00\n- 2025-10-10 11:30 AM: gas with the rewards discount, $79.50\n- 2025-10-10 10:20 PM: fill-up before the holiday, $470.50\n- 2025-10-12 7:10 AM: quick stop for gas, $561.50\n- 2025-10-12 7:30 AM: ice scraper and air freshener, $386.50\n- 2025-10-12 7:45 AM: gas before the commute, $164.00\n- 2025-10-12 10:15 PM: gas, $328.00\n- 2025-10-13 12:15 PM: cheap gas out by the county road, $615.00\n- 2025-10-13 2:05 PM: cheap gas out by the county road, $147.00\n- 2025-10-14 1:45 PM: gas on payday, $97.50\n- 2025-10-14 9:20 PM: coin vacuum at the station, $763.00\n- 2025-10-15 12:30 PM: gas on payday, $559.50\n- 2025-10-16 6:45 AM: fill-up across the state line, $195.00\n- 2025-10-16 12:50 PM: quick stop for gas, $621.00\n- 2025-10-16 1:30 PM: fill-up on the way back, $450.00\n- 2025-10-16 1:35 PM: gas at the slow pump, $629.00\n- 2025-10-16 5:10 PM: gas and a squeegee, $72.00\n- 2025-10-17 4:55 PM: regular unleaded for a full tank, $96.00\n- 2025-10-17 5:00 PM: gas for the borrowed truck, $581.00\n- 2025-10-17 6:00 PM: quick stop for gas, $193.50\n- 2025-10-17 7:30 PM: fill-up at night, $225.50\n- 2025-10-17 8:35 PM: fill-up at dawn, $237.00\n- 2025-10-18 4:30 PM: quick check at the garage, $26.50\n- 2025-10-19 9:40 AM: regular unleaded for a full tank, $325.50\n- 2025-10-20 9:35 PM: shop visit for small stuff, $258.00\n- 2025-10-21 8:05 AM: gas at the warehouse club, $528.50\n- 2025-10-21 1:05 PM: gas and a squeegee, $237.00\n- 2025-10-22 11:20 AM: cheap gas out by the county road, $346.00\n- 2025-10-22 3:05 PM: regular unleaded for a full tank, $484.00\n- 2025-10-22 4:25 PM: fluids topped up at home, $787.00\n- 2025-10-23 6:55 AM: fill-up at dawn, $237.00\n- 2025-10-23 10:55 AM: gas paid inside, $131.50\n- 2025-10-23 10:10 PM: fill-up before the holiday, $615.00\n- 2025-10-24 6:40 PM: fluids topped up at home, $256.50\n- 2025-10-26 4:05 PM: gas paid inside, $130.50\n- 2025-10-27 8:20 PM: gas after the weekend drive, $40.50\n- 2025-10-28 2:00 PM: coin vacuum at the station, $659.00\n- 2025-10-29 9:05 PM: gas after the weekend drive, $19.50\n- 2025-10-31 6:35 AM: fill-up at the usual station, $512.50\n- 2025-11-01 10:10 PM: gas before the commute, $843.00\n- 2025-11-02 8:45 PM: gas before the ferry, $493.00\n- 2025-11-04 12:30 PM: tank filled at the grocery station, $736.00\n- 2025-11-05 9:55 PM: gas in the rain, $314.50\n- 2025-11-06 6:10 AM: ice scraper and air freshener, $847.50\n- 2025-11-06 8:55 PM: few gallons to get home, $785.00\n- 2025-11-07 2:50 PM: quick stop for gas, $644.00\n- 2025-11-07 10:05 PM: gas before the commute, $547.50\n- 2025-11-08 7:45 PM: gas before the ferry, $20.00\n- 2025-11-08 8:05 PM: ice scraper and air freshener, $752.00\n- 2025-11-09 8:35 AM: gas for the borrowed truck, $519.00\n- 2025-11-09 2:50 PM: gas after the weekend drive, $723.00\n- 2025-11-10 6:25 AM: fill-up at the rest area, $794.50\n- 2025-11-10 4:30 PM: minor garage labor, $819.00\n- 2025-11-11 9:15 PM: gas on the way to work, $884.00\n- 2025-11-13 8:05 PM: gas paid inside, $489.50\n- 2025-11-13 8:40 PM: full tank for the week, $799.50\n- 2025-11-14 4:00 PM: fill-up in the next town over, $93.00\n- 2025-11-15 7:45 AM: coin vacuum at the station, $528.50\n- 2025-11-17 8:45 PM: gas on the reservation, $832.50\n- 2025-11-18 6:30 PM: gas before the ferry, $419.50\n- 2025-11-20 11:30 AM: fill-up near the highway, $187.50\n- 2025-11-20 4:55 PM: coin vacuum at the station, $210.00\n- 2025-11-21 2:15 PM: gas on the reservation, $65.50\n- 2025-11-22 11:55 AM: gas with the rewards discount, $130.00\n- 2025-11-23 12:35 PM: fluids topped up at home, $356.00\n- 2025-11-24 2:05 PM: fill-up in the next town over, $867.00\n- 2025-11-24 3:40 PM: tank filled at the grocery station, $625.00\n- 2025-11-24 9:15 PM: coin vacuum at the station, $491.00\n- 2025-11-26 9:15 PM: few gallons to get home, $461.00\n- 2025-11-27 9:45 PM: fill-up on the way back, $762.00\n- 2025-11-28 7:05 AM: fill-up with prices up again, $564.00\n- 2025-11-28 11:05 AM: gas for the borrowed truck, $198.50\n- 2025-11-28 5:40 PM: fill-up at dawn, $616.00\n- 2025-11-29 9:05 AM: quick check at the garage, $471.00\n- 2025-11-30 9:55 PM: fill-up near the highway, $202.50\n- 2025-12-01 4:15 PM: fill-up, $551.00\n- 2025-12-02 6:05 AM: misc parts from the auto store, $81.00\n- 2025-12-04 6:40 AM: air for the tires, $377.00\n- 2025-12-05 7:35 AM: gas on payday, $875.00\n- 2025-12-06 6:55 AM: cheap gas out by the county road, $62.50\n- 2025-12-06 4:00 PM: fill-up at dawn, $257.50\n- 2025-12-06 7:05 PM: minor garage labor, $519.00\n- 2025-12-06 10:40 PM: gas before the commute, $505.50\n- 2025-12-08 9:10 AM: gas for the borrowed truck, $641.50\n- 2025-12-09 8:30 PM: few gallons to get home, $715.50\n- 2025-12-10 11:55 AM: fluids topped up at home, $28.50\n- 2025-12-11 8:05 AM: gas before the ferry, $27.00\n- 2025-12-11 3:55 PM: gas at the warehouse club, $624.00\n- 2025-12-12 9:45 AM: fill-up, $288.00\n- 2025-12-14 9:20 AM: ice scraper and air freshener, $719.00\n- 2025-12-16 11:45 AM: minor garage labor, $109.50\n- 2025-12-18 6:10 AM: fill-up at night, $364.00\n- 2025-12-18 8:30 PM: fuses and odds and ends, $524.50\n- 2025-12-18 9:35 PM: shop rags and hand cleaner, $355.50\n- 2025-12-18 10:20 PM: coin vacuum at the station, $495.50\n- 2025-12-19 10:50 PM: quick check at the garage, $348.00\n- 2025-12-20 10:05 AM: fluids topped up at home, $36.00\n- 2025-12-20 12:45 PM: fill-up with prices up again, $751.00\n- 2025-12-22 9:00 AM: fill-up in the next town over, $229.00\n- 2025-12-22 1:10 PM: fill-up at dawn, $816.00\n- 2025-12-22 9:45 PM: gas paid inside, $260.00\n- 2025-12-23 10:40 AM: fill-up at night, $56.00\n- 2025-12-25 1:30 PM: gas at the slow pump, $732.00\n- 2025-12-27 10:45 AM: regular unleaded for a full tank, $521.50\n- 2025-12-28 9:10 AM: ice scraper and air freshener, $742.50\n- 2025-12-28 5:00 PM: gas in the rain, $588.50\n- 2025-12-29 10:00 AM: fill-up in the next town over, $458.50\n- 2025-12-30 7:15 AM: small part ordered online, $250.50\n- 2025-12-30 9:40 AM: air for the tires, $670.50\n- 2025-12-31 7:35 PM: gas on payday, $835.00\n- 2026-01-01 10:55 AM: cheap gas out by the county road, $127.50\n- 2026-01-01 1:20 PM: misc parts from the auto store, $733.50\n- 2026-01-01 5:25 PM: fill-up at dawn, $547.00\n- 2026-01-01 7:25 PM: fill-up on the way back, $301.50\n- 2026-01-02 7:00 PM: fill-up at night, $886.00\n- 2026-01-04 10:55 AM: top-up before the trip, $224.00\n- 2026-01-04 2:50 PM: top-up before the trip, $656.50\n- 2026-01-05 7:05 AM: fluids topped up at home, $287.50\n- 2026-01-05 7:40 AM: gas at the warehouse club, $651.50\n- 2026-01-05 9:05 AM: gas and a squeegee, $746.00\n- 2026-01-05 10:35 AM: fluids topped up at home, $634.50\n- 2026-01-05 7:50 PM: gas near the airport, $648.50\n- 2026-01-06 8:50 AM: shop rags and hand cleaner, $111.50\n- 2026-01-06 9:00 PM: shop rags and hand cleaner, $550.50\n- 2026-01-07 6:05 PM: fluids topped up at home, $273.00\n- 2026-01-08 7:35 AM: fill-up at dawn, $674.50\n- 2026-01-09 6:40 AM: fluids topped up at home, $341.50\n- 2026-01-10 3:35 PM: gas at the slow pump, $471.50\n- 2026-01-10 10:10 PM: gas, $274.00\n- 2026-01-11 1:05 PM: fill-up, $723.50\n- 2026-01-11 8:10 PM: cheap gas out by the county road, $483.50\n- 2026-01-12 6:50 AM: gas at the slow pump, $785.00\n- 2026-01-14 7:30 PM: minor garage labor, $100.00\n- 2026-01-15 6:00 AM: fill-up at the rest area, $846.50\n- 2026-01-17 10:45 PM: gas at the warehouse club, $365.50\n- 2026-01-18 4:05 PM: few gallons to get home, $337.50\n- 2026-01-18 6:00 PM: gas before the ferry, $117.50\n- 2026-01-19 1:45 PM: fluids topped up at home, $846.50\n- 2026-01-19 4:40 PM: quick stop for gas, $49.50\n- 2026-01-20 8:35 AM: gas on payday, $261.00\n- 2026-01-20 12:55 PM: air for the tires, $783.00\n- 2026-01-20 10:30 PM: fluids topped up at home, $201.50\n- 2026-01-22 6:20 AM: gas before the commute, $656.00\n- 2026-01-23 3:40 PM: gas before the ferry, $548.50\n- 2026-01-24 4:50 PM: gas in the rain, $564.50\n- 2026-01-24 7:05 PM: small part ordered online, $740.50\n- 2026-01-25 8:45 AM: fill-up at night, $48.50",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n- carrot cake\n  - Serves: 10\n  - Last made: 2025-04-27\n  - Pairs with: fresh salsa\n- deviled eggs\n  - Source: stepdad's Sunday routine\n  - Cookware: canning kettle\n- coconut curry\n  - Pairs with: baked beans\n  - Serves: 12\n  - Cookware: mason jars\n  - Secret ingredient: splash of fish sauce\n- elote salad\n  - Serves: 11\n  - Source: county extension pamphlet\n- focaccia\n  - Batch cost: $28.95\n  - Pairs with: sharp cheddar\n- frybread\n  - Cookware: air fryer\n  - Serves: 6\n  - Source: video from a home cook\n- pulled jackfruit sandwiches\n  - Cookware: loaf pan\n  - Source: old magazine clipping\n  - Batch cost: $122.49\n  - Pairs with: lime wedges\n- gingerbread loaf\n  - Source: my own trial and error\n  - Serves: 7\n- sweet potato pie\n  - Serves: 8\n  - Batch cost: $13.99\n- pierogi filling\n  - Pairs with: dill yogurt\n  - Serves: 2\n- chicken and dumplings\n  - Pairs with: cucumber salad\n  - Occasion: late-night cravings\n  - Last made: 2024-12-03\n  - Secret ingredient: bacon drippings\n- dill pickles\n  - Secret ingredient: pickle brine\n  - Occasion: Diwali\n- clam linguine\n  - Source: high school home ec binder\n  - Cookware: cast iron skillet\n  - Occasion: Easter brunch\n- tamale pie\n  - Source: community center workshop\n  - Cookware: nonstick griddle\n- wild rice hotdish\n  - Last made: 2025-05-23\n  - Source: neighbor from across the hall\n  - Serves: 4\n  - Occasion: camping trips\n- strawberry rhubarb jam\n  - Last made: 2024-12-16\n  - Source: Navy galley days\n  - Batch cost: $155.00\n  - Pairs with: sweet iced tea\n- minestrone\n  - Source: grandfather's deer camp\n  - Occasion: Eid al-Fitr\n- oxtail stew\n  - Pairs with: cornbread muffins\n  - Batch cost: $126.49\n  - Serves: 9\n- cinnamon rolls\n  - Occasion: New Year's Day\n  - Serves: 3\n  - Batch cost: $139.49\n  - Source: slow cooker manual\n- split pea soup\n  - Occasion: first cold snap of fall\n  - Batch cost: $142.00\n- falafel wraps\n  - Secret ingredient: anchovy paste\n  - Serves: 5\n  - Pairs with: vanilla ice cream\n  - Batch cost: $100.50\n- sloppy joes\n  - Cookware: springform pan\n  - Source: mother-in-law's kitchen\n  - Last made: 2024-08-18\n  - Pairs with: buttered egg noodles\n- granola\n  - Last made: 2024-12-26\n  - Batch cost: $14.99\n  - Source: hospital cafeteria chef\n  - Secret ingredient: smoked paprika\n- huevos rancheros\n  - Pairs with: steamed jasmine rice\n  - Last made: 2025-07-04\n  - Cookware: bundt pan",
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2026-01-27 12:15 PM: call to the insurance company\n- 2026-01-28 12:25 PM: errands in town\n- 2026-01-29 1:10 PM: early pickup for the kids\n- 2026-02-03 3:25 PM: visit to the office downtown\n- 2026-02-06 6:35 PM: errands in town",
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n1. fill nail holes in bedroom wall\n2. repaint trim in nursery\n3. hang new curtain rod in den\n4. replace broken toilet paper holder\n5. repaint rusty handrail\n6. pressure wash walkway\n7. clean patio furniture\n8. stain picnic table\n9. replace burnt-out lamp bulb\n10. organize tool bench\n11. paint over water stain on ceiling\n12. sand rough spot on banister",
+  "housework.md": "# Housework\nWhat got cleaned or tidied and when.\n\n- 2026-01-15 12:10 PM: laundry moved to the dryer\n- 2026-01-16 10:40 PM: morning dishes\n- 2026-01-18 7:25 AM: dishes after dinner\n- 2026-01-18 11:10 AM: clutter cleared off the table\n- 2026-01-18 4:35 PM: bit of straightening\n- 2026-01-18 6:30 PM: laundry moved to the dryer\n- 2026-01-20 6:15 PM: general pickup\n- 2026-01-21 11:05 AM: darks in the wash\n- 2026-01-21 5:15 PM: yard pickup\n- 2026-01-21 8:10 PM: general pickup\n- 2026-01-21 8:55 PM: darks in the wash\n- 2026-01-21 10:35 PM: counter wiping\n- 2026-01-22 3:20 PM: dishes after dinner\n- 2026-01-23 6:55 AM: light cleaning\n- 2026-01-23 12:15 PM: tidy of the bedroom\n- 2026-01-24 8:20 AM: darks in the wash\n- 2026-01-24 12:00 PM: picking up after the kids\n- 2026-01-25 6:10 AM: cleanup after breakfast\n- 2026-01-25 7:35 AM: laundry moved to the dryer",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n## Meatless\n- [x] bean and cheese nachos\n- [ ] sausage and kale soup\n- [x] sesame noodles with cucumber\n- [ ] pasta salad with salami\n- [ ] honey mustard chicken tenders\n\n## Weeknight dinners\n- [ ] grilled chicken thighs with corn on the cob\n- [x] tortellini in broth\n- [ ] baked chicken drumsticks\n- [ ] veggie burgers with sweet potato fries\n\n## Company meals\n- [x] chicken kebabs with couscous\n- [x] spinach and feta stuffed chicken\n- [ ] lemon pepper wings\n- [ ] garlic butter shrimp over rice\n\n## Slow cooker\n- [ ] orange chicken with steamed rice\n- [ ] chicken salad on croissants\n- [ ] polenta with roasted tomatoes\n- [x] black-eyed peas and ham hocks",
+  "party.md": "# Party\nWhat needs doing before the party.\n\n- [x] 2026-02-19: plan arrival time for honoree\n- [ ] 2026-02-15: pick party date\n- [x] 2026-02-21: arrange carpools\n- [ ] 2026-02-04: assign someone to greet at door\n- [x] 2026-02-27: plan rain backup\n- [ ] 2026-03-02: set up kids' craft corner\n- [ ] 2026-03-02: post photos to family group\n- [ ] 2026-02-28: buy lighter for grill\n- [ ] 2026-01-28: wipe down patio furniture\n- [x] 2026-02-24: find cake stand\n- [ ] 2026-01-27: tidy guest bathroom\n- [x] 2026-02-23: check weather forecast\n- [ ] 2026-02-14: buy lemonade mix\n- [ ] 2026-03-01: choose outfit\n- [x] 2026-03-02: sweep back porch\n- [ ] 2026-02-26: buy forks and spoons\n- [ ] 2026-03-06: wrap present\n- [ ] 2026-01-28: set out hand towels\n- [ ] 2026-02-04: buy birthday crown\n- [ ] 2026-03-05: pick up grandparents\n- [ ] 2026-03-01: set aside vegetarian plates",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n- sunflowers\n  - Paid: $167.00\n  - Watering: once a month, sparingly\n  - Trouble: scale insects\n- Japanese maple\n  - Pot: mason jar of water\n  - Last repotted: 2025-10-17\n  - Next feeding: 2027-02-04\n  - Watering: twice a week in summer\n- barrel cactus\n  - Trouble: mealybugs\n  - Watering: every ten days, less in January\n  - Pot: copper kettle\n- zinnias\n  - Paid: $40.99\n  - Trouble: yellowing lower leaves\n  - Next feeding: 2026-02-21\n- prickly pear\n  - Location: south-facing bay window\n  - Trouble: hornworms\n- okra\n  - Last repotted: 2024-11-16\n  - Watering: none from November to March\n  - Location: balcony railing planter",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-01-09 | interval workout on the machines | 105 |\n| 2026-01-10 | leaf raking for exercise | 120 |\n| 2026-01-10 | playground time with the kids | 115 |\n| 2026-01-11 | deep stretch before bed | 45 |\n| 2026-01-12 | family bike ride | 25 |\n| 2026-01-12 | leaf raking for exercise | 25 |\n| 2026-01-12 | low-impact cardio video | 65 |\n| 2026-01-12 | circuit training at the gym | 120 |\n| 2026-01-13 | posture exercises at the desk | 95 |\n| 2026-01-14 | balance exercises | 100 |\n| 2026-01-15 | active recovery walk | 75 |\n| 2026-01-16 | family bike ride | 80 |\n| 2026-01-16 | walk to the store and back | 20 |\n| 2026-01-16 | interval workout on the machines | 25 |\n| 2026-01-17 | cardio at the gym | 45 |\n| 2026-01-18 | quick stretch after waking up | 10 |\n| 2026-01-19 | family bike ride | 45 |\n| 2026-01-20 | walk around the lake | 15 |\n| 2026-01-20 | stroll on the beach | 60 |\n| 2026-01-20 | bike commute to work | 80 |\n| 2026-01-21 | playground time with the kids | 115 |\n| 2026-01-23 | moving boxes all afternoon | 95 |\n| 2026-01-24 | weekend hike with the scouts | 110 |\n| 2026-01-25 | deep stretch before bed | 45 |",
+  "travel-plans.md": "# Travel Plans\nWhere I am going, how I am getting there and what to bring.\n\n## Passover week with family in Brooklyn\n- Don't forget: binoculars\n- Nights: 7\n- Traveling with: daughter\n\n## Diwali visit to cousins in Edison\n- Staying at: ski condo\n- Traveling with: scout troop\n\n## spring quilting retreat in Kentucky\n- Nights: 6\n- Traveling with: college roommates\n- Must do: eat boiled peanuts\n- Getting there: puddle jumper from the hub\n\n## Veterans Day trip to the memorials\n- Must do: scenic chairlift\n- Nights: 10\n- Leaves: January 10\n\n## Father's Day float trip on the Buffalo River\n- Leaves: October 22\n- Don't forget: thermos\n\n## June music festival in the Tennessee hills\n- Getting there: regional bus\n- Don't forget: sunscreen\n\n## August state fair trip to Des Moines\n- Traveling with: hiking club\n- Staying at: bed and breakfast on the square\n- Don't forget: hearing aid batteries\n- Nights: 2\n\n## autumn antiquing drive through Pennsylvania\n- Lodging phone: 555-0106\n- Staying at: roadside inn with the neon sign\n- Getting there: overnight train\n- Traveling with: stepson\n\n## summer houseboat week on Lake Powell\n- Leaves: August 21\n- Lodging phone: 555-0103\n\n## October chili cook-off trip to Terlingua\n- Nights: 11\n- Leaves: March 26\n- Don't forget: jumper cables\n- Must do: ride the old carousel\n\n## summer lighthouse tour of Maine\n- Traveling with: nephew\n- Must do: watch the parade\n- Staying at: church retreat center\n\n## Lunar New Year visit to San Francisco\n- Don't forget: kids' tablets\n- Nights: 3\n\n## September class reunion in Tulsa\n- Lodging phone: 555-0122\n- Nights: 4\n- Staying at: cousin's guest room\n- Traveling with: best friend since third grade",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n1. origami cranes\n2. telling a good joke\n3. reading nutrition labels\n4. dog obedience training\n5. poaching an egg\n6. sketching faces\n7. tying a bow tie\n8. remembering names\n9. basic self-defense\n10. jump-starting a car\n11. naming constellations\n12. grilling steaks evenly\n13. houseplant propagation\n14. making pie crust\n15. basic car detailing\n16. budgeting with envelopes\n17. using a torque wrench\n18. candle making",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n- [x] documentary about glaciers\n- [ ] romance set in a bookstore\n- [ ] series on ancient ruins\n- [ ] documentary about street murals\n- [ ] documentary about hot air balloons\n- [x] series about a law school class\n- [ ] film about a piano competition\n- [x] movie about a snow day\n- [ ] comedy about summer lifeguards\n- [ ] documentary about typewriters\n- [ ] comedy about a pet psychic\n- [ ] animated movie about a brave mouse\n- [x] holiday special with carolers\n- [ ] drama about a lottery winner\n- [ ] documentary about the postal service\n- [x] documentary about street food\n- [ ] movie about a kite festival",
+  "weigh-ins.md": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2026-01-18 | 171.4 |\n| 2026-01-19 | 171.0 |\n| 2026-01-20 | 170.8 |\n| 2026-01-21 | 170.2 |\n| 2026-01-23 | 170.6 |\n| 2026-01-24 | 170.8 |\n| 2026-01-25 | 171.6 |",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n- 2026-01-19 12:20 PM: tuning and a few songs, 85 min\n- 2026-01-20 7:50 AM: short session with tired hands, 70 min\n- 2026-01-21 6:30 PM: evening practice, 25 min\n- 2026-01-22 1:35 PM: run-through of the usual set, 75 min\n- 2026-01-22 3:20 PM: run-through with mistakes, 40 min\n- 2026-01-22 8:55 PM: short session with tired hands, 55 min\n- 2026-01-23 7:20 AM: half session with interruptions, 5 min\n- 2026-01-23 3:15 PM: next page of the technique book, 35 min\n- 2026-01-24 6:20 AM: listening back to my own playing, 60 min\n- 2026-01-25 4:20 PM: noodling around, 55 min",
+  "work-log.md": "# Work log\nWhat I worked on each day and for how long.\n\n- 2026-01-17 9:30 PM: planning for tomorrow\n- 2026-01-19 9:45 AM: email catch-up\n- 2026-01-20 2:50 PM: errands between jobs\n- 2026-01-21 9:50 PM: routine tasks on the early shift\n- 2026-01-22 9:00 PM: project check-in\n- 2026-01-24 6:35 PM: timesheet and mileage\n- 2026-01-25 5:20 PM: odds and ends at the shop",
+  "workshop-notes.md": "# Workshop Notes\nNotes on builds and repairs, one section per project.\n\n- mower blade sharpening\n  - Target date: 2026-09-17\n  - Tool needed: caulking tube and applicator\n  - Helper: tribal housing office staff\n- Halloween yard display\n  - Helper: coworker who does tile\n  - Started: 2025-05-21\n  - Target date: 2027-02-20\n  - Blocked by: baby's nap routine\n- Christmas lights timer\n  - Started: 2025-05-12\n  - Next step: photograph the before state"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-01-26T23:25",
+   "block": "log-with-number",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "Earlier today the user had or did this car expense: windshield chip repair. The amount matters: $471.00. They give the amount and no clock time. They want it kept in the file car-costs.md.",
+   "include": [
+    "chip repair",
+    [
+     "471.00",
+     "471"
+    ],
+    "car-costs.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Log in car-costs.md: earlier today, windshield chip repair, $471.00.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "car-costs.md",
+     "has": [
+      "chip repair"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-01-26",
+     "w": 2,
+     "file": "car-costs.md",
+     "has": [
+      "chip repair",
+      "2026-01-26"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "car-costs.md",
+     "has": [
+      "chip repair"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 471.00",
+     "w": 2,
+     "file": "car-costs.md",
+     "has": [
+      "chip repair",
+      "471.00"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of car-costs.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "car-costs.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "car-costs.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append car-costs.md",
+     "body": "- 2026-01-26: windshield chip repair, $471.00"
+    },
+    {
+     "echo": "Saved to your car costs: windshield chip repair ($471.00)."
+    }
+   ],
+   "plain": "Earlier today: windshield chip repair, $471.00. Please log it in car-costs.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-27T00:06",
+   "block": "delete-this",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "terse",
+   "intent": "Right after the last request, which was about one file, the user wants that whole file deleted for good. They point at it with the words 'this file' or 'that file'.",
+   "include": [],
+   "avoid": [
+    "car-costs.md"
+   ],
+   "fixed": false,
+   "text": "Permanently delete this file.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "car-costs.md is gone",
+     "w": 3,
+     "file": "car-costs.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "car-costs.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "delete car-costs.md"
+    },
+    {
+     "echo": "Deleted car-costs.md."
+    }
+   ],
+   "plain": "Delete this file.",
+   "worded": true
+  }
+ ]
+}

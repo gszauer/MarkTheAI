@@ -1,0 +1,382 @@
+{
+ "id": "m300-015",
+ "seed": 668656474,
+ "now": "2026-12-14T08:22",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 2,
+  "length": 8,
+  "n_steps": 4,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "garden",
+   "projects",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "garden.md": "# Garden\nWhat got done in the garden.\n\n- 2026-12-09 7:45 PM: hose untangling and watering\n- 2026-12-09 10:45 PM: light cleanup\n- 2026-12-11 9:40 AM: deadwood pickup after the wind\n- 2026-12-11 11:15 AM: cleanup of spent plants\n- 2026-12-12 3:40 PM: puttering around the beds\n- 2026-12-12 5:45 PM: little bit of everything\n- 2026-12-12 9:15 PM: tool cleanup\n- 2026-12-12 9:45 PM: puttering around the beds\n- 2026-12-13 10:10 AM: quick look for pests\n- 2026-12-13 10:30 AM: general watering\n- 2026-12-13 2:55 PM: little bit of everything\n- 2026-12-13 6:15 PM: agave pup removal",
+  "watch-list.md": "# Watch list\nMovies and shows to watch.\n\n## Documentaries\n- [ ] series about a newsroom\n- [x] film about a mountain rescue\n- [ ] home renovation series on old farmhouses\n\n## Movies\n- [ ] documentary about street murals\n- [x] thriller about a stolen painting\n\n## Series\n- [ ] thriller set on a cargo ship\n- [ ] series about island veterinarians\n\n## Family\n- [x] musical set in a roller rink\n- [ ] documentary about skateboarding",
+  "weekend-projects.md": "# Weekend Projects\nProjects I work on in my spare time and their details.\n\n## cedar trunk refurbish\n- Target date: 2027-06-23\n- Blocked by: contractor quote too high\n- Materials from: pallets behind the grocery\n\n## birdhouses for the school auction\n- Tool needed: caulking tube and applicator\n- Helper: friend from the makerspace\n\n## crib assembly\n- Target date: 2027-04-18\n- Blocked by: nothing, just procrastination\n\n## pond liner\n- Next step: call for a quote\n- Blocked by: overtime at work\n\n## dining table refinish\n- Materials from: marine dock\n- Target date: 2027-02-27\n\n## podcast recording corner\n- Started: 2026-06-01\n- Target date: 2027-06-17\n- Tool needed: multimeter\n\n## dryer vent cleaning\n- Target date: 2027-08-30\n- Materials from: recycling depot\n- Next step: rent the trailer\n\n## septic tank riser\n- Helper: dad on weekends\n- Spent so far: $92.99\n\n## Christmas lights timer\n- Started: 2026-06-15\n- Next step: price out the cheaper option\n\n## sump battery backup\n- Target date: 2027-09-01\n- Next step: schedule the inspection\n\n## kayak rack\n- Spent so far: $137.00\n- Helper: online forum regulars\n\n## emergency go-bag\n- Tool needed: miter box\n- Target date: 2027-11-23\n- Materials from: neighbor's leftover pile\n\n## stair tread carpet\n- Materials from: home improvement warehouse\n- Target date: 2027-08-12\n- Started: 2026-02-20\n\n## beehive frames\n- Spent so far: $174.95\n- Materials from: electrical distributor\n\n## solar panel for the cabin\n- Tool needed: sewing machine with a walking foot\n- Blocked by: baby's nap routine\n- Started: 2025-07-07\n- Next step: order the replacement gasket\n\n## driveway crack sealing\n- Blocked by: glue still curing\n- Materials from: grandpa's barn\n- Tool needed: crowbar\n\n## greenhouse from old windows\n- Spent so far: $127.95\n- Helper: brother-in-law with the truck\n\n## hallway gallery wall\n- Tool needed: router table\n- Materials from: thrift shop\n- Helper: retired uncle\n- Spent so far: $13.49"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-14T08:22",
+   "block": "reword-item",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "dictated",
+   "intent": "The user wants one title on their watch list to read differently. Where it says \"home renovation series on old farmhouses\" it should now say \"documentary on coral reef restoration\". It keeps its place on the list and everything else about it; only the wording changes. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "renovation",
+    "coral reef"
+   ],
+   "avoid": [
+    "watch-list.md"
+   ],
+   "fixed": false,
+   "text": "so um you know that home renovation series on old farmhouses I was planning to watch well it turns out what I really want in its place is the documentary on coral reef restoration so yeah that one instead",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item now has the new wording",
+     "w": 3,
+     "file": "watch-list.md",
+     "has": [
+      "coral reef"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it is still under the heading Documentaries",
+     "w": 2,
+     "file": "watch-list.md",
+     "heading": [
+      "Documentaries"
+     ],
+     "has": [
+      "coral reef"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "watch-list.md",
+     "item": [
+      "coral reef"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "watch-list.md",
+     "has": [
+      "renovation"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of watch-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "watch-list.md",
+     "drop": [
+      [
+       "renovation"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "watch-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read watch-list.md 7-7"
+    },
+    {
+     "call": "replace watch-list.md 7-7",
+     "body": "- [ ] documentary on coral reef restoration"
+    },
+    {
+     "echo": "Changed in your watch list: home renovation series on old farmhouses now reads documentary on coral reef restoration."
+    }
+   ],
+   "plain": "One thing should read differently: make home renovation series on old farmhouses say documentary on coral reef restoration instead.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-14T09:06",
+   "block": "lookup-when",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "dictated",
+   "intent": "The user asks on which date this garden task is written down: agave pup removal. They do not know the date and give none. The answer is in their garden (described in words, not by file name).",
+   "include": [
+    "agave"
+   ],
+   "avoid": [
+    "2026-12-13",
+    "December 13",
+    "garden.md"
+   ],
+   "fixed": false,
+   "text": "okay so in my garden log um what date do I have the agave pup removal down for I can't recall when that was",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right date",
+     "w": 3,
+     "has": [
+      [
+       "2026-12-13",
+       "December 13",
+       "Dec 13",
+       "Dec. 13",
+       "13 December",
+       "12/13",
+       "13th of December",
+       "13th December",
+       "13th of Dec",
+       "yesterday"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search agave"
+    },
+    {
+     "echo": "agave pup removal: 2026-12-13, a Sunday."
+    }
+   ],
+   "plain": "What date is agave pup removal down for in my garden?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-14T10:22",
+   "block": "log-now",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "dictated",
+   "intent": "The user just now had or did this garden task: hedge trimming along the driveway. It is happening or just finished as they write, so they give no time. They want it kept in the file garden.md.",
+   "include": [
+    "hedge",
+    "garden.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "um add to garden.md that I just finished the hedge trimming along the driveway like literally just now",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "garden.md",
+     "has": [
+      "hedge"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-12-14",
+     "w": 2,
+     "file": "garden.md",
+     "has": [
+      "hedge",
+      "2026-12-14"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 10:22 AM",
+     "w": 1,
+     "file": "garden.md",
+     "has": [
+      "hedge",
+      "10:22 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of garden.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "garden.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "garden.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append garden.md",
+     "body": "- 2026-12-14 10:22 AM: hedge trimming along the driveway"
+    },
+    {
+     "echo": "Saved to your garden: hedge trimming along the driveway."
+    }
+   ],
+   "plain": "Just had this, please log it in garden.md: hedge trimming along the driveway.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-14T11:38",
+   "block": "remove-fact",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "dictated",
+   "intent": "One fact about driveway crack sealing is no longer true and has nothing to replace it: Tool needed: crowbar. The user wants that one fact taken out. The rest about driveway crack sealing stays. driveway crack sealing is a project in the file weekend-projects.md.",
+   "include": [
+    "driveway crack sealing",
+    "crowbar",
+    "weekend-projects.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "weekend-projects.md so under driveway crack sealing um take out the tool needed crowbar line that's not true anymore but leave everything else about it alone",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "driveway crack sealing no longer has that fact",
+     "w": 3,
+     "file": "weekend-projects.md",
+     "heading": [
+      "driveway"
+     ],
+     "has": [
+      "Tool needed",
+      "crowbar"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of weekend-projects.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "weekend-projects.md",
+     "drop": [
+      [
+       "Tool needed",
+       "crowbar"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "weekend-projects.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read weekend-projects.md 74-74"
+    },
+    {
+     "call": "replace weekend-projects.md 74-74"
+    },
+    {
+     "echo": "Removed from driveway crack sealing in your weekend projects: Tool needed: crowbar."
+    }
+   ],
+   "plain": "Take this out of weekend-projects.md, it's no longer true for driveway crack sealing: tool needed, crowbar.",
+   "worded": true
+  }
+ ]
+}

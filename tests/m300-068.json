@@ -1,0 +1,208 @@
+{
+ "id": "m300-068",
+ "seed": 1382175925,
+ "now": "2027-01-20T10:34",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 17,
+  "length": 60,
+  "n_steps": 2,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "doctor-questions",
+   "expenses",
+   "food",
+   "home-reference",
+   "learning-goals",
+   "meal-ideas",
+   "music-practice",
+   "party-planning",
+   "people",
+   "pets",
+   "plants",
+   "running",
+   "tech-setup",
+   "weight",
+   "work-log"
+  ]
+ },
+ "files": {
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2027-01-21 11:20 AM: stop by the bank\n- 2027-01-22 8:20 AM: package pickup at the counter\n- 2027-01-22 11:45 AM: early pickup for the kids\n- 2027-01-25 11:40 AM: walkthrough with the contractor\n- 2027-01-27 8:50 AM: weekly check-in call\n- 2027-01-28 1:25 PM: library book return\n- 2027-01-28 2:15 PM: movie with the kids\n- 2027-01-31 8:05 AM: meetup at the gym\n- 2027-01-31 9:00 AM: drop-in hours at the office\n- 2027-02-02 8:00 AM: follow-up visit\n- 2027-02-03 11:25 AM: game night at home\n- 2027-02-05 2:00 PM: errands in town\n- 2027-02-10 6:25 PM: weekly check-in call\n- 2027-02-11 3:20 PM: playdate at the park\n- 2027-02-12 3:10 PM: reminder to confirm the time\n- 2027-02-15 8:25 AM: early school pickup\n- 2027-02-20 8:20 AM: walk with a neighbor\n- 2027-02-21 3:40 PM: call to the insurance company\n- 2027-02-24 4:50 PM: errands in town\n- 2027-03-01 4:10 PM: family dinner at home\n- 2027-03-03 10:45 AM: stop by the bank\n- 2027-03-03 5:15 PM: movie with the kids\n- 2027-03-04 3:55 PM: paperwork drop-off\n- 2027-03-06 4:40 PM: lunch with a friend\n- 2027-03-07 12:30 PM: short call with the landlord",
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n- Hail Damage Estimates\n  - Got it from: interlibrary loan\n  - Paid: $33.49\n- Violinist of Switchback Canyon\n  - Read it: while recovering from surgery\n  - Genre: spirituality\n- Glacier's Housekeeper\n  - Verdict: skimmed the middle\n  - Started: June 2\n  - Recommended by: rabbi\n- Echoes in the Grain Elevator\n  - Verdict: confusing timeline\n  - Genre: cozy mystery\n  - Recommended by: nurse on the ward\n  - Read it: while the baby napped\n- Tomorrow's Catfish\n  - Verdict: changed how I cook\n  - Genre: political history\n- Tugboat Philosopher\n  - Paid: $24.99\n  - Genre: food writing\n- Trellis and the Thunderhead\n  - Genre: craft how-to\n  - Got it from: thrift store dollar bin\n- Mapmaker of Moth Hollow\n  - Genre: parenting guide\n  - Finished: 2026-08-25\n- Carousel of Minor Saints\n  - Verdict: preachy\n  - Got it from: friend's moving purge\n  - Read it: at the laundromat\n- Honest Guide to Compost and Grief\n  - Verdict: slow start, strong finish\n  - Genre: sports journalism\n  - Finished: 2026-03-06\n- Embers in the Pecan Grove\n  - Read it: on a cross-country flight\n  - Got it from: base exchange\n  - Started: December 29\n  - Finished: 2026-12-13\n- Bookbinder's Brother\n  - Genre: graphic novel\n  - Verdict: wrong book for my mood",
+  "checkup-list.md": "# Checkup list\nConcerns to mention at the annual checkup.\n\n1. copy of last visit summary\n2. calcium chews\n3. stretching routine",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2026-12-07 7:25 PM: training a new coworker, 2.0 hr\n- 2026-12-08 9:50 AM: routine tasks on the late shift, 6.0 hr\n- 2026-12-08 11:10 AM: routine rounds, 4.5 hr\n- 2026-12-08 12:45 PM: filing and paperwork, 3.5 hr\n- 2026-12-08 9:55 PM: travel to the job site, 8.0 hr\n- 2026-12-09 7:40 AM: routine tasks on the late shift, 0.5 hr\n- 2026-12-09 4:30 PM: one-on-one with my boss, 1.5 hr\n- 2026-12-09 5:00 PM: small jobs while waiting on parts, 6.0 hr\n- 2026-12-09 8:10 PM: cleanup of the work area, 5.0 hr\n- 2026-12-10 1:45 PM: follow-up emails, 3.0 hr\n- 2026-12-10 8:30 PM: wrap-up and notes for the next shift, 8.0 hr\n- 2026-12-11 6:25 AM: notes from the weekly sync, 0.5 hr\n- 2026-12-11 12:20 PM: supply run, 7.5 hr\n- 2026-12-11 1:40 PM: routine tasks on the late shift, 0.5 hr\n- 2026-12-11 4:55 PM: prep for the week, 1.0 hr\n- 2026-12-13 7:30 PM: project check-in, 6.0 hr\n- 2026-12-15 1:05 PM: supply run, 8.0 hr\n- 2026-12-16 5:15 PM: supply run, 0.5 hr\n- 2026-12-17 11:40 AM: training a new coworker, 4.5 hr\n- 2026-12-18 7:55 AM: odds and ends at the shop, 7.5 hr\n- 2026-12-18 10:35 AM: brainstorming session, 2.5 hr\n- 2026-12-19 7:50 AM: status update to the team, 4.5 hr\n- 2026-12-21 1:40 PM: catch-up after time off, 7.5 hr\n- 2026-12-21 7:30 PM: cleanup of the work area, 8.0 hr\n- 2026-12-21 10:00 PM: notes from the weekly sync, 5.5 hr\n- 2026-12-22 8:45 AM: small fixes, 3.5 hr\n- 2026-12-22 9:10 AM: notes from the weekly sync, 1.0 hr\n- 2026-12-23 11:55 AM: notes from the weekly sync, 4.5 hr\n- 2026-12-23 12:35 PM: cleanup after the rush, 4.0 hr\n- 2026-12-24 1:55 PM: training a new coworker, 0.5 hr\n- 2026-12-24 5:30 PM: filing and paperwork, 2.0 hr\n- 2026-12-25 2:10 PM: miscellaneous requests, 0.5 hr\n- 2026-12-25 8:30 PM: travel to the job site, 2.0 hr\n- 2026-12-26 6:55 AM: one-on-one with my boss, 1.0 hr\n- 2026-12-27 11:50 AM: voicemail and callbacks, 4.5 hr\n- 2026-12-28 10:55 PM: questions from the crew, 7.5 hr\n- 2026-12-30 3:10 PM: filing and paperwork, 0.5 hr\n- 2027-01-01 8:35 AM: follow-up emails, 8.0 hr\n- 2027-01-02 6:20 AM: one-on-one with my boss, 5.5 hr\n- 2027-01-03 6:10 AM: routine tasks on the early shift, 7.0 hr\n- 2027-01-05 6:20 AM: sorting the mail, 7.0 hr\n- 2027-01-07 10:05 PM: team meeting, 7.5 hr\n- 2027-01-08 9:30 AM: calendar cleanup, 3.0 hr\n- 2027-01-08 10:05 AM: tidying the desk and files, 5.5 hr\n- 2027-01-08 12:45 PM: tidying the desk and files, 3.0 hr\n- 2027-01-08 12:50 PM: brainstorming session, 1.0 hr\n- 2027-01-09 2:30 PM: status update to the team, 7.5 hr\n- 2027-01-10 4:45 PM: routine tasks on the early shift, 2.0 hr\n- 2027-01-11 12:20 PM: notes from the weekly sync, 4.5 hr\n- 2027-01-12 9:50 PM: tool cleanup and put-away, 4.0 hr\n- 2027-01-13 4:35 PM: tool cleanup and put-away, 4.5 hr\n- 2027-01-14 4:25 PM: training a new coworker, 1.0 hr\n- 2027-01-16 7:55 AM: project check-in, 5.5 hr\n- 2027-01-16 11:40 AM: routine tasks on the late shift, 6.5 hr\n- 2027-01-16 5:55 PM: general maintenance, 2.0 hr\n- 2027-01-16 6:20 PM: team meeting, 7.0 hr\n- 2027-01-17 11:55 AM: routine rounds, 3.5 hr\n- 2027-01-17 10:05 PM: errands between jobs, 7.5 hr\n- 2027-01-18 4:00 PM: miscellaneous requests, 0.5 hr\n- 2027-01-19 2:20 PM: general shop work, 2.0 hr",
+  "device-notes.md": "# Device Notes\nSettings and setup details for my computers, phone and home network.\n\n**Map app**\nAvoids tolls by default\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Trackpad**\nTap to click enabled\n\n**Music library**\nStreaming playlists, downloads for flights\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Mouse pad**\nExtended desk mat\n\n**Night light mode**\nWarm screen from dusk\n\n**TV picture mode**\nMovie mode, motion smoothing turned off\n\n**Dark mode**\nFollows the time of day\n\n**Printer default**\nDouble-sided, black and white\n\n**Earbuds**\nCharge on Mondays\n\n**Font size**\nOne step larger than default",
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n- 2027-01-06 8:05 AM: steamed rice and vegetables\n- 2027-01-06 9:25 AM: watermelon wedges\n- 2027-01-06 3:55 PM: potato casserole\n- 2027-01-08 3:00 PM: leftover lasagna\n- 2027-01-10 12:50 PM: pork chops with applesauce\n- 2027-01-10 9:10 PM: baked potato with chives\n- 2027-01-11 6:10 AM: scone and hot tea\n- 2027-01-11 6:50 AM: spring rolls with peanut sauce\n- 2027-01-12 4:45 PM: pretzels and a pear\n- 2027-01-14 7:35 PM: latte and a blueberry muffin\n- 2027-01-16 3:50 PM: leftover turkey and stuffing\n- 2027-01-17 10:25 AM: baked potato with chives\n- 2027-01-19 5:40 PM: leftover turkey and stuffing",
+  "get-together.md": "# Get-together\nPlanning tasks for the get-together.\n\n- [ ] 2027-02-02: buy plastic cups\n- [ ] 2027-02-25: pick up grandparents\n- [ ] 2027-01-23: post photos to family group\n- [ ] 2027-02-28: check weather forecast\n- [ ] 2027-01-22: clear fridge space\n- [ ] 2027-02-10: buy birthday crown\n- [x] 2027-02-22: label food dishes\n- [ ] 2027-02-16: empty dishwasher beforehand\n- [x] 2027-02-25: set budget\n- [ ] 2027-03-01: plan rain backup\n- [ ] 2027-01-25: choose outfit\n- [ ] 2027-02-06: choose menu\n- [ ] 2027-02-17: make guest list\n- [ ] 2027-01-29: buy lighter for grill\n- [ ] 2027-01-29: unlock side gate\n- [ ] 2027-02-23: write card message\n- [ ] 2027-02-25: borrow warming trays\n- [x] 2027-02-07: find cake stand\n- [ ] 2027-02-09: sweep back porch\n- [ ] 2027-02-05: wipe down patio furniture\n- [ ] 2027-01-20: book bowling lanes\n- [ ] 2027-02-20: buy lemonade mix\n- [x] 2027-02-26: wrap present\n- [x] 2027-02-19: put up directional signs\n- [ ] 2027-02-21: arrange carpools",
+  "houseplants.md": "# Houseplants\nWhere each plant lives and what it needs.\n\n- crape myrtle\n  - Next feeding: 2027-04-18\n  - Pot: teacup with a cracked handle\n  - Paid: $36.99\n  - Trouble: fungus gnats\n- camellia\n  - Pot: galvanized tub\n  - Watering: weekly dunk in the sink\n- marigolds\n  - Trouble: gophers\n  - Next feeding: 2027-05-06\n- azalea\n  - Paid: $152.99\n  - Trouble: refuses to bloom\n- black-eyed Susans\n  - Watering: drip line at dawn\n  - Trouble: drops leaves when moved\n  - Got it from: rescued from the curb\n  - Location: office desk\n- sunflowers\n  - Watering: evening can of water at the roots\n  - Paid: $151.50\n  - Next feeding: 2027-10-30\n- brown turkey fig\n  - Watering: when the pot feels light\n  - Got it from: division from my sister\n  - Trouble: bolting early\n  - Next feeding: 2027-02-09\n- okra\n  - Got it from: farmers market seedling table\n  - Next feeding: 2027-11-13\n  - Location: kitchen windowsill\n- zinnias\n  - Next feeding: 2027-11-12\n  - Got it from: birthday present from Dad\n  - Location: along the driveway\n  - Pot: mounted on cork bark\n- sage\n  - Watering: three ice cubes each Wednesday\n  - Paid: $62.95\n  - Next feeding: 2027-03-27",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n- 2027-01-16 10:10 AM: intonation work\n- 2027-01-17 3:40 PM: listening back to my own playing\n- 2027-01-18 6:15 AM: lazy practice\n- 2027-01-18 6:15 AM: cleanup of the ending\n- 2027-01-19 6:00 PM: cleanup of the ending",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n- 2027-01-12 8:10 AM: easy run\n- 2027-01-12 9:40 AM: hot afternoon jog\n- 2027-01-12 9:50 AM: morning jog\n- 2027-01-12 11:20 AM: gentle jog after a cold\n- 2027-01-12 2:40 PM: slow run on tired legs\n- 2027-01-13 3:55 PM: cold morning run\n- 2027-01-14 6:50 PM: lazy loop\n- 2027-01-15 9:55 AM: run on icy sidewalks\n- 2027-01-15 12:20 PM: run at an easy effort\n- 2027-01-17 7:30 PM: light jog that ended early\n- 2027-01-19 8:00 PM: slow run on tired legs\n- 2027-01-19 9:50 PM: run in the dark",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n## Midnight\n- Birthday: June 28\n- Vet: Eastside Pet Hospital\n- Food: senior formula dry food\n- Kind: hedgehog\n\n## Radar\n- Age: 2\n- Last checkup: 2026-05-20\n- Vet: Sunflower Veterinary Co-op\n\n## Mango\n- Age: 12\n- Food: turkey stew topper\n- Birthday: May 15\n\n## Blueberry\n- Vet: Bayou Animal Wellness\n- Food: mealworms and chopped collards\n\n## Whiskers\n- Age: 5\n- Last checkup: 2025-11-09\n- Vet: Juniper Hills Mixed Practice\n- Sitter: doggy daycare downtown\n\n## Pancake\n- Vet: Willow Bend Animal Clinic\n- Sitter: ranch hand\n- Birthday: March 11\n- Food: hairball control dry mix\n\n## Nutmeg\n- Food: timothy hay and pellets\n- Favorite spot: woodpile\n- Kind: leopard gecko\n\n## Bagel\n- Last checkup: 2026-05-25\n- Vet: Dr. Kowalczyk by the depot\n- Favorite spot: under the porch\n- Kind: ferret\n\n## Pistachio\n- Sitter: kid from the scout troop\n- Kind: hamster\n- Favorite spot: fire escape\n- Last checkup: 2026-09-16\n\n## Truffle\n- Kind: fancy rat\n- Vet: Dr. Oyelaran at Riverbend\n- Birthday: September 6\n\n## Snickerdoodle\n- Age: 10\n- Kind: African grey parrot\n- Birthday: February 12\n- Favorite spot: closet shelf\n\n## Socks\n- Age: 8\n- Favorite spot: tunnel under the blanket\n- Vet: university teaching hospital\n\n## Pogo\n- Age: 7\n- Favorite spot: driftwood branch\n- Last checkup: 2026-10-03\n\n## Wasabi\n- Vet: emergency clinic by the interstate\n- Food: dusted crickets\n\n## Sparrow\n- Vet: shelter wellness program\n- Food: insect protein kibble",
+  "purchases.md": "# Purchases\nThings I buy and what they cost.\n\n## 2027-01-07\n- paper towels and trash bags\n\n## 2027-01-08\n- printer paper and ink\n- birthday dinner for mom\n- wool hat and gloves\n\n## 2027-01-09\n- sandwich at the deli\n\n## 2027-01-10\n- shampoo and toothpaste\n\n## 2027-01-11\n- gift wrap and tape\n- magazine at the checkout\n- iced tea on the drive\n- extra key cut at the kiosk\n- card for a coworker\n\n## 2027-01-12\n- few things at the dollar store\n- paper towels and trash bags\n- milk and bread run\n\n## 2027-01-13\n- drinks with friends\n- birthday dinner for mom\n\n## 2027-01-14\n- soup and salad lunch\n\n## 2027-01-15\n- shampoo and toothpaste\n\n## 2027-01-17\n- snack from the vending machine\n\n## 2027-01-18\n- odds and ends from the drugstore\n\n## 2027-01-19\n- tip jar at the cafe",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n## Outdoors\n- [ ] cartwheels\n- [ ] paddling a canoe\n- [ ] sketching faces\n- [ ] predicting weather from clouds\n- [ ] carving a turkey\n- [ ] budgeting with envelopes\n\n## Languages\n- [ ] splitting firewood\n- [x] tennis serve\n- [x] golf putting\n- [x] naming constellations\n- [ ] soap making\n- [ ] jump rope tricks\n\n## Tech\n- [x] making pie crust\n- [ ] throwing a curveball\n- [ ] folding a fitted sheet\n- [ ] pitching a tent\n- [ ] telling a good joke\n- [x] stargazing with a telescope\n\n## Music\n- [ ] writing thank-you notes\n- [x] tying a bow tie\n- [ ] houseplant propagation\n- [ ] flower arranging\n- [ ] cutting kids' hair\n- [ ] candle making",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n## Meatless\n- [ ] pasta salad with salami\n- [ ] orange chicken with steamed rice\n- [ ] sausage and kale soup\n\n## Slow cooker\n- [x] spinach and feta stuffed chicken\n- [ ] penne with vodka sauce\n\n## On the grill\n- [x] peanut noodles with chicken\n- [ ] chicken kebabs with couscous\n- [ ] ravioli with brown butter\n\n## Weeknight dinners\n- [ ] hash brown breakfast bake\n- [ ] broccoli cheddar soup",
+  "weigh-ins.md": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2026-12-23 | 153.4 |\n| 2026-12-25 | 153.6 |\n| 2026-12-26 | 153.0 |\n| 2026-12-27 | 152.8 |\n| 2026-12-28 | 152.4 |\n| 2026-12-29 | 152.0 |\n| 2026-12-30 | 152.0 |\n| 2027-01-01 | 151.6 |\n| 2027-01-02 | 151.4 |\n| 2027-01-03 | 152.2 |\n| 2027-01-04 | 152.0 |\n| 2027-01-05 | 152.2 |\n| 2027-01-06 | 152.2 |\n| 2027-01-07 | 152.4 |\n| 2027-01-08 | 152.0 |\n| 2027-01-09 | 152.2 |\n| 2027-01-10 | 151.8 |\n| 2027-01-11 | 151.6 |\n| 2027-01-12 | 152.0 |\n| 2027-01-13 | 152.0 |\n| 2027-01-14 | 151.6 |\n| 2027-01-16 | 151.0 |\n| 2027-01-17 | 150.4 |\n| 2027-01-19 | 150.0 |",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\n**Wrapping paper**\nUnder the guest bed\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Card table**\nBehind the couch\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Cooler**\nGarage shelf above the bikes\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Paper towels**\nPantry, top shelf\n\n**Trash bags**\nUnder the kitchen sink\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Grill propane**\nSpare tank beside the shed\n\n**Luggage**\nAttic, far end",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n- Magnus\n  - Lives in: Asheville\n  - Met at: kids' swim lessons\n  - Favorite food: spam musubi\n- Nancy\n  - Birthday: January 25\n  - Phone: 555-0138\n- Duncan\n  - Allergic to: adhesive bandages\n  - Hobby: vegetable gardening\n- Margot\n  - Phone: 555-0124\n  - Allergic to: sesame\n  - Met at: rodeo grounds\n  - Favorite food: lobster roll\n- Jimena\n  - Hobby: rock climbing\n  - Birthday: September 24\n- Natalie\n  - Hobby: snowshoeing\n  - Phone: 555-0173\n  - Met at: pottery class\n- Desmond\n  - Allergic to: feathers\n  - Birthday: April 20\n  - Favorite food: fish tacos\n- Mateo\n  - Hobby: watercolor painting\n  - Met at: quilting guild\n  - Works as: long-haul trucker\n  - Phone: 555-0151\n- Octavio\n  - Favorite food: deep dish pizza\n  - Met at: volunteer fire department\n  - Allergic to: cat dander\n  - Works as: wildland firefighter\n- Irene\n  - Met at: dog park\n  - Works as: tax preparer\n- Lillian\n  - Lives in: Boise\n  - Met at: carpool to the plant\n  - Hobby: marathon training\n- Kaito\n  - Phone: 555-0102\n  - Lives in: Rapid City\n- Galina\n  - Lives in: Omaha\n  - Birthday: December 25\n- Camila\n  - Hobby: geocaching\n  - Phone: 555-0104\n  - Favorite food: gumbo\n- Geraldine\n  - Birthday: April 5\n  - Favorite food: fried catfish\n  - Hobby: sourdough baking\n- Kiyoshi\n  - Phone: 555-0176\n  - Lives in: Anchorage\n- Nashoba\n  - Met at: church choir\n  - Allergic to: tree nuts\n  - Works as: school bus driver\n  - Phone: 555-0175\n- Wolfgang\n  - Met at: cousin's wedding\n  - Hobby: stand-up comedy\n- Edwin\n  - Hobby: amateur astronomy\n  - Birthday: December 30\n- Gonzalo\n  - Favorite food: split pea soup\n  - Hobby: bonsai\n  - Works as: home health aide\n- Dorothy\n  - Favorite food: dumplings\n  - Met at: night shift at the cannery\n- Yiannis\n  - Works as: air traffic controller\n  - Allergic to: fragrance\n- Harriet\n  - Birthday: January 10\n  - Phone: 555-0168\n- Nkechi\n  - Favorite food: frybread\n  - Met at: community garden plot\n  - Works as: grant writer"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-20T10:34",
+   "block": "log-no-time",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "terse",
+   "intent": "The user had or did this task this morning: plumbing rough-in for the addition (7.0 hr). It is over, and they give no clock time, only \"this morning\". They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "rough-in",
+    "this morning",
+    [
+     "7.0",
+     "7"
+    ]
+   ],
+   "avoid": [
+    "daily-work.md"
+   ],
+   "fixed": false,
+   "text": "Hot out. Sky's hazy. Worked the plumbing rough-in for the addition this morning, 7.0 hr. Radio's all static. Might rain.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "daily-work.md",
+     "has": [
+      "rough-in"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-20",
+     "w": 2,
+     "file": "daily-work.md",
+     "has": [
+      "rough-in",
+      "2027-01-20"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "daily-work.md",
+     "has": [
+      "rough-in"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 7.0",
+     "w": 2,
+     "file": "daily-work.md",
+     "has": [
+      "rough-in",
+      "7.0"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of daily-work.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "daily-work.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "daily-work.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append daily-work.md",
+     "body": "- 2027-01-20: plumbing rough-in for the addition, 7.0 hr"
+    },
+    {
+     "echo": "Saved to your daily work: plumbing rough-in for the addition (7.0 hr)."
+    }
+   ],
+   "plain": "I had this this morning, please log it: plumbing rough-in for the addition (7.0 hr).",
+   "worded": true
+  },
+  {
+   "kind": "kick",
+   "when": "2027-01-20T11:23",
+   "block": "morning-check-in",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "terse",
+   "intent": "The harness, not the user, sends the scheduled morning check-in. In get-together.md, one task is dated today.",
+   "include": [],
+   "avoid": [],
+   "fixed": true,
+   "text": "Morning check-in. Look for anything due today and tell the user.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: book bowling lanes",
+     "w": 3,
+     "has": [
+      "bowling"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-01-20"
+    },
+    {
+     "echo": "Good morning. Due today, 2027-01-20: book bowling lanes."
+    }
+   ]
+  }
+ ]
+}

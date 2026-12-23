@@ -1,0 +1,322 @@
+{
+ "id": "m300-222",
+ "seed": 198314199,
+ "now": "2027-06-01T13:29",
+ "plan": {
+  "trap": "many-files",
+  "voice": "second-language",
+  "start_files": 10,
+  "length": 8,
+  "n_steps": 3,
+  "actual_files": 30,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "car-reference",
+   "exercise",
+   "expenses",
+   "gift-ideas",
+   "home-reference",
+   "learning-goals",
+   "meal-ideas",
+   "music-practice",
+   "party-planning",
+   "people",
+   "pets",
+   "plants",
+   "projects",
+   "reading-list",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "running",
+   "shopping",
+   "subscriptions",
+   "symptoms",
+   "tech-setup",
+   "trips",
+   "watch-list",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "body-log.md": "# Body log\nWhat I notice about my health each day.\n\n## 2027-05-27\n- slight improvement\n- came and went\n- came on suddenly\n\n## 2027-05-29\n- came on suddenly\n- woke me up once\n- bothered me at work\n\n## 2027-05-30\n- started before lunch\n- mild but annoying\n- vague unease\n\n## 2027-05-31\n- felt better outdoors",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2027-06-02 10:55 AM: quick checkup\n- 2027-06-07 6:05 PM: meeting at work\n- 2027-06-10 4:50 PM: walkthrough with the contractor\n- 2027-06-12 1:25 PM: package pickup at the counter\n- 2027-06-13 5:05 PM: early school pickup\n- 2027-06-14 11:30 AM: appointment downtown\n- 2027-06-19 4:40 PM: lunch with a friend\n- 2027-06-24 10:45 AM: coffee with a coworker\n- 2027-06-25 6:25 PM: staff lunch\n- 2027-06-26 5:10 PM: dinner out\n- 2027-06-27 4:45 PM: errands in town",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2027-05-28 8:35 AM: coin vacuum at the station, $770.00\n- 2027-05-28 7:15 PM: full tank for the week, $544.00\n- 2027-05-29 12:45 PM: regular unleaded for a full tank, $657.00\n- 2027-05-30 2:40 PM: misc parts from the auto store, $795.50\n- 2027-05-31 9:00 AM: cheap gas out by the county road, $65.50\n- 2027-05-31 3:30 PM: few gallons to get home, $407.50\n- 2027-05-31 8:35 PM: fill-up, $129.00\n- 2027-05-31 9:25 PM: gas on the way to work, $91.00",
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nRear defrost: Shuts off after fifteen minutes\nCharging cable: Console bin\nBike rack: Hitch mount, 1.25 inch receiver\nTrailer wiring: Four-pin flat connector\nAir freshener: None, gives me a headache\nHeated seats: Low setting only\nTire gauge: Glove compartment\nCruise control: Stalk on the right\nCup holder insert: Removes for cleaning\nUmbrella: Under the passenger seat\nDome light: Middle position\nWax: Twice a year",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n- chicken and dumplings\n  - Pairs with: cucumber salad\n  - Occasion: family reunion\n  - Batch cost: $25.95\n- cinnamon rolls\n  - Cookware: pizza stone\n  - Source: neighbor from across the hall\n  - Serves: 12\n  - Pairs with: steamed jasmine rice\n- focaccia\n  - Occasion: weeknight dinner\n  - Batch cost: $63.00\n  - Source: mother-in-law's kitchen\n- granola\n  - Occasion: church bake sale\n  - Batch cost: $20.95\n- sweet potato pie\n  - Pairs with: mashed potatoes\n  - Secret ingredient: lard\n  - Source: food bank newsletter\n  - Serves: 2\n- sloppy joes\n  - Occasion: game night\n  - Serves: 8\n  - Pairs with: green salad with vinaigrette\n- deviled eggs\n  - Batch cost: $147.95\n  - Serves: 11\n  - Source: firehouse fundraiser booklet\n- coconut curry\n  - Batch cost: $80.99\n  - Occasion: graduation open house\n- oxtail stew\n  - Cookware: rice cooker\n  - Serves: 3\n  - Last made: 2025-12-21\n  - Source: temple sisterhood collection\n- tamale pie\n  - Source: PTA bake sale sheet\n  - Occasion: funeral luncheon\n- split pea soup\n  - Secret ingredient: preserved lemon\n  - Batch cost: $28.50\n- minestrone\n  - Batch cost: $84.00\n  - Cookware: bundt pan\n- elote salad\n  - Cookware: stand mixer bowl\n  - Batch cost: $106.00\n- pierogi filling\n  - Pairs with: cornbread muffins\n  - Batch cost: $126.00\n  - Secret ingredient: nutritional yeast\n  - Occasion: Christmas Eve\n- wild rice hotdish\n  - Serves: 5\n  - Pairs with: hot sauce on the side\n  - Cookware: bamboo steamer\n  - Batch cost: $167.49",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2027-05-25 9:35 AM: small fixes\n- 2027-05-26 5:40 PM: cleanup of the work area\n- 2027-05-27 9:00 AM: meetings most of the afternoon\n- 2027-05-27 12:05 PM: meetings most of the afternoon\n- 2027-05-27 12:15 PM: notes from the weekly sync\n- 2027-05-27 7:25 PM: cleanup after the rush\n- 2027-05-27 10:30 PM: small jobs while waiting on parts\n- 2027-05-28 4:05 PM: cleanup of the work area\n- 2027-05-28 9:35 PM: status update to the team\n- 2027-05-28 10:20 PM: routine tasks on the late shift\n- 2027-05-29 7:30 PM: one-on-one with my boss\n- 2027-05-30 1:40 PM: voicemail and callbacks\n- 2027-05-31 9:55 AM: questions from the crew",
+  "expenses.md": "# Expenses\nWhat I spend, one line per purchase.\n\n## 2027-05-23\n- milk and bread run\n- bottled water for the game\n\n## 2027-05-24\n- quick stop at the corner store\n- iced tea on the drive\n- wool hat and gloves\n- sandwich at the deli\n- cash for the weekend\n\n## 2027-05-26\n- online order of household things\n\n## 2027-05-27\n- reusable water bottle\n\n## 2027-05-28\n- hand soap refills\n\n## 2027-05-29\n- small repair at the cobbler\n\n## 2027-05-31\n- school supplies",
+  "fix-it-list.md": "# Fix-It List\nRepairs and builds in progress and what each needs.\n\n## crib assembly\n- Blocked by: lumber prices\n- Materials from: marine dock\n- Helper: wife\n\n## swamp cooler tune-up\n- Target date: 2028-07-02\n- Blocked by: no free weekend until next month\n\n## Christmas lights timer\n- Next step: photograph the before state\n- Started: 2026-10-04\n- Helper: retired uncle\n- Target date: 2028-01-16\n\n## solar panel for the cabin\n- Helper: aunt who sews\n- Materials from: neighbor's leftover pile\n- Next step: label every wire\n\n## well pump swap\n- Blocked by: baby's nap routine\n- Materials from: school district auction\n- Started: 2026-06-16\n\n## pond liner\n- Next step: clear out the work area\n- Tool needed: brad nailer\n- Helper: grandson\n- Spent so far: $111.95\n\n## mower blade sharpening\n- Spent so far: $56.00\n- Next step: pull the permit\n- Started: 2027-04-06\n\n## septic tank riser\n- Blocked by: wasp nest in the way\n- Started: 2027-04-11\n\n## household budget spreadsheet\n- Blocked by: overtime at work\n- Helper: nobody, doing it alone\n- Next step: dig the post holes\n- Spent so far: $34.49\n\n## dryer vent cleaning\n- Tool needed: trowel and float\n- Spent so far: $60.99\n\n## podcast recording corner\n- Next step: pour the footing\n- Spent so far: $133.00\n- Tool needed: hammer drill\n- Helper: college friend visiting in June\n\n## beehive frames\n- Target date: 2028-06-16\n- Spent so far: $12.49\n\n## stair tread carpet\n- Target date: 2027-11-28\n- Tool needed: borrowed tile saw\n\n## toy chest for the grandkids\n- Helper: plumber cousin\n- Target date: 2028-04-26\n- Next step: call for a quote\n- Materials from: craft store coupon run\n\n## dining table refinish\n- Materials from: nursery by the highway\n- Helper: neighbor who used to frame houses\n- Target date: 2028-05-04\n\n## emergency go-bag\n- Materials from: tile outlet\n- Tool needed: orbital sander\n- Blocked by: tool rental booked up\n- Spent so far: $105.49\n\n## cedar trunk refurbish\n- Materials from: grandpa's barn\n- Spent so far: $41.49\n\n## water heater flush\n- Started: 2025-07-16\n- Spent so far: $159.50\n\n## Halloween yard display\n- Helper: old shop teacher\n- Tool needed: multimeter\n- Materials from: army surplus\n\n## greenhouse from old windows\n- Started: 2027-03-23\n- Tool needed: clamps, lots of them",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n## Hogwallow Rib Joint\n- Good for: anniversary splurge\n- Typical bill: $90.49\n- Cuisine: Punjabi\n\n## Wildflower Tea Room\n- Typical bill: $16.50\n- Usual order: two eggs over easy with hash browns\n- Good for: gluten-free options\n\n## Peking Lantern Express\n- Usual order: chicken shawarma wrap\n- Ask for: stage-side seats\n- Location: tiny house behind the church\n\n## Sweetgrass Supper Club\n- Phone: 555-0106\n- Typical bill: $120.95\n- Last visit: 2025-09-15\n\n## Sakura Bento Stop\n- Ask for: family table in the sunroom\n- Good for: cheap eats before payday\n\n## Borscht and Blini\n- Usual order: lumpia and pancit\n- Phone: 555-0155\n\n## Frybread Stand\n- Cuisine: New England seafood\n- Phone: 555-0137\n- Location: university district\n- Ask for: to-go shelf pickup\n\n## Mole Poblano House\n- Phone: 555-0123\n- Usual order: carne asada burrito\n- Cuisine: Cajun seafood\n- Location: suburban plaza with the big fountain\n\n## Blue Plate on Maine Street\n- Typical bill: $166.00\n- Good for: celebrating a promotion\n- Location: neighborhood of bungalows off Park Street\n- Usual order: mapo tofu, medium spicy\n\n## Rusty Anchor Fish Fry\n- Location: inside the bowling alley\n- Ask for: high-top by the jukebox\n- Good for: brunch with friends\n- Usual order: veggie plate and injera\n\n## Shawarma Station\n- Phone: 555-0172\n- Location: farmers market pavilion\n- Cuisine: Polish\n\n## Arepa Avenue\n- Cuisine: Afghan\n- Location: old train depot\n- Ask for: sidewalk cafe chairs\n\n## Buttermilk Junction\n- Typical bill: $73.49\n- Last visit: 2026-06-30\n\n## Harvest Moon Vegan Deli\n- Good for: dessert only\n- Location: two blocks from the hospital\n\n## Dragonfly Thai Kitchen\n- Typical bill: $8.49\n- Last visit: 2025-12-24\n- Cuisine: vegan comfort food\n- Phone: 555-0184\n\n## Baklava and Bean\n- Last visit: 2027-04-21\n- Typical bill: $58.99\n- Ask for: table near the fireplace\n- Good for: birthday dinners\n\n## Olive Branch Meze\n- Phone: 555-0136\n- Last visit: 2025-12-26\n- Typical bill: $21.00\n- Cuisine: Lebanese\n\n## Twin Pines Truck Stop Grill\n- Good for: late night after a shift\n- Cuisine: Korean\n- Usual order: half rack with slaw\n- Ask for: table next to the wood oven\n\n## Midnight Griddle\n- Usual order: crawfish boil for two\n- Phone: 555-0134\n- Ask for: back room for groups",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n## Theodore\n- Met at: high school marching band\n- Birthday: November 24\n- Allergic to: ibuprofen\n\n## Wendy\n- Phone: 555-0111\n- Allergic to: sulfa drugs\n- Works as: speech therapist\n- Birthday: September 19\n\n## Bradley\n- Phone: 555-0109\n- Lives in: Bozeman\n\n## Alonso\n- Works as: home health aide\n- Birthday: May 31\n- Allergic to: wheat\n\n## Martha\n- Allergic to: peanuts\n- Favorite food: peach cobbler\n- Lives in: Flagstaff\n- Birthday: August 31\n\n## Karen\n- Phone: 555-0120\n- Favorite food: pupusas\n- Hobby: woodturning",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n## February snowbird stay in Yuma\n- Getting there: bikes on the commuter rail\n- Must do: flea market\n\n## Halloween weekend in Salem\n- Getting there: sleeper car\n- Nights: 11\n\n## summer houseboat week on Lake Powell\n- Lodging phone: 555-0119\n- Traveling with: godson\n\n## January ice fishing weekend in Wisconsin\n- Traveling with: niece\n- Must do: kayak the inlet\n- Nights: 9\n\n## winter solstice at the Grand Canyon\n- Leaves: September 21\n- Nights: 5\n- Lodging phone: 555-0130\n\n## June music festival in the Tennessee hills\n- Must do: barbecue joint everyone talks about\n- Nights: 10\n- Staying at: casino resort\n\n## winter work trip to Seattle\n- Don't forget: photo albums for Grandma\n- Leaves: April 30\n- Getting there: rideshare from the airport\n\n## Diwali visit to cousins in Edison\n- Traveling with: old bandmates\n- Must do: antique mall on the main drag\n- Don't forget: jumper cables\n- Staying at: RV park with hookups\n\n## September class reunion in Tulsa\n- Lodging phone: 555-0147\n- Getting there: charter coach with the team\n- Don't forget: bear canister\n- Must do: tour the lighthouse\n\n## April cherry blossom trip to Washington\n- Leaves: December 23\n- Getting there: dad's truck towing the boat\n- Lodging phone: 555-0158\n- Traveling with: college roommates\n\n## Lunar New Year visit to San Francisco\n- Staying at: bed and breakfast on the square\n- Getting there: overnight train\n- Don't forget: life jackets\n- Traveling with: my teenager and her classmate\n\n## Eid visit to Dearborn\n- Nights: 4\n- Leaves: April 24\n- Getting there: borrowed station wagon\n- Lodging phone: 555-0123\n\n## spring quilting retreat in Kentucky\n- Staying at: ranch guesthouse\n- Leaves: February 13\n\n## summer lighthouse tour of Maine\n- Staying at: pop-up camper\n- Must do: snowshoe to the frozen falls\n- Getting there: motorhome\n\n## Veterans Day trip to the memorials\n- Getting there: one-way moving truck\n- Nights: 8\n- Leaves: November 12\n- Traveling with: wife",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n1. coloring book\n2. jar of local honey\n3. nail polish set\n4. flashlight\n5. crossword book\n6. oven mitts\n7. donation to a charity",
+  "green-things.md": "# Green Things\nA reference for the plants I am trying to keep alive.\n\n## creeping thyme\n- Location: hallway by the skylight\n- Paid: $98.95\n- Got it from: master gardener giveaway\n\n## sweet potato slips\n- Next feeding: 2028-01-05\n- Got it from: feed store spring delivery\n- Last repotted: 2026-04-24\n\n## brown turkey fig\n- Pot: straw bale\n- Watering: self-watering reservoir refill on Mondays\n\n## tulip bulbs\n- Last repotted: 2026-02-28\n- Got it from: hardware store clearance rack\n- Paid: $87.99\n\n## crape myrtle\n- Trouble: deer nibbling\n- Got it from: school fundraiser\n\n## sage\n- Paid: $130.00\n- Got it from: church plant sale\n- Next feeding: 2028-01-15\n\n## Japanese maple\n- Paid: $119.49\n- Location: hanging basket by the back door\n- Trouble: brown leaf tips\n\n## zinnias\n- Got it from: flea market\n- Watering: only after the leaves droop\n- Pot: concrete cylinder\n\n## prickly pear\n- Watering: biweekly shower in the tub\n- Trouble: thrips",
+  "groceries.md": "# Groceries\nWhat we need from the store.\n\n1. hamburger buns\n2. almonds\n3. pork chops\n4. fabric softener\n5. deodorant\n6. honey\n7. celery\n8. deli ham\n9. cotton swabs\n10. cinnamon\n11. mushrooms\n12. cucumbers\n13. frozen berries\n14. kosher salt\n15. romaine hearts\n16. root beer\n17. ramen noodles\n18. lip balm\n19. chocolate chips\n20. pretzels\n21. tissues\n22. lentils\n23. broccoli crowns",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\nUmbrellas: Stand by the front door\nGarden tools: Shed, pegboard on the right\nExtra blankets: Chest at the foot of the guest bed\nIron and board: Laundry room behind the door\nPassports: Fire safe in the office\nFolding chairs: Garage, hanging on the back wall\nOven self-clean: Takes three hours, open a window\nStamps and envelopes: Kitchen desk organizer\nGrill propane: Spare tank beside the shed\nPicture hanging kit: Desk organizer in the office\nCooler: Garage shelf above the bikes\nBird seed: Metal can in the garage\nExtension cords: Orange bin in the garage\nPotting soil: Shed floor\nBatteries: Kitchen drawer left of the stove\nSpare keys for the car: Hook by the fridge\nDog leash: Entryway bench\nLuggage: Attic, far end\nCleaning supplies: Under the bathroom sink\nCard table: Behind the couch\nTax records: Desk, right side drawer\nPhoto albums: Office bookcase, lowest shelf\nBoard games: Living room cabinet\nCamping gear: Basement shelves, clear totes",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\nPrinter default: Double-sided, black and white\nNight light mode: Warm screen from dusk\nTripod: Hall closet floor\nEarbuds: Charge on Mondays\nMusic library: Streaming playlists, downloads for flights\nWallpaper: Photo from the lake trip\nSpare cables: Shoebox on the office shelf\nFont size: One step larger than default\nRingtone: Default chime, vibrate at work\nMemory cards: Formatted in the camera each trip\nDesk lamp: Dimmable, plugged into the monitor hub\nVideo calls: Tablet on its stand in the kitchen",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n- [x] book about coral reefs\n- [x] novel about a failing newspaper\n- [x] memoir of growing up on a dairy farm\n- [x] novel about a traveling circus\n- [x] book about migrating monarch butterflies\n- [ ] guide to houseplant care\n- [ ] history of American barns\n- [ ] book on the geology of canyons\n- [ ] cookbook of holiday cookies\n- [ ] biography of a suffragist\n- [x] introduction to chess openings\n- [ ] poetry about city summers\n- [ ] guide to knitting sweaters\n- [x] thriller set on a cruise ship\n- [x] book on training for a triathlon\n- [ ] history of the zipper\n- [x] book of logic puzzles\n- [x] book about glaciers\n- [ ] science book about volcanoes\n- [ ] family saga set in the Ozarks\n- [x] essay collection on fatherhood",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nOrg chart: On the intranet home page\nBlood drive: Twice a year in the lot\nRetirement send-offs: Cake in the large conference room\nAgenda items: To the chair ahead of time\nLost and found: Front desk drawer\nRecycling: Blue bins by each printer\nPotluck sign-up: Sheet on the break room door\nMeeting minutes: Posted by the note taker\nCopy paper: Storage closet by the copier\nWater cooler: Jugs swapped by facilities\nSmoking area: Picnic table past the dock\nJury duty: Give the summons to your supervisor\nCharity drive: Collection box in the lobby\nBusiness cards: Order form on the intranet\nFlu shots: Clinic visits each October\nMicrowave: Two in the break room\nLetterhead: Template on the shared drive\nBirthday cards: Circulated by the receptionist\nAnniversary awards: Given at the staff meeting\nLockers: Assigned on the first day\nMother's room: Ask the front desk for scheduling\nHoliday party: Mid-December, families welcome",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] 2027-06-04: wrap present\n- [ ] 2027-06-13: arrange carpools\n- [x] 2027-06-24: send thank-you texts after\n- [x] 2027-06-28: make guest list\n- [ ] 2027-06-02: slice lemons and limes\n- [x] 2027-06-22: put up directional signs\n- [ ] 2027-06-23: choose menu\n- [ ] 2027-06-13: set budget",
+  "pets.md": "# Pets\nCare details for each of my pets.\n\n- Yeti\n  - Favorite spot: woodpile\n  - Vet: Dr. Nakamura on Fulton Avenue\n  - Kind: fancy rat\n  - Birthday: March 19\n- Nutmeg\n  - Favorite spot: screened lanai\n  - Last checkup: 2026-02-02\n  - Food: sensitive stomach formula\n  - Birthday: August 25\n- Sparrow\n  - Birthday: August 16\n  - Sitter: sister who lives nearby",
+  "reading-journal.md": "# Reading journal\nNotes on what I read each day.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2027-05-15 | reading on the back steps | 97 |\n| 2027-05-15 | reading in the car at pickup | 45 |\n| 2027-05-16 | chapter during the kids' practice | 89 |\n| 2027-05-17 | middle chapters at a good pace | 72 |\n| 2027-05-19 | quiet hour with a book | 108 |\n| 2027-05-21 | reading under a blanket | 91 |\n| 2027-05-23 | rest of the chapter I started | 73 |\n| 2027-05-24 | reading on my break | 108 |\n| 2027-05-26 | reading on the front stoop | 89 |\n| 2027-05-27 | introduction and preface | 89 |\n| 2027-05-29 | reading in the car at pickup | 73 |\n| 2027-05-29 | prologue and first chapter | 52 |\n| 2027-05-30 | weekend reading catch-up | 34 |\n| 2027-05-30 | weekend reading catch-up | 58 |\n| 2027-05-30 | middle chapters at a good pace | 11 |\n| 2027-05-30 | late-night pages | 61 |\n| 2027-05-31 | middle chapters at a good pace | 116 |",
+  "reading-notes.md": "# Reading Notes\nNotes on books I have read and who recommended them.\n\n- Mapmaker of Moth Hollow\n  - Got it from: e-reader daily deal\n  - Verdict: final chapters felt rushed\n  - Finished: 2025-08-13\n- Echoes in the Grain Elevator\n  - Read it: while recovering from surgery\n  - Finished: 2027-04-09\n  - Paid: $148.49\n  - Got it from: used bookstore downtown\n- Glacier's Housekeeper\n  - Paid: $37.00\n  - Genre: food writing\n  - Verdict: made me homesick\n  - Recommended by: mom's best friend\n- Notes Toward a Slower Supper\n  - Recommended by: gardening podcast\n  - Started: August 4\n  - Paid: $144.95\n  - Read it: in the bathtub\n- Clockmaker's Stubborn Mule\n  - Got it from: neighbor's porch swap\n  - Started: August 8\n  - Paid: $76.95\n- Embers in the Pecan Grove\n  - Paid: $125.50\n  - Finished: 2025-08-26\n- Honest Guide to Compost and Grief\n  - Started: July 31\n  - Paid: $96.95\n  - Recommended by: cousin in the Navy\n  - Read it: over lunch breaks\n- Carousel of Minor Saints\n  - Read it: between fares in the cab\n  - Genre: true crime\n  - Started: August 15\n  - Paid: $65.50\n- Trellis and the Thunderhead\n  - Recommended by: brother-in-law\n  - Finished: 2027-02-16\n  - Paid: $117.99\n- Snowplow Driver's Lament\n  - Paid: $37.49\n  - Finished: 2026-09-30\n  - Genre: short stories\n  - Got it from: base exchange\n- Tomorrow's Catfish\n  - Got it from: hospital gift cart\n  - Read it: on a cross-country flight\n- Midwife's Motorcycle\n  - Recommended by: veterans' group\n  - Paid: $57.99\n  - Got it from: friend's moving purge\n  - Started: February 14\n- Thirteen Bridges to Abilene\n  - Started: July 9\n  - Paid: $150.50\n- Violinist of Switchback Canyon\n  - Verdict: perfect ending\n  - Finished: 2027-01-28\n  - Read it: aloud to my partner\n  - Genre: popular science\n- Sandhill Requiem\n  - Read it: at the campsite\n  - Verdict: made me call my dad\n  - Genre: space opera\n  - Recommended by: yoga instructor\n- Dust Jacket Confessions\n  - Recommended by: college professor\n  - Genre: western\n  - Started: December 1\n  - Got it from: laundromat paperback rack\n- Pilgrims of the Laundromat\n  - Started: February 7\n  - Finished: 2026-08-07\n- Hail Damage Estimates\n  - Read it: during night feedings\n  - Verdict: couldn't put it down\n  - Genre: historical romance\n- Small Engines, Large Regrets\n  - Paid: $59.00\n  - Recommended by: bookshop staff pick card\n  - Finished: 2025-07-20\n  - Read it: on the bus to work",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-05-27 | run after dinner | 12.0 |\n| 2027-05-28 | run with a few pickups | 9.0 |\n| 2027-05-28 | run on the usual route | 2.0 |\n| 2027-05-30 | run and then stretching | 2.0 |\n| 2027-05-31 | light jog that ended early | 3.0 |",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n1. stargazing with a telescope\n2. throwing a curveball\n3. poaching an egg\n4. cutting kids' hair\n5. houseplant propagation\n6. whistling a tune\n7. reading nutrition labels\n8. origami cranes\n9. carving a turkey\n10. candle making\n11. cartooning\n12. splitting firewood\n13. basic car detailing\n14. pitching a tent\n15. hanging pictures level\n16. predicting weather from clouds\n17. ironing a dress shirt\n18. painting a room\n19. tying a bow tie\n20. paddling a canoe",
+  "someday.md": "# Someday\nBig things to do before I am too old.\n\n1. go to a film festival\n2. go tubing down a river\n3. send a message in a bottle\n4. watch a sunset over the desert\n5. throw a surprise party\n6. see a drive-in movie\n7. go on a silent retreat\n8. learn to make tamales\n9. ride a tandem bicycle\n10. ride a zip line\n11. learn to whistle with two fingers\n12. milk a cow\n13. stay up for a meteor shower\n14. go to a hockey game\n15. try stand-up paddleboarding\n16. fly first class once\n17. ride a ferris wheel at night\n18. win a pie contest\n19. spend a week off the grid\n20. walk across a suspension bridge\n21. try a polar plunge\n22. pan for gold\n23. see a play outdoors\n24. walk a labyrinth\n25. see a geyser erupt",
+  "subscriptions.md": "# Subscriptions\nEvery subscription and membership I pay for, with its details.\n\n## symphony season tickets\n- Renews: 2028-01-17\n- Shared with: whole household\n- Cost: $69.00\n\n## propane tank refills\n- Started: 2026-11-14\n- How to cancel: certified letter\n\n## diaper delivery\n- Started: 2026-11-20\n- Paid from: household envelope\n- Cost: $30.00\n\n## genealogy records site\n- How to cancel: form at the customer service counter\n- Started: 2025-09-19\n\n## telehealth membership\n- How to cancel: before the fifth of the month\n- Started: 2027-01-03\n- Cost: $172.00\n- Plan: month-to-month\n\n## fitness tracker premium tier\n- Cost: $36.99\n- Shared with: aunt in El Paso\n- Paid from: organizer bills me\n\n## piano lessons\n- Cost: $151.95\n- Paid from: student account\n- How to cancel: let the term lapse\n\n## podcast supporter tier\n- How to cancel: close through the bank's bill pay\n- Paid from: travel points card\n- Plan: nonprofit rate\n\n## dance studio tuition\n- Plan: basic with ads\n- Paid from: automatic bank draft\n- Shared with: landlord\n- Note: kids would revolt if it went away\n\n## golf course twilight membership\n- Shared with: fiance\n- Plan: individual\n- Renews: 2028-06-30\n- Started: 2026-03-20\n\n## satellite radio\n- Plan: teacher discount\n- Started: 2025-09-04\n- Shared with: small group from church\n- Renews: 2027-12-10\n\n## vitamin refill plan\n- How to cancel: two weeks before the next shipment\n- Paid from: health savings account\n- Plan: punch card, pay per visit\n- Cost: $143.50\n\n## website domain registration\n- Shared with: college-age daughter\n- Paid from: tax refund set-aside\n- How to cancel: in person at the front desk\n\n## union dues\n- Cost: $170.50\n- Plan: ten classes per month\n- How to cancel: online under account settings\n- Started: 2025-07-24\n\n## campground club\n- Started: 2027-02-18\n- Paid from: mailed check each month\n\n## kids' science kit box\n- How to cancel: ask the instructor\n- Note: free upgrade through the holidays\n- Plan: unlimited\n\n## bowling league fees\n- Started: 2027-01-26\n- How to cancel: visit the county office\n- Paid from: partner's card\n- Cost: $171.99\n\n## credit monitoring\n- Cost: $112.99\n- Note: referral credit pending\n- Shared with: neighbors next door\n- Paid from: personal debit card\n\n## snow plowing contract\n- Note: worth every penny\n- Renews: 2028-05-06\n- Paid from: airline miles card\n\n## martial arts dojo tuition\n- Cost: $153.95\n- Paid from: prepaid card\n- Renews: 2027-07-28\n- Shared with: nephew at trade school\n\n## alumni association membership\n- Started: 2027-05-07\n- Plan: off-peak hours only\n- Cost: $74.00\n- Shared with: uncle on the farm\n\n## boat slip rental\n- How to cancel: by the end of the season\n- Cost: $121.49\n- Plan: household of two\n\n## professional association dues\n- Renews: 2027-09-06\n- Paid from: gift card balance\n- Note: auto-renew is off\n- Plan: winter season only\n\n## makerspace membership\n- How to cancel: app store subscriptions page\n- Cost: $177.49\n- Shared with: stepmom\n- Started: 2026-01-24",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n## Slow cooker\n- [ ] bagels with smoked trout\n- [ ] chicken kebabs with couscous\n- [x] peanut noodles with chicken\n\n## Weeknight dinners\n- [ ] tilapia with mango salsa\n- [x] roasted vegetable grain bowls\n- [ ] pulled chicken sandwiches\n\n## Company meals\n- [x] tofu scramble with peppers\n- [ ] chicken salad on croissants\n- [x] angel hair with clams\n\n## Meatless\n- [ ] tortellini in broth\n- [ ] ravioli with brown butter",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n1. comedy about a pet psychic\n2. nature documentary on the Serengeti\n3. movie about a kite festival\n4. documentary about cheese makers\n5. drama about a border town\n6. sci-fi movie about a moon base\n7. film about a blizzard\n8. movie about a snow day\n9. drama about a college radio station\n10. musical set in a roller rink\n11. series about a law school class\n12. movie about a talking parrot\n13. film about a piano competition",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n- 2027-05-20 1:35 PM: mowing with the push mower, 120 min\n- 2027-05-21 12:30 PM: open gym with friends, 110 min\n- 2027-05-21 7:15 PM: playground time with the kids, 60 min\n- 2027-05-22 7:20 AM: full-body lifting session, 100 min\n- 2027-05-22 10:15 AM: walk to the store and back, 55 min\n- 2027-05-22 12:00 PM: hike at the state park, 100 min\n- 2027-05-23 6:00 AM: balance exercises, 45 min\n- 2027-05-23 2:10 PM: stairs all day at work, 10 min\n- 2027-05-25 7:15 AM: warm-up and cooldown only, 60 min\n- 2027-05-25 6:00 PM: walk to the store and back, 25 min\n- 2027-05-27 8:50 AM: light weights at home, 115 min\n- 2027-05-29 10:30 PM: easy walk on the lunch break, 45 min\n- 2027-05-30 7:50 AM: mowing with the push mower, 60 min\n- 2027-05-31 4:15 PM: playground time with the kids, 45 min",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n## 2027-05-21\n- slow pick through a new piece\n\n## 2027-05-22\n- old pieces from memory\n- short session with tired hands\n- focus on dynamics\n- morning practice\n\n## 2027-05-23\n- finger warm-ups\n\n## 2027-05-24\n- session with a friend\n\n## 2027-05-26\n- easy pieces only\n\n## 2027-05-27\n- listening back to my own playing\n\n## 2027-05-29\n- slow pick through a new piece\n- first try at a new song\n\n## 2027-05-30\n- slow practice with clean notes\n\n## 2027-05-31\n- cleanup of the ending\n- repertoire review"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-01T13:29",
+   "block": "is-saved-no",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "second-language",
+   "intent": "The user asks whether this task is already written down: choose theme and colors. They are not sure. It is not. They only ask; they do not ask for it to be saved. The place to look is the right file, which the message does not name or describe.",
+   "include": [
+    "theme"
+   ],
+   "avoid": [
+    "party-prep.md"
+   ],
+   "fixed": false,
+   "text": "Whole day it is raining here, I did not even open the curtains. Oh, and that task, choose theme and colors, did I tell you about it already or not yet? I am only asking.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says no, it is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10,
+     "loosened": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search theme"
+    },
+    {
+     "echo": "No, choose theme and colors is not in your party prep."
+    }
+   ],
+   "plain": "Did I already write down choose theme and colors?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-01T14:35",
+   "block": "log-yesterday",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "second-language",
+   "intent": "Yesterday the user had or did this symptom: hoarse voice. They say \"yesterday\" and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "hoarse",
+    "yesterday"
+   ],
+   "avoid": [
+    "body-log.md"
+   ],
+   "fixed": false,
+   "text": "The neighbors are drilling since morning, very loud it is. Oh, and yesterday I had hoarse voice, by the way.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"hoarse\"",
+     "w": 3,
+     "file": "body-log.md",
+     "has": [
+      "hoarse"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "hoarse sits under the heading 2027-05-31",
+     "w": 2,
+     "file": "body-log.md",
+     "heading": [
+      "2027-05-31"
+     ],
+     "has": [
+      "hoarse"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of body-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "body-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "body-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "read body-log.md 19-20"
+    },
+    {
+     "call": "insert body-log.md 20",
+     "body": "- hoarse voice"
+    },
+    {
+     "echo": "Saved to your body log: hoarse voice, Monday 2027-05-31."
+    }
+   ],
+   "plain": "Yesterday I had this, please log it: hoarse voice.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-01T15:08",
+   "block": "correct-previous",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "A moment ago the user told the assistant about \"hoarse voice\". That was a slip of the tongue: they meant \"nausea on the bus\". They correct themselves in a few words (\"no wait, I meant ..., not ...\"), and everything else they said about it stands. It concerns their body log (described in words, not by file name).",
+   "include": [
+    "nausea",
+    "hoarse"
+   ],
+   "avoid": [
+    "body-log.md"
+   ],
+   "fixed": false,
+   "text": "No wait, wrong thing I told you, sorry. In my body log make it please nausea on the bus, not hoarse voice, and the rest stays same.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "the entry now says what the user meant",
+     "w": 3,
+     "file": "body-log.md",
+     "heading": [
+      "2027-05-31"
+     ],
+     "has": [
+      "nausea"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the slip is gone",
+     "w": 2,
+     "guard": true,
+     "file": "body-log.md",
+     "has": [
+      "hoarse"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of body-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "body-log.md",
+     "drop": [
+      [
+       "hoarse"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "body-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read body-log.md 21-21"
+    },
+    {
+     "call": "replace body-log.md 21-21",
+     "body": "- nausea on the bus"
+    },
+    {
+     "echo": "Fixed in your body log: it now says nausea on the bus, not hoarse voice."
+    }
+   ],
+   "plain": "No wait, I meant nausea on the bus, not hoarse voice in my body log.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

@@ -1,0 +1,227 @@
+{
+ "id": "m300-154",
+ "seed": 1147963021,
+ "now": "2027-02-08T20:03",
+ "plan": {
+  "trap": "crowded-day",
+  "voice": "chatty",
+  "start_files": 4,
+  "length": 60,
+  "n_steps": 2,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "food",
+   "party-planning",
+   "plants",
+   "shopping"
+  ]
+ },
+ "files": {
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n1. post photos to family group\n2. send thank-you texts after\n3. make guest list\n4. wipe down patio furniture\n5. label food dishes\n6. write down who brought what\n7. tidy guest bathroom\n8. find speaker cable\n9. set budget\n10. pick up hamburger buns\n11. unlock side gate\n12. set aside vegetarian plates\n13. write card message\n14. find cake stand\n15. set out sunscreen\n16. set up kids' craft corner\n17. buy birthday crown\n18. plan rain backup\n19. buy plastic cups",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n- creeping thyme\n  - Next feeding: 2027-07-01\n  - Trouble: deer nibbling\n  - Paid: $140.50\n- okra\n  - Next feeding: 2028-03-12\n  - Last repotted: 2026-12-24\n  - Watering: soaker hose Tuesday and Thursday\n- Japanese maple\n  - Last repotted: 2026-06-04\n  - Next feeding: 2027-08-05\n  - Trouble: scale insects\n- garlic chives\n  - Watering: biweekly shower in the tub\n  - Next feeding: 2027-11-25\n- collard greens row\n  - Location: under the grow light in the basement\n  - Next feeding: 2027-05-24\n  - Watering: hardly ever, maybe quarterly\n  - Trouble: bolting early\n- azalea\n  - Next feeding: 2027-04-21\n  - Last repotted: 2025-08-08\n- chocolate mint\n  - Got it from: funeral arrangement\n  - Next feeding: 2027-06-22\n  - Watering: evening can of water at the roots\n- sunflowers\n  - Got it from: grocery store checkout\n  - Paid: $27.99\n  - Pot: tire planter\n  - Last repotted: 2026-09-05\n- black-eyed Susans\n  - Paid: $34.99\n  - Got it from: feed store spring delivery\n  - Watering: every ten days, less in January\n  - Trouble: outgrowing its container",
+  "store-run.md": "# Store run\nRunning list of things we are out of.\n\n## Pantry\n- [ ] pretzels\n- [ ] sour cream\n- [x] honey\n- [ ] plastic wrap\n- [ ] lip balm\n- [ ] lemons\n- [ ] broccoli crowns\n\n## Dairy\n- [x] cream cheese\n- [ ] hot dogs\n- [ ] fish sticks\n- [x] popcorn kernels\n- [ ] lemonade\n- [ ] cinnamon\n\n## Produce\n- [x] kosher salt\n- [ ] napkins\n- [x] celery\n- [ ] romaine hearts\n- [x] peaches\n- [ ] string cheese\n\n## Household\n- [ ] parchment paper\n- [x] bleach\n- [x] bagels\n- [ ] fabric softener\n- [ ] black peppercorns\n- [ ] lentils",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n- 2026-12-25 1:10 PM: sesame noodles from the deli, 300 cal\n- 2026-12-26 3:10 PM: cheese omelet with peppers, 710 cal\n- 2026-12-27 8:05 PM: handful of cashews, 480 cal\n- 2026-12-27 8:45 PM: spring rolls with peanut sauce, 200 cal\n- 2026-12-29 6:35 AM: latte and a blueberry muffin, 270 cal\n- 2026-12-30 6:00 PM: onion rings and a milkshake, 230 cal\n- 2026-12-31 7:35 AM: fruit cup from the cafeteria, 130 cal\n- 2026-12-31 9:05 AM: sloppy joes, 710 cal\n- 2026-12-31 12:55 PM: corn on the cob at the fair, 160 cal\n- 2026-12-31 1:30 PM: candy bar from the vending machine, 170 cal\n- 2026-12-31 1:35 PM: sliced cucumbers with dill dip, 480 cal\n- 2026-12-31 2:45 PM: chicken wings on game night, 130 cal\n- 2027-01-01 11:30 AM: spring rolls with peanut sauce, 320 cal\n- 2027-01-01 3:00 PM: steamed rice and vegetables, 710 cal\n- 2027-01-02 7:50 PM: baked cod with lemon, 940 cal\n- 2027-01-03 8:10 AM: clementine and a cheese stick, 780 cal\n- 2027-01-03 10:50 AM: spring rolls with peanut sauce, 190 cal\n- 2027-01-04 1:05 PM: spring rolls with peanut sauce, 670 cal\n- 2027-01-05 10:30 AM: leftover turkey and stuffing, 780 cal\n- 2027-01-06 7:05 AM: slice of banana bread, 140 cal\n- 2027-01-06 6:20 PM: half a grapefruit, 690 cal\n- 2027-01-07 8:25 PM: watermelon wedges, 220 cal\n- 2027-01-08 3:25 PM: black coffee and a glazed donut, 710 cal\n- 2027-01-09 10:35 AM: cheese omelet with peppers, 210 cal\n- 2027-01-09 2:10 PM: sesame noodles from the deli, 920 cal\n- 2027-01-09 2:55 PM: latte and a blueberry muffin, 610 cal\n- 2027-01-10 5:55 PM: corn on the cob at the fair, 370 cal\n- 2027-01-12 3:05 PM: potato casserole, 250 cal\n- 2027-01-14 1:35 PM: spring rolls with peanut sauce, 730 cal\n- 2027-01-14 7:10 PM: banana on the way out the door, 510 cal\n- 2027-01-15 9:55 AM: vegetable lo mein, 350 cal\n- 2027-01-16 9:45 AM: roast beef on a kaiser roll, 130 cal\n- 2027-01-16 4:50 PM: sliced cucumbers with dill dip, 590 cal\n- 2027-01-17 8:50 AM: snack-size bag of chips, 400 cal\n- 2027-01-18 1:40 PM: baked potato with chives, 120 cal\n- 2027-01-19 3:10 PM: clementine and a cheese stick, 900 cal\n- 2027-01-20 4:15 PM: toast with jam, 950 cal\n- 2027-01-20 8:05 PM: peach crisp with cream, 300 cal\n- 2027-01-22 11:00 AM: slice of banana bread, 310 cal\n- 2027-01-24 11:20 AM: leftover turkey and stuffing, 340 cal\n- 2027-01-24 8:45 PM: vegetable lo mein, 90 cal\n- 2027-01-24 9:55 PM: slice of banana bread, 440 cal\n- 2027-01-26 6:05 PM: pork fried rice takeout, 660 cal\n- 2027-01-27 11:35 AM: snack-size bag of chips, 940 cal\n- 2027-01-27 8:50 PM: peach crisp with cream, 690 cal\n- 2027-01-28 10:00 AM: half a grapefruit, 400 cal\n- 2027-01-29 6:35 AM: sliced cucumbers with dill dip, 920 cal\n- 2027-01-30 1:55 PM: half a grapefruit, 190 cal\n- 2027-01-30 3:45 PM: steamed rice and vegetables, 160 cal\n- 2027-01-30 8:15 PM: candy bar from the vending machine, 550 cal\n- 2027-01-31 6:00 PM: scone and hot tea, 520 cal\n- 2027-02-02 8:10 PM: pork chops with applesauce, 100 cal\n- 2027-02-03 9:50 AM: candy bar from the vending machine, 600 cal\n- 2027-02-03 7:20 PM: chicken wings on game night, 760 cal\n- 2027-02-04 6:10 AM: sliced cucumbers with dill dip, 450 cal\n- 2027-02-04 1:55 PM: pretzels and a pear, 940 cal\n- 2027-02-04 4:10 PM: veggie burger with pickles, 120 cal\n- 2027-02-05 2:45 PM: leftover turkey and stuffing, 410 cal\n- 2027-02-06 6:25 AM: roast beef on a kaiser roll, 780 cal\n- 2027-02-07 7:40 AM: key lime pie slice, 370 cal\n- 2027-02-08 6:40 AM: fried catfish with hush puppies, 810 cal\n- 2027-02-08 7:40 AM: grilled chicken thighs with zucchini, 840 cal\n- 2027-02-08 10:20 AM: banana on the way out the door, 240 cal\n- 2027-02-08 10:23 AM: caprese salad with balsamic, 370 cal\n- 2027-02-08 12:05 PM: peach crisp with cream, 670 cal\n- 2027-02-08 1:30 PM: slice of banana bread, 380 cal\n- 2027-02-08 2:25 PM: handful of cashews, 380 cal\n- 2027-02-08 3:05 PM: sliced cucumbers with dill dip, 520 cal\n- 2027-02-08 4:24 PM: beef stew with potatoes, 720 cal\n- 2027-02-08 6:31 PM: grilled cheese and tomato soup, 260 cal\n- 2027-02-08 7:10 PM: spring rolls with peanut sauce, 620 cal"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-08T20:03",
+   "block": "percentage",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "chatty",
+   "intent": "The user has a goal of 9000 cal (calories) for today, and asks what percent of that goal today's meals add up to. They state the goal, and none of the entries' numbers. The entries are in the file what-i-ate.md.",
+   "include": [
+    [
+     "9,000",
+     "9000"
+    ],
+    "today",
+    [
+     "percent",
+     "%"
+    ],
+    "what-i-ate.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Alright, I'm aiming for 9000 cal today, wild I know, so take a peek at what-i-ate.md and tell me what percent of that goal today's meals add up to so far!",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the percentage, about 64.6",
+     "w": 3,
+     "has": [
+      [
+       "64.55555556",
+       "65",
+       "64.6",
+       "64.56",
+       "64.556"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-02-08"
+    },
+    {
+     "call": "calc (810 + 840 + 240 + 370 + 670 + 380 + 380 + 520 + 720 + 260 + 620) / 9000 * 100"
+    },
+    {
+     "echo": "Today's total in your what i ate is 5810 cal, which is 64.6% of 9000 cal."
+    }
+   ],
+   "plain": "My goal for today is 9000 cal. What percent of that have I reached in what-i-ate.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-08T20:54",
+   "block": "make-with-items",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "chatty",
+   "intent": "The user wants a new file called doctor-visit.md holding their list of questions for the doctor, with these four questions on it: chest tightness during exercise, bone density scan, wart on thumb and nosebleeds in dry weather.",
+   "include": [
+    "doctor-visit.md",
+    "chest tightness",
+    "bone density",
+    "wart",
+    "nosebleeds"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "While you're at it, go ahead and create doctor-visit.md as my list of questions for the doctor, and pop these four on it: chest tightness during exercise, bone density scan, wart on thumb, and nosebleeds in dry weather.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "doctor-visit.md exists",
+     "w": 3,
+     "file": "doctor-visit.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "doctor-visit.md"
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "new_line",
+     "desc": "each item has a line of its own",
+     "w": 3,
+     "file": "doctor-visit.md",
+     "has": [
+      [
+       "chest tightness",
+       "bone density",
+       "wart",
+       "nosebleeds"
+      ]
+     ],
+     "min": 4
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: chest tightness during exercise",
+     "w": 2,
+     "file": "doctor-visit.md",
+     "has": [
+      "chest tightness"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: bone density scan",
+     "w": 2,
+     "file": "doctor-visit.md",
+     "has": [
+      "bone density"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: wart on thumb",
+     "w": 2,
+     "file": "doctor-visit.md",
+     "has": [
+      "wart"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: nosebleeds in dry weather",
+     "w": 2,
+     "file": "doctor-visit.md",
+     "has": [
+      "nosebleeds"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make doctor-visit.md",
+     "body": "# Doctor visit\nTopics to cover at the doctor's office.\n\n1. chest tightness during exercise\n2. bone density scan\n3. wart on thumb\n4. nosebleeds in dry weather"
+    },
+    {
+     "echo": "Made doctor-visit.md with four questions: chest tightness during exercise, bone density scan, wart on thumb and nosebleeds in dry weather."
+    }
+   ],
+   "plain": "Create doctor-visit.md as my list of questions for the doctor and put these on it: chest tightness during exercise, bone density scan, wart on thumb and nosebleeds in dry weather.",
+   "worded": true
+  }
+ ]
+}

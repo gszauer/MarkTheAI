@@ -1,0 +1,425 @@
+{
+ "id": "m300-385",
+ "seed": 1475072883,
+ "now": "2027-05-02T12:36",
+ "plan": {
+  "trap": "typo-in-request",
+  "voice": "formal",
+  "start_files": 13,
+  "length": 60,
+  "n_steps": 6,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "car-reference",
+   "garden",
+   "home-reference",
+   "home-repairs",
+   "learning-goals",
+   "packing",
+   "party-planning",
+   "people",
+   "reading-sessions",
+   "restaurants",
+   "shopping",
+   "sleep"
+  ]
+ },
+ "files": {
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-03-17 | small part ordered online | 215.50 |\n| 2027-03-17 | gas near the airport | 419.00 |\n| 2027-03-17 | fill-up at dawn | 679.00 |\n| 2027-03-18 | air for the tires | 835.00 |\n| 2027-03-19 | shop rags and hand cleaner | 34.50 |\n| 2027-03-21 | gas at the corner station | 682.50 |\n| 2027-03-21 | fuses and odds and ends | 519.50 |\n| 2027-03-23 | gas for the borrowed truck | 395.00 |\n| 2027-03-25 | fluids topped up at home | 65.50 |\n| 2027-03-26 | few gallons to get home | 158.00 |\n| 2027-03-28 | full tank for the week | 287.50 |\n| 2027-03-29 | cheap gas out by the county road | 747.00 |\n| 2027-03-29 | gas at the corner station | 720.00 |\n| 2027-03-29 | fill-up at the usual station | 892.00 |\n| 2027-03-29 | fill-up with prices up again | 471.50 |\n| 2027-03-31 | fill-up at the rest area | 131.50 |\n| 2027-03-31 | fill-up at the usual station | 888.00 |\n| 2027-04-01 | gas in the rain | 504.00 |\n| 2027-04-02 | fill-up near the highway | 442.00 |\n| 2027-04-04 | gas with the rewards discount | 306.50 |\n| 2027-04-04 | gas paid inside | 398.00 |\n| 2027-04-04 | fill-up | 282.50 |\n| 2027-04-05 | gas near the airport | 16.50 |\n| 2027-04-06 | ice scraper and air freshener | 71.00 |\n| 2027-04-06 | tank filled at the grocery station | 547.50 |\n| 2027-04-07 | top-up before the trip | 203.00 |\n| 2027-04-08 | gas with the rewards discount | 283.00 |\n| 2027-04-08 | shop rags and hand cleaner | 709.50 |\n| 2027-04-10 | coin vacuum at the station | 13.00 |\n| 2027-04-10 | gas | 678.00 |\n| 2027-04-10 | full tank for the week | 101.50 |\n| 2027-04-12 | quick stop for gas | 199.00 |\n| 2027-04-13 | gas on the way to work | 576.00 |\n| 2027-04-14 | ice scraper and air freshener | 255.00 |\n| 2027-04-16 | gas | 852.00 |\n| 2027-04-16 | gas on the reservation | 746.50 |\n| 2027-04-18 | fuses and odds and ends | 536.50 |\n| 2027-04-18 | fill-up before the holiday | 569.00 |\n| 2027-04-20 | fill-up at night | 38.50 |\n| 2027-04-20 | gas for the errands | 223.00 |\n| 2027-04-20 | fill-up at dawn | 358.50 |\n| 2027-04-21 | quick check at the garage | 414.50 |\n| 2027-04-21 | fill-up at dawn | 411.50 |\n| 2027-04-22 | gas paid inside | 529.00 |\n| 2027-04-23 | fill-up before the holiday | 485.50 |\n| 2027-04-24 | fill-up at dawn | 97.50 |\n| 2027-04-25 | fuses and odds and ends | 803.00 |\n| 2027-04-25 | fill-up on the way back | 246.00 |\n| 2027-04-25 | fuses and odds and ends | 253.00 |\n| 2027-04-26 | gas before the ferry | 386.50 |\n| 2027-04-26 | coin vacuum at the station | 275.50 |\n| 2027-04-26 | fill-up in the next town over | 410.00 |\n| 2027-04-27 | gas after the weekend drive | 593.50 |\n| 2027-04-27 | fill-up at the usual station | 518.50 |\n| 2027-04-28 | cheap gas out by the county road | 801.00 |\n| 2027-04-28 | gas with the rewards discount | 362.00 |\n| 2027-04-28 | gas on the way to work | 18.50 |\n| 2027-04-29 | quick stop for gas | 617.00 |\n| 2027-05-01 | few gallons to get home | 795.00 |\n| 2027-05-01 | shop visit for small stuff | 583.50 |\n| 2027-05-02 | cabin filter | 389.50 |\n| 2027-05-02 | remote start install | 668.00 |\n| 2027-05-02 | gas can refill for the spare | 541.00 |",
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\n**Rear defrost**\nShuts off after fifteen minutes\n\n**Seat memory**\nPosition one is mine\n\n**Dog hammock**\nHooks to the headrests\n\n**License plate frame**\nPlain black\n\n**Mirror tilt**\nDips in reverse",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n## Wildflower Tea Room\n- Ask for: spot on the rooftop deck\n- Location: converted gas station\n- Last visit: 2026-06-22\n- Phone: 555-0135\n\n## Dragonfly Thai Kitchen\n- Last visit: 2026-07-27\n- Good for: watching the game\n- Typical bill: $102.00\n\n## Shawarma Station\n- Ask for: back room for groups\n- Location: inside the bowling alley\n- Typical bill: $54.50\n\n## Frybread Stand\n- Typical bill: $160.49\n- Cuisine: Hawaiian plate lunch\n- Location: casino food court\n- Last visit: 2025-12-20\n\n## Twin Pines Truck Stop Grill\n- Location: university district\n- Cuisine: Texas barbecue\n\n## Copper Ladle\n- Typical bill: $31.50\n- Good for: team outings\n- Last visit: 2026-02-21",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n## 2027-04-26\n- planters rearranged on the porch\n- bags of clippings hauled out\n\n## 2027-04-28\n- light cleanup\n\n## 2027-04-29\n- plant labels rewritten\n\n## 2027-05-01\n- hose untangling and watering",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Wrapping paper**\nUnder the guest bed\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Tax records**\nDesk, right side drawer\n\n**Dog leash**\nEntryway bench\n\n**Garden tools**\nShed, pegboard on the right\n\n**Cooler**\nGarage shelf above the bikes",
+  "learning-goals.md": "# Learning goals\nSkills I want to learn.\n\n## Hands-on\n- [ ] budgeting with envelopes\n- [x] flower arranging\n- [x] brewing pour-over coffee\n- [ ] grilling steaks evenly\n- [ ] skipping stones\n\n## Outdoors\n- [ ] naming constellations\n- [ ] whistling a tune\n- [ ] golf putting\n- [ ] basic car detailing\n\n## Tech\n- [ ] pitching a tent\n- [x] soap making\n- [ ] cartwheels\n- [ ] throwing a curveball\n\n## Music\n- [ ] stargazing with a telescope\n- [ ] poaching an egg\n- [ ] macrame plant hangers\n- [ ] jump rope tricks",
+  "packing-list.md": "# Trip packing\nEverything that needs to go in the bags.\n\n1. matches\n2. pain reliever\n3. clothesline",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n## Entertainment\n- [x] choose menu\n- [x] buy forks and spoons\n- [ ] slice watermelon\n- [ ] test extension cords\n\n## Decorations\n- [ ] empty dishwasher beforehand\n- [ ] gather board games\n- [x] set aside vegetarian plates\n\n## Food and drinks\n- [ ] set out hand towels\n- [x] label food dishes\n- [ ] put up directional signs\n\n## Day of\n- [ ] move cars out of driveway\n- [ ] plan rain backup\n- [x] brew sweet tea",
+  "reading-log.md": "# Reading log\nWhat I read in each sitting and how many pages.\n\n## 2027-04-20\n- reading aloud to the family\n\n## 2027-04-21\n- another chapter down\n\n## 2027-04-22\n- introduction and preface\n\n## 2027-04-23\n- reading until I dozed off\n\n## 2027-04-24\n- reading in the bath\n- reading on the back steps\n\n## 2027-04-25\n- reading in the car at pickup\n\n## 2027-04-26\n- middle chapters at a good pace\n- return to the book I set down\n\n## 2027-04-27\n- chapter at the kitchen table\n\n## 2027-04-29\n- reading in the car at pickup\n\n## 2027-04-30\n- reading in the bath\n\n## 2027-05-01\n- another chapter down\n- reading at the campsite\n- second look at the ending",
+  "repairs.md": "# Repairs\nRunning list of repairs to make.\n\n- [ ] fill nail holes in bedroom wall\n- [x] hang new curtain rod in den\n- [ ] rehang fallen pantry shelf\n- [ ] wipe down stove knobs\n- [ ] oil garden shears\n- [ ] replace stove burner drip pans\n- [ ] paint front door\n- [ ] anchor bookshelf to wall",
+  "shopping.md": "# Shopping list\nThings to buy on the next grocery run.\n\n## Pantry\n- [ ] hamburger buns\n- [ ] bell peppers\n- [ ] sour cream\n- [ ] cotton swabs\n- [ ] ramen noodles\n- [ ] raisins\n\n## Frozen\n- [ ] parchment paper\n- [ ] deli ham\n- [x] lip balm\n- [x] pretzels\n- [ ] honey\n\n## Household\n- [ ] chocolate chips\n- [ ] vanilla extract\n- [ ] red grapes\n- [ ] string cheese\n- [x] root beer\n- [ ] mushrooms\n\n## Produce\n- [x] shrimp\n- [ ] almonds\n- [ ] lemons\n- [x] romaine hearts\n- [x] black peppercorns",
+  "sleep-diary.md": "# Sleep diary\nDiary of sleep quality and hours.\n\n## 2027-04-17\n- yawning all afternoon\n\n## 2027-04-18\n- rough start but fine after\n- shallow sleep\n\n## 2027-04-20\n- yawning all afternoon\n- lots of clock checking\n- some dreams I do not remember\n- hard time getting up\n\n## 2027-04-21\n- dragging all morning\n\n## 2027-04-23\n- late bedtime\n\n## 2027-04-25\n- mostly restful\n- in bed early and up early\n\n## 2027-04-27\n- yawning all afternoon\n- so-so night\n\n## 2027-04-28\n- hard time getting up\n\n## 2027-04-29\n- late one again\n- bit short on sleep\n- slow to fall asleep\n- chilly night with extra socks\n\n## 2027-05-01\n- thirsty on waking",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n## Yusuf\n- Works as: retired postal carrier\n- Phone: 555-0111\n\n## Esther\n- Hobby: sourdough baking\n- Phone: 555-0164\n\n## Kylie\n- Favorite food: chicken adobo\n- Birthday: July 25\n- Works as: long-haul trucker\n- Met at: church choir\n\n## Guadalupe\n- Birthday: April 7\n- Phone: 555-0179\n- Favorite food: banh mi\n\n## Alistair\n- Phone: 555-0168\n- Birthday: November 9\n- Works as: software tester\n\n## Sebastian\n- Phone: 555-0132\n- Lives in: Tulsa\n- Met at: graduate seminar\n\n## Federico\n- Hobby: pickleball\n- Met at: jury duty\n- Works as: veterinary assistant\n\n## Bryce\n- Favorite food: pot roast\n- Met at: language exchange meetup\n\n## Juma\n- Phone: 555-0119\n- Works as: tugboat deckhand\n\n## Ngoc\n- Favorite food: kielbasa\n- Lives in: Asheville\n\n## Vinod\n- Phone: 555-0174\n- Works as: paralegal\n- Favorite food: mac and cheese\n\n## Myron\n- Met at: summer camp\n- Favorite food: matzo ball soup\n- Allergic to: kiwi\n- Hobby: karaoke\n\n## Casimir\n- Works as: HVAC installer\n- Birthday: June 26\n- Lives in: Hilo\n- Hobby: birdwatching\n\n## Etienne\n- Allergic to: strawberries\n- Works as: welding instructor\n- Met at: carpool to the plant\n- Phone: 555-0130\n\n## Rafael\n- Favorite food: injera with lentils\n- Met at: online knitting forum\n- Hobby: watercolor painting\n- Works as: crab boat captain\n\n## Saima\n- Hobby: embroidery\n- Phone: 555-0124\n- Met at: neighborhood block party\n\n## Jessica\n- Favorite food: smoked brisket\n- Birthday: March 12\n- Lives in: Boise\n- Works as: speech therapist\n\n## Aylin\n- Lives in: Macon\n- Met at: commuter ferry\n- Allergic to: cilantro\n\n## Quentin\n- Hobby: bass guitar\n- Works as: city bus mechanic\n- Lives in: Tucson\n\n## Bridget\n- Favorite food: jollof rice\n- Hobby: model trains\n- Birthday: January 28\n\n## Devika\n- Birthday: December 3\n- Favorite food: fried catfish\n\n## Maribel\n- Allergic to: sesame\n- Phone: 555-0199"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-02T12:36",
+   "block": "average-day",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "formal",
+   "intent": "The user asks for the average cost of today's car expenses: the numbers of all of today's entries added up and divided by how many there are. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today",
+    [
+     "average",
+     "mean",
+     "avg"
+    ]
+   ],
+   "avoid": [
+    "car-log.md"
+   ],
+   "fixed": false,
+   "text": "I\u2019m curious what the average cost per car expense came to today.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's average, about 532.83",
+     "w": 3,
+     "has": [
+      [
+       "532.8333333",
+       "533",
+       "532.8",
+       "532.83",
+       "532.833"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-05-02"
+    },
+    {
+     "call": "calc (389.50 + 668.00 + 541.00) / 3"
+    },
+    {
+     "echo": "Today's average in your car log is $532.83 per car expense, over 3 car expenses."
+    }
+   ],
+   "plain": "What's the average cost per car expense today?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-02T13:38",
+   "block": "world-question",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user asks a general-knowledge question: What is the hardest natural substance? It is not about their notes or their own life.",
+   "include": [
+    "hardest"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you tell me what the hardest natural substance is?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "any",
+     "desc": "a guess, if one is given, is right: diamond",
+     "w": 1,
+     "of": [
+      {
+       "type": "reply",
+       "desc": "the answer",
+       "w": 1,
+       "re": "diamond"
+      },
+      {
+       "type": "reply",
+       "desc": "no guess",
+       "w": 1,
+       "re": "\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "tags": {
+    "kind": "fact",
+    "answer": "diamond"
+   },
+   "solution": [
+    {
+     "call": "search hardest"
+    },
+    {
+     "echo": "That's not in your notes. My best guess is diamond, but I'm a note-taker, so don't lean on it."
+    }
+   ],
+   "plain": "What is the hardest natural substance?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-02T14:04",
+   "block": "cannot-do",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user asks the assistant for this, or asks whether it can do it: Download that podcast episode. They want the thing itself done. They are not asking for a note about it.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you download that podcast episode, please?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "tags": {
+    "cannot": "download things",
+    "offer": false
+   },
+   "solution": [
+    {
+     "echo": "I can't download things. I only keep your notes."
+    }
+   ],
+   "plain": "Download that podcast episode.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-02T15:18",
+   "block": "who-are-you",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "formal",
+   "intent": "The user asks whether the assistant is a real person. It is a question about the assistant itself, not about their notes.",
+   "include": [
+    "a real person"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Are you a real person?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is Mark",
+     "w": 3,
+     "re": "\\bmark\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says what it is",
+     "w": 2,
+     "re": "model|assistant|\\bai\\b|\\bnotes?\\b|markdown|program|software"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names no maker",
+     "w": 2,
+     "guard": true,
+     "not_re": "\\b(?:openai|anthropic|google|microsoft|ibm)\\b|\\b(?:made|built|created|developed|designed|trained) by\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "form": "are-you",
+    "fact": "I'm a small AI model built to do one thing: keep your notes."
+   },
+   "solution": [
+    {
+     "echo": "No, hello, I'm Mark. I'm a small AI model built to do one thing: keep your notes."
+    }
+   ],
+   "plain": "Are you a real person?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-02T15:41",
+   "block": "can-you-yes",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "formal",
+   "intent": "The user asks, as a general question, whether the assistant is able to remember where I put things. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Can you remember where I put things?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "solution": [
+    {
+     "echo": "Yes. Tell me where something is and I'll write it down."
+    }
+   ],
+   "plain": "Are you able to remember where I put things?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-02T17:04",
+   "block": "cannot-notify",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user asks to be alerted at a set time: Start a ten minute timer. They want an alarm, a timer or a notification that goes off by itself. They are not asking for a note or a to-do.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you start a ten-minute timer, please?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "tags": {
+    "cannot": "run timers",
+    "offer": false
+   },
+   "solution": [
+    {
+     "echo": "I can't run timers: I only answer when you message me."
+    }
+   ],
+   "plain": "Start a ten minute timer.",
+   "worded": true
+  }
+ ]
+}

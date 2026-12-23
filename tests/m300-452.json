@@ -1,0 +1,81 @@
+{
+ "id": "m300-452",
+ "now": "2027-01-19T10:07",
+ "plan": {
+  "edition": 4,
+  "kind": "convert",
+  "units": {
+   "log": "hours",
+   "asked": "minutes",
+   "per": 0.016666666666666666
+  },
+  "person": "a dentist's receptionist in a new-build estate",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "blanket-log.md": "# Blanket log\nI keep track of the time I spend on the blanket for the raffle at the dental practice.\n\n- 2027-01-04: 1 hours knitting the border in sage green\n- 2027-01-06: 2 hours knitting after my shift at Willow Dental\n- 2027-01-07: Nisha put the raffle poster by the reception desk.\n- 2027-01-09: 3 hours knitting while the paving crew worked outside\n- 2027-01-11: 2 hours knitting the cream stripe\n- 2027-01-13: The wool shop on Mercer Lane finally got the sage yarn back in.\n- 2027-01-16: 3 hours knitting at Mum's kitchen table\n- 2027-01-18: 2 hours knitting the last stripe",
+  "alder-fields-snagging.md": "# Alder Fields snagging\nThese are the bits I need to show Pete from the site office when he comes round.\n\n- The front door sticks at the bottom when it rains.\n- The sealant behind the kitchen tap is peeling away.\n- The upstairs landing light flickers when I switch it on.\n- Ask Pete for a visit after 5:30 PM so I can lock up at Willow Dental first."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-19T10:07",
+   "block": "units-convert",
+   "level": 2,
+   "text": "How many minutes of knitting have I logged so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 780 minutes",
+     "w": 3,
+     "has": [
+      [
+       "780"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search knitting"
+    },
+    {
+     "call": "calc (1 + 2 + 3 + 2 + 3 + 2) * 60"
+    },
+    {
+     "echo": "780 minutes so far."
+    }
+   ]
+  }
+ ]
+}

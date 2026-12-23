@@ -1,0 +1,81 @@
+{
+ "id": "m300-446",
+ "now": "2027-07-22T15:54",
+ "plan": {
+  "edition": 4,
+  "kind": "convert",
+  "units": {
+   "log": "millilitres",
+   "asked": "litres",
+   "per": 1000
+  },
+  "person": "a librarian in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "desk-coffee.md": "# Afternoon Shifts\nThis is what I brew for my afternoon shift at the Alderwick University library, with a few notes from the desk.\n\n- 2027-07-12: Brewed 250 millilitres of coffee before opening the archives desk.\n- 2027-07-13: Brewed 350 millilitres of coffee and shared some with Priya.\n- 2027-07-14: Found a pressed violet in the old campus atlas.\n- 2027-07-15: Brewed 200 millilitres of coffee before the map group came in.\n- 2027-07-16: Brewed 300 millilitres of coffee for a quiet shift.\n- 2027-07-19: Left my cardigan in the staff room again.\n- 2027-07-20: Brewed 150 millilitres of coffee in the little blue pot.\n- 2027-07-21: Brewed 250 millilitres of coffee after lunch.",
+  "present-for-jo.md": "# Present for Jo\nIdeas for my sister Jo's birthday in August.\n\n- Look for a green mixing bowl at the Saturday market on Finch Square.\n- Ask Mum whether Jo still has Gran's plum cake recipe.\n- Get a card from the print shop opposite the university gates.\n- Bring the present to Jo's on Sunday when we make lunch."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-22T15:54",
+   "block": "units-convert",
+   "level": 2,
+   "text": "How many litres of coffee have I brewed for my shifts so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 1.5 litres",
+     "w": 3,
+     "has": [
+      [
+       "1.5"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search coffee"
+    },
+    {
+     "call": "calc (250 + 350 + 200 + 300 + 150 + 250) / 1000"
+    },
+    {
+     "echo": "1.5 litres so far."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "m300-483",
+ "now": "2027-01-06T15:38",
+ "plan": {
+  "edition": 5,
+  "kind": "check",
+  "sub": "untick",
+  "person": "a signal engineer on the railways",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "depot-open-morning.md": "# Depot open morning\nThings I’m sorting out for the signalling display at the Mereford depot open morning.\n\n- [x] Book the folding table with Mo\n- [x] Print the captions for the signal photos\n- [x] Ask Priya to bring the brass lever handle\n- [ ] Find a cloth for the display table\n- [ ] Write a label for the old relay\n- [ ] Pack spare clips for the photo boards",
+  "tea-with-aunt-jean.md": "# Tea with Aunt Jean\nPlans for tea at Aunt Jean’s in Alderwick on 2027-01-10.\n\n- Get there around 3:30 PM\n- Pick up a lemon drizzle cake from Bell’s Bakery\n- Take back the blue scarf she lent me\n- Ask if she still has Gran’s recipe for ginger biscuits"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-06T15:38",
+   "block": "markdown-check",
+   "level": 2,
+   "text": "The photo captions didn’t print after all, and Priya can’t bring the brass handle now. Can you untick those two on my open morning list?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "Print the captions for the signal photos: open again",
+     "w": 3,
+     "file": "depot-open-morning.md",
+     "item": [
+      "captions"
+     ],
+     "state": false
+    },
+    {
+     "type": "checked",
+     "desc": "Ask Priya to bring the brass lever handle: open again",
+     "w": 3,
+     "file": "depot-open-morning.md",
+     "item": [
+      "brass"
+     ],
+     "state": false
+    },
+    {
+     "type": "checked",
+     "desc": "Book the folding table with Mo: left as it was",
+     "w": 2,
+     "file": "depot-open-morning.md",
+     "item": [
+      "folding"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Find a cloth for the display table: left as it was",
+     "w": 2,
+     "file": "depot-open-morning.md",
+     "item": [
+      "cloth"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Write a label for the old relay: left as it was",
+     "w": 2,
+     "file": "depot-open-morning.md",
+     "item": [
+      "relay"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Pack spare clips for the photo boards: left as it was",
+     "w": 2,
+     "file": "depot-open-morning.md",
+     "item": [
+      "clips"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no item was added or removed",
+     "w": 2,
+     "file": "depot-open-morning.md",
+     "re": "^\\s*[-*]\\s*\\[[ xX]\\]",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "depot-open-morning.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read depot-open-morning.md"
+    },
+    {
+     "call": "replace depot-open-morning.md 6-6",
+     "body": "- [ ] Ask Priya to bring the brass lever handle"
+    },
+    {
+     "call": "replace depot-open-morning.md 5-5",
+     "body": "- [ ] Print the captions for the signal photos"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

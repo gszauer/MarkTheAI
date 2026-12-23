@@ -1,0 +1,206 @@
+{
+ "id": "m300-524",
+ "now": "2026-07-05T19:31",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_dropcol"
+  ],
+  "person": "Elin, a optometrist living in a village",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "clinic-suppliers.md": "# Suppliers for the Cwm Dulas clinic\nElin's order notes for her village optometry clinic.\n\n| Date | Supplier | Order note |\n|---|---|---|\n| 2026-06-24 | Moss Optical | Small acetate frames due Tuesday |\n| 2026-06-25 | Bryn Lens Lab | Mair confirmed the reading lenses are ready to collect |\n| 2026-06-27 | Clearview Supplies | Trial contact lenses arrived in the wrong power |\n| 2026-06-28 | Celyn Print | Approved the Welsh wording on the recall cards |\n| 2026-07-01 | Clearview Supplies | Replacement trials arrived before Mrs Pugh came in |\n| 2026-07-01 | Bryn Lens Lab | Asked Mair to hold the next parcel until after the village show |\n| 2026-07-04 | Moss Optical | Put the spare frame screws in the top desk drawer |\n| 2026-07-04 | Celyn Print | Pick up the recall cards on the way to choir |",
+  "choir.md": "# Thursday choir\nBits to remember for choir at the chapel.\n\n- Meet Nia at the side door at 6:45 PM\n- Bring the blue folder with the pencilled alto part\n- Ask Gethin if we can start the harvest song a little lower\n- Take the tin of lemon biscuits for the tea break",
+  "back-step-pots.md": "# Back step pots\nJobs for the pots outside my kitchen door.\n\n- Move the mint where the afternoon sun misses it\n- Tie the sweet peas to the short cane by the wall\n- Give Carys the spare thyme when she comes for tea\n- Check under the rosemary pot for the missing chalk label"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-05T19:31",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On the clinic suppliers page, can you get rid of the column with my notes about each order? Just keep the dates and supplier names.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| Date | Supplier |: there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*Date\\s*\\|\\s*Supplier\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "|---|---|: there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|(\\s*:?-{3,}:?\\s*\\|){2}\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-06-24 | Moss Optical |: there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-06\\-24\\s*\\|\\s*Moss\\ Optical\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-06-25 | Bryn Lens Lab |: there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-06\\-25\\s*\\|\\s*Bryn\\ Lens\\ Lab\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-06-27 | Clearview Supplies |: there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-06\\-27\\s*\\|\\s*Clearview\\ Supplies\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-06-28 | Celyn Print |: there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-06\\-28\\s*\\|\\s*Celyn\\ Print\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-07-01 | Clearview Supplies |: there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-07\\-01\\s*\\|\\s*Clearview\\ Supplies\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-07-01 | Bryn Lens Lab |: there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-07\\-01\\s*\\|\\s*Bryn\\ Lens\\ Lab\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Date | Supplier | Order note |: no longer there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*Date\\s*\\|\\s*Supplier\\s*\\|\\s*Order\\ note\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-06-24 | Moss Optical | Small acetate frames due Tuesday |: no longer there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-06\\-24\\s*\\|\\s*Moss\\ Optical\\s*\\|\\s*Small\\ acetate\\ frames\\ due\\ Tuesday\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-06-25 | Bryn Lens Lab | Mair confirmed the reading lenses are r: no longer there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-06\\-25\\s*\\|\\s*Bryn\\ Lens\\ Lab\\s*\\|\\s*Mair\\ confirmed\\ the\\ reading\\ lenses\\ are\\ ready\\ to\\ collect\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-06-27 | Clearview Supplies | Trial contact lenses arrived in th: no longer there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-06\\-27\\s*\\|\\s*Clearview\\ Supplies\\s*\\|\\s*Trial\\ contact\\ lenses\\ arrived\\ in\\ the\\ wrong\\ power\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-06-28 | Celyn Print | Approved the Welsh wording on the recall : no longer there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-06\\-28\\s*\\|\\s*Celyn\\ Print\\s*\\|\\s*Approved\\ the\\ Welsh\\ wording\\ on\\ the\\ recall\\ cards\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2026-07-01 | Clearview Supplies | Replacement trials arrived before : no longer there",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*\\|\\s*2026\\-07\\-01\\s*\\|\\s*Clearview\\ Supplies\\s*\\|\\s*Replacement\\ trials\\ arrived\\ before\\ Mrs\\ Pugh\\ came\\ in\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "clinic-suppliers.md has 10 list and table lines",
+     "w": 2,
+     "file": "clinic-suppliers.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 10,
+     "max": 10,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "clinic-suppliers.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*Supplier\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-06\\-24\\s*\\|\\s*Moss\\ Optical\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-06\\-25\\s*\\|\\s*Bryn\\ Lens\\ Lab\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-06\\-27\\s*\\|\\s*Clearview\\ Supplies\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-06\\-28\\s*\\|\\s*Celyn\\ Print\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-07\\-01\\s*\\|\\s*Clearview\\ Supplies\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-07\\-01\\s*\\|\\s*Bryn\\ Lens\\ Lab\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-07\\-04\\s*\\|\\s*Moss\\ Optical\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-07\\-04\\s*\\|\\s*Celyn\\ Print\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "clinic-suppliers.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read clinic-suppliers.md"
+    },
+    {
+     "call": "replace clinic-suppliers.md 4-13",
+     "body": "| Date | Supplier |\n|---|---|\n| 2026-06-24 | Moss Optical |\n| 2026-06-25 | Bryn Lens Lab |\n| 2026-06-27 | Clearview Supplies |\n| 2026-06-28 | Celyn Print |\n| 2026-07-01 | Clearview Supplies |\n| 2026-07-01 | Bryn Lens Lab |\n| 2026-07-04 | Moss Optical |\n| 2026-07-04 | Celyn Print |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

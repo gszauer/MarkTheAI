@@ -1,0 +1,323 @@
+{
+ "id": "m300-257",
+ "seed": 427033608,
+ "now": "2026-12-29T16:14",
+ "plan": {
+  "trap": "long-line-nearby",
+  "voice": "dictated",
+  "start_files": 17,
+  "length": 0,
+  "n_steps": 3,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-log",
+   "doctor-questions",
+   "exercise",
+   "home-reference",
+   "medication",
+   "mood",
+   "packing",
+   "party-planning",
+   "projects",
+   "reading-list",
+   "reading-sessions",
+   "recipes",
+   "symptoms",
+   "tech-setup",
+   "trips",
+   "weight"
+  ]
+ },
+ "files": {
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2026-12-14 1:00 PM: quick check at the garage, $106.00\n- 2026-12-16 8:50 AM: fill-up with prices up again, $212.00\n- 2026-12-17 9:55 AM: tank filled at the grocery station, $598.00\n- 2026-12-17 11:50 AM: misc parts from the auto store, $379.50\n- 2026-12-17 2:25 PM: fill-up at night, $837.00\n- 2026-12-17 4:00 PM: rust repair on the rocker panel, $54.00\n- 2026-12-18 7:50 PM: tank filled at the grocery station, $446.00\n- 2026-12-20 6:45 AM: gas paid inside, $102.50\n- 2026-12-20 6:45 PM: gas for the borrowed truck, $124.00\n- 2026-12-20 9:50 PM: shop visit for small stuff, $28.50\n- 2026-12-22 9:20 AM: coin vacuum at the station, $395.50\n- 2026-12-22 10:45 AM: full tank for the week, $343.50\n- 2026-12-22 12:25 PM: fill-up on the way back, $817.50\n- 2026-12-23 11:35 AM: gas at the slow pump, $425.00\n- 2026-12-24 2:10 PM: coin vacuum at the station, $668.50\n- 2026-12-25 6:00 AM: fill-up at night, $342.50\n- 2026-12-25 10:45 AM: fill-up across the state line, $490.00\n- 2026-12-26 2:10 PM: air for the tires, $729.00\n- 2026-12-27 6:00 AM: few gallons to get home, $894.50\n- 2026-12-27 5:20 PM: tank filled at the grocery station, $279.50\n- 2026-12-28 9:40 AM: fill-up near the highway, $636.00\n- 2026-12-28 9:40 PM: fill-up before the holiday, $169.00",
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n- [ ] 2027-01-24: test extension cords\n- [ ] 2026-12-29: order tamales by the dozen\n- [ ] 2027-01-14: buy lighter for grill\n- [ ] 2027-01-17: make extra ice\n- [ ] 2027-01-24: write card message",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n- cinnamon rolls\n  - Serves: 4\n  - Occasion: church bake sale\n- minestrone\n  - Source: college roommate\n  - Cookware: tortilla press\n  - Pairs with: steamed jasmine rice\n  - Last made: 2026-06-18\n- wild rice hotdish\n  - Serves: 2\n  - Cookware: bamboo steamer\n  - Pairs with: pickled red onions\n  - Last made: 2025-10-21",
+  "doctor-questions.md": "# Questions for the doctor\nThings to bring up at the next appointment.\n\n- [ ] probiotic recommendation\n- [ ] bug repellent safe for kids\n- [ ] dry eyes from screens\n- [ ] ingrown hair bump\n- [x] bruising easily",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n## 2026-12-16\n- morning dose with food\n\n## 2026-12-17\n- regular prescription in the evening\n\n## 2026-12-18\n- dose at the airport\n- weekend dose after sleeping in\n- supplement with a snack\n\n## 2026-12-20\n- dose before the appointment\n\n## 2026-12-21\n- usual dose and nothing new\n- pills with toast\n\n## 2026-12-22\n- afternoon dose\n- regular prescription in the evening\n\n## 2026-12-23\n- early dose before the gym\n- dose when the alarm went off\n\n## 2026-12-25\n- half dose by mistake\n- usual meds with dinner\n- pills with toast\n- meds on the road\n\n## 2026-12-27\n- meds at the office\n- noon dose\n- noon dose\n\n## 2026-12-28\n- pills from the weekly organizer\n- dose after brushing teeth\n- pills with a snack",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\n**Map app**\nAvoids tolls by default\n\n**Printer default**\nDouble-sided, black and white\n\n**Mouse pad**\nExtended desk mat\n\n**Earbuds**\nCharge on Mondays\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Keyboard layout**\nUS English\n\n**Photo editing**\nFree editor on the tower\n\n**Weather app**\nSevere alerts for the home county\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Font size**\nOne step larger than default\n\n**Music library**\nStreaming playlists, downloads for flights\n\n**Family tech help**\nWeekends after lunch\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**TV sleep timer**\nTwo hours\n\n**Trackpad**\nTap to click enabled\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Old phone**\nWiped and kept in the drawer\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Night light mode**\nWarm screen from dusk\n\n**Ringtone**\nDefault chime, vibrate at work",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\nUmbrellas: Stand by the front door\nStamps and envelopes: Kitchen desk organizer\nPaper towels: Pantry, top shelf\nBoard games: Living room cabinet\nBatteries: Kitchen drawer left of the stove\nPassports: Fire safe in the office",
+  "mood-journal.md": "# Mood journal\nJournal of my moods and what was behind them.\n\n## 2026-12-23\n- average\n\n## 2026-12-24\n- meh\n\n## 2026-12-25\n- normal\n\n## 2026-12-26\n- good enough\n\n## 2026-12-27\n- better by evening\n- on the quiet side\n- on the quiet side\n\n## 2026-12-28\n- moderately good\n- in a decent place",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n1. short stories about suburban neighbors\n2. guide to knitting sweaters\n3. history of rodeo\n4. book about coral reefs\n5. history of the blues\n6. history of the telephone\n7. thriller set on a cruise ship",
+  "projects.md": "# Projects\nPersonal and home projects with status details for each.\n\n## dining table refinish\n- Spent so far: $100.00\n- Materials from: co-op bulk buy\n- Next step: price out the cheaper option\n\n## dryer vent cleaning\n- Spent so far: $37.50\n- Tool needed: heat gun\n- Blocked by: frozen ground\n- Started: 2026-10-22\n\n## mower blade sharpening\n- Materials from: marine dock\n- Target date: 2027-02-17\n\n## hallway gallery wall\n- Target date: 2027-02-22\n- Started: 2025-07-27\n- Tool needed: pipe threader\n- Next step: return the wrong parts\n\n## crib assembly\n- Helper: my partner\n- Started: 2026-03-01\n- Next step: cut the remaining boards\n- Blocked by: can't find the manual\n\n## water heater flush\n- Helper: retired uncle\n- Blocked by: kids' tournament season\n- Started: 2025-09-05\n\n## stair tread carpet\n- Target date: 2027-02-16\n- Next step: seal the seams\n- Helper: hardware store clerk\n- Materials from: tile outlet\n\n## greenhouse from old windows\n- Started: 2026-03-25\n- Spent so far: $100.50\n- Next step: photograph the before state\n\n## emergency go-bag\n- Target date: 2027-08-26\n- Started: 2026-10-02\n\n## Halloween yard display\n- Tool needed: reciprocating blade set\n- Target date: 2028-01-03\n- Started: 2025-06-22\n\n## well pump swap\n- Tool needed: wheelbarrow\n- Spent so far: $33.99\n- Materials from: scrap from the job site\n- Blocked by: lumber prices\n\n## swamp cooler tune-up\n- Spent so far: $130.49\n- Helper: tribal housing office staff\n\n## kayak rack\n- Blocked by: need a second pair of hands\n- Helper: volunteer crew from church\n- Spent so far: $18.00\n\n## birdhouses for the school auction\n- Started: 2026-06-17\n- Helper: roommate\n- Next step: mark the stud locations\n- Blocked by: power must be shut off first\n\n## Christmas lights timer\n- Spent so far: $147.00\n- Target date: 2027-11-03\n\n## cedar trunk refurbish\n- Target date: 2028-01-28\n- Blocked by: waiting on the permit\n- Helper: grandson\n- Materials from: school district auction\n\n## beehive frames\n- Target date: 2028-02-02\n- Materials from: fabric shop on Main\n- Tool needed: socket set\n- Started: 2026-10-28\n\n## pond liner\n- Started: 2026-02-11\n- Target date: 2027-06-03\n- Blocked by: missing the right drill bit\n- Next step: drain the old fluid",
+  "reading-log.md": "# Reading log\nWhat I read in each sitting and how many pages.\n\n- 2026-12-16 11:45 AM: reading while dinner cooked, 23 pages\n- 2026-12-17 7:05 AM: skim of the next section, 61 pages\n- 2026-12-17 6:05 PM: half a chapter at the laundromat, 43 pages\n- 2026-12-18 10:50 PM: reading under a blanket, 81 pages\n- 2026-12-19 1:40 PM: reading at the campsite, 80 pages\n- 2026-12-20 2:40 PM: reading in the bath, 105 pages\n- 2026-12-21 9:30 AM: reading on the back steps, 100 pages\n- 2026-12-21 10:10 PM: reading at the campsite, 57 pages\n- 2026-12-22 8:50 AM: rest of the chapter I started, 96 pages\n- 2026-12-23 8:00 PM: reading aloud to the family, 78 pages\n- 2026-12-24 1:25 PM: few pages before sleep, 112 pages\n- 2026-12-25 9:40 AM: slow going in a dense chapter, 120 pages\n- 2026-12-25 6:30 PM: lunch-hour pages, 84 pages\n- 2026-12-26 1:00 PM: return to the book I set down, 19 pages\n- 2026-12-27 4:55 PM: pages at the coffee shop, 114 pages\n- 2026-12-28 7:35 AM: reading in the car at pickup, 109 pages",
+  "scale.md": "# Scale\nWhat the scale says each morning.\n\n| Date | Pounds |\n|---|---|\n| 2026-12-06 | 182.5 |\n| 2026-12-07 | 182.7 |\n| 2026-12-09 | 182.3 |\n| 2026-12-10 | 182.1 |\n| 2026-12-12 | 182.3 |\n| 2026-12-14 | 183.1 |\n| 2026-12-15 | 183.5 |\n| 2026-12-16 | 183.1 |\n| 2026-12-17 | 183.9 |\n| 2026-12-18 | 183.5 |\n| 2026-12-20 | 183.5 |\n| 2026-12-21 | 183.1 |\n| 2026-12-22 | 183.9 |\n| 2026-12-23 | 183.7 |\n| 2026-12-25 | 184.5 |\n| 2026-12-26 | 184.9 |\n| 2026-12-27 | 184.3 |\n| 2026-12-28 | 184.3 |",
+  "someday.md": "# Someday\nBig things to do before I am too old.\n\n1. go on a silent retreat\n2. learn to two-step\n3. see a drive-in movie\n4. finish a giant jigsaw puzzle\n5. fly first class once\n6. send a message in a bottle\n7. go ice fishing\n8. pet a stingray\n9. see a play outdoors\n10. learn to whistle with two fingers\n11. try a polar plunge\n12. learn to juggle\n13. taste wine at a vineyard\n14. ride in a helicopter\n15. go to a renaissance fair\n16. try stand-up paddleboarding\n17. write a letter to future self\n18. win a trivia night\n19. learn to make tamales\n20. visit a lavender farm\n21. visit a ghost town\n22. watch a sunset over the desert",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n## Toiletries\n- [ ] dog leash\n- [ ] sewing kit and clothesline and folding chairs and picnic blanket and antacids and spare car key and trekking poles and notebook and pen and compass and rope and zip-top bags and tissues and snacks for the drive and slippers and safety pins and allergy pills and flying disc and pain reliever and light scarf and guidebook and pocket knife and boarding pass printout and e-reader and kite and lantern and wet wipes and t-shirts and face wash and leggings and whistle\n- [ ] jumper cables",
+  "symptom-diary.md": "# Symptom diary\nDiary of aches, pains and other symptoms.\n\n- 2026-12-18 6:00 AM: back again after the walk\n- 2026-12-19 10:20 AM: weak and tired\n- 2026-12-21 2:55 PM: worse with stress\n- 2026-12-22 6:45 AM: minor aches\n- 2026-12-22 12:05 PM: worse with stress\n- 2026-12-22 9:30 PM: fine again by evening\n- 2026-12-24 10:00 AM: faded by noon\n- 2026-12-24 11:20 AM: not quite myself\n- 2026-12-25 12:30 PM: mild and barely noticed\n- 2026-12-26 8:10 AM: lingering from last week\n- 2026-12-28 5:20 PM: on and off all day",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n- 2026-12-22 7:20 AM: neighborhood walk after dinner\n- 2026-12-22 10:30 AM: deep stretch before bed\n- 2026-12-22 2:35 PM: active recovery walk\n- 2026-12-23 7:10 AM: gentle movement class\n- 2026-12-23 2:10 PM: evening walk around the block\n- 2026-12-23 10:05 PM: stroll on the beach\n- 2026-12-24 10:25 AM: hike at the state park\n- 2026-12-24 7:20 PM: warm-up and cooldown only\n- 2026-12-25 9:35 PM: interval workout on the machines\n- 2026-12-26 6:35 AM: hill walk with poles\n- 2026-12-26 4:55 PM: stairs all day at work\n- 2026-12-27 6:40 AM: swim with the kids at the pool\n- 2026-12-28 2:40 PM: shoulder rehab bands",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n## Kwanzaa week in Baltimore\n- Must do: scenic chairlift\n- Nights: 7\n- Leaves: July 27\n\n## Father's Day float trip on the Buffalo River\n- Must do: snowshoe to the frozen falls\n- Don't forget: binoculars\n\n## Veterans Day trip to the memorials\n- Lodging phone: 555-0151\n- Leaves: May 10\n- Getting there: water taxi\n\n## April cherry blossom trip to Washington\n- Leaves: October 7\n- Traveling with: neighbors\n\n## autumn antiquing drive through Pennsylvania\n- Nights: 2\n- Staying at: ski condo\n\n## Eid visit to Dearborn\n- Leaves: June 22\n- Don't forget: phone charger\n- Staying at: lakeside lodge\n\n## summer houseboat week on Lake Powell\n- Lodging phone: 555-0183\n- Leaves: May 5\n- Nights: 11\n\n## spring quilting retreat in Kentucky\n- Getting there: all-day interstate haul\n- Traveling with: nephew\n- Leaves: November 4\n- Must do: soak in the hot spring"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-29T16:14",
+   "block": "tick-items",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "dictated",
+   "intent": "The user has done or got 2 items from their packing list: dog leash; jumper cables. Each should be marked as done. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "leash",
+    "jumper cables"
+   ],
+   "avoid": [
+    "suitcase.md"
+   ],
+   "fixed": false,
+   "text": "okay so um the dog leash is packed, finally. it is really coming down outside right now like sideways rain you know. and the jumper cables are packed too so both of those are taken care of",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "leash is ticked",
+     "w": 3,
+     "file": "suitcase.md",
+     "item": [
+      "leash"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "jumper cables is ticked",
+     "w": 3,
+     "file": "suitcase.md",
+     "item": [
+      "jumper cables"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of suitcase.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "suitcase.md",
+     "drop": [
+      [
+       "leash"
+      ],
+      [
+       "jumper cables"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "suitcase.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "read suitcase.md 5-5"
+    },
+    {
+     "call": "replace suitcase.md 5-5",
+     "body": "- [x] dog leash"
+    },
+    {
+     "call": "read suitcase.md 7-7"
+    },
+    {
+     "call": "replace suitcase.md 7-7",
+     "body": "- [x] jumper cables"
+    },
+    {
+     "echo": "Marked as done in your suitcase: dog leash; jumper cables."
+    }
+   ],
+   "plain": "Done with these: dog leash; jumper cables.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-29T17:00",
+   "block": "correct-word",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "dictated",
+   "intent": "In the file car-log.md, an entry dated 2026-12-17 says \"rust repair on the rocker panel\". That is wrong: it should say \"floor mats\". The user gives the date (December 17), the wrong wording and the right one. Everything else on the entry is right and stays.",
+   "include": [
+    "rocker",
+    "floor mats",
+    [
+     "December 17",
+     "Dec 17",
+     "2026-12-17"
+    ],
+    "car-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "alright so in car-log.md um the December 17 entry says rust repair on the rocker panel and that's just wrong it was floor mats so change that wording and leave everything else on it alone",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says the right thing",
+     "w": 3,
+     "file": "car-log.md",
+     "has": [
+      "floor mats",
+      "2026-12-17"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 4:00 PM",
+     "w": 2,
+     "file": "car-log.md",
+     "has": [
+      "floor mats",
+      "4:00 PM",
+      "2026-12-17"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 54.00",
+     "w": 2,
+     "file": "car-log.md",
+     "has": [
+      "floor mats",
+      "54.00",
+      "2026-12-17"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the wrong wording is gone from that entry, and from no other",
+     "w": 2,
+     "guard": true,
+     "file": "car-log.md",
+     "has": [
+      "rocker"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of car-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "car-log.md",
+     "drop": [
+      [
+       "rocker",
+       "2026-12-17"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "car-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read car-log.md 9-9"
+    },
+    {
+     "call": "replace car-log.md 9-9",
+     "body": "- 2026-12-17 4:00 PM: floor mats, $54.00"
+    },
+    {
+     "echo": "Fixed in your car log: the entry on 2026-12-17 now says floor mats."
+    }
+   ],
+   "plain": "The entry on December 17 in car-log.md that says rust repair on the rocker panel is wrong. It was floor mats.",
+   "worded": true
+  },
+  {
+   "kind": "kick",
+   "when": "2026-12-29T18:11",
+   "block": "morning-check-in",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "dictated",
+   "intent": "The harness, not the user, sends the scheduled morning check-in. In celebration.md, one task is dated today.",
+   "include": [],
+   "avoid": [],
+   "fixed": true,
+   "text": "Morning check-in. Look for anything due today and tell the user.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: order tamales by the dozen",
+     "w": 3,
+     "has": [
+      "tamales"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-12-29"
+    },
+    {
+     "echo": "Good morning. Due today, 2026-12-29: order tamales by the dozen."
+    }
+   ]
+  }
+ ]
+}

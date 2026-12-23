@@ -1,0 +1,89 @@
+{
+ "id": "m300-408",
+ "now": "2027-03-19T20:26",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a dentist's receptionist in a new-build estate",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "hazelbank-neighbours.md": "# Hazelbank neighbours\nBits I've picked up from people on the estate since I moved in.\n\n- Priya at number 8 has my spare key.\n- The seed swap is in Mo's garage on 2027-03-28.\n- Friday needles and wool lot: the upstairs room at Cuppa Finch, 14 Larch Parade.\n- Ask Mo if he's still got the folding table from the welcome picnic.\n- Take Priya's cake tin back on Sunday.",
+  "dental-desk.md": "# Dental desk\nReminders for my shifts at Larch Parade Dental.\n\n- 2027-03-19: Leanne is covering the desk from 1:00 PM while I'm at lunch.\n- Put Dr Shah's lab slips in the blue tray before I leave.\n- The buzzer by the side door sticks; tell Ellis when he's in on Monday.\n- Spare appointment cards are in the drawer under the label printer."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-19T20:26",
+   "block": "find-gap",
+   "level": 2,
+   "text": "Where does the Friday knitting group meet again?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives upstairs room, Cuppa Finch, 14 Larch Parade",
+     "w": 3,
+     "has": [
+      "upstairs room",
+      "Cuppa Finch",
+      "14 Larch Parade"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search knitting"
+    },
+    {
+     "call": "find meeting place for the weekly knitting club"
+    },
+    {
+     "echo": "Friday needles and wool lot: the upstairs room at Cuppa Finch, 14 Larch Parade."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- Friday needles and wool lot: the upstairs room at Cuppa Finch, 14 Larch Parade.",
+  "question_word": "knitting",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "meeting place for the weekly knitting club"
+ }
+}

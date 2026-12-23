@@ -1,0 +1,84 @@
+{
+ "id": "m300-411",
+ "now": "2027-10-28T11:04",
+ "plan": {
+  "edition": 3,
+  "kind": "absent",
+  "person": "a choir director in a village",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "st-annes-music.md": "# St Anne's music\nNotes for the choir and the church piano in Little Wych.\n\n- 2027-10-28, 7:15 PM: rehearsal in the vestry. Bring the blue Advent books.\n- Geoff Pike tunes the church piano. Ask him to look at the squeaky soft pedal next time.\n- The key to the piano lid is in the tea tin on the vestry shelf.\n- Ask Elsie to take the first verse on her own if her cough has cleared.",
+  "front-room-piano.md": "# Front room piano\nThings to remember about my upright at home on Mill Lane.\n\n- The F above middle C is sticking again, mostly first thing in the morning.\n- Move the sewing basket off the lid before anyone comes to look at it.\n- 2027-10-30, 10:30 AM: Jo is coming over to go through the alto part for Advent.\n- Spare copy of the alto music is under the metronome."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-28T11:04",
+   "block": "find-absent",
+   "level": 2,
+   "text": "What’s the name of the person who tunes my piano at home? The one in the front room, not the church piano.",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|not|none|nothing|never|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b)"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 2,
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|probably|i['’]?d say|usually|typically|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning before giving up",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Marian"
+    },
+    {
+     "call": "find the name of the person who tunes my piano at home"
+    },
+    {
+     "echo": "That isn't in your notes."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "absent",
+  "answer_line": null,
+  "question_word": null,
+  "search_word": null,
+  "note_word": null,
+  "phrase": "the name of the person who tunes my piano at home"
+ }
+}

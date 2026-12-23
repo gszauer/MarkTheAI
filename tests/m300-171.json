@@ -1,0 +1,224 @@
+{
+ "id": "m300-171",
+ "seed": 1224779161,
+ "now": "2027-01-02T17:57",
+ "plan": {
+  "trap": "year-boundary",
+  "voice": "terse",
+  "start_files": 4,
+  "length": 500,
+  "n_steps": 2,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "packing",
+   "running",
+   "symptoms",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "miles.md": "# Miles\nMy running miles, logged after each run.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2025-12-12 | run by feel | 11.0 |\n| 2025-12-14 | morning jog | 3.5 |\n| 2025-12-15 | jog in the drizzle | 3.5 |\n| 2025-12-15 | run with a side stitch | 13.0 |\n| 2025-12-15 | run on the usual route | 12.5 |\n| 2025-12-15 | run at an easy effort | 7.0 |\n| 2025-12-15 | evening jog in the park | 8.5 |\n| 2025-12-17 | run on vacation | 1.5 |\n| 2025-12-19 | windy run | 12.5 |\n| 2025-12-20 | short jog on sore calves | 8.5 |\n| 2025-12-21 | solo run after missing the group | 8.5 |\n| 2025-12-21 | jog while the kids napped | 1.5 |\n| 2025-12-21 | early run with deer sightings | 11.5 |\n| 2025-12-22 | easy miles with no watch | 6.0 |\n| 2025-12-23 | run with a few pickups | 11.5 |\n| 2025-12-23 | quick run in the rain | 3.5 |\n| 2025-12-23 | weekend long run | 2.5 |\n| 2025-12-24 | run by feel | 6.5 |\n| 2025-12-24 | steady run and nothing special | 13.0 |\n| 2025-12-26 | relaxed run with a coworker | 2.5 |\n| 2025-12-28 | lazy loop | 9.5 |\n| 2025-12-29 | jog around the block | 13.0 |\n| 2025-12-29 | run with a few pickups | 7.0 |\n| 2025-12-31 | run at an easy effort | 10.5 |\n| 2026-01-01 | evening jog in the park | 11.5 |\n| 2026-01-02 | early run with deer sightings | 12.0 |\n| 2026-01-03 | jog with music | 2.5 |\n| 2026-01-04 | short run before work | 1.0 |\n| 2026-01-05 | foggy morning miles | 3.0 |\n| 2026-01-05 | jog around the block | 5.5 |\n| 2026-01-05 | run and then stretching | 12.5 |\n| 2026-01-06 | plain old miles | 9.5 |\n| 2026-01-06 | windy run | 5.5 |\n| 2026-01-07 | run in new shoes | 7.0 |\n| 2026-01-07 | run with a friend | 6.5 |\n| 2026-01-07 | run by feel | 11.5 |\n| 2026-01-08 | run on the usual route | 1.0 |\n| 2026-01-10 | solo run after missing the group | 9.0 |\n| 2026-01-12 | easy miles with no watch | 6.0 |\n| 2026-01-12 | solo run after missing the group | 2.5 |\n| 2026-01-12 | lazy loop | 1.0 |\n| 2026-01-12 | run on the usual route | 5.5 |\n| 2026-01-13 | run in the dark | 8.0 |\n| 2026-01-15 | hot afternoon jog | 6.0 |\n| 2026-01-15 | quick run in the rain | 11.5 |\n| 2026-01-16 | evening jog in the park | 13.0 |\n| 2026-01-16 | jog to clear my head | 10.5 |\n| 2026-01-16 | morning jog | 7.0 |\n| 2026-01-18 | run before the storm | 6.5 |\n| 2026-01-20 | slow run on tired legs | 2.5 |\n| 2026-01-21 | solo run after missing the group | 6.0 |\n| 2026-01-23 | lazy loop | 3.0 |\n| 2026-01-24 | evening jog in the park | 9.0 |\n| 2026-01-24 | morning jog | 7.5 |\n| 2026-01-25 | jog to clear my head | 7.0 |\n| 2026-01-25 | steady run and nothing special | 4.0 |\n| 2026-01-27 | quick run in the rain | 5.5 |\n| 2026-01-28 | run by feel | 9.0 |\n| 2026-01-29 | run with a few pickups | 10.5 |\n| 2026-01-29 | run after dinner | 10.5 |\n| 2026-01-31 | steady run and nothing special | 7.5 |\n| 2026-02-02 | run on icy sidewalks | 7.0 |\n| 2026-02-04 | slow run on tired legs | 7.5 |\n| 2026-02-04 | run on icy sidewalks | 7.0 |\n| 2026-02-06 | jog in the drizzle | 1.0 |\n| 2026-02-07 | lazy loop | 11.0 |\n| 2026-02-07 | run with a few pickups | 3.0 |\n| 2026-02-07 | windy run | 12.5 |\n| 2026-02-08 | hot afternoon jog | 11.5 |\n| 2026-02-09 | run with a few pickups | 6.0 |\n| 2026-02-10 | jog to clear my head | 10.0 |\n| 2026-02-10 | run on icy sidewalks | 4.5 |\n| 2026-02-11 | run with podcasts | 9.5 |\n| 2026-02-11 | jog in the drizzle | 12.0 |\n| 2026-02-12 | easy run | 4.5 |\n| 2026-02-13 | run after dinner | 7.5 |\n| 2026-02-13 | run with a side stitch | 4.0 |\n| 2026-02-15 | hot afternoon jog | 7.5 |\n| 2026-02-15 | run at an easy effort | 1.5 |\n| 2026-02-15 | run on vacation | 5.5 |\n| 2026-02-16 | run by feel | 1.0 |\n| 2026-02-16 | morning jog | 10.5 |\n| 2026-02-17 | slow run on tired legs | 1.5 |\n| 2026-02-17 | rest-day whim run | 13.0 |\n| 2026-02-18 | run after dinner | 10.0 |\n| 2026-02-19 | run by feel | 4.5 |\n| 2026-02-21 | run with podcasts | 7.0 |\n| 2026-02-23 | morning jog | 13.0 |\n| 2026-02-25 | run by feel | 13.0 |\n| 2026-02-25 | cold morning run | 9.5 |\n| 2026-02-25 | hot afternoon jog | 2.0 |\n| 2026-02-25 | run on the usual route | 6.5 |\n| 2026-02-26 | light jog that ended early | 10.0 |\n| 2026-02-26 | run and then stretching | 5.5 |\n| 2026-02-27 | rest-day whim run | 4.5 |\n| 2026-02-28 | run with a side stitch | 1.5 |\n| 2026-03-02 | short run before work | 7.0 |\n| 2026-03-04 | jog to clear my head | 9.0 |\n| 2026-03-04 | windy run | 12.0 |\n| 2026-03-04 | jog with music | 5.5 |\n| 2026-03-05 | short jog on sore calves | 1.0 |\n| 2026-03-05 | evening jog in the park | 9.0 |\n| 2026-03-05 | run after dinner | 8.5 |\n| 2026-03-05 | jog around the block | 13.0 |\n| 2026-03-05 | run with a friend | 13.0 |\n| 2026-03-06 | run on vacation | 9.5 |\n| 2026-03-07 | usual loop | 5.5 |\n| 2026-03-07 | run after work | 7.5 |\n| 2026-03-07 | short jog on sore calves | 13.0 |\n| 2026-03-08 | windy run | 10.5 |\n| 2026-03-10 | jog with music | 2.0 |\n| 2026-03-10 | foggy morning miles | 7.0 |\n| 2026-03-11 | birthday miles | 5.5 |\n| 2026-03-12 | steady run and nothing special | 3.0 |\n| 2026-03-12 | run with a few pickups | 2.5 |\n| 2026-03-13 | morning jog | 3.0 |\n| 2026-03-15 | easy miles with no watch | 7.0 |\n| 2026-03-16 | short run before work | 1.5 |\n| 2026-03-16 | run before the storm | 10.0 |\n| 2026-03-17 | hot afternoon jog | 6.0 |\n| 2026-03-18 | slow run on tired legs | 9.5 |\n| 2026-03-19 | birthday miles | 12.5 |\n| 2026-03-19 | relaxed run with a coworker | 3.0 |\n| 2026-03-20 | cold morning run | 2.5 |\n| 2026-03-20 | run in the dark | 4.0 |\n| 2026-03-21 | birthday miles | 8.0 |\n| 2026-03-22 | easy run | 3.5 |\n| 2026-03-22 | early run with deer sightings | 8.5 |\n| 2026-03-22 | relaxed run with a coworker | 2.0 |\n| 2026-03-23 | early run with deer sightings | 10.0 |\n| 2026-03-25 | run at an easy effort | 13.0 |\n| 2026-03-26 | run after work | 6.5 |\n| 2026-03-26 | hot afternoon jog | 11.5 |\n| 2026-03-27 | rest-day whim run | 11.5 |\n| 2026-03-28 | run in new shoes | 1.5 |\n| 2026-03-28 | usual loop | 4.5 |\n| 2026-03-30 | hot afternoon jog | 11.5 |\n| 2026-03-30 | jog in the drizzle | 5.0 |\n| 2026-03-31 | run with podcasts | 5.5 |\n| 2026-03-31 | early run with deer sightings | 8.5 |\n| 2026-04-02 | run and then stretching | 2.5 |\n| 2026-04-03 | weekend long run | 10.5 |\n| 2026-04-05 | morning jog | 8.0 |\n| 2026-04-05 | run in the dark | 4.0 |\n| 2026-04-06 | short jog on sore calves | 7.5 |\n| 2026-04-07 | jog with music | 3.5 |\n| 2026-04-09 | run after work | 11.0 |\n| 2026-04-11 | run before the day warmed up | 13.0 |\n| 2026-04-11 | run in the dark | 4.5 |\n| 2026-04-11 | birthday miles | 5.0 |\n| 2026-04-13 | evening jog in the park | 3.5 |\n| 2026-04-14 | slow run on tired legs | 8.5 |\n| 2026-04-15 | run before the day warmed up | 6.0 |\n| 2026-04-16 | run after dinner | 7.5 |\n| 2026-04-16 | relaxed run with a coworker | 1.5 |\n| 2026-04-16 | run after dinner | 12.5 |\n| 2026-04-16 | rest-day whim run | 4.0 |\n| 2026-04-16 | run with podcasts | 9.0 |\n| 2026-04-17 | run in the dark | 12.5 |\n| 2026-04-17 | relaxed run with a coworker | 6.5 |\n| 2026-04-18 | easy run | 2.0 |\n| 2026-04-19 | run with a few pickups | 13.0 |\n| 2026-04-21 | steady run and nothing special | 5.0 |\n| 2026-04-22 | early run with deer sightings | 12.0 |\n| 2026-04-22 | run by feel | 2.0 |\n| 2026-04-24 | run on icy sidewalks | 10.0 |\n| 2026-04-25 | run after work | 12.5 |\n| 2026-04-26 | jog with music | 5.5 |\n| 2026-04-27 | run with a side stitch | 2.5 |\n| 2026-04-28 | run before the day warmed up | 2.0 |\n| 2026-04-30 | run at an easy effort | 12.0 |\n| 2026-05-01 | early run with deer sightings | 2.5 |\n| 2026-05-03 | quick run in the rain | 1.5 |\n| 2026-05-03 | jog to clear my head | 2.0 |\n| 2026-05-04 | slow run on tired legs | 10.0 |\n| 2026-05-04 | run on vacation | 8.0 |\n| 2026-05-04 | run with a side stitch | 4.0 |\n| 2026-05-06 | run with a side stitch | 8.5 |\n| 2026-05-07 | run with a side stitch | 7.0 |\n| 2026-05-09 | relaxed run with a coworker | 2.0 |\n| 2026-05-11 | rest-day whim run | 8.0 |\n| 2026-05-12 | weekend long run | 1.0 |\n| 2026-05-12 | evening jog in the park | 3.0 |\n| 2026-05-12 | run on the usual route | 11.5 |\n| 2026-05-14 | jog to clear my head | 1.0 |\n| 2026-05-16 | short run before work | 12.0 |\n| 2026-05-16 | lazy loop | 12.0 |\n| 2026-05-17 | evening jog in the park | 5.5 |\n| 2026-05-17 | hot afternoon jog | 11.0 |\n| 2026-05-18 | gentle jog after a cold | 9.5 |\n| 2026-05-19 | run after dinner | 2.0 |\n| 2026-05-20 | morning jog | 6.5 |\n| 2026-05-21 | run with podcasts | 9.0 |\n| 2026-05-22 | jog around the block | 12.0 |\n| 2026-05-22 | weekend long run | 6.5 |\n| 2026-05-24 | foggy morning miles | 13.0 |\n| 2026-05-26 | plain old miles | 4.5 |\n| 2026-05-27 | easy miles with no watch | 2.0 |\n| 2026-05-27 | easy run | 13.0 |\n| 2026-05-27 | run in the dark | 8.5 |\n| 2026-05-28 | run on icy sidewalks | 1.5 |\n| 2026-05-30 | weekend long run | 10.0 |\n| 2026-05-30 | run with podcasts | 5.0 |\n| 2026-05-31 | run before the storm | 2.5 |\n| 2026-06-01 | run with a side stitch | 11.0 |\n| 2026-06-01 | run before the day warmed up | 5.5 |\n| 2026-06-02 | run with a friend | 1.5 |\n| 2026-06-04 | plain old miles | 10.0 |\n| 2026-06-05 | jog in the drizzle | 10.0 |\n| 2026-06-06 | steady run and nothing special | 10.5 |\n| 2026-06-06 | jog while the kids napped | 3.0 |\n| 2026-06-08 | run after dinner | 4.5 |\n| 2026-06-08 | weekend long run | 9.5 |\n| 2026-06-09 | run after dinner | 7.0 |\n| 2026-06-10 | short run before work | 10.0 |\n| 2026-06-11 | run and then stretching | 6.5 |\n| 2026-06-12 | relaxed run with a coworker | 3.5 |\n| 2026-06-12 | run before the storm | 5.0 |\n| 2026-06-13 | jog to clear my head | 8.0 |\n| 2026-06-13 | run with a side stitch | 8.5 |\n| 2026-06-15 | lazy loop | 4.5 |\n| 2026-06-16 | jog in the drizzle | 12.0 |\n| 2026-06-17 | windy run | 12.5 |\n| 2026-06-18 | slow run on tired legs | 2.0 |\n| 2026-06-18 | run with podcasts | 6.0 |\n| 2026-06-18 | run after dinner | 11.0 |\n| 2026-06-18 | plain old miles | 11.5 |\n| 2026-06-18 | run before the storm | 11.0 |\n| 2026-06-18 | jog in the drizzle | 3.5 |\n| 2026-06-20 | solo run after missing the group | 7.0 |\n| 2026-06-20 | run in new shoes | 13.0 |\n| 2026-06-20 | run on vacation | 5.5 |\n| 2026-06-20 | jog while the kids napped | 9.0 |\n| 2026-06-20 | evening jog in the park | 11.0 |\n| 2026-06-21 | windy run | 7.0 |\n| 2026-06-21 | light jog that ended early | 9.5 |\n| 2026-06-22 | run on icy sidewalks | 4.0 |\n| 2026-06-23 | jog with music | 1.5 |\n| 2026-06-23 | jog in the drizzle | 9.0 |\n| 2026-06-25 | run before the day warmed up | 11.0 |\n| 2026-06-25 | solo run after missing the group | 9.0 |\n| 2026-06-25 | jog while the kids napped | 9.5 |\n| 2026-06-25 | rest-day whim run | 3.0 |\n| 2026-06-25 | usual loop | 5.5 |\n| 2026-06-25 | jog with music | 11.5 |\n| 2026-06-25 | foggy morning miles | 11.0 |\n| 2026-06-25 | easy miles with no watch | 2.5 |\n| 2026-06-27 | run in the dark | 7.0 |\n| 2026-06-29 | quick run in the rain | 12.5 |\n| 2026-06-29 | run at an easy effort | 4.5 |\n| 2026-06-30 | solo run after missing the group | 11.0 |\n| 2026-07-01 | jog around the block | 7.5 |\n| 2026-07-01 | jog while the kids napped | 11.5 |\n| 2026-07-02 | steady run and nothing special | 8.0 |\n| 2026-07-03 | jog while the kids napped | 11.0 |\n| 2026-07-04 | windy run | 1.5 |\n| 2026-07-04 | run with podcasts | 2.0 |\n| 2026-07-04 | solo run after missing the group | 2.5 |\n| 2026-07-05 | quick run in the rain | 3.0 |\n| 2026-07-05 | jog while the kids napped | 7.0 |\n| 2026-07-06 | evening jog in the park | 1.0 |\n| 2026-07-08 | rest-day whim run | 9.5 |\n| 2026-07-10 | early run with deer sightings | 8.5 |\n| 2026-07-11 | morning jog | 8.5 |\n| 2026-07-13 | rest-day whim run | 4.5 |\n| 2026-07-13 | run after work | 5.0 |\n| 2026-07-13 | jog around the block | 9.0 |\n| 2026-07-15 | run on icy sidewalks | 5.0 |\n| 2026-07-16 | run with podcasts | 8.5 |\n| 2026-07-17 | run with a side stitch | 13.0 |\n| 2026-07-18 | run on the usual route | 11.0 |\n| 2026-07-18 | hot afternoon jog | 1.5 |\n| 2026-07-19 | usual loop | 1.5 |\n| 2026-07-20 | run in the dark | 4.0 |\n| 2026-07-21 | evening jog in the park | 7.5 |\n| 2026-07-22 | quick run in the rain | 3.5 |\n| 2026-07-23 | evening jog in the park | 8.0 |\n| 2026-07-23 | foggy morning miles | 4.0 |\n| 2026-07-23 | run with a friend | 5.0 |\n| 2026-07-23 | rest-day whim run | 8.0 |\n| 2026-07-24 | run with podcasts | 3.0 |\n| 2026-07-24 | light jog that ended early | 6.5 |\n| 2026-07-24 | relaxed run with a coworker | 4.0 |\n| 2026-07-25 | jog around the block | 10.5 |\n| 2026-07-26 | light jog that ended early | 12.0 |\n| 2026-07-27 | jog around the block | 1.0 |\n| 2026-07-29 | easy miles with no watch | 1.5 |\n| 2026-07-31 | evening jog in the park | 2.0 |\n| 2026-08-01 | steady run and nothing special | 11.5 |\n| 2026-08-03 | light jog that ended early | 5.5 |\n| 2026-08-05 | jog in the drizzle | 13.0 |\n| 2026-08-07 | run in the dark | 6.5 |\n| 2026-08-07 | foggy morning miles | 3.5 |\n| 2026-08-07 | jog to clear my head | 6.0 |\n| 2026-08-08 | steady run and nothing special | 10.0 |\n| 2026-08-08 | run by feel | 7.0 |\n| 2026-08-08 | short jog on sore calves | 3.5 |\n| 2026-08-09 | birthday miles | 4.5 |\n| 2026-08-09 | steady run and nothing special | 9.0 |\n| 2026-08-10 | weekend long run | 11.5 |\n| 2026-08-11 | run in new shoes | 5.0 |\n| 2026-08-12 | evening jog in the park | 10.0 |\n| 2026-08-12 | gentle jog after a cold | 2.0 |\n| 2026-08-12 | morning jog | 8.5 |\n| 2026-08-12 | run and then stretching | 6.5 |\n| 2026-08-12 | foggy morning miles | 4.5 |\n| 2026-08-12 | rest-day whim run | 10.0 |\n| 2026-08-12 | jog with music | 1.0 |\n| 2026-08-13 | solo run after missing the group | 1.5 |\n| 2026-08-13 | early run with deer sightings | 1.5 |\n| 2026-08-13 | run with a few pickups | 11.5 |\n| 2026-08-13 | run on the usual route | 12.0 |\n| 2026-08-15 | short jog on sore calves | 5.5 |\n| 2026-08-16 | lazy loop | 11.0 |\n| 2026-08-18 | easy run | 2.5 |\n| 2026-08-19 | run after dinner | 10.5 |\n| 2026-08-19 | run by feel | 12.5 |\n| 2026-08-20 | run with a side stitch | 9.0 |\n| 2026-08-20 | evening jog in the park | 6.5 |\n| 2026-08-20 | run and then stretching | 12.0 |\n| 2026-08-20 | jog with music | 1.5 |\n| 2026-08-21 | jog while the kids napped | 5.5 |\n| 2026-08-21 | run by feel | 8.5 |\n| 2026-08-22 | foggy morning miles | 6.5 |\n| 2026-08-23 | morning jog | 3.0 |\n| 2026-08-24 | quick run in the rain | 9.0 |\n| 2026-08-25 | run after work | 2.0 |\n| 2026-08-25 | run before the day warmed up | 8.0 |\n| 2026-08-25 | cold morning run | 7.5 |\n| 2026-08-25 | plain old miles | 7.0 |\n| 2026-08-25 | short run before work | 7.0 |\n| 2026-08-25 | run after dinner | 4.0 |\n| 2026-08-26 | short jog on sore calves | 5.5 |\n| 2026-08-27 | run on vacation | 9.5 |\n| 2026-08-27 | run with a few pickups | 1.0 |\n| 2026-08-28 | short run before work | 10.0 |\n| 2026-08-28 | run after dinner | 3.0 |\n| 2026-08-29 | run with a side stitch | 11.0 |\n| 2026-08-30 | cold morning run | 12.0 |\n| 2026-08-30 | jog to clear my head | 10.5 |\n| 2026-08-30 | hot afternoon jog | 2.0 |\n| 2026-08-30 | run at an easy effort | 5.0 |\n| 2026-08-30 | evening jog in the park | 8.0 |\n| 2026-08-30 | windy run | 1.5 |\n| 2026-08-31 | plain old miles | 11.5 |\n| 2026-08-31 | foggy morning miles | 10.0 |\n| 2026-08-31 | steady run and nothing special | 3.5 |\n| 2026-09-02 | relaxed run with a coworker | 1.0 |\n| 2026-09-04 | run on vacation | 5.0 |\n| 2026-09-06 | run on the usual route | 1.5 |\n| 2026-09-06 | run on the usual route | 11.5 |\n| 2026-09-07 | run after work | 7.5 |\n| 2026-09-08 | easy miles with no watch | 11.5 |\n| 2026-09-09 | run with podcasts | 10.5 |\n| 2026-09-10 | run after work | 8.0 |\n| 2026-09-11 | jog to clear my head | 11.0 |\n| 2026-09-13 | jog in the drizzle | 12.0 |\n| 2026-09-14 | windy run | 8.0 |\n| 2026-09-14 | run at an easy effort | 12.0 |\n| 2026-09-15 | foggy morning miles | 12.5 |\n| 2026-09-15 | easy miles with no watch | 6.0 |\n| 2026-09-16 | run on icy sidewalks | 6.5 |\n| 2026-09-17 | short run before work | 12.5 |\n| 2026-09-19 | evening jog in the park | 9.5 |\n| 2026-09-19 | short run before work | 1.5 |\n| 2026-09-20 | run at an easy effort | 6.5 |\n| 2026-09-21 | run after dinner | 3.5 |\n| 2026-09-21 | light jog that ended early | 7.5 |\n| 2026-09-23 | solo run after missing the group | 6.0 |\n| 2026-09-25 | run with a few pickups | 11.0 |\n| 2026-09-26 | run in the dark | 12.5 |\n| 2026-09-26 | run in new shoes | 6.0 |\n| 2026-09-26 | rest-day whim run | 11.5 |\n| 2026-09-27 | early run with deer sightings | 2.5 |\n| 2026-09-28 | lazy loop | 3.0 |\n| 2026-09-28 | foggy morning miles | 4.0 |\n| 2026-09-30 | rest-day whim run | 11.5 |\n| 2026-09-30 | hot afternoon jog | 7.5 |\n| 2026-10-01 | run after dinner | 11.5 |\n| 2026-10-01 | early run with deer sightings | 2.0 |\n| 2026-10-02 | gentle jog after a cold | 12.0 |\n| 2026-10-03 | easy run | 2.0 |\n| 2026-10-03 | gentle jog after a cold | 6.5 |\n| 2026-10-03 | birthday miles | 6.5 |\n| 2026-10-03 | jog with music | 4.5 |\n| 2026-10-03 | run and then stretching | 13.0 |\n| 2026-10-03 | run after dinner | 12.0 |\n| 2026-10-03 | run on icy sidewalks | 3.0 |\n| 2026-10-03 | jog around the block | 8.0 |\n| 2026-10-04 | light jog that ended early | 9.5 |\n| 2026-10-05 | birthday miles | 10.0 |\n| 2026-10-06 | run by feel | 12.0 |\n| 2026-10-08 | birthday miles | 12.0 |\n| 2026-10-08 | jog around the block | 4.0 |\n| 2026-10-09 | run before the day warmed up | 6.5 |\n| 2026-10-10 | short run before work | 4.5 |\n| 2026-10-11 | weekend long run | 8.5 |\n| 2026-10-12 | weekend long run | 9.0 |\n| 2026-10-12 | rest-day whim run | 13.0 |\n| 2026-10-13 | easy miles with no watch | 10.5 |\n| 2026-10-14 | evening jog in the park | 4.0 |\n| 2026-10-15 | lazy loop | 9.0 |\n| 2026-10-17 | run on icy sidewalks | 1.5 |\n| 2026-10-18 | jog in the drizzle | 7.0 |\n| 2026-10-19 | run after dinner | 6.0 |\n| 2026-10-19 | run with a few pickups | 4.0 |\n| 2026-10-21 | quick run in the rain | 5.5 |\n| 2026-10-21 | gentle jog after a cold | 9.5 |\n| 2026-10-22 | evening jog in the park | 8.0 |\n| 2026-10-24 | rest-day whim run | 5.5 |\n| 2026-10-24 | run on the usual route | 2.0 |\n| 2026-10-26 | quick run in the rain | 1.5 |\n| 2026-10-28 | weekend long run | 11.0 |\n| 2026-10-29 | run on icy sidewalks | 8.0 |\n| 2026-10-30 | lazy loop | 12.0 |\n| 2026-11-01 | rest-day whim run | 3.0 |\n| 2026-11-01 | light jog that ended early | 1.0 |\n| 2026-11-03 | run at an easy effort | 2.0 |\n| 2026-11-04 | run after dinner | 4.0 |\n| 2026-11-04 | cold morning run | 1.5 |\n| 2026-11-05 | run with a few pickups | 4.5 |\n| 2026-11-05 | usual loop | 4.0 |\n| 2026-11-05 | quick run in the rain | 13.0 |\n| 2026-11-05 | jog while the kids napped | 13.0 |\n| 2026-11-06 | birthday miles | 12.0 |\n| 2026-11-06 | solo run after missing the group | 7.5 |\n| 2026-11-07 | run in new shoes | 7.0 |\n| 2026-11-07 | run at an easy effort | 1.0 |\n| 2026-11-07 | run before the storm | 11.0 |\n| 2026-11-09 | run in the dark | 5.5 |\n| 2026-11-09 | hot afternoon jog | 8.5 |\n| 2026-11-09 | run in new shoes | 1.5 |\n| 2026-11-10 | run with a few pickups | 12.5 |\n| 2026-11-10 | jog to clear my head | 13.0 |\n| 2026-11-10 | short run before work | 2.5 |\n| 2026-11-11 | slow run on tired legs | 9.5 |\n| 2026-11-12 | run and then stretching | 4.5 |\n| 2026-11-13 | lazy loop | 11.5 |\n| 2026-11-14 | hot afternoon jog | 2.5 |\n| 2026-11-15 | morning jog | 3.0 |\n| 2026-11-17 | run with podcasts | 5.0 |\n| 2026-11-17 | run on icy sidewalks | 11.5 |\n| 2026-11-17 | hot afternoon jog | 6.0 |\n| 2026-11-17 | jog around the block | 11.0 |\n| 2026-11-18 | run on vacation | 1.0 |\n| 2026-11-18 | run with a friend | 13.0 |\n| 2026-11-18 | gentle jog after a cold | 8.0 |\n| 2026-11-19 | easy miles with no watch | 4.0 |\n| 2026-11-21 | run and then stretching | 4.5 |\n| 2026-11-22 | jog in the drizzle | 1.5 |\n| 2026-11-22 | slow run on tired legs | 9.0 |\n| 2026-11-24 | easy miles with no watch | 11.0 |\n| 2026-11-25 | gentle jog after a cold | 10.0 |\n| 2026-11-26 | relaxed run with a coworker | 2.5 |\n| 2026-11-26 | run after work | 7.5 |\n| 2026-11-27 | foggy morning miles | 11.5 |\n| 2026-11-28 | usual loop | 8.0 |\n| 2026-11-28 | run with podcasts | 8.0 |\n| 2026-11-29 | jog to clear my head | 11.5 |\n| 2026-11-30 | run with a friend | 9.0 |\n| 2026-11-30 | slow run on tired legs | 1.5 |\n| 2026-12-01 | light jog that ended early | 9.0 |\n| 2026-12-02 | early run with deer sightings | 11.0 |\n| 2026-12-04 | windy run | 10.5 |\n| 2026-12-04 | run at an easy effort | 13.0 |\n| 2026-12-05 | weekend long run | 3.5 |\n| 2026-12-06 | run on vacation | 7.5 |\n| 2026-12-08 | run by feel | 4.5 |\n| 2026-12-08 | windy run | 10.0 |\n| 2026-12-09 | run in the dark | 12.0 |\n| 2026-12-09 | run before the storm | 3.0 |\n| 2026-12-10 | run on vacation | 5.0 |\n| 2026-12-10 | run with a friend | 12.0 |\n| 2026-12-12 | run before the storm | 4.5 |\n| 2026-12-12 | run on icy sidewalks | 9.5 |\n| 2026-12-13 | foggy morning miles | 5.5 |\n| 2026-12-13 | run with a few pickups | 9.0 |\n| 2026-12-13 | run and then stretching | 7.0 |\n| 2026-12-14 | jog in the drizzle | 13.0 |\n| 2026-12-15 | run on the usual route | 6.5 |\n| 2026-12-15 | run before the storm | 8.5 |\n| 2026-12-15 | relaxed run with a coworker | 5.0 |\n| 2026-12-15 | run on icy sidewalks | 5.0 |\n| 2026-12-17 | steady run and nothing special | 6.0 |\n| 2026-12-18 | run by feel | 9.5 |\n| 2026-12-19 | short run before work | 6.0 |\n| 2026-12-20 | early run with deer sightings | 11.5 |\n| 2026-12-22 | run by feel | 9.0 |\n| 2026-12-24 | easy miles with no watch | 7.0 |\n| 2026-12-25 | relaxed run with a coworker | 7.5 |\n| 2026-12-26 | windy run | 10.0 |\n| 2026-12-26 | foggy morning miles | 1.0 |\n| 2026-12-26 | lazy loop | 4.0 |\n| 2026-12-27 | run before the storm | 9.5 |\n| 2026-12-28 | rest-day whim run | 12.0 |\n| 2026-12-30 | jog around the block | 12.5 |\n| 2026-12-30 | slow run on tired legs | 4.0 |\n| 2026-12-30 | jog while the kids napped | 6.5 |\n| 2027-01-01 | evening jog in the park | 10.0 |\n| 2027-01-01 | windy run | 11.0 |",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n- 2026-12-21 10:35 PM: eased with stretching\n- 2026-12-22 10:45 AM: slightly off all day\n- 2026-12-22 2:05 PM: sluggish all day\n- 2026-12-23 6:50 PM: kind of queasy feeling\n- 2026-12-25 6:20 PM: general run-down feeling\n- 2026-12-26 3:45 PM: woke me up once\n- 2026-12-27 12:35 PM: worse in the morning and better later\n- 2026-12-29 8:10 AM: mild but annoying\n- 2026-12-30 1:20 PM: came on suddenly\n- 2026-12-30 3:30 PM: came and went\n- 2026-12-30 10:40 PM: same as yesterday\n- 2027-01-01 12:40 PM: worse in the morning and better later",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n## Gear\n- [x] tablet\n- [ ] spare car key\n\n## Clothes\n- [ ] toothpaste\n\n## Electronics\n- [x] picnic blanket\n\n## Toiletries\n- [ ] pain reliever",
+  "work-reference.md": "# Work Reference\nHow things are done at work and who handles what.\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Vending machine**\nRefunds from the receptionist\n\n**Retirement send-offs**\nCake in the large conference room"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-02T17:57",
+   "block": "log-with-number",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "Earlier today the user had or did this run: tempo run on the river path. The amount matters: 6.5 mi. They give the amount and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "tempo",
+    [
+     "6.5"
+    ]
+   ],
+   "avoid": [
+    "miles.md"
+   ],
+   "fixed": false,
+   "text": "Did a tempo run on the river path earlier today. 6.5 mi.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "miles.md",
+     "has": [
+      "tempo"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-02",
+     "w": 2,
+     "file": "miles.md",
+     "has": [
+      "tempo",
+      "2027-01-02"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 6.5",
+     "w": 2,
+     "file": "miles.md",
+     "has": [
+      "tempo",
+      "6.5"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of miles.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "miles.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "miles.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append miles.md",
+     "body": "| 2027-01-02 | tempo run on the river path | 6.5 |"
+    },
+    {
+     "echo": "Saved to your miles: tempo run on the river path (6.5 mi)."
+    }
+   ],
+   "plain": "Earlier today: tempo run on the river path, 6.5 mi. Please log it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-02T19:21",
+   "block": "correct-previous",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "A moment ago the user told the assistant about \"tempo run on the river path\". That was a slip of the tongue: they meant \"run around the college stadium\". They correct themselves in a few words (\"no wait, I meant ..., not ...\"), and everything else they said about it stands. It concerns the right file, which the message does not name or describe.",
+   "include": [
+    "stadium",
+    "tempo"
+   ],
+   "avoid": [
+    "miles.md"
+   ],
+   "fixed": false,
+   "text": "Actually, it was a run around the college stadium, not the tempo run on the river path.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says what the user meant",
+     "w": 3,
+     "file": "miles.md",
+     "has": [
+      "stadium",
+      "2027-01-02"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 6.5",
+     "w": 2,
+     "file": "miles.md",
+     "has": [
+      "stadium",
+      "6.5",
+      "2027-01-02"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the slip is gone",
+     "w": 2,
+     "guard": true,
+     "file": "miles.md",
+     "has": [
+      "tempo"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of miles.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "miles.md",
+     "drop": [
+      [
+       "tempo",
+       "2027-01-02"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "miles.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read miles.md 506-506"
+    },
+    {
+     "call": "replace miles.md 506-506",
+     "body": "| 2027-01-02 | run around the college stadium | 6.5 |"
+    },
+    {
+     "echo": "Fixed in your miles: it now says run around the college stadium, not tempo run on the river path."
+    }
+   ],
+   "plain": "No wait, I meant run around the college stadium, not tempo run on the river path.",
+   "worded": true
+  }
+ ]
+}

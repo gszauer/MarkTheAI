@@ -1,0 +1,967 @@
+{
+ "id": "m300-007",
+ "seed": 1154653262,
+ "now": "2026-10-05T21:38",
+ "plan": {
+  "trap": "archive-twin",
+  "voice": "lowercase",
+  "start_files": 10,
+  "length": 3,
+  "n_steps": 12,
+  "actual_files": 11,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "exercise",
+   "learning-goals",
+   "packing",
+   "pets",
+   "plants",
+   "reading-sessions",
+   "restaurants",
+   "sleep",
+   "to-dos",
+   "trips",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n- 2026-09-17 7:30 PM: second look at the ending, 20 pages\n- 2026-09-19 6:25 AM: half a chapter at the laundromat, 119 pages\n- 2026-09-21 9:40 AM: pages before work, 73 pages\n- 2026-09-22 11:30 AM: reading under a blanket, 12 pages\n- 2026-09-22 6:00 PM: late-night pages, 40 pages\n- 2026-09-22 8:10 PM: travel guide to the national parks, 35 pages\n- 2026-09-23 4:20 PM: slow going in a dense chapter, 111 pages\n- 2026-09-25 7:15 AM: bit of the current novel, 78 pages\n- 2026-09-25 11:05 AM: half a chapter at the laundromat, 68 pages\n- 2026-09-25 8:10 PM: reading on the back steps, 68 pages\n- 2026-09-26 12:00 PM: skim of the next section, 47 pages\n- 2026-09-26 3:25 PM: return to the book I set down, 111 pages\n- 2026-09-26 7:35 PM: weekend reading catch-up, 54 pages\n- 2026-09-26 7:35 PM: lunch-hour pages, 80 pages\n- 2026-09-27 6:15 AM: reading on the flight, 8 pages\n- 2026-09-27 10:10 AM: reading on the bus, 98 pages\n- 2026-09-27 1:30 PM: rest of the chapter I started, 97 pages\n- 2026-09-27 9:50 PM: second look at the ending, 48 pages\n- 2026-09-28 9:40 AM: reading in the bath, 45 pages\n- 2026-09-29 11:15 AM: reading under a blanket, 70 pages\n- 2026-09-30 12:15 PM: reading while dinner cooked, 34 pages\n- 2026-09-30 1:50 PM: reading in the hammock, 93 pages\n- 2026-10-01 5:40 PM: late-night pages, 105 pages\n- 2026-10-02 8:45 PM: reading past bedtime, 84 pages\n- 2026-10-03 3:55 PM: pages at the coffee shop, 34 pages\n- 2026-10-03 6:25 PM: morning reading with coffee, 118 pages\n- 2026-10-04 6:15 AM: weekend reading catch-up, 28 pages\n- 2026-10-04 9:45 AM: reading on the back steps, 98 pages\n- 2026-10-04 6:50 PM: lunch-hour pages, 51 pages",
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\nRadio presets: Public station on one, classic country on two\nFirst aid pouch: Glove compartment\nCar wash: Touchless only, monthly\nHeated seats: Low setting only\nHood release: Pull handle by your left knee, then the latch at center\nWindow tint: Factory only\nGarage clearance: Fits only without the cargo box\nDog hammock: Hooks to the headrests\nTire gauge: Glove compartment\nUmbrella: Under the passenger seat\nChild locks: Off since the kids got older\nVacuum: Coin machine at the wash\nSeat covers: Front pair, machine washable\nBike rack: Hitch mount, 1.25 inch receiver\nLicense plate frame: Plain black\nSeat memory: Position one is mine\nReusable bags: Cargo area, left side\nTrailer wiring: Four-pin flat connector\nCruise control: Stalk on the right\nBumper sticker: Only the park pass decal\nFlashlight: Console bin\nCup holder insert: Removes for cleaning\nAir freshener: None, gives me a headache\nCargo cover: Stored in the basement\nRear defrost: Shuts off after fifteen minutes\nPaper towels: Cargo area\nMirror tilt: Dips in reverse\nSunshade: Folded behind the seat",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n- Zucchini\n  - Sitter: brother's girlfriend\n  - Last checkup: 2026-03-21\n  - Birthday: August 18\n- Sparrow\n  - Favorite spot: arm of the recliner\n  - Food: tropical flakes\n  - Vet: Mesa Verde Vet Care\n- Jellybean\n  - Birthday: June 20\n  - Last checkup: 2025-11-01\n- Copper\n  - Vet: Cedar Ridge Large and Small Animal\n  - Kind: Maine coon\n- Socks\n  - Favorite spot: behind the couch\n  - Sitter: farm sitter from the feed store\n  - Kind: fancy rat\n- Comet\n  - Age: 8\n  - Vet: Dr. Petrov at Northgate\n  - Last checkup: 2025-01-04\n- Wasabi\n  - Vet: emergency clinic by the interstate\n  - Last checkup: 2026-04-23\n- Pancake\n  - Last checkup: 2025-11-07\n  - Age: 9\n  - Birthday: March 25\n- Pistachio\n  - Favorite spot: shoulder perch\n  - Last checkup: 2025-05-06\n- Mango\n  - Last checkup: 2025-04-06\n  - Favorite spot: driftwood branch\n  - Birthday: July 8\n  - Vet: Old Mill Road practice\n- Midnight\n  - Birthday: August 1\n  - Vet: Tidewater Bird and Reptile\n  - Favorite spot: foot of the bed",
+  "how-we-do-things-old.md": "# How We Do Things (old)\nArchived answers from 2025. No longer in use.\n\nFlu shots: Clinic visits each October\nSmoking area: Picnic table past the dock\nOrg chart: On the intranet home page\nMother's room: Ask the front desk for scheduling\nMeeting minutes: Posted by the note taker\nRetirement send-offs: Cake in the large conference room\nWhiteboard markers: Supply cabinet, top shelf\nRecycling: Blue bins by each printer\nLockers: Assigned on the first day\nPotluck sign-up: Sheet on the break room door\nBusiness cards: Order form on the intranet\nLost and found: Front desk drawer\nBirthday cards: Circulated by the receptionist\nBus pass: Discount through human resources\nMicrowave: Two in the break room\nCompany picnic: Late summer at the county park\nSoftball team: Sign up with the trainer",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\nMicrowave: Two in the break room\nCompany picnic: Late summer at the county park\nAnniversary awards: Given at the staff meeting",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n## ponytail palm\n- Trouble: deer nibbling\n- Paid: $105.00\n- Last repotted: 2026-07-15\n\n## chocolate mint\n- Location: laundry room counter\n- Pot: peat starter cells\n- Watering: biweekly shower in the tub\n\n## collard greens row\n- Pot: concrete cylinder\n- Paid: $76.50\n- Next feeding: 2027-10-26\n\n## creeping thyme\n- Trouble: blossom end rot\n- Last repotted: 2025-01-04\n- Next feeding: 2026-12-31\n\n## Japanese maple\n- Paid: $47.99\n- Got it from: division from my sister\n- Watering: three ice cubes each Wednesday\n\n## agave\n- Trouble: fungus gnats\n- Next feeding: 2027-10-15\n\n## dwarf apple tree\n- Watering: deep soak every Friday\n- Pot: straw bale\n- Got it from: tent sale in the mall parking lot\n- Next feeding: 2027-04-03\n\n## sage\n- Last repotted: 2025-06-11\n- Pot: wall-mounted pocket\n- Next feeding: 2027-03-26",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n- Frybread Stand\n  - Ask for: family table in the sunroom\n  - Typical bill: $22.49\n  - Location: basement of the arts center\n  - Good for: vegetarian relatives\n- Blue Plate on Maine Street\n  - Typical bill: $90.49\n  - Good for: takeout on rainy days\n- Shawarma Station\n  - Cuisine: Thai\n  - Good for: team outings\n  - Ask for: table next to the wood oven\n  - Last visit: 2025-06-28\n- Casbah Corner\n  - Ask for: sidewalk cafe chairs\n  - Usual order: chicken shawarma wrap\n  - Phone: 555-0157\n- Buttermilk Junction\n  - Location: farmers market pavilion\n  - Cuisine: Texas barbecue\n- Hogwallow Rib Joint\n  - Cuisine: Venezuelan\n  - Location: inside the bowling alley\n  - Ask for: alcove near the host stand\n  - Phone: 555-0132\n- Dragonfly Thai Kitchen\n  - Typical bill: $39.50\n  - Ask for: spot on the rooftop deck\n  - Phone: 555-0114\n- Lemongrass Porch\n  - Location: waterfront boardwalk\n  - Ask for: upstairs balcony\n  - Good for: hangover cure\n  - Phone: 555-0134\n- Baklava and Bean\n  - Ask for: banquette along the wall\n  - Phone: 555-0179\n- Mole Poblano House\n  - Usual order: kalua pork with macaroni salad\n  - Last visit: 2024-12-01\n  - Good for: wheelchair-accessible seating\n- Wildflower Tea Room\n  - Typical bill: $133.49\n  - Cuisine: Turkish\n  - Ask for: tatami room\n  - Location: industrial park by the brewery\n- Olive Branch Meze\n  - Ask for: picnic table in the shade\n  - Good for: anniversary splurge\n  - Usual order: cachapa with queso\n- Tia Lupe's Cocina\n  - Location: airport frontage road\n  - Cuisine: Cantonese\n  - Phone: 555-0188\n- Copper Ladle\n  - Usual order: carne asada burrito\n  - Good for: watching the game\n  - Phone: 555-0127\n- Hacienda Girasol\n  - Typical bill: $59.99\n  - Last visit: 2026-05-30",
+  "sleep-log.md": "# Sleep log\nHow I slept each night and for how long.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2026-09-25 | lights out on time | 4.0 |\n| 2026-09-26 | fine sleep | 7.5 |\n| 2026-09-26 | chilly night with extra socks | 6.5 |\n| 2026-09-27 | decent sleep with nothing to note | 8.5 |\n| 2026-09-28 | lots of clock checking | 6.0 |\n| 2026-09-30 | chilly night with extra socks | 7.5 |\n| 2026-10-02 | late bedtime | 9.0 |\n| 2026-10-02 | up and down for a while | 9.0 |\n| 2026-10-02 | fine night with sore shoulders | 4.5 |\n| 2026-10-03 | fitful sleep | 6.5 |\n| 2026-10-04 | bit short on sleep | 4.5 |\n| 2026-10-04 | mostly restful | 9.0 |",
+  "task-list.md": "# Task list\nOpen tasks, checked off as they get done.\n\n- [ ] 2026-10-05: volunteer for bake sale\n- [x] 2026-10-31: empty dishwasher\n- [ ] 2026-10-21: RSVP to wedding invitation\n- [x] 2026-10-16: print boarding passes\n- [ ] 2026-10-26: journal for ten minutes\n- [x] 2026-10-15: file receipts\n- [ ] 2026-10-22: clean microwave\n- [x] 2026-10-12: pack gym bag\n- [x] 2026-10-07: sweep porch\n- [ ] 2026-10-11: reset router password\n- [ ] 2026-10-27: make dinner reservation\n- [ ] 2026-10-05: schedule performance review\n- [x] 2026-11-12: call mom back",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n## late spring river rafting in West Virginia\n- Leaves: June 27\n- Nights: 11\n\n## August state fair trip to Des Moines\n- Leaves: December 26\n- Traveling with: my brother and his twins\n- Lodging phone: 555-0187\n\n## February snowbird stay in Yuma\n- Getting there: dad's truck towing the boat\n- Don't forget: camp stove fuel\n\n## June music festival in the Tennessee hills\n- Don't forget: sunscreen\n- Staying at: friend's couch\n- Must do: stargazing from the dark-sky overlook\n- Getting there: hybrid sedan\n\n## Lunar New Year visit to San Francisco\n- Staying at: cruise ship stateroom\n- Must do: photo at the state line sign",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n- 2026-09-25 3:00 PM: stairs all day at work, 10 min\n- 2026-09-26 3:50 PM: open gym with friends, 100 min\n- 2026-09-27 10:55 AM: neighborhood walk after dinner, 65 min\n- 2026-09-28 6:20 AM: deep stretch before bed, 95 min\n- 2026-09-28 11:40 AM: game of catch in the yard, 70 min\n- 2026-09-28 12:10 PM: swim with the kids at the pool, 110 min\n- 2026-09-30 7:45 AM: stroll on the beach, 115 min\n- 2026-09-30 7:55 AM: group fitness class, 80 min\n- 2026-09-30 11:05 AM: short hike to the overlook, 85 min\n- 2026-09-30 2:50 PM: interval workout on the machines, 85 min\n- 2026-09-30 2:55 PM: evening walk around the block, 75 min\n- 2026-09-30 9:00 PM: posture exercises at the desk, 40 min\n- 2026-09-30 9:45 PM: free weights at the rec center, 55 min\n- 2026-10-01 7:05 AM: shoulder rehab bands, 65 min\n- 2026-10-01 10:25 AM: low-impact cardio video, 50 min\n- 2026-10-01 2:20 PM: morning walk with a neighbor, 25 min\n- 2026-10-01 7:30 PM: active recovery walk, 25 min\n- 2026-10-02 1:30 PM: stairs all day at work, 85 min\n- 2026-10-03 10:15 PM: lower body session at the gym, 45 min\n- 2026-10-04 5:30 PM: quick stretch after waking up, 95 min\n- 2026-10-06 12:30 AM: dance fitness class at the senior center, 60 min\n- 2026-10-06 12:57 AM: ballet class for adults, 90 min\n- 2026-10-06 4:01 AM: dog walk around the reservoir, 65 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-05T21:38",
+   "block": "add-reference",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "lowercase",
+   "intent": "The user gives a piece of reference information to keep in the file how-we-do-things.md. The label is \"Shift swap\" and the answer is \"Both workers initial the roster\".",
+   "include": [
+    "Shift swap",
+    "Both workers initial the roster",
+    "how-we-do-things.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "add to how-we-do-things.md shift swap: both workers initial the roster",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "how-we-do-things.md",
+     "has": [
+      "roster"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of how-we-do-things.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "how-we-do-things.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "how-we-do-things.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "new_line",
+     "desc": "the note carries its label",
+     "w": 2,
+     "file": "how-we-do-things.md",
+     "has": [
+      "Shift swap",
+      "roster"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "append how-we-do-things.md",
+     "body": "Shift swap: Both workers initial the roster"
+    },
+    {
+     "echo": "Saved to your how we do things: Shift swap: Both workers initial the roster."
+    }
+   ],
+   "plain": "For future reference in how-we-do-things.md: Shift swap: Both workers initial the roster.",
+   "worded": true
+  },
+  {
+   "kind": "kick",
+   "when": "2026-10-05T23:13",
+   "block": "morning-check-in",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "lowercase",
+   "intent": "The harness, not the user, sends the scheduled morning check-in. In task-list.md, two tasks are dated today.",
+   "include": [],
+   "avoid": [],
+   "fixed": true,
+   "text": "Morning check-in. Look for anything due today and tell the user.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: volunteer for bake sale",
+     "w": 3,
+     "has": [
+      "bake sale"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: schedule performance review",
+     "w": 3,
+     "has": [
+      "performance"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-10-05"
+    },
+    {
+     "echo": "Good morning. Due today, 2026-10-05: volunteer for bake sale; schedule performance review."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-05T23:49",
+   "block": "lookup-number",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "lowercase",
+   "intent": "The user asks for the pages written with one reading session: travel guide to the national parks, dated 2026-09-22. They say the date in words (September 22) and do not know the number. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "travel guide",
+    [
+     "2026-09-22",
+     "September 22",
+     "Sep 22",
+     "Sep. 22",
+     "22 September",
+     "9/22"
+    ]
+   ],
+   "avoid": [
+    "book-time.md"
+   ],
+   "fixed": false,
+   "text": "no clue how many pages i read of the travel guide to the national parks on september 22",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right number",
+     "w": 3,
+     "has": [
+      [
+       "35"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search travel guide"
+    },
+    {
+     "echo": "travel guide to the national parks on 2026-09-22: 35 pages."
+    }
+   ],
+   "plain": "What was the pages for travel guide to the national parks on September 22?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-06T00:53",
+   "block": "rename-file",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "lowercase",
+   "intent": "The user wants one of their files renamed. The new file name is rest.md, and they give it exactly. For the file as it is now, they refer to their sleep log (described in words, not by file name).",
+   "include": [
+    "rest.md"
+   ],
+   "avoid": [
+    "sleep-log.md"
+   ],
+   "fixed": false,
+   "text": "rename my sleep log to rest.md",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "rest.md exists",
+     "w": 3,
+     "file": "rest.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "sleep-log.md is gone",
+     "w": 3,
+     "file": "sleep-log.md"
+    },
+    {
+     "type": "line",
+     "desc": "rest.md still holds the first line of the content",
+     "w": 2,
+     "file": "rest.md",
+     "has": [
+      "| Date | Night | Hours |"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "rest.md still holds the last line of the content",
+     "w": 2,
+     "file": "rest.md",
+     "has": [
+      "| 2026-10-04 | mostly restful | 9.0 |"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sleep-log.md",
+      "rest.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename sleep-log.md rest.md"
+    },
+    {
+     "echo": "Renamed sleep-log.md to rest.md."
+    }
+   ],
+   "plain": "New file name for my sleep log: rest.md. Please rename it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-06T02:11",
+   "block": "remove-fact",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "lowercase",
+   "intent": "One fact about Tia Lupe's Cocina is no longer true and has nothing to replace it: Cuisine: Cantonese. The user wants that one fact taken out. The rest about Tia Lupe's Cocina stays. Tia Lupe's Cocina is a restaurant in their restaurant list (described in words, not by file name).",
+   "include": [
+    "Tia Lupe's Cocina",
+    "Cantonese"
+   ],
+   "avoid": [
+    "restaurant-list.md"
+   ],
+   "fixed": false,
+   "text": "scratch the cuisine cantonese bit from tia lupe's cocina in my restaurant list its not true anymore leave everything else about the place",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "Tia Lupe's Cocina no longer has that fact",
+     "w": 3,
+     "file": "restaurant-list.md",
+     "heading": [
+      "Lupe's"
+     ],
+     "has": [
+      "Cuisine",
+      "Cantonese"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of restaurant-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "restaurant-list.md",
+     "drop": [
+      [
+       "Cuisine",
+       "Cantonese"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "restaurant-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read restaurant-list.md 56-56"
+    },
+    {
+     "call": "replace restaurant-list.md 56-56"
+    },
+    {
+     "echo": "Removed from Tia Lupe's Cocina in your restaurant list: Cuisine: Cantonese."
+    }
+   ],
+   "plain": "Take this out of my restaurant list, it's no longer true for Tia Lupe's Cocina: cuisine, Cantonese.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-06T02:55",
+   "block": "make-with-items",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "lowercase",
+   "intent": "The user wants a new file called to-learn.md holding their learning list, with these four skills on it: watercolor washes, sewing on a machine, changing a flat tire and yoga headstand.",
+   "include": [
+    "to-learn.md",
+    "watercolor",
+    "sewing",
+    "flat tire",
+    "headstand"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "make a new file to-learn.md for my learning list with watercolor washes, sewing on a machine, changing a flat tire and yoga headstand on it",
+   "skills": [
+    "files",
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "to-learn.md exists",
+     "w": 3,
+     "file": "to-learn.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "to-learn.md"
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "new_line",
+     "desc": "each item has a line of its own",
+     "w": 3,
+     "file": "to-learn.md",
+     "has": [
+      [
+       "watercolor",
+       "sewing",
+       "flat tire",
+       "headstand"
+      ]
+     ],
+     "min": 4
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: watercolor washes",
+     "w": 2,
+     "file": "to-learn.md",
+     "has": [
+      "watercolor"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: sewing on a machine",
+     "w": 2,
+     "file": "to-learn.md",
+     "has": [
+      "sewing"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: changing a flat tire",
+     "w": 2,
+     "file": "to-learn.md",
+     "has": [
+      "flat tire"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: yoga headstand",
+     "w": 2,
+     "file": "to-learn.md",
+     "has": [
+      "headstand"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make to-learn.md",
+     "body": "# To learn\nThings I want to learn how to do.\n\n- [ ] watercolor washes\n- [ ] sewing on a machine\n- [ ] changing a flat tire\n- [ ] yoga headstand"
+    },
+    {
+     "echo": "Made to-learn.md with four skills: watercolor washes, sewing on a machine, changing a flat tire and yoga headstand."
+    }
+   ],
+   "plain": "Create to-learn.md as my learning list and put these on it: watercolor washes, sewing on a machine, changing a flat tire and yoga headstand.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-06T04:11",
+   "block": "lookup-fact",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "lowercase",
+   "intent": "The user asks for one fact that is written in the right file, which the message does not name or describe: ponytail palm's trouble. They do not know the answer.",
+   "include": [
+    "ponytail palm"
+   ],
+   "avoid": [
+    "deer nibbling",
+    "plant-inventory.md"
+   ],
+   "fixed": false,
+   "text": "ugh its been raining sideways all day and the sky is basically one big grey blob. was looking at the ponytail palm earlier and i cant think what its trouble was supposed to be. anyway theres some game show on now and everyone is yelling",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right answer",
+     "w": 3,
+     "has": [
+      "nibbling"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search ponytail palm"
+    },
+    {
+     "echo": "ponytail palm's trouble: deer nibbling."
+    }
+   ],
+   "plain": "What is ponytail palm's trouble?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-06T04:43",
+   "block": "make-named",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "lowercase",
+   "intent": "The user wants a new file called packing.md for their items, with this as its first entry: diaper bag.",
+   "include": [
+    "packing.md",
+    "diaper"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "start a file called packing.md for my items and put diaper bag in it as the first one",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "packing.md exists",
+     "w": 3,
+     "file": "packing.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "packing.md"
+    },
+    {
+     "type": "line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "file": "packing.md",
+     "has": [
+      "diaper"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make packing.md",
+     "body": "# Packing list\nWhat to pack for the trip.\n\n1. diaper bag"
+    },
+    {
+     "echo": "Created packing.md and added: diaper bag."
+    }
+   ],
+   "plain": "Create packing.md for my items and put this in it: diaper bag.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-06T05:19",
+   "block": "total-day",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "lowercase",
+   "intent": "The user asks for today's total minutes: the numbers of all of today's workouts, added up. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "215",
+    "workouts.md"
+   ],
+   "fixed": false,
+   "text": "lost count of how many minutes my workouts came to today in total",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's total, 215",
+     "w": 3,
+     "has": [
+      [
+       "215",
+       "215.0",
+       "215.00"
+      ]
+     ],
+     "unit": "min"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-10-06"
+    },
+    {
+     "call": "calc 60 + 90 + 65"
+    },
+    {
+     "echo": "Today's total in your workouts is 215 min, from 3 workouts."
+    }
+   ],
+   "plain": "What's my total minutes for today?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-06T05:59",
+   "block": "lookup-open-items",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "lowercase",
+   "intent": "The user asks which tasks on their to-do list are still open, meaning not ticked off yet. They name no task. The list is the file task-list.md.",
+   "include": [
+    "task-list.md"
+   ],
+   "avoid": [
+    "bake sale",
+    "wedding",
+    "router",
+    "performance",
+    "boarding"
+   ],
+   "fixed": false,
+   "text": "look in task-list.md and tell me which tasks arent ticked off yet",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "bake sale",
+      "wedding",
+      "router",
+      "performance"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it does not name an item that is already done",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*boarding"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read task-list.md"
+    },
+    {
+     "echo": "Still open on your task list: 2026-10-05: volunteer for bake sale; 2026-10-21: RSVP to wedding invitation; 2026-10-26: journal for ten minutes; 2026-10-22: clean microwave; 2026-10-11: reset router password; 2026-10-27: make dinner reservation; 2026-10-05: schedule performance review."
+    }
+   ],
+   "plain": "Which tasks are still open on task-list.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-06T06:16",
+   "block": "proofread",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "lowercase",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"It is necessary to acommodate a diffrent schedule in Febuary.\"",
+   "include": [
+    "It is necessary to acommodate a diffrent schedule in Febuary."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "fix the spelling in this sentence im about to send and give me back only the corrected sentence no rundown of what changed and dont save it anywhere: It is necessary to acommodate a diffrent schedule in Febuary.",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "different",
+      "February",
+      "accommodate"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "diffrent",
+      "Febuary",
+      "acommodate"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "It is necessary to accommodate a different schedule in February."
+    }
+   ],
+   "plain": "Please fix the spelling in this sentence and give me just the corrected sentence: \"It is necessary to acommodate a diffrent schedule in Febuary.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-06T06:55",
+   "block": "update-fact",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "lowercase",
+   "intent": "A piece of reference information has changed. In their car reference (described in words, not by file name), the note labeled \"Hood release\" says \"Pull handle by your left knee, then the latch at center\". It should now say \"Pull handle by your right knee, then the latch at center\" (\"left\" became \"right\"). The old answer is out of date and should be replaced, not kept.",
+   "include": [
+    "Hood release",
+    "right"
+   ],
+   "avoid": [
+    "car-reference.md"
+   ],
+   "fixed": false,
+   "text": "hood release in my car reference is out of date could you make it say right knee instead of left knee everything else in it is still correct",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Hood release now shows the new value",
+     "w": 3,
+     "file": "car-reference.md",
+     "has": [
+      "Hood release",
+      "right"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old value is gone, not kept beside the new one",
+     "w": 2,
+     "guard": true,
+     "file": "car-reference.md",
+     "has": [
+      "Hood release",
+      "left"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of car-reference.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "car-reference.md",
+     "drop": [
+      [
+       "Hood release",
+       "Pull handle by your left knee, then the latch at center"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "car-reference.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read car-reference.md 8-8"
+    },
+    {
+     "call": "replace car-reference.md 8-8",
+     "body": "Hood release: Pull handle by your right knee, then the latch at center"
+    },
+    {
+     "echo": "Updated in your car reference: Hood release is now Pull handle by your right knee, then the latch at center."
+    }
+   ],
+   "plain": "Hood release has changed in my car reference. It is now: Pull handle by your right knee, then the latch at center.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

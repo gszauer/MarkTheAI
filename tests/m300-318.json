@@ -1,0 +1,80 @@
+{
+ "id": "m300-318",
+ "seed": 1471565145,
+ "now": "2026-06-19T06:47",
+ "plan": {
+  "trap": "none",
+  "voice": "unsure",
+  "start_files": 0,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-19T06:47",
+   "block": "world-question",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "unsure",
+   "intent": "The user asks a general-knowledge question: What should I name my new goldfish? It is not about their notes or their own life.",
+   "include": [
+    "goldfish"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "What should I name my new goldfish?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "kind": "open"
+   },
+   "solution": [
+    {
+     "call": "search goldfish"
+    },
+    {
+     "echo": "I don't know that. I can take notes, but that's about it."
+    }
+   ],
+   "plain": "What should I name my new goldfish?",
+   "worded": false
+  }
+ ]
+}

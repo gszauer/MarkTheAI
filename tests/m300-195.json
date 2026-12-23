@@ -1,0 +1,219 @@
+{
+ "id": "m300-195",
+ "seed": 1314380702,
+ "now": "2027-10-15T06:36",
+ "plan": {
+  "trap": "none",
+  "voice": "typos",
+  "start_files": 22,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "bucket-list",
+   "car-reference",
+   "chores-done",
+   "doctor-questions",
+   "errands",
+   "exercise",
+   "food",
+   "home-repairs",
+   "meal-ideas",
+   "people",
+   "pets",
+   "plants",
+   "reading-list",
+   "reading-sessions",
+   "restaurants",
+   "running",
+   "shopping",
+   "subscriptions",
+   "tech-setup",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\nDog hammock: Hooks to the headrests\nAir freshener: None, gives me a headache\nCharging cable: Console bin\nRadio presets: Public station on one, classic country on two\nVacuum: Coin machine at the wash\nBumper sticker: Only the park pass decal\nChild locks: Off since the kids got older\nLicense plate frame: Plain black\nFlashlight: Console bin",
+  "book-list.md": "# Book list\nBooks people have recommended to me.\n\n## Science\n- [ ] history of the county fair\n- [ ] novel about rival florists\n- [x] guide to houseplant care\n- [ ] history of the zipper\n- [x] history of the blues\n\n## Memoir\n- [x] cookbook of holiday cookies\n- [x] book of logic puzzles\n- [ ] history of American barns\n- [x] story collection about night-shift workers\n- [ ] history of the telephone\n\n## Fiction\n- [ ] essay collection on fatherhood\n- [x] history of rodeo\n- [ ] novel set on a river barge\n- [ ] guide to backpacking meals\n- [ ] mystery about a missing violin\n\n## How-to\n- [ ] book about coral reefs\n- [ ] guide to home budgeting\n- [x] guide to canning tomatoes\n- [ ] book on the geology of canyons\n- [x] guide to composting at home",
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n- Carousel of Minor Saints\n  - Recommended by: cousin in the Navy\n  - Paid: $171.95\n  - Verdict: wanted more of the side characters\n- Glacier's Housekeeper\n  - Genre: magical realism\n  - Finished: 2027-08-07\n  - Recommended by: barista\n  - Verdict: underlined half of it\n- Tugboat Philosopher\n  - Started: September 29\n  - Read it: while recovering from surgery\n  - Verdict: made me homesick\n  - Got it from: birthday gift from Mom\n- Pilgrims of the Laundromat\n  - Started: March 13\n  - Paid: $130.49\n  - Recommended by: newspaper column\n  - Finished: 2026-11-11\n- Small Engines, Large Regrets\n  - Read it: between fares in the cab\n  - Started: September 8\n  - Paid: $37.99\n  - Got it from: union hall table\n- Tomorrow's Catfish\n  - Recommended by: daughter's English teacher\n  - Genre: memoir\n  - Finished: 2026-01-01\n- Hail Damage Estimates\n  - Read it: in the hammock\n  - Recommended by: mom's best friend\n  - Got it from: public library hold shelf\n- Trellis and the Thunderhead\n  - Got it from: audiobook app\n  - Finished: 2027-05-25\n- Violinist of Switchback Canyon\n  - Started: January 1\n  - Got it from: monthly subscription crate\n  - Finished: 2026-01-09\n- Honest Guide to Compost and Grief\n  - Genre: biography\n  - Paid: $129.95\n  - Got it from: author reading at the community college\n  - Read it: in one sitting\n- Midwife's Motorcycle\n  - Recommended by: nobody, just liked the cover\n  - Paid: $134.00\n  - Verdict: will try the sequel\n- Bookbinder's Brother\n  - Genre: sports journalism\n  - Started: January 3\n  - Read it: on the overnight shift\n- Snowplow Driver's Lament\n  - Recommended by: nurse on the ward\n  - Got it from: yard sale\n  - Paid: $35.95\n  - Started: December 1\n- Last Drive-In at Pronghorn Flats\n  - Read it: on the commuter train\n  - Verdict: great narrator\n  - Got it from: independent shop on vacation\n- Sandhill Requiem\n  - Recommended by: my teenager\n  - Got it from: church rummage sale\n  - Genre: young adult\n- Catalog of Reluctant Neighbors\n  - Started: May 18\n  - Recommended by: brother-in-law\n  - Genre: literary fiction\n- Echoes in the Grain Elevator\n  - Started: March 19\n  - Paid: $18.95\n  - Verdict: too long by a hundred pages\n  - Genre: epic fantasy\n- Thirteen Bridges to Abilene\n  - Got it from: senior center book cart\n  - Started: July 15\n  - Recommended by: my therapist\n  - Paid: $83.99\n- Dust Jacket Confessions\n  - Paid: $72.49\n  - Genre: family saga\n  - Verdict: final chapters felt rushed\n  - Recommended by: grandmother\n- Clockmaker's Stubborn Mule\n  - Started: November 25\n  - Read it: in the deer stand\n  - Finished: 2027-03-06\n  - Recommended by: dentist\n- Notes Toward a Slower Supper\n  - Finished: 2027-09-11\n  - Read it: on a long layover\n- Embers in the Pecan Grove\n  - Got it from: used bookstore downtown\n  - Genre: true crime\n  - Verdict: gave up halfway\n- Mapmaker of Moth Hollow\n  - Recommended by: bartender\n  - Read it: on the treadmill\n  - Started: January 16\n  - Got it from: neighbor's porch swap",
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n1. throw a surprise party\n2. go ice fishing\n3. milk a cow\n4. make maple syrup from scratch\n5. tour a state capitol\n6. pan for gold\n7. learn to make tamales\n8. learn to juggle\n9. pick apples at an orchard\n10. go tubing down a river\n11. watch a sunset over the desert\n12. go to a renaissance fair\n13. go to a film festival\n14. learn to two-step\n15. visit a ghost town\n16. walk across a suspension bridge\n17. learn to whistle with two fingers\n18. try fried alligator",
+  "calories.md": "# Calories\nMeals and snacks with their calorie counts.\n\n- 2027-10-04 3:30 PM: vanilla ice cream cone, 840 cal\n- 2027-10-05 8:45 AM: sliced cucumbers with dill dip, 880 cal\n- 2027-10-05 6:25 PM: candy bar from the vending machine, 620 cal\n- 2027-10-06 10:15 AM: chicken wings on game night, 330 cal\n- 2027-10-07 2:05 PM: onion rings and a milkshake, 890 cal\n- 2027-10-07 3:45 PM: ham and swiss on a roll, 620 cal\n- 2027-10-09 7:00 AM: corn on the cob at the fair, 300 cal\n- 2027-10-09 5:00 PM: scone and hot tea, 380 cal\n- 2027-10-09 7:40 PM: snack-size bag of chips, 910 cal\n- 2027-10-11 7:25 AM: shepherd's pie, 800 cal\n- 2027-10-12 4:15 PM: beef jerky on the road, 940 cal\n- 2027-10-12 7:05 PM: onion rings and a milkshake, 910 cal\n- 2027-10-12 9:55 PM: baked potato with chives, 230 cal\n- 2027-10-14 7:15 AM: sloppy joes, 800 cal\n- 2027-10-14 1:40 PM: veggie burger with pickles, 620 cal\n- 2027-10-14 9:25 PM: cheese omelet with peppers, 330 cal\n- 2027-10-14 10:40 PM: scone and hot tea, 250 cal",
+  "chores-done.md": "# Chores done\nRecord of chores as they get done.\n\n- 2027-10-11 12:55 PM: sticky spot on the floor wiped\n- 2027-10-12 2:05 PM: sock matching\n- 2027-10-12 8:45 PM: cleanup after breakfast\n- 2027-10-13 12:05 PM: few small chores\n- 2027-10-13 5:20 PM: quick tidy of the house\n- 2027-10-14 6:40 AM: tidy of the bedroom\n- 2027-10-14 12:45 PM: evening reset of the house\n- 2027-10-14 1:45 PM: yard pickup\n- 2027-10-14 2:25 PM: after-dinner cleanup\n- 2027-10-14 2:55 PM: yard pickup",
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n- Mehmet\n  - Lives in: Rapid City\n  - Favorite food: falafel\n  - Works as: grant writer\n  - Phone: 555-0191\n- Marcus\n  - Favorite food: pierogi\n  - Phone: 555-0142\n  - Met at: dog park\n  - Works as: long-haul trucker\n- Gwendolyn\n  - Allergic to: horse hair\n  - Favorite food: jollof rice\n- Murray\n  - Favorite food: tamales\n  - Lives in: Dayton\n- Bianca\n  - Met at: chess club\n  - Allergic to: fragrance\n  - Works as: dairy farmer\n- Lerato\n  - Met at: volunteer fire department\n  - Works as: barber\n- Caleb\n  - Birthday: May 24\n  - Hobby: salsa dancing\n  - Met at: freshman dorm\n- Zelda\n  - Birthday: June 19\n  - Met at: church choir\n- Sharon\n  - Phone: 555-0106\n  - Favorite food: lobster roll\n  - Works as: freelance illustrator\n- Lashonda\n  - Phone: 555-0136\n  - Hobby: restoring old radios\n- Armando\n  - Hobby: duck hunting\n  - Works as: kindergarten teacher\n  - Phone: 555-0109\n  - Birthday: February 26\n- Kimberly\n  - Allergic to: dust mites\n  - Birthday: November 8\n  - Works as: veterinary assistant\n  - Hobby: thrift store hunting\n- Rodney\n  - Works as: real estate appraiser\n  - Met at: PTA meeting\n- Sherman\n  - Birthday: May 26\n  - Hobby: genealogy\n  - Lives in: Spokane\n  - Works as: software tester\n- Philippa\n  - Hobby: birdwatching\n  - Birthday: June 24",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n- Zucchini\n  - Birthday: April 3\n  - Favorite spot: fleece pouch\n  - Age: 12\n- Mango\n  - Last checkup: 2026-08-16\n  - Vet: Dr. Nakamura on Fulton Avenue\n  - Food: thawed mice every ten days\n- Blueberry\n  - Vet: Dr. Abernathy near the fairgrounds\n  - Last checkup: 2026-02-18\n- Radar\n  - Favorite spot: dog bed in the office\n  - Age: 7\n  - Kind: hamster\n  - Sitter: teenager down the block\n- Fennel\n  - Food: half a can of pate twice a day\n  - Favorite spot: hay loft\n- Comet\n  - Sitter: upstairs tenant\n  - Age: 10\n  - Birthday: February 24\n  - Favorite spot: empty bathtub\n- Pogo\n  - Food: sweet potato and venison\n  - Vet: Granite Falls Animal Care\n- Pistachio\n  - Sitter: groomer who also boards\n  - Last checkup: 2025-12-26\n  - Age: 3\n- Wasabi\n  - Age: 9\n  - Birthday: November 11\n  - Favorite spot: under the porch\n  - Last checkup: 2026-08-25\n- Sparrow\n  - Last checkup: 2027-09-05\n  - Kind: barn cat\n- Whiskers\n  - Vet: Dr. Haddad at Summit\n  - Birthday: April 17\n- Yeti\n  - Age: 11\n  - Sitter: sister who lives nearby\n  - Favorite spot: desk chair\n- Smokey\n  - Favorite spot: screened lanai\n  - Sitter: cousin on the east side\n- Snickerdoodle\n  - Favorite spot: closet shelf\n  - Vet: Dr. Fitzgerald in the strip mall\n- Tugboat\n  - Vet: Cedar Ridge Large and Small Animal\n  - Sitter: neighbor across the hall\n  - Favorite spot: bookcase\n- Nutmeg\n  - Food: seed mix with fresh greens\n  - Vet: Dr. Whitehorse at the reservation clinic\n- Gumbo\n  - Age: 5\n  - Food: tropical flakes\n  - Favorite spot: cardboard box by the door\n- Midnight\n  - Age: 4\n  - Last checkup: 2025-11-25",
+  "doctor-questions.md": "# Questions for the doctor\nThings to bring up at the next appointment.\n\n1. stretching routine\n2. specialist wait times\n3. ingrown hair bump\n4. standing desk advice\n5. dandruff shampoo recommendation\n6. annual lab work\n7. salt intake\n8. popping shoulder joint\n9. step count goal\n10. multivitamin for seniors\n11. chapped lips all winter\n12. compression socks for long flights\n13. twitching eyelid\n14. dry eyes from screens\n15. advance directive paperwork\n16. updated medication list\n17. next appointment date\n18. itchy scalp\n19. trouble swallowing pills\n20. nausea on car rides\n21. safe exercise after sixty\n22. sunscreen for sensitive skin\n23. calcium chews\n24. blood donor eligibility\n25. cracked heels\n26. copy of last visit summary\n27. shaky hands in the morning\n28. bug repellent safe for kids\n29. bruising easily\n30. probiotic recommendation",
+  "errands.md": "# Errands\nErrands to run around town.\n\n1. buy batteries\n2. stop at the deli\n3. buy cat litter\n4. stop by the bank\n5. buy wrapping paper\n6. pick up takeout\n7. pick up screws and nails\n8. get newspaper\n9. grab coffee beans\n10. buy bread\n11. buy paper plates\n12. get quarters for laundry\n13. stop at the butcher\n14. grab printer paper\n15. buy light bulbs\n16. buy candles\n17. buy charcoal",
+  "fitness.md": "# Fitness\nWorkouts and other physical activity, logged as I go.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-09-27 | lower body session at the gym | 35 |\n| 2027-09-29 | game of catch in the yard | 115 |\n| 2027-10-01 | shoulder rehab bands | 90 |\n| 2027-10-02 | upper body session at the gym | 40 |\n| 2027-10-04 | free weights at the rec center | 55 |\n| 2027-10-04 | game of catch in the yard | 100 |\n| 2027-10-06 | warm-up and cooldown only | 105 |\n| 2027-10-07 | hill walk with poles | 110 |\n| 2027-10-07 | upper body session at the gym | 85 |\n| 2027-10-07 | back and biceps | 55 |\n| 2027-10-07 | full-body lifting session | 100 |\n| 2027-10-08 | mowing with the push mower | 120 |\n| 2027-10-09 | lower body session at the gym | 10 |\n| 2027-10-09 | full-body lifting session | 65 |\n| 2027-10-10 | chest and triceps | 95 |\n| 2027-10-11 | bike commute to work | 10 |\n| 2027-10-12 | balance exercises | 35 |\n| 2027-10-13 | shoulder rehab bands | 30 |\n| 2027-10-14 | leaf raking for exercise | 45 |",
+  "green-things.md": "# Green Things\nA reference for the plants I am trying to keep alive.\n\n- tulip bulbs\n  - Watering: biweekly shower in the tub\n  - Got it from: native plant society\n- marigolds\n  - Got it from: friend's wedding favor\n  - Pot: white plastic self-waterer\n  - Paid: $130.50\n  - Last repotted: 2026-10-07\n- dwarf apple tree\n  - Pot: bonsai tray\n  - Last repotted: 2027-06-25\n  - Location: entryway plant stand\n  - Paid: $45.49\n- purple coneflower\n  - Trouble: pale washed-out color\n  - Watering: only after the leaves droop\n- bird of paradise\n  - Trouble: black spot\n  - Watering: once a month, sparingly\n  - Got it from: roadside stand\n- sweet potato slips\n  - Paid: $38.49\n  - Pot: blue glazed ceramic\n- Japanese maple\n  - Last repotted: 2026-08-13\n  - Watering: when the top inch is dry\n- creeping thyme\n  - Got it from: botanical garden gift shop\n  - Pot: speckled green jardiniere\n  - Trouble: deer nibbling\n  - Watering: overhead spray before breakfast\n- barrel cactus\n  - Watering: three ice cubes each Wednesday\n  - Next feeding: 2028-06-01\n- black-eyed Susans\n  - Next feeding: 2028-03-22\n  - Pot: mason jar of water\n- azalea\n  - Trouble: slugs\n  - Location: front porch steps\n  - Watering: soak and drain on the first of the month\n- milkweed\n  - Trouble: outgrowing its container\n  - Pot: five-gallon bucket with holes",
+  "house-projects.md": "# House projects\nRepair jobs waiting to be done at home.\n\n- [ ] 2027-11-18: paint front door\n- [ ] 2027-11-24: touch up wall paint in den\n- [x] 2027-10-19: tighten loose curtain bracket\n- [x] 2027-10-16: repaint garden bench\n- [x] 2027-10-23: replace cracked flowerpot\n- [ ] 2027-10-18: replace burnt-out lamp bulb\n- [ ] 2027-11-18: sweep out garage\n- [x] 2027-10-17: clean bathroom fan grille\n- [ ] 2027-11-09: restock spare fuses\n- [x] 2027-11-11: clean patio furniture\n- [ ] 2027-10-17: replace stove burner drip pans",
+  "memberships.md": "# Memberships\nMemberships and plans I hold and when each renews.\n\n## website domain registration\n- Paid from: organizer bills me\n- Started: 2026-08-17\n- Note: paused over the summer\n- How to cancel: ask the organizer to remove me\n\n## dance studio tuition\n- Paid from: cash at the front desk\n- Note: frozen while traveling\n- Renews: 2028-05-28\n\n## snow plowing contract\n- Plan: free trial converting soon\n- Shared with: roommates\n- How to cancel: return the equipment first\n- Paid from: household envelope\n\n## union dues\n- Paid from: split through a payment app\n- Plan: founding member rate\n- Cost: $124.95\n- Renews: 2028-10-25",
+  "pages-read.md": "# Pages read\nPages I read, session by session.\n\n## 2027-09-30\n- introduction and preface\n\n## 2027-10-01\n- pages in the waiting area\n- prologue and first chapter\n- chapter at the kitchen table\n\n## 2027-10-02\n- reading aloud to the family\n\n## 2027-10-04\n- dent in the paperback\n- reading until I dozed off\n\n## 2027-10-06\n- rainy afternoon reading\n\n## 2027-10-08\n- reading in the hammock\n- reading on the bus\n\n## 2027-10-10\n- chapter during the kids' practice\n\n## 2027-10-11\n- chapter on the couch\n\n## 2027-10-12\n- reading on my break\n\n## 2027-10-13\n- chapter on the couch\n\n## 2027-10-14\n- catch-up on the library loan\n- middle chapters at a good pace\n- late-night pages",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n- Peking Lantern Express\n  - Usual order: gyro and lemon potatoes\n  - Cuisine: classic diner breakfast\n  - Phone: 555-0176\n- Midnight Griddle\n  - Ask for: seat by the pastry case\n  - Last visit: 2026-03-30\n- Sweetgrass Supper Club\n  - Usual order: chicken shawarma wrap\n  - Last visit: 2026-10-11\n  - Ask for: table near the fireplace\n- Frybread Stand\n  - Good for: quiet reading over coffee\n  - Typical bill: $44.99\n  - Last visit: 2026-10-27\n- Lemongrass Porch\n  - Usual order: lobster roll and chowder\n  - Cuisine: wood-fired pizza\n  - Ask for: two-top beside the aquarium\n  - Typical bill: $141.00\n- Blue Plate on Maine Street\n  - Usual order: prime rib on Saturday\n  - Location: strip mall next to the laundromat\n  - Typical bill: $154.95\n  - Cuisine: Midwestern supper club\n- Arepa Avenue\n  - Location: waterfront boardwalk\n  - Ask for: table under the mural\n- Stuffed Pepper\n  - Last visit: 2027-03-07\n  - Usual order: shrimp dumplings and turnip cake\n  - Ask for: to-go shelf pickup\n- Baklava and Bean\n  - Ask for: stool at the end of the bar\n  - Location: foot of the ski hill\n  - Cuisine: New England seafood\n  - Last visit: 2027-08-21\n- Sakura Bento Stop\n  - Usual order: pastrami on rye\n  - Typical bill: $94.50\n  - Good for: hangover cure\n  - Phone: 555-0166\n- Dragonfly Thai Kitchen\n  - Cuisine: soul food\n  - Ask for: bench outside while waiting\n  - Typical bill: $163.50\n  - Phone: 555-0101\n- Copper Ladle\n  - Cuisine: Hawaiian plate lunch\n  - Good for: first dates\n  - Usual order: margherita with basil\n  - Ask for: high-top by the jukebox\n- Wildflower Tea Room\n  - Usual order: spaghetti and meatballs\n  - Typical bill: $67.49\n- Mole Poblano House\n  - Good for: birthday dinners\n  - Ask for: round table for eight\n  - Typical bill: $34.50\n  - Last visit: 2025-12-13\n- Borscht and Blini\n  - Ask for: side porch swing\n  - Usual order: half rack with slaw\n- Twin Pines Truck Stop Grill\n  - Phone: 555-0169\n  - Usual order: chilaquiles verdes\n  - Last visit: 2026-06-02\n  - Location: truck stop off the interstate\n- Buttermilk Junction\n  - Good for: kids who are picky\n  - Cuisine: Peruvian\n- Shawarma Station\n  - Usual order: potato and cheese pierogi\n  - Last visit: 2026-05-04\n  - Location: food truck lot on Mill Avenue\n  - Cuisine: Texas barbecue\n- Hacienda Girasol\n  - Usual order: number four combo with extra broth\n  - Typical bill: $83.95\n  - Cuisine: Greek\n  - Phone: 555-0145\n- Harvest Moon Vegan Deli\n  - Good for: vegetarian relatives\n  - Usual order: pupusas revueltas\n  - Last visit: 2027-08-07\n  - Typical bill: $7.00",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n- 2027-10-05 10:00 PM: run on icy sidewalks, 4.5 mi\n- 2027-10-06 5:30 PM: easy miles with no watch, 2.0 mi\n- 2027-10-06 8:35 PM: relaxed run with a coworker, 1.0 mi\n- 2027-10-07 9:10 AM: plain old miles, 7.5 mi\n- 2027-10-07 9:25 AM: jog to clear my head, 7.0 mi\n- 2027-10-09 7:25 PM: steady run and nothing special, 8.0 mi\n- 2027-10-10 6:45 AM: run with a friend, 8.0 mi\n- 2027-10-10 7:25 AM: weekend long run, 7.0 mi\n- 2027-10-12 12:50 PM: slow run on tired legs, 8.5 mi\n- 2027-10-12 3:30 PM: plain old miles, 8.0 mi\n- 2027-10-13 1:10 PM: easy miles with no watch, 12.0 mi\n- 2027-10-13 7:45 PM: gentle jog after a cold, 2.0 mi\n- 2027-10-14 9:50 AM: jog while the kids napped, 7.0 mi\n- 2027-10-14 11:20 AM: jog in the drizzle, 12.0 mi\n- 2027-10-14 3:55 PM: jog to clear my head, 8.5 mi",
+  "shopping.md": "# Shopping list\nThings to buy on the next grocery run.\n\n- [x] chocolate chips\n- [x] peaches\n- [ ] almonds\n- [ ] lentils\n- [ ] coffee filters\n- [ ] napkins\n- [ ] English muffins\n- [x] lemons\n- [x] bleach\n- [ ] dental floss\n- [ ] frozen berries\n- [ ] vanilla extract\n- [x] cotton swabs",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Photo editing**\nFree editor on the tower\n\n**TV picture mode**\nMovie mode, motion smoothing turned off\n\n**Map app**\nAvoids tolls by default\n\n**Font size**\nOne step larger than default\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Tripod**\nHall closet floor\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Phone case**\nRugged one with the card slot\n\n**Trackpad**\nTap to click enabled\n\n**Weather app**\nSevere alerts for the home county",
+  "timesheet.md": "# Timesheet\nHours I put into each piece of work.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2027-10-08 | tool cleanup and put-away | 8.0 |\n| 2027-10-09 | small jobs while waiting on parts | 5.5 |\n| 2027-10-09 | brainstorming session | 0.5 |\n| 2027-10-09 | team meeting | 2.0 |\n| 2027-10-09 | brainstorming session | 2.0 |\n| 2027-10-09 | timesheet and mileage | 1.5 |\n| 2027-10-11 | prep for the week | 5.5 |\n| 2027-10-11 | miscellaneous requests | 5.0 |\n| 2027-10-12 | questions from the crew | 4.0 |\n| 2027-10-13 | travel to the job site | 4.0 |\n| 2027-10-13 | errands between jobs | 6.0 |\n| 2027-10-13 | help for a coworker | 4.5 |\n| 2027-10-13 | routine rounds | 6.5 |\n| 2027-10-14 | odds and ends at the shop | 3.0 |\n| 2027-10-14 | errands for the office | 7.0 |\n| 2027-10-14 | notes from the weekly sync | 4.5 |\n| 2027-10-14 | wrap-up and notes for the next shift | 6.0 |",
+  "what-to-cook.md": "# What to cook\nDishes to choose from when planning the week.\n\n## Company meals\n- [x] bean and cheese nachos\n- [ ] chicken lettuce wraps\n- [ ] veggie burgers with sweet potato fries\n- [ ] baked ham sliders\n- [x] pulled chicken sandwiches\n- [x] angel hair with clams\n\n## Meatless\n- [ ] pinto beans with flour tortillas\n- [ ] peanut noodles with chicken\n- [x] scrambled eggs and toast\n- [ ] tofu scramble with peppers\n- [ ] chicken salad on croissants\n- [ ] sweet potato hash with fried eggs\n\n## Slow cooker\n- [x] ravioli with brown butter\n- [ ] black-eyed peas and ham hocks\n- [x] roasted cauliflower bowls\n- [ ] potato soup with chives\n- [x] tilapia with mango salsa\n- [ ] chicken kebabs with couscous\n\n## On the grill\n- [x] chicken and waffles\n- [ ] vegetable soup with barley\n- [x] polenta with roasted tomatoes\n- [x] baked chicken drumsticks\n- [ ] sesame noodles with cucumber",
+  "work-cheat-sheet.md": "# Work Cheat Sheet\nQuick answers about processes and deadlines at work.\n\n**Quiet room**\nEnd of the east hallway\n\n**Blood drive**\nTwice a year in the lot\n\n**Recycling**\nBlue bins by each printer\n\n**Charity drive**\nCollection box in the lobby\n\n**Holiday party**\nMid-December, families welcome\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Business cards**\nOrder form on the intranet\n\n**Bike rack**\nBeside the north entrance\n\n**Lost and found**\nFront desk drawer\n\n**Vending machine**\nRefunds from the receptionist\n\n**Org chart**\nOn the intranet home page\n\n**Flu shots**\nClinic visits each October\n\n**Shredding**\nLocked bin in the copy room\n\n**Letterhead**\nTemplate on the shared drive\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Smoking area**\nPicnic table past the dock\n\n**Water cooler**\nJugs swapped by facilities\n\n**Meeting minutes**\nPosted by the note taker\n\n**Company picnic**\nLate summer at the county park"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-15T06:36",
+   "block": "add-item",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "typos",
+   "intent": "The user wants this question on their list of questions for the doctor: plantar fasciitis stretches. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "plantar"
+   ],
+   "avoid": [
+    "doctor-questions.md"
+   ],
+   "fixed": false,
+   "text": "traffic was aweful this morning, took forver to get anywhere. oh and somthing I want to ask the doctor about: plantar fasciitis stretches",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "doctor-questions.md",
+     "has": [
+      "plantar"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of doctor-questions.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "doctor-questions.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "doctor-questions.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append doctor-questions.md",
+     "body": "31. plantar fasciitis stretches"
+    },
+    {
+     "echo": "Saved to your questions for the doctor: plantar fasciitis stretches."
+    }
+   ],
+   "plain": "Add plantar fasciitis stretches.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-15T07:59",
+   "block": "remove-fact",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "typos",
+   "intent": "One fact about bird of paradise is no longer true and has nothing to replace it: Watering: once a month, sparingly. The user wants that one fact taken out. The rest about bird of paradise stays. bird of paradise is a plant in their green things (described in words, not by file name).",
+   "include": [
+    "bird of paradise",
+    "sparingly"
+   ],
+   "avoid": [
+    "green-things.md"
+   ],
+   "fixed": false,
+   "text": "also the bird of paradise bit in my green things, scrap the watering line that says once a month, sparingly. thats not ture anymore, rest of it stays",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "bird of paradise no longer has that fact",
+     "w": 3,
+     "file": "green-things.md",
+     "heading": [
+      "paradise"
+     ],
+     "has": [
+      "Watering",
+      "once a month, sparingly"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of green-things.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "green-things.md",
+     "drop": [
+      [
+       "Watering",
+       "once a month, sparingly"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "green-things.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read green-things.md 22-22"
+    },
+    {
+     "call": "replace green-things.md 22-22"
+    },
+    {
+     "echo": "Removed from bird of paradise in your green things: Watering: once a month, sparingly."
+    }
+   ],
+   "plain": "Take this out of my green things, it's no longer true for bird of paradise: watering, once a month, sparingly.",
+   "worded": true
+  }
+ ]
+}

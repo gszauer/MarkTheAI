@@ -1,0 +1,180 @@
+{
+ "id": "m300-204",
+ "seed": 2033467193,
+ "now": "2027-09-14T15:32",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 10,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "chores-done",
+   "expenses",
+   "food",
+   "gift-ideas",
+   "home-reference",
+   "home-repairs",
+   "music-practice",
+   "packing",
+   "plants",
+   "trips"
+  ]
+ },
+ "files": {
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n- [ ] salt and pepper grinders\n- [x] lip gloss\n- [x] spice rack\n- [x] bookmark\n- [x] cheese board\n- [x] sidewalk chalk\n- [ ] donation to a charity\n- [x] kite\n- [ ] keychain\n- [ ] bath bombs\n- [ ] scratch-off tickets\n- [ ] yo-yo\n- [ ] jump rope\n- [ ] flower bouquet\n- [ ] photo album",
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2027-07-07 | cheese omelet with peppers | 760 |\n| 2027-07-09 | slice of banana bread | 930 |\n| 2027-07-10 | pork chops with applesauce | 410 |\n| 2027-07-12 | baked potato with chives | 120 |\n| 2027-07-12 | steamed rice and vegetables | 580 |\n| 2027-07-13 | key lime pie slice | 520 |\n| 2027-07-14 | buttered noodles | 220 |\n| 2027-07-15 | toast with jam | 880 |\n| 2027-07-15 | baked cod with lemon | 580 |\n| 2027-07-15 | handful of cashews | 230 |\n| 2027-07-15 | leftover lasagna | 250 |\n| 2027-07-16 | grilled chicken thighs with zucchini | 300 |\n| 2027-07-16 | bowl of grapes | 200 |\n| 2027-07-17 | vanilla ice cream cone | 560 |\n| 2027-07-17 | half a grapefruit | 180 |\n| 2027-07-17 | chicken wings on game night | 940 |\n| 2027-07-18 | clementine and a cheese stick | 930 |\n| 2027-07-18 | half a grapefruit | 900 |\n| 2027-07-18 | grilled chicken thighs with zucchini | 380 |\n| 2027-07-18 | peach crisp with cream | 360 |\n| 2027-07-19 | corn on the cob at the fair | 940 |\n| 2027-07-19 | fruit cup from the cafeteria | 740 |\n| 2027-07-20 | grilled chicken thighs with zucchini | 120 |\n| 2027-07-21 | key lime pie slice | 700 |\n| 2027-07-23 | snack-size bag of chips | 640 |\n| 2027-07-24 | potato casserole | 670 |\n| 2027-07-25 | vanilla ice cream cone | 200 |\n| 2027-07-26 | fruit cup from the cafeteria | 230 |\n| 2027-07-26 | potato casserole | 670 |\n| 2027-07-26 | vanilla ice cream cone | 950 |\n| 2027-07-26 | black coffee and a glazed donut | 210 |\n| 2027-07-26 | baked potato with chives | 870 |\n| 2027-07-26 | sesame noodles from the deli | 490 |\n| 2027-07-28 | tomato and mozzarella panini | 260 |\n| 2027-07-28 | spring rolls with peanut sauce | 340 |\n| 2027-07-28 | baked cod with lemon | 910 |\n| 2027-07-28 | vanilla ice cream cone | 720 |\n| 2027-07-28 | peach crisp with cream | 930 |\n| 2027-07-29 | chicken wings on game night | 920 |\n| 2027-07-29 | leftover lasagna | 240 |\n| 2027-07-29 | slice of banana bread | 370 |\n| 2027-07-29 | sliced cucumbers with dill dip | 300 |\n| 2027-07-31 | banana on the way out the door | 520 |\n| 2027-08-01 | beef jerky on the road | 940 |\n| 2027-08-03 | pork chops with applesauce | 770 |\n| 2027-08-05 | roast beef on a kaiser roll | 80 |\n| 2027-08-06 | baked cod with lemon | 610 |\n| 2027-08-06 | sesame noodles from the deli | 500 |\n| 2027-08-07 | spring rolls with peanut sauce | 410 |\n| 2027-08-07 | leftover turkey and stuffing | 770 |\n| 2027-08-07 | cheese omelet with peppers | 620 |\n| 2027-08-07 | vanilla ice cream cone | 900 |\n| 2027-08-08 | watermelon wedges | 760 |\n| 2027-08-09 | snack-size bag of chips | 820 |\n| 2027-08-09 | baked potato with chives | 310 |\n| 2027-08-09 | sloppy joes | 490 |\n| 2027-08-09 | veggie burger with pickles | 100 |\n| 2027-08-09 | bean and cheese nachos | 600 |\n| 2027-08-11 | watermelon wedges | 490 |\n| 2027-08-11 | peach crisp with cream | 920 |\n| 2027-08-13 | leftover lasagna | 880 |\n| 2027-08-15 | baked cod with lemon | 410 |\n| 2027-08-15 | latte and a blueberry muffin | 810 |\n| 2027-08-15 | key lime pie slice | 540 |\n| 2027-08-15 | fruit cup from the cafeteria | 200 |\n| 2027-08-15 | watermelon wedges | 390 |\n| 2027-08-15 | corn on the cob at the fair | 670 |\n| 2027-08-16 | scone and hot tea | 600 |\n| 2027-08-17 | baked potato with chives | 110 |\n| 2027-08-17 | candy bar from the vending machine | 840 |\n| 2027-08-18 | steamed rice and vegetables | 670 |\n| 2027-08-18 | candy bar from the vending machine | 100 |\n| 2027-08-19 | half a grapefruit | 430 |\n| 2027-08-21 | latte and a blueberry muffin | 850 |\n| 2027-08-23 | steamed rice and vegetables | 440 |\n| 2027-08-24 | toast with jam | 750 |\n| 2027-08-24 | slice of banana bread | 620 |\n| 2027-08-25 | spring rolls with peanut sauce | 290 |\n| 2027-08-25 | fruit cup from the cafeteria | 460 |\n| 2027-08-25 | vanilla ice cream cone | 520 |\n| 2027-08-25 | roast beef on a kaiser roll | 150 |\n| 2027-08-27 | scone and hot tea | 800 |\n| 2027-08-28 | bean and cheese nachos | 940 |\n| 2027-08-29 | snack-size bag of chips | 730 |\n| 2027-08-30 | buttered noodles | 270 |\n| 2027-08-31 | fruit cup from the cafeteria | 390 |\n| 2027-08-31 | fried catfish with hush puppies | 600 |\n| 2027-08-31 | spring rolls with peanut sauce | 900 |\n| 2027-08-31 | buttered noodles | 350 |\n| 2027-08-31 | teriyaki chicken bowl | 320 |\n| 2027-09-01 | fried catfish with hush puppies | 160 |\n| 2027-09-01 | black coffee and a glazed donut | 500 |\n| 2027-09-01 | ham and swiss on a roll | 340 |\n| 2027-09-01 | spring rolls with peanut sauce | 410 |\n| 2027-09-02 | pork fried rice takeout | 820 |\n| 2027-09-02 | sloppy joes | 580 |\n| 2027-09-02 | sliced cucumbers with dill dip | 180 |\n| 2027-09-04 | cheese omelet with peppers | 690 |\n| 2027-09-04 | black coffee and a glazed donut | 760 |\n| 2027-09-06 | sloppy joes | 530 |\n| 2027-09-07 | scone and hot tea | 810 |\n| 2027-09-07 | grilled chicken thighs with zucchini | 800 |\n| 2027-09-07 | onion rings and a milkshake | 90 |\n| 2027-09-07 | handful of cashews | 790 |\n| 2027-09-07 | vanilla ice cream cone | 900 |\n| 2027-09-08 | vanilla ice cream cone | 620 |\n| 2027-09-09 | roast beef on a kaiser roll | 820 |\n| 2027-09-09 | sesame noodles from the deli | 210 |\n| 2027-09-09 | fruit cup from the cafeteria | 710 |\n| 2027-09-09 | teriyaki chicken bowl | 820 |\n| 2027-09-10 | snack-size bag of chips | 620 |\n| 2027-09-11 | watermelon wedges | 930 |\n| 2027-09-12 | peach crisp with cream | 850 |\n| 2027-09-12 | cheese omelet with peppers | 110 |\n| 2027-09-12 | latte and a blueberry muffin | 700 |\n| 2027-09-12 | scone and hot tea | 810 |\n| 2027-09-12 | peach crisp with cream | 270 |\n| 2027-09-12 | spring rolls with peanut sauce | 640 |\n| 2027-09-12 | spring rolls with peanut sauce | 320 |\n| 2027-09-13 | pork fried rice takeout | 920 |\n| 2027-09-14 | hummus with carrot sticks | 370 |\n| 2027-09-14 | pad thai with tofu | 560 |\n| 2027-09-14 | mango and kale smoothie | 630 |",
+  "honey-do.md": "# Honey-do list\nFixes around the house to get to.\n\n- [x] paint over water stain on ceiling\n- [ ] oil garden shears\n- [ ] replace worn doormat\n- [ ] sand rough spot on banister\n- [ ] repaint garden bench\n- [ ] tighten loose coat rack\n- [ ] touch up wall paint in den\n- [ ] replace cracked flowerpot\n- [x] pressure wash walkway\n- [x] anchor bookshelf to wall\n- [ ] replace shower curtain rod\n- [ ] sweep out garage",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n- 2027-09-03 8:55 AM: tidying the kitchen\n- 2027-09-03 1:40 PM: few small chores\n- 2027-09-04 2:55 PM: counter wiping\n- 2027-09-05 4:35 PM: dishes after dinner\n- 2027-09-05 9:40 PM: quick tidy of the house\n- 2027-09-07 1:15 PM: small cleanup\n- 2027-09-08 8:10 AM: tidy of the bedroom\n- 2027-09-09 7:00 PM: after-dinner cleanup\n- 2027-09-10 10:10 AM: dishes again\n- 2027-09-10 5:45 PM: cleanup after breakfast\n- 2027-09-10 9:50 PM: evening reset of the house\n- 2027-09-11 6:55 AM: morning dishes\n- 2027-09-11 9:10 AM: dishes again\n- 2027-09-13 4:50 PM: morning dishes\n- 2027-09-13 6:10 PM: tidy before company",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n1. chewing gum\n2. flying disc\n3. picnic blanket\n4. moisturizer\n5. phrasebook\n6. spare car key\n7. trekking poles\n8. clothesline\n9. rope\n10. zip-top bags\n11. folding chairs\n12. hair ties\n13. safety pins",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n## azalea\n- Last repotted: 2026-01-29\n- Trouble: drops leaves when moved\n- Next feeding: 2028-10-18\n\n## milkweed\n- Location: greenhouse bench\n- Watering: sprinkler zone four\n- Paid: $158.50\n- Next feeding: 2027-10-21\n\n## brown turkey fig\n- Last repotted: 2026-09-02\n- Watering: rain barrel when it has not rained\n\n## sunflowers\n- Paid: $124.99\n- Got it from: church plant sale\n\n## sweet potato slips\n- Last repotted: 2026-11-22\n- Trouble: scale insects\n\n## zinnias\n- Paid: $163.95\n- Next feeding: 2028-08-18\n- Last repotted: 2027-02-09\n\n## tulip bulbs\n- Pot: talavera painted pot\n- Location: front porch steps\n- Trouble: whiteflies\n- Got it from: division from my sister\n\n## okra\n- Location: balcony railing planter\n- Paid: $159.00\n- Pot: copper kettle\n- Last repotted: 2026-04-17\n\n## agave\n- Pot: fiberglass urn\n- Trouble: wilts by afternoon\n\n## collard greens row\n- Next feeding: 2027-11-19\n- Trouble: crispy edges\n- Got it from: rescued from the curb\n- Last repotted: 2026-03-23\n\n## desert willow\n- Location: trellis on the garage wall\n- Pot: recycled coffee can\n- Paid: $93.00\n- Got it from: housewarming gift\n\n## prickly pear\n- Location: foundation bed out front\n- Pot: mason jar of water\n- Paid: $79.49\n\n## Japanese maple\n- Watering: mist daily\n- Next feeding: 2028-09-12\n\n## crape myrtle\n- Last repotted: 2026-11-21\n- Next feeding: 2028-07-27",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n## 2027-09-06\n- practice with headphones on\n\n## 2027-09-07\n- session with a friend\n\n## 2027-09-08\n- repertoire review\n\n## 2027-09-09\n- session with a friend\n\n## 2027-09-11\n- timing work\n\n## 2027-09-12\n- old pieces from memory\n\n## 2027-09-13\n- listening back to my own playing\n- noodling around",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n- 2027-09-02 12:20 PM: snack from the vending machine, $76.50\n- 2027-09-02 2:00 PM: library late fine, $64.00\n- 2027-09-02 3:40 PM: school supplies, $134.50\n- 2027-09-02 9:00 PM: shampoo and toothpaste, $164.25\n- 2027-09-03 1:25 PM: reusable water bottle, $107.50\n- 2027-09-03 8:20 PM: magazine at the checkout, $89.75\n- 2027-09-04 5:55 PM: garage sale finds, $247.25\n- 2027-09-05 3:55 PM: paper towels and trash bags, $224.00\n- 2027-09-05 10:30 PM: tea and honey for a cold, $120.25\n- 2027-09-07 6:25 PM: sandwich at the deli, $20.25\n- 2027-09-07 8:30 PM: bagels for the office, $85.75\n- 2027-09-08 10:30 PM: socks and underwear, $195.50\n- 2027-09-09 9:05 AM: soup and salad lunch, $107.00\n- 2027-09-11 2:20 PM: reusable water bottle, $157.75\n- 2027-09-13 1:50 PM: tip jar at the cafe, $137.00",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n## April cherry blossom trip to Washington\n- Must do: scenic chairlift\n- Don't forget: bug spray\n- Nights: 9\n\n## Eid visit to Dearborn\n- Staying at: cruise ship stateroom\n- Leaves: November 20\n\n## Passover week with family in Brooklyn\n- Leaves: April 2\n- Nights: 7\n\n## autumn antiquing drive through Pennsylvania\n- Traveling with: hiking club\n- Don't forget: water jugs\n\n## January ice fishing weekend in Wisconsin\n- Getting there: two-day drive with a stop in Amarillo\n- Nights: 4\n- Leaves: September 25\n- Must do: catch a minor league game\n\n## Father's Day float trip on the Buffalo River\n- Traveling with: my teenager and her classmate\n- Leaves: June 9\n- Lodging phone: 555-0122\n\n## February snowbird stay in Yuma\n- Lodging phone: 555-0124\n- Leaves: January 3\n- Traveling with: aunt\n\n## Kwanzaa week in Baltimore\n- Staying at: hunting camp bunkhouse\n- Lodging phone: 555-0140\n\n## fall elk-viewing drive in Montana\n- Nights: 3\n- Staying at: cousin's guest room\n- Lodging phone: 555-0158\n- Don't forget: folding chairs\n\n## Lunar New Year visit to San Francisco\n- Lodging phone: 555-0100\n- Must do: kayak the inlet\n\n## September class reunion in Tulsa\n- Leaves: March 25\n- Lodging phone: 555-0144\n- Don't forget: spare tire check\n\n## Diwali visit to cousins in Edison\n- Getting there: scenic byway route\n- Nights: 2\n\n## summer houseboat week on Lake Powell\n- Leaves: January 23\n- Must do: eat boiled peanuts\n- Don't forget: photo albums for Grandma\n- Staying at: vacation rental above the bakery\n\n## October chili cook-off trip to Terlingua\n- Staying at: airport layover hotel\n- Nights: 8\n\n## Veterans Day trip to the memorials\n- Lodging phone: 555-0148\n- Getting there: rideshare from the airport\n\n## Halloween weekend in Salem\n- Getting there: convoy of three cars\n- Nights: 10\n- Must do: climb the dunes\n\n## summer lighthouse tour of Maine\n- Lodging phone: 555-0193\n- Staying at: in-laws' spare bedroom\n- Traveling with: wedding party\n\n## August state fair trip to Des Moines\n- Lodging phone: 555-0165\n- Must do: pie at the diner\n- Don't forget: rain shell\n\n## spring quilting retreat in Kentucky\n- Must do: grandmother's church service\n- Staying at: campsite by the creek\n\n## June music festival in the Tennessee hills\n- Don't forget: paper maps\n- Nights: 11\n- Leaves: July 16\n- Lodging phone: 555-0182\n\n## winter work trip to Seattle\n- Traveling with: scout troop\n- Staying at: pop-up camper\n- Lodging phone: 555-0187\n\n## late spring river rafting in West Virginia\n- Lodging phone: 555-0166\n- Nights: 5\n- Don't forget: passport cards\n- Must do: flea market\n\n## winter solstice at the Grand Canyon\n- Traveling with: whole extended family\n- Staying at: cabin with the green roof\n\n## summer mission trip to the border\n- Getting there: snowmobile for the last mile\n- Leaves: January 26",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\nHoliday decorations: Attic, red totes on the right\nCamping gear: Basement shelves, clear totes\nPassports: Fire safe in the office\nPaper towels: Pantry, top shelf\nOven self-clean: Takes three hours, open a window\nTax records: Desk, right side drawer\nBird seed: Metal can in the garage\nIron and board: Laundry room behind the door\nBoard games: Living room cabinet\nExtension cords: Orange bin in the garage\nSpare keys for the car: Hook by the fridge\nBatteries: Kitchen drawer left of the stove\nSewing kit: Hall closet, shoebox on the shelf\nGrill propane: Spare tank beside the shed\nDog leash: Entryway bench\nExtra blankets: Chest at the foot of the guest bed\nPicture hanging kit: Desk organizer in the office\nSpare furnace filters: Stacked beside the water heater\nPet carrier: Basement by the stairs\nPhoto albums: Office bookcase, lowest shelf"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-14T15:32",
+   "block": "average-day",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "fragments",
+   "intent": "The user asks for the average calories of today's meals: the numbers of all of today's entries added up and divided by how many there are. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today",
+    [
+     "average",
+     "mean",
+     "avg"
+    ]
+   ],
+   "avoid": [
+    "eating.md"
+   ],
+   "fixed": false,
+   "text": "Traffic crawling on the bridge. Barely moved for ages. Wondering what today's meals come to on average, calories each. Podcast helped a bit. Home now, finally quiet.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's average, about 520.00",
+     "w": 3,
+     "has": [
+      [
+       "520",
+       "520.0",
+       "520.00",
+       "520.000"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-09-14"
+    },
+    {
+     "call": "calc (370 + 560 + 630) / 3"
+    },
+    {
+     "echo": "Today's average in your eating is 520.00 cal per meal, over 3 meals."
+    }
+   ],
+   "plain": "What's the average calories per meal today?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-14T16:51",
+   "block": "difference",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "fragments",
+   "intent": "The user asks how much more the amount of one expense was than that of another: bagels for the office (the larger one) against library late fine. They state neither number. Both are in the right file, which the message does not name or describe.",
+   "include": [
+    "bagels",
+    "library"
+   ],
+   "avoid": [
+    "21.75",
+    "spending-log.md"
+   ],
+   "fixed": false,
+   "text": "Quiz show on. Nobody getting anything right. Curious how much more the bagels for the office cost than the library late fine. Host looks bored. Might switch channel.",
+   "skills": [
+    "calculator",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the difference, 21.75",
+     "w": 3,
+     "has": [
+      [
+       "21.75"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search bagels"
+    },
+    {
+     "call": "search library"
+    },
+    {
+     "call": "calc 85.75 - 64.00"
+    },
+    {
+     "echo": "bagels for the office ($85.75) was $21.75 more than library late fine ($64.00)."
+    }
+   ],
+   "plain": "What's the difference in amount between bagels for the office and library late fine?",
+   "worded": true
+  }
+ ]
+}

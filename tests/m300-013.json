@@ -1,0 +1,104 @@
+{
+ "id": "m300-013",
+ "seed": 324106548,
+ "now": "2027-02-16T06:06",
+ "plan": {
+  "trap": "long-line-nearby",
+  "voice": "rushed",
+  "start_files": 8,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "garden",
+   "music-practice",
+   "party-planning",
+   "restaurants",
+   "shopping",
+   "to-dos",
+   "work-log"
+  ]
+ },
+ "files": {
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.\n\n- [ ] spend a week off the grid\n- [ ] fly first class once\n- [x] pet a stingray\n- [ ] ride in a helicopter\n- [x] walk across a suspension bridge\n- [x] visit a lavender farm\n- [x] win a trivia night\n- [ ] go ice fishing\n- [ ] learn to make tamales",
+  "garden-diary.md": "# Garden diary\nDay-by-day diary of garden work.\n\n## 2027-02-13\n- shed tidying\n\n## 2027-02-14\n- morning walk-through\n\n## 2027-02-15\n- quick look for pests\n- tying up loose stems",
+  "get-done.md": "# Get it done\nJobs I keep meaning to finish.\n\n- [x] 2027-03-17: file receipts\n- [ ] 2027-03-28: pay electric bill\n- [ ] 2027-03-01: empty vacuum canister\n- [ ] 2027-02-20: return phone call from school\n- [ ] 2027-03-20: clean bathroom mirror\n- [x] 2027-03-22: dust bookshelves\n- [ ] 2027-02-27: balance checkbook\n- [ ] 2027-03-18: check mailbox\n- [x] 2027-02-22: plan weekly meals\n- [ ] 2027-03-10: shred old bank statements\n- [ ] 2027-03-23: buy stamps\n- [ ] 2027-03-12: wash bath towels\n- [x] 2027-03-18: scrub bathtub\n- [ ] 2027-03-02: write grocery list\n- [ ] 2027-03-28: empty dishwasher\n- [ ] 2027-03-20: tidy desk",
+  "grocery-list.md": "# Grocery list\nFood and household items to pick up this week.\n\n- [ ] raisins\n- [ ] hot dogs\n- [x] English muffins\n- [x] cucumbers\n- [x] black peppercorns\n- [ ] bagels\n- [ ] napkins\n- [x] peaches\n- [ ] pork chops\n- [x] vanilla extract\n- [ ] deodorant\n- [ ] sour cream\n- [x] deli ham",
+  "hours.md": "# Hours\nRecord of work hours and what they went to.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2026-12-26 | calendar cleanup | 4.0 |\n| 2026-12-27 | errands for the office | 2.0 |\n| 2026-12-28 | follow-up emails | 7.5 |\n| 2026-12-28 | product photos for the online shop | 6.0 |\n| 2026-12-28 | email catch-up and wrap-up and notes for the next shift and routine tasks on the late shift and prep for the week and tool cleanup and put-away and reading and research and lunch meeting with a client and general shop work and admin odds and ends and routine rounds and team meeting and notes from the weekly sync and errands for the office and errands between jobs and general maintenance and supply run and filing and paperwork and calendar cleanup and sorting the mail and odds and ends at the shop and voicemail and callbacks and help for a coworker and planning for tomorrow and cleanup after the rush and miscellaneous requests and one-on-one with my boss and catch-up after time off and travel to the job site and morning standup and follow-ups and brainstorming session | 2.0 |\n| 2026-12-29 | brainstorming session | 5.5 |\n| 2026-12-31 | tidying the desk and files | 1.5 |\n| 2027-01-01 | travel to the job site | 5.5 |\n| 2027-01-02 | notes from the weekly sync | 1.0 |\n| 2027-01-03 | wrap-up and notes for the next shift | 4.5 |\n| 2027-01-03 | small jobs while waiting on parts | 3.0 |\n| 2027-01-03 | travel to the job site | 5.5 |\n| 2027-01-04 | miscellaneous requests | 3.5 |\n| 2027-01-04 | prep for the week | 1.5 |\n| 2027-01-05 | project check-in | 4.5 |\n| 2027-01-06 | routine tasks on the late shift | 4.5 |\n| 2027-01-08 | routine tasks on the late shift | 0.5 |\n| 2027-01-08 | reading and research | 1.5 |\n| 2027-01-08 | tool cleanup and put-away | 1.5 |\n| 2027-01-08 | travel to the job site | 7.5 |\n| 2027-01-10 | routine rounds | 2.0 |\n| 2027-01-11 | errands for the office | 0.5 |\n| 2027-01-12 | questions from the crew | 6.5 |\n| 2027-01-12 | routine rounds | 7.5 |\n| 2027-01-12 | phone calls and messages | 5.0 |\n| 2027-01-13 | routine rounds | 3.5 |\n| 2027-01-14 | voicemail and callbacks | 1.5 |\n| 2027-01-15 | general maintenance | 8.0 |\n| 2027-01-16 | email catch-up | 0.5 |\n| 2027-01-17 | general maintenance | 1.5 |\n| 2027-01-18 | timesheet and mileage | 6.0 |\n| 2027-01-20 | cleanup after the rush | 6.0 |\n| 2027-01-21 | help for a coworker | 8.0 |\n| 2027-01-23 | filing and paperwork | 2.5 |\n| 2027-01-24 | catch-up after time off | 6.5 |\n| 2027-01-26 | planning for tomorrow | 0.5 |\n| 2027-01-27 | phone calls and messages | 7.5 |\n| 2027-01-27 | help for a coworker | 5.5 |\n| 2027-01-27 | planning for tomorrow | 5.5 |\n| 2027-01-28 | catch-up after time off | 4.0 |\n| 2027-01-28 | catch-up after time off | 5.0 |\n| 2027-01-29 | wrap-up and notes for the next shift | 5.5 |\n| 2027-01-30 | small fixes | 2.5 |\n| 2027-01-31 | one-on-one with my boss | 2.5 |\n| 2027-02-01 | phone calls and messages | 6.0 |\n| 2027-02-01 | catch-up after time off | 4.0 |\n| 2027-02-01 | loading and unloading | 4.0 |\n| 2027-02-01 | cleanup after the rush | 3.5 |\n| 2027-02-01 | notes from the weekly sync | 5.0 |\n| 2027-02-03 | errands between jobs | 4.5 |\n| 2027-02-04 | errands for the office | 1.0 |\n| 2027-02-05 | catch-up after time off | 4.0 |\n| 2027-02-05 | brainstorming session | 2.5 |\n| 2027-02-06 | morning standup and follow-ups | 6.5 |\n| 2027-02-07 | status update to the team | 1.0 |\n| 2027-02-07 | cleanup of the work area | 5.0 |\n| 2027-02-09 | prep for the week | 6.5 |\n| 2027-02-10 | to-do list triage | 3.0 |\n| 2027-02-11 | notes from the weekly sync | 2.5 |\n| 2027-02-13 | tidying the desk and files | 3.0 |\n| 2027-02-14 | team meeting | 5.5 |\n| 2027-02-15 | morning standup and follow-ups | 2.0 |",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n1. clear fridge space\n2. check weather forecast\n3. buy birthday crown\n4. choose outfit\n5. chill drinks overnight\n6. wipe down patio furniture\n7. set up kids' craft corner\n8. set out sunscreen\n9. buy plastic cups\n10. wrap present\n11. sweep back porch\n12. pick up grandparents\n13. label food dishes\n14. set budget\n15. assign someone to greet at door\n16. make guest list\n17. send thank-you texts after\n18. empty dishwasher beforehand\n19. slice lemons and limes\n20. move cars out of driveway\n21. choose menu",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n## 2027-02-04\n- playing for fun\n\n## 2027-02-05\n- timing work\n\n## 2027-02-06\n- review of last week's lesson material\n\n## 2027-02-07\n- lesson homework\n- evening practice\n- practice before the lesson\n\n## 2027-02-09\n- timing work\n- half session with interruptions\n- focus on dynamics\n\n## 2027-02-10\n- morning practice\n\n## 2027-02-11\n- review of last week's lesson material\n- practice before the lesson\n\n## 2027-02-13\n- run-through with mistakes\n\n## 2027-02-15\n- cleanup of the ending",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n- Twin Pines Truck Stop Grill\n  - Good for: solo meal at the counter\n  - Ask for: bench outside while waiting\n  - Phone: 555-0190\n- Sakura Bento Stop\n  - Cuisine: Afghan\n  - Usual order: shrimp dumplings and turnip cake\n  - Last visit: 2026-02-07\n- Borscht and Blini\n  - Location: airport frontage road\n  - Last visit: 2025-07-04\n  - Good for: late night after a shift\n  - Phone: 555-0166\n- Sweetgrass Supper Club\n  - Ask for: table near the fireplace\n  - Phone: 555-0150\n  - Good for: anniversary splurge\n  - Typical bill: $28.99\n- Lemongrass Porch\n  - Usual order: saag paneer and garlic naan\n  - Cuisine: Salvadoran\n- Baklava and Bean\n  - Last visit: 2025-05-13\n  - Location: corner of Ninth and Alder\n  - Phone: 555-0103\n- Peking Lantern Express\n  - Location: farmers market pavilion\n  - Cuisine: soul food\n- Arepa Avenue\n  - Phone: 555-0125\n  - Ask for: seat by the pastry case\n  - Last visit: 2025-09-29\n- Buttermilk Junction\n  - Location: theater row\n  - Typical bill: $4.95\n- Frybread Stand\n  - Typical bill: $152.99\n  - Usual order: cachapa with queso\n  - Phone: 555-0110\n  - Cuisine: Hawaiian plate lunch\n- Stuffed Pepper\n  - Last visit: 2026-06-15\n  - Phone: 555-0177\n- Hacienda Girasol\n  - Ask for: stool at the end of the bar\n  - Usual order: chilaquiles verdes\n- Rusty Anchor Fish Fry\n  - Location: two blocks from the hospital\n  - Phone: 555-0160\n  - Ask for: two-top beside the aquarium\n  - Usual order: jollof with goat"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-16T06:06",
+   "block": "lookup-when",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "rushed",
+   "intent": "The user asks on which date this task is written down: product photos for the online shop. They do not know the date and give none. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "product photos"
+   ],
+   "avoid": [
+    "2026-12-28",
+    "December 28",
+    "hours.md"
+   ],
+   "fixed": false,
+   "text": "Crazy wind today, nearly lost my hat. Running behind as usual, traffic's a mess. Quick q, what date have I got the product photos for the online shop on, pls? Totally blanking. Ok gotta go, rain's starting.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right date",
+     "w": 3,
+     "has": [
+      [
+       "2026-12-28",
+       "December 28",
+       "Dec 28",
+       "Dec. 28",
+       "28 December",
+       "12/28",
+       "28th of December",
+       "28th December",
+       "28th of Dec"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search product photos"
+    },
+    {
+     "echo": "product photos for the online shop: 2026-12-28, a Monday."
+    }
+   ],
+   "plain": "What date is product photos for the online shop down for?",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "m300-547",
+ "now": "2027-06-05T07:20",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_insert",
+   "u_just"
+  ],
+  "person": "Pip, a barista living in a high-rise",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "pier-trip.md": "# Sunday Fishing with Nessa\nPip’s checklist for a morning of perch fishing off Alder Pier with Nessa.\n\n- [x] Ask Mo to save two day-old cinnamon buns at the café\n- [ ] Fill the green flask with coffee before leaving the apartment\n- [ ] Take the folding stool down from the shelf above the fridge\n- [x] Buy worms from Len at the bait shop by the ferry stop\n- [ ] Meet Nessa at the foot of Alder Pier at 7:05 AM\n- [ ] Pack the long pliers so Nessa can show me how to unhook a perch"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-05T07:20",
+   "block": "markdown-edit",
+   "level": 3,
+   "text": "On my Sunday fishing list with Nessa, put “Pack the landing net” right after the folding stool.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [ ] Pack the landing net: there",
+     "w": 3,
+     "file": "pier-trip.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*(?=.*\\bpack)(?=.*\\blanding).*$"
+    },
+    {
+     "type": "line",
+     "desc": "pier-trip.md has 7 list and table lines",
+     "w": 2,
+     "file": "pier-trip.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 7,
+     "max": 7,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "pier-trip.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Ask\\ Mo\\ to\\ save\\ two\\ day\\-old\\ cinnamon\\ buns\\ at\\ the\\ café\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Fill\\ the\\ green\\ flask\\ with\\ coffee\\ before\\ leaving\\ the\\ apartment\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Take\\ the\\ folding\\ stool\\ down\\ from\\ the\\ shelf\\ above\\ the\\ fridge\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*(?=.*\\bpack)(?=.*\\blanding).*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Buy\\ worms\\ from\\ Len\\ at\\ the\\ bait\\ shop\\ by\\ the\\ ferry\\ stop\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Meet\\ Nessa\\ at\\ the\\ foot\\ of\\ Alder\\ Pier\\ at\\ 7:05\\ AM\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Pack\\ the\\ long\\ pliers\\ so\\ Nessa\\ can\\ show\\ me\\ how\\ to\\ unhook\\ a\\ perch\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "pier-trip.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read pier-trip.md"
+    },
+    {
+     "call": "insert pier-trip.md 6",
+     "body": "- [ ] Pack the landing net"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-05T07:22",
+   "block": "markdown-edit",
+   "level": 3,
+   "text": "Actually, put the one you just added at the top of my Sunday fishing list with Nessa.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "calls",
+     "desc": "the page is changed in this step",
+     "w": 3,
+     "tools": [
+      "replace",
+      "insert",
+      "append",
+      "write"
+     ],
+     "min": 1
+    },
+    {
+     "type": "line",
+     "desc": "pier-trip.md has 7 list and table lines",
+     "w": 2,
+     "file": "pier-trip.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 7,
+     "max": 7,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "pier-trip.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Pack\\ the\\ landing\\ net\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Ask\\ Mo\\ to\\ save\\ two\\ day\\-old\\ cinnamon\\ buns\\ at\\ the\\ café\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Fill\\ the\\ green\\ flask\\ with\\ coffee\\ before\\ leaving\\ the\\ apartment\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Take\\ the\\ folding\\ stool\\ down\\ from\\ the\\ shelf\\ above\\ the\\ fridge\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Buy\\ worms\\ from\\ Len\\ at\\ the\\ bait\\ shop\\ by\\ the\\ ferry\\ stop\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Meet\\ Nessa\\ at\\ the\\ foot\\ of\\ Alder\\ Pier\\ at\\ 7:05\\ AM\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Pack\\ the\\ long\\ pliers\\ so\\ Nessa\\ can\\ show\\ me\\ how\\ to\\ unhook\\ a\\ perch\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "pier-trip.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "replace pier-trip.md 7-7"
+    },
+    {
+     "call": "insert pier-trip.md 3",
+     "body": "- [ ] Pack the landing net"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

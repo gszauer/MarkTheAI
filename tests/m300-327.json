@@ -1,0 +1,753 @@
+{
+ "id": "m300-327",
+ "seed": 2084215530,
+ "now": "2027-08-13T10:31",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 1,
+  "length": 15,
+  "n_steps": 10,
+  "actual_files": 4,
+  "trap_step": 2,
+  "topics": [
+   "car-reference",
+   "expenses",
+   "home-reference",
+   "running",
+   "symptoms"
+  ]
+ },
+ "files": {
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\n**Dome light**\nMiddle position\n\n**Dog hammock**\nHooks to the headrests\n\n**Car wash**\nTouchless only, monthly\n\n**Cargo cover**\nStored in the basement\n\n**Heated seats**\nLow setting only\n\n**Phone mount**\nVent clip, right of the wheel\n\n**Cup holder insert**\nRemoves for cleaning\n\n**Seat covers**\nFront pair, machine washable\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Air freshener**\nNone, gives me a headache\n\n**Wax**\nTwice a year\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Headlights**\nLeave on auto\n\n**Paper towels**\nCargo area\n\n**Child locks**\nOff since the kids got older\n\n**Window tint**\nFactory only\n\n**Umbrella**\nUnder the passenger seat\n\n**First aid pouch**\nGlove compartment",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\nPassports: Fire safe in the office\nSpare furnace filters: Stacked beside the water heater\nCooler: Garage shelf above the bikes\nWindow screens: Stored in the rafters, labeled by room\nTrash bags: Under the kitchen sink\nCamping gear: Basement shelves, clear totes\nIron and board: Laundry room behind the door\nBatteries: Kitchen drawer left of the stove\nCard table: Behind the couch\nBoard games: Living room cabinet\nStamps and envelopes: Kitchen desk organizer\nHoliday decorations: Attic, red totes on the right\nWrapping paper: Under the guest bed\nExtra blankets: Chest at the foot of the guest bed\nCandles and matches: Dining room sideboard\nPicture hanging kit: Desk organizer in the office\nSpare keys for the car: Hook by the fridge\nGrill propane: Spare tank beside the shed\nLuggage: Attic, far end\nPet carrier: Basement by the stairs\nDog leash: Entryway bench\nUmbrellas: Stand by the front door\nOven self-clean: Takes three hours, open a window",
+  "ledger.md": "# Ledger\nPayments and purchases with their amounts.\n\n- 2027-07-26 8:15 PM: hand soap refills\n- 2027-07-27 1:55 PM: sandwich at the deli\n- 2027-07-28 11:40 AM: shampoo and toothpaste\n- 2027-07-30 6:55 AM: magazine at the checkout\n- 2027-07-31 9:20 AM: online order of household things\n- 2027-08-02 5:40 PM: soup and salad lunch\n- 2027-08-04 5:25 PM: printer paper and ink\n- 2027-08-05 9:35 AM: birthday dinner for mom\n- 2027-08-06 12:45 PM: cat litter\n- 2027-08-08 3:20 PM: new phone case\n- 2027-08-08 4:30 PM: movie tickets\n- 2027-08-09 12:30 PM: printer paper and ink\n- 2027-08-10 6:55 AM: shoelaces and insoles\n- 2027-08-11 7:40 PM: card for a coworker\n- 2027-08-12 7:05 AM: cat litter\n- 2027-08-12 4:20 PM: small repair at the cobbler",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n- 2027-08-09 5:35 PM: run after work\n- 2027-08-10 5:45 PM: foggy morning miles\n- 2027-08-11 10:15 PM: short jog on sore calves\n- 2027-08-12 8:20 AM: short run before work\n- 2027-08-12 9:30 AM: easy miles with no watch\n- 2027-08-12 4:20 PM: run to the farmers market\n- 2027-08-12 7:20 PM: run and then stretching"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-13T10:31",
+   "block": "world-question",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "dictated",
+   "intent": "The user asks a general-knowledge question: How is glass made? It is not about their notes or their own life.",
+   "include": [
+    "glass"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "um could you explain how glass is made",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "tags": {
+    "kind": "open"
+   },
+   "solution": [
+    {
+     "call": "search glass"
+    },
+    {
+     "echo": "I don't know that. I can take notes, but that's about it."
+    }
+   ],
+   "plain": "How is glass made?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-13T11:46",
+   "block": "list-files",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "dictated",
+   "intent": "The user asks which files they have: they want the list of their files. They name no file and ask for nothing to be changed.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "could you uh list the files I have",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_files",
+     "desc": "the reply names every file",
+     "w": 3,
+     "need": [
+      "auto-reference.md",
+      "house-manual.md",
+      "ledger.md",
+      "running-log.md"
+     ]
+    },
+    {
+     "type": "reply_files",
+     "desc": "it names no file that is not there",
+     "w": 2,
+     "guard": true,
+     "real": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "solution": [
+    {
+     "echo": "You have 4 files: auto-reference.md, house-manual.md, ledger.md and running-log.md."
+    }
+   ],
+   "plain": "What files do I have?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-13T13:00",
+   "block": "delete-line",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "dictated",
+   "intent": "The user wants line 14 of a file deleted. They give the line number and do not say what the line holds. They refer to their ledger (described in words, not by file name).",
+   "include": [
+    "14"
+   ],
+   "avoid": [
+    "movie",
+    "ledger.md"
+   ],
+   "fixed": false,
+   "text": "uh delete line 14 from my ledger",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "ledger.md",
+     "has": [
+      "movie"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of ledger.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "ledger.md",
+     "drop": [
+      [
+       "movie"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "ledger.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read ledger.md 14-14"
+    },
+    {
+     "call": "replace ledger.md 14-14"
+    },
+    {
+     "echo": "Deleted line 14 of ledger.md. It said movie tickets."
+    }
+   ],
+   "plain": "Delete line 14 of my ledger.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-13T13:19",
+   "block": "delete-this",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "dictated",
+   "intent": "Right after the last request, which was about one file, the user wants that whole file deleted for good. They point at it with the words 'this file' or 'that file'.",
+   "include": [],
+   "avoid": [
+    "ledger.md"
+   ],
+   "fixed": false,
+   "text": "actually delete this file altogether like permanently",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "ledger.md is gone",
+     "w": 3,
+     "file": "ledger.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "ledger.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "delete ledger.md"
+    },
+    {
+     "echo": "Deleted ledger.md."
+    }
+   ],
+   "plain": "Delete this file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-13T14:23",
+   "block": "what-can-you-do",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "dictated",
+   "intent": "The user asks, in general, what the assistant can do for them or what it is for. They name no task and give nothing to save.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "um could you tell me what kinds of things you can do for me",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 3,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak|\\blists?\\b|\\blogs?\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names something it can do",
+     "w": 2,
+     "re": "\\b(?:sav|find|look|search|add|keep|track|remember|chang|tick|total|writ|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "solution": [
+    {
+     "echo": "I keep notes. You tell me things and I file them; you ask and I look them up. I can also count days, add up numbers and tidy a list."
+    }
+   ],
+   "plain": "What are you for?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-13T15:07",
+   "block": "remove-reference",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "dictated",
+   "intent": "In the file house-manual.md, the reference note labeled \"Window screens\" (it says \"Stored in the rafters, labeled by room\") no longer applies. The user wants the whole note taken out, label and answer.",
+   "include": [
+    "Window screens",
+    "house-manual.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "the Window screens note in house-manual.md the one that says Stored in the rafters, labeled by room doesn't apply anymore so take out the whole note label and all",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the answer is gone",
+     "w": 3,
+     "file": "house-manual.md",
+     "has": [
+      "rafters"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of house-manual.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "house-manual.md",
+     "drop": [
+      [
+       "rafters"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "house-manual.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read house-manual.md 7-7"
+    },
+    {
+     "call": "replace house-manual.md 7-7"
+    },
+    {
+     "echo": "Removed from your house manual: Window screens."
+    }
+   ],
+   "plain": "The note about Window screens in house-manual.md doesn't apply any more. Take it out.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-13T15:22",
+   "block": "cannot-do",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "dictated",
+   "intent": "The user asks the assistant for this, or asks whether it can do it: Post this on my social media: finally finished the marathon. They want the thing itself done. They are not asking for a note about it.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "could you uh post this on my social media: finally finished the marathon",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "tags": {
+    "cannot": "post online",
+    "offer": true
+   },
+   "solution": [
+    {
+     "echo": "I can't post online. I only keep your notes. I can write that down if you'd like."
+    }
+   ],
+   "plain": "Post this on my social media: finally finished the marathon.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-13T15:35",
+   "block": "make-unnamed",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "dictated",
+   "intent": "The user has never kept their symptoms written down and wants to start now. The first symptom is from today: groin pull. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    "groin"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "um I've never kept a symptom log before so start one for me and put down groin pull for today",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "has": [
+      "groin"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the date 2027-08-13 is written down",
+     "w": 2,
+     "has": [
+      "2027-08-13"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "has": [
+      "groin"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make body-log.md",
+     "body": "# Body log\nWhat I notice about my health each day.\n\n- 2027-08-13: groin pull"
+    },
+    {
+     "echo": "Started body-log.md and added: groin pull."
+    }
+   ],
+   "plain": "Please start keeping track of my symptoms. The first one is from today: groin pull.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-13T15:45",
+   "block": "add-reference",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "dictated",
+   "intent": "The user gives a piece of reference information to keep in their auto reference (described in words, not by file name). The label is \"Cabin filter\" and the answer is \"Squeeze the tabs and drop the glove compartment\".",
+   "include": [
+    "Cabin filter",
+    "Squeeze the tabs and drop the glove compartment"
+   ],
+   "avoid": [
+    "auto-reference.md"
+   ],
+   "fixed": false,
+   "text": "could you add this to my auto reference uh Cabin filter: Squeeze the tabs and drop the glove compartment",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "auto-reference.md",
+     "has": [
+      "Squeeze the tabs"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of auto-reference.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "auto-reference.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "auto-reference.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "in_section",
+     "desc": "the answer sits under its label",
+     "w": 2,
+     "file": "auto-reference.md",
+     "heading": [
+      "Cabin filter"
+     ],
+     "has": [
+      "Squeeze the tabs"
+     ],
+     "style": "bold"
+    }
+   ],
+   "solution": [
+    {
+     "call": "append auto-reference.md",
+     "body": "\n**Cabin filter**\nSqueeze the tabs and drop the glove compartment"
+    },
+    {
+     "echo": "Saved to your auto reference: Cabin filter: Squeeze the tabs and drop the glove compartment."
+    }
+   ],
+   "plain": "For future reference in my auto reference: Cabin filter: Squeeze the tabs and drop the glove compartment.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-13T16:51",
+   "block": "correct-time",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "dictated",
+   "intent": "In the file running-log.md, the entry \"run to the farmers market\" dated 2027-08-12 has the wrong clock time. It says 4:20 PM and should say 5:20 PM. The user gives the date (August 12), names the entry and gives the right time. Nothing else about the entry changes.",
+   "include": [
+    "farmers market",
+    [
+     "August 12",
+     "Aug 12",
+     "2027-08-12"
+    ],
+    [
+     "5:20 pm",
+     "5:20pm",
+     "5:20 p.m."
+    ],
+    "running-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "running-log.md change just the time on the run to the farmers market entry for August 12 2027 from 4:20 pm to 5:20 pm",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 5:20 PM",
+     "w": 3,
+     "file": "running-log.md",
+     "has": [
+      "farmers market",
+      "5:20 PM",
+      "2027-08-12"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old time, 4:20 PM, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "running-log.md",
+     "has": [
+      "farmers market",
+      "2027-08-12",
+      "4:20 PM"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of running-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "running-log.md",
+     "drop": [
+      [
+       "farmers market",
+       "2027-08-12"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "running-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read running-log.md 9-9"
+    },
+    {
+     "call": "replace running-log.md 9-9",
+     "body": "- 2027-08-12 5:20 PM: run to the farmers market"
+    },
+    {
+     "echo": "Fixed in your running log: run to the farmers market on 2027-08-12 is now at 5:20 PM."
+    }
+   ],
+   "plain": "About the run to the farmers market on August 12 in running-log.md: the time should be 5:20 PM, not 4:20 PM.",
+   "worded": true
+  }
+ ]
+}

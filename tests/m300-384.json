@@ -1,0 +1,193 @@
+{
+ "id": "m300-384",
+ "seed": 527175860,
+ "now": "2027-11-26T08:04",
+ "plan": {
+  "trap": "misleading-file-name",
+  "voice": "indirect-polite",
+  "start_files": 13,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "bucket-list",
+   "chores-done",
+   "doctor-questions",
+   "errands",
+   "packing",
+   "projects",
+   "recipes",
+   "subscriptions",
+   "trips",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2027-11-27 12:10 PM: walk with a neighbor\n- 2027-11-29 6:55 PM: movie with the kids\n- 2027-11-30 9:25 AM: visit to the office downtown",
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n## Tests\n- [x] compression socks for long flights\n- [ ] step count goal\n- [ ] stretching routine\n- [ ] trouble swallowing pills\n\n## Prevention\n- [ ] daily water goal\n- [ ] probiotic recommendation\n- [x] stiff fingers in winter\n\n## Medications\n- [ ] fish oil supplements\n- [ ] sore calf after flights\n- [ ] shaky hands in the morning\n- [ ] jet lag tips\n\n## Referrals\n- [ ] safe exercise after sixty\n- [ ] dry eyes from screens\n- [x] multivitamin for seniors",
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n- strawberry rhubarb jam\n  - Secret ingredient: soy sauce\n  - Cookware: cast iron skillet\n  - Batch cost: $21.99\n  - Source: PTA bake sale sheet\n- coconut curry\n  - Occasion: camping trips\n  - Secret ingredient: cocoa nibs\n  - Source: food bank newsletter\n- gingerbread loaf\n  - Batch cost: $36.95\n  - Secret ingredient: anchovy paste\n- oxtail stew\n  - Pairs with: hot sauce on the side\n  - Occasion: game night\n  - Last made: 2027-08-29\n- elote salad\n  - Cookware: stand mixer bowl\n  - Serves: 12\n  - Pairs with: pickled red onions\n- focaccia\n  - Batch cost: $98.00\n  - Last made: 2026-04-09\n- wild rice hotdish\n  - Cookware: immersion blender\n  - Source: coworker's lunch swap\n  - Batch cost: $50.50\n  - Occasion: sick days\n- carrot cake\n  - Pairs with: cornbread muffins\n  - Cookware: stockpot\n- deviled eggs\n  - Last made: 2026-03-28\n  - Cookware: pizza stone\n  - Secret ingredient: nutritional yeast\n- granola\n  - Source: friend's wedding shower\n  - Pairs with: kimchi\n- sweet potato pie\n  - Serves: 11\n  - Cookware: air fryer\n  - Secret ingredient: star anise\n  - Batch cost: $150.99\n- pulled jackfruit sandwiches\n  - Cookware: tortilla press\n  - Source: temple sisterhood collection\n  - Pairs with: cucumber salad\n  - Occasion: Fourth of July cookout\n- chicken and dumplings\n  - Source: old magazine clipping\n  - Pairs with: fried plantains\n  - Last made: 2026-10-12\n  - Cookware: muffin tin\n- split pea soup\n  - Batch cost: $63.99\n  - Occasion: church bake sale\n- sloppy joes\n  - Pairs with: buttered egg noodles\n  - Cookware: clay bean pot\n  - Source: high school home ec binder\n  - Occasion: graduation open house\n- dill pickles\n  - Secret ingredient: preserved lemon\n  - Cookware: ceramic tagine\n- cinnamon rolls\n  - Secret ingredient: nutmeg\n  - Source: church potluck cookbook\n  - Batch cost: $120.49\n- falafel wraps\n  - Last made: 2027-04-25\n  - Occasion: Mardi Gras\n  - Source: back of the cornmeal bag\n  - Batch cost: $142.99\n- frybread\n  - Last made: 2026-11-19\n  - Secret ingredient: instant espresso powder\n  - Batch cost: $5.00\n  - Occasion: harvest supper\n- huevos rancheros\n  - Secret ingredient: cardamom pods\n  - Last made: 2027-05-06\n  - Pairs with: braised cabbage\n  - Occasion: funeral luncheon\n- tamale pie\n  - Batch cost: $154.00\n  - Pairs with: green salad with vinaigrette\n  - Secret ingredient: crushed fennel seed\n  - Occasion: Juneteenth\n- minestrone\n  - Batch cost: $112.49\n  - Last made: 2027-01-30\n  - Source: aunt's handwritten index card\n  - Cookware: pressure cooker\n- pierogi filling\n  - Cookware: mason jars\n  - Batch cost: $167.95\n  - Source: grandfather's deer camp\n- clam linguine\n  - Pairs with: sweet iced tea\n  - Secret ingredient: sherry vinegar",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n## 2027-11-15\n- evening reset of the house\n- evening reset of the house\n\n## 2027-11-17\n- evening reset of the house\n\n## 2027-11-18\n- dishes after dinner\n\n## 2027-11-19\n- general pickup\n- dishes after dinner\n\n## 2027-11-20\n- yard pickup\n\n## 2027-11-21\n- after-dinner cleanup\n- everyday chores\n- darks in the wash\n\n## 2027-11-22\n- laundry started\n\n## 2027-11-24\n- small cleanup\n- general straightening before bed\n\n## 2027-11-25\n- sticky spot on the floor wiped",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\n**Business cards**\nOrder form on the intranet\n\n**Org chart**\nOn the intranet home page\n\n**Bike rack**\nBeside the north entrance\n\n**Holiday party**\nMid-December, families welcome\n\n**Recycling**\nBlue bins by each printer\n\n**Suggestion box**\nOutside human resources\n\n**Quiet room**\nEnd of the east hallway\n\n**Lost and found**\nFront desk drawer",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n1. guidebook\n2. reusable tote\n3. snacks for the drive\n4. whistle\n5. compass\n6. itinerary\n7. duct tape\n8. windbreaker\n9. toothpaste\n10. pain reliever\n11. kite",
+  "project-tracker.md": "# Project Tracker\nEach project with its next step, helpers and costs.\n\n## podcast recording corner\n- Spent so far: $46.95\n- Target date: 2028-09-21\n- Next step: schedule the inspection\n\n## pond liner\n- Tool needed: caulking tube and applicator\n- Started: 2026-07-24\n- Helper: scout troop service day\n\n## greenhouse from old windows\n- Target date: 2028-08-29\n- Next step: sketch the layout on graph paper\n- Materials from: paint store mis-tint shelf\n- Started: 2027-08-08\n\n## Halloween yard display\n- Tool needed: pipe threader\n- Spent so far: $114.95\n\n## cedar trunk refurbish\n- Helper: friend from the makerspace\n- Materials from: tool library\n- Blocked by: tight budget until payday\n\n## crib assembly\n- Materials from: tile outlet\n- Next step: price out the cheaper option\n- Helper: electrician from the union hall\n\n## hallway gallery wall\n- Target date: 2028-02-26\n- Helper: grandson\n- Blocked by: tool rental booked up\n\n## household budget spreadsheet\n- Materials from: salvage yard\n- Helper: kid next door for yard labor\n- Spent so far: $4.50\n\n## beehive frames\n- Helper: retired uncle\n- Target date: 2028-11-17\n- Tool needed: sewing machine with a walking foot\n- Started: 2027-03-07\n\n## dryer vent cleaning\n- Helper: nobody, doing it alone\n- Started: 2026-03-02\n\n## kayak rack\n- Materials from: farm supply\n- Started: 2027-05-21\n\n## Christmas lights timer\n- Spent so far: $13.00\n- Materials from: pallets behind the grocery\n- Helper: my partner\n- Started: 2026-07-18\n\n## solar panel for the cabin\n- Tool needed: torque wrench\n- Materials from: reuse center downtown\n- Started: 2027-05-06\n\n## dining table refinish\n- Started: 2026-12-01\n- Materials from: school district auction\n- Tool needed: stud finder\n- Spent so far: $38.00\n\n## septic tank riser\n- Tool needed: miter box\n- Next step: measure twice and order lumber\n\n## mower blade sharpening\n- Materials from: home improvement warehouse\n- Tool needed: wheelbarrow\n\n## toy chest for the grandkids\n- Blocked by: lumber prices\n- Next step: mark the stud locations\n- Spent so far: $26.49\n\n## birdhouses for the school auction\n- Started: 2027-11-06\n- Helper: mom's steady hands\n- Blocked by: baby's nap routine\n- Materials from: plumbing wholesaler\n\n## emergency go-bag\n- Started: 2026-02-11\n- Tool needed: chainsaw\n- Spent so far: $158.95\n- Blocked by: truck is in the shop",
+  "reading-notes.md": "# Reading Notes\nNotes on books I have read and who recommended them.\n\n## Bookbinder's Brother\n- Started: October 16\n- Genre: biography\n\n## Tomorrow's Catfish\n- Genre: self-help\n- Verdict: underlined half of it\n\n## Carousel of Minor Saints\n- Read it: over lunch breaks\n- Genre: food writing\n- Recommended by: yoga instructor\n- Paid: $67.50\n\n## Pilgrims of the Laundromat\n- Recommended by: brother-in-law\n- Finished: 2027-04-08\n- Paid: $23.95\n\n## Catalog of Reluctant Neighbors\n- Started: June 30\n- Genre: historical romance\n\n## Tugboat Philosopher\n- Paid: $75.00\n- Read it: while snowed in\n- Finished: 2026-04-14\n- Got it from: holiday exchange at work\n\n## Mapmaker of Moth Hollow\n- Recommended by: bookshop staff pick card\n- Paid: $111.99\n- Verdict: would read again\n- Started: January 1",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n- diaper delivery\n  - Shared with: roommates\n  - Renews: 2028-03-01\n  - Started: 2027-05-17\n  - Plan: introductory half price\n- telehealth membership\n  - Plan: military discount\n  - Note: bundled discount ends soon\n  - Shared with: nephew at trade school\n- martial arts dojo tuition\n  - Plan: founding member rate\n  - Renews: 2028-08-12\n- union dues\n  - How to cancel: app store subscriptions page\n  - Shared with: sister's family\n- campground club\n  - How to cancel: turn off auto-renew in the dashboard\n  - Renews: 2028-01-05\n  - Note: cancel before the trial ends\n- website domain registration\n  - Note: barely used lately\n  - Paid from: store charge card\n- piano lessons\n  - Renews: 2028-01-03\n  - Note: free upgrade through the holidays\n- alumni association membership\n  - Paid from: blue rewards card\n  - Renews: 2028-01-02\n  - Plan: legacy rate from signup\n- podcast supporter tier\n  - Started: 2026-07-26\n  - Cost: $11.95\n  - Note: signed up at the county fair\n  - Renews: 2028-05-23\n- professional association dues\n  - Paid from: utility bill add-on\n  - How to cancel: notify the treasurer\n  - Shared with: uncle on the farm\n  - Note: frozen while traveling\n- golf course twilight membership\n  - Shared with: husband\n  - Renews: 2028-06-24\n- satellite radio\n  - Cost: $149.95\n  - How to cancel: send a note to the owner\n  - Renews: 2027-12-16\n- bowling league fees\n  - Cost: $130.50\n  - Plan: student discount\n  - Renews: 2027-12-30\n  - Started: 2026-02-09\n- dance studio tuition\n  - How to cancel: phone tree, option six\n  - Started: 2026-05-12\n  - Plan: senior rate\n- genealogy records site\n  - Renews: 2028-10-08\n  - How to cancel: in person at the front desk",
+  "sketch-a.md": "# One day\nThings I keep saying I will do one day.\n\n1. take the kids to see the ocean\n2. milk a cow\n3. walk a labyrinth\n4. visit a ghost town\n5. go on a silent retreat\n6. ride a tandem bicycle\n7. watch a sunset over the desert\n8. ride a zip line\n9. spend a week off the grid\n10. go to a film festival\n11. pet a stingray\n12. see a drive-in movie\n13. fly first class once\n14. try a polar plunge\n15. ride a ferris wheel at night\n16. try fried alligator\n17. visit a lavender farm\n18. taste wine at a vineyard\n19. go to a hockey game\n20. throw a surprise party\n21. pick apples at an orchard\n22. ride in a helicopter\n23. learn to drive a stick shift\n24. win a trivia night\n25. see a play outdoors\n26. learn to two-step\n27. pan for gold\n28. spend a night on a houseboat\n29. try stand-up paddleboarding\n30. send a message in a bottle\n31. see a covered bridge",
+  "stops.md": "# Stops to make\nPlaces I need to stop at this week.\n\n1. pick up bagels\n2. stop at the butcher\n3. pick up dog treats\n4. pick up Sunday donuts\n5. buy envelopes\n6. buy greeting cards",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n- September class reunion in Tulsa\n  - Must do: bonfire on the beach\n  - Staying at: hostel bunk room\n  - Getting there: two-day drive with a stop in Amarillo\n- February snowbird stay in Yuma\n  - Leaves: June 23\n  - Don't forget: bug spray\n  - Must do: soak in the hot spring\n- June music festival in the Tennessee hills\n  - Getting there: company car\n  - Don't forget: folding chairs\n  - Nights: 3",
+  "weight-log.md": "# Weight log\nMy weight, logged each time I step on the scale.\n\n| Date | Pounds |\n|---|---|\n| 2027-11-08 | 221.5 |\n| 2027-11-10 | 222.3 |\n| 2027-11-11 | 222.7 |\n| 2027-11-12 | 223.1 |\n| 2027-11-13 | 222.7 |\n| 2027-11-15 | 223.5 |\n| 2027-11-17 | 224.3 |\n| 2027-11-18 | 223.7 |\n| 2027-11-19 | 224.5 |\n| 2027-11-20 | 225.3 |\n| 2027-11-22 | 225.7 |\n| 2027-11-24 | 226.1 |\n| 2027-11-25 | 226.1 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-26T08:04",
+   "block": "reword-item",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "indirect-polite",
+   "intent": "The user wants one goal on their bucket list to read differently. Where it says \"take the kids to see the ocean\" it should now say \"become fluent in Spanish\". It keeps its place on the list and everything else about it; only the wording changes. They refer to the file sketch-a.md.",
+   "include": [
+    "ocean",
+    "Spanish",
+    "sketch-a.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "If it\u2019s not too much trouble, could you change \u201ctake the kids to see the ocean\u201d in sketch-a.md to \u201cbecome fluent in Spanish\u201d? Please keep it in the same spot and leave everything else as it is.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item now has the new wording",
+     "w": 3,
+     "file": "sketch-a.md",
+     "has": [
+      "Spanish"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "sketch-a.md",
+     "has": [
+      "ocean"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of sketch-a.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "sketch-a.md",
+     "drop": [
+      [
+       "ocean"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sketch-a.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read sketch-a.md 4-4"
+    },
+    {
+     "call": "replace sketch-a.md 4-4",
+     "body": "1. become fluent in Spanish"
+    },
+    {
+     "echo": "Changed in your one day: take the kids to see the ocean now reads become fluent in Spanish."
+    }
+   ],
+   "plain": "One thing on sketch-a.md should read differently: make take the kids to see the ocean say become fluent in Spanish instead.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-26T09:32",
+   "block": "delete-this",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "indirect-polite",
+   "intent": "Right after the last request, which was about one file, the user wants that whole file deleted for good. They point at it with the words 'this file' or 'that file'.",
+   "include": [],
+   "avoid": [
+    "sketch-a.md"
+   ],
+   "fixed": false,
+   "text": "Actually, if it\u2019s not too much trouble, could you permanently delete that file?",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "sketch-a.md is gone",
+     "w": 3,
+     "file": "sketch-a.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sketch-a.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "delete sketch-a.md"
+    },
+    {
+     "echo": "Deleted sketch-a.md."
+    }
+   ],
+   "plain": "Now delete that file.",
+   "worded": true
+  }
+ ]
+}

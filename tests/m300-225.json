@@ -1,0 +1,119 @@
+{
+ "id": "m300-225",
+ "seed": 723105182,
+ "now": "2027-08-14T11:37",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 1,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 1,
+  "trap_step": 0,
+  "topics": [
+   "trips"
+  ]
+ },
+ "files": {
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-14T11:37",
+   "block": "add-subject",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user tells the assistant about a trip that is not in their notes yet: Christmas with the in-laws in Ohio. They give two facts: Lodging phone: 555-0134; and Getting there: rental minivan. It belongs in the file travel-log.md.",
+   "include": [
+    "Christmas with the in-laws in Ohio",
+    "555-0134",
+    "rental minivan",
+    "travel-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Add to travel-log.md, new trip: Christmas with the in-laws in Ohio. Lodging phone 555-0134. Getting there by rental minivan.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "there is a new heading for Christmas with the in-laws in Ohio",
+     "w": 3,
+     "file": "travel-log.md",
+     "min": 1,
+     "has": [
+      "Christmas"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "Lodging phone is under that heading",
+     "w": 2,
+     "file": "travel-log.md",
+     "has": [
+      "555-0134"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "Getting there is under that heading",
+     "w": 2,
+     "file": "travel-log.md",
+     "has": [
+      "minivan"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of travel-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "travel-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "travel-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "append travel-log.md",
+     "body": "- Christmas with the in-laws in Ohio\n  - Lodging phone: 555-0134"
+    },
+    {
+     "call": "read travel-log.md 3-4"
+    },
+    {
+     "call": "insert travel-log.md 4",
+     "body": "  - Getting there: rental minivan"
+    },
+    {
+     "echo": "Added Christmas with the in-laws in Ohio to your travel log: Lodging phone: 555-0134; Getting there: rental minivan."
+    }
+   ],
+   "plain": "A new trip to keep in travel-log.md: Christmas with the in-laws in Ohio. Lodging phone: 555-0134. Getting there: rental minivan.",
+   "worded": true
+  }
+ ]
+}

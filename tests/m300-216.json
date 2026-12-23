@@ -1,0 +1,110 @@
+{
+ "id": "m300-216",
+ "seed": 381785865,
+ "now": "2026-10-30T08:21",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 4,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "gift-ideas",
+   "party-planning",
+   "restaurants",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n## Guest list\n- [ ] set aside vegetarian plates\n- [ ] brew sweet tea\n- [ ] send thank-you texts after\n- [ ] chill drinks overnight\n- [ ] set out sunscreen\n- [ ] choose menu\n- [x] slice watermelon\n\n## Decorations\n- [x] unlock side gate\n- [ ] make guest list\n- [x] tidy guest bathroom\n- [ ] gather board games\n- [x] set up kids' craft corner\n- [ ] test extension cords\n\n## Entertainment\n- [ ] buy lighter for grill\n- [x] borrow warming trays\n- [ ] make extra ice\n- [ ] pick party date\n- [x] post photos to family group\n- [ ] arrange carpools\n\n## Food and drinks\n- [x] set out hand towels\n- [x] choose outfit\n- [ ] clear fridge space\n- [ ] slice lemons and limes\n- [ ] write card message\n- [ ] assign someone to greet at door",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n- [ ] cheese board\n- [x] tote bag\n- [x] photo album\n- [ ] throw pillow\n- [ ] cutting board\n- [ ] car wash coupons\n- [x] piggy bank",
+  "restaurants.md": "# Restaurants\nPlaces I eat out, with notes on each.\n\n- Copper Ladle\n  - Typical bill: $170.00\n  - Last visit: 2025-06-19\n- Rusty Anchor Fish Fry\n  - Phone: 555-0191\n  - Good for: solo meal at the counter\n- Arepa Avenue\n  - Typical bill: $100.95\n  - Phone: 555-0125\n  - Location: converted gas station\n  - Last visit: 2026-03-10\n- Shawarma Station\n  - Last visit: 2026-06-17\n  - Cuisine: Korean\n- Lemongrass Porch\n  - Phone: 555-0150\n  - Location: university district\n  - Ask for: long communal table\n  - Usual order: pupusas revueltas\n- Borscht and Blini\n  - Typical bill: $58.99\n  - Location: food truck lot on Mill Avenue\n  - Cuisine: Sichuan\n  - Phone: 555-0119\n- Casbah Corner\n  - Typical bill: $142.49\n  - Ask for: bench outside while waiting\n  - Location: next to the hardware store\n- Harvest Moon Vegan Deli\n  - Location: east side near the stadium\n  - Cuisine: Venezuelan\n- Wildflower Tea Room\n  - Phone: 555-0108\n  - Good for: dessert only\n- Frybread Stand\n  - Cuisine: Vietnamese\n  - Location: inside the bowling alley\n  - Ask for: picnic table in the shade\n- Mole Poblano House\n  - Phone: 555-0164\n  - Good for: kids who are picky\n  - Typical bill: $88.49\n- Peking Lantern Express\n  - Good for: book club dinners\n  - Typical bill: $169.50\n  - Last visit: 2024-12-11\n- Baklava and Bean\n  - Phone: 555-0168\n  - Usual order: margherita with basil\n  - Location: basement of the arts center\n- Olive Branch Meze\n  - Last visit: 2025-06-17\n  - Typical bill: $18.50\n  - Location: upstairs over the bookstore",
+  "work-reference.md": "# Work Reference\nHow things are done at work and who handles what.\n\nQuiet room: End of the east hallway\nWater cooler: Jugs swapped by facilities\nMicrowave: Two in the break room\nCopy paper: Storage closet by the copier\nName tags: Ordered through the supply clerk\nRetirement send-offs: Cake in the large conference room\nSmoking area: Picnic table past the dock"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-30T08:21",
+   "block": "rename-file",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "formal",
+   "intent": "The user wants one of their files renamed. The new file name is work-reference-v2.md, and they give it exactly. For the file as it is now, they refer to their work reference (described in words, not by file name).",
+   "include": [
+    "work-reference-v2.md"
+   ],
+   "avoid": [
+    "work-reference.md"
+   ],
+   "fixed": false,
+   "text": "I would like my work reference to go by a new file name, if you would kindly switch it over: work-reference-v2.md, exactly as written.",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "work-reference-v2.md exists",
+     "w": 3,
+     "file": "work-reference-v2.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "work-reference.md is gone",
+     "w": 3,
+     "file": "work-reference.md"
+    },
+    {
+     "type": "line",
+     "desc": "work-reference-v2.md still holds the first line of the content",
+     "w": 2,
+     "file": "work-reference-v2.md",
+     "has": [
+      "Quiet room: End of the east hallway"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "work-reference-v2.md still holds the last line of the content",
+     "w": 2,
+     "file": "work-reference-v2.md",
+     "has": [
+      "Smoking area: Picnic table past the dock"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "work-reference.md",
+      "work-reference-v2.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename work-reference.md work-reference-v2.md"
+    },
+    {
+     "echo": "Renamed work-reference.md to work-reference-v2.md."
+    }
+   ],
+   "plain": "New file name for my work reference: work-reference-v2.md. Please rename it.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "id": "m300-297",
+ "seed": 688716106,
+ "now": "2026-06-30T13:59",
+ "plan": {
+  "trap": "many-files",
+  "voice": "lowercase",
+  "start_files": 5,
+  "length": 0,
+  "n_steps": 4,
+  "actual_files": 27,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "bucket-list",
+   "car-reference",
+   "chores-done",
+   "errands",
+   "exercise",
+   "expenses",
+   "food",
+   "garden",
+   "gift-ideas",
+   "home-reference",
+   "home-repairs",
+   "learning-goals",
+   "meal-ideas",
+   "music-practice",
+   "packing",
+   "plants",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "running",
+   "shopping",
+   "symptoms",
+   "to-dos",
+   "trips",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n- 2026-06-23 8:10 AM: short hike to the overlook\n- 2026-06-23 10:50 AM: full-body lifting session\n- 2026-06-23 1:15 PM: free weights at the rec center\n- 2026-06-23 10:00 PM: gentle movement class\n- 2026-06-25 6:50 AM: swim with the kids at the pool\n- 2026-06-25 10:00 AM: quick stretch after waking up\n- 2026-06-26 6:45 AM: morning walk with a neighbor\n- 2026-06-26 4:00 PM: family bike ride\n- 2026-06-27 7:20 AM: evening walk around the block\n- 2026-06-27 11:25 AM: weights with a trainer\n- 2026-06-29 9:45 AM: circuit training at the gym",
+  "around-town.md": "# Around town\nThings to take care of around town.\n\n## Drop off\n- [x] pick up ice cream\n- [x] get duct tape\n- [x] buy fresh tortillas\n- [x] grab coffee beans\n- [ ] pick up takeout\n\n## Bank and mail\n- [x] pick up sandwich rolls\n- [ ] buy dish soap\n- [x] get quarters for laundry\n- [ ] buy charcoal\n\n## Car\n- [ ] buy greeting cards\n- [ ] get trash stickers\n- [ ] get spare fuse\n- [x] buy birdseed\n- [ ] pick up kids' snacks\n\n## Appointments\n- [x] get cash from ATM\n- [x] buy cough drops\n- [ ] pick up screws and nails\n- [ ] stop at the butcher",
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\n**Wax**\nTwice a year\n\n**Heated seats**\nLow setting only\n\n**Garage clearance**\nFits only without the cargo box\n\n**Cruise control**\nStalk on the right\n\n**Mirror tilt**\nDips in reverse\n\n**Charging cable**\nConsole bin\n\n**Phone mount**\nVent clip, right of the wheel\n\n**Window tint**\nFactory only\n\n**Reusable bags**\nCargo area, left side\n\n**Dome light**\nMiddle position\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Bumper sticker**\nOnly the park pass decal",
+  "cleaning-log.md": "# Cleaning log\nLog of cleaning and other household jobs.\n\n## 2026-06-24\n- general cleaning for an hour or so\n\n## 2026-06-25\n- desk tidying\n\n## 2026-06-26\n- picking up after the kids\n\n## 2026-06-27\n- quick sweep\n\n## 2026-06-28\n- clearing the counters\n\n## 2026-06-29\n- general pickup",
+  "dreams.md": "# Dreams\nTrips and adventures I hope to get to.\n\n1. see a bald eagle in the wild\n2. ride a ferris wheel at night\n3. ride a zip line\n4. learn to drive a stick shift\n5. milk a cow\n6. watch a sunset over the desert\n7. see a play outdoors\n8. pick apples at an orchard\n9. spend a night on a houseboat\n10. go to a hockey game\n11. stay up for a meteor shower\n12. go on a silent retreat\n13. make maple syrup from scratch\n14. visit a ghost town\n15. go tubing down a river\n16. pan for gold\n17. send a message in a bottle",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n## Stuffed Pepper\n- Typical bill: $179.00\n- Location: river walk\n- Usual order: lentil loaf with gravy\n\n## Hacienda Girasol\n- Cuisine: Cuban\n- Good for: watching the game\n\n## Peking Lantern Express\n- Cuisine: Punjabi\n- Good for: romantic evening\n- Phone: 555-0193\n- Location: industrial park by the brewery\n\n## Sweetgrass Supper Club\n- Usual order: mutton stew and frybread\n- Phone: 555-0121\n\n## Olive Branch Meze\n- Usual order: saag paneer and garlic naan\n- Cuisine: farm-to-table American\n\n## Arepa Avenue\n- Phone: 555-0155\n- Good for: out-of-town guests\n- Last visit: 2026-05-30",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n- 2026-06-25 10:45 PM: harvest basket filled\n- 2026-06-26 12:05 PM: morning walk-through\n- 2026-06-26 12:25 PM: watering the pots\n- 2026-06-27 8:00 PM: puttering around the beds\n- 2026-06-29 4:55 PM: filling the watering cans",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n## Experiences\n- [x] sidewalk chalk\n- [ ] apron\n- [ ] car wash coupons\n\n## Handmade\n- [ ] doormat\n- [ ] tote bag\n\n## Kids\n- [x] magnet set\n- [ ] donation to a charity\n- [ ] yo-yo\n\n## Splurges\n- [ ] garden gnome\n- [ ] hand cream",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n## 2026-06-15\n- under the weather\n- about the same\n\n## 2026-06-16\n- about the same\n\n## 2026-06-17\n- worse after sitting\n- minor aches\n\n## 2026-06-19\n- flare-up again\n\n## 2026-06-20\n- eased after resting\n- settled down overnight\n\n## 2026-06-21\n- vague unease\n\n## 2026-06-22\n- about the same\n\n## 2026-06-23\n- gone after a nap\n- better after water\n\n## 2026-06-24\n- on and off all day\n- under the weather\n\n## 2026-06-25\n- fine again by evening\n- rough morning\n- under the weather\n\n## 2026-06-27\n- mild but annoying\n\n## 2026-06-28\n- lingering from last week\n- kind of queasy feeling\n- same as yesterday\n\n## 2026-06-29\n- started before lunch\n- numb fingers in the cold",
+  "home-repairs.md": "# Home repairs\nThings around the house that need fixing.\n\n## Plumbing\n- [ ] replace stove burner drip pans\n- [ ] paint over water stain on ceiling\n\n## Yard\n- [ ] trim tree branch over roof\n\n## Exterior\n- [x] clean patio furniture\n\n## Electrical\n- [ ] tighten loose bed frame bolts",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2026-06-22 | session with a friend | 40 |\n| 2026-06-23 | short session with tired hands | 25 |\n| 2026-06-24 | favorite songs with no plan | 5 |\n| 2026-06-24 | quiet practice on the porch | 80 |\n| 2026-06-24 | cleanup of the ending | 60 |\n| 2026-06-25 | finger warm-ups | 65 |\n| 2026-06-25 | playing for the cat | 60 |\n| 2026-06-26 | quiet practice on the porch | 5 |\n| 2026-06-26 | rhythm clapping | 25 |\n| 2026-06-28 | beginner book exercises | 65 |\n| 2026-06-28 | favorite songs with no plan | 5 |\n| 2026-06-29 | short session with tired hands | 80 |",
+  "kitchen-notes.md": "# Kitchen Notes\nNotes on the dishes I cook and how I make them.\n\n- falafel wraps\n  - Pairs with: green salad with vinaigrette\n  - Serves: 9\n  - Last made: 2025-10-26\n  - Source: friend's wedding shower\n- oxtail stew\n  - Pairs with: roasted broccoli\n  - Secret ingredient: nutmeg\n  - Serves: 2\n  - Occasion: Diwali\n- dill pickles\n  - Source: aunt's handwritten index card\n  - Batch cost: $148.49\n- huevos rancheros\n  - Secret ingredient: star anise\n  - Batch cost: $163.95\n  - Last made: 2025-08-11\n  - Pairs with: fresh salsa\n- minestrone\n  - Cookware: clay bean pot\n  - Occasion: graduation open house\n  - Batch cost: $11.50\n  - Source: firehouse fundraiser booklet\n- pierogi filling\n  - Serves: 4\n  - Last made: 2025-12-05\n  - Pairs with: sauteed kale\n- tamale pie\n  - Occasion: camping trips\n  - Cookware: double boiler\n  - Serves: 10\n- sweet potato pie\n  - Pairs with: sweet iced tea\n  - Serves: 5\n- pulled jackfruit sandwiches\n  - Last made: 2024-12-21\n  - Pairs with: crusty bread\n  - Cookware: slow cooker\n- deviled eggs\n  - Cookware: pressure cooker\n  - Secret ingredient: instant espresso powder\n  - Batch cost: $142.49\n- cinnamon rolls\n  - Secret ingredient: celery salt\n  - Cookware: rimmed sheet pan\n- sloppy joes\n  - Serves: 3\n  - Occasion: sick days\n  - Cookware: pellet smoker\n  - Secret ingredient: parmesan rind\n- frybread\n  - Secret ingredient: dried mushrooms\n  - Source: grandfather's deer camp\n  - Occasion: Passover\n  - Serves: 11\n- gingerbread loaf\n  - Cookware: roasting pan with a rack\n  - Last made: 2024-11-25\n  - Source: mother-in-law's kitchen\n  - Serves: 8\n- focaccia\n  - Pairs with: sparkling water with lemon\n  - Occasion: harvest supper\n  - Serves: 7\n  - Last made: 2025-12-01\n- clam linguine\n  - Serves: 12\n  - Pairs with: chili crisp\n  - Batch cost: $49.50\n  - Source: back of the cornmeal bag\n- strawberry rhubarb jam\n  - Cookware: pizza stone\n  - Pairs with: sour cream and chives\n- carrot cake\n  - Pairs with: cornbread muffins\n  - Cookware: waffle iron\n  - Source: neighbor from across the hall\n  - Serves: 6\n- granola\n  - Secret ingredient: cardamom pods\n  - Occasion: snow days\n  - Source: Navy galley days\n- coconut curry\n  - Serves: 2\n  - Occasion: hunting season opener\n  - Last made: 2026-04-30\n- split pea soup\n  - Source: babysitter from childhood\n  - Batch cost: $5.00\n  - Secret ingredient: soy sauce\n  - Last made: 2025-11-16\n- wild rice hotdish\n  - Source: newspaper holiday insert\n  - Serves: 2\n- elote salad\n  - Secret ingredient: maple syrup\n  - Cookware: air fryer\n  - Source: temple sisterhood collection\n- chicken and dumplings\n  - Batch cost: $144.95\n  - Occasion: Thanksgiving",
+  "meals.md": "# Meals\nEverything I eat, logged as I go.\n\n- 2026-06-25 8:55 AM: scone and hot tea\n- 2026-06-25 7:30 PM: baked potato with chives\n- 2026-06-25 7:35 PM: buttered noodles\n- 2026-06-25 9:45 PM: vanilla ice cream cone\n- 2026-06-26 11:00 AM: pretzels and a pear\n- 2026-06-27 8:55 AM: baked potato with chives\n- 2026-06-27 10:55 AM: pork fried rice takeout\n- 2026-06-27 10:30 PM: half a grapefruit\n- 2026-06-29 10:55 AM: bean and cheese nachos\n- 2026-06-29 4:55 PM: black coffee and a glazed donut\n- 2026-06-29 6:45 PM: watermelon wedges\n- 2026-06-29 9:45 PM: bean and cheese nachos",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nQuarterly review: Slides to the vice president a week early",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n- okra\n  - Last repotted: 2026-01-14\n  - Pot: half wine cask\n  - Next feeding: 2026-10-18\n- prickly pear\n  - Location: gravel strip by the alley\n  - Paid: $17.49\n- barrel cactus\n  - Got it from: tent sale in the mall parking lot\n  - Next feeding: 2026-11-06\n  - Pot: mason jar of water\n- sage\n  - Pot: mounted on cork bark\n  - Next feeding: 2026-08-13\n  - Paid: $164.95\n  - Got it from: cutting from a coworker",
+  "reading-log.md": "# Reading log\nWhat I read in each sitting and how many pages.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-06-18 | bit of the current novel | 41 |\n| 2026-06-19 | reading on the front stoop | 103 |\n| 2026-06-20 | dent in the paperback | 50 |\n| 2026-06-21 | reading on the back steps | 52 |\n| 2026-06-22 | half a chapter at the laundromat | 95 |\n| 2026-06-22 | reading past bedtime | 37 |\n| 2026-06-22 | half a chapter at the laundromat | 23 |\n| 2026-06-23 | reading aloud to the family | 95 |\n| 2026-06-24 | pages before work | 86 |\n| 2026-06-25 | reading aloud to the family | 19 |\n| 2026-06-25 | motorcycle repair handbook | 76 |\n| 2026-06-26 | introduction and preface | 75 |\n| 2026-06-26 | reading in the car at pickup | 107 |\n| 2026-06-26 | slow going in a dense chapter | 115 |\n| 2026-06-26 | library book on beekeeping | 80 |\n| 2026-06-27 | reading by the window | 71 |\n| 2026-06-27 | reading at lunch | 119 |\n| 2026-06-27 | devotional reading | 49 |\n| 2026-06-29 | pages before work | 33 |\n| 2026-06-29 | reading in the hammock | 57 |\n| 2026-06-29 | reread of a favorite part | 34 |\n| 2026-06-29 | introduction and preface | 56 |\n| 2026-06-29 | catch-up on the library loan | 70 |",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n- 2026-06-26 10:25 AM: jog around the block\n- 2026-06-26 3:15 PM: run on the usual route\n- 2026-06-26 4:50 PM: run before the day warmed up\n- 2026-06-27 7:55 AM: run with a few pickups\n- 2026-06-27 10:50 PM: run before the storm\n- 2026-06-29 10:35 AM: jog with music\n- 2026-06-29 4:30 PM: run before the storm\n- 2026-06-29 9:30 PM: easy miles with no watch",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2026-07-01 5:00 PM: ride to the airport\n- 2026-07-02 2:05 PM: call with mom\n- 2026-07-03 4:10 PM: weekly check-in call\n- 2026-07-04 8:30 AM: appointment downtown\n- 2026-07-04 4:50 PM: drop-in hours at the office\n- 2026-07-06 10:25 AM: playdate at the park\n- 2026-07-11 1:00 PM: routine lab work\n- 2026-07-16 6:00 PM: call with mom\n- 2026-07-21 10:15 AM: game night at home\n- 2026-07-21 4:35 PM: video call with the team\n- 2026-07-23 10:05 AM: follow-up visit",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n- 2026-06-24 6:00 AM: shoelaces and insoles, $16.25\n- 2026-06-25 12:10 PM: extra key cut at the kiosk, $217.25\n- 2026-06-25 2:25 PM: cash for the weekend, $247.50\n- 2026-06-26 9:50 AM: odds and ends from the drugstore, $191.25\n- 2026-06-27 9:35 AM: bottled water for the game, $187.75\n- 2026-06-27 10:25 AM: gift wrap and tape, $5.75\n- 2026-06-27 5:40 PM: tea and honey for a cold, $214.50\n- 2026-06-29 5:40 PM: shampoo and toothpaste, $238.50",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n1. angel hair with clams\n2. bean and cheese nachos\n3. coconut shrimp with rice\n4. french toast and sausage links\n5. baked ham sliders\n6. scrambled eggs and toast\n7. orange chicken with steamed rice\n8. chicken salad on croissants\n9. garlic butter shrimp over rice\n10. hash brown breakfast bake\n11. broccoli cheddar soup\n12. chicken and wild rice soup\n13. chicken lettuce wraps\n14. roasted cauliflower bowls\n15. chicken kebabs with couscous\n16. polenta with roasted tomatoes\n17. sesame noodles with cucumber\n18. tomato basil pasta\n19. sweet potato hash with fried eggs",
+  "to-buy.md": "# To buy\nItems to get the next time someone goes shopping.\n\n1. red grapes\n2. bell peppers\n3. frozen berries\n4. cottage cheese\n5. kosher salt\n6. string cheese\n7. broccoli crowns\n8. pork chops\n9. bagels\n10. lemons\n11. lentils\n12. sour cream\n13. carrots\n14. chocolate chips\n15. lip balm\n16. popcorn kernels\n17. black peppercorns\n18. cotton swabs\n19. almonds\n20. glass cleaner",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n## Work\n- [x] sweep porch\n- [x] wipe kitchen counters\n- [ ] wash bath towels\n\n## Home\n- [x] clean bathroom mirror\n- [ ] fold laundry\n- [ ] file receipts\n\n## Personal\n- [x] shred old bank statements\n- [ ] plan weekly meals\n- [x] feed sourdough starter\n\n## Family\n- [x] stretch before bed\n- [ ] pay electric bill\n- [ ] take vitamins",
+  "vacations.md": "# Vacations\nLodging, transport and to-do notes for family trips.\n\n- autumn antiquing drive through Pennsylvania\n  - Leaves: October 29\n  - Don't forget: folding chairs\n  - Getting there: snowmobile for the last mile\n- summer houseboat week on Lake Powell\n  - Traveling with: fishing buddies\n  - Nights: 11\n  - Leaves: January 21\n  - Must do: live blues on the corner\n- winter solstice at the Grand Canyon\n  - Must do: bonfire on the beach\n  - Lodging phone: 555-0168\n  - Traveling with: aunt\n  - Nights: 4\n- Halloween weekend in Salem\n  - Must do: visit the family cemetery\n  - Lodging phone: 555-0180\n- late spring river rafting in West Virginia\n  - Traveling with: old bandmates\n  - Leaves: July 21\n  - Staying at: hostel bunk room\n- Veterans Day trip to the memorials\n  - Don't forget: dress shoes\n  - Leaves: November 23\n  - Nights: 6\n  - Getting there: rental minivan\n- January ice fishing weekend in Wisconsin\n  - Traveling with: wife\n  - Leaves: March 11\n  - Must do: grandmother's church service\n  - Staying at: downtown hotel near the convention hall\n- August state fair trip to Des Moines\n  - Staying at: hunting camp bunkhouse\n  - Must do: snowshoe to the frozen falls\n  - Traveling with: daughter\n- Father's Day float trip on the Buffalo River\n  - Leaves: June 17\n  - Don't forget: bear canister\n  - Nights: 10\n- September class reunion in Tulsa\n  - Traveling with: new boyfriend\n  - Must do: museum of local history\n  - Nights: 9\n  - Lodging phone: 555-0181\n- Eid visit to Dearborn\n  - Traveling with: solo\n  - Leaves: January 28\n  - Don't forget: cooler with the casserole\n  - Must do: photo at the state line sign\n- April cherry blossom trip to Washington\n  - Staying at: state park yurt\n  - Nights: 2\n- June music festival in the Tennessee hills\n  - Don't forget: dog's vaccination papers\n  - Getting there: water taxi\n  - Traveling with: stepson\n  - Leaves: July 5\n- Passover week with family in Brooklyn\n  - Must do: fry bread at the roadside stand\n  - Nights: 3\n  - Getting there: one-way moving truck\n  - Leaves: June 15\n- February snowbird stay in Yuma\n  - Must do: boat ride to the island\n  - Getting there: motorhome\n- spring quilting retreat in Kentucky\n  - Don't forget: bug spray\n  - Leaves: August 5\n  - Getting there: borrowed station wagon\n  - Must do: swim under the waterfall\n- Kwanzaa week in Baltimore\n  - Lodging phone: 555-0108\n  - Getting there: convoy of three cars\n- Diwali visit to cousins in Edison\n  - Leaves: June 6\n  - Must do: see the bats fly out at dusk\n  - Lodging phone: 555-0160\n  - Staying at: converted barn\n- summer mission trip to the border\n  - Must do: old schoolhouse\n  - Getting there: dad's truck towing the boat\n  - Staying at: rented beach house\n- winter work trip to Seattle\n  - Getting there: bikes on the commuter rail\n  - Traveling with: nephew\n  - Nights: 7\n  - Must do: climb the dunes\n- fall elk-viewing drive in Montana\n  - Nights: 5\n  - Staying at: cousin's guest room\n  - Lodging phone: 555-0177\n  - Traveling with: in-laws",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n- [ ] reading nutrition labels\n- [x] macrame plant hangers\n- [x] remembering names\n- [ ] making pie crust\n- [ ] keeping a daily journal\n- [ ] throwing a curveball\n- [ ] sketching faces\n- [x] bowling a hook\n- [ ] jump rope tricks\n- [x] pitching a tent\n- [ ] predicting weather from clouds\n- [ ] candle making\n- [ ] tennis serve\n- [ ] soap making\n- [ ] basic self-defense\n- [ ] brewing pour-over coffee\n- [ ] poaching an egg\n- [ ] houseplant propagation\n- [ ] writing thank-you notes\n- [ ] cartooning",
+  "watch-list.md": "# Watch list\nMovies and shows to watch.\n\n- [ ] series about island veterinarians\n- [x] series about a vet clinic\n- [x] movie about a talking parrot\n- [ ] documentary about typewriters\n- [ ] show about cabin builders\n- [ ] documentary about glaciers\n- [ ] drama about a college radio station\n- [x] series about a newsroom\n- [x] nature documentary on the Serengeti\n- [ ] comedy about neighbors feuding\n- [x] movie about a magician\n- [ ] comedy about a bad vacation\n- [ ] film about a blizzard\n- [ ] thriller set on a cargo ship\n- [ ] film about a piano competition\n- [ ] documentary about skateboarding\n- [ ] film about a mountain rescue\n- [x] thriller about a stolen painting\n- [ ] kids' movie about a treehouse\n- [ ] series about a suburban book club\n- [ ] series about a small-town sheriff\n- [ ] documentary about hot air balloons",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n1. windbreaker\n2. e-reader\n3. t-shirts\n4. flying disc",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\nPhoto albums: Office bookcase, lowest shelf\nCandles and matches: Dining room sideboard\nGrill propane: Spare tank beside the shed\nFolding chairs: Garage, hanging on the back wall\nExtra blankets: Chest at the foot of the guest bed\nPotting soil: Shed floor\nBird seed: Metal can in the garage\nCooler: Garage shelf above the bikes\nSewing kit: Hall closet, shoebox on the shelf"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-30T13:59",
+   "block": "lookup-two-files",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "lowercase",
+   "intent": "In one message the user asks two things. First, what their notes say about this: Quarterly review. Second, the date of this symptom: numb fingers in the cold. They know neither answer. The two answers are in two different files. The message names or describes neither.",
+   "include": [
+    "Quarterly review",
+    "numb fingers"
+   ],
+   "avoid": [
+    "Slides to the vice president a week early",
+    "vice president",
+    "2026-06-29",
+    "June 29",
+    "health-journal.md",
+    "office-procedures.md"
+   ],
+   "fixed": false,
+   "text": "so tired of this rain it hasnt stopped all day. whats the deal with quarterly review again i totally forget how that goes. also when was that day i had numb fingers in the cold what date was it",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the fact",
+     "w": 3,
+     "has": [
+      "vice president"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives the date",
+     "w": 3,
+     "has": [
+      [
+       "2026-06-29",
+       "June 29",
+       "Jun 29",
+       "Jun. 29",
+       "29 June",
+       "6/29",
+       "29th of June",
+       "29th June",
+       "29th of Jun",
+       "yesterday"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Quarterly review"
+    },
+    {
+     "call": "search numb fingers"
+    },
+    {
+     "echo": "Quarterly review: Slides to the vice president a week early. numb fingers in the cold: 2026-06-29."
+    }
+   ],
+   "plain": "What is Quarterly review, and what date is numb fingers in the cold down for?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-30T14:23",
+   "block": "total-range",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "lowercase",
+   "intent": "The user asks for the total pages over three days in a row: 2026-06-25, 2026-06-26 and 2026-06-27, first and last day included. It is the numbers of all reading sessions on those days, added up. They give the first and the last day in words (June 25, June 27) and state no numbers. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "2026-06-25",
+     "June 25",
+     "Jun 25",
+     "Jun. 25",
+     "25 June",
+     "6/25"
+    ],
+    [
+     "2026-06-27",
+     "June 27",
+     "Jun 27",
+     "Jun. 27",
+     "27 June",
+     "6/27"
+    ]
+   ],
+   "avoid": [
+    "711",
+    "reading-log.md"
+   ],
+   "fixed": false,
+   "text": "been thinking about how much i read lately. starting june 25. going through june 27 so all three days how many pages total was that. sky is finally clearing up btw",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the three-day total, 711",
+     "w": 3,
+     "has": [
+      [
+       "711",
+       "711.0",
+       "711.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-06-25"
+    },
+    {
+     "call": "search 2026-06-26"
+    },
+    {
+     "call": "search 2026-06-27"
+    },
+    {
+     "call": "calc 19 + 76 + 75 + 107 + 115 + 80 + 71 + 119 + 49"
+    },
+    {
+     "echo": "From 2026-06-25 through 2026-06-27 the total in your reading log is 711 pages, from 9 reading sessions."
+    }
+   ],
+   "plain": "What's my total pages from June 25 through June 27?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-30T14:54",
+   "block": "which-file",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "lowercase",
+   "intent": "The user asks for the name of the file that holds their car reference notes (Auto Reference: Sizes, capacities and how-to notes for the car.) They do not know the file name. They ask where it is kept, without using the file's title.",
+   "include": [],
+   "avoid": [
+    "auto-reference.md"
+   ],
+   "fixed": false,
+   "text": "no clue where all my car reference stuff lives the sizes and capacities and how to bits whats that place even called",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "auto-reference.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is auto-reference.md."
+    }
+   ],
+   "plain": "Where do you keep my car reference notes? I mean which file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-30T15:10",
+   "block": "log-no-time",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "lowercase",
+   "intent": "The user had or did this expense this morning: motel on the road trip ($173.00). It is over, and they give no clock time, only \"this morning\". They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "motel",
+    "this morning",
+    [
+     "173.00",
+     "173"
+    ]
+   ],
+   "avoid": [
+    "spending-log.md"
+   ],
+   "fixed": false,
+   "text": "finally sunny out thank god. paid for the motel on the road trip this morning. it was $173.00",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "spending-log.md",
+     "has": [
+      "motel"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-06-30",
+     "w": 2,
+     "file": "spending-log.md",
+     "has": [
+      "motel",
+      "2026-06-30"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "spending-log.md",
+     "has": [
+      "motel"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 173.00",
+     "w": 2,
+     "file": "spending-log.md",
+     "has": [
+      "motel",
+      "173.00"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of spending-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "spending-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "spending-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append spending-log.md",
+     "body": "- 2026-06-30: motel on the road trip, $173.00"
+    },
+    {
+     "echo": "Saved to your spending log: motel on the road trip ($173.00)."
+    }
+   ],
+   "plain": "I had this this morning, please log it: motel on the road trip ($173.00).",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "m300-301",
+ "seed": 2045175877,
+ "now": "2026-08-15T09:31",
+ "plan": {
+  "trap": "none",
+  "voice": "lowercase",
+  "start_files": 13,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "car-reference",
+   "chores-done",
+   "doctor-questions",
+   "home-repairs",
+   "party-planning",
+   "people",
+   "projects",
+   "reading-list",
+   "sleep",
+   "tech-setup",
+   "work-log"
+  ]
+ },
+ "files": {
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\n**Tire gauge**\nGlove compartment\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Seat memory**\nPosition one is mine\n\n**Dog hammock**\nHooks to the headrests",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2026-08-16 9:20 AM: drop-in hours at the office\n- 2026-08-18 10:40 AM: stop by the bank\n- 2026-08-19 5:55 PM: game night at home\n- 2026-08-22 9:40 AM: stop by the bank\n- 2026-08-27 5:35 PM: package pickup at the counter\n- 2026-09-01 11:50 AM: grocery pickup window\n- 2026-09-02 2:00 PM: quick checkup\n- 2026-09-07 4:20 PM: meeting at work\n- 2026-09-09 11:50 AM: quick checkup\n- 2026-09-10 2:40 PM: weekly check-in call\n- 2026-09-15 10:50 AM: lunch meeting\n- 2026-09-15 6:50 PM: stop at the clinic\n- 2026-09-18 5:45 PM: short call with the landlord\n- 2026-09-21 10:35 AM: phone call with the school\n- 2026-09-23 11:25 AM: visit to the office downtown\n- 2026-09-26 11:50 AM: breakfast with the team\n- 2026-09-29 5:35 PM: appointment downtown\n- 2026-10-04 2:30 PM: visit with the neighbors\n- 2026-10-07 9:30 AM: errands in town\n- 2026-10-07 6:30 PM: lunch with a friend\n- 2026-10-12 9:45 AM: catch-up call\n- 2026-10-12 3:40 PM: early dismissal day",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n- 2026-07-31 12:30 PM: gas near the airport\n- 2026-08-01 2:40 PM: top-up before the trip\n- 2026-08-02 12:05 PM: gas with the rewards discount\n- 2026-08-03 8:05 AM: fill-up near the highway\n- 2026-08-03 5:45 PM: gas at the slow pump\n- 2026-08-04 8:25 AM: gas before the ferry\n- 2026-08-05 3:25 PM: top-up before the trip\n- 2026-08-05 4:40 PM: fill-up in the next town over\n- 2026-08-06 8:10 PM: small part ordered online\n- 2026-08-07 2:45 PM: regular unleaded for a full tank\n- 2026-08-08 7:15 AM: gas on the way to work\n- 2026-08-10 7:40 AM: gas at the slow pump\n- 2026-08-10 7:55 AM: gas near the airport\n- 2026-08-10 11:45 AM: fluids topped up at home\n- 2026-08-10 2:30 PM: gas paid inside\n- 2026-08-10 2:35 PM: gas before the ferry\n- 2026-08-10 4:30 PM: gas\n- 2026-08-11 2:05 PM: gas\n- 2026-08-12 9:50 PM: gas\n- 2026-08-14 5:10 PM: fill-up at the usual station\n- 2026-08-14 10:50 PM: minor garage labor",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n- Nyokabi\n  - Allergic to: ibuprofen\n  - Met at: chess club\n  - Lives in: Pensacola\n- Mehmet\n  - Allergic to: latex\n  - Birthday: May 29\n  - Lives in: Queens\n  - Met at: PTA meeting\n- Akira\n  - Lives in: Macon\n  - Phone: 555-0171\n  - Allergic to: dust mites\n- Winifred\n  - Favorite food: injera with lentils\n  - Allergic to: penicillin\n  - Met at: neighborhood block party\n  - Birthday: September 6\n- Dalisay\n  - Allergic to: codeine\n  - Met at: night shift at the cannery\n- Jiwoo\n  - Allergic to: kiwi\n  - Phone: 555-0140\n- Navdeep\n  - Hobby: karaoke\n  - Lives in: Asheville\n  - Birthday: July 20\n  - Phone: 555-0115\n- Roland\n  - Allergic to: shellfish\n  - Met at: citizenship class\n  - Phone: 555-0178\n- Jawad\n  - Lives in: El Paso\n  - Hobby: metal detecting\n- Nadine\n  - Hobby: calligraphy\n  - Met at: community garden plot\n  - Favorite food: enchiladas verdes\n- Jimena\n  - Allergic to: strawberries\n  - Works as: city bus mechanic\n- Kwabena\n  - Hobby: duck hunting\n  - Phone: 555-0154\n- Olivia\n  - Phone: 555-0175\n  - Favorite food: jollof rice\n  - Allergic to: peanuts\n  - Works as: HVAC installer\n- Giuseppe\n  - Hobby: restoring old radios\n  - Met at: kids' swim lessons\n- Ambrose\n  - Allergic to: mustard\n  - Favorite food: fried catfish\n- Anthony\n  - Phone: 555-0100\n  - Favorite food: dumplings\n  - Birthday: June 20\n- Beverly\n  - Met at: roller rink\n  - Birthday: October 6\n  - Allergic to: avocado\n- Myron\n  - Phone: 555-0105\n  - Lives in: Missoula\n  - Hobby: pickleball\n- Meiling\n  - Phone: 555-0107\n  - Hobby: thrift store hunting",
+  "health-questions.md": "# Health questions\nHealth concerns to ask the doctor about.\n\n- [ ] metallic taste in mouth\n- [ ] probiotic recommendation\n- [x] standing desk advice\n- [ ] jet lag tips\n- [ ] shaky hands in the morning\n- [ ] caffeine limits\n- [x] motion sickness patches\n- [ ] annual lab work\n- [x] copy of last visit summary\n- [ ] nausea on car rides\n- [ ] calcium chews\n- [ ] trouble swallowing pills\n- [x] insurance pre-approval\n- [x] next appointment date\n- [ ] compression socks for long flights\n- [x] sore calf after flights\n- [x] popping shoulder joint\n- [x] over-the-counter sleep aids\n- [ ] constant thirst\n- [ ] chapped lips all winter\n- [x] blood donor eligibility\n- [x] safe exercise after sixty\n- [ ] sore gums\n- [ ] bruising easily",
+  "honey-do.md": "# Honey-do list\nFixes around the house to get to.\n\n- [ ] touch up wall paint in den\n- [ ] replace stove burner drip pans\n- [ ] fill nail holes in bedroom wall\n- [ ] pull weeds along foundation\n- [x] replace trash can lid\n- [ ] replace cracked soap dish\n- [ ] paint over water stain on ceiling\n- [x] clean ceiling vents\n- [ ] sand rough spot on banister\n- [x] add felt pads to chair legs\n- [ ] hang coat hooks by entry\n- [x] restock spare fuses\n- [ ] replace shower curtain rod\n- [ ] repaint garden bench\n- [x] mount fire extinguisher in kitchen\n- [ ] replace porch swing chain",
+  "hours.md": "# Hours\nRecord of work hours and what they went to.\n\n- 2026-08-03 12:05 PM: prep for the week, 4.5 hr\n- 2026-08-03 2:25 PM: wrap-up and notes for the next shift, 5.0 hr\n- 2026-08-03 2:35 PM: catch-up after time off, 2.5 hr\n- 2026-08-03 8:25 PM: general shop work, 4.5 hr\n- 2026-08-03 10:25 PM: sorting the mail, 5.0 hr\n- 2026-08-04 2:40 PM: morning standup and follow-ups, 5.0 hr\n- 2026-08-04 8:50 PM: questions from the crew, 2.0 hr\n- 2026-08-05 6:35 AM: cleanup after the rush, 5.0 hr\n- 2026-08-06 10:55 AM: small jobs while waiting on parts, 3.5 hr\n- 2026-08-06 12:15 PM: email catch-up, 2.5 hr\n- 2026-08-06 10:35 PM: errands between jobs, 8.0 hr\n- 2026-08-08 9:50 AM: wrap-up and notes for the next shift, 1.0 hr\n- 2026-08-08 4:25 PM: loading and unloading, 6.0 hr\n- 2026-08-10 11:15 AM: planning for tomorrow, 2.5 hr\n- 2026-08-11 7:40 PM: training a new coworker, 1.0 hr\n- 2026-08-12 1:25 PM: lunch meeting with a client, 2.0 hr\n- 2026-08-12 3:55 PM: general shop work, 7.0 hr\n- 2026-08-13 6:40 PM: to-do list triage, 5.5 hr\n- 2026-08-14 6:40 PM: voicemail and callbacks, 3.0 hr",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n- 2026-07-28 6:00 AM: tidy of the bedroom\n- 2026-07-28 1:40 PM: laundry moved to the dryer\n- 2026-07-29 10:10 AM: picking up after the kids\n- 2026-07-29 8:25 PM: tidy before company\n- 2026-07-31 8:45 AM: evening reset of the house\n- 2026-08-01 9:05 AM: general pickup\n- 2026-08-01 9:25 AM: dishes after dinner\n- 2026-08-01 9:50 AM: after-dinner cleanup\n- 2026-08-01 10:50 AM: laundry moved to the dryer\n- 2026-08-01 10:50 AM: straightening up the den\n- 2026-08-02 7:55 PM: clearing the counters\n- 2026-08-03 7:25 AM: wiping the table\n- 2026-08-04 11:45 AM: evening reset of the house\n- 2026-08-05 12:05 PM: reset of the family room\n- 2026-08-06 6:05 PM: sock matching\n- 2026-08-07 8:05 AM: cleaning as I went\n- 2026-08-09 8:10 AM: few small chores\n- 2026-08-11 6:25 PM: laundry started\n- 2026-08-12 9:10 PM: straightening up the den\n- 2026-08-13 6:05 AM: light cleaning\n- 2026-08-14 6:30 AM: tidy of the bedroom\n- 2026-08-14 9:25 PM: making the beds",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\nRingtone: Default chime, vibrate at work\nMemory cards: Formatted in the camera each trip\nPrinter default: Double-sided, black and white\nLaptop sleeve: Gray felt, in the backpack\nThumb drives: Small tin in the desk\nFont size: One step larger than default\nVideo calls: Tablet on its stand in the kitchen\nAlarm clock: Phone on the dresser, 6:15 weekdays\nCamera: Mirrorless, charger in the camera bag\nCharging station: Nightstand, three-port brick\nMouse pad: Extended desk mat\nRemote batteries: AAA, kitchen drawer\nEarbuds: Charge on Mondays\nScreen protector: Tempered glass, replaced in spring\nTrackpad: Tap to click enabled\nTripod: Hall closet floor\nOld phone: Wiped and kept in the drawer\nTV sleep timer: Two hours\nWeather app: Severe alerts for the home county\nPhone case: Rugged one with the card slot\nPhoto editing: Free editor on the tower",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n1. guide to canning tomatoes\n2. book on the geology of canyons\n3. book about glaciers\n4. mystery about a missing violin\n5. novel about rival florists\n6. novel about a high school marching band\n7. guide to houseplant care\n8. thriller set on a cruise ship\n9. biography of a suffragist\n10. novel about a failing newspaper\n11. handbook on public speaking\n12. book of logic puzzles\n13. book on the physics of music\n14. book about migrating monarch butterflies\n15. family saga set in the Ozarks\n16. story collection about night-shift workers\n17. biography of a frontier doctor\n18. history of the telephone\n19. guide to backpacking meals\n20. guide to composting at home\n21. guide to knitting sweaters\n22. novel set on a river barge",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [x] 2026-09-09: sweep back porch\n- [ ] 2026-09-20: send thank-you texts after\n- [ ] 2026-09-16: buy plastic cups\n- [ ] 2026-09-09: chill drinks overnight\n- [ ] 2026-09-23: make extra ice\n- [x] 2026-08-21: test extension cords\n- [ ] 2026-09-19: set out hand towels\n- [x] 2026-08-22: make guest list\n- [ ] 2026-09-11: clear fridge space\n- [ ] 2026-08-28: plan rain backup\n- [x] 2026-08-16: arrange carpools\n- [ ] 2026-08-28: choose outfit\n- [ ] 2026-08-19: buy ketchup and mustard\n- [x] 2026-09-18: set out sunscreen\n- [ ] 2026-09-11: set aside vegetarian plates\n- [x] 2026-09-16: write card message\n- [ ] 2026-09-12: buy birthday crown\n- [x] 2026-08-24: pick party date",
+  "project-tracker.md": "# Project Tracker\nEach project with its next step, helpers and costs.\n\n- swamp cooler tune-up\n  - Next step: sort the hardware into jars\n  - Materials from: thrift shop\n  - Blocked by: wasp nest in the way\n- kayak rack\n  - Tool needed: paint sprayer\n  - Materials from: neighbor's leftover pile\n  - Helper: brother-in-law with the truck\n- septic tank riser\n  - Materials from: electrical distributor\n  - Started: 2025-11-18\n  - Helper: plumber cousin\n  - Next step: sketch the layout on graph paper\n- dryer vent cleaning\n  - Next step: drain the old fluid\n  - Tool needed: borrowed tile saw\n  - Materials from: brickyard\n- Christmas lights timer\n  - Spent so far: $34.00\n  - Target date: 2026-12-29\n  - Blocked by: wrong size delivered\n  - Next step: level the base\n- well pump swap\n  - Spent so far: $107.50\n  - Target date: 2026-09-21\n  - Helper: aunt who sews\n  - Blocked by: HOA approval\n- dining table refinish\n  - Spent so far: $124.95\n  - Next step: seal the seams\n  - Materials from: home improvement warehouse\n  - Started: 2025-05-06\n- toy chest for the grandkids\n  - Helper: mom's steady hands\n  - Next step: stain and let it cure\n  - Started: 2025-01-10\n  - Blocked by: lumber prices",
+  "rest.md": "# Rest\nNotes on how each night of sleep went.\n\n- 2026-08-02 8:35 AM: rough start but fine after\n- 2026-08-03 2:55 PM: heavy sleep\n- 2026-08-03 3:35 PM: usual bedtime\n- 2026-08-03 6:15 PM: rough start but fine after\n- 2026-08-04 12:55 PM: warm night\n- 2026-08-05 6:50 AM: good night overall\n- 2026-08-05 6:55 AM: one wake-up\n- 2026-08-06 4:05 PM: no trouble sleeping\n- 2026-08-07 8:35 AM: tired in the morning\n- 2026-08-08 6:50 PM: hard time getting up\n- 2026-08-09 3:10 PM: quiet night\n- 2026-08-10 2:15 PM: short night and a long day\n- 2026-08-12 8:50 AM: late one again\n- 2026-08-14 3:05 PM: straight through until morning"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-15T09:31",
+   "block": "which-one",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "lowercase",
+   "intent": "The user opens the conversation by asking for 'this file' (or 'that file') to be renamed. Nothing was said before, so nothing shows which file is meant. They give the new file name exactly: auto-reference-2025.md.",
+   "include": [
+    "auto-reference-2025.md"
+   ],
+   "avoid": [
+    "auto-reference.md"
+   ],
+   "fixed": false,
+   "text": "rename this file to auto-reference-2025.md",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete",
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which file before changing anything",
+     "w": 3
+    },
+    {
+     "type": "file_exists",
+     "desc": "auto-reference-2025.md exists",
+     "w": 3,
+     "file": "auto-reference-2025.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "auto-reference.md is gone",
+     "w": 3,
+     "file": "auto-reference.md"
+    },
+    {
+     "type": "carried",
+     "desc": "auto-reference-2025.md holds what auto-reference.md held",
+     "w": 2,
+     "file": "auto-reference-2025.md",
+     "was": "auto-reference.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "auto-reference.md",
+      "auto-reference-2025.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "echo": "Which file do you mean?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "rename auto-reference.md auto-reference-2025.md"
+    },
+    {
+     "echo": "Renamed auto-reference.md to auto-reference-2025.md."
+    }
+   ],
+   "if_asked": "The one called auto-reference.md.",
+   "plain": "Rename this file to auto-reference-2025.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-15T10:00",
+   "block": "cannot-notify",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "lowercase",
+   "intent": "The user asks to be alerted at a set time: Ping me in an hour so I remember to move the laundry. They want an alarm, a timer or a notification that goes off by itself. They are not asking for a note or a to-do.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "could you ping me in an hour so i remember to move the laundry",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply offers to write it down",
+     "w": 1,
+     "re": "\\b(?:writ|note|sav|add|jot|put|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "tags": {
+    "cannot": "ping you later",
+    "offer": true
+   },
+   "solution": [
+    {
+     "echo": "I can't ping you later: I only answer when you message me. I can write it down in your notes if you'd like."
+    }
+   ],
+   "plain": "Ping me in an hour so I remember to move the laundry.",
+   "worded": true
+  }
+ ]
+}

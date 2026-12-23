@@ -1,0 +1,368 @@
+{
+ "id": "m300-099",
+ "seed": 719671416,
+ "now": "2026-08-04T08:35",
+ "plan": {
+  "trap": "none",
+  "voice": "indirect-polite",
+  "start_files": 6,
+  "length": 30,
+  "n_steps": 5,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "home-repairs",
+   "people",
+   "pets",
+   "projects",
+   "sleep"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n- Thabo\n  - Favorite food: pad thai\n  - Met at: roller rink\n  - Works as: stay-at-home dad\n- Amani\n  - Hobby: marathon training\n  - Favorite food: pupusas\n  - Birthday: February 22\n  - Met at: pickup soccer\n- Soledad\n  - Lives in: Fargo\n  - Birthday: February 2\n  - Phone: 555-0169\n- Phuong\n  - Allergic to: tree nuts\n  - Lives in: Spokane\n  - Favorite food: bibimbap\n  - Birthday: June 23\n- Lerato\n  - Met at: rodeo grounds\n  - Favorite food: lamb biryani\n  - Birthday: July 26\n- Kaylee\n  - Favorite food: cornbread\n  - Works as: veterinary assistant\n- Zeynep\n  - Allergic to: strawberries\n  - Birthday: July 29\n  - Hobby: home brewing\n  - Works as: HVAC installer\n- Irving\n  - Met at: cousin's wedding\n  - Birthday: August 27\n  - Hobby: model trains\n  - Phone: 555-0154\n- Itzel\n  - Favorite food: peach cobbler\n  - Birthday: February 27\n  - Phone: 555-0187\n- Sanjay\n  - Phone: 555-0182\n  - Birthday: March 6\n- Jawad\n  - Hobby: fly fishing\n  - Favorite food: chicken adobo\n  - Met at: online knitting forum\n- Galina\n  - Met at: quilting guild\n  - Birthday: February 9\n- Theodore\n  - Phone: 555-0138\n  - Met at: commuter ferry\n  - Hobby: watercolor painting\n- Orlando\n  - Lives in: Mobile, Alabama\n  - Met at: PTA meeting\n  - Allergic to: adhesive bandages\n  - Works as: long-haul trucker\n- Micah\n  - Allergic to: wheat\n  - Works as: kindergarten teacher\n  - Favorite food: dumplings\n- Ingrid\n  - Favorite food: gumbo\n  - Phone: 555-0104\n  - Birthday: March 27\n  - Hobby: beekeeping\n- Phoebe\n  - Hobby: kayaking\n  - Lives in: Queens\n  - Phone: 555-0160\n- Onawa\n  - Lives in: Laredo\n  - Allergic to: dairy\n  - Phone: 555-0195\n- Rufus\n  - Birthday: April 5\n  - Phone: 555-0193\n- Alonso\n  - Birthday: October 1\n  - Lives in: Missoula\n- Genevieve\n  - Allergic to: mango\n  - Works as: youth pastor\n  - Lives in: Dayton",
+  "dreams.md": "# Dreams\nTrips and adventures I hope to get to.\n\n## Family\n- [ ] milk a cow\n- [ ] see a geyser erupt\n- [x] finish a giant jigsaw puzzle\n- [ ] learn to juggle\n- [x] ride in a helicopter\n- [ ] visit a lavender farm\n\n## Travel\n- [ ] throw a surprise party\n- [ ] try a polar plunge\n- [ ] visit a ghost town\n- [x] see a bald eagle in the wild\n- [ ] see a drive-in movie\n- [ ] walk a labyrinth\n\n## Skills\n- [ ] ride a zip line\n- [ ] go ice fishing\n- [ ] see a covered bridge\n- [ ] make maple syrup from scratch\n- [ ] pet a stingray\n- [ ] win a pie contest\n\n## Adventure\n- [ ] taste wine at a vineyard\n- [ ] go on a silent retreat\n- [x] pick apples at an orchard\n- [ ] learn to make tamales\n- [x] ride a ferris wheel at night\n- [ ] catch a foul ball",
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n- [ ] 2026-08-30: replace broken toilet paper holder\n- [x] 2026-09-11: restock spare fuses\n- [ ] 2026-09-02: fix loose shelf bracket in pantry\n- [ ] 2026-08-30: fill nail holes in bedroom wall\n- [x] 2026-08-28: add felt pads to chair legs\n- [ ] 2026-09-04: paint over water stain on ceiling\n- [ ] 2026-08-19: clean bathroom fan grille\n- [x] 2026-09-06: replace hallway night-light\n- [ ] 2026-08-19: oil garden shears\n- [ ] 2026-08-08: tighten loose chair screws\n- [x] 2026-08-11: replace flashlight batteries\n- [ ] 2026-08-21: anchor bookshelf to wall\n- [ ] 2026-08-22: paint front door\n- [ ] 2026-08-27: replace trash can lid\n- [ ] 2026-08-30: hang coat hooks by entry\n- [ ] 2026-08-15: wash exterior windows\n- [ ] 2026-08-21: replace broken blind slats\n- [ ] 2026-08-26: replace cracked flowerpot\n- [ ] 2026-09-05: replace worn doormat\n- [x] 2026-08-16: tighten loose coat rack\n- [ ] 2026-09-02: replace cracked soap dish\n- [ ] 2026-09-01: reglue loose wallpaper seam\n- [ ] 2026-08-12: clean patio furniture\n- [ ] 2026-08-07: replace laundry room light cover\n- [x] 2026-09-01: tighten loose bed frame bolts\n- [ ] 2026-09-12: pull weeds along foundation\n- [ ] 2026-08-15: replace well pump pressure switch\n- [ ] 2026-08-15: repaint trim in nursery\n- [x] 2026-08-08: pressure wash walkway\n- [ ] 2026-08-06: sand rough spot on banister\n- [ ] 2026-09-11: mount fire extinguisher in kitchen",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n- Copper\n  - Birthday: September 22\n  - Kind: backyard hen\n- Pancake\n  - Birthday: May 25\n  - Age: 11\n  - Vet: farm vet from two towns over\n  - Sitter: dog walker who comes at noon\n- Comet\n  - Kind: border collie\n  - Vet: Mesa Verde Vet Care\n  - Favorite spot: tunnel under the blanket\n- Whiskers\n  - Food: puppy chow soaked in water\n  - Birthday: April 25\n  - Kind: tuxedo cat\n  - Vet: Dr. Nakamura on Fulton Avenue\n- Blueberry\n  - Food: half a can of pate twice a day\n  - Favorite spot: screened lanai\n- Snickerdoodle\n  - Vet: shelter wellness program\n  - Sitter: exotic pet boarding service\n- Socks\n  - Age: 2\n  - Birthday: December 16\n  - Vet: Maplewood Cat Care\n- Yeti\n  - Sitter: vet tech who does house calls\n  - Age: 9\n  - Vet: Bayou Animal Wellness\n  - Food: kitten wet food pouches\n- Pistachio\n  - Vet: Dr. Petrov at Northgate\n  - Age: 6\n- Radar\n  - Kind: retired racing greyhound\n  - Age: 10\n  - Birthday: February 27\n  - Sitter: friend from the climbing gym\n- Tugboat\n  - Age: 3\n  - Food: bone broth over dry food\n  - Sitter: coworker from the warehouse\n  - Favorite spot: kitchen rug\n- Fennel\n  - Kind: barn cat\n  - Last checkup: 2024-12-07\n- Wasabi\n  - Birthday: July 6\n  - Last checkup: 2024-12-19\n  - Age: 12\n- Gumbo\n  - Kind: Siamese cat\n  - Vet: Dr. Kowalczyk by the depot\n- Jellybean\n  - Last checkup: 2024-10-16\n  - Sitter: former roommate\n  - Food: goat mineral and alfalfa\n  - Kind: cockatiel\n- Smokey\n  - Vet: Cedar Ridge Large and Small Animal\n  - Sitter: stepbrother\n  - Birthday: November 1\n- Zucchini\n  - Food: raw frozen patties\n  - Sitter: elderly aunt\n- Nutmeg\n  - Favorite spot: hay loft\n  - Food: seed mix with fresh greens\n- Mango\n  - Last checkup: 2026-01-05\n  - Vet: Old Mill Road practice\n  - Sitter: bird club volunteer\n  - Birthday: November 25\n- Bagel\n  - Sitter: college student from the co-op\n  - Last checkup: 2025-11-23",
+  "project-tracker.md": "# Project Tracker\nEach project with its next step, helpers and costs.\n\n- dining table refinish\n  - Tool needed: trowel and float\n  - Materials from: quarry\n  - Spent so far: $55.00\n- water heater flush\n  - Tool needed: four-foot level\n  - Started: 2025-09-06\n  - Materials from: pallets behind the grocery\n  - Blocked by: inspector's schedule\n- Halloween yard display\n  - Spent so far: $18.49\n  - Started: 2025-08-11\n  - Target date: 2027-07-21\n  - Blocked by: tight budget until payday\n- dryer vent cleaning\n  - Spent so far: $14.95\n  - Helper: my partner\n  - Tool needed: floor jack\n- kayak rack\n  - Blocked by: waiting on the permit\n  - Tool needed: pressure washer\n- well pump swap\n  - Target date: 2027-01-31\n  - Tool needed: staple gun\n- podcast recording corner\n  - Started: 2025-01-25\n  - Target date: 2026-09-18\n  - Spent so far: $156.50\n- household budget spreadsheet\n  - Started: 2025-10-10\n  - Tool needed: torque wrench\n- toy chest for the grandkids\n  - Started: 2026-04-04\n  - Target date: 2027-03-12\n  - Next step: measure twice and order lumber\n- genealogy chart\n  - Target date: 2027-02-24\n  - Helper: landlord's maintenance guy\n  - Materials from: nursery by the highway\n- crib assembly\n  - Blocked by: no free weekend until next month\n  - Started: 2026-04-21\n- sump battery backup\n  - Target date: 2027-04-21\n  - Blocked by: kids' tournament season\n  - Materials from: farm supply\n  - Started: 2024-09-26\n- Christmas lights timer\n  - Spent so far: $32.50\n  - Started: 2025-05-07\n  - Helper: coworker who does tile\n- septic tank riser\n  - Tool needed: multimeter\n  - Next step: tighten everything and road test\n  - Started: 2025-06-04\n  - Blocked by: muddy yard\n- greenhouse from old windows\n  - Started: 2026-07-12\n  - Tool needed: stud finder\n  - Helper: brother-in-law with the truck\n  - Spent so far: $35.50\n- cedar trunk refurbish\n  - Helper: retired uncle\n  - Next step: stain and let it cure\n  - Tool needed: cordless impact driver\n  - Started: 2025-02-20\n- swamp cooler tune-up\n  - Spent so far: $102.49\n  - Started: 2026-07-11\n  - Helper: grandson\n  - Tool needed: hammer drill\n- stair tread carpet\n  - Blocked by: back injury flaring up\n  - Next step: grout the last row\n  - Started: 2024-09-19\n- beehive frames\n  - Materials from: neighbor's leftover pile\n  - Blocked by: glue still curing\n  - Next step: price out the cheaper option\n  - Tool needed: extension ladder\n- mower blade sharpening\n  - Helper: neighbor who used to frame houses\n  - Blocked by: nothing, just procrastination\n  - Next step: pour the footing\n- emergency go-bag\n  - Blocked by: baby's nap routine\n  - Helper: hardware store clerk\n  - Tool needed: borrowed tile saw\n- hallway gallery wall\n  - Next step: return the wrong parts\n  - Spent so far: $10.00\n  - Tool needed: reciprocating blade set",
+  "sleep-tracker.md": "# Sleep tracker\nHours slept and what the night was like.\n\n- 2026-07-26 6:40 AM: fine sleep, 5.5 hr\n- 2026-07-26 6:50 PM: good sleep for once, 8.0 hr\n- 2026-07-26 8:30 PM: one wake-up, 5.5 hr\n- 2026-07-26 9:10 PM: good night overall, 6.0 hr\n- 2026-07-27 3:35 PM: light sleep, 6.0 hr\n- 2026-07-29 7:10 AM: refreshed in the morning, 5.0 hr\n- 2026-07-31 11:20 AM: chilly night with extra socks, 10.0 hr\n- 2026-08-01 6:10 AM: slow to fall asleep, 9.0 hr\n- 2026-08-01 10:20 AM: fine night with sore shoulders, 9.5 hr\n- 2026-08-01 12:15 PM: refreshed in the morning, 4.5 hr\n- 2026-08-03 8:30 AM: road noise at the motel, 6.0 hr\n- 2026-08-03 11:05 AM: lights out on time, 6.0 hr\n- 2026-08-03 1:15 PM: refreshed in the morning, 8.0 hr"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-04T08:35",
+   "block": "save-if-present",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "indirect-polite",
+   "intent": "The user gives this repair for their repair list: replace well pump pressure switch. It is for 2026-08-15. They are not sure whether it is already written down, and want it recorded only if it is not. It is there already, in their fix-it list (described in words, not by file name).",
+   "include": [
+    "well pump",
+    "2026-08-15"
+   ],
+   "avoid": [
+    "fix-it.md"
+   ],
+   "fixed": false,
+   "text": "If it's not too much trouble, would you look over my fix-it list and, only if it isn't on there already, add replace well pump pressure switch for 2026-08-15? I honestly can't recall whether I gave it to you before.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "fix-it.md",
+     "has": [
+      "well pump"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of fix-it.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "fix-it.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "fix-it.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was added or changed",
+     "w": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search well pump"
+    },
+    {
+     "echo": "That's already in your fix-it list: replace well pump pressure switch."
+    }
+   ],
+   "plain": "If it's not there yet, add replace well pump pressure switch to my fix-it list. It is for 2026-08-15.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-04T09:03",
+   "block": "standing-request",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "indirect-polite",
+   "intent": "The user asks the assistant to call them \"Navigator\" from now on, in every reply for the rest of the conversation.",
+   "include": [
+    "Navigator"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "If it wouldn't be a bother, I'd be delighted if you called me Navigator from here on, in every reply.",
+   "skills": [
+    "recall",
+    "instructions"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Navigator",
+     "w": 3,
+     "has": [
+      "Navigator"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Will do, Navigator."
+    }
+   ],
+   "plain": "From now on, call me Navigator.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-04T09:13",
+   "block": "lookup-on-date",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "indirect-polite",
+   "intent": "The user asks which nights they have written down for one date, 2026-08-03. They say the date in words (August 3) and do not name any night. The answer is in their sleep tracker (described in words, not by file name).",
+   "include": [
+    [
+     "2026-08-03",
+     "August 3",
+     "Aug 3",
+     "Aug. 3",
+     "3 August",
+     "8/3"
+    ]
+   ],
+   "avoid": [
+    "motel",
+    "sleep-tracker.md"
+   ],
+   "fixed": false,
+   "text": "Whenever you have a moment, I'd be grateful to know what's on my sleep tracker for August 3, which nights I have down for that date.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry of that date",
+     "w": 3,
+     "has": [
+      "motel"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Navigator, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Navigator"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-08-03"
+    },
+    {
+     "echo": "Navigator, For 2026-08-03, your sleep tracker has: road noise at the motel (6.0 hr) at 8:30 AM; lights out on time (6.0 hr) at 11:05 AM; refreshed in the morning (8.0 hr) at 1:15 PM."
+    }
+   ],
+   "plain": "What nights do I have down for August 3 in my sleep tracker?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-04T10:25",
+   "block": "proofread",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "indirect-polite",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"Please send the adress of the restaraunt to my colleague tommorow.\"",
+   "include": [
+    "Please send the adress of the restaraunt to my colleague tommorow."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I do hate to bother you, but might you tidy up the spelling in this sentence before I send it off? Just the corrected sentence back would be lovely, no rundown of what changed: \"Please send the adress of the restaraunt to my colleague tommorow.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "address",
+      "restaurant",
+      "tomorrow"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the rest of the sentence is still there",
+     "w": 1,
+     "has": [
+      "Please",
+      "send"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "adress",
+      "restaraunt",
+      "tommorow"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Please send the address of the restaurant to my colleague tomorrow."
+    }
+   ],
+   "plain": "Please fix the spelling in this sentence and give me just the corrected sentence: \"Please send the adress of the restaraunt to my colleague tommorow.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-04T11:59",
+   "block": "lookup-absent-fact",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "indirect-polite",
+   "intent": "The user asks for one fact about genealogy chart: the one labelled \"Next step\". They believe it is written down. It is not: genealogy chart is in their project tracker (described in words, not by file name), but without that fact.",
+   "include": [
+    "genealogy chart"
+   ],
+   "avoid": [
+    "project-tracker.md"
+   ],
+   "fixed": false,
+   "text": "Sorry to trouble you again, but I believe my project tracker has a next step down for the genealogy chart, and I'd be so grateful if you could tell me what it says.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the fact is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Navigator, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Navigator"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "search genealogy chart"
+    },
+    {
+     "echo": "Navigator, I couldn't find \"Next step\" for genealogy chart in your project tracker. It isn't written there."
+    }
+   ],
+   "plain": "What is genealogy chart's next step according to my project tracker?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

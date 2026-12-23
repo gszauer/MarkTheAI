@@ -1,0 +1,208 @@
+{
+ "id": "m300-248",
+ "seed": 51202436,
+ "now": "2026-02-07T12:34",
+ "plan": {
+  "trap": "case-mismatch",
+  "voice": "second-language",
+  "start_files": 8,
+  "length": 250,
+  "n_steps": 2,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "expenses",
+   "music-practice",
+   "people",
+   "projects",
+   "recipes",
+   "restaurants",
+   "weight"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n- Jacqueline\n  - Met at: jury duty\n  - Phone: 555-0142\n  - Allergic to: fragrance\n  - Favorite food: matzo ball soup\n- Enrique\n  - Works as: welding instructor\n  - Hobby: sourdough baking\n  - Allergic to: grass pollen\n  - Met at: hospital waiting room\n- Antoine\n  - Hobby: birdwatching\n  - Phone: 555-0182\n  - Allergic to: kiwi\n- Micah\n  - Allergic to: mold\n  - Works as: HVAC installer\n  - Birthday: July 20\n  - Favorite food: gumbo\n- Ulysses\n  - Favorite food: smoked brisket\n  - Birthday: December 18\n  - Met at: online knitting forum\n  - Works as: line cook\n- Ingrid\n  - Allergic to: eggs\n  - Works as: home health aide\n  - Favorite food: jollof rice\n  - Birthday: May 30\n- Sharon\n  - Hobby: snowshoeing\n  - Favorite food: bibimbap\n- Haneul\n  - Met at: graduate seminar\n  - Hobby: fly fishing\n  - Lives in: Flagstaff\n- Alvaro\n  - Works as: kindergarten teacher\n  - Hobby: bonsai\n  - Favorite food: barbecue ribs\n- Viggo\n  - Lives in: Wichita\n  - Met at: farmers market stall\n  - Hobby: thrift store hunting\n- Bernadette\n  - Met at: pickup soccer\n  - Phone: 555-0124\n- Paulette\n  - Hobby: embroidery\n  - Birthday: February 6\n- Claire\n  - Birthday: November 16\n  - Works as: long-haul trucker\n  - Hobby: salsa dancing\n  - Allergic to: aspirin\n- Padraig\n  - Phone: 555-0160\n  - Met at: chess club\n  - Lives in: Asheville\n  - Works as: crab boat captain\n- Anthony\n  - Works as: tribal librarian\n  - Favorite food: pupusas\n  - Lives in: Duluth\n  - Phone: 555-0100\n- Usman\n  - Works as: dairy farmer\n  - Lives in: Chattanooga\n  - Birthday: April 8\n- Galina\n  - Lives in: Rapid City\n  - Met at: freshman dorm\n- Anwar\n  - Allergic to: codeine\n  - Lives in: Des Moines\n- Seoyeon\n  - Works as: freelance illustrator\n  - Phone: 555-0107\n  - Met at: carpool to the plant\n  - Hobby: calligraphy\n- Temitope\n  - Phone: 555-0156\n  - Lives in: Bozeman\n  - Favorite food: split pea soup\n  - Allergic to: latex\n- Bianca\n  - Favorite food: enchiladas verdes\n  - Works as: middle school band director\n  - Phone: 555-0173\n- Conrad\n  - Allergic to: dairy\n  - Works as: city bus mechanic\n- Ivana\n  - Allergic to: cilantro\n  - Works as: hospice nurse\n  - Favorite food: peach cobbler\n  - Lives in: Tallahassee\n- Mehmet\n  - Favorite food: lobster roll\n  - Lives in: Anchorage\n  - Hobby: tabletop role-playing games",
+  "body-weight.md": "# Body weight\nDated record of my body weight.\n\n| Date | Pounds |\n|---|---|\n| 2026-01-01 | 139.4 |\n| 2026-01-02 | 139.6 |\n| 2026-01-04 | 139.4 |\n| 2026-01-05 | 139.2 |\n| 2026-01-06 | 140.0 |\n| 2026-01-07 | 139.4 |\n| 2026-01-09 | 139.2 |\n| 2026-01-11 | 139.6 |\n| 2026-01-12 | 139.4 |\n| 2026-01-13 | 138.8 |\n| 2026-01-14 | 139.6 |\n| 2026-01-15 | 139.2 |\n| 2026-01-16 | 138.8 |\n| 2026-01-17 | 138.8 |\n| 2026-01-18 | 139.2 |\n| 2026-01-20 | 139.0 |\n| 2026-01-22 | 139.0 |\n| 2026-01-23 | 138.4 |\n| 2026-01-25 | 138.4 |\n| 2026-01-27 | 139.2 |\n| 2026-01-28 | 139.6 |\n| 2026-01-29 | 140.4 |\n| 2026-01-31 | 140.0 |\n| 2026-02-01 | 139.8 |\n| 2026-02-02 | 139.6 |\n| 2026-02-03 | 140.4 |\n| 2026-02-04 | 139.8 |\n| 2026-02-06 | 139.8 |",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2026-02-08 3:25 PM: movie with the kids\n- 2026-02-09 11:45 AM: stop at the clinic\n- 2026-02-10 10:40 AM: dinner out\n- 2026-02-10 4:00 PM: call with mom\n- 2026-02-13 8:20 AM: meeting at work\n- 2026-02-18 11:15 AM: early school pickup\n- 2026-02-19 11:50 AM: appointment downtown\n- 2026-02-21 4:25 PM: package pickup at the counter\n- 2026-02-22 12:10 PM: family dinner at home\n- 2026-02-22 3:55 PM: walkthrough with the contractor\n- 2026-02-27 12:05 PM: grocery pickup window\n- 2026-03-01 3:40 PM: paperwork drop-off\n- 2026-03-03 3:35 PM: appointment downtown\n- 2026-03-04 8:00 AM: staff lunch\n- 2026-03-04 9:35 AM: rescheduled standing meeting\n- 2026-03-09 11:15 AM: stop at the clinic\n- 2026-03-11 4:15 PM: carpool turn\n- 2026-03-12 11:35 AM: video call with the team\n- 2026-03-13 2:05 PM: appointment downtown\n- 2026-03-13 3:50 PM: lunch with a friend\n- 2026-03-14 3:30 PM: visit to the office downtown\n- 2026-03-19 2:05 PM: playdate at the park\n- 2026-03-20 2:10 PM: visit to the office downtown\n- 2026-03-22 3:35 PM: video call with the team\n- 2026-03-23 5:20 PM: follow-up visit\n- 2026-03-25 8:30 AM: coffee with a coworker\n- 2026-03-30 8:25 AM: early pickup for the kids\n- 2026-03-30 8:50 AM: drinks after work\n- 2026-03-31 10:25 AM: drinks after work\n- 2026-04-02 5:15 PM: early dismissal day\n- 2026-04-03 11:50 AM: breakfast with the team\n- 2026-04-05 9:25 AM: appointment downtown\n- 2026-04-07 8:40 AM: early pickup for the kids\n- 2026-04-07 4:25 PM: catch-up call\n- 2026-04-10 8:20 AM: rescheduled standing meeting\n- 2026-04-12 2:55 PM: phone call with the school\n- 2026-04-13 11:35 AM: family dinner at home\n- 2026-04-13 6:05 PM: movie with the kids\n- 2026-04-15 6:00 PM: lunch with a friend\n- 2026-04-16 10:50 AM: lunch meeting\n- 2026-04-17 1:30 PM: carpool turn\n- 2026-04-19 1:30 PM: early pickup for the kids\n- 2026-04-21 9:25 AM: family dinner at home\n- 2026-04-21 11:00 AM: meeting at work\n- 2026-04-26 8:40 AM: early school pickup\n- 2026-04-26 12:00 PM: call with mom\n- 2026-04-29 9:25 AM: drop-in hours at the office\n- 2026-05-01 10:10 AM: call to the insurance company\n- 2026-05-01 4:10 PM: visit with the neighbors\n- 2026-05-06 10:45 AM: routine lab work\n- 2026-05-07 11:30 AM: prescription pickup\n- 2026-05-09 11:30 AM: drop-in hours at the office\n- 2026-05-10 1:45 PM: walk with a neighbor\n- 2026-05-15 10:05 AM: drinks after work\n- 2026-05-15 4:25 PM: errand at the hardware store\n- 2026-05-16 8:00 AM: errand at the hardware store\n- 2026-05-21 2:20 PM: coffee with a coworker\n- 2026-05-26 8:35 AM: visit with the neighbors\n- 2026-05-26 12:25 PM: early school pickup\n- 2026-05-27 8:55 AM: weekly check-in call\n- 2026-05-28 10:50 AM: staff lunch\n- 2026-05-29 9:45 AM: video call with the team\n- 2026-05-29 12:25 PM: meetup at the gym\n- 2026-05-29 1:15 PM: family dinner at home\n- 2026-05-30 8:20 AM: dinner out\n- 2026-05-30 3:10 PM: visit with the neighbors\n- 2026-06-02 10:20 AM: errands in town\n- 2026-06-07 2:40 PM: call with mom\n- 2026-06-08 1:15 PM: movie with the kids\n- 2026-06-11 10:50 AM: lunch with a friend\n- 2026-06-13 12:30 PM: early school pickup\n- 2026-06-18 11:00 AM: routine lab work\n- 2026-06-18 2:10 PM: rescheduled standing meeting\n- 2026-06-19 4:25 PM: staff lunch\n- 2026-06-20 6:05 PM: rescheduled standing meeting\n- 2026-06-21 6:25 PM: early pickup for the kids\n- 2026-06-22 4:45 PM: prescription pickup\n- 2026-06-25 4:40 PM: friend coming over\n- 2026-06-28 3:35 PM: reminder to confirm the time\n- 2026-06-29 4:15 PM: short call with the landlord\n- 2026-07-01 12:55 PM: drinks after work\n- 2026-07-02 9:00 AM: package pickup at the counter\n- 2026-07-03 11:25 AM: drop-in hours at the office\n- 2026-07-08 5:15 PM: lunch with a friend\n- 2026-07-10 8:00 AM: walk with a neighbor\n- 2026-07-10 10:35 AM: package pickup at the counter\n- 2026-07-10 11:00 AM: walk with a neighbor\n- 2026-07-10 4:30 PM: walk with a neighbor\n- 2026-07-13 1:45 PM: catch-up call\n- 2026-07-18 9:20 AM: friend coming over\n- 2026-07-19 2:40 PM: drop-in hours at the office\n- 2026-07-21 6:10 PM: friend coming over\n- 2026-07-23 9:20 AM: friend coming over\n- 2026-07-23 2:55 PM: call to the insurance company\n- 2026-07-23 4:15 PM: staff lunch\n- 2026-07-25 6:25 PM: friend coming over\n- 2026-07-26 2:10 PM: drop-in hours at the office\n- 2026-07-27 2:45 PM: meeting at work\n- 2026-07-28 10:00 AM: drinks after work\n- 2026-07-30 9:50 AM: reminder to confirm the time\n- 2026-07-31 3:20 PM: early school pickup\n- 2026-08-01 6:00 PM: catch-up call\n- 2026-08-06 4:25 PM: lunch with a friend\n- 2026-08-07 3:15 PM: quick checkup\n- 2026-08-12 3:35 PM: early dismissal day\n- 2026-08-15 3:20 PM: stop by the bank\n- 2026-08-18 11:50 AM: movie with the kids\n- 2026-08-18 6:30 PM: coffee with a coworker\n- 2026-08-20 3:15 PM: appointment downtown\n- 2026-08-25 10:55 AM: lunch with a friend\n- 2026-08-26 10:35 AM: visit with the neighbors\n- 2026-08-31 8:35 AM: errands in town\n- 2026-08-31 6:25 PM: early school pickup\n- 2026-09-02 1:10 PM: errand at the hardware store\n- 2026-09-07 4:35 PM: video call with the team\n- 2026-09-09 9:15 AM: quick checkup\n- 2026-09-09 11:55 AM: game night at home\n- 2026-09-12 4:55 PM: walkthrough with the contractor\n- 2026-09-13 3:45 PM: meeting at work\n- 2026-09-18 8:05 AM: grocery pickup window\n- 2026-09-18 4:55 PM: game night at home\n- 2026-09-18 6:50 PM: paperwork drop-off\n- 2026-09-23 11:20 AM: appointment downtown\n- 2026-09-25 9:20 AM: game night at home\n- 2026-09-30 9:00 AM: reminder to confirm the time\n- 2026-09-30 10:55 AM: phone call with the school\n- 2026-09-30 11:10 AM: meetup at the gym\n- 2026-09-30 2:35 PM: errand at the hardware store\n- 2026-10-02 12:20 PM: call with mom\n- 2026-10-04 8:15 AM: catch-up call\n- 2026-10-07 10:30 AM: phone call with the school\n- 2026-10-10 1:45 PM: early dismissal day\n- 2026-10-11 9:20 AM: follow-up visit\n- 2026-10-12 3:35 PM: drop-in hours at the office\n- 2026-10-15 3:10 PM: stop at the clinic\n- 2026-10-18 1:20 PM: breakfast with the team\n- 2026-10-18 2:15 PM: appointment downtown\n- 2026-10-20 10:40 AM: family dinner at home\n- 2026-10-21 5:35 PM: errand at the hardware store\n- 2026-10-23 5:20 PM: weekly check-in call\n- 2026-10-28 12:40 PM: drop-in hours at the office\n- 2026-10-30 10:25 AM: walkthrough with the contractor\n- 2026-10-31 8:30 AM: early dismissal day\n- 2026-11-01 10:40 AM: call to the insurance company\n- 2026-11-03 3:25 PM: library book return\n- 2026-11-06 6:05 PM: routine lab work\n- 2026-11-08 10:00 AM: library book return\n- 2026-11-09 12:55 PM: coffee with a coworker\n- 2026-11-09 5:55 PM: visit to the office downtown\n- 2026-11-10 5:25 PM: library book return\n- 2026-11-11 4:55 PM: weekly check-in call\n- 2026-11-12 11:35 AM: ride to the airport\n- 2026-11-17 6:15 PM: breakfast with the team\n- 2026-11-18 10:10 AM: prescription pickup\n- 2026-11-18 3:00 PM: early dismissal day\n- 2026-11-23 11:15 AM: appointment downtown\n- 2026-11-25 5:20 PM: visit with the neighbors\n- 2026-11-26 11:25 AM: staff lunch\n- 2026-11-29 4:25 PM: early school pickup\n- 2026-12-02 2:20 PM: short call with the landlord\n- 2026-12-05 12:25 PM: quick checkup\n- 2026-12-07 3:40 PM: appointment downtown\n- 2026-12-09 11:25 AM: visit with the neighbors\n- 2026-12-09 5:20 PM: reminder to confirm the time\n- 2026-12-10 11:20 AM: breakfast with the team\n- 2026-12-13 8:15 AM: weekly check-in call\n- 2026-12-15 5:45 PM: paperwork drop-off\n- 2026-12-18 10:45 AM: prescription pickup\n- 2026-12-20 1:45 PM: errands in town\n- 2026-12-25 8:10 AM: walkthrough with the contractor\n- 2026-12-27 4:05 PM: movie with the kids\n- 2026-12-28 10:20 AM: lunch meeting\n- 2026-12-28 5:45 PM: walkthrough with the contractor\n- 2027-01-02 9:00 AM: short call with the landlord\n- 2027-01-03 12:10 PM: video call with the team\n- 2027-01-04 6:45 PM: appointment downtown\n- 2027-01-09 5:15 PM: grocery pickup window\n- 2027-01-10 3:25 PM: movie with the kids\n- 2027-01-15 1:25 PM: game night at home\n- 2027-01-16 11:25 AM: drop-in hours at the office\n- 2027-01-17 9:40 AM: lunch with a friend\n- 2027-01-18 5:40 PM: walk with a neighbor\n- 2027-01-23 5:15 PM: family dinner at home\n- 2027-01-28 12:30 PM: lunch with a friend\n- 2027-01-30 5:15 PM: dinner out\n- 2027-01-31 8:25 AM: rescheduled standing meeting\n- 2027-01-31 10:30 AM: early dismissal day\n- 2027-02-02 2:25 PM: package pickup at the counter\n- 2027-02-04 4:35 PM: drop-in hours at the office\n- 2027-02-05 12:05 PM: ride to the airport\n- 2027-02-10 10:25 AM: meetup at the gym\n- 2027-02-11 9:45 AM: dinner out\n- 2027-02-16 11:25 AM: quick checkup\n- 2027-02-17 2:45 PM: video call with the team\n- 2027-02-18 1:50 PM: weekly check-in call\n- 2027-02-18 6:25 PM: call to the insurance company\n- 2027-02-20 5:30 PM: call with mom\n- 2027-02-21 1:10 PM: errands in town\n- 2027-02-21 1:55 PM: quick checkup\n- 2027-02-22 5:15 PM: rescheduled standing meeting\n- 2027-02-27 11:20 AM: playdate at the park\n- 2027-02-28 12:50 PM: package pickup at the counter\n- 2027-03-03 1:40 PM: walkthrough with the contractor\n- 2027-03-05 11:20 AM: early pickup for the kids\n- 2027-03-08 5:00 PM: video call with the team\n- 2027-03-13 4:05 PM: appointment downtown\n- 2027-03-14 11:50 AM: grocery pickup window\n- 2027-03-14 3:35 PM: lunch with a friend\n- 2027-03-14 5:30 PM: visit with the neighbors\n- 2027-03-19 3:40 PM: stop at the clinic\n- 2027-03-19 4:50 PM: movie with the kids\n- 2027-03-20 9:35 AM: grocery pickup window\n- 2027-03-20 9:45 AM: errand at the hardware store\n- 2027-03-20 2:50 PM: drinks after work\n- 2027-03-25 12:30 PM: movie with the kids\n- 2027-03-27 10:35 AM: call with mom\n- 2027-03-30 12:45 PM: walk with a neighbor\n- 2027-03-31 10:20 AM: routine lab work\n- 2027-04-05 8:40 AM: breakfast with the team\n- 2027-04-05 1:35 PM: appointment downtown\n- 2027-04-07 4:15 PM: movie with the kids\n- 2027-04-09 6:35 PM: staff lunch\n- 2027-04-10 5:25 PM: drop-in hours at the office\n- 2027-04-15 12:05 PM: catch-up call\n- 2027-04-18 8:10 AM: lunch meeting\n- 2027-04-21 9:10 AM: walk with a neighbor\n- 2027-04-26 9:25 AM: weekly check-in call\n- 2027-04-27 9:00 AM: carpool turn\n- 2027-05-02 9:35 AM: lunch meeting\n- 2027-05-03 8:45 AM: appointment downtown\n- 2027-05-06 9:20 AM: library book return\n- 2027-05-06 4:25 PM: paperwork drop-off\n- 2027-05-08 9:25 AM: drop-in hours at the office\n- 2027-05-09 2:45 PM: reminder to confirm the time\n- 2027-05-10 11:25 AM: game night at home\n- 2027-05-13 11:45 AM: meetup at the gym\n- 2027-05-14 11:50 AM: drinks after work\n- 2027-05-17 10:30 AM: phone call with the school\n- 2027-05-19 12:05 PM: catch-up call\n- 2027-05-20 4:20 PM: weekly check-in call\n- 2027-05-21 6:20 PM: drop-in hours at the office\n- 2027-05-22 11:25 AM: stop by the bank\n- 2027-05-25 4:25 PM: video call with the team\n- 2027-05-26 3:05 PM: stop at the clinic\n- 2027-05-28 11:45 AM: rescheduled standing meeting\n- 2027-05-31 2:00 PM: dinner out\n- 2027-06-02 4:50 PM: call to the insurance company\n- 2027-06-04 4:50 PM: walk with a neighbor\n- 2027-06-05 1:20 PM: phone call with the school\n- 2027-06-06 9:40 AM: routine lab work",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n- tamale pie\n  - Batch cost: $97.00\n  - Secret ingredient: mustard powder\n  - Cookware: loaf pan\n  - Last made: 2024-11-10\n- minestrone\n  - Occasion: anniversary dinner\n  - Secret ingredient: dried mushrooms\n  - Source: old magazine clipping\n- sloppy joes\n  - Serves: 10\n  - Last made: 2025-12-08\n  - Batch cost: $78.95\n  - Pairs with: buttered egg noodles\n- frybread\n  - Serves: 8\n  - Batch cost: $10.50\n- falafel wraps\n  - Batch cost: $118.49\n  - Source: recipe exchange at the laundromat\n  - Serves: 9\n  - Cookware: double boiler\n- carrot cake\n  - Secret ingredient: chipotle in adobo\n  - Source: farmers market vendor\n  - Last made: 2024-07-08\n  - Pairs with: hot sauce on the side\n- pierogi filling\n  - Last made: 2024-12-23\n  - Serves: 6\n  - Occasion: Easter brunch\n- oxtail stew\n  - Secret ingredient: smoked paprika\n  - Source: high school home ec binder\n  - Pairs with: vanilla ice cream\n  - Last made: 2024-06-07",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n- Midnight Griddle\n  - Cuisine: Japanese izakaya\n  - Usual order: ropa vieja\n  - Typical bill: $107.50\n- Borscht and Blini\n  - Location: mountain pass pullout\n  - Good for: first dates\n  - Cuisine: Ethiopian\n- Shawarma Station\n  - Good for: breakfast after church\n  - Last visit: 2025-06-07\n  - Typical bill: $22.00\n  - Phone: 555-0107\n- Mole Poblano House\n  - Usual order: jollof with goat\n  - Location: historic square downtown\n  - Last visit: 2024-10-18\n  - Typical bill: $42.00\n- Harvest Moon Vegan Deli\n  - Usual order: gyro and lemon potatoes\n  - Typical bill: $10.50\n- Buttermilk Junction\n  - Cuisine: Cantonese\n  - Typical bill: $44.49\n  - Ask for: drive-up window\n- Twin Pines Truck Stop Grill\n  - Good for: solo meal at the counter\n  - Phone: 555-0196\n- Blue Plate on Maine Street\n  - Last visit: 2024-08-01\n  - Cuisine: Midwestern supper club\n  - Ask for: window seat facing the river\n  - Good for: celebrating a promotion\n- Wildflower Tea Room\n  - Location: farmers market pavilion\n  - Cuisine: Peruvian\n- Dragonfly Thai Kitchen\n  - Last visit: 2024-03-24\n  - Good for: kids who are picky\n- Hacienda Girasol\n  - Location: university district\n  - Usual order: drunken noodles\n  - Cuisine: Greek\n- Baklava and Bean\n  - Phone: 555-0146\n  - Ask for: round table for eight\n- Peking Lantern Express\n  - Last visit: 2025-10-28\n  - Phone: 555-0153\n  - Ask for: long communal table\n- Hogwallow Rib Joint\n  - Phone: 555-0143\n  - Last visit: 2025-04-20\n  - Typical bill: $131.50\n  - Usual order: lomo saltado\n- Rusty Anchor Fish Fry\n  - Phone: 555-0166\n  - Good for: road trip stop\n  - Usual order: soup of the day and a grilled cheese\n  - Ask for: table near the fireplace\n- Arepa Avenue\n  - Usual order: doner plate\n  - Good for: anniversary splurge\n  - Location: beach road by the pier\n- Sakura Bento Stop\n  - Usual order: fried catfish basket\n  - Good for: brunch with friends\n  - Phone: 555-0170\n  - Last visit: 2025-04-27\n- Lemongrass Porch\n  - Phone: 555-0108\n  - Good for: holiday reservations\n  - Typical bill: $152.50\n  - Ask for: bench outside while waiting\n- Frybread Stand\n  - Typical bill: $151.99\n  - Ask for: table away from the speakers\n  - Last visit: 2025-12-21\n- Olive Branch Meze\n  - Location: corner of Ninth and Alder\n  - Usual order: two eggs over easy with hash browns\n  - Phone: 555-0105\n  - Typical bill: $92.95\n- Copper Ladle\n  - Typical bill: $35.95\n  - Last visit: 2025-12-30\n- Casbah Corner\n  - Location: truck stop off the interstate\n  - Usual order: lobster roll and chowder\n  - Typical bill: $36.00\n  - Ask for: stool at the end of the bar\n- Sweetgrass Supper Club\n  - Ask for: corner booth by the window\n  - Last visit: 2025-05-06\n- Stuffed Pepper\n  - Good for: hangover cure\n  - Cuisine: wood-fired pizza\n  - Ask for: standing ledge by the door\n  - Last visit: 2024-12-14",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2026-01-26 | review of last week's lesson material | 55 |\n| 2026-01-27 | quick warm-up | 40 |\n| 2026-01-27 | practice before dinner | 65 |\n| 2026-01-28 | run-through with mistakes | 85 |\n| 2026-01-29 | run-through of the usual set | 15 |\n| 2026-01-29 | finger warm-ups | 85 |\n| 2026-01-30 | finger warm-ups | 40 |\n| 2026-01-30 | slow practice with clean notes | 50 |\n| 2026-01-30 | practice before dinner | 5 |\n| 2026-01-30 | review of last week's lesson material | 10 |\n| 2026-01-31 | lazy practice | 20 |\n| 2026-01-31 | slow practice with clean notes | 75 |\n| 2026-02-01 | half session with interruptions | 75 |\n| 2026-02-02 | longer weekend practice | 20 |\n| 2026-02-03 | lazy practice | 80 |\n| 2026-02-03 | rhythm clapping | 50 |\n| 2026-02-03 | next page of the technique book | 90 |\n| 2026-02-04 | old pieces from memory | 35 |\n| 2026-02-04 | listening back to my own playing | 85 |\n| 2026-02-06 | listening back to my own playing | 15 |",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n## 2026-01-26\n- garage sale finds\n\n## 2026-01-27\n- souvenir magnet\n\n## 2026-01-28\n- soup and salad lunch\n\n## 2026-01-29\n- cash for the weekend\n\n## 2026-01-31\n- cat litter\n- sandwich at the deli\n- breakfast at the diner\n- school supplies\n- sandwich at the deli\n\n## 2026-02-01\n- bottled water for the game\n- dinner out with the check split\n\n## 2026-02-02\n- donuts for the crew\n\n## 2026-02-04\n- cash for the weekend\n- donuts for the crew\n- odds and ends from the drugstore\n- printer paper and ink\n\n## 2026-02-06\n- burger and a shake\n- souvenir magnet",
+  "weekend-projects.md": "# Weekend Projects\nProjects I work on in my spare time and their details.\n\n- toy chest for the grandkids\n  - Spent so far: $68.95\n  - Next step: price out the cheaper option\n- Halloween yard display\n  - Tool needed: trowel and float\n  - Started: 2025-10-16\n  - Materials from: estate sale haul\n- pond liner\n  - Target date: 2026-11-14\n  - Materials from: auto parts counter\n  - Next step: clear out the work area\n  - Helper: volunteer crew from church\n- greenhouse from old windows\n  - Next step: rent the trailer\n  - Target date: 2026-07-21\n  - Tool needed: stud finder\n- emergency go-bag\n  - Tool needed: hammer drill\n  - Spent so far: $158.95\n  - Started: 2025-10-11\n  - Blocked by: backordered part\n- dining table refinish\n  - Started: 2025-11-12\n  - Spent so far: $31.00\n  - Materials from: quarry\n- dryer vent cleaning\n  - Started: 2024-11-17\n  - Materials from: farm supply\n- Christmas lights timer\n  - Started: 2024-08-20\n  - Blocked by: daylight ends too early\n  - Materials from: classified ad pickup"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-07T12:34",
+   "block": "add-event-tomorrow",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "second-language",
+   "intent": "The user has this appointment tomorrow: family reunion at the lake, at 2:40 PM. They say \"tomorrow\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "reunion",
+    "tomorrow",
+    [
+     "2:40 pm",
+     "2:40pm",
+     "2:40 p.m."
+    ]
+   ],
+   "avoid": [
+    "calendar.md"
+   ],
+   "fixed": false,
+   "text": "Tomorrow at 2:40 PM we have family reunion at the lake, so quickly it came.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "calendar.md",
+     "has": [
+      "reunion"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-02-08",
+     "w": 2,
+     "file": "calendar.md",
+     "has": [
+      "reunion",
+      "2026-02-08"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 2:40 PM",
+     "w": 1,
+     "file": "calendar.md",
+     "has": [
+      "reunion",
+      "2:40 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of calendar.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "calendar.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "calendar.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 day"
+    },
+    {
+     "call": "append calendar.md",
+     "body": "- 2026-02-08 2:40 PM: family reunion at the lake"
+    },
+    {
+     "echo": "Saved to your calendar: family reunion at the lake, Sunday 2026-02-08 at 2:40 PM."
+    }
+   ],
+   "plain": "I have family reunion at the lake tomorrow at 2:40 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-07T12:40",
+   "block": "log-metric",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "second-language",
+   "intent": "The user's weigh-in today came to 139.8 lb. They want today's reading recorded with the earlier ones, in a table of dates and numbers. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "139.8"
+    ]
+   ],
+   "avoid": [
+    "body-weight.md"
+   ],
+   "fixed": false,
+   "text": "Stepped on scale today and it shows 139.8 lb.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "body-weight.md",
+     "has": [
+      "2026-02-07",
+      "139.8"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of body-weight.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "body-weight.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "body-weight.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append body-weight.md",
+     "body": "| 2026-02-07 | 139.8 |"
+    },
+    {
+     "echo": "Saved to your body weight: 139.8 lb."
+    }
+   ],
+   "plain": "Today's weigh-in: 139.8 lb.",
+   "worded": true
+  }
+ ]
+}

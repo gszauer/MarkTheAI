@@ -1,0 +1,98 @@
+{
+ "id": "m300-515",
+ "now": "2026-12-21T14:02",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "s_order"
+  ],
+  "person": "Nell, a sound engineer living in a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "stanage-trip.md": "# Stanage with Bea\nMy plan for a day on the gritstone with Bea between Christmas and New Year.\n\n## Getting there\n- Meet Bea at Hathersage station at 9:20 AM on 2026-12-29.\n- Check the forecast over tea and go to the Foundry if the grit is wet.\n- Leave the boat key with Mo so she can check the stove while I'm away.\n\n## In the bag\n- Bea has the rope and rack; bring my harness, helmet and shoes.\n- Fill the red flask with ginger tea and pack two cheese rolls.\n- Bring the little recorder with its furry cover for a minute of wind through the heather.",
+  "panto-mix.md": "# Panto mix\nNotes from the dress rehearsal at the Lantern Theatre.\n\n- Back off the bell under Dot's first line.\n- Spare mic batteries are in the blue tin by the desk.\n- Ask Javed whether he wants the thunder before or after the door shuts.\n- Send Dot a clean copy of the lullaby.",
+  "boat-curtains.md": "# Boat curtains\nMeasurements and fabric notes for the curtains above my bunk.\n\n- The brass rail is sixty-eight centimetres wide.\n- Use the yellow ticking from Aunt Sal's sewing box.\n- Put the old lining aside to see if it can be reused.\n- Sew a tab at the bottom so the curtain stays put when the boat rocks."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T14:02",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Stanage page with Bea, can you put the packing list at the top, before the travel plans?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "stanage-trip.md has 6 list and table lines",
+     "w": 2,
+     "file": "stanage-trip.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "stanage-trip.md",
+     "patterns": [
+      "^\\s*#{1,3}\\s*In\\ the\\ bag\\s*$",
+      "^\\s*[-*+]\\s+Bea\\ has\\ the\\ rope\\ and\\ rack;\\ bring\\ my\\ harness,\\ helmet\\ and\\ shoes\\.\\s*$",
+      "^\\s*[-*+]\\s+Fill\\ the\\ red\\ flask\\ with\\ ginger\\ tea\\ and\\ pack\\ two\\ cheese\\ rolls\\.\\s*$",
+      "^\\s*[-*+]\\s+Bring\\ the\\ little\\ recorder\\ with\\ its\\ furry\\ cover\\ for\\ a\\ minute\\ of\\ wind\\ through\\ the\\ heather\\.\\s*$",
+      "^\\s*#{1,3}\\s*Getting\\ there\\s*$",
+      "^\\s*[-*+]\\s+Meet\\ Bea\\ at\\ Hathersage\\ station\\ at\\ 9:20\\ AM\\ on\\ 2026\\-12\\-29\\.\\s*$",
+      "^\\s*[-*+]\\s+Check\\ the\\ forecast\\ over\\ tea\\ and\\ go\\ to\\ the\\ Foundry\\ if\\ the\\ grit\\ is\\ wet\\.\\s*$",
+      "^\\s*[-*+]\\s+Leave\\ the\\ boat\\ key\\ with\\ Mo\\ so\\ she\\ can\\ check\\ the\\ stove\\ while\\ I'm\\ away\\.\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "stanage-trip.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read stanage-trip.md"
+    },
+    {
+     "call": "replace stanage-trip.md 8-12"
+    },
+    {
+     "call": "insert stanage-trip.md 2",
+     "body": "\n## In the bag\n- Bea has the rope and rack; bring my harness, helmet and shoes.\n- Fill the red flask with ginger tea and pack two cheese rolls.\n- Bring the little recorder with its furry cover for a minute of wind through the heather."
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

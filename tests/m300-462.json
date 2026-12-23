@@ -1,0 +1,110 @@
+{
+ "id": "m300-462",
+ "now": "2027-02-12T11:08",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-list",
+  "sub": "plain",
+  "person": "a bus mechanic in a suburb",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "cabin-packing.md": "# Cabin packing\nWhat I’m taking to my sister Lena’s cabin at Lake Kittamaqundi this weekend.\n\n- Wool socks\n- Toothbrush\n- Phone charger\n- Deck of cards\n- Spare pillow",
+  "depot-notes.md": "# Depot notes\nThings I want to remember from my shifts at the Oakridge bus depot.\n\n- 2027-02-09: Jules moved the long sockets to the second drawer in bay 3.\n- 2027-02-10: Bus 218 is back on the school route.\n- 2027-02-11: The side door sticks when it’s cold.\n- 2027-02-12: Mo covered the early shift while I was at the dentist."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-12T11:08",
+   "block": "markdown-ramble-list",
+   "level": 2,
+   "text": "The last bus was out of my bay by 3:40 PM for once and I still managed to spend twenty minutes talking to Mo by the time clock. Anyway for Lena’s cabin tomorrow I’m taking the blue thermos because her kettle takes forever, and I’ll need my headlamp for that bit between the porch and the lake. She sent me a picture of the lake this morning and it looked like somebody had erased the other side. Oh and the crossword book is coming with me, I want to see if we can finally get through a Sunday one without calling Dad. Really glad I’m not the one opening up the depot on Monday.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Blue thermos: on the list as a line of its own",
+     "w": 3,
+     "file": "cabin-packing.md",
+     "has": [
+      "thermos"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "Headlamp: on the list as a line of its own",
+     "w": 3,
+     "file": "cabin-packing.md",
+     "has": [
+      "headlamp"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "Crossword book: on the list as a line of its own",
+     "w": 3,
+     "file": "cabin-packing.md",
+     "has": [
+      "crossword"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing else was added to the list",
+     "w": 2,
+     "file": "cabin-packing.md",
+     "re": "^\\s*[-*]\\s",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was on the list is still there",
+     "w": 3,
+     "file": "cabin-packing.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "cabin-packing.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read cabin-packing.md"
+    },
+    {
+     "call": "append cabin-packing.md",
+     "body": "- Blue thermos\n- Headlamp\n- Crossword book"
+    },
+    {
+     "echo": "Added them to the list."
+    }
+   ]
+  }
+ ]
+}

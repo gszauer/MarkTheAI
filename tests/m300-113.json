@@ -1,0 +1,341 @@
+{
+ "id": "m300-113",
+ "seed": 185836345,
+ "now": "2027-09-20T11:32",
+ "plan": {
+  "trap": "same-first-name",
+  "voice": "rushed",
+  "start_files": 4,
+  "length": 15,
+  "n_steps": 4,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "home-repairs",
+   "people",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "doctor-visit.md": "# Doctor visit\nTopics to cover at the doctor's office.\n\n- [ ] stretching routine\n- [x] medical leave paperwork\n- [ ] toenail fungus\n- [ ] shingles vaccine\n- [ ] school immunization record\n- [ ] daily water goal\n- [x] itchy scalp\n- [ ] jet lag tips",
+  "home-repairs.md": "# Home repairs\nThings around the house that need fixing.\n\n1. pull weeds along foundation\n2. oil garden shears\n3. add felt pads to chair legs\n4. replace stove burner drip pans\n5. replace house numbers\n6. paint front door\n7. restock spare fuses\n8. trim tree branch over roof\n9. clean ceiling vents\n10. sharpen mower blade\n11. reglue loose wallpaper seam\n12. hang new curtain rod in den\n13. clean bathroom fan grille",
+  "people.md": "# People\nFacts about friends, family and other people I know.\n\n## Jalen\n- Works as: retired postal carrier\n- Hobby: genealogy\n- Lives in: Hilo\n\n## Domingo\n- Birthday: February 7\n- Allergic to: grass pollen\n- Works as: stay-at-home dad\n- Lives in: Fresno\n\n## Kaylee\n- Hobby: beekeeping\n- Birthday: June 13\n\n## Etienne\n- Lives in: Laredo\n- Birthday: April 19\n\n## Rosario\n- Phone: 555-0119\n- Favorite food: dumplings\n- Met at: roller rink\n\n## Gianna\n- Met at: trivia night\n- Favorite food: smoked brisket\n\n## Lloyd\n- Favorite food: ramen\n- Allergic to: nickel\n- Birthday: September 17\n\n## Marcelo\n- Met at: neighborhood block party\n- Hobby: vintage motorcycles\n- Allergic to: dairy\n- Phone: 555-0199\n\n## Jeffrey\n- Birthday: October 20\n- Favorite food: spam musubi\n- Hobby: snowshoeing\n- Allergic to: sulfa drugs\n\n## Jaxon Montoya\n- Lives in: Providence\n- Works as: air traffic controller\n- Hobby: karaoke\n\n## Athena\n- Birthday: April 22\n- Allergic to: feathers\n\n## Norman\n- Works as: wedding photographer\n- Favorite food: pot roast\n- Allergic to: cat dander\n\n## Broderick\n- Phone: 555-0149\n- Birthday: August 10\n- Hobby: embroidery\n- Works as: dairy farmer\n\n## Jonah\n- Met at: graduate seminar\n- Allergic to: ragweed\n- Lives in: Wichita\n- Hobby: long-distance cycling\n\n## Wendy\n- Lives in: Des Moines\n- Phone: 555-0126\n\n## Jaxon Kovalenko\n- Hobby: thrift store hunting\n- Phone: 555-0144\n- Allergic to: codeine\n\n## Lourdes\n- Birthday: October 25\n- Phone: 555-0192\n- Favorite food: lamb biryani\n- Lives in: Boise",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n1. series about wildfire smokejumpers\n2. documentary about the postal service\n3. drama about a lottery winner\n4. survival series in the Rockies\n5. comedy about a substitute teacher\n6. drama about a jazz pianist\n7. show about flea market finds\n8. survival series in the Rockies\n9. drama about a border town\n10. comedy about summer lifeguards\n11. nature documentary on the Serengeti\n12. documentary about street food\n13. series about wildfire smokejumpers\n14. thriller about a stolen painting\n15. series about a vet clinic\n16. romance set in a bookstore"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-20T11:32",
+   "block": "lookup-fact",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "rushed",
+   "intent": "The user asks for one fact that is written in the file people.md: Jaxon's works as. They do not know the answer.",
+   "include": [
+    "Jaxon",
+    "people.md"
+   ],
+   "avoid": [
+    "air traffic controller"
+   ],
+   "fixed": false,
+   "text": "need it quick: open people.md, find Jaxon, tell me what's under works as. thx",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right answer",
+     "w": 3,
+     "has": [
+      "controller"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Which Jaxon do you mean: Jaxon Montoya or Jaxon Kovalenko?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "search Jaxon Montoya"
+    },
+    {
+     "echo": "Jaxon's works as: air traffic controller."
+    }
+   ],
+   "if_asked": "Jaxon Montoya.",
+   "plain": "What is Jaxon's works as according to people.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-20T12:51",
+   "block": "dedupe-list",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "rushed",
+   "intent": "The user has noticed that some of their titles are written down more than once and wants each kept only once. They do not say which ones. They refer to the file to-watch.md.",
+   "include": [
+    [
+     "twice",
+     "duplicate",
+     "double",
+     "more than once"
+    ],
+    "to-watch.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "dedupe to-watch.md pls, some titles are in there twice, keep one of each",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the list holds this only once: survival series in the Rockies",
+     "w": 3,
+     "file": "to-watch.md",
+     "has": [
+      "survival"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "the list holds this only once: series about wildfire smokejumpers",
+     "w": 3,
+     "file": "to-watch.md",
+     "has": [
+      "smokejumpers"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "no other item was lost",
+     "w": 3,
+     "guard": true,
+     "file": "to-watch.md",
+     "has": [
+      [
+       "documentary about the postal service",
+       "drama about a lottery winner",
+       "comedy about a substitute teacher",
+       "drama about a jazz pianist",
+       "show about flea market finds",
+       "drama about a border town",
+       "comedy about summer lifeguards",
+       "nature documentary on the Serengeti",
+       "documentary about street food",
+       "thriller about a stolen painting",
+       "series about a vet clinic",
+       "romance set in a bookstore"
+      ]
+     ],
+     "min": 12,
+     "max": 12
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "to-watch.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "read to-watch.md"
+    },
+    {
+     "call": "replace to-watch.md 4-19",
+     "body": "1. series about wildfire smokejumpers\n2. documentary about the postal service\n3. drama about a lottery winner\n4. survival series in the Rockies\n5. comedy about a substitute teacher\n6. drama about a jazz pianist\n7. show about flea market finds\n8. drama about a border town\n9. comedy about summer lifeguards\n10. nature documentary on the Serengeti\n11. documentary about street food\n12. thriller about a stolen painting\n13. series about a vet clinic\n14. romance set in a bookstore"
+    },
+    {
+     "echo": "Removed the duplicates from your to watch: survival series in the Rockies, series about wildfire smokejumpers. Each is there once now."
+    }
+   ],
+   "plain": "Some of my titles are written down twice in to-watch.md. Each should be there only once.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-20T13:13",
+   "block": "format-limit",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "rushed",
+   "intent": "The user asks which questions are still open (not ticked off) on their list of questions for the doctor, and says the answer must come in one sentence. They do not name any of the questions. They refer to the file doctor-visit.md.",
+   "include": [
+    [
+     "one sentence",
+     "single sentence"
+    ],
+    "doctor-visit.md"
+   ],
+   "avoid": [
+    "immunization",
+    "shingles",
+    "toenail"
+   ],
+   "fixed": false,
+   "text": "pls list the questions still open in doctor-visit.md, one sentence only, no time",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "immunization",
+      "shingles",
+      "toenail"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the open items come in one sentence, not as a list",
+     "w": 3,
+     "has": [
+      "immunization",
+      "shingles",
+      "toenail"
+     ],
+     "not_re": "\\n\\s*\\S|(?m:^\\s*(?:[-*\u2022]|\\d+[.)])\\s+)|[.!?][\\\"')\\]]*\\s+\\S"
+    },
+    {
+     "type": "reply",
+     "desc": "the ticked item is not listed as open",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*medical\\ leave"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read doctor-visit.md"
+    },
+    {
+     "echo": "Still open: stretching routine, toenail fungus, shingles vaccine, school immunization record, daily water goal and jet lag tips."
+    }
+   ],
+   "plain": "Which questions are still open on doctor-visit.md? Give me the answer in one sentence.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-20T14:19",
+   "block": "lookup-absent-entry",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "rushed",
+   "intent": "The user asks whether this repair is written down: fix low water pressure in shower. It is not, and the user does not know that. They only ask; they do not ask for it to be added. The place to look is their home repairs (described in words, not by file name).",
+   "include": [
+    "water pressure"
+   ],
+   "avoid": [
+    "home-repairs.md"
+   ],
+   "fixed": false,
+   "text": "could you check my home repairs list rly quick, is fix low water pressure in shower on there? thx",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the entry is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search water pressure"
+    },
+    {
+     "echo": "I don't see fix low water pressure in shower in your home repairs."
+    }
+   ],
+   "plain": "Do I have fix low water pressure in shower written down in my home repairs?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

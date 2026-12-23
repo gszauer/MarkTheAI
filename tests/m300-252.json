@@ -1,0 +1,314 @@
+{
+ "id": "m300-252",
+ "seed": 2116796684,
+ "now": "2027-10-27T16:00",
+ "plan": {
+  "trap": "archive-twin",
+  "voice": "precise",
+  "start_files": 10,
+  "length": 15,
+  "n_steps": 4,
+  "actual_files": 11,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "home-reference",
+   "home-repairs",
+   "learning-goals",
+   "people",
+   "plants",
+   "reading-list",
+   "running",
+   "tech-setup",
+   "work-log"
+  ]
+ },
+ "files": {
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2027-10-28 8:45 AM: call to the insurance company\n- 2027-10-28 4:55 PM: movie with the kids\n- 2027-10-29 8:35 AM: early pickup for the kids\n- 2027-10-31 1:45 PM: stop by the bank\n- 2027-11-01 9:05 AM: flu shot at the pharmacy\n- 2027-11-01 11:25 AM: library book return\n- 2027-11-06 4:40 PM: library book return\n- 2027-11-06 5:30 PM: early dismissal day\n- 2027-11-08 9:25 AM: ride to the airport\n- 2027-11-09 12:05 PM: phone call with the school\n- 2027-11-10 10:15 AM: playdate at the park\n- 2027-11-10 4:30 PM: quick checkup\n- 2027-11-11 9:10 AM: dinner out\n- 2027-11-16 6:50 PM: game night at home\n- 2027-11-17 12:55 PM: catch-up call\n- 2027-11-19 3:55 PM: early dismissal day\n- 2027-11-20 6:30 PM: meeting at work\n- 2027-11-21 1:20 PM: quick checkup\n- 2027-11-23 9:50 AM: early pickup for the kids\n- 2027-11-23 2:25 PM: walk with a neighbor\n- 2027-11-28 1:30 PM: lunch meeting\n- 2027-11-30 10:35 AM: visit with the neighbors\n- 2027-12-05 11:05 AM: routine lab work\n- 2027-12-06 10:30 AM: family dinner at home\n- 2027-12-08 9:20 AM: package pickup at the counter\n- 2027-12-11 2:50 PM: game night at home\n- 2027-12-16 3:00 PM: movie with the kids\n- 2027-12-21 5:05 PM: lunch with a friend\n- 2027-12-21 5:55 PM: ride to the airport\n- 2027-12-22 3:30 PM: early dismissal day",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Phone case**\nRugged one with the card slot\n\n**Dark mode**\nFollows the time of day\n\n**Earbuds**\nCharge on Mondays\n\n**Thumb drives**\nSmall tin in the desk\n\n**Mouse pad**\nExtended desk mat\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Map app**\nAvoids tolls by default\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Old phone**\nWiped and kept in the drawer\n\n**Font size**\nOne step larger than default\n\n**Keyboard layout**\nUS English\n\n**Tripod**\nHall closet floor\n\n**Charging station**\nNightstand, three-port brick\n\n**TV picture mode**\nMovie mode, motion smoothing turned off",
+  "home-repairs-old.md": "# Home repairs (old)\nArchived repairs from 2026. No longer in use.\n\n- [ ] 2027-11-10: replace broken toilet paper holder\n- [ ] 2027-12-02: tighten loose curtain bracket\n- [ ] 2027-11-18: replace broken blind slats\n- [ ] 2027-11-22: repaint rusty handrail\n- [ ] 2027-11-13: replace stove burner drip pans\n- [ ] 2027-11-15: clean ceiling vents\n- [ ] 2027-11-23: fill nail holes in bedroom wall\n- [ ] 2027-12-02: repaint garden bench\n- [x] 2027-11-12: sharpen mower blade\n- [x] 2027-12-02: trim tree branch over roof\n- [ ] 2027-12-01: replace trash can lid",
+  "home-repairs.md": "# Home repairs\nThings around the house that need fixing.\n\n- [x] 2027-11-10: replace broken toilet paper holder\n- [ ] 2027-12-02: clean patio furniture\n- [ ] 2027-11-06: repair pool pump timer\n- [x] 2027-11-17: tighten loose coat rack\n- [x] 2027-11-16: replace kitchen sink sprayer\n- [ ] 2027-12-06: replace cracked flowerpot\n- [x] 2027-11-05: repaint garden bench\n- [x] 2027-11-18: restock spare fuses\n- [ ] 2027-11-15: replace cracked soap dish\n- [x] 2027-11-19: reglue loose wallpaper seam\n- [ ] 2027-11-02: rehang fallen pantry shelf\n- [ ] 2027-11-08: replace laundry room light cover\n- [x] 2027-11-04: tighten loose bed frame bolts\n- [ ] 2027-11-08: replace broken light switch plate\n- [ ] 2027-11-09: replace shower curtain rod\n- [ ] 2027-11-23: sand rough spot on banister\n- [ ] 2027-12-02: clean bathroom fan grille\n- [ ] 2027-11-21: sharpen mower blade",
+  "hours.md": "# Hours\nRecord of work hours and what they went to.\n\n- 2027-10-11 8:40 AM: planning for tomorrow, 4.0 hr\n- 2027-10-11 12:20 PM: loading and unloading, 0.5 hr\n- 2027-10-11 1:00 PM: small fixes, 7.5 hr\n- 2027-10-11 1:15 PM: small jobs while waiting on parts, 4.0 hr\n- 2027-10-11 8:20 PM: reading and research, 4.0 hr\n- 2027-10-12 2:05 PM: team meeting, 6.0 hr\n- 2027-10-12 6:40 PM: training a new coworker, 0.5 hr\n- 2027-10-13 3:45 PM: voicemail and callbacks, 2.5 hr\n- 2027-10-13 8:10 PM: project check-in, 1.0 hr\n- 2027-10-15 5:20 PM: help for a coworker, 4.0 hr\n- 2027-10-16 7:15 PM: status update to the team, 3.5 hr\n- 2027-10-17 7:15 AM: follow-up emails, 3.5 hr\n- 2027-10-17 7:55 AM: general maintenance, 7.5 hr\n- 2027-10-17 11:05 AM: routine tasks on the early shift, 3.5 hr\n- 2027-10-17 9:40 PM: brainstorming session, 1.0 hr\n- 2027-10-18 7:25 PM: quick fixes around the site, 3.0 hr\n- 2027-10-19 6:30 PM: meetings most of the afternoon, 8.0 hr\n- 2027-10-20 9:00 AM: email catch-up, 2.5 hr\n- 2027-10-20 11:10 AM: general maintenance, 7.0 hr\n- 2027-10-21 9:40 AM: wrap-up and notes for the next shift, 7.0 hr\n- 2027-10-23 10:30 PM: supply run, 8.0 hr\n- 2027-10-24 9:35 AM: routine rounds, 7.0 hr\n- 2027-10-26 1:00 PM: filing and paperwork, 5.5 hr\n- 2027-10-26 9:50 PM: routine tasks on the early shift, 3.0 hr",
+  "people-i-know.md": "# People I Know\nOne section per person with the facts I want to remember.\n\n- Alice\n  - Lives in: Chattanooga\n  - Met at: online knitting forum\n  - Works as: air traffic controller\n- Katerina\n  - Allergic to: adhesive bandages\n  - Phone: 555-0137\n  - Lives in: Bozeman\n- Brayden\n  - Phone: 555-0152\n  - Lives in: Flagstaff\n  - Hobby: metal detecting\n- Galina\n  - Birthday: March 18\n  - Favorite food: dumplings\n- Victoria\n  - Works as: union electrician\n  - Hobby: long-distance cycling\n  - Phone: 555-0100\n- Claudia\n  - Lives in: Asheville\n  - Hobby: salsa dancing\n  - Favorite food: peach cobbler\n- Melinda\n  - Works as: real estate appraiser\n  - Allergic to: soy\n  - Hobby: watercolor painting\n- Ingrid\n  - Favorite food: pierogi\n  - Lives in: Des Moines\n  - Phone: 555-0182",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- zinnias\n  - Paid: $180.50\n  - Location: stair landing\n  - Pot: cedar planter box\n- marigolds\n  - Last repotted: 2026-12-25\n  - Paid: $74.95\n- creeping thyme\n  - Location: hanging basket by the back door\n  - Last repotted: 2027-09-25\n- milkweed\n  - Last repotted: 2026-03-30\n  - Paid: $46.49\n  - Pot: plain terracotta\n- sage\n  - Trouble: refuses to bloom\n  - Location: along the driveway\n  - Got it from: feed store spring delivery\n- barrel cactus\n  - Next feeding: 2028-11-03\n  - Last repotted: 2027-01-19\n  - Watering: every two weeks with distilled water\n- crape myrtle\n  - Watering: deep soak every Friday\n  - Next feeding: 2028-02-18\n- agave\n  - Pot: speckled green jardiniere\n  - Paid: $158.50\n  - Last repotted: 2027-05-04\n  - Got it from: division from my sister\n- collard greens row\n  - Watering: sprinkler zone four\n  - Pot: wooden crate\n  - Last repotted: 2026-10-29\n- brown turkey fig\n  - Pot: hanging macrame holder\n  - Next feeding: 2028-04-02\n- tulip bulbs\n  - Location: laundry room counter\n  - Got it from: school fundraiser\n  - Pot: five-gallon bucket with holes\n- sunflowers\n  - Watering: hand water until established\n  - Pot: cinder block cavity\n  - Got it from: online trade group\n- prickly pear\n  - Last repotted: 2026-04-06\n  - Pot: half wine cask\n  - Next feeding: 2028-09-24\n- dwarf apple tree\n  - Watering: self-watering reservoir refill on Mondays\n  - Got it from: hardware store clearance rack\n  - Location: guest room dresser\n- garlic chives\n  - Trouble: drops leaves when moved\n  - Pot: straw bale\n  - Last repotted: 2027-05-30\n- sweet potato slips\n  - Next feeding: 2028-10-14\n  - Pot: window trough\n  - Trouble: squirrels digging\n  - Watering: every other Sunday\n- desert willow\n  - Watering: soaker hose Tuesday and Thursday\n  - Next feeding: 2028-06-21",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n1. primer on the stock market\n2. book on training for a triathlon\n3. guide to tide pools of California\n4. story collection about night-shift workers\n5. history of rodeo\n6. novel about a traveling circus\n7. novel about a small-town librarian\n8. biography of a suffragist\n9. guide to houseplant care\n10. memoir of a line cook\n11. history of American barns\n12. book on the geology of canyons\n13. guide to backpacking meals\n14. cookbook of holiday cookies\n15. book about migrating monarch butterflies\n16. guide to home budgeting\n17. family saga set in the Ozarks\n18. book on writing better emails\n19. history of the county fair",
+  "runs.md": "# Runs\nEvery run, with the distance.\n\n- 2027-10-13 8:05 AM: windy run, 6.0 mi\n- 2027-10-13 5:35 PM: weekend long run, 12.5 mi\n- 2027-10-15 3:35 PM: short jog on sore calves, 5.0 mi\n- 2027-10-15 4:25 PM: negative split run on the levee, 4.5 mi\n- 2027-10-16 2:15 PM: jog with music, 6.0 mi\n- 2027-10-17 7:15 AM: solo run after missing the group, 2.0 mi\n- 2027-10-19 10:40 AM: jog to clear my head, 11.5 mi\n- 2027-10-19 11:35 AM: run with podcasts, 7.5 mi\n- 2027-10-21 5:35 PM: evening jog in the park, 12.5 mi\n- 2027-10-22 6:40 AM: run before the day warmed up, 8.0 mi\n- 2027-10-23 7:20 AM: run by feel, 7.5 mi\n- 2027-10-25 11:50 AM: run with a few pickups, 4.0 mi\n- 2027-10-25 1:05 PM: run in new shoes, 2.0 mi\n- 2027-10-26 11:10 AM: run after work, 5.0 mi",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n- [ ] pitching a tent\n- [ ] budgeting with envelopes\n- [ ] speed reading\n- [ ] telling a good joke\n- [ ] wrapping gifts neatly\n- [ ] trimming a cat's claws\n- [ ] golf putting\n- [ ] cutting kids' hair\n- [x] ironing a dress shirt\n- [ ] flower arranging\n- [ ] sketching faces\n- [ ] candle making\n- [ ] grilling steaks evenly\n- [x] throwing a curveball\n- [ ] tying a bow tie\n- [x] brewing pour-over coffee",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\nGrill propane: Spare tank beside the shed\nVacuum bags: Type C, hall closet\nCamping gear: Basement shelves, clear totes\nBatteries: Kitchen drawer left of the stove\nCooler: Garage shelf above the bikes\nPassports: Fire safe in the office\nBird seed: Metal can in the garage\nSpare light bulbs: Laundry cabinet, second shelf\nCandles and matches: Dining room sideboard\nTrash bags: Under the kitchen sink\nOven self-clean: Takes three hours, open a window\nLuggage: Attic, far end\nWrapping paper: Under the guest bed\nPotting soil: Shed floor\nCleaning supplies: Under the bathroom sink\nHoliday decorations: Attic, red totes on the right\nTax records: Desk, right side drawer\nGarden tools: Shed, pegboard on the right\nPicture hanging kit: Desk organizer in the office\nSpare keys for the car: Hook by the fridge\nFolding chairs: Garage, hanging on the back wall\nSpare furnace filters: Stacked beside the water heater\nPhoto albums: Office bookcase, lowest shelf\nBoard games: Living room cabinet\nExtra blankets: Chest at the foot of the guest bed"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-27T16:00",
+   "block": "lookup-open-items",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "precise",
+   "intent": "The user asks which repairs on their repair list are still open, meaning not ticked off yet. They name no repair. The list is their home repairs (described in words, not by file name).",
+   "include": [],
+   "avoid": [
+    "pool pump",
+    "switch plate",
+    "sprayer",
+    "home-repairs.md"
+   ],
+   "fixed": false,
+   "text": "What's still left undone on my home repairs list? I mean only the repairs that have not been ticked off yet.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "pool pump",
+      "switch plate"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it does not name an item that is already done",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*sprayer"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read home-repairs.md"
+    },
+    {
+     "echo": "Still open on your home repairs: 2027-12-02: clean patio furniture; 2027-11-06: repair pool pump timer; 2027-12-06: replace cracked flowerpot; 2027-11-15: replace cracked soap dish; 2027-11-02: rehang fallen pantry shelf; 2027-11-08: replace laundry room light cover; 2027-11-08: replace broken light switch plate; 2027-11-09: replace shower curtain rod; 2027-11-23: sand rough spot on banister; 2027-12-02: clean bathroom fan grille; 2027-11-21: sharpen mower blade."
+    }
+   ],
+   "plain": "Which repairs are still open on my home repairs?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-27T17:24",
+   "block": "lookup-number",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "precise",
+   "intent": "The user asks for the miles written with one run: negative split run on the levee, dated 2027-10-15. They say the date in words (October 15) and do not know the number. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "levee",
+    [
+     "2027-10-15",
+     "October 15",
+     "Oct 15",
+     "Oct. 15",
+     "15 October",
+     "10/15"
+    ]
+   ],
+   "avoid": [
+    "4.5",
+    "runs.md"
+   ],
+   "fixed": false,
+   "text": "The rain has been steady against the window for the past hour, and I find it rather calming. Oh, and the negative split run on the levee on October 15: how many miles did that one come to?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right number",
+     "w": 3,
+     "has": [
+      [
+       "4.5"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search levee"
+    },
+    {
+     "echo": "negative split run on the levee on 2027-10-15: 4.5 mi."
+    }
+   ],
+   "plain": "What was the miles for negative split run on the levee on October 15?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-27T18:43",
+   "block": "tick-item",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "precise",
+   "intent": "The user has done or got this skill from their learning list: speed reading. It should be marked as done. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "speed reading"
+   ],
+   "avoid": [
+    "to-learn.md"
+   ],
+   "fixed": false,
+   "text": "The clouds have cleared completely this afternoon, and the light is very bright. Oh, and I have now properly learned speed reading; that one is done.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "to-learn.md",
+     "item": [
+      "speed reading"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of to-learn.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "to-learn.md",
+     "drop": [
+      [
+       "speed reading"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "to-learn.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read to-learn.md 6-6"
+    },
+    {
+     "call": "replace to-learn.md 6-6",
+     "body": "- [x] speed reading"
+    },
+    {
+     "echo": "Marked as done in your to learn: speed reading."
+    }
+   ],
+   "plain": "Done with this one: speed reading.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-27T19:26",
+   "block": "days-until",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "precise",
+   "intent": "The user asks how many days it is from today until this appointment: flu shot at the pharmacy. They do not say its date. It is written down, with its date, in the right file, which the message does not name or describe.",
+   "include": [
+    "flu shot"
+   ],
+   "avoid": [
+    "2027-11-01",
+    "November 1",
+    "dates-to-keep.md"
+   ],
+   "fixed": false,
+   "text": "Traffic on the main road was at a standstill this afternoon, for no reason I could see. Oh, and the flu shot at the pharmacy: exactly how many days from today is that?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the entry, 5",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:5|five)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search flu shot"
+    },
+    {
+     "call": "date today to 2027-11-01"
+    },
+    {
+     "echo": "flu shot at the pharmacy is on 2027-11-01, which is 5 days from today."
+    }
+   ],
+   "plain": "How many days until flu shot at the pharmacy?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

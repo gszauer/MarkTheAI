@@ -1,0 +1,351 @@
+{
+ "id": "m300-001",
+ "seed": 1801787354,
+ "now": "2026-06-25T15:30",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 4,
+  "length": 250,
+  "n_steps": 3,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "exercise",
+   "music-practice",
+   "party-planning"
+  ]
+ },
+ "files": {
+  "gym-notes.md": "# Gym notes\nNotes on each workout, one per line.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-06-19 | arms and abs | 50 |\n| 2026-06-19 | mowing with the push mower | 65 |\n| 2026-06-20 | stairs all day at work | 35 |\n| 2026-06-21 | group fitness class | 70 |\n| 2026-06-23 | posture exercises at the desk | 45 |\n| 2026-06-24 | leaf raking for exercise | 75 |\n| 2026-06-24 | swim with the kids at the pool | 75 |",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n## 2026-06-13\n- counting out loud\n\n## 2026-06-14\n- listening back to my own playing\n\n## 2026-06-15\n- late practice kept quiet\n\n## 2026-06-17\n- cleanup of the ending\n\n## 2026-06-18\n- intonation work\n\n## 2026-06-19\n- timing work\n\n## 2026-06-21\n- morning practice\n- late practice kept quiet\n- cleanup of the ending\n- run-through of the usual set\n- repertoire review\n\n## 2026-06-22\n- listening back to my own playing\n\n## 2026-06-24\n- run-through with mistakes",
+  "party.md": "# Party\nWhat needs doing before the party.\n\n- [x] 2026-07-22: check weather forecast\n- [ ] 2026-07-08: buy extra toilet paper\n- [ ] 2026-06-30: put up directional signs\n- [ ] 2026-07-29: post photos to family group\n- [ ] 2026-06-26: write down who brought what",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2026-06-26 3:25 PM: stop by the bank\n- 2026-06-29 2:40 PM: carpool turn\n- 2026-07-04 9:45 AM: walk with a neighbor\n- 2026-07-06 4:10 PM: coffee with a coworker\n- 2026-07-09 9:35 AM: stop at the clinic\n- 2026-07-09 9:45 AM: breakfast with the team\n- 2026-07-12 12:25 PM: meetup at the gym\n- 2026-07-12 3:30 PM: carpool turn\n- 2026-07-12 6:25 PM: call to the insurance company\n- 2026-07-13 1:35 PM: call to the insurance company\n- 2026-07-16 9:40 AM: catch-up call\n- 2026-07-19 11:20 AM: drop-in hours at the office\n- 2026-07-20 1:30 PM: early school pickup\n- 2026-07-22 5:35 PM: dinner out\n- 2026-07-24 4:05 PM: walkthrough with the contractor\n- 2026-07-25 1:45 PM: call to the insurance company\n- 2026-07-26 1:45 PM: follow-up visit\n- 2026-07-31 9:30 AM: paperwork drop-off\n- 2026-07-31 1:05 PM: movie with the kids\n- 2026-07-31 5:45 PM: stop by the bank\n- 2026-08-03 3:15 PM: movie with the kids\n- 2026-08-03 3:55 PM: appointment downtown\n- 2026-08-06 8:35 AM: early dismissal day\n- 2026-08-06 5:15 PM: game night at home\n- 2026-08-08 4:35 PM: early dismissal day\n- 2026-08-08 4:50 PM: prescription pickup\n- 2026-08-09 9:55 AM: errand at the hardware store\n- 2026-08-14 11:15 AM: stop by the bank\n- 2026-08-14 2:50 PM: grocery pickup window\n- 2026-08-14 5:55 PM: playdate at the park\n- 2026-08-17 12:10 PM: friend coming over\n- 2026-08-18 9:05 AM: weekly check-in call\n- 2026-08-21 5:20 PM: early dismissal day\n- 2026-08-26 8:20 AM: errands in town\n- 2026-08-26 1:50 PM: routine lab work\n- 2026-08-27 12:05 PM: stop by the bank\n- 2026-08-28 1:25 PM: short call with the landlord\n- 2026-08-28 5:10 PM: weekly check-in call\n- 2026-08-30 8:25 AM: playdate at the park\n- 2026-09-01 3:40 PM: game night at home\n- 2026-09-04 5:25 PM: coffee with a coworker\n- 2026-09-09 12:00 PM: early dismissal day\n- 2026-09-10 9:50 AM: game night at home\n- 2026-09-10 5:20 PM: lunch with a friend\n- 2026-09-15 1:55 PM: appointment downtown\n- 2026-09-15 5:15 PM: meetup at the gym\n- 2026-09-18 10:55 AM: visit with the neighbors\n- 2026-09-18 6:20 PM: follow-up visit\n- 2026-09-18 6:30 PM: video call with the team\n- 2026-09-20 9:10 AM: meeting at work\n- 2026-09-25 8:50 AM: lunch with a friend\n- 2026-09-30 1:55 PM: ride to the airport\n- 2026-10-01 10:05 AM: routine lab work\n- 2026-10-01 5:00 PM: breakfast with the team\n- 2026-10-06 10:10 AM: breakfast with the team\n- 2026-10-08 8:50 AM: game night at home\n- 2026-10-13 9:20 AM: walk with a neighbor\n- 2026-10-16 9:55 AM: walkthrough with the contractor\n- 2026-10-21 10:55 AM: routine lab work\n- 2026-10-26 1:50 PM: playdate at the park\n- 2026-10-28 3:00 PM: errand at the hardware store\n- 2026-10-31 2:40 PM: catch-up call\n- 2026-11-05 3:55 PM: early dismissal day\n- 2026-11-10 3:45 PM: game night at home\n- 2026-11-11 10:40 AM: appointment downtown\n- 2026-11-12 9:20 AM: lunch with a friend\n- 2026-11-12 5:15 PM: carpool turn\n- 2026-11-12 5:55 PM: lunch meeting\n- 2026-11-14 9:25 AM: breakfast with the team\n- 2026-11-16 3:05 PM: stop by the bank\n- 2026-11-19 3:10 PM: dinner out\n- 2026-11-21 10:40 AM: visit to the office downtown\n- 2026-11-21 12:00 PM: call with mom\n- 2026-11-21 2:05 PM: rescheduled standing meeting\n- 2026-11-21 6:55 PM: reminder to confirm the time\n- 2026-11-22 5:50 PM: rescheduled standing meeting\n- 2026-11-23 3:20 PM: catch-up call\n- 2026-11-24 9:50 AM: game night at home\n- 2026-11-25 8:40 AM: grocery pickup window\n- 2026-11-26 9:45 AM: follow-up visit\n- 2026-11-27 8:30 AM: movie with the kids\n- 2026-11-27 12:15 PM: call to the insurance company\n- 2026-11-30 2:35 PM: follow-up visit\n- 2026-12-05 6:45 PM: phone call with the school\n- 2026-12-06 10:00 AM: call to the insurance company\n- 2026-12-08 9:25 AM: early dismissal day\n- 2026-12-13 5:00 PM: weekly check-in call\n- 2026-12-16 5:55 PM: early school pickup\n- 2026-12-18 8:30 AM: playdate at the park\n- 2026-12-18 1:45 PM: walk with a neighbor\n- 2026-12-20 10:35 AM: drinks after work\n- 2026-12-22 12:45 PM: staff lunch\n- 2026-12-24 10:05 AM: coffee with a coworker\n- 2026-12-25 11:30 AM: stop at the clinic\n- 2026-12-27 4:15 PM: early pickup for the kids\n- 2026-12-30 4:50 PM: video call with the team\n- 2027-01-02 12:15 PM: library book return\n- 2027-01-05 10:30 AM: package pickup at the counter\n- 2027-01-08 6:35 PM: call with mom\n- 2027-01-09 5:10 PM: weekly check-in call\n- 2027-01-10 8:05 AM: weekly check-in call\n- 2027-01-13 8:35 AM: meetup at the gym\n- 2027-01-15 4:05 PM: errands in town\n- 2027-01-20 6:50 PM: errands in town\n- 2027-01-22 4:05 PM: walk with a neighbor\n- 2027-01-27 2:30 PM: carpool turn\n- 2027-02-01 12:35 PM: meeting at work\n- 2027-02-06 4:10 PM: staff lunch\n- 2027-02-07 4:40 PM: movie with the kids\n- 2027-02-12 12:45 PM: ride to the airport\n- 2027-02-13 1:40 PM: ride to the airport\n- 2027-02-16 4:35 PM: reminder to confirm the time\n- 2027-02-17 5:05 PM: meeting at work\n- 2027-02-20 11:40 AM: coffee with a coworker\n- 2027-02-20 2:55 PM: video call with the team\n- 2027-02-21 12:10 PM: staff lunch\n- 2027-02-24 12:40 PM: call with mom\n- 2027-02-24 4:30 PM: grocery pickup window\n- 2027-02-24 6:15 PM: drinks after work\n- 2027-02-25 9:45 AM: lunch with a friend\n- 2027-02-27 3:55 PM: walk with a neighbor\n- 2027-02-28 4:35 PM: playdate at the park\n- 2027-03-02 9:30 AM: catch-up call\n- 2027-03-04 2:05 PM: library book return\n- 2027-03-05 2:45 PM: errands in town\n- 2027-03-06 6:20 PM: walkthrough with the contractor\n- 2027-03-09 3:10 PM: catch-up call\n- 2027-03-09 6:10 PM: early pickup for the kids\n- 2027-03-12 3:50 PM: reminder to confirm the time\n- 2027-03-13 6:15 PM: game night at home\n- 2027-03-18 3:20 PM: call to the insurance company\n- 2027-03-23 8:35 AM: movie with the kids\n- 2027-03-28 4:30 PM: friend coming over\n- 2027-03-28 6:10 PM: walk with a neighbor\n- 2027-03-29 8:30 AM: weekly check-in call\n- 2027-04-01 6:10 PM: lunch with a friend\n- 2027-04-04 10:25 AM: carpool turn\n- 2027-04-07 1:15 PM: lunch meeting\n- 2027-04-08 8:50 AM: errands in town\n- 2027-04-08 3:05 PM: family dinner at home\n- 2027-04-09 4:45 PM: short call with the landlord\n- 2027-04-14 2:15 PM: follow-up visit\n- 2027-04-17 12:05 PM: phone call with the school\n- 2027-04-18 10:40 AM: early pickup for the kids\n- 2027-04-18 11:45 AM: staff lunch\n- 2027-04-18 5:00 PM: visit with the neighbors\n- 2027-04-20 12:10 PM: stop by the bank\n- 2027-04-21 12:55 PM: call to the insurance company\n- 2027-04-21 3:05 PM: phone call with the school\n- 2027-04-21 4:55 PM: walk with a neighbor\n- 2027-04-22 12:15 PM: short call with the landlord\n- 2027-04-24 3:05 PM: early school pickup\n- 2027-04-25 9:05 AM: dinner out\n- 2027-04-28 6:15 PM: meetup at the gym\n- 2027-04-30 4:25 PM: routine lab work\n- 2027-05-01 11:40 AM: drinks after work\n- 2027-05-06 1:15 PM: visit to the office downtown\n- 2027-05-09 2:30 PM: errands in town\n- 2027-05-11 1:30 PM: follow-up visit\n- 2027-05-11 6:30 PM: call to the insurance company\n- 2027-05-12 1:35 PM: lunch meeting\n- 2027-05-13 4:35 PM: walk with a neighbor\n- 2027-05-18 1:00 PM: call to the insurance company\n- 2027-05-20 8:50 AM: short call with the landlord\n- 2027-05-22 4:50 PM: ride to the airport\n- 2027-05-23 4:15 PM: stop by the bank\n- 2027-05-24 2:40 PM: follow-up visit\n- 2027-05-25 6:35 PM: walk with a neighbor\n- 2027-05-26 10:45 AM: paperwork drop-off\n- 2027-05-31 3:40 PM: movie with the kids\n- 2027-06-05 12:35 PM: walk with a neighbor\n- 2027-06-07 4:20 PM: appointment downtown\n- 2027-06-12 3:50 PM: movie with the kids\n- 2027-06-14 12:05 PM: catch-up call\n- 2027-06-16 1:30 PM: package pickup at the counter\n- 2027-06-17 1:30 PM: meetup at the gym\n- 2027-06-17 3:00 PM: dinner out\n- 2027-06-17 4:00 PM: reminder to confirm the time\n- 2027-06-22 9:50 AM: playdate at the park\n- 2027-06-22 10:20 AM: routine lab work\n- 2027-06-27 11:35 AM: coffee with a coworker\n- 2027-06-27 2:20 PM: prescription pickup\n- 2027-06-30 9:00 AM: game night at home\n- 2027-06-30 9:25 AM: follow-up visit\n- 2027-07-01 11:05 AM: routine lab work\n- 2027-07-04 2:20 PM: friend coming over\n- 2027-07-05 10:20 AM: carpool turn\n- 2027-07-10 4:55 PM: early pickup for the kids\n- 2027-07-13 4:20 PM: lunch with a friend\n- 2027-07-13 6:30 PM: coffee with a coworker\n- 2027-07-18 12:35 PM: dinner out\n- 2027-07-18 2:45 PM: stop by the bank\n- 2027-07-19 9:55 AM: catch-up call\n- 2027-07-20 6:00 PM: errands in town\n- 2027-07-25 12:55 PM: family dinner at home\n- 2027-07-27 10:40 AM: follow-up visit\n- 2027-07-28 2:20 PM: early dismissal day\n- 2027-08-02 12:15 PM: game night at home\n- 2027-08-03 9:15 AM: walkthrough with the contractor\n- 2027-08-04 11:20 AM: short call with the landlord\n- 2027-08-09 2:15 PM: reminder to confirm the time\n- 2027-08-10 3:45 PM: friend coming over\n- 2027-08-12 6:00 PM: carpool turn\n- 2027-08-14 8:15 AM: family dinner at home\n- 2027-08-14 4:25 PM: phone call with the school\n- 2027-08-19 12:40 PM: weekly check-in call\n- 2027-08-22 1:35 PM: walkthrough with the contractor\n- 2027-08-23 9:15 AM: movie with the kids\n- 2027-08-24 8:20 AM: follow-up visit\n- 2027-08-24 12:55 PM: friend coming over\n- 2027-08-25 11:00 AM: visit to the office downtown\n- 2027-08-25 6:25 PM: errands in town\n- 2027-08-28 10:30 AM: drinks after work\n- 2027-08-28 12:35 PM: bridal fitting\n- 2027-08-30 8:45 AM: rescheduled standing meeting\n- 2027-08-30 2:50 PM: weekly check-in call\n- 2027-08-30 4:35 PM: errands in town\n- 2027-08-30 6:45 PM: game night at home\n- 2027-08-31 2:15 PM: movie with the kids\n- 2027-08-31 2:20 PM: stop by the bank\n- 2027-08-31 5:00 PM: early dismissal day\n- 2027-09-02 6:20 PM: prescription pickup\n- 2027-09-03 3:05 PM: visit with the neighbors\n- 2027-09-06 2:55 PM: phone call with the school\n- 2027-09-09 6:30 PM: video call with the team\n- 2027-09-14 9:50 AM: call to the insurance company\n- 2027-09-19 10:35 AM: meeting at work\n- 2027-09-20 1:40 PM: grocery pickup window\n- 2027-09-22 8:55 AM: package pickup at the counter\n- 2027-09-23 8:15 AM: meeting at work\n- 2027-09-23 8:20 AM: early pickup for the kids\n- 2027-09-28 1:15 PM: drop-in hours at the office\n- 2027-09-29 2:15 PM: catch-up call\n- 2027-09-29 2:35 PM: library book return\n- 2027-09-30 11:40 AM: errand at the hardware store\n- 2027-10-01 8:50 AM: coffee with a coworker\n- 2027-10-01 3:20 PM: coffee with a coworker\n- 2027-10-06 12:30 PM: friend coming over\n- 2027-10-06 5:10 PM: friend coming over\n- 2027-10-11 2:20 PM: game night at home\n- 2027-10-12 10:10 AM: walkthrough with the contractor\n- 2027-10-14 11:25 AM: phone call with the school\n- 2027-10-16 11:50 AM: early pickup for the kids\n- 2027-10-21 12:30 PM: follow-up visit\n- 2027-10-22 2:15 PM: call to the insurance company\n- 2027-10-27 2:45 PM: visit with the neighbors\n- 2027-11-01 9:05 AM: catch-up call\n- 2027-11-02 4:20 PM: breakfast with the team\n- 2027-11-05 2:00 PM: grocery pickup window\n- 2027-11-08 6:15 PM: friend coming over\n- 2027-11-11 12:20 PM: routine lab work"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-25T15:30",
+   "block": "add-event-weekday",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "formal",
+   "intent": "The user has this appointment coming up: city council meeting, this Sunday (the next Sunday after today) at 9:20 AM. They say \"this Sunday\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "council",
+    [
+     "this Sunday",
+     "this coming Sunday"
+    ],
+    [
+     "9:20 am",
+     "9:20am",
+     "9:20 a.m."
+    ]
+   ],
+   "avoid": [
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "Good morning. The fog has been sitting over the street since dawn and it shows no sign of lifting. It reminds me, for no particular reason, that I am due at the city council meeting this Sunday at 9:20 AM, which will mean an early start. In any case, the forecast promises sun by the afternoon, so I shall keep my hopes up.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "schedule.md",
+     "has": [
+      "council"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-06-28",
+     "w": 2,
+     "file": "schedule.md",
+     "has": [
+      "council",
+      "2026-06-28"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 9:20 AM",
+     "w": 1,
+     "file": "schedule.md",
+     "has": [
+      "council",
+      "9:20 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of schedule.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2026-06-28",
+     "w": 1,
+     "has": [
+      [
+       "2026-06-28",
+       "June 28",
+       "Jun 28",
+       "Jun. 28",
+       "28 June",
+       "6/28"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Sun"
+    },
+    {
+     "call": "append schedule.md",
+     "body": "- 2026-06-28 9:20 AM: city council meeting"
+    },
+    {
+     "echo": "Saved to your schedule: city council meeting, Sunday 2026-06-28 at 9:20 AM."
+    }
+   ],
+   "plain": "I have city council meeting this Sunday at 9:20 AM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-25T15:53",
+   "block": "lookup-when",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "formal",
+   "intent": "The user asks on which date this appointment is written down: bridal fitting. They do not know the date and give none. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "bridal"
+   ],
+   "avoid": [
+    "2027-08-28",
+    "August 28",
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "The rain has finally stopped, and the whole street smells of wet pavement. While I was looking out at the puddles, it occurred to me that I can no longer recall which date the bridal fitting falls on, and I would be grateful to know. Otherwise it has been a quiet afternoon, with nothing but an old film playing on the television.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right date",
+     "w": 3,
+     "has": [
+      [
+       "2027-08-28",
+       "August 28",
+       "Aug 28",
+       "Aug. 28",
+       "28 August",
+       "8/28",
+       "28th of August",
+       "28th August",
+       "28th of Aug"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search bridal"
+    },
+    {
+     "echo": "bridal fitting: 2027-08-28, a Saturday."
+    }
+   ],
+   "plain": "What date is bridal fitting down for?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-25T16:33",
+   "block": "ramble-to-items",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "formal",
+   "intent": "The user rambles: one long, wandering message about their day. Scattered through it are three separate tasks that belong on their party checklist: buy sparklers (for 2026-07-11); order flowers (for 2026-07-15); write toast for guest of honor (for 2026-06-28). They never ask for a list to be changed. Nothing else in the message is worth keeping.",
+   "include": [
+    "sparklers",
+    "2026-07-11",
+    "flowers",
+    "2026-07-15",
+    "toast",
+    "2026-06-28"
+   ],
+   "avoid": [
+    "party.md"
+   ],
+   "fixed": false,
+   "text": "What a scattered day this has been; my thoughts keep drifting off like the clouds outside my window. Somewhere between the morning drizzle and the midday sunshine it struck me that I still have to buy sparklers for 2026-07-11. Later, while a rather dull quiz programme droned on in the next room, I realised that I must also order flowers for 2026-07-15. And before the thought escapes me once more, I have yet to write the toast for the guest of honor, which is needed for 2026-06-28. At any rate, the light is fading now and the afternoon has simply vanished.",
+   "skills": [
+    "structure",
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"sparklers\"",
+     "w": 3,
+     "file": "party.md",
+     "has": [
+      "sparklers"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "sparklers carries the date 2026-07-11",
+     "w": 2,
+     "file": "party.md",
+     "has": [
+      "sparklers",
+      "2026-07-11"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"flowers\"",
+     "w": 3,
+     "file": "party.md",
+     "has": [
+      "flowers"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "flowers carries the date 2026-07-15",
+     "w": 2,
+     "file": "party.md",
+     "has": [
+      "flowers",
+      "2026-07-15"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"toast\"",
+     "w": 3,
+     "file": "party.md",
+     "has": [
+      "toast"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "toast carries the date 2026-06-28",
+     "w": 2,
+     "file": "party.md",
+     "has": [
+      "toast",
+      "2026-06-28"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "party.md",
+     "has": [
+      [
+       "sparklers",
+       "flowers",
+       "toast"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append party.md",
+     "body": "- [ ] 2026-07-11: buy sparklers\n- [ ] 2026-07-15: order flowers\n- [ ] 2026-06-28: write toast for guest of honor"
+    },
+    {
+     "echo": "Added to your party: buy sparklers; order flowers; write toast for guest of honor."
+    }
+   ],
+   "plain": "What a day, I keep losing my train of thought. One thing hit me this morning: buy sparklers (for 2026-07-11). Then, while I was staring out the window, another: order flowers (for 2026-07-15). And before it slips my mind again: write toast for guest of honor (for 2026-06-28). Anyway, the afternoon just flew by.",
+   "worded": true
+  }
+ ]
+}

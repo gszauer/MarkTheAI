@@ -1,0 +1,65 @@
+{
+ "id": "m300-366",
+ "seed": 1477136753,
+ "now": "2027-08-21T13:50",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 0,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-21T13:50",
+   "block": "list-files",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user asks how many files they have. They name no file. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "I\u2019ve been having one of those slow afternoons where I keep drifting from one thing to another, and it occurred to me to ask how many files I have, but otherwise there\u2019s not much going on.",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says there are no files",
+     "w": 3,
+     "re": "\\b(?:no|none|zero|nothing|empty)\\b|n['\u2019]t\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "solution": [
+    {
+     "echo": "You don't have any files yet."
+    }
+   ],
+   "plain": "How many files do I have?",
+   "worded": true
+  }
+ ]
+}

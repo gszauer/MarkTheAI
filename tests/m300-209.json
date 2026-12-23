@@ -1,0 +1,137 @@
+{
+ "id": "m300-209",
+ "seed": 1767435421,
+ "now": "2026-06-03T09:43",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 5,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "gift-ideas",
+   "medication",
+   "recipes",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n- [x] try a polar plunge\n- [ ] try fried alligator\n- [ ] spend a week off the grid\n- [ ] make maple syrup from scratch\n- [ ] tour a state capitol\n- [x] learn to whistle with two fingers\n- [ ] spend a night on a houseboat\n- [x] win a pie contest\n- [ ] pick apples at an orchard\n- [ ] go ice fishing\n- [ ] stay up for a meteor shower\n- [ ] throw a surprise party\n- [ ] pet a stingray\n- [x] learn to make tamales\n- [ ] go to a film festival\n- [ ] walk across a suspension bridge\n- [ ] milk a cow\n- [x] ride a ferris wheel at night\n- [ ] see a covered bridge\n- [x] pan for gold\n- [x] learn to juggle\n- [ ] try stand-up paddleboarding",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n## gingerbread loaf\n- Occasion: back-to-school lunches\n- Source: mother-in-law's kitchen\n- Secret ingredient: dried ancho chile\n- Serves: 8\n\n## granola\n- Occasion: Thanksgiving\n- Secret ingredient: anchovy paste\n- Serves: 10\n- Pairs with: cornbread muffins\n\n## elote salad\n- Batch cost: $49.00\n- Occasion: Fourth of July cookout\n- Serves: 6\n- Cookware: immersion blender\n\n## pierogi filling\n- Occasion: weeknight dinner\n- Pairs with: saltine crackers\n\n## clam linguine\n- Occasion: tailgates\n- Serves: 11\n- Last made: 2024-07-09\n- Pairs with: fresh salsa\n\n## strawberry rhubarb jam\n- Occasion: Sunday meal prep\n- Pairs with: sparkling water with lemon\n\n## falafel wraps\n- Secret ingredient: instant espresso powder\n- Occasion: birthday breakfasts\n- Pairs with: steamed jasmine rice\n- Source: tribal elders' luncheon\n\n## pulled jackfruit sandwiches\n- Cookware: cast iron skillet\n- Last made: 2025-03-13\n- Secret ingredient: chipotle in adobo\n\n## split pea soup\n- Serves: 5\n- Source: video from a home cook\n\n## sweet potato pie\n- Cookware: rice cooker\n- Occasion: Christmas Eve\n- Pairs with: grilled corn\n- Last made: 2025-10-09\n\n## frybread\n- Cookware: pressure cooker\n- Serves: 7\n- Source: firehouse fundraiser booklet\n- Secret ingredient: lard\n\n## focaccia\n- Last made: 2025-01-10\n- Pairs with: chili crisp\n- Serves: 2\n\n## minestrone\n- Secret ingredient: cardamom pods\n- Last made: 2025-11-23\n- Cookware: loaf pan\n\n## coconut curry\n- Batch cost: $82.00\n- Cookware: bundt pan\n\n## deviled eggs\n- Last made: 2025-02-16\n- Source: community center workshop\n\n## beef barley stew\n- Last made: 2024-11-28\n- Occasion: New Year's Day\n- Serves: 3",
+  "gift-list.md": "# Gift list\nRunning list of gift ideas for upcoming occasions.\n\n1. coffee mug\n2. picture frame\n3. birdhouse\n4. hand cream\n5. throw pillow\n6. wind chimes\n7. stuffed bear\n8. photo album\n9. garden gnome\n10. crossword book\n11. bookmark\n12. flashlight\n13. flower bouquet\n14. tote bag\n15. piggy bank\n16. multi-tool\n17. knit hat\n18. nail polish set",
+  "medication-log.md": "# Medication log\nEach dose I take, with the date.\n\n## 2026-05-26\n- pills after the shower\n- late dose after forgetting\n- noon dose\n\n## 2026-05-27\n- weekend dose after sleeping in\n\n## 2026-05-29\n- dose before the appointment\n\n## 2026-05-30\n- meds before leaving for work\n\n## 2026-05-31\n- vitamins with lunch\n\n## 2026-06-02\n- morning dose with food\n- evening meds an hour late\n- afternoon dose",
+  "work-cheat-sheet.md": "# Work Cheat Sheet\nQuick answers about processes and deadlines at work.\n\nFlu shots: Clinic visits each October\nBike rack: Beside the north entrance\nWater cooler: Jugs swapped by facilities\nCompany picnic: Late summer at the county park\nVending machine: Refunds from the receptionist\nWhiteboard markers: Supply cabinet, top shelf\nSuggestion box: Outside human resources\nLost and found: Front desk drawer\nAnniversary awards: Given at the staff meeting\nBusiness cards: Order form on the intranet\nGym discount: Flyer on the bulletin board\nSmoking area: Picnic table past the dock\nMother's room: Ask the front desk for scheduling\nName tags: Ordered through the supply clerk\nHoliday party: Mid-December, families welcome\nAgenda items: To the chair ahead of time\nCarpool board: Next to the time clock\nRetirement send-offs: Cake in the large conference room\nOrg chart: On the intranet home page\nBus pass: Discount through human resources\nSoftball team: Sign up with the trainer\nLockers: Assigned on the first day\nRecycling: Blue bins by each printer\nQuiet room: End of the east hallway\nCharity drive: Collection box in the lobby\nLetterhead: Template on the shared drive\nShredding: Locked bin in the copy room\nMicrowave: Two in the break room"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-03T09:43",
+   "block": "lookup-fact",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "precise",
+   "intent": "The user asks for one fact that is written in the right file, which the message does not name or describe: beef barley stew's occasion. They do not know the answer.",
+   "include": [
+    "beef barley stew"
+   ],
+   "avoid": [
+    "New Year's Day",
+    "cooking-log.md"
+   ],
+   "fixed": false,
+   "text": "I do not know for which occasion the beef barley stew was cooked.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right answer",
+     "w": 3,
+     "has": [
+      "Year's"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search beef barley stew"
+    },
+    {
+     "echo": "beef barley stew's occasion: New Year's Day."
+    }
+   ],
+   "plain": "What is beef barley stew's occasion?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-03T10:03",
+   "block": "which-file",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "precise",
+   "intent": "The user asks for the name of the file that holds their work reference notes (Work Cheat Sheet: Quick answers about processes and deadlines at work.) They do not know the file name. They ask where it is kept, without using the file's title.",
+   "include": [],
+   "avoid": [
+    "work-cheat-sheet.md"
+   ],
+   "fixed": false,
+   "text": "It is unclear to me where you keep the quick answers about processes and deadlines at my job, and what that place is called.",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "work-cheat-sheet.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is work-cheat-sheet.md."
+    }
+   ],
+   "plain": "Where do you keep my work reference notes? I mean which file.",
+   "worded": true
+  }
+ ]
+}

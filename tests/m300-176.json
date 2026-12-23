@@ -1,0 +1,233 @@
+{
+ "id": "m300-176",
+ "seed": 95481822,
+ "now": "2027-06-28T18:39",
+ "plan": {
+  "trap": "odd-bullets",
+  "voice": "typos",
+  "start_files": 17,
+  "length": 0,
+  "n_steps": 2,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "car-reference",
+   "errands",
+   "expenses",
+   "food",
+   "learning-goals",
+   "meal-ideas",
+   "mood",
+   "music-practice",
+   "packing",
+   "party-planning",
+   "plants",
+   "projects",
+   "recipes",
+   "subscriptions",
+   "to-dos",
+   "work-log"
+  ]
+ },
+ "files": {
+  "car-maintenance.md": "# Car maintenance\nEverything done to the car and what it cost.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-06-22 | gas after the weekend drive | 648.50 |\n| 2027-06-22 | gas after the weekend drive | 418.50 |\n| 2027-06-22 | top-up before the trip | 115.50 |\n| 2027-06-23 | gas before the ferry | 512.00 |\n| 2027-06-23 | gas for the errands | 378.00 |\n| 2027-06-25 | gas on the reservation | 561.50 |\n| 2027-06-26 | fill-up at the usual station | 495.50 |\n| 2027-06-27 | misc parts from the auto store | 466.00 |",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n## deviled eggs\n- Source: church potluck cookbook\n- Serves: 8\n- Secret ingredient: dark molasses\n- Pairs with: hot sauce on the side\n\n## frybread\n- Batch cost: $19.49\n- Last made: 2026-10-29\n- Serves: 12\n\n## elote salad\n- Secret ingredient: roasted garlic\n- Batch cost: $158.00\n- Cookware: charcoal grill\n- Serves: 7\n\n## split pea soup\n- Pairs with: sliced avocado\n- Source: county extension pamphlet\n- Batch cost: $132.49\n\n## carrot cake\n- Batch cost: $11.49\n- Source: friend's wedding shower\n- Cookware: rice cooker\n- Serves: 11\n\n## strawberry rhubarb jam\n- Secret ingredient: sesame oil\n- Last made: 2026-02-04\n- Cookware: bamboo steamer\n- Pairs with: grilled corn\n\n## cinnamon rolls\n- Last made: 2026-06-17\n- Occasion: hunting season opener\n- Source: stepdad's Sunday routine\n- Batch cost: $129.50\n\n## chicken and dumplings\n- Batch cost: $7.49\n- Last made: 2025-09-18\n- Source: grandfather's deer camp\n\n## clam linguine\n- Pairs with: mashed potatoes\n- Occasion: potlucks\n- Source: tribal elders' luncheon\n- Serves: 6\n\n## minestrone\n- Occasion: Fourth of July cookout\n- Source: video from a home cook\n- Cookware: carbon steel wok\n- Batch cost: $15.50\n\n## sweet potato pie\n- Source: library cooking class\n- Cookware: rimmed sheet pan\n\n## focaccia\n- Last made: 2026-07-15\n- Serves: 9\n- Occasion: late-night cravings\n\n## falafel wraps\n- Cookware: immersion blender\n- Serves: 5\n- Secret ingredient: bacon drippings\n- Occasion: Thanksgiving\n\n## pulled jackfruit sandwiches\n- Pairs with: saltine crackers\n- Last made: 2025-08-28\n- Serves: 2\n- Source: diner where I waited tables\n\n## pierogi filling\n- Source: back of the cornmeal bag\n- Pairs with: warm flour tortillas\n\n## gingerbread loaf\n- Secret ingredient: star anise\n- Last made: 2027-05-17\n\n## tamale pie\n- Source: slow cooker manual\n- Occasion: lazy Saturday mornings\n\n## dill pickles\n- Occasion: snow days\n- Secret ingredient: cocoa nibs\n- Last made: 2025-12-13\n\n## coconut curry\n- Batch cost: $8.49\n- Cookware: canning kettle\n\n## wild rice hotdish\n- Source: PTA bake sale sheet\n- Cookware: nonstick griddle\n- Pairs with: sauteed kale\n\n## oxtail stew\n- Secret ingredient: splash of fish sauce\n- Serves: 4\n- Occasion: back-to-school lunches\n- Batch cost: $30.99\n\n## huevos rancheros\n- Source: community center workshop\n- Batch cost: $85.00\n- Secret ingredient: orange zest\n- Pairs with: whipped honey butter\n\n## granola\n- Last made: 2026-08-07\n- Source: temple sisterhood collection\n- Secret ingredient: fresh ginger\n- Cookware: loaf pan\n\n## sloppy joes\n- Serves: 3\n- Secret ingredient: brown butter\n- Source: old magazine clipping\n- Cookware: glass casserole dish",
+  "expenses.md": "# Expenses\nWhat I spend, one line per purchase.\n\n- 2027-06-13 3:15 PM: school supplies\n- 2027-06-15 6:10 PM: school supplies\n- 2027-06-17 9:20 AM: garage sale finds\n- 2027-06-18 10:05 PM: toiletries for the trip\n- 2027-06-19 6:10 PM: replacement umbrella\n- 2027-06-20 4:10 PM: dinner out with the check split\n- 2027-06-20 6:30 PM: new phone case\n- 2027-06-21 3:40 PM: souvenir magnet\n- 2027-06-21 4:45 PM: kitchen odds and ends\n- 2027-06-21 10:40 PM: gum and mints\n- 2027-06-22 6:50 PM: quick stop at the corner store\n- 2027-06-23 1:15 PM: cash for the weekend\n- 2027-06-24 10:35 AM: quick stop at the corner store\n- 2027-06-24 1:50 PM: printer paper and ink\n- 2027-06-24 4:25 PM: tea and honey for a cold\n- 2027-06-24 5:10 PM: tea and honey for a cold\n- 2027-06-25 8:20 PM: ice cream for the kids\n- 2027-06-26 7:50 AM: donuts for the crew\n- 2027-06-27 12:55 PM: gift wrap and tape",
+  "fix-it-list.md": "# Fix-It List\nRepairs and builds in progress and what each needs.\n\n- dining table refinish\n  - Started: 2025-09-29\n  - Helper: tool library volunteer\n  - Next step: call for a quote\n- solar panel for the cabin\n  - Next step: rent the trailer\n  - Materials from: army surplus\n  - Target date: 2028-07-22\n  - Started: 2026-06-28\n- cedar trunk refurbish\n  - Spent so far: $103.00\n  - Blocked by: back injury flaring up\n  - Tool needed: borrowed tile saw\n- hallway gallery wall\n  - Helper: neighbor who used to frame houses\n  - Spent so far: $48.95\n- well pump swap\n  - Spent so far: $24.99\n  - Tool needed: staple gun\n- swamp cooler tune-up\n  - Spent so far: $80.50\n  - Tool needed: flatbed scanner\n  - Helper: tribal housing office staff\n- mower blade sharpening\n  - Tool needed: hammer drill\n  - Spent so far: $7.95\n  - Materials from: curb finds\n  - Started: 2026-03-07\n- beehive frames\n  - Started: 2026-09-25\n  - Spent so far: $51.95\n- water heater flush\n  - Helper: buddy from the motorcycle club\n  - Spent so far: $77.95\n  - Blocked by: kids' tournament season\n- sump battery backup\n  - Next step: borrow the ladder\n  - Tool needed: hand plane\n  - Spent so far: $140.50\n  - Started: 2026-06-30\n- emergency go-bag\n  - Tool needed: pipe threader\n  - Blocked by: contractor quote too high\n  - Spent so far: $127.49\n  - Materials from: brickyard\n- greenhouse from old windows\n  - Target date: 2027-11-29\n  - Started: 2026-06-10\n  - Blocked by: inspector's schedule\n  - Next step: final cleanup\n- stair tread carpet\n  - Target date: 2027-10-25\n  - Tool needed: angle grinder\n- dryer vent cleaning\n  - Next step: mark the stud locations\n  - Spent so far: $96.49\n  - Tool needed: pressure washer\n  - Target date: 2027-08-27",
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Heated seats**\nLow setting only\n\n**Seat covers**\nFront pair, machine washable\n\n**Mirror tilt**\nDips in reverse\n\n**Dog hammock**\nHooks to the headrests\n\n**Charging cable**\nConsole bin",
+  "how-i-feel.md": "# How I feel\nRunning record of my mood.\n\n## 2027-06-06\n- mostly fine\n- hanging in there\n\n## 2027-06-07\n- in a decent place\n\n## 2027-06-08\n- unremarkable\n- passable\n\n## 2027-06-10\n- low energy\n\n## 2027-06-11\n- normal\n- touch low this afternoon\n\n## 2027-06-12\n- medium\n- up and down\n\n## 2027-06-13\n- on the quiet side\n- slightly tired\n\n## 2027-06-15\n- unremarkable\n- on the quiet side\n\n## 2027-06-16\n- kind of blah\n- hanging in there\n- meh\n\n## 2027-06-17\n- good mood most of the day\n\n## 2027-06-18\n- mostly fine\n- good mood most of the day\n\n## 2027-06-20\n- passable\n\n## 2027-06-21\n- so-so\n\n## 2027-06-22\n- better by evening\n\n## 2027-06-24\n- all right\n\n## 2027-06-25\n- neutral\n- in a decent place\n\n## 2027-06-27\n- moderately good\n- pretty good",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n1. tomato basil pasta\n2. baked ham sliders\n3. french toast and sausage links\n4. chicken and wild rice soup\n5. sweet potato hash with fried eggs\n6. broccoli cheddar soup\n7. pork carnitas bowls\n8. pinto beans with flour tortillas\n9. grilled chicken thighs with corn on the cob\n10. sesame noodles with cucumber\n11. chicken and waffles\n12. bean and cheese nachos",
+  "meals.md": "# Meals\nEverything I eat, logged as I go.\n\n## 2027-06-10\n- pretzels and a pear\n\n## 2027-06-11\n- scone and hot tea\n- peach crisp with cream\n- watermelon wedges\n\n## 2027-06-12\n- bean and cheese nachos\n\n## 2027-06-14\n- veggie burger with pickles\n\n## 2027-06-15\n- cheese omelet with peppers\n- buttered noodles\n\n## 2027-06-16\n- chicken wings on game night\n\n## 2027-06-18\n- leftover turkey and stuffing\n\n## 2027-06-19\n- bowl of grapes\n\n## 2027-06-20\n- cheese omelet with peppers\n\n## 2027-06-21\n- leftover turkey and stuffing\n\n## 2027-06-22\n- sesame noodles from the deli\n\n## 2027-06-24\n- beef jerky on the road\n- teriyaki chicken bowl\n- clementine and a cheese stick\n\n## 2027-06-25\n- banana on the way out the door\n- vegetable lo mein\n- black coffee and a glazed donut\n- sesame noodles from the deli\n\n## 2027-06-26\n- pretzels and a pear\n- banana on the way out the door\n\n## 2027-06-27\n- vegetable lo mein",
+  "party-planning.md": "# Party planning\nTasks for planning the party.\n\n- [x] 2027-08-04: sweep back porch\n- [ ] 2027-07-05: assign someone to greet at door\n- [ ] 2027-07-13: pick party date",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n## okra\n- Paid: $135.99\n- Trouble: cracked fruit\n- Watering: every nine days in winter\n\n## agave\n- Next feeding: 2028-04-11\n- Trouble: pale washed-out color\n- Got it from: cutting from a coworker\n- Last repotted: 2026-02-18\n\n## collard greens row\n- Trouble: mealybugs\n- Last repotted: 2027-01-26\n\n## marigolds\n- Pot: recycled coffee can\n- Next feeding: 2028-07-25\n- Paid: $89.99\n- Last repotted: 2026-05-20\n\n## black-eyed Susans\n- Pot: resin pot on casters\n- Got it from: mail-order catalog\n- Location: window box over the sink\n- Trouble: cat chews it\n\n## Japanese maple\n- Got it from: church plant sale\n- Location: balcony railing planter\n- Next feeding: 2028-04-25\n- Paid: $48.00\n\n## barrel cactus\n- Trouble: sunscald\n- Watering: weekly dunk in the sink\n\n## chocolate mint\n- Paid: $43.00\n- Next feeding: 2028-04-10\n- Watering: drip line at dawn\n\n## sunflowers\n- Location: dining table centerpiece\n- Last repotted: 2025-08-06\n- Pot: bonsai tray\n\n## zinnias\n- Trouble: wilts by afternoon\n- Paid: $38.49\n\n## garlic chives\n- Location: west fence line\n- Paid: $148.95\n- Next feeding: 2028-05-21\n\n## sweet potato slips\n- Trouble: refuses to bloom\n- Location: front porch steps\n- Paid: $45.49\n- Got it from: office that was closing\n\n## camellia\n- Next feeding: 2027-12-10\n- Location: office desk\n- Watering: mist daily\n\n## azalea\n- Pot: five-gallon bucket with holes\n- Watering: hand water until established\n- Got it from: grandmother's yard\n- Paid: $117.95\n\n## prickly pear\n- Last repotted: 2027-04-24\n- Watering: half a cup every five days\n- Paid: $19.49\n\n## purple coneflower\n- Next feeding: 2027-09-12\n- Paid: $165.99\n- Pot: plain terracotta\n- Got it from: hardware store clearance rack\n\n## crape myrtle\n- Got it from: rescued from the curb\n- Next feeding: 2028-05-09\n- Paid: $62.99\n\n## tulip bulbs\n- Got it from: propagated from the original\n- Pot: talavera painted pot\n- Next feeding: 2028-07-05\n\n## dwarf apple tree\n- Next feeding: 2028-02-20\n- Last repotted: 2025-11-09\n- Watering: soak and drain on the first of the month\n- Got it from: master gardener giveaway\n\n## creeping thyme\n- Paid: $173.99\n- Watering: twice a week in summer\n- Got it from: previous homeowner left it",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n- 2027-06-13 6:15 AM: slow pick through a new piece, 35 min\n- 2027-06-14 2:40 PM: practice with headphones on, 55 min\n- 2027-06-16 7:20 AM: lazy practice, 15 min\n- 2027-06-16 3:45 PM: quiet practice on the porch, 80 min\n- 2027-06-18 10:15 PM: first try at a new song, 50 min\n- 2027-06-18 10:35 PM: first try at a new song, 45 min\n- 2027-06-19 7:20 PM: memorizing work, 40 min\n- 2027-06-20 3:00 PM: review of last week's lesson material, 15 min\n- 2027-06-21 2:45 PM: morning practice, 10 min\n- 2027-06-22 8:30 PM: timing work, 5 min\n- 2027-06-24 2:40 PM: morning practice, 35 min\n- 2027-06-24 2:50 PM: practice with headphones on, 40 min\n- 2027-06-26 6:05 PM: longer weekend practice, 25 min\n- 2027-06-26 8:05 PM: lesson homework, 85 min\n- 2027-06-27 12:45 PM: quick warm-up, 25 min",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n- [ ] origami cranes\n- [ ] carving a turkey\n- [ ] keeping a daily journal\n- [ ] golf putting\n- [ ] jump-starting a car\n- [x] basic self-defense\n- [ ] painting a room\n- [x] whistling a tune\n- [ ] bowling a hook\n- [ ] budgeting with envelopes",
+  "stops.md": "# Stops to make\nPlaces I need to stop at this week.\n\n1. pick up milk\n2. get cash from ATM\n3. buy sunscreen\n4. get spare fuse\n5. stop at the butcher\n6. pick up Sunday donuts\n7. buy windshield scraper\n8. get trash stickers\n9. buy candles\n10. buy paper plates\n11. buy fresh tortillas\n12. drop off mail\n13. buy plant food\n14. buy furnace filter\n15. buy envelopes\n16. buy dish soap\n17. pick up a pie",
+  "subscriptions.md": "# Subscriptions\nEvery subscription and membership I pay for, with its details.\n\n- professional association dues\n  - Plan: off-peak hours only\n  - Cost: $33.50\n- fitness tracker premium tier\n  - Cost: $92.99\n  - Started: 2026-10-17\n  - Note: tax deductible\n  - Paid from: split through a payment app\n- propane tank refills\n  - Shared with: book club\n  - Started: 2026-11-29\n- symphony season tickets\n  - Paid from: store charge card\n  - Renews: 2028-06-01\n  - How to cancel: turn off auto-renew in the dashboard\n- genealogy records site\n  - How to cancel: let the term lapse\n  - Paid from: credit union savings\n  - Shared with: neighbors next door\n- piano lessons\n  - Cost: $21.49\n  - Started: 2027-04-02\n  - Renews: 2027-10-09\n  - Paid from: flexible spending account\n- podcast supporter tier\n  - Cost: $149.50\n  - Paid from: student account\n  - Shared with: bandmates\n- credit monitoring\n  - Started: 2025-08-16\n  - Shared with: in-laws\n- bowling league fees\n  - Started: 2027-03-25\n  - How to cancel: online under account settings\n  - Renews: 2027-07-26\n  - Note: check for a cheaper tier",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n## Work\n- [x] return phone call from school\n- [x] wash bath towels\n- [ ] organize spice rack\n- [ ] pull weeds\n- [ ] file receipts\n\n## Finances\n- [x] make dinner reservation\n- [ ] clean out car trunk\n- [x] charge camera battery\n- [ ] empty dishwasher\n- [ ] mow lawn\n\n## Personal\n- [x] pay water bill\n- [ ] call mom back\n- [x] review calendar for next week\n- [ ] confirm carpool schedule\n- [ ] read one chapter\n\n## Home\n- [x] clean microwave\n- [x] pay electric bill\n- [ ] check mailbox\n- [x] water houseplants\n- [ ] fold laundry",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n* [ ] vaccination record",
+  "work-log.md": "# Work log\nWhat I worked on each day and for how long.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2027-06-25 | phone calls and messages | 4.5 |\n| 2027-06-26 | prep for the week | 2.5 |\n| 2027-06-27 | status update to the team | 3.5 |\n| 2027-06-27 | to-do list triage | 2.5 |\n| 2027-06-27 | questions from the crew | 5.0 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-28T18:39",
+   "block": "lookup-which-line",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "typos",
+   "intent": "The user asks which line this item is written on: vaccination record. They want the line number. The entry is in their what to bring (described in words, not by file name).",
+   "include": [
+    "vaccination",
+    "line"
+   ],
+   "avoid": [
+    "what-to-bring.md"
+   ],
+   "fixed": false,
+   "text": "waht line is vaccination record on in my what to bring list? need teh line number",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the line number, 4",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:4)(?!(?!(?:st|nd|rd|th)\\b)\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search vaccination"
+    },
+    {
+     "echo": "vaccination record is on line 4 of what-to-bring.md."
+    }
+   ],
+   "plain": "Which line of my what to bring has vaccination record?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-28T19:48",
+   "block": "log-two-entries",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "typos",
+   "intent": "Earlier today the user had or did two separate check-ins: first inspired after the museum visit, and then, separately, disappointed that the game got rained out. They give no clock times. Both belong in their how i feel (described in words, not by file name), as two entries.",
+   "include": [
+    "museum",
+    "disappointed"
+   ],
+   "avoid": [
+    "how-i-feel.md"
+   ],
+   "fixed": false,
+   "text": "two for my how i feel entries from earlier today, seperate ones: inspired after the museum visit, then disappointed that the game got rained out. get them both in thre",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"museum\"",
+     "w": 3,
+     "file": "how-i-feel.md",
+     "has": [
+      "museum"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "museum sits under the heading 2027-06-28",
+     "w": 2,
+     "file": "how-i-feel.md",
+     "heading": [
+      "2027-06-28"
+     ],
+     "has": [
+      "museum"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"disappointed\"",
+     "w": 3,
+     "file": "how-i-feel.md",
+     "has": [
+      "disappointed"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "disappointed sits under the heading 2027-06-28",
+     "w": 2,
+     "file": "how-i-feel.md",
+     "heading": [
+      "2027-06-28"
+     ],
+     "has": [
+      "disappointed"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each of the two has a line of its own",
+     "w": 2,
+     "file": "how-i-feel.md",
+     "has": [
+      [
+       "museum",
+       "disappointed"
+      ]
+     ],
+     "min": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of how-i-feel.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "how-i-feel.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "how-i-feel.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "append how-i-feel.md",
+     "body": "\n## 2027-06-28\n- inspired after the museum visit"
+    },
+    {
+     "call": "read how-i-feel.md 66-67"
+    },
+    {
+     "call": "insert how-i-feel.md 67",
+     "body": "- disappointed that the game got rained out"
+    },
+    {
+     "echo": "Saved to your how i feel: inspired after the museum visit; and disappointed that the game got rained out."
+    }
+   ],
+   "plain": "Two things from earlier today to log in my how i feel: inspired after the museum visit; and disappointed that the game got rained out.",
+   "worded": true
+  }
+ ]
+}

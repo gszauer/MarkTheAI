@@ -1,0 +1,81 @@
+{
+ "id": "m300-450",
+ "now": "2027-01-21T08:01",
+ "plan": {
+  "edition": 4,
+  "kind": "convert",
+  "units": {
+   "log": "metres",
+   "asked": "kilometres",
+   "per": 1000
+  },
+  "person": "a florist above her shop",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "january-shop-log.md": "# January shop log\nI keep track of what I use and the odd shop job here.\n\n- 2027-01-06: Used 75 metres of ribbon for the winter wedding at Alder Hall.\n- 2027-01-08: Used 90 metres of ribbon on the hotel posies.\n- 2027-01-09: Moved the card stand away from the draught by the door.\n- 2027-01-11: Used 110 metres of ribbon for the gift boxes for Bellamy Books.\n- 2027-01-13: Used 65 metres of ribbon on the market bunches.\n- 2027-01-15: Ivy fixed the bell over the shop door.\n- 2027-01-16: Used 80 metres of ribbon for the wedding favours at the Swan.\n- 2027-01-20: Used 80 metres of ribbon on the thank-you bouquets for the hospice.",
+  "upstairs-jobs.md": "# Upstairs jobs\nThings I keep forgetting to do when I come up from the shop.\n\n- Ask Nessa if she still has the spare key to the upstairs door.\n- Sew the loose button back onto my blue cardigan.\n- Find a saucer for the fern on the kitchen sill.\n- Put the quilt Mum made back on the bed."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-21T08:01",
+   "block": "units-convert",
+   "level": 2,
+   "text": "how much ribbon have I used so far, in kilometres?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 0.5 kilometres",
+     "w": 3,
+     "has": [
+      [
+       "0.5"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search ribbon"
+    },
+    {
+     "call": "calc (75 + 90 + 110 + 65 + 80 + 80) / 1000"
+    },
+    {
+     "echo": "0.5 kilometres so far."
+    }
+   ]
+  }
+ ]
+}

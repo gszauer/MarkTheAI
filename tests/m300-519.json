@@ -1,0 +1,87 @@
+{
+ "id": "m300-519",
+ "now": "2029-04-15T21:26",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_remove"
+  ],
+  "person": "Pip, a physics lecturer living in a mountain town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "ridge-game-scores.md": "# Games at the Switchback\nMy scores against Mara at the Switchback Cafe in Alder Pass, usually after my last physics lecture.\n\n| Date | Game | Pip | Mara |\n|---|---|---|---|\n| 2029-04-01 | Azul | Scored 67 | Scored 58 |\n| 2029-04-03 | Patchwork | Scored 16 | Scored 21 |\n| 2029-04-04 | Jaipur | Won one round | Won two rounds |\n| 2029-04-05 | Azul | Scored 54 | Scored 72 |\n| 2029-04-06 | Hive | Lost | Won |\n| 2029-04-08 | Patchwork | Scored 24 | Scored 19 |\n| 2029-04-09 | Hive | Won | Lost |\n| 2029-04-12 | Azul | Scored 76 | Scored 64 |",
+  "pendulum-demo.md": "# Pendulum Demo\nA few things to remember for Tuesday's intro physics lecture.\n\n- Borrow the thick cord from Leena in the prep room.\n- Mark the starting angle with blue tape.\n- Ask the back row to count the swings.\n- Leave time to swap the brass weight for the wooden one.",
+  "boot-repair.md": "# Boot Repair\nNotes for taking my old winter boots to Inez on Mill Lane.\n\n- Left heel clicks on the kitchen tiles.\n- Right boot lets water in by the little toe.\n- Bring both boots so Inez can match the soles.\n- Pick them up before the first chairlift weekend."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-04-15T21:26",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you delete the third score entry from Games at the Switchback?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| 2029-04-04 | Jaipur | Won one round | Won two rounds |: no longer there",
+     "w": 3,
+     "file": "ridge-game-scores.md",
+     "re": "^\\s*\\|\\s*2029\\-04\\-04\\s*\\|\\s*Jaipur\\s*\\|\\s*Won\\ one\\ round\\s*\\|\\s*Won\\ two\\ rounds\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "ridge-game-scores.md has 9 list and table lines",
+     "w": 2,
+     "file": "ridge-game-scores.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "ridge-game-scores.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read ridge-game-scores.md"
+    },
+    {
+     "call": "replace ridge-game-scores.md 8-8"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

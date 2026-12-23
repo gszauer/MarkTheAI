@@ -1,0 +1,109 @@
+{
+ "id": "m300-256",
+ "seed": 76596883,
+ "now": "2026-05-02T18:24",
+ "plan": {
+  "trap": "month-boundary",
+  "voice": "terse",
+  "start_files": 0,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": 0,
+  "topics": [
+   "weight"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-02T18:24",
+   "block": "make-table",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "terse",
+   "intent": "The user wants to start tracking their weigh-ins by date (pounds). They have never written them down before. Today's reading is 202.0 lb. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    [
+     "202.0",
+     "202"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "202.0 lb on the scale today. First weigh-in I've ever kept, more to come.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a line holds today's date and the number",
+     "w": 3,
+     "has": [
+      "2026-05-02",
+      [
+       "202.0",
+       "202"
+      ]
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the reading",
+     "w": 1,
+     "has": [
+      "2026-05-02",
+      [
+       "202.0",
+       "202"
+      ]
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make weight-log.md",
+     "body": "# Weight log\nMy weight, logged each time I step on the scale.\n\n| Date | Pounds |\n|---|---|\n| 2026-05-02 | 202.0 |"
+    },
+    {
+     "echo": "Started weight-log.md with today's weigh-in: 2026-05-02, 202.0 lb."
+    }
+   ],
+   "plain": "Today's weigh-in came to 202.0 lb. I have never kept my weigh-ins anywhere, and from now on I will.",
+   "worded": true
+  }
+ ]
+}

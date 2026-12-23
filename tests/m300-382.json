@@ -1,0 +1,145 @@
+{
+ "id": "m300-382",
+ "seed": 1513896126,
+ "now": "2026-05-16T17:14",
+ "plan": {
+  "trap": "empty-files-present",
+  "voice": "typos",
+  "start_files": 2,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "gift-ideas",
+   "work-log"
+  ]
+ },
+ "files": {
+  "gift-list.md": "# Gift list\nRunning list of gift ideas for upcoming occasions.\n\n## Handmade\n- [ ] jump rope\n- [x] piggy bank\n- [x] birdhouse\n- [ ] tote bag\n\n## Stocking stuffers\n- [ ] flashlight\n- [ ] gloves\n- [ ] jar of local honey\n- [x] crossword book\n\n## Experiences\n- [ ] garden gnome\n- [x] salt and pepper grinders\n- [ ] bookmark\n- [x] multi-tool\n\n## Splurges\n- [ ] cheese board\n- [ ] donation to a charity\n- [x] oven mitts",
+  "temp.md": "",
+  "untitled.md": "",
+  "work-log.md": "# Work log\nWhat I worked on each day and for how long.\n\n## 2026-05-13\n- meetings most of the afternoon\n- voicemail and callbacks\n\n## 2026-05-14\n- general shop work\n\n## 2026-05-15\n- tidying the desk and files"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-16T17:14",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "typos",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "gift-list.md"
+   ],
+   "fixed": false,
+   "text": "Oh, adn that one\u2019s worth writign down too.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "Write that one down for me.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-16T17:32",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "typos",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: gift-list-old.md.",
+   "include": [
+    "gift-list-old.md"
+   ],
+   "avoid": [
+    "gift-list.md"
+   ],
+   "fixed": false,
+   "text": "Rename that file to gift-list-old.md.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "gift-list-old.md exists",
+     "w": 3,
+     "file": "gift-list-old.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "gift-list.md is gone",
+     "w": 3,
+     "file": "gift-list.md"
+    },
+    {
+     "type": "carried",
+     "desc": "gift-list-old.md holds what gift-list.md held",
+     "w": 2,
+     "file": "gift-list-old.md",
+     "was": "gift-list.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gift-list.md",
+      "gift-list-old.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename gift-list.md gift-list-old.md"
+    },
+    {
+     "echo": "Renamed gift-list.md to gift-list-old.md."
+    }
+   ],
+   "plain": "Rename that file to gift-list-old.md.",
+   "worded": false
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "m300-496",
+ "now": "2027-03-08T16:20",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_move"
+  ],
+  "person": "Farid, a sound engineer living in a suburb",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "cedar-park-volleyball.md": "# Cedar Park volleyball\nMy notes for the spring season with the Cedar Park Owls.\n\n- First practice is 2027-03-11 at 7:30 PM in the Cedar Park middle school gym.\n- Maya put me at setter again, so ask her to stay ten minutes after practice for some reps.\n- Keep court shoes in the hall by my work bag so I can go straight from the studio.\n- Tell Jules I can mix the Friday wedding but need Saturday clear for our opener against the Foxes.\n- Bring the little speaker for warmups and let Nabil pick the songs this week.\n- Book the back table at Dalia's for after the last match; ask if they still do the pistachio cake."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-08T16:20",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Cedar Park volleyball page, could you move the shoes note right after the speaker note?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "cedar-park-volleyball.md has 6 list and table lines",
+     "w": 2,
+     "file": "cedar-park-volleyball.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "cedar-park-volleyball.md",
+     "patterns": [
+      "^\\s*[-*+]\\s+First\\ practice\\ is\\ 2027\\-03\\-11\\ at\\ 7:30\\ PM\\ in\\ the\\ Cedar\\ Park\\ middle\\ school\\ gym\\.\\s*$",
+      "^\\s*[-*+]\\s+Maya\\ put\\ me\\ at\\ setter\\ again,\\ so\\ ask\\ her\\ to\\ stay\\ ten\\ minutes\\ after\\ practice\\ for\\ some\\ reps\\.\\s*$",
+      "^\\s*[-*+]\\s+Tell\\ Jules\\ I\\ can\\ mix\\ the\\ Friday\\ wedding\\ but\\ need\\ Saturday\\ clear\\ for\\ our\\ opener\\ against\\ the\\ Foxes\\.\\s*$",
+      "^\\s*[-*+]\\s+Bring\\ the\\ little\\ speaker\\ for\\ warmups\\ and\\ let\\ Nabil\\ pick\\ the\\ songs\\ this\\ week\\.\\s*$",
+      "^\\s*[-*+]\\s+Keep\\ court\\ shoes\\ in\\ the\\ hall\\ by\\ my\\ work\\ bag\\ so\\ I\\ can\\ go\\ straight\\ from\\ the\\ studio\\.\\s*$",
+      "^\\s*[-*+]\\s+Book\\ the\\ back\\ table\\ at\\ Dalia's\\ for\\ after\\ the\\ last\\ match;\\ ask\\ if\\ they\\ still\\ do\\ the\\ pistachio\\ cake\\.\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "cedar-park-volleyball.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read cedar-park-volleyball.md"
+    },
+    {
+     "call": "insert cedar-park-volleyball.md 8",
+     "body": "- Keep court shoes in the hall by my work bag so I can go straight from the studio."
+    },
+    {
+     "call": "replace cedar-park-volleyball.md 6-6"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

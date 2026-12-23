@@ -1,0 +1,98 @@
+{
+ "id": "m300-511",
+ "now": "2027-04-05T08:24",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "s_move"
+  ],
+  "person": "Ines, a baker living in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "winter-car-kit.md": "# Winter car kit\nWhat I keep in the car for icy mornings on the way to the bakery in Durham.\n\n## Door pocket\n- Long scraper for the whole windscreen\n- Spare gloves that can get wet\n\n## In the boot\n- Old picnic blanket from Mum\n- Folding shovel under the bread crates\n\n## Before I leave\n- Fill the little flask with tea\n- Put the head torch in my coat for the dark walk from the staff car park",
+  "mending-night.md": "# Mending night\nThings to take to the library sewing table on Thursday.\n\n- Green cardigan with the loose cuff\n- Matching wool in the biscuit tin\n- Jo's embroidery scissors to give back\n- A tote for the spare fabric Bea offered me"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-05T08:24",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Winter car kit page, can you move the blanket to Before I leave?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "winter-car-kit.md has 6 list and table lines",
+     "w": 2,
+     "file": "winter-car-kit.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "winter-car-kit.md",
+     "patterns": [
+      "^\\s*#{1,3}\\s*Door\\ pocket\\s*$",
+      "^\\s*[-*+]\\s+Long\\ scraper\\ for\\ the\\ whole\\ windscreen\\s*$",
+      "^\\s*[-*+]\\s+Spare\\ gloves\\ that\\ can\\ get\\ wet\\s*$",
+      "^\\s*#{1,3}\\s*In\\ the\\ boot\\s*$",
+      "^\\s*[-*+]\\s+Folding\\ shovel\\ under\\ the\\ bread\\ crates\\s*$",
+      "^\\s*#{1,3}\\s*Before\\ I\\ leave\\s*$",
+      "^\\s*[-*+]\\s+Fill\\ the\\ little\\ flask\\ with\\ tea\\s*$",
+      "^\\s*[-*+]\\s+Put\\ the\\ head\\ torch\\ in\\ my\\ coat\\ for\\ the\\ dark\\ walk\\ from\\ the\\ staff\\ car\\ park\\s*$",
+      "^\\s*[-*+]\\s+Old\\ picnic\\ blanket\\ from\\ Mum\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "winter-car-kit.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read winter-car-kit.md"
+    },
+    {
+     "call": "append winter-car-kit.md",
+     "body": "- Old picnic blanket from Mum"
+    },
+    {
+     "call": "replace winter-car-kit.md 9-9"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

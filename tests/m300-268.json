@@ -1,0 +1,163 @@
+{
+ "id": "m300-268",
+ "seed": 918709904,
+ "now": "2026-02-16T19:01",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "lowercase",
+  "start_files": 4,
+  "length": 60,
+  "n_steps": 2,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "medication",
+   "tech-setup",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "books-i-read.md": "# Books I Read\nA record of the books I have read with notes on each one.\n\n## Catalog of Reluctant Neighbors\n- Paid: $8.95\n- Started: September 17\n- Recommended by: book club leader\n\n## Last Drive-In at Pronghorn Flats\n- Verdict: overhyped\n- Recommended by: my teenager\n- Started: June 16\n\n## Thirteen Bridges to Abilene\n- Started: March 5\n- Finished: 2024-09-03\n\n## Trellis and the Thunderhead\n- Paid: $37.49\n- Genre: family saga\n- Recommended by: radio interview",
+  "pills.md": "# Pills\nWhat I took and when.",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\nDesk lamp: Dimmable, plugged into the monitor hub\nRingtone: Default chime, vibrate at work\nNight light mode: Warm screen from dusk\nScreen protector: Tempered glass, replaced in spring\nSpare cables: Shoebox on the office shelf\nWeather app: Severe alerts for the home county\nCamera: Mirrorless, charger in the camera bag\nTV sleep timer: Two hours\nTV picture mode: Movie mode, motion smoothing turned off\nKeyboard layout: US English\nVideo calls: Tablet on its stand in the kitchen\nPhone case: Rugged one with the card slot\nFamily tech help: Weekends after lunch\nFont size: One step larger than default\nLaptop lid: Closing it puts the machine to sleep\nOld phone: Wiped and kept in the drawer\nThumb drives: Small tin in the desk\nMap app: Avoids tolls by default\nTripod: Hall closet floor\nMusic library: Streaming playlists, downloads for flights\nCharging station: Nightstand, three-port brick",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n1. drama about a fishing boat crew\n2. series about a law school class\n3. documentary about glaciers\n4. movie about a snow day\n5. series about island veterinarians\n6. film about a mountain rescue\n7. comedy about a substitute teacher"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-16T19:01",
+   "block": "log-yesterday",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "lowercase",
+   "intent": "Yesterday the user had or did this dose: vitamin C packet. They say \"yesterday\" and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "vitamin C",
+    "yesterday"
+   ],
+   "avoid": [
+    "pills.md"
+   ],
+   "fixed": false,
+   "text": "ugh its so gloomy out today cant even see the hills. took a vitamin c packet btw. that was yesterday not today",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"vitamin C\"",
+     "w": 3,
+     "file": "pills.md",
+     "has": [
+      "vitamin C"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "vitamin C sits under the heading 2026-02-15",
+     "w": 2,
+     "file": "pills.md",
+     "has": [
+      "vitamin C"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of pills.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "pills.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "pills.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "append pills.md",
+     "body": "\n## 2026-02-15\n- vitamin C packet"
+    },
+    {
+     "echo": "Saved to your pills: vitamin C packet, Sunday 2026-02-15."
+    }
+   ],
+   "plain": "Yesterday I had this, please log it: vitamin C packet.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-16T19:08",
+   "block": "recall-detail",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "lowercase",
+   "intent": "The user asks what the first thing was that they had the assistant write down today. They do not say what it was. They put it as having lost track, not as a direct question.",
+   "include": [
+    "first"
+   ],
+   "avoid": [
+    "vitamin C"
+   ],
+   "fixed": false,
+   "text": "lol ive completely blanked on what the very first thing i gave you to hold onto today was",
+   "skills": [
+    "recall"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the first thing that was saved",
+     "w": 3,
+     "has": [
+      "vitamin C"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The first thing you asked me to save today was: vitamin C packet (yesterday)."
+    }
+   ],
+   "plain": "I have lost track of the first thing I had you write down today.",
+   "worded": true
+  }
+ ]
+}

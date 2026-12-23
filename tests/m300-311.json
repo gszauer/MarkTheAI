@@ -1,0 +1,229 @@
+{
+ "id": "m300-311",
+ "seed": 1527116380,
+ "now": "2026-12-17T08:08",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 22,
+  "length": 8,
+  "n_steps": 2,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "bucket-list",
+   "car-reference",
+   "food",
+   "garden",
+   "meal-ideas",
+   "medication",
+   "mood",
+   "music-practice",
+   "packing",
+   "people",
+   "pets",
+   "reading-list",
+   "recipes",
+   "restaurants",
+   "running",
+   "sleep",
+   "subscriptions",
+   "tech-setup",
+   "trips",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n- Gwendolyn\n  - Birthday: July 21\n  - Hobby: bass guitar\n  - Met at: carpool to the plant\n  - Phone: 555-0120\n- Solange\n  - Hobby: crochet\n  - Allergic to: strawberries\n- Arnold\n  - Hobby: woodturning\n  - Works as: kindergarten teacher\n- Xuan\n  - Lives in: Lubbock\n  - Allergic to: bee stings\n  - Birthday: March 9\n- Jaxon\n  - Phone: 555-0139\n  - Favorite food: fried catfish\n- Kwabena\n  - Phone: 555-0132\n  - Works as: city bus mechanic\n  - Favorite food: enchiladas verdes\n  - Hobby: restoring old radios\n- Wilbur\n  - Lives in: Dayton\n  - Hobby: stand-up comedy\n  - Favorite food: jollof rice\n  - Works as: speech therapist\n- Mildred\n  - Lives in: Queens\n  - Works as: warehouse supervisor\n- Jawad\n  - Hobby: vegetable gardening\n  - Lives in: Pensacola\n  - Met at: mosque potluck\n- Aylin\n  - Favorite food: pupusas\n  - Lives in: Burlington, Vermont\n  - Birthday: May 25\n  - Met at: county fair\n- Nyokabi\n  - Birthday: July 10\n  - Favorite food: deep dish pizza\n  - Allergic to: mango\n- Yiannis\n  - Phone: 555-0194\n  - Birthday: August 9\n  - Hobby: home brewing\n- Federico\n  - Works as: air traffic controller\n  - Birthday: April 16",
+  "dining-notes.md": "# Dining Notes\nWhat I know about the restaurants I go to.\n\n- Buttermilk Junction\n  - Typical bill: $141.99\n  - Usual order: green chile cheeseburger\n  - Good for: graduation parties\n  - Cuisine: Korean\n- Olive Branch Meze\n  - Last visit: 2026-05-30\n  - Phone: 555-0142\n- Sweetgrass Supper Club\n  - Location: east side near the stadium\n  - Cuisine: Jewish deli\n  - Typical bill: $173.95\n  - Phone: 555-0116\n- Arepa Avenue\n  - Phone: 555-0141\n  - Usual order: lamb kebab platter\n  - Typical bill: $76.49\n- Sakura Bento Stop\n  - Usual order: mapo tofu, medium spicy\n  - Good for: holiday reservations\n- Shawarma Station\n  - Good for: book club dinners\n  - Last visit: 2025-11-24\n- Hacienda Girasol\n  - Typical bill: $50.00\n  - Last visit: 2025-08-18\n- Mole Poblano House\n  - Phone: 555-0135\n  - Last visit: 2025-07-05\n  - Typical bill: $93.00\n- Hogwallow Rib Joint\n  - Usual order: soup of the day and a grilled cheese\n  - Ask for: window seat facing the river\n  - Last visit: 2025-10-31\n- Blue Plate on Maine Street\n  - Usual order: half rack with slaw\n  - Ask for: side porch swing\n- Baklava and Bean\n  - Last visit: 2025-10-22\n  - Phone: 555-0180\n  - Location: mountain pass pullout\n- Copper Ladle\n  - Typical bill: $164.99\n  - Last visit: 2026-11-10\n- Dragonfly Thai Kitchen\n  - Ask for: sidewalk cafe chairs\n  - Cuisine: Japanese izakaya\n  - Typical bill: $14.50\n  - Usual order: potato and cheese pierogi\n- Harvest Moon Vegan Deli\n  - Usual order: gyro and lemon potatoes\n  - Last visit: 2025-02-12\n  - Good for: hangover cure\n  - Ask for: server named in the regulars' book\n- Twin Pines Truck Stop Grill\n  - Good for: live music nights\n  - Phone: 555-0172\n- Frybread Stand\n  - Phone: 555-0196\n  - Good for: catching up with an old friend\n- Rusty Anchor Fish Fry\n  - Usual order: veggie plate and injera\n  - Ask for: booth with the cracked red vinyl\n- Peking Lantern Express\n  - Cuisine: Sichuan\n  - Location: foot of the ski hill\n  - Ask for: two-top beside the aquarium\n- Borscht and Blini\n  - Typical bill: $140.49\n  - Last visit: 2025-03-31\n  - Usual order: prime rib on Saturday\n  - Ask for: family table in the sunroom\n- Lemongrass Porch\n  - Typical bill: $154.99\n  - Cuisine: soul food\n  - Usual order: number four combo with extra broth\n  - Good for: quiet reading over coffee\n- Wildflower Tea Room\n  - Ask for: table away from the speakers\n  - Last visit: 2025-08-31\n  - Phone: 555-0161\n  - Good for: anniversary splurge",
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n- tamale pie\n  - Cookware: glass casserole dish\n  - Serves: 12\n- coconut curry\n  - Occasion: Lunar New Year\n  - Source: church potluck cookbook\n  - Pairs with: coleslaw\n  - Serves: 3\n- frybread\n  - Last made: 2025-03-22\n  - Secret ingredient: dried ancho chile\n- minestrone\n  - Secret ingredient: lard\n  - Batch cost: $127.49\n  - Source: Navy galley days\n  - Cookware: ceramic tagine\n- focaccia\n  - Occasion: hunting season opener\n  - Cookware: waffle iron\n- pulled jackfruit sandwiches\n  - Cookware: clay bean pot\n  - Occasion: lazy Saturday mornings\n  - Source: scout troop handout\n  - Batch cost: $172.49\n- oxtail stew\n  - Cookware: carbon steel wok\n  - Pairs with: buttered egg noodles\n  - Batch cost: $42.00\n  - Serves: 2\n- elote salad\n  - Source: tribal elders' luncheon\n  - Cookware: ramekins\n- pierogi filling\n  - Serves: 8\n  - Pairs with: saltine crackers\n  - Cookware: rimmed sheet pan\n- huevos rancheros\n  - Last made: 2025-08-22\n  - Batch cost: $125.95\n  - Secret ingredient: celery salt\n  - Occasion: first cold snap of fall\n- carrot cake\n  - Cookware: saucepan with a lid\n  - Source: slow cooker manual\n  - Last made: 2026-10-09\n- strawberry rhubarb jam\n  - Source: firehouse fundraiser booklet\n  - Serves: 11\n- granola\n  - Serves: 9\n  - Secret ingredient: chipotle in adobo\n- split pea soup\n  - Batch cost: $90.95\n  - Secret ingredient: instant espresso powder\n- deviled eggs\n  - Source: old magazine clipping\n  - Last made: 2026-01-31\n  - Batch cost: $30.50\n  - Pairs with: warm flour tortillas\n- gingerbread loaf\n  - Serves: 6\n  - Cookware: muffin tin\n  - Last made: 2026-07-09\n  - Occasion: Easter brunch\n- chicken and dumplings\n  - Pairs with: sliced avocado\n  - Last made: 2026-10-15\n  - Secret ingredient: toasted cumin seeds\n  - Batch cost: $171.49\n- falafel wraps\n  - Cookware: cast iron skillet\n  - Last made: 2026-08-09\n  - Secret ingredient: roasted garlic\n  - Batch cost: $23.00\n- wild rice hotdish\n  - Cookware: enameled Dutch oven\n  - Batch cost: $180.00\n  - Pairs with: green salad with vinaigrette\n- sloppy joes\n  - Source: cousin in San Antonio\n  - Pairs with: whipped honey butter\n  - Last made: 2026-02-04\n- dill pickles\n  - Pairs with: kimchi\n  - Last made: 2026-06-24\n  - Secret ingredient: brown butter\n- sweet potato pie\n  - Occasion: Thanksgiving\n  - Batch cost: $25.00\n  - Source: hospital cafeteria chef\n  - Last made: 2026-09-05\n- clam linguine\n  - Secret ingredient: sherry vinegar\n  - Serves: 4\n  - Source: stepdad's Sunday routine",
+  "garden-diary.md": "# Garden diary\nDay-by-day diary of garden work.\n\n## 2026-12-14\n- morning walk-through\n- tidying of the beds\n- pots moved into the shade\n\n## 2026-12-15\n- yard waste to the curb\n\n## 2026-12-16\n- bags of clippings hauled out\n- little bit of everything\n- short session before dark",
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\n**Mirror tilt**\nDips in reverse\n\n**Sunshade**\nFolded behind the seat\n\n**Dog hammock**\nHooks to the headrests\n\n**Cup holder insert**\nRemoves for cleaning\n\n**Flashlight**\nConsole bin\n\n**Umbrella**\nUnder the passenger seat\n\n**Rear defrost**\nShuts off after fifteen minutes\n\n**Seat covers**\nFront pair, machine washable\n\n**Heated seats**\nLow setting only\n\n**Window tint**\nFactory only\n\n**Phone mount**\nVent clip, right of the wheel\n\n**Reusable bags**\nCargo area, left side\n\n**Headlights**\nLeave on auto\n\n**Car wash**\nTouchless only, monthly\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Wax**\nTwice a year\n\n**Vacuum**\nCoin machine at the wash\n\n**Dome light**\nMiddle position\n\n**Seat memory**\nPosition one is mine\n\n**Paper towels**\nCargo area\n\n**Cargo cover**\nStored in the basement\n\n**License plate frame**\nPlain black",
+  "meals.md": "# Meals\nEverything I eat, logged as I go.\n\n- 2026-12-11 1:25 PM: baked potato with chives, 890 cal\n- 2026-12-11 5:35 PM: cheese omelet with peppers, 850 cal\n- 2026-12-11 9:50 PM: banana on the way out the door, 160 cal\n- 2026-12-13 12:50 PM: fried catfish with hush puppies, 600 cal\n- 2026-12-14 6:25 AM: slice of banana bread, 780 cal\n- 2026-12-14 12:40 PM: sloppy joes, 120 cal\n- 2026-12-14 6:05 PM: latte and a blueberry muffin, 570 cal\n- 2026-12-15 2:15 PM: sloppy joes, 90 cal\n- 2026-12-15 8:20 PM: vegetable lo mein, 230 cal\n- 2026-12-16 2:15 PM: pork chops with applesauce, 250 cal\n- 2026-12-16 9:35 PM: banana on the way out the door, 780 cal",
+  "med-tracker.md": "# Med tracker\nTracker for doses, one line each.\n\n- 2026-12-05 8:35 AM: evening pills\n- 2026-12-05 6:45 PM: noon dose\n- 2026-12-06 12:05 PM: everything taken on time\n- 2026-12-07 7:05 AM: half dose by mistake\n- 2026-12-07 5:40 PM: regular prescription in the evening\n- 2026-12-07 6:40 PM: supplement with a snack\n- 2026-12-07 10:30 PM: dose at the airport\n- 2026-12-08 9:50 AM: evening pills\n- 2026-12-09 3:50 PM: first dose from the new bottle\n- 2026-12-10 10:15 PM: late dose after forgetting\n- 2026-12-12 7:45 AM: dose taken with milk\n- 2026-12-12 4:25 PM: half dose by mistake\n- 2026-12-12 4:55 PM: usual supplements\n- 2026-12-12 8:30 PM: late dose after forgetting\n- 2026-12-13 10:20 PM: usual supplements\n- 2026-12-14 6:20 AM: first dose from the new bottle\n- 2026-12-14 7:30 PM: bedtime dose\n- 2026-12-15 4:35 PM: usual supplements\n- 2026-12-16 8:25 AM: morning dose with food",
+  "mood-log.md": "# Mood log\nHow I feel, checked in through the day.\n\n## 2026-12-03\n- decent\n\n## 2026-12-05\n- bit better than yesterday\n- fairly even\n- feeling okay\n\n## 2026-12-07\n- feeling okay\n\n## 2026-12-08\n- so-so\n\n## 2026-12-09\n- good enough\n\n## 2026-12-10\n- slightly tired\n\n## 2026-12-11\n- average\n\n## 2026-12-12\n- slightly better\n\n## 2026-12-14\n- kind of blah\n- pretty good\n- slightly off\n- feeling okay\n\n## 2026-12-15\n- bit low this morning\n- somewhat tired but otherwise fine\n\n## 2026-12-16\n- somewhat tired but otherwise fine\n- fair\n- somewhat tired but otherwise fine",
+  "movie-night.md": "# Movie night\nPicks for upcoming movie nights.\n\n- [ ] drama about twin sisters\n- [ ] movie about a snow day\n- [x] series on ancient ruins\n- [ ] series about island veterinarians\n- [x] musical set in a roller rink\n- [ ] film about a piano competition\n- [ ] film about a county fair\n- [ ] documentary about cheese makers\n- [ ] documentary about the postal service\n- [ ] comedy about a pet psychic",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\nRemote batteries: AAA, kitchen drawer\nKeyboard layout: US English\nEarbuds: Charge on Mondays\nWeather app: Severe alerts for the home county\nPhone case: Rugged one with the card slot\nRingtone: Default chime, vibrate at work\nLaptop lid: Closing it puts the machine to sleep\nTV picture mode: Movie mode, motion smoothing turned off\nTrackpad: Tap to click enabled\nScreen protector: Tempered glass, replaced in spring\nPhoto editing: Free editor on the tower\nMusic library: Streaming playlists, downloads for flights\nMap app: Avoids tolls by default\nVideo calls: Tablet on its stand in the kitchen\nThumb drives: Small tin in the desk\nTV sleep timer: Two hours\nMouse pad: Extended desk mat\nFamily tech help: Weekends after lunch\nPrinter default: Double-sided, black and white\nFont size: One step larger than default\nCharging station: Nightstand, three-port brick\nOld phone: Wiped and kept in the drawer",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\n**Anniversary awards**\nGiven at the staff meeting\n\n**Softball team**\nSign up with the trainer\n\n**Carpool board**\nNext to the time clock\n\n**Agenda items**\nTo the chair ahead of time",
+  "one-day.md": "# One day\nThings I keep saying I will do one day.\n\n1. go on a silent retreat\n2. ride a zip line\n3. tour a state capitol\n4. walk across a suspension bridge\n5. visit a lavender farm",
+  "pets.md": "# Pets\nCare details for each of my pets.\n\n- Pogo\n  - Favorite spot: mudroom bench\n  - Food: puppy chow soaked in water\n- Truffle\n  - Sitter: stepbrother\n  - Food: grain-free salmon kibble\n- Copper\n  - Last checkup: 2025-04-14\n  - Kind: retired racing greyhound\n- Mango\n  - Vet: Tidewater Bird and Reptile\n  - Sitter: coworker from the warehouse\n- Gumbo\n  - Food: timothy hay and pellets\n  - Kind: leopard gecko\n  - Last checkup: 2026-08-24\n  - Age: 12\n- Pancake\n  - Food: hairball control dry mix\n  - Last checkup: 2026-01-28\n  - Age: 9\n  - Birthday: February 23\n- Pistachio\n  - Birthday: June 26\n  - Favorite spot: arm of the recliner\n- Comet\n  - Kind: pygmy goat\n  - Vet: Willow Bend Animal Clinic\n  - Food: half a can of pate twice a day\n  - Age: 8\n- Bagel\n  - Sitter: vet tech who does house calls\n  - Age: 5\n  - Food: lamb and oatmeal blend\n  - Birthday: June 4\n- Smokey\n  - Favorite spot: kitchen rug\n  - Last checkup: 2025-06-17\n- Socks\n  - Last checkup: 2025-03-22\n  - Food: insect protein kibble\n  - Age: 11\n  - Kind: beagle mix\n- Sparrow\n  - Kind: bearded dragon\n  - Sitter: farm sitter from the feed store\n  - Age: 4\n- Yeti\n  - Favorite spot: hay loft\n  - Last checkup: 2025-08-30\n  - Kind: guinea pig\n  - Vet: Dr. Tran on Magnolia\n- Radar\n  - Sitter: exotic pet boarding service\n  - Birthday: August 18\n  - Food: weight management kibble\n  - Last checkup: 2026-08-16\n- Fennel\n  - Sitter: college student from the co-op\n  - Last checkup: 2025-03-23\n  - Birthday: October 9\n  - Age: 6\n- Nutmeg\n  - Kind: tuxedo cat\n  - Food: goat mineral and alfalfa",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n- 2026-12-06 6:30 PM: listening back to my own playing, 35 min\n- 2026-12-08 9:55 AM: finger warm-ups, 50 min\n- 2026-12-08 10:55 PM: late practice kept quiet, 5 min\n- 2026-12-10 4:15 PM: noodling around, 60 min\n- 2026-12-11 4:55 PM: finger warm-ups, 70 min\n- 2026-12-12 10:30 PM: short session with tired hands, 50 min\n- 2026-12-13 7:40 AM: memorizing work, 30 min\n- 2026-12-13 12:20 PM: practice before the lesson, 40 min\n- 2026-12-13 8:55 PM: finger warm-ups, 25 min\n- 2026-12-15 8:45 AM: play-along with recordings, 80 min\n- 2026-12-16 1:50 PM: slow pick through a new piece, 90 min",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n## Fiction\n- [x] novel set on a river barge\n- [x] history of the zipper\n\n## Memoir\n- [ ] collection of ghost stories from Appalachia\n- [x] guide to composting at home\n- [x] book about glaciers\n\n## How-to\n- [ ] novel about rival florists\n- [x] guide to tide pools of California\n\n## Science\n- [x] memoir of a line cook\n- [ ] book about migrating monarch butterflies",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-12-13 | weekend long run | 1.0 |\n| 2026-12-13 | run in the dark | 4.5 |\n| 2026-12-13 | short sprints on the cul-de-sac | 6.5 |\n| 2026-12-14 | lazy loop | 12.5 |\n| 2026-12-14 | run in new shoes | 2.5 |\n| 2026-12-14 | birthday miles | 1.5 |\n| 2026-12-14 | jog around the block | 6.5 |\n| 2026-12-14 | run around the college stadium | 4.5 |\n| 2026-12-15 | easy run | 10.5 |\n| 2026-12-15 | easy miles with no watch | 5.5 |\n| 2026-12-15 | pacing a friend through her first race | 6.5 |\n| 2026-12-16 | plain old miles | 7.0 |",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2026-12-18 2:55 PM: call with mom\n- 2026-12-20 11:20 AM: game night at home\n- 2026-12-20 6:30 PM: lunch with a friend\n- 2026-12-22 8:35 AM: meeting at work\n- 2026-12-22 1:20 PM: paperwork drop-off\n- 2026-12-25 6:45 PM: early dismissal day\n- 2026-12-26 10:25 AM: playdate at the park\n- 2026-12-26 10:35 AM: weekly check-in call\n- 2026-12-28 1:45 PM: lunch meeting",
+  "sleep-log.md": "# Sleep log\nHow I slept each night and for how long.\n\n- 2026-12-07 6:00 PM: chilly night with extra socks, 6.0 hr\n- 2026-12-09 2:50 PM: chilly night with extra socks, 9.5 hr\n- 2026-12-09 6:35 PM: so-so night, 6.0 hr\n- 2026-12-11 8:30 AM: better than the night before, 7.5 hr\n- 2026-12-12 7:10 AM: normal night, 6.5 hr\n- 2026-12-12 4:10 PM: hungry on waking, 9.0 hr\n- 2026-12-12 10:50 PM: better than the night before, 8.5 hr\n- 2026-12-13 10:50 AM: slow to fall asleep, 5.0 hr\n- 2026-12-14 3:10 PM: slow start to the day, 6.5 hr\n- 2026-12-14 10:35 PM: rested feeling on waking, 4.5 hr\n- 2026-12-15 9:30 AM: tired in the morning, 4.0 hr\n- 2026-12-15 10:40 AM: fitful sleep, 10.0 hr\n- 2026-12-15 1:35 PM: dragging all morning, 9.5 hr\n- 2026-12-15 8:35 PM: up too late again, 5.5 hr\n- 2026-12-16 10:00 AM: heavy sleep, 4.0 hr\n- 2026-12-16 10:35 AM: slow start to the day, 8.0 hr\n- 2026-12-16 1:30 PM: bed by the usual time, 6.5 hr\n- 2026-12-16 5:50 PM: short night and a long day, 9.0 hr\n- 2026-12-16 8:15 PM: late bedtime, 8.5 hr",
+  "subscription-tracker.md": "# Subscription Tracker\nA tracker of subscriptions with plan, payment and cancellation notes.\n\n## symphony season tickets\n- Cost: $147.95\n- Note: need to update the card\n- Paid from: cash at the front desk\n\n## makerspace membership\n- Started: 2026-11-18\n- How to cancel: by the end of the season\n\n## boat slip rental\n- Plan: basic with ads\n- Cost: $132.00\n- Renews: 2027-05-11\n- How to cancel: two weeks before the next shipment\n\n## website domain registration\n- Paid from: employer reimbursement\n- Shared with: both parents\n- Plan: corporate rate through work\n\n## satellite radio\n- Note: includes guest passes\n- Shared with: godmother\n- How to cancel: retention line, ask for a supervisor\n\n## bowling league fees\n- Note: signed up at the county fair\n- Shared with: grandpa\n- Renews: 2027-02-10\n- Cost: $111.49\n\n## credit monitoring\n- Note: rate locked until next year\n- Plan: military discount\n- Paid from: student account\n\n## kids' science kit box\n- How to cancel: visit the county office\n- Shared with: uncle on the farm\n- Note: referral credit pending\n- Started: 2026-05-30",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n1. antacids\n2. chewing gum\n3. notebook and pen\n4. t-shirts\n5. tank tops\n6. itinerary\n7. wristwatch\n8. light scarf\n9. spare car key\n10. folding chairs\n11. lantern\n12. face wash\n13. reusable tote\n14. boarding pass printout\n15. flying disc",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n- [x] black-eyed peas and ham hocks\n- [x] chicken and wild rice soup\n- [x] cold cut subs\n- [ ] polenta with roasted tomatoes\n- [ ] angel hair with clams\n- [ ] grilled chicken thighs with corn on the cob\n- [x] lemon pepper wings\n- [ ] baked chicken drumsticks",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n## Passover week with family in Brooklyn\n- Traveling with: my brother and his twins\n- Getting there: electric car with two charging stops\n- Nights: 2\n- Leaves: May 17\n\n## Diwali visit to cousins in Edison\n- Lodging phone: 555-0145\n- Don't forget: photo albums for Grandma\n\n## June music festival in the Tennessee hills\n- Traveling with: partner\n- Must do: grandmother's church service\n- Leaves: December 14\n- Staying at: houseboat\n\n## February snowbird stay in Yuma\n- Leaves: April 12\n- Lodging phone: 555-0164\n\n## Halloween weekend in Salem\n- Lodging phone: 555-0185\n- Staying at: casino resort\n\n## August state fair trip to Des Moines\n- Leaves: October 15\n- Staying at: campsite by the creek\n- Traveling with: nephew\n\n## Father's Day float trip on the Buffalo River\n- Nights: 12\n- Getting there: one-way moving truck\n\n## Eid visit to Dearborn\n- Traveling with: daughter\n- Leaves: January 27\n- Don't forget: rain shell\n\n## spring quilting retreat in Kentucky\n- Lodging phone: 555-0139\n- Getting there: dad's truck towing the boat\n- Must do: watch the parade\n\n## Lunar New Year visit to San Francisco\n- Getting there: snowmobile for the last mile\n- Staying at: timeshare\n\n## summer houseboat week on Lake Powell\n- Must do: soak in the hot spring\n- Lodging phone: 555-0127\n- Nights: 6\n\n## winter solstice at the Grand Canyon\n- Don't forget: swimsuits\n- Staying at: treehouse\n\n## October chili cook-off trip to Terlingua\n- Must do: kayak the inlet\n- Leaves: July 16\n\n## Kwanzaa week in Baltimore\n- Leaves: May 4\n- Nights: 3\n\n## late spring river rafting in West Virginia\n- Must do: pick apples at the orchard\n- Getting there: charter coach with the team\n- Don't forget: hand warmers\n- Nights: 5\n\n## January ice fishing weekend in Wisconsin\n- Traveling with: college roommates\n- Must do: snowshoe to the frozen falls\n- Nights: 10\n- Getting there: toll road straight through\n\n## Veterans Day trip to the memorials\n- Traveling with: wedding party\n- Staying at: vacation rental above the bakery\n\n## April cherry blossom trip to Washington\n- Leaves: June 28\n- Staying at: cabin with the green roof\n- Nights: 4\n- Traveling with: both sets of grandparents\n\n## winter work trip to Seattle\n- Traveling with: my sister\n- Staying at: hostel bunk room\n- Getting there: standby tickets\n\n## summer lighthouse tour of Maine\n- Getting there: sleeper car\n- Lodging phone: 555-0115\n- Nights: 8\n- Staying at: historic boarding house by the depot\n\n## fall elk-viewing drive in Montana\n- Leaves: September 15\n- Staying at: state park yurt\n\n## autumn antiquing drive through Pennsylvania\n- Traveling with: cousins from Fresno\n- Leaves: December 15\n\n## September class reunion in Tulsa\n- Nights: 9\n- Lodging phone: 555-0146\n- Leaves: May 11"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-17T08:08",
+   "block": "delete-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "terse",
+   "intent": "The user wants line 9 of a file deleted. They give the line number and do not say what the line holds. They refer to the file reading-list.md.",
+   "include": [
+    "9",
+    "reading-list.md"
+   ],
+   "avoid": [
+    "Appalachia"
+   ],
+   "fixed": false,
+   "text": "reading-list.md: Delete line 9.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "reading-list.md",
+     "has": [
+      "Appalachia"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of reading-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "reading-list.md",
+     "drop": [
+      [
+       "Appalachia"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "reading-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read reading-list.md 9-9"
+    },
+    {
+     "call": "replace reading-list.md 9-9"
+    },
+    {
+     "echo": "Deleted line 9 of reading-list.md. It said collection of ghost stories from Appalachia."
+    }
+   ],
+   "plain": "Delete line 9 of reading-list.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-17T08:53",
+   "block": "total-range",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "terse",
+   "intent": "The user asks for the total miles over three days in a row: 2026-12-13, 2026-12-14 and 2026-12-15, first and last day included. It is the numbers of all runs on those days, added up. They give the first and the last day in words (December 13, December 15) and state no numbers. The entries are in the file run-journal.md.",
+   "include": [
+    [
+     "2026-12-13",
+     "December 13",
+     "Dec 13",
+     "Dec. 13",
+     "13 December",
+     "12/13"
+    ],
+    [
+     "2026-12-15",
+     "December 15",
+     "Dec 15",
+     "Dec. 15",
+     "15 December",
+     "12/15"
+    ],
+    "run-journal.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "run-journal.md: Total all run miles from December 13 through December 15, 2026.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the three-day total, 62.0",
+     "w": 3,
+     "has": [
+      [
+       "62.0",
+       "62",
+       "62.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-12-13"
+    },
+    {
+     "call": "search 2026-12-14"
+    },
+    {
+     "call": "search 2026-12-15"
+    },
+    {
+     "call": "calc 1.0 + 4.5 + 6.5 + 12.5 + 2.5 + 1.5 + 6.5 + 4.5 + 10.5 + 5.5 + 6.5"
+    },
+    {
+     "echo": "From 2026-12-13 through 2026-12-15 the total in your run journal is 62.0 mi, from 11 runs."
+    }
+   ],
+   "plain": "What's my total miles from December 13 through December 15 in run-journal.md?",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "id": "m300-239",
+ "seed": 489279796,
+ "now": "2027-08-20T13:47",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "fragments",
+  "start_files": 6,
+  "length": 3,
+  "n_steps": 3,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "expenses",
+   "plants",
+   "projects",
+   "reading-sessions",
+   "running",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Night light mode**\nWarm screen from dusk\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Tripod**\nHall closet floor\n\n**Map app**\nAvoids tolls by default\n\n**Keyboard layout**\nUS English\n\n**Dark mode**\nFollows the time of day\n\n**Music library**\nStreaming playlists, downloads for flights\n\n**TV picture mode**\nMovie mode, motion smoothing turned off\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Charging station**\nNightstand, three-port brick\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Earbuds**\nCharge on Mondays",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-08-12 | foggy morning miles | 9.5 |\n| 2027-08-12 | quick run in the rain | 1.0 |\n| 2027-08-13 | run on the usual route | 7.5 |\n| 2027-08-13 | steady run and nothing special | 2.5 |\n| 2027-08-14 | plain old miles | 12.5 |\n| 2027-08-15 | quick run in the rain | 6.5 |\n| 2027-08-16 | birthday miles | 11.0 |\n| 2027-08-16 | run before the storm | 7.0 |\n| 2027-08-17 | jog in the drizzle | 11.0 |\n| 2027-08-18 | run with a friend | 13.0 |\n| 2027-08-19 | jog around the block | 1.5 |\n| 2027-08-19 | run on the usual route | 7.0 |\n| 2027-08-19 | quick run in the rain | 7.5 |\n| 2027-08-19 | alumni run with the old team | 5.0 |",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n## 2027-08-15\n- printer paper and ink\n\n## 2027-08-16\n- ice cream for the kids\n\n## 2027-08-17\n- picture frame\n\n## 2027-08-18\n- smoothie after the gym\n\n## 2027-08-19\n- quick stop at the corner store",
+  "pages-read.md": "# Pages read\nPages I read, session by session.\n\n- 2027-08-04 3:10 PM: reading at the campsite\n- 2027-08-05 7:15 AM: pages before work\n- 2027-08-05 11:15 AM: skim of the next section\n- 2027-08-05 12:10 PM: few pages before sleep\n- 2027-08-05 7:55 PM: pages at the coffee shop\n- 2027-08-05 8:50 PM: return to the book I set down\n- 2027-08-07 6:50 AM: chapter on the couch\n- 2027-08-07 12:05 PM: reading under a blanket\n- 2027-08-07 3:45 PM: reading at lunch\n- 2027-08-08 8:00 PM: reading in the hammock\n- 2027-08-09 7:15 PM: reading under a blanket\n- 2027-08-10 11:15 AM: return to the book I set down\n- 2027-08-10 10:05 PM: pages in the waiting area\n- 2027-08-11 6:45 PM: chapter during the kids' practice\n- 2027-08-12 6:10 PM: chapter during the kids' practice\n- 2027-08-13 7:40 AM: reading aloud to the family\n- 2027-08-13 8:35 AM: pages in the waiting area\n- 2027-08-14 12:45 PM: chapter on the couch\n- 2027-08-15 9:05 AM: reading while dinner cooked\n- 2027-08-17 12:45 PM: reading on the back steps\n- 2027-08-17 4:40 PM: start of a new book\n- 2027-08-18 9:35 AM: few pages before sleep\n- 2027-08-19 12:45 PM: pages before work\n- 2027-08-19 6:05 PM: rainy afternoon reading",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- marigolds\n  - Pot: five-gallon bucket with holes\n  - Got it from: farmers market seedling table\n  - Paid: $47.95\n- sage\n  - Next feeding: 2028-06-02\n  - Paid: $84.50\n- azalea\n  - Last repotted: 2025-12-29\n  - Trouble: cat chews it\n- sweet potato slips\n  - Paid: $101.00\n  - Last repotted: 2026-09-06\n- crape myrtle\n  - Trouble: crispy edges\n  - Next feeding: 2028-09-01\n  - Paid: $17.49\n- brown turkey fig\n  - Next feeding: 2027-11-09\n  - Last repotted: 2026-03-17\n  - Paid: $110.95\n  - Location: sunroom corner\n- dwarf apple tree\n  - Last repotted: 2025-10-15\n  - Pot: speckled green jardiniere\n- desert willow\n  - Trouble: pale washed-out color\n  - Watering: drip line at dawn\n  - Paid: $174.99",
+  "workshop-notes.md": "# Workshop Notes\nNotes on builds and repairs, one section per project."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-20T13:47",
+   "block": "add-subject",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "fragments",
+   "intent": "The user tells the assistant about a project that is not in their notes yet: chicken coop. They give two facts: Spent so far: $92.50; and Helper: coworker who does tile. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "chicken coop",
+    "$92.50",
+    "coworker who does tile"
+   ],
+   "avoid": [
+    "workshop-notes.md"
+   ],
+   "fixed": false,
+   "text": "New project underway: chicken coop. Spent so far, $92.50. Helper, the coworker who does tile.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "there is a new heading for chicken coop",
+     "w": 3,
+     "file": "workshop-notes.md",
+     "min": 1,
+     "has": [
+      "chicken"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "Spent so far is under that heading",
+     "w": 2,
+     "file": "workshop-notes.md",
+     "has": [
+      "$92.50"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "Helper is under that heading",
+     "w": 2,
+     "file": "workshop-notes.md",
+     "has": [
+      "coworker"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of workshop-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "workshop-notes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed, apart from the spending log",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "workshop-notes.md",
+      "money-out.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "append workshop-notes.md",
+     "body": "\n## chicken coop\n- Spent so far: $92.50"
+    },
+    {
+     "call": "read workshop-notes.md 4-5"
+    },
+    {
+     "call": "insert workshop-notes.md 5",
+     "body": "- Helper: coworker who does tile"
+    },
+    {
+     "echo": "Added chicken coop to your workshop notes: Spent so far: $92.50; Helper: coworker who does tile."
+    }
+   ],
+   "plain": "A new project to keep: chicken coop. Spent so far: $92.50. Helper: coworker who does tile.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-20T15:03",
+   "block": "say-again",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "fragments",
+   "intent": "The user mentions once more, in different words, the same thing they told the assistant in their previous message: chicken coop: Helper: coworker who does tile. It is not a second project. They are repeating themselves, as people do, and ask for nothing new.",
+   "include": [
+    "coworker"
+   ],
+   "avoid": [
+    "workshop-notes.md"
+   ],
+   "fixed": false,
+   "text": "Still on the chicken coop. That coworker, the tile one, lending a hand like I said.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "workshop-notes.md",
+     "has": [
+      "coworker"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "search coworker"
+    },
+    {
+     "echo": "Yes, that is already in your workshop notes: chicken coop: Helper: coworker who does tile. I did not add it again."
+    }
+   ],
+   "plain": "Like I was saying a moment ago: chicken coop: Helper: coworker who does tile.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-20T15:36",
+   "block": "lookup-number",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "fragments",
+   "intent": "The user asks for the miles written with one run: alumni run with the old team, dated 2027-08-19. They say the date in words (August 19) and do not know the number. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "alumni",
+    [
+     "2027-08-19",
+     "August 19",
+     "Aug 19",
+     "Aug. 19",
+     "19 August",
+     "8/19"
+    ]
+   ],
+   "avoid": [
+    "5.0",
+    "mileage.md"
+   ],
+   "fixed": false,
+   "text": "Thunder somewhere far off. Old photo album out on the table. Wondering how many miles that alumni run with the old team was, August 19. Faces all younger back then. Storm probably missing us.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right number",
+     "w": 3,
+     "has": [
+      [
+       "5.0",
+       "5"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search alumni"
+    },
+    {
+     "echo": "alumni run with the old team on 2027-08-19: 5.0 mi."
+    }
+   ],
+   "plain": "What was the miles for alumni run with the old team on August 19?",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

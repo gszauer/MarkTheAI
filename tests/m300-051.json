@@ -1,0 +1,146 @@
+{
+ "id": "m300-051",
+ "seed": 37655507,
+ "now": "2027-04-05T17:07",
+ "plan": {
+  "trap": "none",
+  "voice": "upbeat",
+  "start_files": 4,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "car-reference",
+   "people"
+  ]
+ },
+ "files": {
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2027-03-25 10:35 AM: air for the tires, $534.50\n- 2027-03-25 12:45 PM: gas before the ferry, $689.50\n- 2027-03-26 10:55 PM: gas at the warehouse club, $666.50\n- 2027-03-27 6:10 PM: full tank for the week, $471.00\n- 2027-03-28 6:35 AM: gas before the ferry, $847.50\n- 2027-03-28 7:20 AM: gas at the corner station, $576.50\n- 2027-03-28 12:20 PM: fill-up at the usual station, $517.50\n- 2027-03-28 7:20 PM: few gallons to get home, $413.50\n- 2027-03-30 8:35 AM: fill-up at night, $330.50\n- 2027-03-31 6:05 AM: shop rags and hand cleaner, $126.50\n- 2027-03-31 7:35 PM: shop rags and hand cleaner, $295.00\n- 2027-04-01 8:15 AM: shop visit for small stuff, $764.00\n- 2027-04-01 10:10 AM: small part ordered online, $885.00\n- 2027-04-01 10:30 PM: gas before the ferry, $604.00\n- 2027-04-02 11:35 AM: gas at the slow pump, $141.00\n- 2027-04-03 11:40 AM: top-up before the trip, $93.50\n- 2027-04-04 4:55 PM: fill-up before the holiday, $667.00",
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n- Hadley\n  - Favorite food: peach cobbler\n  - Allergic to: strawberries\n- Micah\n  - Birthday: August 29\n  - Met at: volunteer fire department\n  - Hobby: genealogy\n- Tobias\n  - Met at: freshman dorm\n  - Favorite food: pierogi\n  - Works as: school bus driver\n- Julius\n  - Allergic to: nickel\n  - Phone: 555-0100\n- Fatima\n  - Favorite food: dumplings\n  - Works as: air traffic controller\n  - Lives in: Tucson\n- Nadine\n  - Met at: chess club\n  - Lives in: Kalamazoo",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2027-04-06 1:05 PM: friend coming over\n- 2027-04-06 5:40 PM: rescheduled standing meeting\n- 2027-04-06 5:45 PM: friend coming over\n- 2027-04-08 2:05 PM: family dinner at home\n- 2027-04-09 10:10 AM: follow-up visit\n- 2027-04-12 1:05 PM: reminder to confirm the time\n- 2027-04-12 6:20 PM: early dismissal day\n- 2027-04-14 2:00 PM: dinner out\n- 2027-04-19 11:15 AM: visit to the office downtown\n- 2027-04-20 4:05 PM: early dismissal day\n- 2027-04-20 5:25 PM: carpool turn\n- 2027-04-22 1:10 PM: appointment downtown\n- 2027-04-27 3:25 PM: catch-up call\n- 2027-04-28 11:50 AM: stop at the clinic\n- 2027-04-30 12:10 PM: drinks after work\n- 2027-05-02 3:00 PM: early dismissal day\n- 2027-05-03 4:10 PM: carpool turn\n- 2027-05-04 9:30 AM: appointment downtown\n- 2027-05-05 10:55 AM: video call with the team\n- 2027-05-08 8:45 AM: grocery pickup window\n- 2027-05-11 2:30 PM: game night at home\n- 2027-05-14 9:30 AM: visit with the neighbors\n- 2027-05-17 11:35 AM: grocery pickup window\n- 2027-05-18 6:15 PM: package pickup at the counter\n- 2027-05-23 1:35 PM: game night at home\n- 2027-05-28 3:20 PM: video call with the team\n- 2027-05-29 1:40 PM: stop by the bank\n- 2027-05-31 3:00 PM: quick checkup\n- 2027-06-05 1:15 PM: call with mom\n- 2027-06-06 8:50 AM: call to the insurance company\n- 2027-06-09 3:20 PM: drinks after work\n- 2027-06-11 11:25 AM: breakfast with the team\n- 2027-06-16 9:30 AM: errand at the hardware store\n- 2027-06-19 9:25 AM: prescription pickup\n- 2027-06-19 12:45 PM: phone call with the school\n- 2027-06-19 2:20 PM: quick checkup\n- 2027-06-21 1:35 PM: paperwork drop-off\n- 2027-06-24 2:40 PM: lunch with a friend\n- 2027-06-29 12:40 PM: game night at home\n- 2027-07-04 4:00 PM: stop by the bank\n- 2027-07-07 2:55 PM: package pickup at the counter\n- 2027-07-08 8:50 AM: quick checkup\n- 2027-07-10 2:40 PM: drop-in hours at the office\n- 2027-07-10 4:30 PM: stop by the bank\n- 2027-07-15 9:25 AM: prescription pickup\n- 2027-07-15 11:35 AM: lunch meeting\n- 2027-07-15 1:45 PM: routine lab work\n- 2027-07-16 11:15 AM: prescription pickup\n- 2027-07-21 10:20 AM: early school pickup\n- 2027-07-21 4:25 PM: carpool turn\n- 2027-07-22 10:15 AM: dinner out\n- 2027-07-24 12:25 PM: call with mom\n- 2027-07-26 10:40 AM: early dismissal day\n- 2027-07-28 10:50 AM: walk with a neighbor\n- 2027-07-28 12:35 PM: errands in town\n- 2027-07-30 4:05 PM: library book return\n- 2027-08-02 10:00 AM: drinks after work\n- 2027-08-05 4:10 PM: dinner out\n- 2027-08-06 12:05 PM: lunch with a friend\n- 2027-08-09 12:10 PM: reminder to confirm the time",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\n**Trailer wiring**\nFour-pin flat connector\n\n**First aid pouch**\nGlove compartment\n\n**Mirror tilt**\nDips in reverse\n\n**Car wash**\nTouchless only, monthly\n\n**Dome light**\nMiddle position\n\n**Heated seats**\nLow setting only"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-05T17:07",
+   "block": "add-event-weekday",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "upbeat",
+   "intent": "The user has this appointment coming up: flight to see grandma, this Sunday (the next Sunday after today) at 8:20 AM. They say \"this Sunday\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "flight",
+    [
+     "this Sunday",
+     "this coming Sunday"
+    ],
+    [
+     "8:20 am",
+     "8:20am",
+     "8:20 a.m."
+    ]
+   ],
+   "avoid": [
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "Sunshine at last and I'm in such a good mood! I'm off to see grandma this Sunday. The flight leaves at 8:20 AM, bright and early!",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "schedule.md",
+     "has": [
+      "flight"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-04-11",
+     "w": 2,
+     "file": "schedule.md",
+     "has": [
+      "flight",
+      "2027-04-11"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:20 AM",
+     "w": 1,
+     "file": "schedule.md",
+     "has": [
+      "flight",
+      "8:20 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of schedule.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-04-11",
+     "w": 1,
+     "has": [
+      [
+       "2027-04-11",
+       "April 11",
+       "Apr 11",
+       "Apr. 11",
+       "11 April",
+       "4/11"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Sun"
+    },
+    {
+     "call": "append schedule.md",
+     "body": "- 2027-04-11 8:20 AM: flight to see grandma"
+    },
+    {
+     "echo": "Saved to your schedule: flight to see grandma, Sunday 2027-04-11 at 8:20 AM."
+    }
+   ],
+   "plain": "I have flight to see grandma this Sunday at 8:20 AM. Please keep track of it.",
+   "worded": true
+  }
+ ]
+}

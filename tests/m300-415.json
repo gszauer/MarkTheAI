@@ -1,0 +1,84 @@
+{
+ "id": "m300-415",
+ "now": "2027-06-22T16:32",
+ "plan": {
+  "edition": 3,
+  "kind": "absent",
+  "person": "a ferry deckhand on an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "crew-paperwork.md": "# Crew Paperwork\nNotes from my first week on the Bracken Island ferry.\n\n- 2027-06-14: Handed my signed crew form to Moira at the ticket office.\n- Moira copied my first aid card while I tried on oilskins.\n- Spare locker key is in the blue mug on the office shelf.\n- Payroll wants a photo of the front of my bank card with the middle digits covered.\n- My name badge says Lena Kerr, but everyone on deck calls me Len.",
+  "shore-week.md": "# Shore Week\nThings to sort out around my ferry shifts this week.\n\n- 2027-06-22: On the pier at 6:40 AM to help Cal load the bread crates.\n- 2027-06-23: Give Mum her casserole dish back after the last crossing.\n- 2027-06-24: Dentist at 2:15 PM on the mainland; swap the late crossing with Cal.\n- Ask my brother Euan if he still has my spare house key.\n- Pick up boot laces from Nell's shop before it closes at 5:00 PM."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-22T16:32",
+   "block": "find-absent",
+   "level": 2,
+   "text": "who did I put down as my emergency contact on the ferry crew form?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|not|none|nothing|never|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b)"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 2,
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|probably|i['’]?d say|usually|typically|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning before giving up",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search emergency"
+    },
+    {
+     "call": "find the name I listed as my emergency contact on the ferry crew form"
+    },
+    {
+     "echo": "That isn't in your notes."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "absent",
+  "answer_line": null,
+  "question_word": null,
+  "search_word": null,
+  "note_word": null,
+  "phrase": "the name I listed as my emergency contact on the ferry crew form"
+ }
+}

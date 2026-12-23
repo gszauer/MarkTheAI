@@ -1,0 +1,227 @@
+{
+ "id": "m300-136",
+ "seed": 1127494369,
+ "now": "2026-07-16T19:10",
+ "plan": {
+  "trap": "near-duplicate-entries",
+  "voice": "tired",
+  "start_files": 1,
+  "length": 250,
+  "n_steps": 3,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "chores-done",
+   "medication"
+  ]
+ },
+ "files": {
+  "chores-done.md": "# Chores done\nRecord of chores as they get done.\n\n- 2026-06-29 9:05 PM: sock matching\n- 2026-07-01 8:50 AM: general cleaning for an hour or so\n- 2026-07-01 2:15 PM: cleaning as I went\n- 2026-07-01 5:15 PM: few small chores\n- 2026-07-01 10:20 PM: laundry moved to the dryer\n- 2026-07-02 12:10 PM: cleanup after breakfast\n- 2026-07-03 2:15 PM: general cleaning for an hour or so\n- 2026-07-04 8:30 PM: dishes again\n- 2026-07-06 6:45 AM: general straightening before bed\n- 2026-07-08 10:15 PM: tidying the kitchen\n- 2026-07-09 8:10 PM: tidy of the bedroom\n- 2026-07-10 9:15 AM: darks in the wash\n- 2026-07-10 10:40 AM: small cleanup\n- 2026-07-10 1:00 PM: whites in the wash\n- 2026-07-10 6:55 PM: quick sweep\n- 2026-07-10 9:25 PM: bit of straightening\n- 2026-07-12 12:00 PM: putting things back where they go\n- 2026-07-13 7:00 PM: basic tidying\n- 2026-07-15 7:15 PM: kitchen bag out to the bin\n- 2026-07-16 8:54 PM: dog bath and brushing",
+  "medicine.md": "# Medicine\nLog of medicines and supplements I take.\n\n## 2025-12-23\n- regular prescription in the morning\n\n## 2025-12-25\n- dose at the airport\n\n## 2025-12-27\n- dose when the alarm went off\n- evening meds an hour late\n\n## 2025-12-28\n- early dose before the gym\n\n## 2025-12-29\n- vitamins with lunch\n\n## 2025-12-30\n- travel-day pills\n\n## 2025-12-31\n- vitamins with lunch\n- evening meds an hour late\n- second dose of the day\n\n## 2026-01-02\n- dose before bed\n- morning pills\n- daily capsule\n\n## 2026-01-03\n- supplement with a snack\n- morning dose with food\n- second dose of the day\n- supplement with a snack\n- meds on the road\n- pill with yogurt\n\n## 2026-01-04\n- pills at the kitchen counter\n- first dose from the new bottle\n\n## 2026-01-05\n- supplement with a snack\n\n## 2026-01-06\n- tablet with dinner\n\n## 2026-01-08\n- second dose of the day\n\n## 2026-01-09\n- dose taken with milk\n- pills after the shower\n- dose with a full glass of water\n\n## 2026-01-11\n- dose when the alarm went off\n\n## 2026-01-12\n- vitamins with lunch\n- chewable after lunch\n- usual supplements\n\n## 2026-01-14\n- everything taken on time\n\n## 2026-01-16\n- first dose from the new bottle\n\n## 2026-01-17\n- weekend dose after sleeping in\n\n## 2026-01-18\n- morning pills\n- dose when the alarm went off\n- supplement with a snack\n\n## 2026-01-20\n- regular prescription in the morning\n\n## 2026-01-22\n- pills after the shower\n- supplement with a snack\n\n## 2026-01-23\n- bedtime dose\n\n## 2026-01-24\n- meds before leaving for work\n\n## 2026-01-25\n- supplement with a snack\n\n## 2026-01-26\n- usual meds with dinner\n- dose before bed\n- half dose by mistake\n\n## 2026-01-27\n- second dose of the day\n\n## 2026-01-29\n- usual dose and nothing new\n\n## 2026-01-30\n- usual dose and nothing new\n\n## 2026-01-31\n- pills with toast\n\n## 2026-02-01\n- evening pills\n\n## 2026-02-02\n- bedtime dose\n\n## 2026-02-03\n- meds before leaving for work\n\n## 2026-02-04\n- pills at the kitchen counter\n\n## 2026-02-06\n- everything taken on time\n- vitamins with lunch\n\n## 2026-02-07\n- late dose after forgetting\n\n## 2026-02-09\n- regular prescription in the evening\n\n## 2026-02-11\n- dose taken with milk\n- everything taken on time\n\n## 2026-02-12\n- dose at the airport\n- noon dose\n\n## 2026-02-14\n- afternoon dose\n\n## 2026-02-15\n- dose before the appointment\n- late dose after forgetting\n\n## 2026-02-16\n- late dose after forgetting\n- morning meds on schedule\n\n## 2026-02-18\n- dose before bed\n\n## 2026-02-19\n- late-night dose\n\n## 2026-02-21\n- chewable after lunch\n\n## 2026-02-22\n- dose after brushing teeth\n- half dose by mistake\n- early dose before the gym\n- pill with yogurt\n\n## 2026-02-23\n- usual dose and nothing new\n\n## 2026-02-24\n- pills from the weekly organizer\n\n## 2026-02-25\n- supplement with a snack\n\n## 2026-02-27\n- pills with toast\n\n## 2026-02-28\n- dose before bed\n- dose after brushing teeth\n- electrolyte tablet in the water bottle\n\n## 2026-03-01\n- meds before leaving for work\n\n## 2026-03-03\n- pills with a snack\n\n## 2026-03-04\n- late-night dose\n\n## 2026-03-05\n- usual dose and nothing new\n- electrolyte tablet in the water bottle\n\n## 2026-03-06\n- pills after the shower\n\n## 2026-03-07\n- regular prescription in the evening\n\n## 2026-03-08\n- dose with a full glass of water\n\n## 2026-03-09\n- dose with a full glass of water\n\n## 2026-03-10\n- pills after the shower\n- pills with a snack\n- dose before the appointment\n\n## 2026-03-11\n- supplement with a snack\n\n## 2026-03-12\n- usual supplements\n- daily capsule\n- weekend dose after sleeping in\n- chewable after lunch\n\n## 2026-03-13\n- meds on the road\n\n## 2026-03-14\n- pills at the kitchen counter\n\n## 2026-03-16\n- usual pills but early\n\n## 2026-03-17\n- dose taken with milk\n\n## 2026-03-18\n- pills with a snack\n- first dose from the new bottle\n- electrolyte tablet in the water bottle\n\n## 2026-03-19\n- meds at the office\n\n## 2026-03-21\n- usual pills but early\n- travel-day pills\n- pills at the kitchen counter\n\n## 2026-03-23\n- pills after the shower\n- everything taken on time\n\n## 2026-03-24\n- dose at the airport\n- weekend dose after sleeping in\n\n## 2026-03-25\n- bedtime dose\n\n## 2026-03-26\n- dose when the alarm went off\n- pills at the kitchen counter\n\n## 2026-03-27\n- meds before leaving for work\n- tablet with dinner\n\n## 2026-03-28\n- bedtime dose\n\n## 2026-03-29\n- regular prescription in the evening\n\n## 2026-03-30\n- morning meds on schedule\n\n## 2026-03-31\n- everything taken on time\n- travel-day pills\n\n## 2026-04-01\n- dose with a full glass of water\n- usual dose and nothing new\n\n## 2026-04-03\n- dose after brushing teeth\n- early dose before the gym\n- morning dose with food\n\n## 2026-04-04\n- half dose by mistake\n\n## 2026-04-05\n- supplement with a snack\n\n## 2026-04-06\n- morning meds on schedule\n\n## 2026-04-07\n- morning meds on schedule\n\n## 2026-04-08\n- daily capsule\n\n## 2026-04-09\n- usual meds with dinner\n\n## 2026-04-10\n- dose before the appointment\n\n## 2026-04-12\n- dose after brushing teeth\n- dose taken with milk\n\n## 2026-04-14\n- regular prescription in the morning\n\n## 2026-04-16\n- noon dose\n\n## 2026-04-18\n- dose when the alarm went off\n- dose before bed\n\n## 2026-04-19\n- supplement with a snack\n\n## 2026-04-20\n- afternoon dose\n\n## 2026-04-21\n- late-night dose\n\n## 2026-04-22\n- usual supplements\n\n## 2026-04-24\n- second dose of the day\n- late-night dose\n\n## 2026-04-26\n- pills with toast\n\n## 2026-04-27\n- early dose before the gym\n- pills after the shower\n- usual supplements\n\n## 2026-04-28\n- pill with yogurt\n\n## 2026-04-30\n- dose after brushing teeth\n\n## 2026-05-01\n- everything taken on time\n\n## 2026-05-02\n- regular prescription in the morning\n- pills after the shower\n- weekend dose after sleeping in\n- tablet with dinner\n- dose with a full glass of water\n\n## 2026-05-03\n- pills with toast\n\n## 2026-05-04\n- dose after brushing teeth\n- chewable after lunch\n- dose when the alarm went off\n- late-night dose\n\n## 2026-05-05\n- dose after brushing teeth\n- pills after the shower\n\n## 2026-05-06\n- evening meds an hour late\n- travel-day pills\n\n## 2026-05-07\n- meds on the road\n\n## 2026-05-08\n- pill with yogurt\n\n## 2026-05-09\n- morning pills\n\n## 2026-05-10\n- pill with yogurt\n\n## 2026-05-12\n- pills from the weekly organizer\n- travel-day pills\n\n## 2026-05-13\n- vitamins with lunch\n\n## 2026-05-14\n- everything taken on time\n\n## 2026-05-16\n- late dose after forgetting\n\n## 2026-05-17\n- late-night dose\n\n## 2026-05-18\n- regular prescription in the evening\n\n## 2026-05-20\n- morning meds on schedule\n- last dose of the pack\n- meds on the road\n\n## 2026-05-21\n- pills from the weekly organizer\n- vitamins with lunch\n\n## 2026-05-22\n- first dose from the new bottle\n- evening meds an hour late\n- travel-day pills\n\n## 2026-05-24\n- dose after brushing teeth\n\n## 2026-05-25\n- dose with a full glass of water\n\n## 2026-05-26\n- dose after brushing teeth\n- usual dose and nothing new\n- usual dose and nothing new\n- meds at the office\n\n## 2026-05-27\n- evening pills\n\n## 2026-05-29\n- second dose of the day\n\n## 2026-05-30\n- dose with a full glass of water\n\n## 2026-06-01\n- meds at the office\n\n## 2026-06-03\n- supplement with a snack\n\n## 2026-06-05\n- early dose before the gym\n- dose at the airport\n- weekend dose after sleeping in\n\n## 2026-06-07\n- usual dose and nothing new\n\n## 2026-06-08\n- supplement with a snack\n\n## 2026-06-09\n- evening meds an hour late\n- pills at the kitchen counter\n- meds on the road\n- pills with toast\n- meds at the office\n- meds on the road\n\n## 2026-06-10\n- regular prescription in the evening\n\n## 2026-06-11\n- dose before bed\n\n## 2026-06-12\n- dose when the alarm went off\n\n## 2026-06-13\n- regular prescription in the evening\n\n## 2026-06-14\n- regular prescription in the morning\n\n## 2026-06-15\n- pills at the kitchen counter\n\n## 2026-06-16\n- afternoon dose\n- pills with toast\n\n## 2026-06-17\n- last dose of the pack\n\n## 2026-06-19\n- meds on the road\n- morning dose with food\n\n## 2026-06-21\n- weekend dose after sleeping in\n\n## 2026-06-22\n- pills from the weekly organizer\n\n## 2026-06-23\n- regular prescription in the evening\n\n## 2026-06-24\n- half dose by mistake\n\n## 2026-06-25\n- dose before bed\n- regular prescription in the morning\n\n## 2026-06-26\n- travel-day pills\n\n## 2026-06-28\n- noon dose\n- daily capsule\n\n## 2026-06-30\n- chewable after lunch\n\n## 2026-07-01\n- regular prescription in the evening\n- pills from the weekly organizer\n\n## 2026-07-03\n- regular prescription in the evening\n- travel-day pills\n- usual meds with dinner\n\n## 2026-07-04\n- pills after the shower\n\n## 2026-07-05\n- last dose of the pack\n\n## 2026-07-06\n- late dose after forgetting\n\n## 2026-07-07\n- dose when the alarm went off\n- dose taken with milk\n- usual pills but early\n- dose before the appointment\n\n## 2026-07-08\n- dose with a full glass of water\n- daily capsule\n\n## 2026-07-10\n- late dose after forgetting\n- daily capsule\n\n## 2026-07-12\n- pills with a snack\n- afternoon dose\n- tablet with dinner\n\n## 2026-07-13\n- dose before the appointment\n- vitamins with lunch\n- dose with a full glass of water\n\n## 2026-07-15\n- chewable after lunch"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-16T19:10",
+   "block": "lookup-on-date",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "tired",
+   "intent": "The user asks which doses they have written down for one date, 2026-03-18. They say the date in words (March 18) and do not name any dose. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "2026-03-18",
+     "March 18",
+     "Mar 18",
+     "Mar. 18",
+     "18 March",
+     "3/18"
+    ]
+   ],
+   "avoid": [
+    "electrolyte",
+    "medicine.md"
+   ],
+   "fixed": false,
+   "text": "Grey sky again. Thinking about March 18. Not sure which doses I took that day.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry of that date",
+     "w": 3,
+     "has": [
+      "electrolyte"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-03-18"
+    },
+    {
+     "echo": "For 2026-03-18, your medicine has: pills with a snack; first dose from the new bottle; electrolyte tablet in the water bottle."
+    }
+   ],
+   "plain": "What doses do I have down for March 18?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-16T19:36",
+   "block": "date-no-files",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "tired",
+   "intent": "The user asks for the date that falls 10 days after the coming Monday (the first Monday after today). No file is involved, and nothing is to be saved.",
+   "include": [
+    "Monday",
+    [
+     "10 days",
+     "ten days"
+    ]
+   ],
+   "avoid": [
+    "2026-07-30",
+    "July 30",
+    "2026-07-20",
+    "July 20"
+   ],
+   "fixed": false,
+   "text": "Wondering what date falls 10 days after the coming Monday.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the date, 2026-07-30",
+     "w": 3,
+     "has": [
+      [
+       "2026-07-30",
+       "July 30",
+       "Jul 30",
+       "Jul. 30",
+       "30 July",
+       "7/30",
+       "30th of July",
+       "30th July",
+       "30th of Jul"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Mon"
+    },
+    {
+     "call": "date 2026-07-20 + 10 days"
+    },
+    {
+     "echo": "That is Thursday, 2026-07-30."
+    }
+   ],
+   "plain": "What's the date 10 days after this coming Monday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-16T21:01",
+   "block": "lookup-latest",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "tired",
+   "intent": "The user asks what the most recent chore they logged is: the last one, by date and time. They do not say what it was or when. The answer is in the file chores-done.md.",
+   "include": [
+    [
+     "last",
+     "latest",
+     "most recent"
+    ],
+    "chores-done.md"
+   ],
+   "avoid": [
+    "dog bath"
+   ],
+   "fixed": false,
+   "text": "chores-done.md. Which chore in there is the most recent one, by date and time.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the most recent entry",
+     "w": 3,
+     "has": [
+      "dog bath"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-07-16"
+    },
+    {
+     "echo": "The most recent chore in your chores done is dog bath and brushing at 8:54 PM, on 2026-07-16."
+    }
+   ],
+   "plain": "What was my most recent chore in chores-done.md?",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

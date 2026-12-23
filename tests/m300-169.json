@@ -1,0 +1,98 @@
+{
+ "id": "m300-169",
+ "seed": 1695958964,
+ "now": "2027-07-17T10:18",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 0,
+  "length": 8,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": 0,
+  "topics": [
+   "errands"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-17T10:18",
+   "block": "make-named",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user wants a new file called saturday-errands.md for their errands, with this as its first entry: pick up paint samples.",
+   "include": [
+    "saturday-errands.md",
+    "paint samples"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "New file: saturday-errands.md. For errands. First entry: pick up paint samples.",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "saturday-errands.md exists",
+     "w": 3,
+     "file": "saturday-errands.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "saturday-errands.md"
+    },
+    {
+     "type": "line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "file": "saturday-errands.md",
+     "has": [
+      "paint samples"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make saturday-errands.md",
+     "body": "# Saturday errands\nErrands saved up for the weekend.\n\n1. pick up paint samples"
+    },
+    {
+     "echo": "Created saturday-errands.md and added: pick up paint samples."
+    }
+   ],
+   "plain": "Create saturday-errands.md for my errands and put this in it: pick up paint samples.",
+   "worded": true
+  }
+ ]
+}

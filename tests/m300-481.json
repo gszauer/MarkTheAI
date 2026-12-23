@@ -1,0 +1,141 @@
+{
+ "id": "m300-481",
+ "now": "2027-06-04T15:07",
+ "plan": {
+  "edition": 5,
+  "kind": "check",
+  "sub": "tick",
+  "person": "a retired teacher in a market town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "library-display.md": "# Schooldays at the Library\nThis is my checklist for the July display about school life in Ludlow, with a few bits from my teaching days.\n\n- [x] Choose three photographs from my first year at St Laurence's\n- [ ] Ask Mo if we can borrow her old spelling trophy\n- [x] Measure the glass cabinet by the library door\n- [ ] Write captions for the class pictures\n- [ ] Find a map showing where the old school stood\n- [ ] Confirm the opening date with Priya",
+  "garden-notes.md": "# Back Garden Notes\nThese are reminders for the garden behind my house on Corve Street.\n\n- 2027-06-01: Put the sweet peas by the kitchen wall, out of the wind.\n- The blue pot has mint in it, not lemon balm.\n- Leave the foxgloves by the gate until the bees are finished with them.\n- Take a bunch of chives to Jan next time I go over for tea."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-04T15:07",
+   "block": "markdown-check",
+   "level": 2,
+   "text": "Can you tick off a couple of things on my library list? Mo said yes to lending us the silver cup she won for spelling, and I've finished the little labels that go under the photos of the pupils. Spent half the morning trying to remember who was next to Susan in the back row. Funny how I can still hear that lot coming up the stairs.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "Ask Mo if we can borrow her old spelling trophy: ticked",
+     "w": 3,
+     "file": "library-display.md",
+     "item": [
+      "trophy"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Write captions for the class pictures: ticked",
+     "w": 3,
+     "file": "library-display.md",
+     "item": [
+      "captions"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Choose three photographs from my first year at St Laurence's: left as it was",
+     "w": 2,
+     "file": "library-display.md",
+     "item": [
+      "photographs"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Measure the glass cabinet by the library door: left as it was",
+     "w": 2,
+     "file": "library-display.md",
+     "item": [
+      "cabinet"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Find a map showing where the old school stood: left as it was",
+     "w": 2,
+     "file": "library-display.md",
+     "item": [
+      "map"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Confirm the opening date with Priya: left as it was",
+     "w": 2,
+     "file": "library-display.md",
+     "item": [
+      "opening"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no item was added or removed",
+     "w": 2,
+     "file": "library-display.md",
+     "re": "^\\s*[-*]\\s*\\[[ xX]\\]",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "library-display.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read library-display.md"
+    },
+    {
+     "call": "replace library-display.md 7-7",
+     "body": "- [x] Write captions for the class pictures"
+    },
+    {
+     "call": "replace library-display.md 5-5",
+     "body": "- [x] Ask Mo if we can borrow her old spelling trophy"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

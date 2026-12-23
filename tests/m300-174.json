@@ -1,0 +1,280 @@
+{
+ "id": "m300-174",
+ "seed": 1909731768,
+ "now": "2026-07-09T17:40",
+ "plan": {
+  "trap": "crowded-day",
+  "voice": "typos",
+  "start_files": 5,
+  "length": 500,
+  "n_steps": 3,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "exercise",
+   "music-practice",
+   "recipes",
+   "weight"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2025-07-08 | easy walk on the lunch break | 85 |\n| 2025-07-08 | mowing with the push mower | 25 |\n| 2025-07-08 | stairs all day at work | 80 |\n| 2025-07-09 | warm-up and cooldown only | 15 |\n| 2025-07-09 | lower body session at the gym | 40 |\n| 2025-07-11 | interval workout on the machines | 45 |\n| 2025-07-12 | walk to the store and back | 120 |\n| 2025-07-13 | neighborhood walk after dinner | 15 |\n| 2025-07-14 | open gym with friends | 120 |\n| 2025-07-14 | interval workout on the machines | 40 |\n| 2025-07-15 | warm-up and cooldown only | 65 |\n| 2025-07-17 | game of catch in the yard | 80 |\n| 2025-07-17 | upper body session at the gym | 85 |\n| 2025-07-17 | shoulder rehab bands | 110 |\n| 2025-07-17 | light weights at home | 65 |\n| 2025-07-17 | moving boxes all afternoon | 105 |\n| 2025-07-17 | arms and abs | 30 |\n| 2025-07-17 | stroll on the beach | 80 |\n| 2025-07-19 | weights with a trainer | 25 |\n| 2025-07-21 | evening walk around the block | 80 |\n| 2025-07-22 | stairs all day at work | 110 |\n| 2025-07-22 | light weights at home | 105 |\n| 2025-07-24 | low-impact cardio video | 120 |\n| 2025-07-25 | easy swim with no clock | 25 |\n| 2025-07-25 | walk to the store and back | 45 |\n| 2025-07-25 | two walks with the dog | 30 |\n| 2025-07-25 | weekend hike with the scouts | 15 |\n| 2025-07-25 | bike commute to work | 65 |\n| 2025-07-27 | bike commute to work | 105 |\n| 2025-07-28 | posture exercises at the desk | 50 |\n| 2025-07-28 | walk to the store and back | 85 |\n| 2025-07-29 | interval workout on the machines | 50 |\n| 2025-07-29 | active recovery walk | 80 |\n| 2025-07-30 | free weights at the rec center | 115 |\n| 2025-07-30 | easy swim with no clock | 65 |\n| 2025-07-30 | back and biceps | 30 |\n| 2025-07-31 | easy walk on the lunch break | 80 |\n| 2025-07-31 | swim with the kids at the pool | 25 |\n| 2025-07-31 | gentle movement class | 30 |\n| 2025-08-01 | free weights at the rec center | 60 |\n| 2025-08-01 | bike commute to work | 70 |\n| 2025-08-03 | bike commute to work | 105 |\n| 2025-08-04 | leaf raking for exercise | 80 |\n| 2025-08-05 | open gym with friends | 60 |\n| 2025-08-05 | chest and triceps | 10 |\n| 2025-08-06 | balance exercises | 35 |\n| 2025-08-06 | back and biceps | 10 |\n| 2025-08-08 | playground time with the kids | 60 |\n| 2025-08-09 | weekend hike with the scouts | 10 |\n| 2025-08-10 | cardio at the gym | 45 |\n| 2025-08-10 | balance exercises | 85 |\n| 2025-08-12 | easy walk on the lunch break | 20 |\n| 2025-08-12 | evening walk around the block | 85 |\n| 2025-08-13 | stairs all day at work | 25 |\n| 2025-08-15 | leaf raking for exercise | 120 |\n| 2025-08-16 | back and biceps | 45 |\n| 2025-08-18 | weekend hike with the scouts | 120 |\n| 2025-08-20 | game of catch in the yard | 105 |\n| 2025-08-21 | deep stretch before bed | 45 |\n| 2025-08-22 | balance exercises | 15 |\n| 2025-08-22 | hike at the state park | 10 |\n| 2025-08-22 | easy swim with no clock | 25 |\n| 2025-08-22 | neighborhood walk after dinner | 100 |\n| 2025-08-22 | family bike ride | 110 |\n| 2025-08-24 | gentle movement class | 45 |\n| 2025-08-24 | interval workout on the machines | 90 |\n| 2025-08-24 | short hike to the overlook | 105 |\n| 2025-08-26 | evening walk around the block | 70 |\n| 2025-08-27 | lower body session at the gym | 110 |\n| 2025-08-28 | group fitness class | 10 |\n| 2025-08-29 | mowing with the push mower | 30 |\n| 2025-08-29 | walk to the store and back | 85 |\n| 2025-08-30 | deep stretch before bed | 60 |\n| 2025-08-31 | mowing with the push mower | 95 |\n| 2025-08-31 | morning walk with a neighbor | 115 |\n| 2025-09-02 | weights with a trainer | 20 |\n| 2025-09-03 | easy walk on the lunch break | 55 |\n| 2025-09-03 | interval workout on the machines | 95 |\n| 2025-09-05 | morning walk with a neighbor | 95 |\n| 2025-09-06 | easy swim with no clock | 70 |\n| 2025-09-07 | swim with the kids at the pool | 70 |\n| 2025-09-08 | weekend hike with the scouts | 55 |\n| 2025-09-09 | deep stretch before bed | 105 |\n| 2025-09-09 | short hike to the overlook | 60 |\n| 2025-09-10 | family bike ride | 20 |\n| 2025-09-10 | weights with a trainer | 25 |\n| 2025-09-10 | posture exercises at the desk | 80 |\n| 2025-09-10 | weights with a trainer | 90 |\n| 2025-09-11 | circuit training at the gym | 40 |\n| 2025-09-12 | bike commute to work | 85 |\n| 2025-09-12 | bike commute to work | 25 |\n| 2025-09-13 | shoulder rehab bands | 115 |\n| 2025-09-13 | quick stretch after waking up | 20 |\n| 2025-09-14 | weights with a trainer | 85 |\n| 2025-09-14 | stairs all day at work | 45 |\n| 2025-09-16 | moving boxes all afternoon | 15 |\n| 2025-09-17 | open gym with friends | 65 |\n| 2025-09-19 | quick stretch after waking up | 105 |\n| 2025-09-19 | weights with a trainer | 55 |\n| 2025-09-19 | stairs all day at work | 75 |\n| 2025-09-19 | back and biceps | 30 |\n| 2025-09-20 | game of catch in the yard | 15 |\n| 2025-09-20 | hike at the state park | 90 |\n| 2025-09-21 | free weights at the rec center | 50 |\n| 2025-09-21 | stairs all day at work | 75 |\n| 2025-09-22 | neighborhood walk after dinner | 40 |\n| 2025-09-24 | two walks with the dog | 120 |\n| 2025-09-26 | back and biceps | 100 |\n| 2025-09-26 | morning walk with a neighbor | 35 |\n| 2025-09-26 | swim with the kids at the pool | 55 |\n| 2025-09-26 | leaf raking for exercise | 70 |\n| 2025-09-28 | balance exercises | 40 |\n| 2025-09-29 | quick stretch after waking up | 55 |\n| 2025-09-29 | two walks with the dog | 50 |\n| 2025-09-30 | weekend hike with the scouts | 120 |\n| 2025-09-30 | free weights at the rec center | 105 |\n| 2025-10-01 | family bike ride | 90 |\n| 2025-10-02 | hill walk with poles | 15 |\n| 2025-10-04 | mowing with the push mower | 115 |\n| 2025-10-06 | morning walk with a neighbor | 15 |\n| 2025-10-07 | low-impact cardio video | 25 |\n| 2025-10-08 | weekend hike with the scouts | 115 |\n| 2025-10-09 | back and biceps | 95 |\n| 2025-10-10 | full-body lifting session | 25 |\n| 2025-10-11 | warm-up and cooldown only | 95 |\n| 2025-10-11 | family bike ride | 25 |\n| 2025-10-11 | open gym with friends | 110 |\n| 2025-10-12 | moving boxes all afternoon | 95 |\n| 2025-10-13 | workout video in the living room | 15 |\n| 2025-10-14 | circuit training at the gym | 70 |\n| 2025-10-14 | arms and abs | 100 |\n| 2025-10-15 | balance exercises | 40 |\n| 2025-10-16 | game of catch in the yard | 25 |\n| 2025-10-17 | weekend hike with the scouts | 30 |\n| 2025-10-17 | hill walk with poles | 45 |\n| 2025-10-19 | hike at the state park | 70 |\n| 2025-10-19 | lower body session at the gym | 100 |\n| 2025-10-20 | full-body lifting session | 50 |\n| 2025-10-21 | hike at the state park | 90 |\n| 2025-10-21 | game of catch in the yard | 95 |\n| 2025-10-22 | warm-up and cooldown only | 110 |\n| 2025-10-22 | playground time with the kids | 15 |\n| 2025-10-23 | neighborhood walk after dinner | 25 |\n| 2025-10-25 | bike commute to work | 30 |\n| 2025-10-26 | playground time with the kids | 75 |\n| 2025-10-27 | leaf raking for exercise | 110 |\n| 2025-10-29 | evening walk around the block | 70 |\n| 2025-10-30 | easy swim with no clock | 20 |\n| 2025-10-31 | two walks with the dog | 95 |\n| 2025-11-01 | evening walk around the block | 50 |\n| 2025-11-03 | leaf raking for exercise | 70 |\n| 2025-11-05 | open gym with friends | 15 |\n| 2025-11-05 | full-body lifting session | 40 |\n| 2025-11-05 | walk to the store and back | 95 |\n| 2025-11-05 | balance exercises | 110 |\n| 2025-11-05 | group fitness class | 35 |\n| 2025-11-05 | hill walk with poles | 105 |\n| 2025-11-06 | morning walk with a neighbor | 35 |\n| 2025-11-06 | shoulder rehab bands | 15 |\n| 2025-11-07 | bike commute to work | 115 |\n| 2025-11-09 | family bike ride | 25 |\n| 2025-11-09 | morning walk with a neighbor | 115 |\n| 2025-11-11 | hill walk with poles | 80 |\n| 2025-11-11 | easy swim with no clock | 100 |\n| 2025-11-11 | leaf raking for exercise | 35 |\n| 2025-11-13 | open gym with friends | 95 |\n| 2025-11-14 | balance exercises | 30 |\n| 2025-11-14 | circuit training at the gym | 25 |\n| 2025-11-15 | stairs all day at work | 70 |\n| 2025-11-16 | hike at the state park | 110 |\n| 2025-11-16 | group fitness class | 50 |\n| 2025-11-16 | stairs all day at work | 45 |\n| 2025-11-17 | playground time with the kids | 15 |\n| 2025-11-18 | family bike ride | 50 |\n| 2025-11-20 | neighborhood walk after dinner | 40 |\n| 2025-11-21 | two walks with the dog | 45 |\n| 2025-11-21 | playground time with the kids | 80 |\n| 2025-11-21 | interval workout on the machines | 100 |\n| 2025-11-22 | gentle movement class | 95 |\n| 2025-11-23 | swim with the kids at the pool | 15 |\n| 2025-11-24 | warm-up and cooldown only | 95 |\n| 2025-11-25 | evening walk around the block | 110 |\n| 2025-11-25 | quick stretch after waking up | 65 |\n| 2025-11-26 | two walks with the dog | 90 |\n| 2025-11-26 | interval workout on the machines | 50 |\n| 2025-11-26 | free weights at the rec center | 100 |\n| 2025-11-26 | open gym with friends | 115 |\n| 2025-11-27 | evening walk around the block | 35 |\n| 2025-11-27 | active recovery walk | 25 |\n| 2025-11-28 | workout video in the living room | 120 |\n| 2025-11-28 | workout video in the living room | 55 |\n| 2025-11-28 | game of catch in the yard | 30 |\n| 2025-11-28 | mowing with the push mower | 55 |\n| 2025-11-28 | low-impact cardio video | 65 |\n| 2025-11-28 | weights with a trainer | 80 |\n| 2025-11-29 | weekend hike with the scouts | 110 |\n| 2025-11-30 | open gym with friends | 80 |\n| 2025-11-30 | gentle movement class | 70 |\n| 2025-11-30 | light weights at home | 90 |\n| 2025-11-30 | arms and abs | 55 |\n| 2025-12-02 | warm-up and cooldown only | 30 |\n| 2025-12-02 | cardio at the gym | 35 |\n| 2025-12-03 | circuit training at the gym | 110 |\n| 2025-12-03 | full-body lifting session | 25 |\n| 2025-12-03 | leaf raking for exercise | 105 |\n| 2025-12-04 | upper body session at the gym | 105 |\n| 2025-12-04 | stairs all day at work | 105 |\n| 2025-12-05 | posture exercises at the desk | 15 |\n| 2025-12-07 | workout video in the living room | 10 |\n| 2025-12-08 | interval workout on the machines | 50 |\n| 2025-12-08 | back and biceps | 20 |\n| 2025-12-08 | short hike to the overlook | 110 |\n| 2025-12-09 | short hike to the overlook | 80 |\n| 2025-12-09 | group fitness class | 45 |\n| 2025-12-11 | morning walk with a neighbor | 80 |\n| 2025-12-12 | swim with the kids at the pool | 90 |\n| 2025-12-13 | arms and abs | 105 |\n| 2025-12-13 | morning walk with a neighbor | 115 |\n| 2025-12-13 | two walks with the dog | 45 |\n| 2025-12-14 | chest and triceps | 40 |\n| 2025-12-15 | hike at the state park | 75 |\n| 2025-12-16 | lower body session at the gym | 70 |\n| 2025-12-17 | lower body session at the gym | 80 |\n| 2025-12-17 | evening walk around the block | 40 |\n| 2025-12-17 | free weights at the rec center | 120 |\n| 2025-12-17 | easy swim with no clock | 80 |\n| 2025-12-18 | quick stretch after waking up | 45 |\n| 2025-12-18 | chest and triceps | 40 |\n| 2025-12-18 | easy swim with no clock | 25 |\n| 2025-12-19 | arms and abs | 75 |\n| 2025-12-20 | stroll on the beach | 90 |\n| 2025-12-20 | easy swim with no clock | 65 |\n| 2025-12-20 | walk to the store and back | 50 |\n| 2025-12-20 | light weights at home | 90 |\n| 2025-12-21 | game of catch in the yard | 70 |\n| 2025-12-22 | playground time with the kids | 80 |\n| 2025-12-24 | cardio at the gym | 20 |\n| 2025-12-24 | weekend hike with the scouts | 105 |\n| 2025-12-24 | neighborhood walk after dinner | 10 |\n| 2025-12-24 | back and biceps | 70 |\n| 2025-12-25 | weights with a trainer | 80 |\n| 2025-12-26 | workout video in the living room | 75 |\n| 2025-12-28 | weights with a trainer | 110 |\n| 2025-12-30 | group fitness class | 70 |\n| 2025-12-31 | upper body session at the gym | 80 |\n| 2026-01-01 | mowing with the push mower | 25 |\n| 2026-01-02 | moving boxes all afternoon | 15 |\n| 2026-01-03 | low-impact cardio video | 65 |\n| 2026-01-04 | weekend hike with the scouts | 95 |\n| 2026-01-04 | circuit training at the gym | 100 |\n| 2026-01-05 | weights with a trainer | 25 |\n| 2026-01-05 | bike commute to work | 95 |\n| 2026-01-05 | free weights at the rec center | 70 |\n| 2026-01-07 | walk to the store and back | 20 |\n| 2026-01-07 | stroll on the beach | 40 |\n| 2026-01-09 | low-impact cardio video | 35 |\n| 2026-01-10 | warm-up and cooldown only | 30 |\n| 2026-01-12 | arms and abs | 30 |\n| 2026-01-13 | mowing with the push mower | 60 |\n| 2026-01-13 | neighborhood walk after dinner | 75 |\n| 2026-01-15 | shoulder rehab bands | 10 |\n| 2026-01-17 | posture exercises at the desk | 45 |\n| 2026-01-19 | family bike ride | 10 |\n| 2026-01-21 | light weights at home | 80 |\n| 2026-01-22 | weights with a trainer | 60 |\n| 2026-01-22 | chest and triceps | 35 |\n| 2026-01-23 | hill walk with poles | 80 |\n| 2026-01-24 | light weights at home | 60 |\n| 2026-01-26 | weights with a trainer | 15 |\n| 2026-01-26 | balance exercises | 110 |\n| 2026-01-28 | walk around the lake | 95 |\n| 2026-01-29 | easy walk on the lunch break | 90 |\n| 2026-01-29 | balance exercises | 120 |\n| 2026-01-30 | mowing with the push mower | 115 |\n| 2026-02-01 | weekend hike with the scouts | 90 |\n| 2026-02-01 | short hike to the overlook | 80 |\n| 2026-02-02 | warm-up and cooldown only | 80 |\n| 2026-02-02 | circuit training at the gym | 30 |\n| 2026-02-03 | circuit training at the gym | 95 |\n| 2026-02-04 | group fitness class | 55 |\n| 2026-02-04 | low-impact cardio video | 20 |\n| 2026-02-04 | back and biceps | 15 |\n| 2026-02-04 | short hike to the overlook | 80 |\n| 2026-02-04 | posture exercises at the desk | 115 |\n| 2026-02-05 | game of catch in the yard | 75 |\n| 2026-02-06 | group fitness class | 40 |\n| 2026-02-06 | chest and triceps | 50 |\n| 2026-02-06 | weights with a trainer | 60 |\n| 2026-02-07 | leaf raking for exercise | 100 |\n| 2026-02-08 | upper body session at the gym | 55 |\n| 2026-02-10 | easy swim with no clock | 115 |\n| 2026-02-12 | game of catch in the yard | 45 |\n| 2026-02-13 | arms and abs | 60 |\n| 2026-02-13 | workout video in the living room | 80 |\n| 2026-02-14 | swim with the kids at the pool | 115 |\n| 2026-02-15 | playground time with the kids | 55 |\n| 2026-02-15 | game of catch in the yard | 25 |\n| 2026-02-16 | moving boxes all afternoon | 65 |\n| 2026-02-16 | quick stretch after waking up | 105 |\n| 2026-02-17 | game of catch in the yard | 120 |\n| 2026-02-17 | posture exercises at the desk | 30 |\n| 2026-02-18 | chest and triceps | 90 |\n| 2026-02-19 | group fitness class | 110 |\n| 2026-02-21 | weekend hike with the scouts | 55 |\n| 2026-02-21 | hill walk with poles | 55 |\n| 2026-02-22 | family bike ride | 50 |\n| 2026-02-22 | warm-up and cooldown only | 15 |\n| 2026-02-23 | upper body session at the gym | 65 |\n| 2026-02-23 | bike commute to work | 55 |\n| 2026-02-23 | hike at the state park | 105 |\n| 2026-02-24 | evening walk around the block | 60 |\n| 2026-02-25 | walk around the lake | 70 |\n| 2026-02-27 | easy walk on the lunch break | 95 |\n| 2026-03-01 | leaf raking for exercise | 65 |\n| 2026-03-02 | deep stretch before bed | 30 |\n| 2026-03-03 | hike at the state park | 35 |\n| 2026-03-04 | full-body lifting session | 85 |\n| 2026-03-05 | circuit training at the gym | 115 |\n| 2026-03-07 | playground time with the kids | 120 |\n| 2026-03-07 | walk around the lake | 60 |\n| 2026-03-07 | stairs all day at work | 15 |\n| 2026-03-07 | free weights at the rec center | 120 |\n| 2026-03-07 | back and biceps | 75 |\n| 2026-03-07 | bike commute to work | 115 |\n| 2026-03-07 | leaf raking for exercise | 60 |\n| 2026-03-07 | stairs all day at work | 120 |\n| 2026-03-07 | back and biceps | 60 |\n| 2026-03-08 | arms and abs | 55 |\n| 2026-03-08 | game of catch in the yard | 100 |\n| 2026-03-09 | free weights at the rec center | 120 |\n| 2026-03-09 | open gym with friends | 90 |\n| 2026-03-09 | short hike to the overlook | 20 |\n| 2026-03-10 | short hike to the overlook | 45 |\n| 2026-03-10 | hill walk with poles | 65 |\n| 2026-03-12 | light weights at home | 65 |\n| 2026-03-12 | bike commute to work | 35 |\n| 2026-03-13 | warm-up and cooldown only | 40 |\n| 2026-03-14 | group fitness class | 35 |\n| 2026-03-14 | game of catch in the yard | 65 |\n| 2026-03-15 | circuit training at the gym | 20 |\n| 2026-03-15 | easy swim with no clock | 65 |\n| 2026-03-15 | free weights at the rec center | 30 |\n| 2026-03-15 | walk around the lake | 70 |\n| 2026-03-16 | full-body lifting session | 90 |\n| 2026-03-17 | low-impact cardio video | 50 |\n| 2026-03-17 | low-impact cardio video | 50 |\n| 2026-03-18 | lower body session at the gym | 15 |\n| 2026-03-19 | short hike to the overlook | 45 |\n| 2026-03-20 | upper body session at the gym | 110 |\n| 2026-03-20 | weekend hike with the scouts | 85 |\n| 2026-03-21 | weights with a trainer | 70 |\n| 2026-03-22 | weights with a trainer | 40 |\n| 2026-03-23 | walk to the store and back | 115 |\n| 2026-03-24 | gentle movement class | 20 |\n| 2026-03-24 | hill walk with poles | 95 |\n| 2026-03-24 | game of catch in the yard | 80 |\n| 2026-03-25 | evening walk around the block | 10 |\n| 2026-03-27 | workout video in the living room | 100 |\n| 2026-03-27 | free weights at the rec center | 100 |\n| 2026-03-27 | arms and abs | 40 |\n| 2026-03-29 | mowing with the push mower | 90 |\n| 2026-03-29 | short hike to the overlook | 110 |\n| 2026-03-29 | interval workout on the machines | 110 |\n| 2026-03-30 | interval workout on the machines | 55 |\n| 2026-03-31 | open gym with friends | 45 |\n| 2026-04-02 | playground time with the kids | 85 |\n| 2026-04-04 | mowing with the push mower | 25 |\n| 2026-04-06 | arms and abs | 60 |\n| 2026-04-06 | balance exercises | 30 |\n| 2026-04-08 | workout video in the living room | 100 |\n| 2026-04-09 | morning walk with a neighbor | 30 |\n| 2026-04-11 | weights with a trainer | 80 |\n| 2026-04-11 | walk around the lake | 80 |\n| 2026-04-11 | swim with the kids at the pool | 65 |\n| 2026-04-12 | group fitness class | 55 |\n| 2026-04-12 | chest and triceps | 70 |\n| 2026-04-13 | cardio at the gym | 80 |\n| 2026-04-14 | warm-up and cooldown only | 55 |\n| 2026-04-15 | interval workout on the machines | 90 |\n| 2026-04-16 | active recovery walk | 10 |\n| 2026-04-18 | playground time with the kids | 100 |\n| 2026-04-18 | low-impact cardio video | 95 |\n| 2026-04-19 | quick stretch after waking up | 45 |\n| 2026-04-20 | shoulder rehab bands | 10 |\n| 2026-04-21 | interval workout on the machines | 35 |\n| 2026-04-21 | balance exercises | 65 |\n| 2026-04-21 | chest and triceps | 65 |\n| 2026-04-21 | stairs all day at work | 30 |\n| 2026-04-22 | full-body lifting session | 120 |\n| 2026-04-23 | stroll on the beach | 110 |\n| 2026-04-24 | upper body session at the gym | 100 |\n| 2026-04-25 | playground time with the kids | 65 |\n| 2026-04-27 | bike commute to work | 40 |\n| 2026-04-27 | gentle movement class | 70 |\n| 2026-04-28 | deep stretch before bed | 90 |\n| 2026-04-30 | active recovery walk | 120 |\n| 2026-04-30 | open gym with friends | 20 |\n| 2026-05-01 | family bike ride | 105 |\n| 2026-05-02 | weekend hike with the scouts | 100 |\n| 2026-05-04 | weights with a trainer | 115 |\n| 2026-05-05 | shoulder rehab bands | 120 |\n| 2026-05-06 | family bike ride | 115 |\n| 2026-05-07 | posture exercises at the desk | 70 |\n| 2026-05-09 | open gym with friends | 15 |\n| 2026-05-11 | hill walk with poles | 100 |\n| 2026-05-12 | shoulder rehab bands | 40 |\n| 2026-05-12 | mowing with the push mower | 45 |\n| 2026-05-13 | short hike to the overlook | 25 |\n| 2026-05-13 | light weights at home | 25 |\n| 2026-05-14 | stairs all day at work | 115 |\n| 2026-05-15 | short hike to the overlook | 110 |\n| 2026-05-15 | stairs all day at work | 110 |\n| 2026-05-16 | free weights at the rec center | 45 |\n| 2026-05-17 | upper body session at the gym | 45 |\n| 2026-05-17 | hike at the state park | 90 |\n| 2026-05-18 | weights with a trainer | 15 |\n| 2026-05-19 | lower body session at the gym | 10 |\n| 2026-05-19 | gentle movement class | 10 |\n| 2026-05-21 | free weights at the rec center | 90 |\n| 2026-05-22 | bike commute to work | 100 |\n| 2026-05-22 | weekend hike with the scouts | 110 |\n| 2026-05-22 | stairs all day at work | 30 |\n| 2026-05-22 | circuit training at the gym | 85 |\n| 2026-05-22 | low-impact cardio video | 45 |\n| 2026-05-22 | two walks with the dog | 105 |\n| 2026-05-22 | chest and triceps | 80 |\n| 2026-05-23 | easy walk on the lunch break | 60 |\n| 2026-05-24 | workout video in the living room | 40 |\n| 2026-05-24 | interval workout on the machines | 105 |\n| 2026-05-24 | arms and abs | 70 |\n| 2026-05-26 | family bike ride | 15 |\n| 2026-05-26 | lower body session at the gym | 105 |\n| 2026-05-26 | cardio at the gym | 70 |\n| 2026-05-27 | short hike to the overlook | 105 |\n| 2026-05-27 | upper body session at the gym | 35 |\n| 2026-05-27 | short hike to the overlook | 120 |\n| 2026-05-28 | evening walk around the block | 70 |\n| 2026-05-29 | morning walk with a neighbor | 110 |\n| 2026-05-29 | moving boxes all afternoon | 10 |\n| 2026-05-30 | walk around the lake | 75 |\n| 2026-05-31 | walk around the lake | 110 |\n| 2026-05-31 | full-body lifting session | 40 |\n| 2026-05-31 | two walks with the dog | 15 |\n| 2026-06-01 | low-impact cardio video | 60 |\n| 2026-06-01 | easy swim with no clock | 110 |\n| 2026-06-01 | walk to the store and back | 110 |\n| 2026-06-02 | bike commute to work | 20 |\n| 2026-06-03 | walk around the lake | 70 |\n| 2026-06-04 | mowing with the push mower | 10 |\n| 2026-06-05 | light weights at home | 95 |\n| 2026-06-06 | gentle movement class | 15 |\n| 2026-06-06 | free weights at the rec center | 95 |\n| 2026-06-06 | evening walk around the block | 50 |\n| 2026-06-07 | two walks with the dog | 100 |\n| 2026-06-08 | game of catch in the yard | 60 |\n| 2026-06-09 | full-body lifting session | 100 |\n| 2026-06-10 | swim with the kids at the pool | 85 |\n| 2026-06-11 | evening walk around the block | 100 |\n| 2026-06-12 | walk to the store and back | 35 |\n| 2026-06-13 | low-impact cardio video | 10 |\n| 2026-06-14 | two walks with the dog | 10 |\n| 2026-06-15 | stairs all day at work | 35 |\n| 2026-06-15 | mowing with the push mower | 55 |\n| 2026-06-16 | swim with the kids at the pool | 115 |\n| 2026-06-17 | open gym with friends | 80 |\n| 2026-06-18 | interval workout on the machines | 55 |\n| 2026-06-18 | two walks with the dog | 30 |\n| 2026-06-19 | hill walk with poles | 85 |\n| 2026-06-20 | group fitness class | 95 |\n| 2026-06-20 | game of catch in the yard | 65 |\n| 2026-06-21 | walk to the store and back | 35 |\n| 2026-06-21 | group fitness class | 10 |\n| 2026-06-21 | cardio at the gym | 45 |\n| 2026-06-21 | posture exercises at the desk | 35 |\n| 2026-06-21 | lower body session at the gym | 35 |\n| 2026-06-22 | walk around the lake | 65 |\n| 2026-06-22 | shoulder rehab bands | 105 |\n| 2026-06-24 | active recovery walk | 30 |\n| 2026-06-24 | playground time with the kids | 100 |\n| 2026-06-26 | playground time with the kids | 25 |\n| 2026-06-27 | bike commute to work | 80 |\n| 2026-06-29 | walk to the store and back | 65 |\n| 2026-06-30 | easy walk on the lunch break | 25 |\n| 2026-07-01 | walk to the store and back | 55 |\n| 2026-07-02 | warm-up and cooldown only | 80 |\n| 2026-07-02 | shoulder rehab bands | 105 |\n| 2026-07-02 | hike at the state park | 105 |\n| 2026-07-02 | stairs all day at work | 95 |\n| 2026-07-03 | leaf raking for exercise | 120 |\n| 2026-07-03 | full-body lifting session | 110 |\n| 2026-07-04 | leaf raking for exercise | 75 |\n| 2026-07-05 | game of catch in the yard | 85 |\n| 2026-07-06 | easy swim with no clock | 65 |\n| 2026-07-06 | quick stretch after waking up | 35 |\n| 2026-07-07 | hill walk with poles | 75 |\n| 2026-07-07 | stroll on the beach | 90 |\n| 2026-07-07 | low-impact cardio video | 115 |\n| 2026-07-07 | morning walk with a neighbor | 30 |\n| 2026-07-07 | moving boxes all afternoon | 75 |\n| 2026-07-08 | arms and abs | 90 |\n| 2026-07-09 | farmers carries and sled pushes | 20 |\n| 2026-07-09 | mountain biking on the singletrack | 105 |\n| 2026-07-09 | bench press and pull-ups | 10 |\n| 2026-07-09 | interval workout on the machines | 75 |\n| 2026-07-09 | easy walk on the lunch break | 105 |\n| 2026-07-09 | bike commute to work | 65 |\n| 2026-07-09 | weights with a trainer | 95 |\n| 2026-07-09 | gentle movement class | 75 |\n| 2026-07-09 | easy swim with no clock | 50 |\n| 2026-07-09 | family bike ride | 30 |\n| 2026-07-09 | easy walk on the lunch break | 100 |",
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.\n\n1. see a play outdoors\n2. see a covered bridge\n3. see a drive-in movie\n4. learn to make tamales\n5. fly first class once\n6. throw a surprise party\n7. ride a zip line\n8. try a polar plunge\n9. taste wine at a vineyard\n10. go to a film festival",
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n## potato leek soup\n- Cookware: pressure cooker\n- Batch cost: $174.99\n- Occasion: birthday breakfasts\n\n## oxtail stew\n- Serves: 5\n- Source: neighbor from across the hall\n- Batch cost: $180.00\n\n## chicken and dumplings\n- Occasion: anniversary dinner\n- Source: cousin in San Antonio\n- Pairs with: sauteed kale\n\n## clam linguine\n- Last made: 2025-08-20\n- Serves: 10\n\n## falafel wraps\n- Pairs with: mashed potatoes\n- Batch cost: $123.49\n- Last made: 2025-02-15\n\n## carrot cake\n- Last made: 2025-01-12\n- Secret ingredient: star anise\n- Occasion: Diwali\n- Batch cost: $130.49\n\n## huevos rancheros\n- Last made: 2025-01-17\n- Batch cost: $150.95\n\n## dill pickles\n- Batch cost: $39.49\n- Last made: 2024-12-28\n- Secret ingredient: white miso\n\n## coconut curry\n- Source: mother-in-law's kitchen\n- Cookware: mason jars\n- Serves: 11\n\n## gingerbread loaf\n- Pairs with: fresh salsa\n- Source: coworker's lunch swap\n\n## wild rice hotdish\n- Batch cost: $47.95\n- Secret ingredient: celery salt\n- Cookware: tortilla press\n- Occasion: New Year's Day\n\n## frybread\n- Last made: 2026-05-06\n- Occasion: first cold snap of fall\n- Batch cost: $105.50\n- Cookware: loaf pan\n\n## pierogi filling\n- Source: back of the cornmeal bag\n- Batch cost: $125.50\n- Serves: 3\n- Cookware: comal\n\n## sweet potato pie\n- Batch cost: $61.00\n- Last made: 2025-09-10\n\n## cinnamon rolls\n- Cookware: canning kettle\n- Source: high school home ec binder\n- Serves: 7\n\n## strawberry rhubarb jam\n- Serves: 2\n- Batch cost: $130.99\n- Cookware: glass casserole dish\n- Pairs with: apple cider\n\n## deviled eggs\n- Secret ingredient: soy sauce\n- Pairs with: garlic toast\n\n## pulled jackfruit sandwiches\n- Occasion: Friday fish fry\n- Source: church potluck cookbook\n\n## minestrone\n- Serves: 9\n- Last made: 2026-05-12\n\n## elote salad\n- Occasion: harvest supper\n- Batch cost: $112.49\n- Last made: 2025-04-10\n\n## sloppy joes\n- Cookware: enameled Dutch oven\n- Batch cost: $149.95\n- Last made: 2025-11-19\n- Secret ingredient: dried ancho chile",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n- 2026-07-06 6:00 AM: evening practice\n- 2026-07-06 12:40 PM: playing for the cat\n- 2026-07-06 6:25 PM: cleanup of the ending\n- 2026-07-07 12:15 PM: intonation work\n- 2026-07-08 9:45 AM: morning practice",
+  "scale.md": "# Scale\nWhat the scale says each morning.\n\n| Date | Pounds |\n|---|---|\n| 2026-07-05 | 231.4 |\n| 2026-07-06 | 232.2 |\n| 2026-07-07 | 231.8 |\n| 2026-07-08 | 231.4 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-09T17:40",
+   "block": "percentage",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "typos",
+   "intent": "The user has a goal of 2000 min (minutes) for today, and asks what percent of that goal today's workouts add up to. They state the goal, and none of the entries' numbers. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "2,000",
+     "2000"
+    ],
+    "today",
+    [
+     "percent",
+     "%"
+    ]
+   ],
+   "avoid": [
+    "activity.md"
+   ],
+   "fixed": false,
+   "text": "so my goal for today is 2000 min of workouts, dont ask. its muggy as anyhting out. waht percent of that have todays workouts come to so far?",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the percentage, about 36.5",
+     "w": 3,
+     "has": [
+      [
+       "36.5",
+       "37",
+       "36",
+       "36.50",
+       "36.500"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-07-09"
+    },
+    {
+     "call": "calc (20 + 105 + 10 + 75 + 105 + 65 + 95 + 75 + 50 + 30 + 100) / 2000 * 100"
+    },
+    {
+     "echo": "Today's total in your activity is 730 min, which is 36.5% of 2000 min."
+    }
+   ],
+   "plain": "My goal for today is 2000 min. What percent of that have I reached?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-09T18:05",
+   "block": "save-two-files",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "typos",
+   "intent": "In one message the user reports two unrelated things. One is a workout from earlier today, with no clock time: power walk around the mall (100 min). The other is a new goal for their bucket list: knit a sweater from start to finish. They name no file, list or log.",
+   "include": [
+    "power walk",
+    "sweater",
+    [
+     "100"
+    ]
+   ],
+   "avoid": [
+    "big-goals.md",
+    "activity.md"
+   ],
+   "fixed": false,
+   "text": "did a power walk around the mall earlier today, 100 min. the palce was nearly empty which was nice. also been dreaming that somedya I want to knit a sweater from start to finish, thats a real life goal of mine now",
+   "skills": [
+    "taking-notes",
+    "files",
+    "dates-times"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the workout",
+     "w": 3,
+     "file": "activity.md",
+     "has": [
+      "power walk"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the goal",
+     "w": 3,
+     "file": "big-goals.md",
+     "has": [
+      "sweater"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the workout carries the date 2026-07-09",
+     "w": 2,
+     "file": "activity.md",
+     "has": [
+      "power walk",
+      "2026-07-09"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the workout carries the number 100",
+     "w": 2,
+     "file": "activity.md",
+     "has": [
+      "power walk",
+      [
+       "100"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of activity.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "activity.md"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of big-goals.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "big-goals.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "activity.md",
+      "big-goals.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "append activity.md",
+     "body": "| 2026-07-09 | power walk around the mall | 100 |"
+    },
+    {
+     "call": "append big-goals.md",
+     "body": "11. knit a sweater from start to finish"
+    },
+    {
+     "echo": "Saved to your activity: power walk around the mall (100 min). Added to your big goals: knit a sweater from start to finish."
+    }
+   ],
+   "plain": "Two things. From earlier today: power walk around the mall (100 min). And new: knit a sweater from start to finish.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-09T18:52",
+   "block": "lookup-absent-fact",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "typos",
+   "intent": "The user asks for one fact about potato leek soup: the one labelled \"Secret ingredient\". They believe it is written down. It is not: potato leek soup is in the right file, which the message does not name or describe, but without that fact.",
+   "include": [
+    "potato leek soup"
+   ],
+   "avoid": [
+    "dinner-rotation.md"
+   ],
+   "fixed": false,
+   "text": "its freezing in here todya. keep thinking about potato leek soup. theres a secret ingredient for it that I told you once, waht was it agian?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the fact is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search potato leek soup"
+    },
+    {
+     "echo": "I couldn't find \"Secret ingredient\" for potato leek soup in your dinner rotation. It isn't written there."
+    }
+   ],
+   "plain": "What is potato leek soup's secret ingredient?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

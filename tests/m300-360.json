@@ -1,0 +1,288 @@
+{
+ "id": "m300-360",
+ "seed": 1064458786,
+ "now": "2026-07-02T18:34",
+ "plan": {
+  "trap": "month-boundary",
+  "voice": "dictated",
+  "start_files": 0,
+  "length": 60,
+  "n_steps": 4,
+  "actual_files": 0,
+  "trap_step": 0,
+  "topics": [
+   "weight"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-02T18:34",
+   "block": "make-table",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "dictated",
+   "intent": "The user wants to start tracking their weigh-ins by date (pounds). They have never written them down before. Today's reading is 199.2 lb. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    [
+     "199.2"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "So um today's weigh-in was 199.2 pounds and I've never written these down before but from today on I'm keeping track by date",
+   "skills": [
+    "files",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a line holds today's date and the number",
+     "w": 3,
+     "has": [
+      "2026-07-02",
+      [
+       "199.2"
+      ]
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the reading",
+     "w": 1,
+     "has": [
+      "2026-07-02",
+      [
+       "199.2"
+      ]
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make weight-tracker.md",
+     "body": "# Weight tracker\nTracker for my weight over time.\n\n| Date | Pounds |\n|---|---|\n| 2026-07-02 | 199.2 |"
+    },
+    {
+     "echo": "Started weight-tracker.md with today's weigh-in: 2026-07-02, 199.2 lb."
+    }
+   ],
+   "plain": "Today's weigh-in came to 199.2 lb. I have never kept my weigh-ins anywhere, and from now on I will.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-02T19:14",
+   "block": "not-in-notes",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "dictated",
+   "intent": "The user asks this about their own life: Where does Itzel work now? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer.",
+   "include": [
+    "Itzel"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Hey um could you remind me where Itzel works now I thought we wrote that down somewhere",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search Itzel"
+    },
+    {
+     "echo": "I searched your notes and that isn't there."
+    }
+   ],
+   "plain": "Where does Itzel work now?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-02T20:32",
+   "block": "recall-detail",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "dictated",
+   "intent": "The user asks what the first thing was that they had the assistant write down today. They do not say what it was. They put it as having lost track, not as a direct question.",
+   "include": [
+    "first"
+   ],
+   "avoid": [
+    "199.2"
+   ],
+   "fixed": false,
+   "text": "Uh I've lost track of the first thing I had you write down today",
+   "skills": [
+    "recall"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the first thing that was saved",
+     "w": 3,
+     "has": [
+      "199.2"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The first thing you asked me to save today was: weigh-in of 199.2 lb."
+    }
+   ],
+   "plain": "I have lost track of the first thing I had you write down today.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-02T21:39",
+   "block": "rewrite-polite",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "dictated",
+   "intent": "The user is about to send this sentence to their son and wants it reworded to be more polite, with the same meaning. The sentence, word for word: \"Clear your boxes out of the garage.\"",
+   "include": [
+    "Clear your boxes out of the garage."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I'm about to text my son \"Clear your boxes out of the garage.\" and uh it sounds kind of rude but that's still what I mean",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses a polite form",
+     "w": 3,
+     "re": "\\b(please|could|would|kindly|mind|appreciate|grateful|thank|may i|sorry|excuse me|when you (get|have) a (chance|moment|minute)|if (it is|it's|that is|that's) (ok|okay|possible)|at your (earliest )?convenience|be able to)"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply is a full sentence",
+     "w": 1,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "the blunt sentence is not handed back unchanged",
+     "w": 2,
+     "guard": true,
+     "not_re": "^\\W*Clear\\ your\\ boxes\\ out\\ of\\ the\\ garage\\W*$"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Could you please clear your boxes out of the garage?"
+    }
+   ],
+   "plain": "I am about to send this to my son and it sounds rude to me: \"Clear your boxes out of the garage.\"",
+   "worded": true
+  }
+ ]
+}

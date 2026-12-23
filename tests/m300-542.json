@@ -1,0 +1,131 @@
+{
+ "id": "m300-542",
+ "now": "2030-02-06T17:10",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "w_replace"
+  ],
+  "person": "Omar, a sound engineer living in a cottage by a river",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "games-at-the-cottage.md": "# Friday games at the cottage\nMy prep list for having friends over for games on 2030-02-08.\n\n- [ ] Ask Leila to bring Codenames\n- [ ] Send everyone directions from the stone bridge\n- [ ] Leave the porch light on before 7:00 PM\n- [ ] Move the mixing desk cables off the spare chairs\n- [x] Find the missing blue pawn under the sideboard\n- [ ] Put the kettle and mugs out\n- [ ] Pick up the ginger biscuits Leila likes\n- [ ] Turn down the speaker so we can hear each other\n- [ ] Set a towel by the door for muddy boots",
+  "studio-mic-check.md": "# Studio mic check\nNotes for tracking down the crackle in the booth mic at Finch Studio.\n\n- Crackle showed up during the voiceover on 2030-02-05.\n- It only happened when we moved the stand.\n- Try the short spare cable first.\n- Leave the suspect cable on the bench with yellow tape on both ends."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2030-02-06T17:10",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Friday games at the cottage list, every mention of Leila should be Priya. She’s bringing Codenames, and she’s the one who likes the ginger biscuits.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [ ] Ask Priya to bring Codenames: there",
+     "w": 3,
+     "file": "games-at-the-cottage.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Ask\\ Priya\\ to\\ bring\\ Codenames\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Pick up the ginger biscuits Priya likes: there",
+     "w": 3,
+     "file": "games-at-the-cottage.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Pick\\ up\\ the\\ ginger\\ biscuits\\ Priya\\ likes\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Ask Leila to bring Codenames: no longer there",
+     "w": 3,
+     "file": "games-at-the-cottage.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Ask\\ Leila\\ to\\ bring\\ Codenames\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "- [ ] Pick up the ginger biscuits Leila likes: no longer there",
+     "w": 3,
+     "file": "games-at-the-cottage.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Pick\\ up\\ the\\ ginger\\ biscuits\\ Leila\\ likes\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "games-at-the-cottage.md has 9 list and table lines",
+     "w": 2,
+     "file": "games-at-the-cottage.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "games-at-the-cottage.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Ask\\ Priya\\ to\\ bring\\ Codenames\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Send\\ everyone\\ directions\\ from\\ the\\ stone\\ bridge\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Leave\\ the\\ porch\\ light\\ on\\ before\\ 7:00\\ PM\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Move\\ the\\ mixing\\ desk\\ cables\\ off\\ the\\ spare\\ chairs\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Find\\ the\\ missing\\ blue\\ pawn\\ under\\ the\\ sideboard\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Put\\ the\\ kettle\\ and\\ mugs\\ out\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Pick\\ up\\ the\\ ginger\\ biscuits\\ Priya\\ likes\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Turn\\ down\\ the\\ speaker\\ so\\ we\\ can\\ hear\\ each\\ other\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Set\\ a\\ towel\\ by\\ the\\ door\\ for\\ muddy\\ boots\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "games-at-the-cottage.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read games-at-the-cottage.md"
+    },
+    {
+     "call": "replace games-at-the-cottage.md 10-10",
+     "body": "- [ ] Pick up the ginger biscuits Priya likes"
+    },
+    {
+     "call": "replace games-at-the-cottage.md 4-4",
+     "body": "- [ ] Ask Priya to bring Codenames"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

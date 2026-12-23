@@ -1,0 +1,193 @@
+{
+ "id": "m300-182",
+ "seed": 1378584082,
+ "now": "2027-08-06T14:39",
+ "plan": {
+  "trap": "none",
+  "voice": "indirect-polite",
+  "start_files": 13,
+  "length": 250,
+  "n_steps": 2,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-log",
+   "car-reference",
+   "chores-done",
+   "errands",
+   "pets",
+   "plants",
+   "projects",
+   "reading-list",
+   "restaurants",
+   "running",
+   "sleep",
+   "tech-setup",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n## Travel\n- [ ] tour a state capitol\n- [x] walk across a suspension bridge\n- [x] fly first class once\n- [x] try fried alligator\n- [ ] pick apples at an orchard\n- [ ] go to a renaissance fair\n\n## Adventure\n- [x] see a covered bridge\n- [ ] spend a week off the grid\n- [x] pan for gold\n- [x] see a drive-in movie\n- [x] watch a sunset over the desert\n- [x] make maple syrup from scratch\n\n## Creative\n- [ ] throw a surprise party\n- [ ] ride a ferris wheel at night\n- [ ] win a pie contest\n- [ ] visit a lavender farm\n- [x] go tubing down a river\n- [ ] learn to make tamales\n\n## Skills\n- [x] learn to two-step\n- [ ] try stand-up paddleboarding\n- [ ] walk a labyrinth\n- [ ] send a message in a bottle\n- [ ] stay up for a meteor shower\n- [ ] pet a stingray",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n## 2027-08-04\n- gas at the slow pump\n- gas on the way to work\n- full tank for the week\n- gas on the way to work\n\n## 2027-08-05\n- gas for the borrowed truck",
+  "chores-done.md": "# Chores done\nRecord of chores as they get done.\n\n- 2027-07-20 9:40 AM: desk tidying\n- 2027-07-21 8:05 AM: sock matching\n- 2027-07-22 8:15 AM: whites in the wash\n- 2027-07-22 11:25 AM: desk tidying\n- 2027-07-23 9:45 PM: straightening up the den\n- 2027-07-24 1:10 PM: clutter cleared off the table\n- 2027-07-26 5:45 PM: sticky spot on the floor wiped\n- 2027-07-27 11:05 AM: yard pickup\n- 2027-07-27 12:30 PM: sweeping the kitchen\n- 2027-07-28 9:40 AM: bit of straightening\n- 2027-07-29 11:30 AM: sweeping the kitchen\n- 2027-07-31 10:40 AM: wiping the table\n- 2027-08-01 7:05 AM: light cleaning\n- 2027-08-01 2:50 PM: clearing the counters\n- 2027-08-01 9:05 PM: craft mess cleanup\n- 2027-08-02 9:35 AM: tidy of the bedroom\n- 2027-08-02 8:55 PM: shoes back by the door\n- 2027-08-04 8:40 AM: laundry started\n- 2027-08-05 2:20 PM: making the beds",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n- Peking Lantern Express\n  - Phone: 555-0162\n  - Usual order: jollof with goat\n  - Last visit: 2025-11-13\n  - Location: tiny house behind the church\n- Twin Pines Truck Stop Grill\n  - Good for: hangover cure\n  - Last visit: 2027-03-04\n- Midnight Griddle\n  - Cuisine: Punjabi\n  - Phone: 555-0183\n  - Ask for: stool at the end of the bar\n  - Last visit: 2026-07-28\n- Baklava and Bean\n  - Usual order: veggie plate and injera\n  - Cuisine: Japanese izakaya\n- Borscht and Blini\n  - Last visit: 2026-12-14\n  - Typical bill: $84.49\n  - Location: farmers market pavilion\n  - Phone: 555-0135\n- Hacienda Girasol\n  - Location: airport frontage road\n  - Phone: 555-0129\n  - Ask for: quiet nook past the kitchen\n  - Usual order: gyro and lemon potatoes\n- Shawarma Station\n  - Typical bill: $25.50\n  - Last visit: 2025-09-25\n- Blue Plate on Maine Street\n  - Ask for: to-go shelf pickup\n  - Phone: 555-0110\n- Copper Ladle\n  - Ask for: long communal table\n  - Usual order: carne asada burrito\n- Harvest Moon Vegan Deli\n  - Location: ground floor of the brick warehouse\n  - Phone: 555-0154\n  - Usual order: lumpia and pancit\n- Buttermilk Junction\n  - Last visit: 2026-09-22\n  - Usual order: pastrami on rye\n  - Location: food truck lot on Mill Avenue\n- Sakura Bento Stop\n  - Location: industrial park by the brewery\n  - Ask for: picnic table in the shade\n- Wildflower Tea Room\n  - Usual order: soup of the day and a grilled cheese\n  - Last visit: 2027-03-02\n  - Typical bill: $42.00\n  - Location: inside the bowling alley\n- Mole Poblano House\n  - Usual order: green chile cheeseburger\n  - Typical bill: $12.00\n  - Phone: 555-0188",
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n- [x] 2027-08-25: pick up sandwich rolls\n- [x] 2027-08-13: pick up ice cream\n- [x] 2027-08-22: get lawn mower gas\n- [x] 2027-08-28: buy wrapping paper\n- [x] 2027-08-31: get quarters for laundry\n- [ ] 2027-08-21: buy envelopes",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n## barrel cactus\n- Trouble: drops leaves when moved\n- Next feeding: 2027-10-07\n- Watering: every other Sunday\n\n## tulip bulbs\n- Got it from: rescued from the curb\n- Paid: $131.50\n- Location: cold frame behind the shed\n\n## milkweed\n- Watering: once a month, sparingly\n- Got it from: grocery store checkout\n- Location: hallway by the skylight\n\n## okra\n- Got it from: hardware store clearance rack\n- Pot: half wine cask",
+  "home-network.md": "# Home Network\nNotes on the network, printers and connected devices at home.\n\n**Map app**\nAvoids tolls by default\n\n**Charging station**\nNightstand, three-port brick\n\n**TV sleep timer**\nTwo hours\n\n**Thumb drives**\nSmall tin in the desk",
+  "home-projects.md": "# Home Projects\nProjects around the house and where each one stands.\n\n## swamp cooler tune-up\n- Blocked by: lumber prices\n- Next step: sort the hardware into jars\n\n## water heater flush\n- Target date: 2028-02-25\n- Spent so far: $81.50\n- Materials from: neighbor's leftover pile\n- Helper: hired handyman for one day\n\n## household budget spreadsheet\n- Helper: stepfather\n- Target date: 2028-05-07\n\n## pond liner\n- Tool needed: router table\n- Started: 2026-03-13\n- Helper: landlord's maintenance guy\n\n## septic tank riser\n- Target date: 2028-05-29\n- Spent so far: $24.49\n- Materials from: school district auction\n\n## sump battery backup\n- Started: 2026-05-10\n- Target date: 2028-08-31\n\n## beehive frames\n- Tool needed: cordless impact driver\n- Started: 2026-07-06\n- Next step: final cleanup\n- Blocked by: indecision about the color\n\n## greenhouse from old windows\n- Next step: prime the bare wood\n- Helper: my partner\n\n## Halloween yard display\n- Helper: volunteer crew from church\n- Started: 2027-04-08\n- Next step: level the base\n\n## Christmas lights timer\n- Helper: plumber cousin\n- Materials from: tool library\n\n## hallway gallery wall\n- Blocked by: no free weekend until next month\n- Helper: kid next door for yard labor\n\n## emergency go-bag\n- Helper: rancher with the backhoe\n- Spent so far: $78.95\n- Started: 2026-04-27\n\n## birdhouses for the school auction\n- Spent so far: $111.00\n- Next step: back up the files\n\n## toy chest for the grandkids\n- Next step: mount the brackets\n- Spent so far: $41.99\n\n## dryer vent cleaning\n- Spent so far: $92.50\n- Next step: ask the landlord for approval",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n- 2027-07-17 9:55 AM: early run with deer sightings\n- 2027-07-17 11:05 AM: rest-day whim run\n- 2027-07-17 5:05 PM: run before the day warmed up\n- 2027-07-18 10:35 AM: evening jog in the park\n- 2027-07-18 1:20 PM: relaxed run with a coworker\n- 2027-07-20 8:35 AM: jog in the drizzle\n- 2027-07-20 3:35 PM: run at an easy effort\n- 2027-07-20 9:10 PM: birthday miles\n- 2027-07-21 8:50 AM: run on vacation\n- 2027-07-23 4:50 PM: hot afternoon jog\n- 2027-07-24 10:05 AM: jog around the block\n- 2027-07-25 10:15 PM: windy run\n- 2027-07-26 8:50 AM: hot afternoon jog\n- 2027-07-26 10:05 AM: plain old miles\n- 2027-07-26 7:35 PM: evening jog in the park\n- 2027-07-27 12:15 PM: evening jog in the park\n- 2027-07-27 3:40 PM: relaxed run with a coworker\n- 2027-07-27 4:45 PM: usual loop\n- 2027-07-29 11:30 AM: run on the usual route\n- 2027-07-31 6:55 PM: run before the day warmed up\n- 2027-08-02 10:05 AM: jog to clear my head\n- 2027-08-02 6:05 PM: run in new shoes\n- 2027-08-04 9:55 PM: evening jog in the park\n- 2027-08-05 7:05 AM: relaxed run with a coworker\n- 2027-08-05 12:25 PM: short jog on sore calves",
+  "movie-night.md": "# Movie night\nPicks for upcoming movie nights.\n\n## Documentaries\n- [ ] movie about a talking parrot\n\n## Family\n- [x] series about a law school class\n\n## Comedy\n- [ ] movie about a snow day\n\n## Series\n- [ ] series about a newsroom",
+  "nights.md": "# Nights\nOne line per night about how I slept.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2027-02-15 | no trouble sleeping | 5.5 |\n| 2027-02-16 | hard time getting up | 6.5 |\n| 2027-02-16 | mostly restful | 9.5 |\n| 2027-02-16 | rough start but fine after | 8.5 |\n| 2027-02-16 | one wake-up | 10.0 |\n| 2027-02-16 | fine sleep | 5.5 |\n| 2027-02-17 | light sleep | 7.5 |\n| 2027-02-18 | hard time getting up | 4.5 |\n| 2027-02-18 | no trouble sleeping | 9.0 |\n| 2027-02-18 | dragging all morning | 10.0 |\n| 2027-02-18 | normal night | 5.5 |\n| 2027-02-20 | shallow sleep | 7.0 |\n| 2027-02-22 | lights out on time | 8.0 |\n| 2027-02-23 | lights out on time | 9.0 |\n| 2027-02-24 | good night overall | 8.5 |\n| 2027-02-25 | okay sleep | 4.0 |\n| 2027-02-26 | straight through until morning | 4.5 |\n| 2027-02-26 | fitful sleep | 10.0 |\n| 2027-02-26 | slow to fall asleep | 10.0 |\n| 2027-02-27 | good night overall | 8.5 |\n| 2027-02-28 | fine sleep | 6.5 |\n| 2027-02-28 | one wake-up | 7.5 |\n| 2027-02-28 | late bedtime | 8.0 |\n| 2027-03-01 | refreshed in the morning | 4.5 |\n| 2027-03-01 | some dreams I do not remember | 4.5 |\n| 2027-03-01 | fine night with sore shoulders | 5.0 |\n| 2027-03-01 | hard time getting up | 4.5 |\n| 2027-03-01 | good sleep for once | 4.0 |\n| 2027-03-01 | no trouble sleeping | 9.0 |\n| 2027-03-02 | awake before the alarm | 6.0 |\n| 2027-03-03 | yawning all afternoon | 6.0 |\n| 2027-03-03 | in bed early and up early | 5.0 |\n| 2027-03-05 | fine sleep | 7.5 |\n| 2027-03-07 | good night overall | 8.0 |\n| 2027-03-08 | usual bedtime | 4.5 |\n| 2027-03-09 | normal night | 4.0 |\n| 2027-03-11 | thirsty on waking | 7.5 |\n| 2027-03-11 | lights out on time | 8.0 |\n| 2027-03-11 | decent sleep with nothing to note | 5.0 |\n| 2027-03-11 | bit short on sleep | 6.5 |\n| 2027-03-11 | up too late again | 7.5 |\n| 2027-03-11 | okay sleep | 5.0 |\n| 2027-03-11 | usual bedtime | 5.0 |\n| 2027-03-12 | up and down for a while | 4.0 |\n| 2027-03-13 | good sleep for once | 7.5 |\n| 2027-03-13 | chilly night with extra socks | 8.0 |\n| 2027-03-13 | bed by the usual time | 9.0 |\n| 2027-03-15 | no trouble sleeping | 4.0 |\n| 2027-03-16 | lots of clock checking | 5.0 |\n| 2027-03-17 | slow to fall asleep | 7.0 |\n| 2027-03-17 | chilly night with extra socks | 4.0 |\n| 2027-03-19 | no trouble sleeping | 6.5 |\n| 2027-03-21 | fitful sleep | 9.5 |\n| 2027-03-21 | straight through until morning | 8.5 |\n| 2027-03-23 | yawning all afternoon | 7.5 |\n| 2027-03-23 | light sleep | 4.0 |\n| 2027-03-24 | fine sleep | 4.5 |\n| 2027-03-25 | short night and a long day | 7.5 |\n| 2027-03-25 | hard time getting up | 7.5 |\n| 2027-03-25 | one wake-up | 8.0 |\n| 2027-03-25 | so-so night | 5.5 |\n| 2027-03-26 | bit short on sleep | 10.0 |\n| 2027-03-27 | decent sleep with nothing to note | 4.5 |\n| 2027-03-28 | chilly night with extra socks | 5.5 |\n| 2027-03-30 | late bedtime | 6.5 |\n| 2027-04-01 | awake before the alarm | 8.0 |\n| 2027-04-01 | late bedtime | 10.0 |\n| 2027-04-01 | fitful sleep | 9.0 |\n| 2027-04-02 | average night | 5.0 |\n| 2027-04-04 | average night | 4.5 |\n| 2027-04-05 | warm night | 10.0 |\n| 2027-04-05 | heavy sleep | 7.5 |\n| 2027-04-05 | usual bedtime | 4.0 |\n| 2027-04-05 | so-so night | 9.0 |\n| 2027-04-05 | tired in the morning | 5.5 |\n| 2027-04-06 | up too late again | 8.5 |\n| 2027-04-07 | quiet night | 7.0 |\n| 2027-04-07 | no trouble sleeping | 7.0 |\n| 2027-04-08 | short night and a long day | 6.5 |\n| 2027-04-09 | in bed early and up early | 4.0 |\n| 2027-04-09 | some dreams I do not remember | 7.5 |\n| 2027-04-09 | better than the night before | 4.5 |\n| 2027-04-10 | late one again | 9.0 |\n| 2027-04-10 | hungry on waking | 6.0 |\n| 2027-04-10 | hard time getting up | 9.5 |\n| 2027-04-10 | up and down for a while | 7.5 |\n| 2027-04-10 | short night and a long day | 4.5 |\n| 2027-04-11 | okay sleep | 4.0 |\n| 2027-04-12 | average night | 6.0 |\n| 2027-04-12 | good sleep for once | 6.0 |\n| 2027-04-12 | fitful sleep | 7.5 |\n| 2027-04-13 | usual bedtime | 4.0 |\n| 2027-04-15 | usual bedtime | 7.5 |\n| 2027-04-16 | hard time getting up | 4.0 |\n| 2027-04-16 | rested feeling on waking | 5.5 |\n| 2027-04-17 | light sleep | 8.5 |\n| 2027-04-17 | no trouble sleeping | 5.0 |\n| 2027-04-18 | lots of clock checking | 8.5 |\n| 2027-04-18 | slow start to the day | 5.5 |\n| 2027-04-18 | average night | 7.5 |\n| 2027-04-20 | up and down for a while | 6.5 |\n| 2027-04-20 | warm night | 4.0 |\n| 2027-04-21 | slow start to the day | 9.5 |\n| 2027-04-22 | warm night | 5.0 |\n| 2027-04-23 | up too late again | 5.0 |\n| 2027-04-23 | better than the night before | 6.5 |\n| 2027-04-24 | up too late again | 6.5 |\n| 2027-04-26 | bit short on sleep | 5.5 |\n| 2027-04-27 | slow to fall asleep | 5.0 |\n| 2027-04-28 | heavy sleep | 5.0 |\n| 2027-04-28 | hungry on waking | 8.5 |\n| 2027-04-29 | no trouble sleeping | 9.5 |\n| 2027-04-29 | quiet night | 8.5 |\n| 2027-04-30 | slow to fall asleep | 4.5 |\n| 2027-04-30 | awake before the alarm | 10.0 |\n| 2027-05-02 | heavy sleep | 9.5 |\n| 2027-05-03 | late bedtime | 9.0 |\n| 2027-05-03 | up and down for a while | 6.5 |\n| 2027-05-03 | light sleep | 7.0 |\n| 2027-05-04 | thirsty on waking | 5.0 |\n| 2027-05-05 | some dreams I do not remember | 7.5 |\n| 2027-05-07 | good night overall | 5.5 |\n| 2027-05-08 | so-so night | 8.0 |\n| 2027-05-09 | tired in the morning | 9.0 |\n| 2027-05-09 | short night and a long day | 4.0 |\n| 2027-05-09 | fitful sleep | 5.0 |\n| 2027-05-10 | lots of clock checking | 6.0 |\n| 2027-05-10 | slow to fall asleep | 10.0 |\n| 2027-05-11 | quiet night | 6.5 |\n| 2027-05-11 | some dreams I do not remember | 9.0 |\n| 2027-05-11 | in bed early and up early | 8.5 |\n| 2027-05-12 | fitful sleep | 9.5 |\n| 2027-05-13 | no trouble sleeping | 9.0 |\n| 2027-05-13 | lights out on time | 8.0 |\n| 2027-05-14 | rested feeling on waking | 6.0 |\n| 2027-05-14 | so-so night | 6.0 |\n| 2027-05-15 | good sleep for once | 4.5 |\n| 2027-05-15 | yawning all afternoon | 10.0 |\n| 2027-05-15 | thirsty on waking | 7.0 |\n| 2027-05-16 | light sleep | 8.0 |\n| 2027-05-17 | usual bedtime | 9.5 |\n| 2027-05-18 | decent sleep with nothing to note | 9.5 |\n| 2027-05-18 | usual bedtime | 6.0 |\n| 2027-05-19 | up too late again | 9.5 |\n| 2027-05-19 | fine night with sore shoulders | 8.5 |\n| 2027-05-21 | one wake-up | 5.5 |\n| 2027-05-22 | late bedtime | 7.5 |\n| 2027-05-23 | bed by the usual time | 8.5 |\n| 2027-05-24 | in bed early and up early | 9.5 |\n| 2027-05-24 | quiet night | 5.5 |\n| 2027-05-24 | good night overall | 10.0 |\n| 2027-05-24 | on-call night with the pager going off | 6.0 |\n| 2027-05-25 | normal night | 7.0 |\n| 2027-05-26 | lots of clock checking | 5.5 |\n| 2027-05-27 | in bed early and up early | 7.0 |\n| 2027-05-27 | mostly restful | 8.0 |\n| 2027-05-27 | fine night with sore shoulders | 9.0 |\n| 2027-05-27 | yawning all afternoon | 8.5 |\n| 2027-05-27 | straight through until morning | 8.0 |\n| 2027-05-28 | short night and a long day | 5.5 |\n| 2027-05-29 | short night and a long day | 7.0 |\n| 2027-05-30 | refreshed in the morning | 4.0 |\n| 2027-05-31 | up and down for a while | 7.0 |\n| 2027-06-01 | okay sleep | 7.5 |\n| 2027-06-02 | up and down for a while | 7.0 |\n| 2027-06-02 | good sleep for once | 6.5 |\n| 2027-06-02 | lights out on time | 8.5 |\n| 2027-06-02 | late one again | 10.0 |\n| 2027-06-02 | slow start to the day | 5.0 |\n| 2027-06-02 | up and down for a while | 7.5 |\n| 2027-06-03 | some dreams I do not remember | 8.0 |\n| 2027-06-04 | late bedtime | 9.0 |\n| 2027-06-04 | fine night with sore shoulders | 4.0 |\n| 2027-06-04 | better than the night before | 10.0 |\n| 2027-06-05 | refreshed in the morning | 7.0 |\n| 2027-06-06 | hard time getting up | 5.0 |\n| 2027-06-06 | straight through until morning | 4.5 |\n| 2027-06-08 | heavy sleep | 10.0 |\n| 2027-06-08 | decent sleep with nothing to note | 4.0 |\n| 2027-06-09 | fitful sleep | 7.5 |\n| 2027-06-09 | average night | 7.5 |\n| 2027-06-11 | no trouble sleeping | 6.0 |\n| 2027-06-11 | rough start but fine after | 9.0 |\n| 2027-06-12 | short night and a long day | 4.5 |\n| 2027-06-13 | tired in the morning | 5.5 |\n| 2027-06-13 | okay sleep | 5.5 |\n| 2027-06-14 | average night | 4.5 |\n| 2027-06-14 | refreshed in the morning | 9.5 |\n| 2027-06-15 | awake before the alarm | 4.5 |\n| 2027-06-15 | one wake-up | 7.5 |\n| 2027-06-17 | thirsty on waking | 8.5 |\n| 2027-06-19 | hard time getting up | 5.5 |\n| 2027-06-21 | tired in the morning | 6.0 |\n| 2027-06-21 | shallow sleep | 4.0 |\n| 2027-06-21 | slow to fall asleep | 10.0 |\n| 2027-06-23 | so-so night | 6.0 |\n| 2027-06-25 | awake before the alarm | 8.0 |\n| 2027-06-25 | hungry on waking | 9.5 |\n| 2027-06-26 | in bed early and up early | 8.5 |\n| 2027-06-27 | lights out on time | 5.5 |\n| 2027-06-29 | good sleep for once | 4.0 |\n| 2027-06-29 | tired in the morning | 4.0 |\n| 2027-06-30 | so-so night | 5.5 |\n| 2027-07-01 | up too late again | 5.5 |\n| 2027-07-01 | decent sleep with nothing to note | 6.0 |\n| 2027-07-03 | yawning all afternoon | 9.5 |\n| 2027-07-04 | hard time getting up | 6.0 |\n| 2027-07-04 | shallow sleep | 7.0 |\n| 2027-07-04 | thirsty on waking | 5.5 |\n| 2027-07-05 | fine night with sore shoulders | 7.5 |\n| 2027-07-05 | better than the night before | 7.0 |\n| 2027-07-06 | lots of clock checking | 9.0 |\n| 2027-07-07 | fitful sleep | 5.5 |\n| 2027-07-07 | good sleep for once | 8.0 |\n| 2027-07-07 | slow to fall asleep | 8.0 |\n| 2027-07-08 | in bed early and up early | 6.5 |\n| 2027-07-09 | up and down for a while | 6.0 |\n| 2027-07-09 | so-so night | 5.5 |\n| 2027-07-10 | short night and a long day | 6.0 |\n| 2027-07-12 | shallow sleep | 8.5 |\n| 2027-07-12 | up and down for a while | 9.5 |\n| 2027-07-13 | awake before the alarm | 6.0 |\n| 2027-07-14 | usual bedtime | 5.0 |\n| 2027-07-15 | no trouble sleeping | 6.5 |\n| 2027-07-16 | in bed early and up early | 8.0 |\n| 2027-07-18 | decent sleep with nothing to note | 9.0 |\n| 2027-07-18 | heavy sleep | 7.0 |\n| 2027-07-19 | rested feeling on waking | 7.0 |\n| 2027-07-20 | late one again | 5.5 |\n| 2027-07-20 | better than the night before | 5.0 |\n| 2027-07-20 | chilly night with extra socks | 4.5 |\n| 2027-07-20 | good night overall | 6.0 |\n| 2027-07-21 | decent sleep with nothing to note | 5.5 |\n| 2027-07-21 | rested feeling on waking | 5.0 |\n| 2027-07-21 | fine night with sore shoulders | 4.5 |\n| 2027-07-23 | average night | 8.0 |\n| 2027-07-24 | some dreams I do not remember | 7.0 |\n| 2027-07-24 | yawning all afternoon | 9.0 |\n| 2027-07-25 | awake before the alarm | 9.5 |\n| 2027-07-26 | late one again | 8.0 |\n| 2027-07-28 | refreshed in the morning | 9.0 |\n| 2027-07-28 | lots of clock checking | 6.0 |\n| 2027-07-30 | bed by the usual time | 9.5 |\n| 2027-07-30 | hard time getting up | 7.0 |\n| 2027-07-31 | warm night | 7.5 |\n| 2027-08-01 | hard time getting up | 4.0 |\n| 2027-08-03 | short night and a long day | 8.5 |\n| 2027-08-03 | average night | 9.0 |\n| 2027-08-03 | better than the night before | 4.0 |\n| 2027-08-04 | good night overall | 5.0 |\n| 2027-08-05 | no trouble sleeping | 8.5 |",
+  "pets.md": "# Pets\nCare details for each of my pets.\n\n- Fennel\n  - Birthday: August 31\n  - Favorite spot: mudroom bench\n- Yeti\n  - Favorite spot: pile of clean towels\n  - Sitter: friend from the climbing gym\n  - Food: thawed mice every ten days\n  - Age: 10\n- Zucchini\n  - Birthday: December 7\n  - Favorite spot: dog bed in the office\n  - Vet: farm vet from two towns over\n  - Kind: tuxedo cat\n- Smokey\n  - Favorite spot: fire escape\n  - Vet: Dr. Petrov at Northgate\n  - Last checkup: 2026-08-30\n  - Kind: gray tabby cat\n- Pancake\n  - Kind: bearded dragon\n  - Age: 7\n  - Vet: Dr. Vasquez at the exotics practice\n  - Favorite spot: top of the refrigerator\n- Comet\n  - Sitter: brother's girlfriend\n  - Birthday: April 13\n- Jellybean\n  - Kind: guinea pig\n  - Last checkup: 2026-10-06\n  - Birthday: November 7\n- Wasabi\n  - Favorite spot: cardboard box by the door\n  - Birthday: July 19\n  - Kind: lop-eared rabbit\n  - Vet: Mesa Verde Vet Care\n- Nutmeg\n  - Food: sweet potato and venison\n  - Birthday: June 9\n  - Age: 4\n  - Last checkup: 2027-06-22\n- Copper\n  - Vet: Harbor Street Veterinary\n  - Last checkup: 2026-11-16\n- Pistachio\n  - Food: prescription urinary diet\n  - Vet: mobile vet who comes on Thursdays\n  - Sitter: ranch hand\n  - Age: 12\n- Truffle\n  - Kind: box turtle\n  - Food: large breed formula\n- Pogo\n  - Favorite spot: bookcase\n  - Birthday: February 24\n- Blueberry\n  - Vet: Juniper Hills Mixed Practice\n  - Favorite spot: screened lanai\n  - Sitter: cousin on the east side\n- Midnight\n  - Last checkup: 2026-01-29\n  - Birthday: June 17\n  - Vet: Maplewood Cat Care\n- Bagel\n  - Birthday: July 6\n  - Last checkup: 2025-12-17\n  - Vet: feed store vaccine day\n- Sparrow\n  - Last checkup: 2026-07-03\n  - Vet: Dr. Haddad at Summit\n- Tugboat\n  - Vet: Willow Bend Animal Clinic\n  - Age: 2\n  - Last checkup: 2026-05-16\n  - Food: dental care biscuits\n- Socks\n  - Kind: golden retriever\n  - Vet: Dr. Nakamura on Fulton Avenue\n- Mango\n  - Birthday: November 28\n  - Vet: Tidewater Bird and Reptile\n  - Last checkup: 2027-05-24\n- Snickerdoodle\n  - Birthday: June 3\n  - Favorite spot: arm of the recliner\n  - Food: fresh-cooked beef delivery\n  - Age: 8",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\nGarage clearance: Fits only without the cargo box\nWindow tint: Factory only\nBumper sticker: Only the park pass decal\nCar wash: Touchless only, monthly\nUmbrella: Under the passenger seat\nWax: Twice a year\nFlashlight: Console bin\nSeat covers: Front pair, machine washable\nRadio presets: Public station on one, classic country on two"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-06T14:39",
+   "block": "lookup-number",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "The user asks for the hours written with one night: on-call night with the pager going off, dated 2027-05-24. They say the date in words (May 24) and do not know the number. The answer is in the file nights.md.",
+   "include": [
+    "pager",
+    [
+     "2027-05-24",
+     "May 24",
+     "May 24",
+     "May. 24",
+     "24 May",
+     "5/24"
+    ],
+    "nights.md"
+   ],
+   "avoid": [
+    "6.0"
+   ],
+   "fixed": false,
+   "text": "nights.md, if I might trouble you to look in it: how many hours does it show for the on-call night with the pager going off on May 24?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right number",
+     "w": 3,
+     "has": [
+      [
+       "6.0",
+       "6"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search pager"
+    },
+    {
+     "echo": "on-call night with the pager going off on 2027-05-24: 6.0 hr."
+    }
+   ],
+   "plain": "What was the hours for on-call night with the pager going off on May 24 in nights.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-06T15:53",
+   "block": "make-named",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "The user wants a new file called next-reads.md for their books, with this as its first entry: essays on long-distance running.",
+   "include": [
+    "next-reads.md",
+    "running"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "next-reads.md is a file I would be most grateful to have created for my books, if it's no imposition, with essays on long-distance running as its first entry.",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "next-reads.md exists",
+     "w": 3,
+     "file": "next-reads.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "next-reads.md"
+    },
+    {
+     "type": "line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "file": "next-reads.md",
+     "has": [
+      "running"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make next-reads.md",
+     "body": "# Next reads\nWhat to read after the current book.\n\n- [ ] essays on long-distance running"
+    },
+    {
+     "echo": "Created next-reads.md and added: essays on long-distance running."
+    }
+   ],
+   "plain": "Create next-reads.md for my books and put this in it: essays on long-distance running.",
+   "worded": true
+  }
+ ]
+}

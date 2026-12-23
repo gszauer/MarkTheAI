@@ -1,0 +1,438 @@
+{
+ "id": "m300-207",
+ "seed": 1125298446,
+ "now": "2026-06-03T13:16",
+ "plan": {
+  "trap": "near-duplicate-entries",
+  "voice": "chatty",
+  "start_files": 22,
+  "length": 500,
+  "n_steps": 4,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "bucket-list",
+   "car-log",
+   "car-reference",
+   "doctor-questions",
+   "errands",
+   "food",
+   "garden",
+   "gift-ideas",
+   "home-reference",
+   "learning-goals",
+   "medication",
+   "mood",
+   "music-practice",
+   "pets",
+   "plants",
+   "reading-list",
+   "reading-sessions",
+   "restaurants",
+   "running",
+   "weight",
+   "work-log"
+  ]
+ },
+ "files": {
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.\n\n- [x] watch a sunset over the desert\n- [x] try stand-up paddleboarding\n- [ ] go tubing down a river",
+  "book-list.md": "# Book list\nBooks people have recommended to me.\n\n- [ ] guide to houseplant care\n- [ ] history of the zipper\n- [ ] memoir of growing up on a dairy farm\n- [ ] guide to composting at home\n- [ ] history of the blues\n- [ ] history of the county fair",
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n## 2026-05-21\n- reading until I dozed off\n\n## 2026-05-22\n- weekend reading catch-up\n- reading on the front stoop\n- reading until I dozed off\n- second look at the ending\n\n## 2026-05-23\n- skim of the next section\n- chapter during the kids' practice\n\n## 2026-05-25\n- another chapter down\n\n## 2026-05-26\n- reread of a favorite part\n\n## 2026-05-27\n- rest of the chapter I started\n\n## 2026-05-28\n- reading on the front stoop\n\n## 2026-05-29\n- introduction and preface\n\n## 2026-05-31\n- slow going in a dense chapter\n\n## 2026-06-01\n- dent in the paperback\n\n## 2026-06-02\n- pages before work",
+  "checkup-list.md": "# Checkup list\nConcerns to mention at the annual checkup.\n\n## Symptoms\n- [ ] bug repellent safe for kids\n- [ ] loss of appetite\n- [x] metallic taste in mouth\n- [ ] chapped lips all winter\n\n## Medications\n- [x] popping shoulder joint\n- [ ] sunscreen for sensitive skin\n- [ ] annual lab work\n- [ ] jet lag tips\n\n## Referrals\n- [ ] updated medication list\n- [x] daily water goal\n- [ ] organ donor form\n- [x] over-the-counter sleep aids\n\n## Tests\n- [ ] next appointment date\n- [ ] calcium chews\n- [ ] advance directive paperwork\n- [x] compression socks for long flights",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n- Comet\n  - Birthday: February 21\n  - Sitter: landlord's daughter\n  - Vet: Granite Falls Animal Care\n- Truffle\n  - Age: 11\n  - Sitter: kid from the scout troop\n- Sparrow\n  - Age: 4\n  - Vet: Dr. Haddad at Summit\n  - Food: whitefish and pumpkin\n  - Last checkup: 2024-09-27\n- Zucchini\n  - Kind: border collie\n  - Sitter: groomer who also boards\n- Midnight\n  - Kind: Siamese cat\n  - Birthday: September 19\n  - Favorite spot: arm of the recliner\n  - Vet: Dr. Okonkwo at Prairie Paws\n- Snickerdoodle\n  - Food: romaine and carrot tops\n  - Sitter: cousin on the east side\n- Copper\n  - Birthday: February 15\n  - Vet: emergency clinic by the interstate\n  - Favorite spot: driftwood branch\n  - Last checkup: 2025-11-15\n- Bagel\n  - Kind: orange shorthair cat\n  - Food: tropical flakes\n  - Favorite spot: hammock in the cage\n  - Vet: university teaching hospital",
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2026-06-04 8:00 AM: errand at the hardware store\n- 2026-06-04 10:00 AM: movie with the kids\n- 2026-06-04 4:30 PM: game night at home\n- 2026-06-05 10:25 AM: game night at home\n- 2026-06-06 6:20 PM: breakfast with the team\n- 2026-06-11 3:50 PM: lunch with a friend\n- 2026-06-13 2:55 PM: lunch with a friend\n- 2026-06-14 5:35 PM: walkthrough with the contractor\n- 2026-06-19 4:10 PM: stop by the bank",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n- 2026-05-19 11:00 AM: evening pills\n- 2026-05-19 2:00 PM: pills with a snack\n- 2026-05-20 2:15 PM: first dose from the new bottle\n- 2026-05-21 8:10 AM: first dose from the new bottle\n- 2026-05-22 6:35 AM: second dose of the day\n- 2026-05-23 11:30 AM: weekend dose after sleeping in\n- 2026-05-23 11:35 AM: chewable after lunch\n- 2026-05-23 3:45 PM: late-night dose\n- 2026-05-23 9:00 PM: bedtime dose\n- 2026-05-25 9:10 AM: dose at the airport\n- 2026-05-25 9:10 PM: dose taken with milk\n- 2026-05-26 6:20 AM: dose at the airport\n- 2026-05-26 3:30 PM: dose with a full glass of water\n- 2026-05-27 8:25 AM: supplement with a snack\n- 2026-05-27 10:50 PM: tablet with dinner\n- 2026-05-28 3:15 PM: first dose from the new bottle\n- 2026-05-28 3:20 PM: late dose after forgetting\n- 2026-05-29 6:35 AM: vitamins with lunch\n- 2026-05-29 9:10 AM: chewable after lunch\n- 2026-05-29 6:10 PM: afternoon dose\n- 2026-05-30 3:05 PM: dose with a full glass of water\n- 2026-05-31 8:30 AM: travel-day pills\n- 2026-05-31 9:50 PM: morning meds on schedule\n- 2026-06-02 4:50 PM: usual meds with dinner",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n- Hacienda Girasol\n  - Good for: watching the game\n  - Typical bill: $107.00\n  - Location: converted gas station\n  - Ask for: two-top beside the aquarium\n- Casbah Corner\n  - Last visit: 2025-04-18\n  - Typical bill: $80.49\n  - Location: county highway past the grain elevator\n- Frybread Stand\n  - Good for: wheelchair-accessible seating\n  - Ask for: booth with the cracked red vinyl\n- Sweetgrass Supper Club\n  - Last visit: 2024-11-28\n  - Cuisine: Lebanese\n  - Phone: 555-0170\n  - Good for: late night after a shift\n- Sakura Bento Stop\n  - Cuisine: Oaxacan\n  - Good for: kids who are picky\n  - Usual order: fried catfish basket\n  - Phone: 555-0137\n- Mole Poblano House\n  - Usual order: jollof with goat\n  - Good for: celebrating a promotion",
+  "errands.md": "# Errands\nErrands to run around town.\n\n## Pick up\n- [x] pick up dog treats\n- [ ] grab coffee beans\n- [ ] get duct tape\n- [x] get newspaper\n- [ ] pick up sandwich rolls\n\n## Appointments\n- [x] pick up ice cream\n- [x] pick up bagels\n- [ ] pick up milk\n- [ ] buy envelopes\n- [x] buy garden hose\n\n## Drop off\n- [ ] stop at the butcher\n- [x] buy light bulbs\n- [ ] get shoelaces\n- [ ] buy birdseed\n- [ ] pick up takeout\n\n## Bank and mail\n- [ ] stop at the deli\n- [ ] get cash from ATM\n- [ ] pick up a pie\n- [ ] buy dish soap\n- [ ] get spare fuse",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n- [x] sunglasses\n- [ ] salt and pepper grinders\n- [ ] jar of local honey\n- [x] garden gnome\n- [x] lip gloss",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\n**Umbrellas**\nStand by the front door\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Extension cords**\nOrange bin in the garage\n\n**Candles and matches**\nDining room sideboard\n\n**Pet carrier**\nBasement by the stairs\n\n**Paper towels**\nPantry, top shelf\n\n**Cooler**\nGarage shelf above the bikes\n\n**Passports**\nFire safe in the office\n\n**Folding chairs**\nGarage, hanging on the back wall",
+  "mood-journal.md": "# Mood journal\nJournal of my moods and what was behind them.\n\n## 2026-05-30\n- fairly even\n- hard to say\n- pretty good\n\n## 2026-05-31\n- average\n\n## 2026-06-01\n- meh\n- bit low this morning\n\n## 2026-06-02\n- meh\n- tolerable\n- up and down\n- average",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- barrel cactus\n  - Next feeding: 2027-02-07\n  - Got it from: estate sale\n- zinnias\n  - Trouble: pale washed-out color\n  - Got it from: neighbor who was moving\n- agave\n  - Next feeding: 2026-08-06\n  - Got it from: grocery store checkout\n  - Paid: $7.50\n  - Trouble: Japanese beetles\n- camellia\n  - Location: entryway plant stand\n  - Next feeding: 2026-10-20\n  - Paid: $174.00\n- black-eyed Susans\n  - Last repotted: 2024-09-07\n  - Next feeding: 2026-07-27\n  - Trouble: root rot scare\n  - Watering: pint of water per week\n- sage\n  - Watering: when the top inch is dry\n  - Got it from: high school greenhouse class\n  - Paid: $47.99\n- Japanese maple\n  - Trouble: wilts by afternoon\n  - Paid: $22.50\n- okra\n  - Location: fire escape\n  - Watering: overhead spray before breakfast\n  - Trouble: deer nibbling\n  - Got it from: school fundraiser\n- azalea\n  - Location: west fence line\n  - Next feeding: 2026-11-24\n- sweet potato slips\n  - Got it from: mail-order catalog\n  - Pot: straw bale\n- brown turkey fig\n  - Pot: cinder block cavity\n  - Location: kitchen windowsill\n- tulip bulbs\n  - Location: laundry room counter\n  - Next feeding: 2026-09-19\n  - Pot: copper kettle\n- sunflowers\n  - Last repotted: 2024-12-15\n  - Location: stair landing\n  - Paid: $102.49\n  - Trouble: gophers\n- purple coneflower\n  - Paid: $43.99\n  - Trouble: rabbits\n  - Location: living room mantel\n  - Last repotted: 2025-07-09\n- garlic chives\n  - Paid: $140.50\n  - Got it from: botanical garden gift shop\n  - Location: sunroom corner\n  - Last repotted: 2025-12-22\n- crape myrtle\n  - Got it from: master gardener giveaway\n  - Paid: $179.99\n  - Pot: old rain boot\n- marigolds\n  - Location: cold frame behind the shed\n  - Pot: blue glazed ceramic\n  - Paid: $31.99\n- creeping thyme\n  - Got it from: tent sale in the mall parking lot\n  - Paid: $48.99\n  - Pot: peat starter cells\n- dwarf apple tree\n  - Trouble: cat chews it\n  - Next feeding: 2027-06-24\n- milkweed\n  - Last repotted: 2025-05-29\n  - Trouble: mealybugs\n  - Paid: $148.50",
+  "planting-notes.md": "# Planting notes\nNotes on what I plant and tend.\n\n## 2026-05-24\n- small cleanup by the shed\n\n## 2026-05-25\n- watering after the dry spell\n\n## 2026-05-27\n- garden notes and planning\n\n## 2026-05-28\n- evening watering\n\n## 2026-05-30\n- watering before work\n- bed edges tidied\n\n## 2026-05-31\n- quick pass with the hoe\n\n## 2026-06-01\n- watering after the dry spell\n\n## 2026-06-02\n- watering the hanging baskets",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n## 2026-05-28\n- playing for the cat\n- intonation work\n\n## 2026-05-30\n- quick warm-up\n\n## 2026-05-31\n- bridge section again\n- practice before the lesson\n- favorite songs with no plan\n\n## 2026-06-01\n- counting out loud\n- slow pick through a new piece\n\n## 2026-06-02\n- practice in the garage",
+  "runs.md": "# Runs\nEvery run, with the distance.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-05-28 | early run with deer sightings | 1.5 |\n| 2026-05-30 | run with podcasts | 8.5 |\n| 2026-05-30 | jog to clear my head | 6.0 |\n| 2026-05-31 | run before the day warmed up | 8.0 |\n| 2026-06-01 | short run before work | 4.0 |\n| 2026-06-02 | short run before work | 8.5 |",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n## Music\n- [x] dog obedience training\n- [ ] folding a fitted sheet\n- [ ] flower arranging\n\n## Outdoors\n- [ ] candle making\n- [x] naming constellations\n\n## Tech\n- [ ] houseplant propagation\n- [ ] wrapping gifts neatly\n\n## Languages\n- [ ] soap making\n- [ ] paddling a canoe",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\nFlashlight: Console bin\nDome light: Middle position\nFirst aid pouch: Glove compartment\nWax: Twice a year\nMirror tilt: Dips in reverse\nWindow tint: Factory only\nChild locks: Off since the kids got older\nCar wash: Touchless only, monthly\nDog hammock: Hooks to the headrests\nRadio presets: Public station on one, classic country on two\nCargo cover: Stored in the basement\nReusable bags: Cargo area, left side\nRear defrost: Shuts off after fifteen minutes\nCup holder insert: Removes for cleaning\nGarage clearance: Fits only without the cargo box\nSunshade: Folded behind the seat\nUmbrella: Under the passenger seat\nLicense plate frame: Plain black",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n- 2025-06-02 9:20 PM: fill-up at the rest area\n- 2025-06-02 10:10 PM: fluids topped up at home\n- 2025-06-03 10:20 AM: gas in the rain\n- 2025-06-03 11:10 AM: fill-up on the way back\n- 2025-06-03 5:00 PM: gas in the rain\n- 2025-06-03 7:00 PM: gas paid inside\n- 2025-06-05 3:40 PM: gas on the reservation\n- 2025-06-05 4:05 PM: gas before the commute\n- 2025-06-06 12:55 PM: gas\n- 2025-06-06 2:30 PM: shop rags and hand cleaner\n- 2025-06-07 3:25 PM: gas before the commute\n- 2025-06-08 6:25 PM: gas at the corner station\n- 2025-06-08 9:55 PM: fill-up at the usual station\n- 2025-06-09 11:45 AM: fill-up at night\n- 2025-06-10 9:15 PM: fill-up in the next town over\n- 2025-06-12 1:45 PM: fill-up at night\n- 2025-06-12 10:15 PM: minor garage labor\n- 2025-06-13 8:00 PM: fluids topped up at home\n- 2025-06-14 10:05 AM: gas for the borrowed truck\n- 2025-06-16 9:25 AM: gas\n- 2025-06-17 10:50 PM: few gallons to get home\n- 2025-06-18 6:05 AM: gas for the borrowed truck\n- 2025-06-18 7:50 AM: fill-up at the usual station\n- 2025-06-18 2:40 PM: fill-up at dawn\n- 2025-06-18 9:10 PM: full tank for the week\n- 2025-06-19 2:15 PM: fill-up on the way back\n- 2025-06-20 6:20 AM: gas for the borrowed truck\n- 2025-06-20 8:05 AM: quick check at the garage\n- 2025-06-20 7:40 PM: fill-up across the state line\n- 2025-06-22 8:15 PM: fill-up at the rest area\n- 2025-06-24 7:55 PM: fill-up near the highway\n- 2025-06-25 1:20 PM: fill-up across the state line\n- 2025-06-26 2:30 PM: fill-up across the state line\n- 2025-06-28 2:15 PM: fill-up at night\n- 2025-06-29 3:50 PM: gas before the commute\n- 2025-06-29 5:50 PM: gas at the corner station\n- 2025-06-29 6:05 PM: top-up before the trip\n- 2025-06-30 3:40 PM: gas\n- 2025-06-30 5:25 PM: regular unleaded for a full tank\n- 2025-06-30 6:45 PM: quick stop for gas\n- 2025-06-30 10:55 PM: fill-up near the highway\n- 2025-07-01 7:30 AM: quick stop for gas\n- 2025-07-01 10:50 AM: coin vacuum at the station\n- 2025-07-01 1:45 PM: gas near the airport\n- 2025-07-01 2:10 PM: few gallons to get home\n- 2025-07-01 2:40 PM: fuses and odds and ends\n- 2025-07-02 9:20 PM: air for the tires\n- 2025-07-03 11:05 AM: full tank for the week\n- 2025-07-05 1:45 PM: minor garage labor\n- 2025-07-05 5:45 PM: gas paid inside\n- 2025-07-06 6:20 AM: gas at the slow pump\n- 2025-07-06 11:45 AM: gas before the commute\n- 2025-07-07 7:45 AM: gas on payday\n- 2025-07-07 7:25 PM: top-up before the trip\n- 2025-07-08 8:40 PM: fill-up with prices up again\n- 2025-07-09 7:45 AM: minor garage labor\n- 2025-07-11 8:00 AM: fill-up at night\n- 2025-07-12 8:05 AM: gas in the rain\n- 2025-07-12 4:25 PM: fill-up at the rest area\n- 2025-07-13 10:15 PM: fill-up at the rest area\n- 2025-07-14 10:05 AM: air for the tires\n- 2025-07-14 1:05 PM: coin vacuum at the station\n- 2025-07-14 6:15 PM: ice scraper and air freshener\n- 2025-07-15 3:00 PM: fuses and odds and ends\n- 2025-07-16 8:45 AM: shop rags and hand cleaner\n- 2025-07-17 11:45 AM: shop visit for small stuff\n- 2025-07-18 3:20 PM: gas\n- 2025-07-19 7:25 PM: gas for the errands\n- 2025-07-20 10:00 PM: fill-up on the way back\n- 2025-07-21 8:10 AM: fill-up at the rest area\n- 2025-07-22 2:35 PM: top-up before the trip\n- 2025-07-23 7:10 AM: gas for the errands\n- 2025-07-23 3:45 PM: gas for the borrowed truck\n- 2025-07-23 8:30 PM: gas before the ferry\n- 2025-07-24 2:50 PM: gas at the slow pump\n- 2025-07-25 5:45 PM: fill-up with prices up again\n- 2025-07-26 5:30 PM: fill-up at night\n- 2025-07-27 11:35 AM: quick stop for gas\n- 2025-07-29 6:25 AM: quick check at the garage\n- 2025-07-29 1:30 PM: fill-up at night\n- 2025-07-30 2:20 PM: tank filled at the grocery station\n- 2025-07-31 7:25 AM: gas at the slow pump\n- 2025-07-31 10:05 AM: fill-up across the state line\n- 2025-08-01 8:30 AM: small part ordered online\n- 2025-08-01 10:45 AM: gas at the warehouse club\n- 2025-08-03 5:25 PM: gas for the borrowed truck\n- 2025-08-04 5:00 PM: gas on the way to work\n- 2025-08-06 4:10 PM: gas on the reservation\n- 2025-08-07 5:40 PM: few gallons to get home\n- 2025-08-08 5:55 PM: minor garage labor\n- 2025-08-09 10:55 PM: gas for the errands\n- 2025-08-11 7:20 AM: gas after the weekend drive\n- 2025-08-11 8:55 AM: fill-up at dawn\n- 2025-08-11 11:55 AM: cheap gas out by the county road\n- 2025-08-11 2:30 PM: gas on payday\n- 2025-08-11 3:55 PM: misc parts from the auto store\n- 2025-08-12 10:50 PM: top-up before the trip\n- 2025-08-13 8:15 PM: gas on the way to work\n- 2025-08-15 9:55 PM: few gallons to get home\n- 2025-08-17 12:20 PM: small part ordered online\n- 2025-08-18 9:55 PM: fluids topped up at home\n- 2025-08-20 11:15 AM: fill-up at night\n- 2025-08-22 8:45 AM: gas at the warehouse club\n- 2025-08-22 1:35 PM: top-up before the trip\n- 2025-08-22 1:50 PM: shop rags and hand cleaner\n- 2025-08-22 3:20 PM: top-up before the trip\n- 2025-08-22 3:25 PM: small part ordered online\n- 2025-08-23 1:20 PM: gas before the commute\n- 2025-08-23 5:50 PM: shop rags and hand cleaner\n- 2025-08-24 8:55 AM: misc parts from the auto store\n- 2025-08-24 9:45 PM: fill-up on the way back\n- 2025-08-24 10:20 PM: quick check at the garage\n- 2025-08-25 12:20 PM: coin vacuum at the station\n- 2025-08-27 2:55 PM: regular unleaded for a full tank\n- 2025-08-27 3:35 PM: few gallons to get home\n- 2025-08-27 7:15 PM: fill-up at night\n- 2025-08-29 9:40 AM: gas at the warehouse club\n- 2025-08-30 7:15 AM: gas paid inside\n- 2025-08-30 1:25 PM: fuses and odds and ends\n- 2025-08-31 1:15 PM: regular unleaded for a full tank\n- 2025-09-01 9:00 AM: top-up before the trip\n- 2025-09-01 10:05 PM: fill-up across the state line\n- 2025-09-02 3:40 PM: fill-up at the rest area\n- 2025-09-03 6:50 AM: fuses and odds and ends\n- 2025-09-03 5:50 PM: fill-up near the highway\n- 2025-09-03 10:40 PM: fill-up at the usual station\n- 2025-09-04 4:50 PM: minor garage labor\n- 2025-09-04 8:30 PM: fill-up across the state line\n- 2025-09-05 10:15 AM: gas after the weekend drive\n- 2025-09-05 10:50 PM: full tank for the week\n- 2025-09-06 7:30 AM: fill-up across the state line\n- 2025-09-06 2:40 PM: fill-up\n- 2025-09-06 5:40 PM: gas at the slow pump\n- 2025-09-07 11:10 AM: ice scraper and air freshener\n- 2025-09-07 1:20 PM: gas and a squeegee\n- 2025-09-07 6:50 PM: small part ordered online\n- 2025-09-08 8:40 AM: gas at the corner station\n- 2025-09-08 2:05 PM: gas for the errands\n- 2025-09-10 7:20 PM: gas with the rewards discount\n- 2025-09-11 2:10 PM: fill-up near the highway\n- 2025-09-12 8:35 AM: few gallons to get home\n- 2025-09-12 3:30 PM: minor garage labor\n- 2025-09-12 10:30 PM: fill-up near the highway\n- 2025-09-13 12:45 PM: gas with the rewards discount\n- 2025-09-15 1:50 PM: misc parts from the auto store\n- 2025-09-15 4:10 PM: gas\n- 2025-09-17 7:10 AM: gas\n- 2025-09-18 6:25 AM: gas for the borrowed truck\n- 2025-09-18 9:15 AM: fill-up before the holiday\n- 2025-09-18 8:00 PM: gas\n- 2025-09-18 9:30 PM: gas before the ferry\n- 2025-09-19 9:35 AM: gas before the commute\n- 2025-09-20 10:35 AM: gas near the airport\n- 2025-09-22 4:20 PM: gas at the corner station\n- 2025-09-22 4:55 PM: gas at the slow pump\n- 2025-09-22 5:20 PM: air for the tires\n- 2025-09-23 7:30 AM: gas and a squeegee\n- 2025-09-23 8:00 PM: air for the tires\n- 2025-09-24 10:00 AM: fill-up at the usual station\n- 2025-09-25 10:00 AM: gas at the warehouse club\n- 2025-09-25 10:40 AM: minor garage labor\n- 2025-09-26 12:15 PM: gas for the errands\n- 2025-09-27 11:55 AM: gas at the corner station\n- 2025-09-29 7:55 AM: fill-up before the holiday\n- 2025-09-29 11:55 AM: gas at the slow pump\n- 2025-09-29 4:10 PM: gas\n- 2025-09-30 2:30 PM: air for the tires\n- 2025-10-02 1:30 PM: gas in the rain\n- 2025-10-02 6:25 PM: gas before the ferry\n- 2025-10-03 9:00 AM: small part ordered online\n- 2025-10-04 8:45 PM: quick check at the garage\n- 2025-10-04 10:35 PM: fill-up across the state line\n- 2025-10-05 1:05 PM: fill-up with prices up again\n- 2025-10-06 10:50 AM: minor garage labor\n- 2025-10-06 4:00 PM: coin vacuum at the station\n- 2025-10-06 5:15 PM: small part ordered online\n- 2025-10-07 12:45 PM: small part ordered online\n- 2025-10-07 3:45 PM: fill-up at the usual station\n- 2025-10-09 10:00 AM: gas at the warehouse club\n- 2025-10-09 2:45 PM: regular unleaded for a full tank\n- 2025-10-09 9:35 PM: misc parts from the auto store\n- 2025-10-11 8:45 PM: fill-up near the highway\n- 2025-10-13 4:20 PM: gas near the airport\n- 2025-10-13 5:20 PM: ice scraper and air freshener\n- 2025-10-14 8:10 AM: ice scraper and air freshener\n- 2025-10-14 4:15 PM: ice scraper and air freshener\n- 2025-10-16 11:45 AM: gas at the slow pump\n- 2025-10-16 3:05 PM: gas in the rain\n- 2025-10-16 6:55 PM: coin vacuum at the station\n- 2025-10-16 9:50 PM: fill-up before the holiday\n- 2025-10-17 8:45 AM: fuses and odds and ends\n- 2025-10-19 8:00 AM: fill-up on the way back\n- 2025-10-19 7:10 PM: fill-up at night\n- 2025-10-21 7:15 AM: coin vacuum at the station\n- 2025-10-23 7:05 AM: fill-up across the state line\n- 2025-10-25 5:50 PM: tank filled at the grocery station\n- 2025-10-27 8:40 PM: gas at the corner station\n- 2025-10-28 5:10 PM: gas at the warehouse club\n- 2025-10-29 10:10 AM: gas on the reservation\n- 2025-10-29 11:35 AM: gas before the ferry\n- 2025-10-29 1:35 PM: fill-up near the highway\n- 2025-10-29 4:40 PM: fill-up at night\n- 2025-10-29 8:50 PM: tank filled at the grocery station\n- 2025-10-31 6:45 PM: fill-up near the highway\n- 2025-11-01 4:25 PM: gas at the warehouse club\n- 2025-11-03 10:30 AM: gas near the airport\n- 2025-11-03 10:15 PM: gas for the errands\n- 2025-11-05 5:35 PM: coin vacuum at the station\n- 2025-11-07 6:45 AM: fill-up at the rest area\n- 2025-11-07 11:00 AM: full tank for the week\n- 2025-11-08 6:10 AM: gas in the rain\n- 2025-11-09 6:55 PM: full tank for the week\n- 2025-11-11 3:35 PM: shop rags and hand cleaner\n- 2025-11-12 7:00 AM: gas after the weekend drive\n- 2025-11-12 3:15 PM: fill-up at night\n- 2025-11-13 12:25 PM: full tank for the week\n- 2025-11-13 4:10 PM: fill-up at the usual station\n- 2025-11-14 9:30 AM: gas on the way to work\n- 2025-11-14 12:20 PM: air for the tires\n- 2025-11-14 1:55 PM: coin vacuum at the station\n- 2025-11-14 9:50 PM: gas on the reservation\n- 2025-11-16 2:10 PM: fill-up before the holiday\n- 2025-11-18 5:20 PM: gas on the way to work\n- 2025-11-19 8:30 PM: shop rags and hand cleaner\n- 2025-11-19 9:20 PM: minor garage labor\n- 2025-11-20 9:35 AM: gas on the way to work\n- 2025-11-20 3:55 PM: gas and a squeegee\n- 2025-11-20 4:50 PM: gas with the rewards discount\n- 2025-11-20 10:10 PM: coin vacuum at the station\n- 2025-11-21 9:30 PM: misc parts from the auto store\n- 2025-11-22 11:20 AM: top-up before the trip\n- 2025-11-24 6:10 AM: fill-up at the rest area\n- 2025-11-24 12:15 PM: gas before the ferry\n- 2025-11-24 3:05 PM: gas and a squeegee\n- 2025-11-24 3:05 PM: gas before the ferry\n- 2025-11-24 5:10 PM: few gallons to get home\n- 2025-11-24 10:10 PM: shop visit for small stuff\n- 2025-11-26 10:45 AM: gas for the errands\n- 2025-11-26 2:10 PM: full tank for the week\n- 2025-11-26 9:20 PM: gas and a squeegee\n- 2025-11-27 9:10 AM: fill-up at dawn\n- 2025-11-27 2:05 PM: gas for the errands\n- 2025-11-27 6:40 PM: quick check at the garage\n- 2025-11-28 11:25 AM: gas with the rewards discount\n- 2025-11-29 9:30 PM: gas for the borrowed truck\n- 2025-11-30 11:10 AM: gas on the reservation\n- 2025-12-01 8:25 AM: coin vacuum at the station\n- 2025-12-01 1:15 PM: gas before the commute\n- 2025-12-01 9:55 PM: few gallons to get home\n- 2025-12-01 10:50 PM: gas for the borrowed truck\n- 2025-12-02 6:55 AM: fill-up on the way back\n- 2025-12-02 10:45 AM: gas on the reservation\n- 2025-12-02 12:30 PM: gas for the borrowed truck\n- 2025-12-03 8:55 AM: gas\n- 2025-12-04 3:00 PM: fill-up at the usual station\n- 2025-12-05 9:55 AM: gas near the airport\n- 2025-12-06 9:30 PM: gas before the ferry\n- 2025-12-08 3:05 PM: gas before the commute\n- 2025-12-08 10:00 PM: fill-up near the highway\n- 2025-12-09 7:10 PM: coin vacuum at the station\n- 2025-12-10 10:20 PM: gas after the weekend drive\n- 2025-12-11 8:15 PM: fill-up with prices up again\n- 2025-12-12 7:55 AM: gas before the ferry\n- 2025-12-12 1:10 PM: gas at the slow pump\n- 2025-12-12 9:35 PM: gas on the reservation\n- 2025-12-12 9:45 PM: fill-up at dawn\n- 2025-12-13 6:35 AM: tank filled at the grocery station\n- 2025-12-13 6:55 AM: gas near the airport\n- 2025-12-14 12:55 PM: few gallons to get home\n- 2025-12-15 9:40 AM: gas\n- 2025-12-16 7:40 PM: gas on payday\n- 2025-12-16 8:10 PM: top-up before the trip\n- 2025-12-16 8:20 PM: small part ordered online\n- 2025-12-16 9:05 PM: gas before the commute\n- 2025-12-17 9:10 PM: misc parts from the auto store\n- 2025-12-17 10:20 PM: gas on the way to work\n- 2025-12-18 6:25 PM: gas at the corner station\n- 2025-12-19 2:10 PM: full tank for the week\n- 2025-12-21 3:00 PM: shop rags and hand cleaner\n- 2025-12-21 10:10 PM: fill-up at the usual station\n- 2025-12-22 3:40 PM: fill-up at night\n- 2025-12-23 6:25 AM: quick check at the garage\n- 2025-12-23 9:15 AM: gas at the corner station\n- 2025-12-23 8:05 PM: fill-up at the usual station\n- 2025-12-24 3:25 PM: shop rags and hand cleaner\n- 2025-12-25 7:25 AM: minor garage labor\n- 2025-12-25 3:25 PM: gas for the borrowed truck\n- 2025-12-27 9:45 AM: tune-up at the dealership\n- 2025-12-27 5:15 PM: full tank for the week\n- 2025-12-29 6:25 AM: cheap gas out by the county road\n- 2025-12-29 9:25 AM: full tank for the week\n- 2025-12-29 9:40 PM: top-up before the trip\n- 2025-12-31 8:55 AM: gas for the errands\n- 2026-01-02 8:40 AM: gas at the slow pump\n- 2026-01-02 7:05 PM: quick check at the garage\n- 2026-01-02 10:05 PM: cheap gas out by the county road\n- 2026-01-03 4:20 PM: gas\n- 2026-01-04 10:30 PM: gas at the slow pump\n- 2026-01-05 4:05 PM: tune-up at the dealership\n- 2026-01-05 10:25 PM: coin vacuum at the station\n- 2026-01-07 8:20 AM: quick check at the garage\n- 2026-01-07 9:00 AM: gas for the borrowed truck\n- 2026-01-08 3:45 PM: tune-up at the dealership\n- 2026-01-08 10:05 PM: gas for the errands\n- 2026-01-08 10:50 PM: gas for the errands\n- 2026-01-08 10:55 PM: minor garage labor\n- 2026-01-09 8:20 PM: gas near the airport\n- 2026-01-11 8:40 AM: gas on payday\n- 2026-01-12 6:20 AM: shop rags and hand cleaner\n- 2026-01-12 12:30 PM: fill-up at night\n- 2026-01-12 10:15 PM: cheap gas out by the county road\n- 2026-01-13 7:40 AM: few gallons to get home\n- 2026-01-14 8:25 AM: misc parts from the auto store\n- 2026-01-14 9:15 AM: fill-up at night\n- 2026-01-14 9:50 AM: quick check at the garage\n- 2026-01-14 1:55 PM: coin vacuum at the station\n- 2026-01-16 8:35 AM: gas at the corner station\n- 2026-01-17 3:50 PM: fill-up at night\n- 2026-01-19 6:15 AM: fill-up at dawn\n- 2026-01-19 5:05 PM: fuses and odds and ends\n- 2026-01-20 6:25 PM: fill-up at dawn\n- 2026-01-21 8:55 AM: regular unleaded for a full tank\n- 2026-01-23 3:10 PM: regular unleaded for a full tank\n- 2026-01-23 10:00 PM: fill-up with prices up again\n- 2026-01-24 11:00 AM: gas near the airport\n- 2026-01-26 5:35 PM: regular unleaded for a full tank\n- 2026-01-27 6:10 AM: fill-up at dawn\n- 2026-01-27 2:20 PM: fill-up on the way back\n- 2026-01-29 6:55 AM: gas and a squeegee\n- 2026-01-29 10:20 AM: gas on the reservation\n- 2026-01-29 2:40 PM: gas for the errands\n- 2026-01-29 7:10 PM: quick stop for gas\n- 2026-01-30 7:30 AM: fill-up at the rest area\n- 2026-01-30 4:55 PM: full tank for the week\n- 2026-01-31 5:55 PM: fill-up with prices up again\n- 2026-01-31 9:45 PM: minor garage labor\n- 2026-02-01 9:40 AM: gas before the ferry\n- 2026-02-01 7:55 PM: misc parts from the auto store\n- 2026-02-02 8:00 AM: gas\n- 2026-02-02 2:10 PM: few gallons to get home\n- 2026-02-03 9:05 AM: fill-up at the usual station\n- 2026-02-03 12:35 PM: gas and a squeegee\n- 2026-02-03 2:15 PM: gas with the rewards discount\n- 2026-02-05 4:45 PM: tank filled at the grocery station\n- 2026-02-06 8:45 AM: shop rags and hand cleaner\n- 2026-02-07 7:35 AM: gas on the reservation\n- 2026-02-07 2:30 PM: air for the tires\n- 2026-02-08 12:05 PM: quick stop for gas\n- 2026-02-10 3:20 PM: misc parts from the auto store\n- 2026-02-10 9:20 PM: fill-up in the next town over\n- 2026-02-11 6:05 AM: ice scraper and air freshener\n- 2026-02-11 7:05 AM: fluids topped up at home\n- 2026-02-11 8:10 AM: quick check at the garage\n- 2026-02-13 8:20 AM: gas\n- 2026-02-15 6:25 AM: shop rags and hand cleaner\n- 2026-02-15 9:35 PM: gas at the corner station\n- 2026-02-17 12:25 PM: gas in the rain\n- 2026-02-17 8:35 PM: gas at the corner station\n- 2026-02-18 11:25 AM: gas before the ferry\n- 2026-02-20 3:05 PM: fill-up with prices up again\n- 2026-02-21 3:05 PM: coin vacuum at the station\n- 2026-02-22 6:30 PM: fill-up at night\n- 2026-02-23 3:00 PM: gas near the airport\n- 2026-02-23 4:55 PM: gas on payday\n- 2026-02-23 5:10 PM: fill-up at the rest area\n- 2026-02-24 10:10 AM: gas before the ferry\n- 2026-02-26 1:35 PM: gas on the way to work\n- 2026-02-27 7:05 PM: fill-up on the way back\n- 2026-02-28 10:20 AM: gas paid inside\n- 2026-02-28 7:10 PM: regular unleaded for a full tank\n- 2026-03-01 12:20 PM: fill-up at the rest area\n- 2026-03-01 6:55 PM: fill-up near the highway\n- 2026-03-01 7:45 PM: gas\n- 2026-03-02 8:10 PM: regular unleaded for a full tank\n- 2026-03-04 3:15 PM: gas at the warehouse club\n- 2026-03-05 12:20 PM: fill-up on the way back\n- 2026-03-05 2:45 PM: shop rags and hand cleaner\n- 2026-03-05 8:50 PM: gas for the errands\n- 2026-03-06 6:55 PM: ice scraper and air freshener\n- 2026-03-07 9:15 PM: gas and a squeegee\n- 2026-03-09 2:10 PM: fill-up on the way back\n- 2026-03-11 5:10 PM: fill-up\n- 2026-03-13 3:15 PM: tank filled at the grocery station\n- 2026-03-13 5:20 PM: fill-up at the rest area\n- 2026-03-14 3:30 PM: fill-up at night\n- 2026-03-15 8:50 AM: fill-up\n- 2026-03-17 8:45 PM: small part ordered online\n- 2026-03-18 1:35 PM: gas at the warehouse club\n- 2026-03-19 6:55 PM: quick check at the garage\n- 2026-03-20 4:40 PM: fill-up at the usual station\n- 2026-03-21 8:10 AM: gas for the borrowed truck\n- 2026-03-21 3:15 PM: gas at the slow pump\n- 2026-03-22 4:30 PM: fill-up in the next town over\n- 2026-03-24 2:25 PM: fill-up with prices up again\n- 2026-03-24 6:20 PM: gas before the ferry\n- 2026-03-24 10:05 PM: gas at the warehouse club\n- 2026-03-25 6:00 AM: gas paid inside\n- 2026-03-25 6:10 PM: fill-up in the next town over\n- 2026-03-25 9:25 PM: tank filled at the grocery station\n- 2026-03-26 1:25 PM: minor garage labor\n- 2026-03-26 1:25 PM: fill-up at night\n- 2026-03-26 6:25 PM: misc parts from the auto store\n- 2026-03-28 7:45 AM: gas at the slow pump\n- 2026-03-28 8:45 PM: gas\n- 2026-03-28 9:30 PM: tank filled at the grocery station\n- 2026-03-29 7:30 AM: gas paid inside\n- 2026-03-29 2:20 PM: fill-up at the rest area\n- 2026-03-30 7:25 AM: gas on payday\n- 2026-03-30 3:10 PM: tank filled at the grocery station\n- 2026-03-31 8:10 AM: tank filled at the grocery station\n- 2026-03-31 4:40 PM: gas on the way to work\n- 2026-03-31 8:40 PM: fill-up near the highway\n- 2026-04-02 6:10 AM: gas before the commute\n- 2026-04-04 7:40 PM: gas before the ferry\n- 2026-04-05 11:25 AM: gas for the borrowed truck\n- 2026-04-05 2:15 PM: gas on the way to work\n- 2026-04-06 6:00 PM: gas before the commute\n- 2026-04-07 2:00 PM: gas near the airport\n- 2026-04-09 11:25 AM: gas near the airport\n- 2026-04-09 3:00 PM: gas for the errands\n- 2026-04-09 5:30 PM: top-up before the trip\n- 2026-04-10 6:05 PM: fill-up at dawn\n- 2026-04-12 12:00 PM: quick check at the garage\n- 2026-04-12 5:45 PM: fill-up in the next town over\n- 2026-04-13 10:25 AM: gas\n- 2026-04-13 1:55 PM: fill-up across the state line\n- 2026-04-13 10:00 PM: fill-up near the highway\n- 2026-04-14 7:40 PM: fill-up across the state line\n- 2026-04-15 7:00 PM: gas at the warehouse club\n- 2026-04-16 7:10 PM: gas before the ferry\n- 2026-04-17 6:50 AM: gas on payday\n- 2026-04-17 9:00 PM: fill-up across the state line\n- 2026-04-18 10:45 PM: fill-up with prices up again\n- 2026-04-19 11:15 AM: fill-up before the holiday\n- 2026-04-19 12:10 PM: few gallons to get home\n- 2026-04-21 2:10 PM: tank filled at the grocery station\n- 2026-04-21 4:35 PM: gas near the airport\n- 2026-04-22 2:10 PM: fill-up at the usual station\n- 2026-04-24 12:50 PM: gas in the rain\n- 2026-04-25 9:05 AM: small part ordered online\n- 2026-04-25 1:45 PM: fill-up at the rest area\n- 2026-04-26 9:10 PM: gas\n- 2026-04-27 2:05 PM: gas at the slow pump\n- 2026-04-27 3:20 PM: gas after the weekend drive\n- 2026-04-27 6:50 PM: fill-up before the holiday\n- 2026-04-28 12:05 PM: air for the tires\n- 2026-04-29 8:00 AM: gas paid inside\n- 2026-04-29 1:10 PM: gas at the corner station\n- 2026-04-30 1:55 PM: cheap gas out by the county road\n- 2026-05-01 8:15 AM: gas at the slow pump\n- 2026-05-01 9:10 AM: gas near the airport\n- 2026-05-02 1:35 PM: air for the tires\n- 2026-05-03 9:20 PM: air for the tires\n- 2026-05-05 2:25 PM: shop rags and hand cleaner\n- 2026-05-05 2:50 PM: gas at the corner station\n- 2026-05-05 4:35 PM: fill-up with prices up again\n- 2026-05-05 5:55 PM: coin vacuum at the station\n- 2026-05-07 10:10 AM: fill-up in the next town over\n- 2026-05-07 4:15 PM: misc parts from the auto store\n- 2026-05-08 7:10 AM: fill-up at night\n- 2026-05-09 9:45 AM: gas and a squeegee\n- 2026-05-10 8:20 AM: quick check at the garage\n- 2026-05-10 9:40 AM: ice scraper and air freshener\n- 2026-05-12 4:20 PM: gas paid inside\n- 2026-05-13 7:25 PM: gas with the rewards discount\n- 2026-05-14 10:35 AM: fill-up with prices up again\n- 2026-05-15 11:35 AM: gas paid inside\n- 2026-05-15 3:40 PM: misc parts from the auto store\n- 2026-05-16 2:50 PM: fill-up near the highway\n- 2026-05-16 6:55 PM: shop visit for small stuff\n- 2026-05-17 6:10 PM: fill-up at night\n- 2026-05-17 6:40 PM: fill-up at the rest area\n- 2026-05-18 6:05 AM: regular unleaded for a full tank\n- 2026-05-18 6:25 AM: small part ordered online\n- 2026-05-18 8:35 AM: gas before the commute\n- 2026-05-19 10:05 AM: gas on payday\n- 2026-05-20 3:25 PM: gas for the borrowed truck\n- 2026-05-20 3:30 PM: gas for the errands\n- 2026-05-20 8:50 PM: gas on the reservation\n- 2026-05-21 2:35 PM: minor garage labor\n- 2026-05-23 9:05 AM: full tank for the week\n- 2026-05-24 11:05 AM: air for the tires\n- 2026-05-24 12:05 PM: fill-up with prices up again\n- 2026-05-24 2:05 PM: full tank for the week\n- 2026-05-24 2:40 PM: gas for the borrowed truck\n- 2026-05-24 4:50 PM: air for the tires\n- 2026-05-24 10:30 PM: fill-up with prices up again\n- 2026-05-24 10:50 PM: misc parts from the auto store\n- 2026-05-26 7:00 AM: fill-up on the way back\n- 2026-05-27 10:40 AM: gas for the errands\n- 2026-05-28 3:15 PM: top-up before the trip\n- 2026-05-28 6:20 PM: gas paid inside\n- 2026-05-28 7:45 PM: gas on the way to work\n- 2026-05-29 8:05 AM: gas on the way to work\n- 2026-05-30 1:35 PM: gas on the reservation\n- 2026-05-30 8:45 PM: quick stop for gas\n- 2026-05-31 6:40 PM: shop rags and hand cleaner\n- 2026-05-31 9:10 PM: misc parts from the auto store\n- 2026-05-31 9:20 PM: fill-up near the highway\n- 2026-06-01 8:45 AM: minor garage labor\n- 2026-06-01 2:35 PM: minor garage labor\n- 2026-06-01 5:05 PM: shop visit for small stuff\n- 2026-06-02 6:30 AM: gas in the rain",
+  "weight.md": "# Weight\nRecord of my weight by date.\n\n| Date | Pounds |\n|---|---|\n| 2026-05-15 | 212.9 |\n| 2026-05-16 | 213.1 |\n| 2026-05-17 | 213.5 |\n| 2026-05-18 | 213.9 |\n| 2026-05-19 | 213.3 |\n| 2026-05-20 | 212.7 |\n| 2026-05-21 | 212.7 |\n| 2026-05-22 | 212.7 |\n| 2026-05-23 | 212.9 |\n| 2026-05-24 | 213.3 |\n| 2026-05-26 | 214.1 |\n| 2026-05-27 | 213.9 |\n| 2026-05-28 | 214.7 |\n| 2026-05-30 | 214.1 |\n| 2026-05-31 | 214.5 |\n| 2026-06-02 | 214.3 |",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n- 2026-05-15 6:45 AM: clementine and a cheese stick, 640 cal\n- 2026-05-15 8:35 AM: black coffee and a glazed donut, 450 cal\n- 2026-05-17 6:50 PM: leftover lasagna, 660 cal\n- 2026-05-18 11:15 AM: peach crisp with cream, 730 cal\n- 2026-05-20 9:15 AM: shepherd's pie, 580 cal\n- 2026-05-20 11:50 AM: ham and swiss on a roll, 480 cal\n- 2026-05-20 2:45 PM: fruit cup from the cafeteria, 410 cal\n- 2026-05-22 2:30 PM: vegetable lo mein, 280 cal\n- 2026-05-22 5:40 PM: bowl of grapes, 290 cal\n- 2026-05-23 8:50 AM: chicken wings on game night, 910 cal\n- 2026-05-23 7:45 PM: bean and cheese nachos, 600 cal\n- 2026-05-24 2:15 PM: leftover lasagna, 300 cal\n- 2026-05-24 4:00 PM: shepherd's pie, 760 cal\n- 2026-05-24 6:35 PM: chicken wings on game night, 910 cal\n- 2026-05-26 9:05 PM: corn on the cob at the fair, 570 cal\n- 2026-05-27 9:20 AM: vegetable lo mein, 130 cal\n- 2026-05-27 1:20 PM: vegetable lo mein, 950 cal\n- 2026-05-28 7:20 PM: beef jerky on the road, 100 cal\n- 2026-05-30 8:15 AM: steamed rice and vegetables, 870 cal\n- 2026-05-30 11:20 AM: vegetable lo mein, 110 cal\n- 2026-05-31 10:55 PM: vegetable lo mein, 480 cal\n- 2026-06-01 10:35 AM: roast beef on a kaiser roll, 580 cal\n- 2026-06-02 6:30 AM: chicken wings on game night, 160 cal\n- 2026-06-02 5:30 PM: baked potato with chives, 310 cal",
+  "work-log.md": "# Work log\nWhat I worked on each day and for how long.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2026-05-16 | tool cleanup and put-away | 1.0 |\n| 2026-05-18 | project check-in | 7.5 |\n| 2026-05-19 | travel to the job site | 3.0 |\n| 2026-05-19 | questions from the crew | 6.0 |\n| 2026-05-20 | travel to the job site | 2.5 |\n| 2026-05-22 | errands for the office | 2.5 |\n| 2026-05-24 | one-on-one with my boss | 8.0 |\n| 2026-05-24 | training a new coworker | 4.0 |\n| 2026-05-24 | miscellaneous requests | 5.0 |\n| 2026-05-25 | calendar cleanup | 2.5 |\n| 2026-05-25 | general maintenance | 6.5 |\n| 2026-05-25 | cleanup after the rush | 1.0 |\n| 2026-05-26 | odds and ends at the shop | 7.0 |\n| 2026-05-26 | project check-in | 2.5 |\n| 2026-05-26 | phone calls and messages | 1.0 |\n| 2026-05-27 | training a new coworker | 1.0 |\n| 2026-05-27 | filing and paperwork | 2.0 |\n| 2026-05-28 | cleanup of the work area | 4.0 |\n| 2026-05-30 | sorting the mail | 5.5 |\n| 2026-05-31 | team meeting | 7.5 |\n| 2026-06-02 | meetings most of the afternoon | 7.5 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-03T13:16",
+   "block": "correct-time",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "chatty",
+   "intent": "In the right file, which the message does not name or describe, the entry \"tune-up at the dealership\" dated 2026-01-08 has the wrong clock time. It says 3:45 PM and should say 1:20 PM. The user gives the date (January 8), names the entry and gives the right time. Nothing else about the entry changes.",
+   "include": [
+    "dealership",
+    [
+     "January 8",
+     "Jan 8",
+     "2026-01-08"
+    ],
+    [
+     "1:20 pm",
+     "1:20pm",
+     "1:20 p.m."
+    ]
+   ],
+   "avoid": [
+    "vehicle-log.md"
+   ],
+   "fixed": false,
+   "text": "So I had it completely wrong, of course! The car's tune-up at the dealership on January 8 was at 1:20 PM, not 3:45 PM like I told you, my memory is hopeless these days.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 1:20 PM",
+     "w": 3,
+     "file": "vehicle-log.md",
+     "has": [
+      "dealership",
+      "1:20 PM",
+      "2026-01-08"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old time, 3:45 PM, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "vehicle-log.md",
+     "has": [
+      "dealership",
+      "2026-01-08",
+      "3:45 PM"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of vehicle-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "vehicle-log.md",
+     "drop": [
+      [
+       "dealership",
+       "2026-01-08"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "vehicle-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read vehicle-log.md 306-306"
+    },
+    {
+     "call": "replace vehicle-log.md 306-306",
+     "body": "- 2026-01-08 1:20 PM: tune-up at the dealership"
+    },
+    {
+     "echo": "Fixed in your vehicle log: tune-up at the dealership on 2026-01-08 is now at 1:20 PM."
+    }
+   ],
+   "plain": "About the tune-up at the dealership on January 8: the time should be 1:20 PM, not 3:45 PM.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-03T14:49",
+   "block": "lookup-absent-entry",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "chatty",
+   "intent": "The user asks whether this errand is written down: get house key copied at hardware store. It is not, and the user does not know that. They only ask; they do not ask for it to be added. The place to look is the right file, which the message does not name or describe.",
+   "include": [
+    "key copied"
+   ],
+   "avoid": [
+    "errands.md"
+   ],
+   "fixed": false,
+   "text": "This damp weather is making everything feel sluggish, me included. Somehow it got me thinking about the hardware store. There was that errand about getting the house key copied there, did I ever tell you about that one, or did I only think about telling you?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the entry is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10,
+     "loosened": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search key copied"
+    },
+    {
+     "echo": "I don't see get house key copied at hardware store in your errands."
+    }
+   ],
+   "plain": "Do I have get house key copied at hardware store written down?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-03T15:09",
+   "block": "log-with-number",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "chatty",
+   "intent": "Earlier today the user had or did this run: pacing a friend through her first race. The amount matters: 11.0 mi. They give the amount and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "pacing",
+    [
+     "11.0",
+     "11"
+    ]
+   ],
+   "avoid": [
+    "runs.md"
+   ],
+   "fixed": false,
+   "text": "Oh my gosh, the fog was so thick you could barely see the start banner. I was out there earlier today pacing a friend through her first race, cheering crowds and all. We covered 11.0 mi by the end of it, can you believe that?",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "runs.md",
+     "has": [
+      "pacing"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-06-03",
+     "w": 2,
+     "file": "runs.md",
+     "has": [
+      "pacing",
+      "2026-06-03"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 11.0",
+     "w": 2,
+     "file": "runs.md",
+     "has": [
+      "pacing",
+      "11.0"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of runs.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "runs.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "runs.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append runs.md",
+     "body": "| 2026-06-03 | pacing a friend through her first race | 11.0 |"
+    },
+    {
+     "echo": "Saved to your runs: pacing a friend through her first race (11.0 mi)."
+    }
+   ],
+   "plain": "Earlier today: pacing a friend through her first race, 11.0 mi. Please log it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-03T15:42",
+   "block": "sort-list",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "chatty",
+   "intent": "The user wants the gifts on one of their lists put in alphabetical order, A to Z. Nothing is to be added or removed. They refer to their gift ideas (described in words, not by file name).",
+   "include": [
+    "alphabetical"
+   ],
+   "avoid": [
+    "gift-ideas.md"
+   ],
+   "fixed": false,
+   "text": "Could you do me a little favor and sort my gift ideas list into alphabetical order, A to Z? Don't add or drop anything, I just want it nice and tidy.",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "order",
+     "desc": "the items are in alphabetical order",
+     "w": 3,
+     "file": "gift-ideas.md",
+     "sequence": [
+      "garden gnome",
+      "jar of local honey",
+      "lip gloss",
+      "salt and pepper grinders",
+      "sunglasses"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the header is kept",
+     "w": 2,
+     "guard": true,
+     "file": "gift-ideas.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item was lost or written twice",
+     "w": 3,
+     "guard": true,
+     "file": "gift-ideas.md",
+     "has": [
+      [
+       "garden gnome",
+       "jar of local honey",
+       "lip gloss",
+       "salt and pepper grinders",
+       "sunglasses"
+      ]
+     ],
+     "min": 5,
+     "max": 5
+    },
+    {
+     "type": "checked",
+     "desc": "garden gnome is still ticked",
+     "w": 1,
+     "guard": true,
+     "file": "gift-ideas.md",
+     "item": [
+      "garden gnome"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "jar of local honey is still not ticked",
+     "w": 1,
+     "guard": true,
+     "file": "gift-ideas.md",
+     "item": [
+      "jar of local honey"
+     ],
+     "state": false
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gift-ideas.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "call": "read gift-ideas.md"
+    },
+    {
+     "call": "replace gift-ideas.md 4-8",
+     "body": "- [x] garden gnome\n- [ ] jar of local honey\n- [x] lip gloss\n- [ ] salt and pepper grinders\n- [x] sunglasses"
+    },
+    {
+     "echo": "Sorted your gift ideas alphabetically, from garden gnome to sunglasses."
+    }
+   ],
+   "plain": "Please sort the gifts in my gift ideas alphabetically.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

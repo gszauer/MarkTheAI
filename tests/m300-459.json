@@ -1,0 +1,83 @@
+{
+ "id": "m300-459",
+ "now": "2027-08-31T10:47",
+ "plan": {
+  "edition": 4,
+  "kind": "mixed",
+  "units": {
+   "worth": {
+    "sec": 1,
+    "min": 60
+   },
+   "asked": "seconds"
+  },
+  "person": "a retired teacher in a market town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "kitchen-practice.md": "# Kitchen practice\nI keep track of my exercises by the kitchen counter.\n\n- 2027-08-18: 45 sec of balance practice while the kettle heated.\n- 2027-08-19: Dropped my old classroom globe off at the Oundle charity shop.\n- 2027-08-20: 1 min of balance practice before breakfast.\n- 2027-08-22: 50 sec of balance practice after watering the basil.\n- 2027-08-24: 2 min of balance practice with the kitchen radio on.\n- 2027-08-26: Saw my former pupil Priya at the Thursday market.\n- 2027-08-28: 55 sec of balance practice before making tea.\n- 2027-08-30: 1 min of balance practice after breakfast.",
+  "book-group.md": "# Book group at Joan's\nThese are my notes for the next book group at Joan's house.\n\n- Borrow The Enchanted April from Oundle Library.\n- Ask Joan if her spare copy is still on the hall table.\n- Bring the lemon cake on the blue plate.\n- Remember not to give away the ending this time."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-31T10:47",
+   "block": "units-mixed",
+   "level": 2,
+   "text": "How much balance practice have I done altogether so far, in seconds?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 390 seconds",
+     "w": 3,
+     "has": [
+      [
+       "390"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search balance"
+    },
+    {
+     "call": "calc 45 + 1 * 60 + 50 + 2 * 60 + 55 + 1 * 60"
+    },
+    {
+     "echo": "390 seconds so far."
+    }
+   ]
+  }
+ ]
+}

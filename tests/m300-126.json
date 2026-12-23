@@ -1,0 +1,316 @@
+{
+ "id": "m300-126",
+ "seed": 958978120,
+ "now": "2026-12-28T14:57",
+ "plan": {
+  "trap": "none",
+  "voice": "unsure",
+  "start_files": 2,
+  "length": 500,
+  "n_steps": 3,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "expenses",
+   "reading-sessions"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-12-29 9:20 AM: phone call with the school\n- 2026-12-30 5:30 PM: meeting at work\n- 2026-12-31 12:30 PM: dinner out\n- 2027-01-05 2:10 PM: package pickup at the counter\n- 2027-01-07 12:20 PM: carpool turn\n- 2027-01-09 12:05 PM: stop by the bank\n- 2027-01-11 2:45 PM: paperwork drop-off\n- 2027-01-11 3:40 PM: staff lunch\n- 2027-01-12 2:10 PM: early pickup for the kids\n- 2027-01-14 10:35 AM: stop at the clinic\n- 2027-01-17 3:00 PM: meetup at the gym\n- 2027-01-19 2:30 PM: stop at the clinic\n- 2027-01-20 8:50 AM: early pickup for the kids\n- 2027-01-21 8:55 AM: call to the insurance company\n- 2027-01-21 12:45 PM: early dismissal day\n- 2027-01-26 2:40 PM: stop by the bank\n- 2027-01-29 2:20 PM: reminder to confirm the time\n- 2027-02-03 6:10 PM: walkthrough with the contractor\n- 2027-02-05 10:15 AM: early dismissal day\n- 2027-02-08 4:40 PM: catch-up call\n- 2027-02-13 10:50 AM: drinks after work\n- 2027-02-13 4:35 PM: meeting at work\n- 2027-02-18 8:15 AM: follow-up visit\n- 2027-02-18 4:30 PM: package pickup at the counter\n- 2027-02-23 12:40 PM: video call with the team\n- 2027-02-24 10:35 AM: stop at the clinic\n- 2027-02-24 6:10 PM: reminder to confirm the time\n- 2027-02-25 11:45 AM: visit to the office downtown\n- 2027-02-28 4:40 PM: coffee with a coworker\n- 2027-03-02 11:50 AM: call to the insurance company",
+  "expenses.md": "# Expenses\nWhat I spend, one line per purchase.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2026-12-24 | reusable water bottle | 116.75 |\n| 2026-12-24 | soup and salad lunch | 220.50 |\n| 2026-12-24 | movie tickets | 239.75 |\n| 2026-12-26 | garage sale finds | 16.25 |\n| 2026-12-27 | bottled water for the game | 162.50 |",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-01-03 | prologue and first chapter | 82 |\n| 2026-01-03 | few pages before sleep | 89 |\n| 2026-01-05 | few pages before sleep | 97 |\n| 2026-01-05 | skim of the next section | 115 |\n| 2026-01-05 | reading while dinner cooked | 13 |\n| 2026-01-05 | chess openings book | 74 |\n| 2026-01-06 | reading past bedtime | 49 |\n| 2026-01-07 | rainy afternoon reading | 31 |\n| 2026-01-09 | rest of the chapter I started | 43 |\n| 2026-01-11 | rainy afternoon reading | 89 |\n| 2026-01-12 | chapter on the couch | 83 |\n| 2026-01-12 | pages before work | 28 |\n| 2026-01-13 | reading on the flight | 13 |\n| 2026-01-13 | dent in the paperback | 16 |\n| 2026-01-14 | weekend reading catch-up | 33 |\n| 2026-01-15 | pages at the coffee shop | 16 |\n| 2026-01-16 | weekend reading catch-up | 14 |\n| 2026-01-16 | reading under a blanket | 86 |\n| 2026-01-17 | chapter on the couch | 13 |\n| 2026-01-19 | reading aloud to the family | 62 |\n| 2026-01-20 | half a chapter at the laundromat | 90 |\n| 2026-01-21 | reading in the hammock | 77 |\n| 2026-01-22 | reading on the front stoop | 83 |\n| 2026-01-22 | reading at lunch | 71 |\n| 2026-01-22 | reading under a blanket | 54 |\n| 2026-01-23 | return to the book I set down | 31 |\n| 2026-01-25 | chapter during the kids' practice | 35 |\n| 2026-01-27 | reading at the campsite | 93 |\n| 2026-01-27 | bit of the current novel | 43 |\n| 2026-01-29 | reading at the campsite | 70 |\n| 2026-01-29 | reading on the back steps | 78 |\n| 2026-01-30 | reading in the hammock | 78 |\n| 2026-01-30 | reading aloud to the family | 29 |\n| 2026-01-30 | reread of a favorite part | 53 |\n| 2026-01-31 | reading on the front stoop | 79 |\n| 2026-01-31 | pages before work | 53 |\n| 2026-02-01 | pages in the waiting area | 22 |\n| 2026-02-01 | return to the book I set down | 33 |\n| 2026-02-02 | reading in the park | 56 |\n| 2026-02-04 | slow going in a dense chapter | 13 |\n| 2026-02-06 | dent in the paperback | 56 |\n| 2026-02-06 | start of a new book | 49 |\n| 2026-02-06 | quick read before the meeting | 80 |\n| 2026-02-07 | chapter during the kids' practice | 93 |\n| 2026-02-08 | half a chapter at the laundromat | 78 |\n| 2026-02-10 | reading while dinner cooked | 56 |\n| 2026-02-11 | pages in the waiting area | 38 |\n| 2026-02-13 | catch-up on the library loan | 116 |\n| 2026-02-14 | reading on the flight | 83 |\n| 2026-02-15 | reading while dinner cooked | 23 |\n| 2026-02-16 | reading on my break | 87 |\n| 2026-02-16 | dent in the paperback | 106 |\n| 2026-02-16 | chapter during the kids' practice | 72 |\n| 2026-02-16 | rainy afternoon reading | 5 |\n| 2026-02-17 | pages before work | 60 |\n| 2026-02-17 | pages at the coffee shop | 75 |\n| 2026-02-18 | pages before work | 64 |\n| 2026-02-19 | second look at the ending | 57 |\n| 2026-02-20 | reading on the bus | 10 |\n| 2026-02-20 | reading in the park | 19 |\n| 2026-02-20 | reading by the window | 26 |\n| 2026-02-20 | reading on my break | 18 |\n| 2026-02-22 | rest of the chapter I started | 14 |\n| 2026-02-22 | catch-up on the library loan | 112 |\n| 2026-02-23 | reading until I dozed off | 49 |\n| 2026-02-24 | pages before work | 20 |\n| 2026-02-24 | pages in the waiting area | 106 |\n| 2026-02-24 | dent in the paperback | 118 |\n| 2026-02-24 | reading on the back steps | 94 |\n| 2026-02-24 | few pages before sleep | 10 |\n| 2026-02-25 | reading under a blanket | 77 |\n| 2026-02-26 | pages at the coffee shop | 90 |\n| 2026-02-27 | pages at the coffee shop | 43 |\n| 2026-02-28 | middle chapters at a good pace | 18 |\n| 2026-02-28 | reading in the park | 51 |\n| 2026-02-28 | reading by the window | 39 |\n| 2026-03-01 | chapter at the kitchen table | 76 |\n| 2026-03-01 | reading at lunch | 97 |\n| 2026-03-02 | return to the book I set down | 76 |\n| 2026-03-02 | half a chapter at the laundromat | 42 |\n| 2026-03-03 | reading until I dozed off | 110 |\n| 2026-03-04 | reading in the bath | 100 |\n| 2026-03-06 | slow going in a dense chapter | 43 |\n| 2026-03-07 | second look at the ending | 70 |\n| 2026-03-07 | pages at the coffee shop | 35 |\n| 2026-03-07 | rest of the chapter I started | 25 |\n| 2026-03-07 | reading in the bath | 43 |\n| 2026-03-07 | reading aloud to the family | 36 |\n| 2026-03-07 | pages at the coffee shop | 28 |\n| 2026-03-07 | reading in the bath | 42 |\n| 2026-03-08 | quiet hour with a book | 95 |\n| 2026-03-08 | reading in the car at pickup | 62 |\n| 2026-03-09 | pages in the waiting area | 84 |\n| 2026-03-10 | another chapter down | 37 |\n| 2026-03-12 | skim of the next section | 112 |\n| 2026-03-12 | pages at the coffee shop | 32 |\n| 2026-03-13 | skim of the next section | 66 |\n| 2026-03-14 | reading at the campsite | 12 |\n| 2026-03-15 | pages in the waiting area | 45 |\n| 2026-03-16 | reading until I dozed off | 33 |\n| 2026-03-17 | skim of the next section | 53 |\n| 2026-03-17 | reading in the park | 84 |\n| 2026-03-18 | chapter at the kitchen table | 24 |\n| 2026-03-18 | reading at lunch | 119 |\n| 2026-03-18 | slow going in a dense chapter | 39 |\n| 2026-03-18 | weekend reading catch-up | 15 |\n| 2026-03-19 | quick read before the meeting | 69 |\n| 2026-03-20 | skim of the next section | 45 |\n| 2026-03-20 | reading under a blanket | 76 |\n| 2026-03-20 | return to the book I set down | 103 |\n| 2026-03-20 | reading on my break | 22 |\n| 2026-03-20 | reading by the window | 89 |\n| 2026-03-22 | reading in the bath | 84 |\n| 2026-03-22 | late-night pages | 41 |\n| 2026-03-23 | reading in the hammock | 66 |\n| 2026-03-24 | prologue and first chapter | 94 |\n| 2026-03-24 | morning reading with coffee | 56 |\n| 2026-03-24 | pages in the waiting area | 67 |\n| 2026-03-24 | middle chapters at a good pace | 40 |\n| 2026-03-25 | few pages before sleep | 15 |\n| 2026-03-27 | late-night pages | 109 |\n| 2026-03-28 | pages in the waiting area | 8 |\n| 2026-03-28 | another chapter down | 105 |\n| 2026-03-28 | reading on the bus | 7 |\n| 2026-03-29 | chapter at the kitchen table | 109 |\n| 2026-03-31 | rainy afternoon reading | 53 |\n| 2026-03-31 | quick read before the meeting | 51 |\n| 2026-04-01 | reading in the park | 69 |\n| 2026-04-02 | dent in the paperback | 71 |\n| 2026-04-04 | half a chapter at the laundromat | 33 |\n| 2026-04-04 | catch-up on the library loan | 106 |\n| 2026-04-04 | reading aloud to the family | 66 |\n| 2026-04-05 | chapter at the kitchen table | 65 |\n| 2026-04-05 | quick read before the meeting | 86 |\n| 2026-04-06 | reading on my break | 47 |\n| 2026-04-06 | reading on the flight | 56 |\n| 2026-04-07 | chapter at the kitchen table | 15 |\n| 2026-04-09 | reading under a blanket | 49 |\n| 2026-04-09 | chapter during the kids' practice | 46 |\n| 2026-04-09 | reading in the park | 26 |\n| 2026-04-10 | reading under a blanket | 113 |\n| 2026-04-11 | reading on the flight | 11 |\n| 2026-04-12 | introduction and preface | 83 |\n| 2026-04-13 | reading in the bath | 17 |\n| 2026-04-13 | chapter during the kids' practice | 85 |\n| 2026-04-13 | morning reading with coffee | 60 |\n| 2026-04-13 | lunch-hour pages | 17 |\n| 2026-04-14 | reading on the back steps | 39 |\n| 2026-04-14 | pages at the coffee shop | 19 |\n| 2026-04-15 | reading on the front stoop | 38 |\n| 2026-04-16 | reading at lunch | 82 |\n| 2026-04-17 | few pages before sleep | 69 |\n| 2026-04-19 | reading on the back steps | 103 |\n| 2026-04-19 | reading on the bus | 71 |\n| 2026-04-20 | half a chapter at the laundromat | 90 |\n| 2026-04-21 | pages at the coffee shop | 98 |\n| 2026-04-22 | reading in the bath | 81 |\n| 2026-04-22 | reread of a favorite part | 42 |\n| 2026-04-22 | late-night pages | 8 |\n| 2026-04-22 | reading on the bus | 72 |\n| 2026-04-22 | reading aloud to the family | 85 |\n| 2026-04-22 | reading on the front stoop | 58 |\n| 2026-04-22 | pages before work | 114 |\n| 2026-04-23 | reading at lunch | 54 |\n| 2026-04-24 | reading until I dozed off | 28 |\n| 2026-04-24 | slow going in a dense chapter | 114 |\n| 2026-04-25 | slow going in a dense chapter | 77 |\n| 2026-04-25 | rainy afternoon reading | 90 |\n| 2026-04-26 | reading in the hammock | 17 |\n| 2026-04-27 | start of a new book | 103 |\n| 2026-04-29 | reading on the back steps | 8 |\n| 2026-04-29 | reading on the flight | 24 |\n| 2026-04-30 | half a chapter at the laundromat | 34 |\n| 2026-04-30 | reading aloud to the family | 16 |\n| 2026-05-01 | pages at the coffee shop | 65 |\n| 2026-05-02 | bit of the current novel | 71 |\n| 2026-05-02 | reading in the park | 103 |\n| 2026-05-03 | introduction and preface | 10 |\n| 2026-05-05 | reading on the back steps | 30 |\n| 2026-05-06 | rainy afternoon reading | 64 |\n| 2026-05-07 | chapter at the kitchen table | 69 |\n| 2026-05-07 | quiet hour with a book | 12 |\n| 2026-05-08 | pages at the coffee shop | 70 |\n| 2026-05-10 | reading on the front stoop | 65 |\n| 2026-05-11 | reading on the bus | 35 |\n| 2026-05-12 | quick read before the meeting | 29 |\n| 2026-05-12 | pages in the waiting area | 108 |\n| 2026-05-12 | middle chapters at a good pace | 105 |\n| 2026-05-12 | chapter at the kitchen table | 118 |\n| 2026-05-12 | quick read before the meeting | 88 |\n| 2026-05-13 | reading at lunch | 119 |\n| 2026-05-14 | lunch-hour pages | 103 |\n| 2026-05-14 | reading on the front stoop | 78 |\n| 2026-05-15 | skim of the next section | 59 |\n| 2026-05-16 | catch-up on the library loan | 18 |\n| 2026-05-17 | another chapter down | 36 |\n| 2026-05-17 | reading in the hammock | 119 |\n| 2026-05-18 | reread of a favorite part | 90 |\n| 2026-05-18 | bit of the current novel | 21 |\n| 2026-05-19 | chapter on the couch | 117 |\n| 2026-05-21 | reading on the front stoop | 98 |\n| 2026-05-21 | skim of the next section | 78 |\n| 2026-05-22 | pages before work | 46 |\n| 2026-05-22 | reading under a blanket | 91 |\n| 2026-05-23 | reading by the window | 47 |\n| 2026-05-23 | reading in the park | 104 |\n| 2026-05-23 | pages at the coffee shop | 71 |\n| 2026-05-25 | half a chapter at the laundromat | 40 |\n| 2026-05-27 | another chapter down | 40 |\n| 2026-05-28 | reading at the campsite | 7 |\n| 2026-05-29 | reread of a favorite part | 70 |\n| 2026-05-29 | reading on my break | 111 |\n| 2026-05-29 | morning reading with coffee | 80 |\n| 2026-05-31 | reading on the bus | 65 |\n| 2026-06-01 | reading on the flight | 54 |\n| 2026-06-02 | pages in the waiting area | 26 |\n| 2026-06-04 | reading at lunch | 94 |\n| 2026-06-05 | quick read before the meeting | 110 |\n| 2026-06-05 | late-night pages | 103 |\n| 2026-06-05 | middle chapters at a good pace | 111 |\n| 2026-06-05 | reading at the campsite | 5 |\n| 2026-06-06 | rest of the chapter I started | 39 |\n| 2026-06-07 | start of a new book | 71 |\n| 2026-06-08 | reading in the park | 68 |\n| 2026-06-09 | reading at lunch | 43 |\n| 2026-06-11 | middle chapters at a good pace | 20 |\n| 2026-06-12 | reading on the front stoop | 103 |\n| 2026-06-12 | weekend reading catch-up | 55 |\n| 2026-06-13 | few pages before sleep | 29 |\n| 2026-06-13 | rest of the chapter I started | 109 |\n| 2026-06-14 | reading at the campsite | 80 |\n| 2026-06-16 | reading in the car at pickup | 94 |\n| 2026-06-17 | late-night pages | 54 |\n| 2026-06-17 | reading until I dozed off | 58 |\n| 2026-06-18 | few pages before sleep | 101 |\n| 2026-06-19 | dent in the paperback | 5 |\n| 2026-06-21 | bit of the current novel | 14 |\n| 2026-06-22 | few pages before sleep | 88 |\n| 2026-06-22 | dent in the paperback | 84 |\n| 2026-06-22 | pages in the waiting area | 49 |\n| 2026-06-22 | rainy afternoon reading | 52 |\n| 2026-06-22 | reading at the campsite | 100 |\n| 2026-06-24 | rainy afternoon reading | 63 |\n| 2026-06-26 | reading in the park | 76 |\n| 2026-06-26 | chapter during the kids' practice | 103 |\n| 2026-06-28 | few pages before sleep | 95 |\n| 2026-06-30 | quick read before the meeting | 84 |\n| 2026-07-01 | second look at the ending | 14 |\n| 2026-07-02 | return to the book I set down | 76 |\n| 2026-07-03 | reading in the bath | 25 |\n| 2026-07-04 | reading past bedtime | 32 |\n| 2026-07-05 | reading at lunch | 67 |\n| 2026-07-05 | half a chapter at the laundromat | 14 |\n| 2026-07-05 | pages at the coffee shop | 99 |\n| 2026-07-05 | second look at the ending | 101 |\n| 2026-07-06 | another chapter down | 81 |\n| 2026-07-06 | slow going in a dense chapter | 80 |\n| 2026-07-07 | second look at the ending | 82 |\n| 2026-07-07 | chapter during the kids' practice | 10 |\n| 2026-07-07 | reading past bedtime | 20 |\n| 2026-07-07 | late-night pages | 83 |\n| 2026-07-08 | reading on my break | 42 |\n| 2026-07-08 | pages in the waiting area | 42 |\n| 2026-07-08 | catch-up on the library loan | 34 |\n| 2026-07-08 | second look at the ending | 52 |\n| 2026-07-09 | chapter on the couch | 46 |\n| 2026-07-09 | chapter on the couch | 84 |\n| 2026-07-09 | reading at lunch | 95 |\n| 2026-07-10 | reading in the car at pickup | 15 |\n| 2026-07-10 | return to the book I set down | 70 |\n| 2026-07-10 | pages before work | 16 |\n| 2026-07-11 | reading on the flight | 52 |\n| 2026-07-11 | bit of the current novel | 119 |\n| 2026-07-12 | late-night pages | 88 |\n| 2026-07-13 | introduction and preface | 34 |\n| 2026-07-14 | morning reading with coffee | 91 |\n| 2026-07-15 | reading on the front stoop | 48 |\n| 2026-07-15 | dent in the paperback | 88 |\n| 2026-07-16 | bit of the current novel | 49 |\n| 2026-07-17 | reading in the park | 14 |\n| 2026-07-18 | morning reading with coffee | 74 |\n| 2026-07-18 | reading in the park | 36 |\n| 2026-07-19 | start of a new book | 73 |\n| 2026-07-20 | reading in the hammock | 29 |\n| 2026-07-20 | dent in the paperback | 11 |\n| 2026-07-22 | second look at the ending | 105 |\n| 2026-07-23 | introduction and preface | 42 |\n| 2026-07-23 | chapter at the kitchen table | 99 |\n| 2026-07-23 | reading at lunch | 87 |\n| 2026-07-23 | introduction and preface | 44 |\n| 2026-07-24 | reading on the bus | 41 |\n| 2026-07-24 | quick read before the meeting | 40 |\n| 2026-07-25 | middle chapters at a good pace | 70 |\n| 2026-07-27 | reading in the car at pickup | 39 |\n| 2026-07-27 | reading by the window | 70 |\n| 2026-07-27 | half a chapter at the laundromat | 112 |\n| 2026-07-27 | start of a new book | 119 |\n| 2026-07-29 | reading in the bath | 113 |\n| 2026-07-30 | prologue and first chapter | 52 |\n| 2026-08-01 | pages before work | 105 |\n| 2026-08-02 | morning reading with coffee | 15 |\n| 2026-08-04 | reading on the bus | 45 |\n| 2026-08-05 | reading under a blanket | 120 |\n| 2026-08-05 | skim of the next section | 17 |\n| 2026-08-06 | reading on the flight | 107 |\n| 2026-08-06 | chapter during the kids' practice | 5 |\n| 2026-08-08 | reading while dinner cooked | 7 |\n| 2026-08-08 | reading at the campsite | 106 |\n| 2026-08-08 | pages in the waiting area | 98 |\n| 2026-08-09 | pages at the coffee shop | 67 |\n| 2026-08-09 | reading in the hammock | 34 |\n| 2026-08-10 | catch-up on the library loan | 120 |\n| 2026-08-10 | reread of a favorite part | 83 |\n| 2026-08-12 | reading by the window | 12 |\n| 2026-08-14 | reading on the flight | 97 |\n| 2026-08-16 | introduction and preface | 39 |\n| 2026-08-16 | reading until I dozed off | 110 |\n| 2026-08-17 | chapter on the couch | 13 |\n| 2026-08-17 | chapter on the couch | 6 |\n| 2026-08-18 | lunch-hour pages | 104 |\n| 2026-08-19 | prologue and first chapter | 57 |\n| 2026-08-19 | half a chapter at the laundromat | 119 |\n| 2026-08-20 | reading past bedtime | 23 |\n| 2026-08-20 | reading on my break | 97 |\n| 2026-08-22 | reading on the back steps | 50 |\n| 2026-08-23 | reading while dinner cooked | 64 |\n| 2026-08-24 | reading in the park | 101 |\n| 2026-08-26 | bit of the current novel | 113 |\n| 2026-08-26 | start of a new book | 105 |\n| 2026-08-26 | reading on the bus | 113 |\n| 2026-08-27 | weekend reading catch-up | 55 |\n| 2026-08-27 | reading on the bus | 44 |\n| 2026-08-28 | reading while dinner cooked | 109 |\n| 2026-08-29 | dent in the paperback | 117 |\n| 2026-08-30 | reading on the front stoop | 103 |\n| 2026-09-01 | slow going in a dense chapter | 61 |\n| 2026-09-02 | reading on my break | 27 |\n| 2026-09-04 | reading at the campsite | 47 |\n| 2026-09-04 | return to the book I set down | 104 |\n| 2026-09-06 | reading past bedtime | 25 |\n| 2026-09-06 | introduction and preface | 78 |\n| 2026-09-07 | chapter during the kids' practice | 60 |\n| 2026-09-08 | chapter during the kids' practice | 36 |\n| 2026-09-09 | slow going in a dense chapter | 63 |\n| 2026-09-09 | slow going in a dense chapter | 55 |\n| 2026-09-09 | reading under a blanket | 91 |\n| 2026-09-09 | introduction and preface | 93 |\n| 2026-09-10 | pages in the waiting area | 68 |\n| 2026-09-11 | another chapter down | 93 |\n| 2026-09-12 | few pages before sleep | 41 |\n| 2026-09-12 | prologue and first chapter | 60 |\n| 2026-09-13 | middle chapters at a good pace | 49 |\n| 2026-09-15 | morning reading with coffee | 28 |\n| 2026-09-15 | reading at the campsite | 70 |\n| 2026-09-15 | prologue and first chapter | 76 |\n| 2026-09-16 | prologue and first chapter | 66 |\n| 2026-09-18 | pages in the waiting area | 6 |\n| 2026-09-18 | pages before work | 73 |\n| 2026-09-18 | reading in the car at pickup | 6 |\n| 2026-09-20 | pages in the waiting area | 69 |\n| 2026-09-20 | quick read before the meeting | 65 |\n| 2026-09-20 | reading on the bus | 32 |\n| 2026-09-20 | reading on the flight | 26 |\n| 2026-09-21 | bit of the current novel | 37 |\n| 2026-09-21 | reading on the bus | 6 |\n| 2026-09-22 | chapter on the couch | 112 |\n| 2026-09-22 | start of a new book | 63 |\n| 2026-09-23 | slow going in a dense chapter | 8 |\n| 2026-09-23 | rest of the chapter I started | 64 |\n| 2026-09-25 | second look at the ending | 45 |\n| 2026-09-26 | chapter during the kids' practice | 95 |\n| 2026-09-26 | second look at the ending | 46 |\n| 2026-09-27 | reading on my break | 8 |\n| 2026-09-28 | lunch-hour pages | 106 |\n| 2026-09-28 | dent in the paperback | 24 |\n| 2026-09-29 | return to the book I set down | 20 |\n| 2026-09-30 | reading on the bus | 97 |\n| 2026-10-02 | reading past bedtime | 16 |\n| 2026-10-02 | chapter at the kitchen table | 84 |\n| 2026-10-03 | reading while dinner cooked | 42 |\n| 2026-10-04 | rest of the chapter I started | 61 |\n| 2026-10-04 | lunch-hour pages | 43 |\n| 2026-10-04 | second look at the ending | 104 |\n| 2026-10-04 | rest of the chapter I started | 68 |\n| 2026-10-05 | reread of a favorite part | 64 |\n| 2026-10-05 | dent in the paperback | 102 |\n| 2026-10-06 | catch-up on the library loan | 57 |\n| 2026-10-06 | late-night pages | 104 |\n| 2026-10-07 | few pages before sleep | 52 |\n| 2026-10-08 | reading at lunch | 113 |\n| 2026-10-09 | reading on my break | 12 |\n| 2026-10-10 | morning reading with coffee | 8 |\n| 2026-10-11 | reading by the window | 96 |\n| 2026-10-12 | late-night pages | 53 |\n| 2026-10-12 | quiet hour with a book | 10 |\n| 2026-10-13 | reading past bedtime | 50 |\n| 2026-10-14 | skim of the next section | 119 |\n| 2026-10-16 | reading on the bus | 50 |\n| 2026-10-16 | middle chapters at a good pace | 37 |\n| 2026-10-17 | pages in the waiting area | 73 |\n| 2026-10-17 | middle chapters at a good pace | 78 |\n| 2026-10-17 | prologue and first chapter | 101 |\n| 2026-10-19 | chapter during the kids' practice | 27 |\n| 2026-10-19 | slow going in a dense chapter | 24 |\n| 2026-10-20 | reading by the window | 30 |\n| 2026-10-21 | another chapter down | 22 |\n| 2026-10-22 | reading until I dozed off | 54 |\n| 2026-10-24 | weekend reading catch-up | 20 |\n| 2026-10-25 | reading on the front stoop | 99 |\n| 2026-10-25 | few pages before sleep | 30 |\n| 2026-10-26 | chapter on the couch | 108 |\n| 2026-10-27 | few pages before sleep | 16 |\n| 2026-10-27 | start of a new book | 109 |\n| 2026-10-29 | half a chapter at the laundromat | 67 |\n| 2026-10-30 | half a chapter at the laundromat | 51 |\n| 2026-10-30 | return to the book I set down | 93 |\n| 2026-11-01 | rest of the chapter I started | 106 |\n| 2026-11-02 | reading at the campsite | 84 |\n| 2026-11-02 | pages before work | 25 |\n| 2026-11-02 | reading in the park | 101 |\n| 2026-11-03 | chapter during the kids' practice | 49 |\n| 2026-11-03 | chapter on the couch | 105 |\n| 2026-11-04 | rainy afternoon reading | 95 |\n| 2026-11-06 | introduction and preface | 62 |\n| 2026-11-07 | quiet hour with a book | 101 |\n| 2026-11-08 | middle chapters at a good pace | 89 |\n| 2026-11-09 | morning reading with coffee | 54 |\n| 2026-11-09 | woodworking magazine | 83 |\n| 2026-11-11 | middle chapters at a good pace | 79 |\n| 2026-11-11 | reading aloud to the family | 112 |\n| 2026-11-12 | dent in the paperback | 48 |\n| 2026-11-14 | weekend reading catch-up | 38 |\n| 2026-11-14 | half a chapter at the laundromat | 100 |\n| 2026-11-15 | reading at the campsite | 48 |\n| 2026-11-15 | weekend reading catch-up | 103 |\n| 2026-11-15 | reading at the campsite | 21 |\n| 2026-11-15 | reading under a blanket | 45 |\n| 2026-11-15 | reading on my break | 110 |\n| 2026-11-17 | slow going in a dense chapter | 104 |\n| 2026-11-18 | half a chapter at the laundromat | 29 |\n| 2026-11-19 | late-night pages | 119 |\n| 2026-11-19 | few pages before sleep | 13 |\n| 2026-11-20 | quick read before the meeting | 68 |\n| 2026-11-20 | reading past bedtime | 42 |\n| 2026-11-21 | another chapter down | 102 |\n| 2026-11-21 | reading on my break | 99 |\n| 2026-11-22 | prologue and first chapter | 69 |\n| 2026-11-22 | introduction and preface | 37 |\n| 2026-11-24 | reading on my break | 116 |\n| 2026-11-25 | reading past bedtime | 107 |\n| 2026-11-25 | reading in the hammock | 66 |\n| 2026-11-26 | reading past bedtime | 105 |\n| 2026-11-27 | reading in the car at pickup | 96 |\n| 2026-11-29 | reading past bedtime | 9 |\n| 2026-11-30 | reading while dinner cooked | 60 |\n| 2026-12-01 | reading under a blanket | 58 |\n| 2026-12-01 | reading by the window | 61 |\n| 2026-12-01 | reading while dinner cooked | 82 |\n| 2026-12-03 | rest of the chapter I started | 97 |\n| 2026-12-03 | pages in the waiting area | 94 |\n| 2026-12-04 | reading until I dozed off | 115 |\n| 2026-12-04 | return to the book I set down | 18 |\n| 2026-12-06 | second look at the ending | 102 |\n| 2026-12-06 | reading on the flight | 91 |\n| 2026-12-06 | reading at the campsite | 61 |\n| 2026-12-08 | prologue and first chapter | 12 |\n| 2026-12-09 | half a chapter at the laundromat | 64 |\n| 2026-12-09 | reading while dinner cooked | 114 |\n| 2026-12-09 | pages in the waiting area | 118 |\n| 2026-12-10 | reading past bedtime | 92 |\n| 2026-12-11 | prologue and first chapter | 69 |\n| 2026-12-12 | chapter on the couch | 59 |\n| 2026-12-13 | return to the book I set down | 76 |\n| 2026-12-14 | quiet hour with a book | 54 |\n| 2026-12-14 | reading on the front stoop | 50 |\n| 2026-12-14 | reading on my break | 57 |\n| 2026-12-15 | few pages before sleep | 77 |\n| 2026-12-15 | chapter at the kitchen table | 87 |\n| 2026-12-17 | morning reading with coffee | 91 |\n| 2026-12-18 | prologue and first chapter | 70 |\n| 2026-12-19 | return to the book I set down | 94 |\n| 2026-12-21 | reading on the bus | 41 |\n| 2026-12-22 | reading at the campsite | 94 |\n| 2026-12-23 | chapter during the kids' practice | 67 |\n| 2026-12-23 | rainy afternoon reading | 115 |\n| 2026-12-23 | chapter at the kitchen table | 13 |\n| 2026-12-23 | introduction and preface | 39 |\n| 2026-12-24 | another chapter down | 59 |\n| 2026-12-24 | reading in the hammock | 59 |\n| 2026-12-25 | reading while dinner cooked | 73 |\n| 2026-12-25 | reread of a favorite part | 9 |\n| 2026-12-25 | introduction and preface | 72 |\n| 2026-12-25 | reading on the front stoop | 35 |\n| 2026-12-25 | middle chapters at a good pace | 41 |\n| 2026-12-26 | pages at the coffee shop | 111 |\n| 2026-12-27 | reread of a favorite part | 99 |\n| 2026-12-27 | slow going in a dense chapter | 118 |\n| 2026-12-27 | quick read before the meeting | 8 |\n| 2026-12-27 | reading under a blanket | 58 |\n| 2026-12-27 | reading in the park | 11 |\n| 2026-12-27 | reading under a blanket | 16 |\n| 2026-12-27 | chapter at the kitchen table | 75 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-28T14:57",
+   "block": "difference",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "unsure",
+   "intent": "The user asks how much more the pages of one reading session was than that of another: woodworking magazine (the larger one) against chess openings book. They state neither number. Both are in the right file, which the message does not name or describe.",
+   "include": [
+    "woodworking",
+    "chess"
+   ],
+   "avoid": [
+    "reading-sessions.md"
+   ],
+   "fixed": false,
+   "text": "Some nature programme has been on in the background all afternoon, I think it's about penguins, or maybe puffins. I wasn't really following it, to be honest. My mind drifted and I got curious how many more pages I read of the woodworking magazine than of the chess openings book, if that makes sense. Anyway, now they're showing something about volcanoes, I think.",
+   "skills": [
+    "calculator",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the difference, 9",
+     "w": 3,
+     "has": [
+      [
+       "9",
+       "9.0",
+       "9.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search woodworking"
+    },
+    {
+     "call": "search chess"
+    },
+    {
+     "call": "calc 83 - 74"
+    },
+    {
+     "echo": "woodworking magazine (83 pages) was 9 pages more than chess openings book (74 pages)."
+    }
+   ],
+   "plain": "What's the difference in pages between woodworking magazine and chess openings book?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-28T15:43",
+   "block": "add-event-weekday",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "unsure",
+   "intent": "The user has this appointment coming up: HOA meeting, this Wednesday (the next Wednesday after today) at 8:20 AM. They say \"this Wednesday\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "HOA meeting",
+    [
+     "this Wednesday",
+     "this coming Wednesday"
+    ],
+    [
+     "8:20 am",
+     "8:20am",
+     "8:20 a.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "So, um, there's an HOA meeting coming up. It's this Wednesday. The traffic out front has been awful all day, I think there's roadwork or something, and anyway the meeting starts at 8:20 AM, if that makes sense.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "HOA meeting"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-12-30",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "HOA meeting",
+      "2026-12-30"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:20 AM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "HOA meeting",
+      "8:20 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2026-12-30",
+     "w": 1,
+     "has": [
+      [
+       "2026-12-30",
+       "December 30",
+       "Dec 30",
+       "Dec. 30",
+       "30 December",
+       "12/30"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Wed"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- 2026-12-30 8:20 AM: HOA meeting"
+    },
+    {
+     "echo": "Saved to your agenda: HOA meeting, Wednesday 2026-12-30 at 8:20 AM."
+    }
+   ],
+   "plain": "I have HOA meeting this Wednesday at 8:20 AM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-28T16:20",
+   "block": "correct-number",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "unsure",
+   "intent": "In the right file, which the message does not name or describe, the entry \"movie tickets\" dated 2026-12-24 has the wrong number. It says $239.75 and should say $123.50. The user gives the date (December 24), names the entry and gives the right number. Nothing else about the entry changes.",
+   "include": [
+    "movie",
+    [
+     "December 24",
+     "Dec 24",
+     "2026-12-24"
+    ],
+    [
+     "123.50",
+     "123.5"
+    ]
+   ],
+   "avoid": [
+    "expenses.md"
+   ],
+   "fixed": false,
+   "text": "Hmm, so it turns out the movie tickets on December 24 actually cost me $123.50, not the $239.75 I told you, sorry, I hope that makes sense.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 123.50",
+     "w": 3,
+     "file": "expenses.md",
+     "has": [
+      "movie",
+      "123.50",
+      "2026-12-24"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old number, 239.75, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "expenses.md",
+     "has": [
+      "movie",
+      "2026-12-24"
+     ],
+     "not_re": "(?<![\\d.:/-])239\\.75(?![\\d:/-]|\\.\\d)"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of expenses.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "expenses.md",
+     "drop": [
+      [
+       "movie",
+       "2026-12-24"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "expenses.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read expenses.md 8-8"
+    },
+    {
+     "call": "replace expenses.md 8-8",
+     "body": "| 2026-12-24 | movie tickets | 123.50 |"
+    },
+    {
+     "echo": "Fixed in your expenses: movie tickets on 2026-12-24 is now $123.50."
+    }
+   ],
+   "plain": "The movie tickets on December 24 should be $123.50, not $239.75.",
+   "worded": true
+  }
+ ]
+}

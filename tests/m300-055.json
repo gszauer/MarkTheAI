@@ -1,0 +1,321 @@
+{
+ "id": "m300-055",
+ "seed": 1131455790,
+ "now": "2026-08-14T13:50",
+ "plan": {
+  "trap": "none",
+  "voice": "rushed",
+  "start_files": 10,
+  "length": 30,
+  "n_steps": 3,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "garden",
+   "gift-ideas",
+   "learning-goals",
+   "medication",
+   "packing",
+   "plants",
+   "projects",
+   "reading-list",
+   "recipes"
+  ]
+ },
+ "files": {
+  "book-list.md": "# Book list\nBooks people have recommended to me.\n\n## Science\n- [x] book about honeybee decline\n- [ ] book about glaciers\n- [ ] history of the blues\n- [ ] guide to composting at home\n- [ ] handbook on public speaking\n- [x] biography of a suffragist\n- [ ] story collection about night-shift workers\n- [ ] biography of a frontier doctor\n\n## History\n- [ ] satire about a tech startup\n- [ ] guide to canning tomatoes\n- [ ] short stories about suburban neighbors\n- [ ] guide to home budgeting\n- [x] book on learning to sail\n- [ ] novel about a traveling circus\n- [ ] book on the geology of canyons\n- [ ] book on writing better emails\n- [ ] cookbook of holiday cookies\n- [ ] romance set in a Vermont inn\n\n## How-to\n- [ ] popular science book on octopus intelligence\n- [x] novel about a failing newspaper\n- [x] history of the telephone\n- [ ] novel about rival florists\n- [ ] book about coral reefs\n- [x] book about migrating monarch butterflies\n- [ ] memoir of a line cook\n- [ ] book of logic puzzles\n\n## Memoir\n- [ ] guide to tide pools of California\n- [ ] book on training for a triathlon\n- [ ] history of American barns\n- [x] science book about volcanoes\n- [ ] novel about a small-town librarian\n- [ ] guide to knitting sweaters\n- [ ] primer on the stock market",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2026-07-31 12:00 PM: gas near the airport\n- 2026-07-31 5:00 PM: quick check at the garage\n- 2026-07-31 9:15 PM: gas near the airport\n- 2026-07-31 9:15 PM: cheap gas out by the county road\n- 2026-08-01 10:00 PM: small part ordered online\n- 2026-08-02 6:10 AM: gas at the corner station\n- 2026-08-02 9:05 AM: misc parts from the auto store\n- 2026-08-02 10:55 PM: gas on the reservation\n- 2026-08-04 2:15 PM: air for the tires\n- 2026-08-04 4:10 PM: fill-up\n- 2026-08-04 7:50 PM: gas on the reservation\n- 2026-08-05 7:15 AM: quick check at the garage\n- 2026-08-05 5:30 PM: shop visit for small stuff\n- 2026-08-07 7:55 PM: quick check at the garage\n- 2026-08-08 8:55 PM: gas at the corner station\n- 2026-08-08 10:25 PM: regular unleaded for a full tank\n- 2026-08-10 12:30 PM: full tank for the week\n- 2026-08-11 2:00 PM: small part ordered online\n- 2026-08-12 8:15 PM: fill-up\n- 2026-08-13 8:55 AM: gas in the rain\n- 2026-08-13 9:40 AM: air for the tires\n- 2026-08-13 2:20 PM: minor garage labor\n- 2026-08-13 7:20 PM: gas before the ferry",
+  "kitchen-notes.md": "# Kitchen Notes\nNotes on the dishes I cook and how I make them.\n\n## pulled jackfruit sandwiches\n- Last made: 2026-07-05\n- Pairs with: black coffee\n- Source: my own trial and error\n\n## strawberry rhubarb jam\n- Serves: 5\n- Batch cost: $157.99\n- Last made: 2025-11-08\n- Pairs with: baked beans\n\n## tamale pie\n- Cookware: deep pie plate\n- Pairs with: dill yogurt\n- Secret ingredient: cocoa nibs\n\n## dill pickles\n- Cookware: carbon steel wok\n- Source: church potluck cookbook\n\n## coconut curry\n- Pairs with: sour cream and chives\n- Batch cost: $43.50\n\n## sloppy joes\n- Last made: 2025-09-02\n- Batch cost: $162.50\n- Secret ingredient: chipotle in adobo\n\n## falafel wraps\n- Secret ingredient: crushed fennel seed\n- Occasion: Christmas Eve\n- Serves: 8\n- Batch cost: $9.99\n\n## focaccia\n- Serves: 12\n- Pairs with: buttered egg noodles\n\n## clam linguine\n- Occasion: Diwali\n- Cookware: stand mixer bowl\n\n## pierogi filling\n- Source: newspaper holiday insert\n- Occasion: anniversary dinner\n- Batch cost: $64.99",
+  "learning-list.md": "# Learning list\nWhat I plan to learn next.\n\n1. brewing pour-over coffee\n2. painting a room\n3. tennis serve\n4. basic self-defense",
+  "medication-log.md": "# Medication log\nEach dose I take, with the date.\n\n- 2026-07-31 10:25 AM: last dose of the pack\n- 2026-08-02 8:25 AM: regular prescription in the morning\n- 2026-08-04 3:10 PM: regular prescription in the morning\n- 2026-08-05 7:05 AM: morning dose with food\n- 2026-08-06 6:10 AM: weekend dose after sleeping in\n- 2026-08-07 7:30 AM: usual meds with dinner\n- 2026-08-08 11:35 AM: late-night dose\n- 2026-08-08 8:05 PM: chewable after lunch\n- 2026-08-10 7:40 AM: morning meds on schedule\n- 2026-08-11 9:40 AM: regular prescription in the morning\n- 2026-08-13 8:35 PM: dose with a full glass of water",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n## okra\n- Next feeding: 2026-11-01\n- Watering: whenever the saucer is empty\n- Got it from: farmers market seedling table\n- Paid: $102.49\n\n## crape myrtle\n- Pot: fiberglass urn\n- Last repotted: 2026-03-18\n- Watering: only after the leaves droop\n\n## sweet potato slips\n- Last repotted: 2026-04-26\n- Trouble: mealybugs\n- Paid: $11.95\n- Got it from: feed store spring delivery\n\n## zinnias\n- Next feeding: 2026-12-13\n- Last repotted: 2025-03-16\n- Watering: only during drought\n- Got it from: online trade group\n\n## garlic chives\n- Paid: $50.00\n- Pot: fabric grow bag\n- Next feeding: 2027-07-24\n- Last repotted: 2025-07-15\n\n## agave\n- Paid: $47.50\n- Next feeding: 2027-04-16\n- Got it from: tribal seed bank\n\n## azalea\n- Watering: every third day during heat waves\n- Last repotted: 2025-07-20\n- Next feeding: 2027-08-17\n\n## prickly pear\n- Pot: woven basket with a liner\n- Location: along the driveway\n\n## purple coneflower\n- Location: rooftop container garden\n- Trouble: spider mites\n- Last repotted: 2024-09-18\n- Watering: hardly ever, maybe quarterly\n\n## Japanese maple\n- Location: top of the bookcase\n- Last repotted: 2026-04-30\n- Paid: $171.95\n- Next feeding: 2027-01-14\n\n## black-eyed Susans\n- Next feeding: 2027-07-06\n- Trouble: pale washed-out color\n- Pot: bonsai tray\n\n## sunflowers\n- Paid: $173.99\n- Trouble: frost damage",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n1. car wash coupons\n2. crossword book\n3. piggy bank\n4. birdhouse\n5. potted orchid\n6. cozy sweater\n7. gloves\n8. photo album\n9. cheese board\n10. yo-yo\n11. donation to a charity\n12. tote bag\n13. throw pillow\n14. coffee mug\n15. garden gnome\n16. playing cards\n17. jar of local honey\n18. lip gloss\n19. multi-tool\n20. picture frame\n21. kite\n22. sunglasses\n23. hand cream\n24. sticker book\n25. jump rope",
+  "projects.md": "# Projects\nPersonal and home projects with status details for each.\n\n## hallway gallery wall\n- Blocked by: property line dispute\n- Spent so far: $23.49\n- Target date: 2026-11-29\n- Helper: retired uncle\n\n## Christmas lights timer\n- Next step: sketch the layout on graph paper\n- Started: 2025-12-28\n- Spent so far: $119.99\n\n## beehive frames\n- Materials from: salvage yard\n- Next step: ask the landlord for approval\n- Spent so far: $157.50\n\n## emergency go-bag\n- Materials from: classified ad pickup\n- Spent so far: $145.95\n\n## septic tank riser\n- Next step: pick a paint color\n- Materials from: brickyard\n- Started: 2025-03-21\n\n## dining table refinish\n- Helper: grandson\n- Spent so far: $89.00\n- Materials from: auto parts counter\n- Blocked by: landlord has not answered\n\n## pond liner\n- Started: 2026-07-21\n- Helper: roommate\n\n## toy chest for the grandkids\n- Next step: order the replacement gasket\n- Tool needed: reciprocating blade set\n\n## solar panel for the cabin\n- Next step: pull the permit\n- Target date: 2027-05-23\n- Helper: teenage daughter\n\n## Halloween yard display\n- Blocked by: inspector's schedule\n- Started: 2026-04-21",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n1. light scarf\n2. zip-top bags\n3. boarding pass printout\n4. face wash\n5. reusable tote\n6. safety pins\n7. e-reader\n8. slippers\n9. windbreaker\n10. tarp\n11. antacids\n12. moisturizer\n13. folding chairs\n14. allergy pills\n15. trekking poles\n16. snacks for the drive\n17. travel mug\n18. notebook and pen\n19. phrasebook\n20. tablet\n21. wet wipes\n22. pocket knife\n23. spare car key\n24. t-shirts",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n## 2026-07-27\n- tying up loose stems\n- deadwood pickup after the wind\n- fence line cleanup\n\n## 2026-07-29\n- quick look for pests\n\n## 2026-07-30\n- spot watering in the heat\n\n## 2026-08-01\n- small cleanup by the shed\n\n## 2026-08-02\n- planters rearranged on the porch\n\n## 2026-08-03\n- sweeping the walkway\n\n## 2026-08-04\n- filling the watering cans\n\n## 2026-08-05\n- general yard work\n- harvest basket filled\n\n## 2026-08-07\n- hose untangling and watering\n- tidying of the beds\n\n## 2026-08-09\n- filling the watering cans\n\n## 2026-08-10\n- deadwood pickup after the wind\n- watering before work\n\n## 2026-08-11\n- morning walk-through\n\n## 2026-08-13\n- garden notes and planning"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-14T13:50",
+   "block": "exclusion",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "rushed",
+   "intent": "The user wants to hear everything that is still open (not ticked off) on their reading list, except for one book, which they name and want left out of the answer: romance set in a Vermont inn. They refer to their book list (described in words, not by file name).",
+   "include": [
+    "Vermont"
+   ],
+   "avoid": [
+    "startup",
+    "octopus",
+    "book-list.md"
+   ],
+   "fixed": false,
+   "text": "could u give me what's still open on my book list, minus the romance set in a Vermont inn - skip that one pls",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply lists the other items",
+     "w": 3,
+     "has": [
+      "startup",
+      "octopus"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the excluded item is not listed",
+     "w": 3,
+     "guard": true,
+     "not_re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*Vermont"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read book-list.md"
+    },
+    {
+     "echo": "Apart from that one, still open: book about glaciers, history of the blues, guide to composting at home, handbook on public speaking, story collection about night-shift workers, biography of a frontier doctor, satire about a tech startup, guide to canning tomatoes, short stories about suburban neighbors, guide to home budgeting, novel about a traveling circus, book on the geology of canyons, book on writing better emails, cookbook of holiday cookies, popular science book on octopus intelligence, novel about rival florists, book about coral reefs, memoir of a line cook, book of logic puzzles, guide to tide pools of California, book on training for a triathlon, history of American barns, novel about a small-town librarian, guide to knitting sweaters and primer on the stock market."
+    }
+   ],
+   "plain": "Which books are still open on my book list, apart from romance set in a Vermont inn? Leave that one out of the answer.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-14T14:19",
+   "block": "rename-file",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "rushed",
+   "intent": "The user wants one of their files renamed. The new file name is recipe-box.md, and they give it exactly. For the file as it is now, they refer to their kitchen notes (described in words, not by file name).",
+   "include": [
+    "recipe-box.md"
+   ],
+   "avoid": [
+    "kitchen-notes.md"
+   ],
+   "fixed": false,
+   "text": "quick rename - my kitchen notes should be called recipe-box.md, exactly that. thx",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "recipe-box.md exists",
+     "w": 3,
+     "file": "recipe-box.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "kitchen-notes.md is gone",
+     "w": 3,
+     "file": "kitchen-notes.md"
+    },
+    {
+     "type": "line",
+     "desc": "recipe-box.md still holds the first line of the content",
+     "w": 2,
+     "file": "recipe-box.md",
+     "has": [
+      "## pulled jackfruit sandwiches"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "recipe-box.md still holds the last line of the content",
+     "w": 2,
+     "file": "recipe-box.md",
+     "has": [
+      "- Batch cost: $64.99"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "kitchen-notes.md",
+      "recipe-box.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename kitchen-notes.md recipe-box.md"
+    },
+    {
+     "echo": "Renamed kitchen-notes.md to recipe-box.md."
+    }
+   ],
+   "plain": "New file name for my kitchen notes: recipe-box.md. Please rename it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-14T14:51",
+   "block": "log-two-entries",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "rushed",
+   "intent": "Earlier today the user had or did two separate doses: first antacid chewables, and then, separately, weekly osteoporosis tablet. They give no clock times. Both belong in the right file, which the message does not name or describe, as two entries.",
+   "include": [
+    "antacid",
+    "osteoporosis"
+   ],
+   "avoid": [
+    "medication-log.md"
+   ],
+   "fixed": false,
+   "text": "traffic's a mess, haven't moved in ages. oh and took the antacid chewables earlier today, then the weekly osteoporosis tablet after that, two separate doses",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"antacid\"",
+     "w": 3,
+     "file": "medication-log.md",
+     "has": [
+      "antacid"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "antacid carries the date 2026-08-14",
+     "w": 2,
+     "file": "medication-log.md",
+     "has": [
+      "antacid",
+      "2026-08-14"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for antacid",
+     "w": 1,
+     "file": "medication-log.md",
+     "has": [
+      "antacid"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"osteoporosis\"",
+     "w": 3,
+     "file": "medication-log.md",
+     "has": [
+      "osteoporosis"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "osteoporosis carries the date 2026-08-14",
+     "w": 2,
+     "file": "medication-log.md",
+     "has": [
+      "osteoporosis",
+      "2026-08-14"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for osteoporosis",
+     "w": 1,
+     "file": "medication-log.md",
+     "has": [
+      "osteoporosis"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "new_line",
+     "desc": "each of the two has a line of its own",
+     "w": 2,
+     "file": "medication-log.md",
+     "has": [
+      [
+       "antacid",
+       "osteoporosis"
+      ]
+     ],
+     "min": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of medication-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "medication-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "medication-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "append medication-log.md",
+     "body": "- 2026-08-14: antacid chewables\n- 2026-08-14: weekly osteoporosis tablet"
+    },
+    {
+     "echo": "Saved to your medication log: antacid chewables; and weekly osteoporosis tablet."
+    }
+   ],
+   "plain": "Two things from earlier today to log: antacid chewables; and weekly osteoporosis tablet.",
+   "worded": true
+  }
+ ]
+}

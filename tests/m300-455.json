@@ -1,0 +1,84 @@
+{
+ "id": "m300-455",
+ "now": "2027-07-30T18:48",
+ "plan": {
+  "edition": 4,
+  "kind": "mixed",
+  "units": {
+   "worth": {
+    "g": 1,
+    "kg": 1000
+   },
+   "asked": "grams"
+  },
+  "person": "a beekeeper on a smallholding",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "wax-log.md": "# Cappings log\nThis is what I’ve saved from the hive cappings at Willowbank.\n\n- 2027-06-18: Put away 180 g of wax from the cappings tray.\n- 2027-06-24: Added 0.35 kg of wax from the orchard hives.\n- 2027-06-28: Moved the spare veil to the hook by the shed door.\n- 2027-07-02: Strained and saved 240 g of wax.\n- 2027-07-09: Put 0.42 kg of wax in the blue tin.\n- 2027-07-13: Saw the bees on the lime blossom by the lane.\n- 2027-07-19: Saved 95 g of wax from the last tray of cappings.\n- 2027-07-28: Added 0.18 kg of wax to the blue tin.",
+  "bottom-gate.md": "# Bottom gate\nJobs to do on the gate by the goose paddock.\n\n- Ask Nessa if she still has the spare hinge.\n- Take the old screws to Ellis at the hardware shop to match them.\n- Sand the bit that catches on the post.\n- Leave the geese in the upper paddock while the gate is off."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-30T18:48",
+   "block": "units-mixed",
+   "level": 2,
+   "text": "How much wax have I saved so far, in grams?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 1,465 grams",
+     "w": 3,
+     "has": [
+      [
+       "1,465",
+       "1465"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search wax"
+    },
+    {
+     "call": "calc 180 + 0.35 * 1000 + 240 + 0.42 * 1000 + 95 + 0.18 * 1000"
+    },
+    {
+     "echo": "1,465 grams so far."
+    }
+   ]
+  }
+ ]
+}

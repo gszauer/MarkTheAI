@@ -1,0 +1,106 @@
+{
+ "id": "m300-510",
+ "now": "2029-04-12T16:57",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "s_add"
+  ],
+  "person": "Greta, a plumber living in a new-build estate",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "seeds-for-hawthorn-close.md": "# Seeds for Hawthorn Close\nGreta’s April sowing list for the kitchen sill and the little garden behind her new house.\n\n## Kitchen sill\n- [ ] Sow basil in the blue pot\n- [ ] Start two courgettes in separate pots\n\n## By the back step\n- [ ] Sow radishes in the deep trough\n- [ ] Leave half the trough for another sowing in two weeks\n\n## Fence bed\n- [ ] Sow peas along the netting Dad put up\n- [ ] Tuck a few calendula seeds at the sunny end\n\n## Save for May\n- [ ] Keep the French bean packet in the kitchen drawer\n- [ ] Set aside two sunflower seeds for Mae next door",
+  "friday-van-check.md": "# Friday van check\nWhat Greta needs in the van for Friday’s jobs.\n\n- Pick up tap washers from Mo at the trade counter\n- Put the short pipe cutter back in the side drawer\n- Take a clean dust sheet for Mrs Dyer’s hallway\n- Bring the old kitchen tap so Mo can match the cartridge"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-04-12T16:57",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Hawthorn Close seed list, can you add ‘Sow a short row of dwarf nasturtiums’ under Fence bed?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [ ] Sow a short row of dwarf nasturtiums: there",
+     "w": 3,
+     "file": "seeds-for-hawthorn-close.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*(?=.*\\bshort)(?=.*\\bdwarf).*$"
+    },
+    {
+     "type": "line",
+     "desc": "seeds-for-hawthorn-close.md has 9 list and table lines",
+     "w": 2,
+     "file": "seeds-for-hawthorn-close.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "seeds-for-hawthorn-close.md",
+     "patterns": [
+      "^\\s*#{1,3}\\s*Kitchen\\ sill\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Sow\\ basil\\ in\\ the\\ blue\\ pot\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Start\\ two\\ courgettes\\ in\\ separate\\ pots\\s*$",
+      "^\\s*#{1,3}\\s*By\\ the\\ back\\ step\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Sow\\ radishes\\ in\\ the\\ deep\\ trough\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Leave\\ half\\ the\\ trough\\ for\\ another\\ sowing\\ in\\ two\\ weeks\\s*$",
+      "^\\s*#{1,3}\\s*Fence\\ bed\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Sow\\ peas\\ along\\ the\\ netting\\ Dad\\ put\\ up\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Tuck\\ a\\ few\\ calendula\\ seeds\\ at\\ the\\ sunny\\ end\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*(?=.*\\bshort)(?=.*\\bdwarf).*$",
+      "^\\s*#{1,3}\\s*Save\\ for\\ May\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Keep\\ the\\ French\\ bean\\ packet\\ in\\ the\\ kitchen\\ drawer\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Set\\ aside\\ two\\ sunflower\\ seeds\\ for\\ Mae\\ next\\ door\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "seeds-for-hawthorn-close.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read seeds-for-hawthorn-close.md"
+    },
+    {
+     "call": "insert seeds-for-hawthorn-close.md 14",
+     "body": "- [ ] Sow a short row of dwarf nasturtiums"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

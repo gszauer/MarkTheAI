@@ -1,0 +1,301 @@
+{
+ "id": "m300-108",
+ "seed": 1417136193,
+ "now": "2026-04-24T20:06",
+ "plan": {
+  "trap": "none",
+  "voice": "upbeat",
+  "start_files": 17,
+  "length": 120,
+  "n_steps": 3,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "car-reference",
+   "chores-done",
+   "doctor-questions",
+   "errands",
+   "exercise",
+   "food",
+   "home-reference",
+   "music-practice",
+   "packing",
+   "people",
+   "plants",
+   "projects",
+   "reading-list",
+   "symptoms",
+   "trips",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n- 2026-04-16 11:15 AM: game of catch in the yard, 105 min\n- 2026-04-16 1:05 PM: deep stretch before bed, 30 min\n- 2026-04-18 2:05 PM: lower body session at the gym, 60 min\n- 2026-04-19 10:50 AM: weekend hike with the scouts, 100 min\n- 2026-04-19 12:50 PM: balance exercises, 10 min\n- 2026-04-21 11:20 AM: family bike ride, 105 min\n- 2026-04-22 8:15 AM: walk around the lake, 30 min\n- 2026-04-22 8:05 PM: open gym with friends, 90 min\n- 2026-04-23 4:15 PM: two walks with the dog, 80 min\n- 2026-04-23 9:40 PM: weekend hike with the scouts, 45 min\n- 2026-04-23 10:35 PM: hill walk with poles, 40 min",
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n1. diet for high triglycerides\n2. ingrown hair bump\n3. jet lag tips\n4. daily water goal\n5. organ donor form\n6. sore gums\n7. nausea on car rides\n8. itchy scalp\n9. copy of last visit summary\n10. advance directive paperwork\n11. shaky hands in the morning\n12. blood donor eligibility\n13. popping shoulder joint\n14. metallic taste in mouth\n15. cracked heels\n16. hiccups that last hours\n17. bruising easily\n18. salt intake\n19. annual lab work\n20. fish oil supplements",
+  "books.md": "# Books\nBooks to pick up next.\n\n1. history of the telephone\n2. guide to knitting sweaters\n3. children's book about a lost mitten\n4. novel about a small-town librarian\n5. book on learning to sail\n6. book about migrating monarch butterflies\n7. book on the physics of music\n8. short stories about suburban neighbors\n9. memoir of growing up on a dairy farm",
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\n**Radio presets**\nPublic station on one, classic country on two\n\n**Vacuum**\nCoin machine at the wash\n\n**License plate frame**\nPlain black\n\n**Mirror tilt**\nDips in reverse\n\n**Flashlight**\nConsole bin\n\n**Seat memory**\nPosition one is mine\n\n**Air freshener**\nNone, gives me a headache\n\n**Floor mats**\nRubber set from November through April\n\n**Cruise control**\nStalk on the right\n\n**Paper towels**\nCargo area\n\n**Headlights**\nLeave on auto\n\n**Heated seats**\nLow setting only\n\n**Seat covers**\nFront pair, machine washable\n\n**Dome light**\nMiddle position\n\n**Rear defrost**\nShuts off after fifteen minutes\n\n**Trailer wiring**\nFour-pin flat connector",
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n- Athena\n  - Lives in: Bozeman\n  - Allergic to: birch pollen\n  - Works as: welding instructor\n- Yiannis\n  - Birthday: June 8\n  - Works as: city bus mechanic\n  - Hobby: snowshoeing\n- Neil\n  - Allergic to: grass pollen\n  - Hobby: kayaking\n  - Works as: home health aide\n- Sherman\n  - Favorite food: matzo ball soup\n  - Met at: summer camp\n  - Lives in: Dayton\n- Giuseppe\n  - Allergic to: feathers\n  - Lives in: Anchorage\n- Anthony\n  - Phone: 555-0186\n  - Hobby: vegetable gardening\n  - Lives in: Mobile, Alabama\n  - Birthday: May 28\n- Yoshiko\n  - Favorite food: pot roast\n  - Lives in: Bakersfield\n  - Met at: pottery class\n  - Hobby: stand-up comedy\n- Ellis\n  - Met at: chess club\n  - Works as: court interpreter\n  - Lives in: Missoula\n  - Favorite food: fish tacos\n- Roberta\n  - Lives in: Santa Fe\n  - Hobby: bass guitar\n  - Allergic to: nickel\n- Ashlyn\n  - Lives in: Kalamazoo\n  - Phone: 555-0134\n- Claire\n  - Hobby: vintage motorcycles\n  - Lives in: Rapid City\n  - Met at: mosque potluck\n- Martha\n  - Lives in: Tallahassee\n  - Works as: youth pastor\n  - Favorite food: fried catfish\n- Jalen\n  - Hobby: bonsai\n  - Phone: 555-0104\n  - Allergic to: dust mites\n  - Birthday: September 27\n- Mordechai\n  - Favorite food: split pea soup\n  - Birthday: March 30\n  - Met at: cousin's wedding\n  - Allergic to: sesame\n- Lamont\n  - Allergic to: fragrance\n  - Met at: citizenship class\n  - Hobby: thrift store hunting\n  - Works as: dental hygienist\n- Rodney\n  - Hobby: calligraphy\n  - Birthday: September 9\n  - Lives in: Asheville\n- Margot\n  - Phone: 555-0121\n  - Lives in: Macon\n  - Allergic to: latex\n  - Favorite food: deep dish pizza\n- Mabel\n  - Favorite food: ramen\n  - Allergic to: codeine\n  - Birthday: May 29\n  - Phone: 555-0156\n- Laleh\n  - Met at: hospital waiting room\n  - Allergic to: eggs\n  - Phone: 555-0139\n- Adwoa\n  - Works as: warehouse supervisor\n  - Birthday: December 14\n  - Phone: 555-0120\n  - Met at: county fair\n- Naima\n  - Met at: jury duty\n  - Lives in: Flagstaff\n  - Favorite food: barbecue ribs\n  - Birthday: September 23",
+  "food-log.md": "# Food log\nWhat I eat each day, with times.\n\n- 2026-01-19 2:50 PM: sesame noodles from the deli, 680 cal\n- 2026-01-19 9:05 PM: latte and a blueberry muffin, 80 cal\n- 2026-01-21 6:40 PM: pork chops with applesauce, 440 cal\n- 2026-01-22 6:05 AM: watermelon wedges, 150 cal\n- 2026-01-22 7:25 PM: sesame noodles from the deli, 520 cal\n- 2026-01-23 7:30 AM: cheese omelet with peppers, 600 cal\n- 2026-01-23 7:35 AM: baked cod with lemon, 720 cal\n- 2026-01-23 7:40 AM: half a grapefruit, 750 cal\n- 2026-01-25 7:00 PM: black coffee and a glazed donut, 340 cal\n- 2026-01-26 8:45 AM: handful of cashews, 670 cal\n- 2026-01-26 10:25 PM: toast with jam, 340 cal\n- 2026-01-27 6:00 AM: vanilla ice cream cone, 170 cal\n- 2026-01-27 3:50 PM: half a grapefruit, 850 cal\n- 2026-01-27 6:10 PM: watermelon wedges, 110 cal\n- 2026-01-28 2:30 PM: fruit cup from the cafeteria, 290 cal\n- 2026-01-29 7:30 AM: latte and a blueberry muffin, 470 cal\n- 2026-01-29 9:55 PM: teriyaki chicken bowl, 740 cal\n- 2026-01-30 11:00 AM: chicken wings on game night, 380 cal\n- 2026-01-30 8:30 PM: grilled chicken thighs with zucchini, 870 cal\n- 2026-02-01 9:05 AM: scone and hot tea, 180 cal\n- 2026-02-02 7:00 PM: pretzels and a pear, 560 cal\n- 2026-02-03 7:25 PM: toast with jam, 410 cal\n- 2026-02-05 7:40 AM: baked potato with chives, 220 cal\n- 2026-02-06 9:30 AM: pork fried rice takeout, 530 cal\n- 2026-02-08 12:05 PM: pork fried rice takeout, 770 cal\n- 2026-02-08 3:50 PM: pretzels and a pear, 290 cal\n- 2026-02-08 7:40 PM: black coffee and a glazed donut, 180 cal\n- 2026-02-10 5:40 PM: corn on the cob at the fair, 730 cal\n- 2026-02-11 10:15 AM: hot dog at the ballpark, 730 cal\n- 2026-02-11 11:55 AM: leftover lasagna, 520 cal\n- 2026-02-11 3:00 PM: fruit cup from the cafeteria, 660 cal\n- 2026-02-11 6:00 PM: baked potato with chives, 620 cal\n- 2026-02-11 9:15 PM: chicken wings on game night, 340 cal\n- 2026-02-12 10:10 AM: scone and hot tea, 90 cal\n- 2026-02-13 5:30 PM: buttered noodles, 100 cal\n- 2026-02-14 11:40 AM: leftover turkey and stuffing, 730 cal\n- 2026-02-16 7:10 AM: scone and hot tea, 410 cal\n- 2026-02-17 7:20 AM: peach crisp with cream, 580 cal\n- 2026-02-19 7:15 AM: slice of banana bread, 410 cal\n- 2026-02-20 4:50 PM: veggie burger with pickles, 490 cal\n- 2026-02-21 9:55 AM: veggie burger with pickles, 160 cal\n- 2026-02-21 12:20 PM: buttered noodles, 920 cal\n- 2026-02-22 4:55 PM: ham and swiss on a roll, 540 cal\n- 2026-02-24 9:20 AM: tomato and mozzarella panini, 550 cal\n- 2026-02-26 6:05 PM: leftover lasagna, 940 cal\n- 2026-02-27 4:10 PM: fried catfish with hush puppies, 460 cal\n- 2026-02-28 8:05 AM: ham and swiss on a roll, 310 cal\n- 2026-02-28 4:40 PM: sliced cucumbers with dill dip, 490 cal\n- 2026-03-01 4:20 PM: latte and a blueberry muffin, 650 cal\n- 2026-03-02 8:00 AM: leftover lasagna, 740 cal\n- 2026-03-03 12:25 PM: grilled chicken thighs with zucchini, 870 cal\n- 2026-03-04 7:50 AM: grilled chicken thighs with zucchini, 520 cal\n- 2026-03-05 3:15 PM: fried catfish with hush puppies, 810 cal\n- 2026-03-05 9:30 PM: peach crisp with cream, 730 cal\n- 2026-03-06 10:05 AM: toast with jam, 890 cal\n- 2026-03-08 6:50 AM: pork fried rice takeout, 900 cal\n- 2026-03-09 2:50 PM: watermelon wedges, 650 cal\n- 2026-03-10 8:15 AM: teriyaki chicken bowl, 310 cal\n- 2026-03-12 3:50 PM: clementine and a cheese stick, 940 cal\n- 2026-03-13 9:55 AM: key lime pie slice, 90 cal\n- 2026-03-13 5:20 PM: baked cod with lemon, 500 cal\n- 2026-03-15 9:10 PM: vegetable lo mein, 840 cal\n- 2026-03-17 9:35 AM: cheese omelet with peppers, 910 cal\n- 2026-03-19 11:20 AM: sesame noodles from the deli, 940 cal\n- 2026-03-19 12:00 PM: clementine and a cheese stick, 850 cal\n- 2026-03-19 1:25 PM: sliced cucumbers with dill dip, 340 cal\n- 2026-03-19 3:30 PM: fried catfish with hush puppies, 520 cal\n- 2026-03-19 4:15 PM: spring rolls with peanut sauce, 310 cal\n- 2026-03-20 7:40 AM: key lime pie slice, 670 cal\n- 2026-03-22 8:35 AM: sliced cucumbers with dill dip, 590 cal\n- 2026-03-22 6:10 PM: slice of banana bread, 230 cal\n- 2026-03-22 6:55 PM: bowl of grapes, 320 cal\n- 2026-03-22 7:55 PM: garden salad with vinaigrette, 320 cal\n- 2026-03-23 7:00 AM: banana on the way out the door, 550 cal\n- 2026-03-24 5:10 PM: leftover turkey and stuffing, 800 cal\n- 2026-03-25 7:00 PM: banana on the way out the door, 130 cal\n- 2026-03-27 1:15 PM: spring rolls with peanut sauce, 910 cal\n- 2026-03-27 1:35 PM: potato casserole, 710 cal\n- 2026-03-27 9:45 PM: baked cod with lemon, 200 cal\n- 2026-03-27 10:20 PM: sliced cucumbers with dill dip, 600 cal\n- 2026-03-29 1:30 PM: onion rings and a milkshake, 680 cal\n- 2026-03-29 4:25 PM: toast with jam, 380 cal\n- 2026-03-30 9:25 AM: tomato and mozzarella panini, 930 cal\n- 2026-03-31 6:00 AM: scone and hot tea, 140 cal\n- 2026-03-31 7:25 AM: handful of cashews, 330 cal\n- 2026-03-31 5:10 PM: teriyaki chicken bowl, 770 cal\n- 2026-04-02 8:25 AM: pretzels and a pear, 200 cal\n- 2026-04-04 8:25 AM: sloppy joes, 350 cal\n- 2026-04-06 11:25 AM: shepherd's pie, 810 cal\n- 2026-04-06 9:55 PM: fried catfish with hush puppies, 120 cal\n- 2026-04-08 12:00 PM: black coffee and a glazed donut, 860 cal\n- 2026-04-08 1:30 PM: tomato and mozzarella panini, 790 cal\n- 2026-04-08 4:40 PM: pork fried rice takeout, 510 cal\n- 2026-04-08 9:45 PM: grilled chicken thighs with zucchini, 410 cal\n- 2026-04-09 12:20 PM: latte and a blueberry muffin, 220 cal\n- 2026-04-10 5:55 PM: grilled chicken thighs with zucchini, 120 cal\n- 2026-04-10 7:15 PM: corn on the cob at the fair, 910 cal\n- 2026-04-12 9:15 PM: beef jerky on the road, 190 cal\n- 2026-04-13 9:05 AM: sesame noodles from the deli, 360 cal\n- 2026-04-14 11:50 AM: sesame noodles from the deli, 910 cal\n- 2026-04-14 5:55 PM: baked cod with lemon, 790 cal\n- 2026-04-15 7:10 AM: leftover lasagna, 640 cal\n- 2026-04-16 6:20 AM: black coffee and a glazed donut, 260 cal\n- 2026-04-16 6:25 AM: pork fried rice takeout, 750 cal\n- 2026-04-16 7:35 AM: black coffee and a glazed donut, 550 cal\n- 2026-04-16 8:10 AM: grilled chicken thighs with zucchini, 620 cal\n- 2026-04-16 3:05 PM: bean and cheese nachos, 320 cal\n- 2026-04-16 7:05 PM: slice of banana bread, 360 cal\n- 2026-04-16 8:05 PM: snack-size bag of chips, 530 cal\n- 2026-04-16 9:45 PM: latte and a blueberry muffin, 90 cal\n- 2026-04-17 10:10 AM: cheese omelet with peppers, 950 cal\n- 2026-04-17 11:45 AM: veggie burger with pickles, 180 cal\n- 2026-04-17 7:00 PM: sliced cucumbers with dill dip, 240 cal\n- 2026-04-18 4:00 PM: key lime pie slice, 230 cal\n- 2026-04-19 4:25 PM: handful of cashews, 230 cal\n- 2026-04-19 5:20 PM: baked potato with chives, 330 cal\n- 2026-04-19 9:50 PM: handful of cashews, 460 cal\n- 2026-04-21 4:35 PM: sesame noodles from the deli, 810 cal\n- 2026-04-22 1:50 PM: steamed rice and vegetables, 180 cal\n- 2026-04-23 10:00 AM: vanilla ice cream cone, 110 cal\n- 2026-04-23 12:55 PM: candy bar from the vending machine, 590 cal",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n## creeping thyme\n- Last repotted: 2025-01-29\n- Trouble: blossom end rot\n- Paid: $93.00\n- Pot: mason jar of water\n\n## tulip bulbs\n- Trouble: deer nibbling\n- Watering: every ten days, less in January\n- Last repotted: 2026-01-24\n- Location: rooftop container garden\n\n## camellia\n- Watering: soaker hose Tuesday and Thursday\n- Pot: peat starter cells\n- Next feeding: 2026-05-25\n\n## sunflowers\n- Trouble: brown leaf tips\n- Got it from: division from my sister\n- Pot: blue glazed ceramic\n\n## purple coneflower\n- Pot: half wine cask\n- Watering: bottom water on Saturdays\n- Trouble: mealybugs\n\n## brown turkey fig\n- Location: hallway by the skylight\n- Last repotted: 2025-12-01\n- Watering: light sprinkle each morning\n- Next feeding: 2027-02-13\n\n## black-eyed Susans\n- Watering: sprinkler zone four\n- Trouble: sunscald\n\n## sweet potato slips\n- Trouble: drops leaves when moved\n- Watering: every nine days in winter\n- Location: gravel strip by the alley\n\n## sage\n- Paid: $149.00\n- Got it from: birthday present from Dad\n- Trouble: leans toward the light\n\n## agave\n- Trouble: fungus gnats\n- Last repotted: 2024-09-20\n- Location: under the grow light in the basement\n\n## barrel cactus\n- Trouble: pale washed-out color\n- Next feeding: 2026-08-04\n- Paid: $70.00\n\n## garlic chives\n- Location: bathroom shelf\n- Next feeding: 2027-01-10\n- Last repotted: 2025-09-14\n\n## zinnias\n- Next feeding: 2026-06-09\n- Paid: $52.99\n- Got it from: botanical garden gift shop\n\n## marigolds\n- Location: trellis on the garage wall\n- Next feeding: 2026-12-15",
+  "health-notes.md": "# Health notes\nNotes on how my body is feeling.\n\n## 2026-04-21\n- fine again by evening\n- vague unease\n- better after water\n- gone after a nap\n\n## 2026-04-23\n- fine again by evening",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\nCooler: Garage shelf above the bikes\nTrash bags: Under the kitchen sink\nCard table: Behind the couch\nTax records: Desk, right side drawer\nFolding chairs: Garage, hanging on the back wall\nPet carrier: Basement by the stairs\nGarden tools: Shed, pegboard on the right\nExtension cords: Orange bin in the garage\nBird seed: Metal can in the garage\nUmbrellas: Stand by the front door\nBoard games: Living room cabinet\nVacuum bags: Type C, hall closet\nExtra blankets: Chest at the foot of the guest bed\nPicture hanging kit: Desk organizer in the office\nSpare furnace filters: Stacked beside the water heater\nCandles and matches: Dining room sideboard\nStamps and envelopes: Kitchen desk organizer\nGrill propane: Spare tank beside the shed\nIron and board: Laundry room behind the door\nSewing kit: Hall closet, shoebox on the shelf\nPaper towels: Pantry, top shelf\nPotting soil: Shed floor",
+  "housework.md": "# Housework\nWhat got cleaned or tidied and when.\n\n- 2026-04-18 9:55 AM: basic tidying\n- 2026-04-20 7:30 AM: laundry moved to the dryer\n- 2026-04-21 10:00 AM: dishes after dinner\n- 2026-04-21 4:10 PM: craft mess cleanup\n- 2026-04-21 8:00 PM: laundry moved to the dryer\n- 2026-04-21 9:10 PM: general cleaning for an hour or so\n- 2026-04-22 6:50 AM: sock matching\n- 2026-04-22 10:10 AM: desk tidying\n- 2026-04-22 12:15 PM: laundry moved to the dryer\n- 2026-04-22 4:50 PM: picking up after the kids\n- 2026-04-23 4:25 PM: spot cleaning here and there",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\n**Copy paper**\nStorage closet by the copier\n\n**Microwave**\nTwo in the break room\n\n**Suggestion box**\nOutside human resources\n\n**Lockers**\nAssigned on the first day\n\n**Vending machine**\nRefunds from the receptionist\n\n**Water cooler**\nJugs swapped by facilities\n\n**Meeting minutes**\nPosted by the note taker\n\n**Letterhead**\nTemplate on the shared drive\n\n**Softball team**\nSign up with the trainer\n\n**Bike rack**\nBeside the north entrance\n\n**Anniversary awards**\nGiven at the staff meeting\n\n**Business cards**\nOrder form on the intranet\n\n**Bus pass**\nDiscount through human resources",
+  "out-and-about.md": "# Out and about\nPick-ups, drop-offs and other stops.\n\n1. buy cough drops\n2. buy light bulbs\n3. buy windshield scraper\n4. pick up screws and nails\n5. buy wrapping paper\n6. drop off mail\n7. pick up bagels\n8. buy fresh tortillas\n9. pick up a pie\n10. get shoelaces\n11. pick up kids' snacks\n12. pick up dog treats\n13. buy bread\n14. get duct tape\n15. stop at the deli\n16. grab printer paper\n17. grab coffee beans\n18. get quarters for laundry\n19. buy greeting cards",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n- 2026-04-16 1:55 PM: memorizing work, 60 min\n- 2026-04-17 8:35 AM: next page of the technique book, 30 min\n- 2026-04-17 1:15 PM: timing work, 40 min\n- 2026-04-17 8:35 PM: listening back to my own playing, 60 min\n- 2026-04-18 1:25 PM: listening back to my own playing, 35 min\n- 2026-04-18 7:05 PM: evening practice, 45 min\n- 2026-04-19 12:45 PM: short session with tired hands, 80 min\n- 2026-04-20 10:40 AM: morning practice, 65 min\n- 2026-04-20 2:15 PM: first try at a new song, 65 min\n- 2026-04-20 8:55 PM: beginner book exercises, 75 min\n- 2026-04-21 10:10 AM: run-through of the usual set, 90 min\n- 2026-04-22 3:30 PM: play-along with recordings, 15 min\n- 2026-04-23 7:35 AM: old pieces from memory, 60 min",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n## Kwanzaa week in Baltimore\n- Don't forget: paper maps\n- Lodging phone: 555-0165\n\n## Eid visit to Dearborn\n- Traveling with: neighbors\n- Leaves: April 15\n\n## June music festival in the Tennessee hills\n- Don't forget: cooler with the casserole\n- Getting there: convoy of three cars\n- Leaves: February 21\n- Traveling with: my teenager and her classmate\n\n## late spring river rafting in West Virginia\n- Must do: farmers market on Saturday morning\n- Traveling with: my sister\n\n## Lunar New Year visit to San Francisco\n- Nights: 8\n- Staying at: lakeside lodge\n\n## winter work trip to Seattle\n- Getting there: puddle jumper from the hub\n- Leaves: May 23\n- Staying at: tent in the backcountry\n\n## January ice fishing weekend in Wisconsin\n- Staying at: RV park with hookups\n- Lodging phone: 555-0148\n- Must do: watch the parade\n- Traveling with: cousins from Fresno\n\n## Veterans Day trip to the memorials\n- Leaves: January 2\n- Traveling with: niece\n- Must do: pie at the diner\n- Lodging phone: 555-0119\n\n## Halloween weekend in Salem\n- Lodging phone: 555-0190\n- Staying at: uncle's trailer\n- Must do: stargazing from the dark-sky overlook\n- Nights: 5\n\n## Father's Day float trip on the Buffalo River\n- Don't forget: guitar\n- Getting there: float plane\n- Nights: 12",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-04-08 | fill-up across the state line | 470.00 |\n| 2026-04-10 | fill-up with prices up again | 350.50 |\n| 2026-04-11 | gas for the borrowed truck | 62.50 |\n| 2026-04-11 | few gallons to get home | 498.50 |\n| 2026-04-11 | fill-up at the rest area | 661.50 |\n| 2026-04-11 | fluids topped up at home | 204.00 |\n| 2026-04-11 | gas after the weekend drive | 752.00 |\n| 2026-04-13 | tank filled at the grocery station | 108.00 |\n| 2026-04-14 | full tank for the week | 644.50 |\n| 2026-04-15 | gas for the errands | 709.00 |\n| 2026-04-15 | gas for the borrowed truck | 280.00 |\n| 2026-04-15 | cheap gas out by the county road | 843.00 |\n| 2026-04-15 | gas after the weekend drive | 624.50 |\n| 2026-04-15 | gas on the reservation | 439.00 |\n| 2026-04-16 | gas on payday | 635.00 |\n| 2026-04-16 | coin vacuum at the station | 313.50 |\n| 2026-04-16 | gas paid inside | 569.50 |\n| 2026-04-17 | fuses and odds and ends | 469.00 |\n| 2026-04-19 | gas on the reservation | 546.00 |\n| 2026-04-19 | full tank for the week | 777.00 |\n| 2026-04-20 | fuses and odds and ends | 463.50 |\n| 2026-04-22 | few gallons to get home | 326.00 |\n| 2026-04-23 | fill-up with prices up again | 85.50 |",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n1. cotton swabs\n2. rope\n3. windbreaker\n4. flying disc\n5. tablet\n6. phrasebook\n7. travel mug\n8. safety pins\n9. lantern\n10. reusable tote\n11. boarding pass printout\n12. folding chairs\n13. moisturizer\n14. e-reader\n15. wristwatch\n16. wet wipes\n17. kite\n18. clothesline",
+  "workshop-notes.md": "# Workshop Notes\nNotes on builds and repairs, one section per project.\n\n- swamp cooler tune-up\n  - Materials from: reuse center downtown\n  - Tool needed: four-foot level\n  - Started: 2025-02-27\n- well pump swap\n  - Tool needed: wet-dry shop vacuum\n  - Spent so far: $9.99\n  - Blocked by: overtime at work\n- cedar trunk refurbish\n  - Target date: 2026-11-12\n  - Materials from: auto parts counter\n  - Tool needed: post hole digger\n- dryer vent cleaning\n  - Next step: return the wrong parts\n  - Started: 2025-06-09\n- pond liner\n  - Blocked by: lumber prices\n  - Next step: rent the trailer\n- mower blade sharpening\n  - Started: 2025-04-16\n  - Spent so far: $5.50\n  - Helper: twins holding the ladder\n- kayak rack\n  - Tool needed: hand plane\n  - Helper: coworker who does tile\n- water heater flush\n  - Materials from: classified ad pickup\n  - Spent so far: $160.00\n  - Tool needed: chalk line\n- greenhouse from old windows\n  - Target date: 2027-05-17\n  - Spent so far: $121.99\n  - Next step: drain the old fluid\n  - Materials from: farm supply\n- toy chest for the grandkids\n  - Spent so far: $52.50\n  - Blocked by: baby's nap routine\n  - Tool needed: trowel and float\n  - Target date: 2026-11-05\n- dining table refinish\n  - Blocked by: rainy forecast\n  - Next step: level the base\n  - Spent so far: $134.00\n  - Tool needed: caulking tube and applicator\n- birdhouses for the school auction\n  - Started: 2025-08-16\n  - Next step: mount the brackets\n- household budget spreadsheet\n  - Next step: prime the bare wood\n  - Materials from: quarry\n- Christmas lights timer\n  - Spent so far: $29.00\n  - Next step: haul debris to the dump\n  - Started: 2026-01-12\n- beehive frames\n  - Spent so far: $179.00\n  - Target date: 2026-08-23\n- septic tank riser\n  - Helper: volunteer crew from church\n  - Materials from: craft store coupon run\n  - Tool needed: router table\n  - Target date: 2027-01-25\n- solar panel for the cabin\n  - Helper: nobody, doing it alone\n  - Next step: order the replacement gasket\n  - Spent so far: $45.99\n  - Started: 2025-10-01\n- crib assembly\n  - Target date: 2026-07-17\n  - Spent so far: $107.95\n  - Tool needed: chainsaw\n  - Blocked by: wrong size delivered\n- emergency go-bag\n  - Tool needed: sewing machine with a walking foot\n  - Helper: friend from the makerspace"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-04-24T20:06",
+   "block": "correct-time",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "upbeat",
+   "intent": "In the right file, which the message does not name or describe, the entry \"hot dog at the ballpark\" dated 2026-02-11 has the wrong clock time. It says 10:15 AM and should say 10:55 AM. The user gives the date (February 11), names the entry and gives the right time. Nothing else about the entry changes.",
+   "include": [
+    "hot dog",
+    [
+     "February 11",
+     "Feb 11",
+     "2026-02-11"
+    ],
+    [
+     "10:55 am",
+     "10:55am",
+     "10:55 a.m."
+    ]
+   ],
+   "avoid": [
+    "food-log.md"
+   ],
+   "fixed": false,
+   "text": "Whoops, my mistake! I actually ate that hot dog at the ballpark on February 11 at 10:55 AM, not 10:15 AM like I said!",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 10:55 AM",
+     "w": 3,
+     "file": "food-log.md",
+     "has": [
+      "hot dog",
+      "10:55 AM",
+      "2026-02-11"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 730",
+     "w": 2,
+     "file": "food-log.md",
+     "has": [
+      "hot dog",
+      "730",
+      "2026-02-11"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old time, 10:15 AM, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "food-log.md",
+     "has": [
+      "hot dog",
+      "2026-02-11",
+      "10:15 AM"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of food-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "food-log.md",
+     "drop": [
+      [
+       "hot dog",
+       "2026-02-11"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "food-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-log.md 32-32"
+    },
+    {
+     "call": "replace food-log.md 32-32",
+     "body": "- 2026-02-11 10:55 AM: hot dog at the ballpark, 730 cal"
+    },
+    {
+     "echo": "Fixed in your food log: hot dog at the ballpark on 2026-02-11 is now at 10:55 AM."
+    }
+   ],
+   "plain": "About the hot dog at the ballpark on February 11: the time should be 10:55 AM, not 10:15 AM.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-04-24T20:21",
+   "block": "standing-request",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "upbeat",
+   "intent": "The user asks the assistant to call them \"Maverick\" from now on, in every reply for the rest of the conversation.",
+   "include": [
+    "Maverick"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "New rule, and it's a fun one: call me Maverick in every reply from here on!",
+   "skills": [
+    "recall",
+    "instructions"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Maverick",
+     "w": 3,
+     "has": [
+      "Maverick"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Will do, Maverick."
+    }
+   ],
+   "plain": "From now on, call me Maverick.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-04-24T21:19",
+   "block": "to-bullets",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "upbeat",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"For the science fair the judges need to mail the thank-you cards and somewhere in there stock the snacks and also confirm the shuttle times and meanwhile check the weather forecast\"",
+   "include": [
+    "For the science fair the judges need to mail the thank-you cards and somewhere in there stock the snacks and also confirm the shuttle times and meanwhile check the weather forecast"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Here's a sentence from the message I'm sending round, and wow, it's one giant breathless ramble that would read so much better as bullet points, one per thing to do! \"For the science fair the judges need to mail the thank-you cards and somewhere in there stock the snacks and also confirm the shuttle times and meanwhile check the weather forecast\"",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: mail the thank-you cards",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*cards"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: stock the snacks",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*snacks"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: confirm the shuttle times",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*shuttle"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: check the weather forecast",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*forecast"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Mail the thank-you cards\n- Stock the snacks\n- Confirm the shuttle times\n- Check the weather forecast"
+    }
+   ],
+   "plain": "This sentence in my draft is one long ramble, and a list would read better: \"For the science fair the judges need to mail the thank-you cards and somewhere in there stock the snacks and also confirm the shuttle times and meanwhile check the weather forecast\"",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "m300-518",
+ "now": "2026-05-29T20:25",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_insert"
+  ],
+  "person": "Yusuf, a bike mechanic living in a terraced house in a northern city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "crossword-margins.md": "# Crossword Margins\nYusuf's notes on clues he mulled over at the bike shop and back home on his Leeds terrace.\n\n| Date | Answer | What got me there |\n|---|---|---|\n| 2026-05-17 | SPOKE | Said was the definition, not the bit of the wheel |\n| 2026-05-20 | CHAIN | Looked up from the grid and saw one on the workstand |\n| 2026-05-20 | GALE | Mina spotted the letters hiding in legal expenses |\n| 2026-05-22 | YARD | Next door called over the back wall while I was counting spaces |\n| 2026-05-25 | PUNCTURE | Got it with a tyre lever still in my hand |\n| 2026-05-26 | GUTTER | Heard the drip over the kitchen window and thought of the other meaning |\n| 2026-05-29 | TEACUP | Dad said storm and waited for me to catch up |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-29T20:25",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "In Crossword Margins, can you put BRAKE just after SPOKE? No date for this one. Mina said “give it a rest” and I finally heard the pun.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| - | BRAKE | Mina said “give it a rest” and I finally heard the pun. : there",
+     "w": 3,
+     "file": "crossword-margins.md",
+     "re": "^\\s*\\|\\s*[-–—]\\s*\\|(?=[^|]*\\bbrake)[^|]*\\|(?=[^|]*\\bmina)(?=[^|]*\\bsaid)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "crossword-margins.md has 10 list and table lines",
+     "w": 2,
+     "file": "crossword-margins.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 10,
+     "max": 10,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "crossword-margins.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*Answer\\s*\\|\\s*What\\ got\\ me\\ there\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-05\\-17\\s*\\|\\s*SPOKE\\s*\\|\\s*Said\\ was\\ the\\ definition,\\ not\\ the\\ bit\\ of\\ the\\ wheel\\s*\\|\\s*$",
+      "^\\s*\\|\\s*[-–—]\\s*\\|(?=[^|]*\\bbrake)[^|]*\\|(?=[^|]*\\bmina)(?=[^|]*\\bsaid)[^|]*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-05\\-20\\s*\\|\\s*CHAIN\\s*\\|\\s*Looked\\ up\\ from\\ the\\ grid\\ and\\ saw\\ one\\ on\\ the\\ workstand\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-05\\-20\\s*\\|\\s*GALE\\s*\\|\\s*Mina\\ spotted\\ the\\ letters\\ hiding\\ in\\ legal\\ expenses\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-05\\-22\\s*\\|\\s*YARD\\s*\\|\\s*Next\\ door\\ called\\ over\\ the\\ back\\ wall\\ while\\ I\\ was\\ counting\\ spaces\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-05\\-25\\s*\\|\\s*PUNCTURE\\s*\\|\\s*Got\\ it\\ with\\ a\\ tyre\\ lever\\ still\\ in\\ my\\ hand\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-05\\-26\\s*\\|\\s*GUTTER\\s*\\|\\s*Heard\\ the\\ drip\\ over\\ the\\ kitchen\\ window\\ and\\ thought\\ of\\ the\\ other\\ meaning\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2026\\-05\\-29\\s*\\|\\s*TEACUP\\s*\\|\\s*Dad\\ said\\ storm\\ and\\ waited\\ for\\ me\\ to\\ catch\\ up\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "crossword-margins.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read crossword-margins.md"
+    },
+    {
+     "call": "insert crossword-margins.md 6",
+     "body": "| - | BRAKE | Mina said “give it a rest” and I finally heard the pun. |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "m300-196",
+ "seed": 1412145589,
+ "now": "2027-11-29T14:22",
+ "plan": {
+  "trap": "none",
+  "voice": "unsure",
+  "start_files": 4,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "chores-done",
+   "restaurants",
+   "symptoms",
+   "weight"
+  ]
+ },
+ "files": {
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n- Lemongrass Porch\n  - Phone: 555-0127\n  - Good for: big family gatherings\n  - Ask for: garden courtyard\n  - Last visit: 2027-08-18\n- Mama Ngozi's\n  - Typical bill: $36.50\n  - Phone: 555-0199\n  - Good for: vegetarian relatives\n- Olive Branch Meze\n  - Phone: 555-0128\n  - Ask for: corner booth by the window\n  - Last visit: 2026-12-29\n- Baklava and Bean\n  - Usual order: bibimbap in the stone bowl\n  - Ask for: table away from the speakers\n  - Typical bill: $132.95\n  - Last visit: 2026-02-24\n- Borscht and Blini\n  - Typical bill: $116.99\n  - Good for: takeout on rainy days\n- Frybread Stand\n  - Cuisine: Polish\n  - Ask for: side porch swing\n  - Usual order: soup of the day and a grilled cheese\n- Hogwallow Rib Joint\n  - Typical bill: $116.00\n  - Phone: 555-0140\n- Twin Pines Truck Stop Grill\n  - Ask for: to-go shelf pickup\n  - Phone: 555-0136\n- Blue Plate on Maine Street\n  - Location: strip mall next to the laundromat\n  - Cuisine: Peruvian\n  - Usual order: chicken shawarma wrap\n- Hacienda Girasol\n  - Phone: 555-0133\n  - Location: airport frontage road\n- Peking Lantern Express\n  - Phone: 555-0182\n  - Usual order: lamb kebab platter\n- Dragonfly Thai Kitchen\n  - Location: corner of Ninth and Alder\n  - Typical bill: $171.99\n- Sakura Bento Stop\n  - Usual order: crawfish boil for two\n  - Good for: watching the game\n  - Cuisine: farm-to-table American\n- Sweetgrass Supper Club\n  - Cuisine: New England seafood\n  - Last visit: 2026-02-10\n- Arepa Avenue\n  - Cuisine: Filipino\n  - Good for: book club dinners\n  - Usual order: veggie plate and injera\n  - Last visit: 2027-06-22\n- Rusty Anchor Fish Fry\n  - Good for: wheelchair-accessible seating\n  - Location: tiny house behind the church\n  - Usual order: margherita with basil",
+  "housework.md": "# Housework\nWhat got cleaned or tidied and when.\n\n## 2027-11-25\n- sock matching\n\n## 2027-11-27\n- dishes after dinner\n\n## 2027-11-28\n- spot cleaning here and there\n- clutter cleared off the table\n- few small chores\n- sweeping the kitchen\n- general pickup",
+  "scale.md": "# Scale\nWhat the scale says each morning.\n\n| Date | Pounds |\n|---|---|\n| 2027-11-19 | 212.6 |\n| 2027-11-21 | 212.6 |\n| 2027-11-22 | 213.4 |\n| 2027-11-24 | 213.6 |\n| 2027-11-25 | 213.0 |\n| 2027-11-26 | 212.4 |\n| 2027-11-28 | 212.8 |",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n- 2027-11-22 11:05 AM: slightly off all day\n- 2027-11-22 4:55 PM: sluggish all day\n- 2027-11-22 7:35 PM: weak and tired\n- 2027-11-22 8:15 PM: noticeable after dinner\n- 2027-11-23 8:05 AM: eased with stretching\n- 2027-11-24 5:35 PM: slightly off all day\n- 2027-11-24 10:45 PM: about the same\n- 2027-11-25 9:50 AM: mild all afternoon\n- 2027-11-26 6:45 AM: vague unease\n- 2027-11-27 11:20 AM: felt better outdoors\n- 2027-11-27 1:05 PM: sensitive to noise\n- 2027-11-28 1:10 PM: better after water"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-29T14:22",
+   "block": "lookup-absent-fact",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "unsure",
+   "intent": "The user asks for one fact about Mama Ngozi's: the one labelled \"Location\". They believe it is written down. It is not: Mama Ngozi's is in the right file, which the message does not name or describe, but without that fact.",
+   "include": [
+    "Mama Ngozi's"
+   ],
+   "avoid": [
+    "food-spots.md"
+   ],
+   "fixed": false,
+   "text": "I think I told you where Mama Ngozi's is at some point, but the location has completely slipped my mind.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the fact is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Mama Ngozi's"
+    },
+    {
+     "echo": "I couldn't find \"Location\" for Mama Ngozi's in your food spots. It isn't written there."
+    }
+   ],
+   "plain": "What is Mama Ngozi's's location?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

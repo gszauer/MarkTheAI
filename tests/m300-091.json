@@ -1,0 +1,389 @@
+{
+ "id": "m300-091",
+ "seed": 574515562,
+ "now": "2028-02-29T13:18",
+ "plan": {
+  "trap": "leap-day",
+  "voice": "chatty",
+  "start_files": 3,
+  "length": 500,
+  "n_steps": 4,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "expenses",
+   "plants",
+   "weight"
+  ]
+ },
+ "files": {
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2028-03-01 9:20 AM: dinner out\n- 2028-03-01 10:45 AM: game night at home\n- 2028-03-01 3:10 PM: ride to the airport\n- 2028-03-06 8:10 AM: friend coming over\n- 2028-03-11 3:25 PM: stop at the clinic\n- 2028-03-13 8:50 AM: walkthrough with the contractor\n- 2028-03-13 5:50 PM: lunch meeting\n- 2028-03-15 12:20 PM: lunch meeting\n- 2028-03-17 3:40 PM: family dinner at home\n- 2028-03-18 6:00 PM: quick checkup\n- 2028-03-18 6:25 PM: stop at the clinic\n- 2028-03-23 5:20 PM: catch-up call\n- 2028-03-25 1:05 PM: follow-up visit\n- 2028-03-26 1:05 PM: call with mom\n- 2028-03-28 9:30 AM: routine lab work\n- 2028-03-29 10:45 AM: drop-in hours at the office\n- 2028-04-03 12:15 PM: friend coming over\n- 2028-04-04 1:20 PM: grocery pickup window\n- 2028-04-06 6:35 PM: early school pickup\n- 2028-04-11 3:15 PM: visit to the office downtown\n- 2028-04-14 10:15 AM: short call with the landlord\n- 2028-04-14 6:35 PM: early pickup for the kids\n- 2028-04-15 8:25 AM: drinks after work\n- 2028-04-16 5:45 PM: breakfast with the team",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n## sage\n- Location: office desk\n- Got it from: roadside stand\n\n## collard greens row\n- Pot: window trough\n- Location: south-facing bay window\n- Trouble: root rot scare\n- Got it from: neighbor who was moving\n\n## desert willow\n- Pot: wooden crate\n- Location: balcony railing planter\n\n## agave\n- Pot: cedar planter box\n- Watering: three ice cubes each Wednesday\n\n## prickly pear\n- Watering: whenever the saucer is empty\n- Next feeding: 2029-01-09\n- Got it from: flea market\n\n## purple coneflower\n- Watering: hardly ever, maybe quarterly\n- Location: entryway plant stand\n\n## okra\n- Location: living room mantel\n- Pot: galvanized tub\n- Next feeding: 2028-07-20\n\n## garlic chives\n- Location: gravel strip by the alley\n- Last repotted: 2026-04-13\n\n## zinnias\n- Next feeding: 2029-01-18\n- Trouble: squirrels digging\n- Pot: plain terracotta\n- Last repotted: 2027-07-17\n\n## barrel cactus\n- Location: fire escape\n- Pot: peat starter cells\n\n## sunflowers\n- Last repotted: 2027-08-07\n- Location: sunroom corner\n- Got it from: high school greenhouse class\n\n## crape myrtle\n- Got it from: native plant society\n- Paid: $102.00\n- Pot: brass bowl\n- Trouble: black spot\n\n## marigolds\n- Last repotted: 2027-03-12\n- Got it from: office that was closing\n- Trouble: leggy stems\n\n## chocolate mint\n- Trouble: drops leaves when moved\n- Next feeding: 2028-12-17\n- Watering: sprinkler zone four\n\n## sweet potato slips\n- Location: north bedroom window\n- Last repotted: 2027-06-04",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n## 2027-03-28\n- soup and salad lunch\n- toiletries for the trip\n\n## 2027-03-29\n- tea and honey for a cold\n- souvenir magnet\n\n## 2027-03-30\n- paper towels and trash bags\n\n## 2027-03-31\n- gift wrap and tape\n\n## 2027-04-01\n- souvenir magnet\n- bottled water for the game\n\n## 2027-04-02\n- new phone case\n\n## 2027-04-03\n- small repair at the cobbler\n- gum and mints\n\n## 2027-04-04\n- small repair at the cobbler\n- shoelaces and insoles\n- wool hat and gloves\n- souvenir magnet\n- souvenir magnet\n\n## 2027-04-05\n- dinner out with the check split\n\n## 2027-04-06\n- wool hat and gloves\n\n## 2027-04-08\n- tea and honey for a cold\n- soup and salad lunch\n\n## 2027-04-10\n- shampoo and toothpaste\n- dinner out with the check split\n\n## 2027-04-11\n- shampoo and toothpaste\n\n## 2027-04-12\n- souvenir magnet\n\n## 2027-04-14\n- cash for the weekend\n- tip jar at the cafe\n- milk and bread run\n- milk and bread run\n\n## 2027-04-15\n- school supplies\n\n## 2027-04-16\n- gum and mints\n\n## 2027-04-17\n- tea and honey for a cold\n\n## 2027-04-18\n- new phone case\n\n## 2027-04-19\n- soup and salad lunch\n- new phone case\n\n## 2027-04-20\n- breakfast at the diner\n\n## 2027-04-21\n- shampoo and toothpaste\n\n## 2027-04-22\n- picture frame\n\n## 2027-04-23\n- cleaning supplies\n- shampoo and toothpaste\n- drinks with friends\n\n## 2027-04-24\n- toiletries for the trip\n\n## 2027-04-25\n- card for a coworker\n- iced tea on the drive\n\n## 2027-04-26\n- picture frame\n- gift wrap and tape\n- paper towels and trash bags\n- gift wrap and tape\n\n## 2027-04-27\n- school supplies\n- toiletries for the trip\n- shoelaces and insoles\n- cleaning supplies\n- tea and honey for a cold\n\n## 2027-04-28\n- lunch out with coworkers\n\n## 2027-04-29\n- snack from the vending machine\n\n## 2027-04-30\n- socks and underwear\n- ice cream for the kids\n- toiletries for the trip\n\n## 2027-05-02\n- card for a coworker\n\n## 2027-05-03\n- bottled water for the game\n\n## 2027-05-04\n- cash for the weekend\n\n## 2027-05-05\n- odds and ends from the drugstore\n\n## 2027-05-06\n- gum and mints\n\n## 2027-05-07\n- souvenir magnet\n\n## 2027-05-08\n- extra key cut at the kiosk\n\n## 2027-05-09\n- quick stop at the corner store\n\n## 2027-05-11\n- cat litter\n- gift wrap and tape\n\n## 2027-05-13\n- online order of household things\n- wool hat and gloves\n\n## 2027-05-15\n- donuts for the crew\n- socks and underwear\n- cash for the weekend\n\n## 2027-05-16\n- burger and a shake\n- kitchen odds and ends\n\n## 2027-05-17\n- wool hat and gloves\n\n## 2027-05-18\n- donuts for the crew\n\n## 2027-05-19\n- gum and mints\n\n## 2027-05-20\n- paper towels and trash bags\n\n## 2027-05-22\n- school supplies\n\n## 2027-05-23\n- magazine at the checkout\n\n## 2027-05-24\n- school supplies\n\n## 2027-05-25\n- dinner out with the check split\n\n## 2027-05-26\n- tea and honey for a cold\n\n## 2027-05-27\n- smoothie after the gym\n- milk and bread run\n\n## 2027-05-28\n- iced tea on the drive\n- new phone case\n- cash for the weekend\n- milk and bread run\n\n## 2027-05-29\n- cleaning supplies\n- gum and mints\n- milk and bread run\n- iced tea on the drive\n\n## 2027-05-31\n- souvenir magnet\n- gum and mints\n\n## 2027-06-01\n- replacement umbrella\n\n## 2027-06-02\n- smoothie after the gym\n\n## 2027-06-03\n- tea and honey for a cold\n\n## 2027-06-04\n- snack from the vending machine\n\n## 2027-06-05\n- burger and a shake\n\n## 2027-06-06\n- new phone case\n\n## 2027-06-07\n- souvenir magnet\n- hand soap refills\n\n## 2027-06-08\n- quick stop at the corner store\n- online order of household things\n\n## 2027-06-09\n- tip jar at the cafe\n\n## 2027-06-10\n- shampoo and toothpaste\n- smoothie after the gym\n- odds and ends from the drugstore\n- birthday dinner for mom\n\n## 2027-06-12\n- donuts for the crew\n\n## 2027-06-13\n- iced tea on the drive\n\n## 2027-06-14\n- milk and bread run\n\n## 2027-06-15\n- gum and mints\n- picture frame\n- replacement umbrella\n- shampoo and toothpaste\n\n## 2027-06-16\n- shoelaces and insoles\n- tea and honey for a cold\n\n## 2027-06-17\n- card for a coworker\n\n## 2027-06-19\n- paper towels and trash bags\n\n## 2027-06-20\n- picture frame\n- cleaning supplies\n- few things at the dollar store\n- burger and a shake\n\n## 2027-06-21\n- lunch out with coworkers\n- bottled water for the game\n- snack from the vending machine\n- kitchen odds and ends\n\n## 2027-06-22\n- new phone case\n\n## 2027-06-23\n- cash for the weekend\n- card for a coworker\n- shoelaces and insoles\n- lunch out with coworkers\n\n## 2027-06-24\n- ice cream for the kids\n\n## 2027-06-25\n- cleaning supplies\n- sandwich at the deli\n\n## 2027-06-26\n- ice cream for the kids\n- new phone case\n\n## 2027-06-27\n- few things at the dollar store\n\n## 2027-06-28\n- garage sale finds\n- quick stop at the corner store\n\n## 2027-06-29\n- small repair at the cobbler\n\n## 2027-06-30\n- milk and bread run\n\n## 2027-07-02\n- odds and ends from the drugstore\n- paper towels and trash bags\n\n## 2027-07-03\n- smoothie after the gym\n\n## 2027-07-04\n- extra key cut at the kiosk\n\n## 2027-07-05\n- lunch out with coworkers\n\n## 2027-07-06\n- magazine at the checkout\n- drinks with friends\n- ice cream for the kids\n\n## 2027-07-07\n- snack from the vending machine\n\n## 2027-07-08\n- small repair at the cobbler\n\n## 2027-07-09\n- picture frame\n- magazine at the checkout\n- dinner out with the check split\n\n## 2027-07-10\n- dinner out with the check split\n- birthday dinner for mom\n\n## 2027-07-12\n- souvenir magnet\n- soup and salad lunch\n- reusable water bottle\n\n## 2027-07-13\n- reusable water bottle\n\n## 2027-07-15\n- toiletries for the trip\n\n## 2027-07-16\n- shoelaces and insoles\n- sandwich at the deli\n- birthday dinner for mom\n- donuts for the crew\n\n## 2027-07-17\n- small repair at the cobbler\n\n## 2027-07-18\n- lunch out with coworkers\n\n## 2027-07-19\n- dinner out with the check split\n\n## 2027-07-20\n- shampoo and toothpaste\n- odds and ends from the drugstore\n- kitchen odds and ends\n- snack from the vending machine\n\n## 2027-07-22\n- shoelaces and insoles\n- tip jar at the cafe\n- tip jar at the cafe\n- odds and ends from the drugstore\n\n## 2027-07-24\n- kitchen odds and ends\n- milk and bread run\n\n## 2027-07-26\n- socks and underwear\n- new phone case\n\n## 2027-07-27\n- few things at the dollar store\n- cleaning supplies\n\n## 2027-07-28\n- paper towels and trash bags\n- snack from the vending machine\n\n## 2027-07-29\n- printer paper and ink\n- tea and honey for a cold\n\n## 2027-07-31\n- cash for the weekend\n\n## 2027-08-02\n- birthday dinner for mom\n\n## 2027-08-03\n- cleaning supplies\n- cash for the weekend\n\n## 2027-08-05\n- cat litter\n\n## 2027-08-07\n- printer paper and ink\n- magazine at the checkout\n\n## 2027-08-08\n- shoelaces and insoles\n\n## 2027-08-09\n- small repair at the cobbler\n- online order of household things\n- quick stop at the corner store\n\n## 2027-08-10\n- cat litter\n- odds and ends from the drugstore\n- bottled water for the game\n\n## 2027-08-11\n- printer paper and ink\n- school supplies\n- milk and bread run\n- snack from the vending machine\n- drinks with friends\n- hand soap refills\n\n## 2027-08-12\n- online order of household things\n- tea and honey for a cold\n- cleaning supplies\n\n## 2027-08-13\n- odds and ends from the drugstore\n\n## 2027-08-14\n- snack from the vending machine\n- birthday dinner for mom\n\n## 2027-08-15\n- school supplies\n\n## 2027-08-16\n- birthday dinner for mom\n\n## 2027-08-17\n- donuts for the crew\n- dinner out with the check split\n- souvenir magnet\n\n## 2027-08-18\n- snack from the vending machine\n- hand soap refills\n\n## 2027-08-20\n- ice cream for the kids\n\n## 2027-08-21\n- tip jar at the cafe\n\n## 2027-08-22\n- burger and a shake\n\n## 2027-08-23\n- reusable water bottle\n\n## 2027-08-25\n- picture frame\n\n## 2027-08-26\n- paper towels and trash bags\n\n## 2027-08-27\n- birthday dinner for mom\n- souvenir magnet\n\n## 2027-08-29\n- replacement umbrella\n- birthday dinner for mom\n\n## 2027-08-30\n- card for a coworker\n\n## 2027-08-31\n- school supplies\n\n## 2027-09-01\n- shampoo and toothpaste\n\n## 2027-09-02\n- extra key cut at the kiosk\n- milk and bread run\n- snack from the vending machine\n- lunch out with coworkers\n- online order of household things\n- picture frame\n\n## 2027-09-03\n- new phone case\n- ice cream for the kids\n- small repair at the cobbler\n\n## 2027-09-04\n- gift wrap and tape\n- school supplies\n\n## 2027-09-06\n- picture frame\n\n## 2027-09-07\n- birthday dinner for mom\n- donuts for the crew\n- tea and honey for a cold\n\n## 2027-09-08\n- reusable water bottle\n- snack from the vending machine\n\n## 2027-09-10\n- tip jar at the cafe\n- picture frame\n\n## 2027-09-12\n- school supplies\n- reusable water bottle\n\n## 2027-09-14\n- ice cream for the kids\n- snack from the vending machine\n\n## 2027-09-15\n- gift wrap and tape\n- small repair at the cobbler\n- quick stop at the corner store\n- hand soap refills\n\n## 2027-09-17\n- gum and mints\n\n## 2027-09-18\n- garage sale finds\n\n## 2027-09-19\n- souvenir magnet\n- donuts for the crew\n\n## 2027-09-20\n- small repair at the cobbler\n\n## 2027-09-21\n- few things at the dollar store\n\n## 2027-09-23\n- smoothie after the gym\n- gift wrap and tape\n\n## 2027-09-25\n- cat litter\n- reusable water bottle\n\n## 2027-09-26\n- soup and salad lunch\n- sandwich at the deli\n- school supplies\n\n## 2027-09-27\n- quick stop at the corner store\n\n## 2027-09-28\n- picture frame\n- lunch out with coworkers\n- cat litter\n- drinks with friends\n\n## 2027-09-29\n- smoothie after the gym\n- garage sale finds\n\n## 2027-09-30\n- bottled water for the game\n- tea and honey for a cold\n- paper towels and trash bags\n\n## 2027-10-01\n- snack from the vending machine\n\n## 2027-10-02\n- tip jar at the cafe\n- kitchen odds and ends\n\n## 2027-10-03\n- drinks with friends\n\n## 2027-10-04\n- gum and mints\n\n## 2027-10-05\n- few things at the dollar store\n\n## 2027-10-06\n- snack from the vending machine\n\n## 2027-10-07\n- gift wrap and tape\n\n## 2027-10-08\n- sandwich at the deli\n- cat litter\n- bottled water for the game\n- garage sale finds\n\n## 2027-10-09\n- kitchen odds and ends\n- garage sale finds\n\n## 2027-10-10\n- toiletries for the trip\n- odds and ends from the drugstore\n- wool hat and gloves\n\n## 2027-10-11\n- magazine at the checkout\n- paper towels and trash bags\n- ice cream for the kids\n\n## 2027-10-12\n- online order of household things\n- drinks with friends\n- hand soap refills\n\n## 2027-10-13\n- cash for the weekend\n- snack from the vending machine\n\n## 2027-10-14\n- smoothie after the gym\n- shampoo and toothpaste\n\n## 2027-10-15\n- bottled water for the game\n\n## 2027-10-16\n- odds and ends from the drugstore\n- smoothie after the gym\n- snack from the vending machine\n\n## 2027-10-17\n- burger and a shake\n- burger and a shake\n\n## 2027-10-19\n- donuts for the crew\n\n## 2027-10-20\n- hand soap refills\n\n## 2027-10-21\n- breakfast at the diner\n- garage sale finds\n- shampoo and toothpaste\n\n## 2027-10-22\n- tea and honey for a cold\n\n## 2027-10-23\n- bottled water for the game\n\n## 2027-10-24\n- garage sale finds\n\n## 2027-10-25\n- birthday dinner for mom\n\n## 2027-10-26\n- ice cream for the kids\n- gum and mints\n- reusable water bottle\n- odds and ends from the drugstore\n\n## 2027-10-27\n- breakfast at the diner\n\n## 2027-10-28\n- magazine at the checkout\n\n## 2027-10-29\n- burger and a shake\n- cash for the weekend\n\n## 2027-10-30\n- milk and bread run\n- gift wrap and tape\n\n## 2027-11-01\n- gum and mints\n- card for a coworker\n- socks and underwear\n\n## 2027-11-02\n- shoelaces and insoles\n\n## 2027-11-03\n- sandwich at the deli\n- milk and bread run\n\n## 2027-11-04\n- printer paper and ink\n\n## 2027-11-05\n- extra key cut at the kiosk\n- tea and honey for a cold\n\n## 2027-11-06\n- reusable water bottle\n- paper towels and trash bags\n\n## 2027-11-08\n- tea and honey for a cold\n\n## 2027-11-10\n- replacement umbrella\n\n## 2027-11-11\n- hand soap refills\n- souvenir magnet\n\n## 2027-11-12\n- few things at the dollar store\n\n## 2027-11-14\n- gift wrap and tape\n\n## 2027-11-16\n- picture frame\n- bottled water for the game\n- soup and salad lunch\n\n## 2027-11-17\n- kitchen odds and ends\n\n## 2027-11-18\n- tip jar at the cafe\n\n## 2027-11-19\n- toiletries for the trip\n\n## 2027-11-20\n- toiletries for the trip\n\n## 2027-11-22\n- online order of household things\n\n## 2027-11-23\n- cash for the weekend\n- dinner out with the check split\n- hand soap refills\n\n## 2027-11-24\n- soup and salad lunch\n\n## 2027-11-25\n- reusable water bottle\n\n## 2027-11-27\n- socks and underwear\n- picture frame\n- gum and mints\n\n## 2027-11-29\n- gum and mints\n- gum and mints\n\n## 2027-11-30\n- donuts for the crew\n- new phone case\n\n## 2027-12-01\n- bottled water for the game\n- replacement umbrella\n\n## 2027-12-03\n- cleaning supplies\n- birthday dinner for mom\n\n## 2027-12-04\n- lunch out with coworkers\n\n## 2027-12-06\n- small repair at the cobbler\n- odds and ends from the drugstore\n\n## 2027-12-07\n- burger and a shake\n- quick stop at the corner store\n- paper towels and trash bags\n\n## 2027-12-08\n- birthday dinner for mom\n\n## 2027-12-09\n- iced tea on the drive\n- online order of household things\n\n## 2027-12-10\n- lunch out with coworkers\n- breakfast at the diner\n\n## 2027-12-11\n- souvenir magnet\n\n## 2027-12-12\n- cash for the weekend\n\n## 2027-12-13\n- toiletries for the trip\n- snack from the vending machine\n\n## 2027-12-14\n- replacement umbrella\n\n## 2027-12-15\n- toiletries for the trip\n\n## 2027-12-17\n- cat litter\n\n## 2027-12-18\n- soup and salad lunch\n\n## 2027-12-20\n- gum and mints\n\n## 2027-12-21\n- reusable water bottle\n- card for a coworker\n- breakfast at the diner\n\n## 2027-12-23\n- online order of household things\n\n## 2027-12-25\n- donuts for the crew\n\n## 2027-12-26\n- quick stop at the corner store\n\n## 2027-12-27\n- odds and ends from the drugstore\n\n## 2027-12-28\n- birthday dinner for mom\n\n## 2027-12-30\n- shampoo and toothpaste\n- extra key cut at the kiosk\n- hand soap refills\n- extra key cut at the kiosk\n\n## 2027-12-31\n- hand soap refills\n\n## 2028-01-01\n- donuts for the crew\n- drinks with friends\n- socks and underwear\n\n## 2028-01-02\n- souvenir magnet\n\n## 2028-01-04\n- milk and bread run\n- birthday dinner for mom\n- few things at the dollar store\n- cash for the weekend\n- iced tea on the drive\n- online order of household things\n\n## 2028-01-05\n- picture frame\n- paper towels and trash bags\n\n## 2028-01-07\n- odds and ends from the drugstore\n\n## 2028-01-08\n- card for a coworker\n\n## 2028-01-10\n- toiletries for the trip\n\n## 2028-01-11\n- snack from the vending machine\n\n## 2028-01-12\n- garage sale finds\n- wool hat and gloves\n- lunch out with coworkers\n- odds and ends from the drugstore\n\n## 2028-01-13\n- soup and salad lunch\n\n## 2028-01-14\n- wool hat and gloves\n\n## 2028-01-15\n- ice cream for the kids\n\n## 2028-01-17\n- burger and a shake\n\n## 2028-01-18\n- odds and ends from the drugstore\n- shoelaces and insoles\n\n## 2028-01-19\n- birthday dinner for mom\n\n## 2028-01-20\n- kitchen odds and ends\n- new phone case\n\n## 2028-01-21\n- dinner out with the check split\n\n## 2028-01-23\n- printer paper and ink\n- souvenir magnet\n- milk and bread run\n- quick stop at the corner store\n- printer paper and ink\n- drinks with friends\n\n## 2028-01-24\n- odds and ends from the drugstore\n- iced tea on the drive\n- shoelaces and insoles\n\n## 2028-01-25\n- shoelaces and insoles\n\n## 2028-01-26\n- birthday dinner for mom\n\n## 2028-01-27\n- cat litter\n\n## 2028-01-28\n- gift wrap and tape\n\n## 2028-01-29\n- ice cream for the kids\n\n## 2028-01-30\n- socks and underwear\n\n## 2028-01-31\n- milk and bread run\n- socks and underwear\n\n## 2028-02-01\n- iced tea on the drive\n\n## 2028-02-02\n- card for a coworker\n\n## 2028-02-03\n- garage sale finds\n- online order of household things\n\n## 2028-02-04\n- cleaning supplies\n- cash for the weekend\n- online order of household things\n\n## 2028-02-05\n- hand soap refills\n- gift wrap and tape\n- paper towels and trash bags\n- smoothie after the gym\n- odds and ends from the drugstore\n- small repair at the cobbler\n\n## 2028-02-06\n- hand soap refills\n\n## 2028-02-07\n- bottled water for the game\n\n## 2028-02-08\n- tea and honey for a cold\n\n## 2028-02-09\n- hand soap refills\n\n## 2028-02-11\n- milk and bread run\n\n## 2028-02-12\n- wool hat and gloves\n\n## 2028-02-13\n- extra key cut at the kiosk\n\n## 2028-02-14\n- donuts for the crew\n\n## 2028-02-16\n- toiletries for the trip\n- shampoo and toothpaste\n\n## 2028-02-17\n- tea and honey for a cold\n\n## 2028-02-19\n- printer paper and ink\n- bottled water for the game\n- printer paper and ink\n\n## 2028-02-21\n- shoelaces and insoles\n- souvenir magnet\n\n## 2028-02-22\n- printer paper and ink\n- birthday dinner for mom\n- cat litter\n- cleaning supplies\n- socks and underwear\n\n## 2028-02-23\n- bottled water for the game\n- tea and honey for a cold\n\n## 2028-02-25\n- shampoo and toothpaste\n- sandwich at the deli\n\n## 2028-02-26\n- quick stop at the corner store\n- dinner out with the check split\n\n## 2028-02-27\n- magazine at the checkout\n\n## 2028-02-28\n- bottled water for the game\n- soccer registration for the kids",
+  "weight-tracker.md": "# Weight tracker\nTracker for my weight over time.\n\n| Date | Pounds |\n|---|---|\n| 2028-02-14 | 171.4 |\n| 2028-02-15 | 172.2 |\n| 2028-02-16 | 171.6 |\n| 2028-02-17 | 171.2 |\n| 2028-02-18 | 171.4 |\n| 2028-02-19 | 171.2 |\n| 2028-02-21 | 170.6 |\n| 2028-02-22 | 171.0 |\n| 2028-02-23 | 170.6 |\n| 2028-02-24 | 170.6 |\n| 2028-02-26 | 170.8 |\n| 2028-02-28 | 171.0 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-02-29T13:18",
+   "block": "lookup-yesterday",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "chatty",
+   "intent": "The user asks which expenses they have written down for yesterday. They say \"yesterday\", give no date and do not name any expense. The answer is in their money out (described in words, not by file name).",
+   "include": [
+    "yesterday"
+   ],
+   "avoid": [
+    "soccer",
+    "2028-02-28",
+    "February 28",
+    "money-out.md"
+   ],
+   "fixed": false,
+   "text": "So I'm trying to get a handle on where my money went, could you take a peek at my money out log and tell me which expenses I've got down for yesterday?",
+   "skills": [
+    "answering",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry from yesterday",
+     "w": 3,
+     "has": [
+      "soccer"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "search 2028-02-28"
+    },
+    {
+     "echo": "Yesterday, 2028-02-28, your money out has: bottled water for the game; soccer registration for the kids."
+    }
+   ],
+   "plain": "What expenses do I have down for yesterday in my money out?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-02-29T14:34",
+   "block": "add-subject",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "chatty",
+   "intent": "The user tells the assistant about a plant that is not in their notes yet: raspberry canes. They give two facts: Got it from: grocery store checkout; and Next feeding: 2028-06-09. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "raspberry canes",
+    "grocery store checkout",
+    "2028-06-09"
+   ],
+   "avoid": [
+    "garden-notes.md"
+   ],
+   "fixed": false,
+   "text": "Guess what, I've got raspberry canes now! They came from the grocery store checkout, of all places, and their next feeding is due 2028-06-09.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "there is a new heading for raspberry canes",
+     "w": 3,
+     "file": "garden-notes.md",
+     "heading": [
+      "raspberry"
+     ],
+     "style": "hash",
+     "min": 1
+    },
+    {
+     "type": "in_section",
+     "desc": "Got it from is under that heading",
+     "w": 2,
+     "file": "garden-notes.md",
+     "heading": [
+      "raspberry"
+     ],
+     "has": [
+      "checkout"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "in_section",
+     "desc": "Next feeding is under that heading",
+     "w": 2,
+     "file": "garden-notes.md",
+     "heading": [
+      "raspberry"
+     ],
+     "has": [
+      "2028-06-09"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of garden-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "garden-notes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "garden-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "append garden-notes.md",
+     "body": "\n## raspberry canes\n- Got it from: grocery store checkout"
+    },
+    {
+     "call": "read garden-notes.md 75-76"
+    },
+    {
+     "call": "insert garden-notes.md 76",
+     "body": "- Next feeding: 2028-06-09"
+    },
+    {
+     "echo": "Added raspberry canes to your garden notes: Got it from: grocery store checkout; Next feeding: 2028-06-09."
+    }
+   ],
+   "plain": "A new plant to keep: raspberry canes. Got it from: grocery store checkout. Next feeding: 2028-06-09.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-02-29T15:59",
+   "block": "add-event-weekday",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "chatty",
+   "intent": "The user has this appointment coming up: dinner with the in-laws, this Friday (the next Friday after today) at 12:15 PM. They say \"this Friday\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "in-laws",
+    [
+     "this Friday",
+     "this coming Friday"
+    ],
+    [
+     "12:15 pm",
+     "12:15pm",
+     "12:15 p.m."
+    ]
+   ],
+   "avoid": [
+    "appointments.md"
+   ],
+   "fixed": false,
+   "text": "Well, it's official, we've got dinner with the in-laws this Friday at 12:15 PM, which is a funny hour for a dinner if you ask me, but there it is!",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "appointments.md",
+     "has": [
+      "in-laws"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2028-03-03",
+     "w": 2,
+     "file": "appointments.md",
+     "has": [
+      "in-laws",
+      "2028-03-03"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 12:15 PM",
+     "w": 1,
+     "file": "appointments.md",
+     "has": [
+      "in-laws",
+      "12:15 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of appointments.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "appointments.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "appointments.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2028-03-03",
+     "w": 1,
+     "has": [
+      [
+       "2028-03-03",
+       "March 3",
+       "Mar 3",
+       "Mar. 3",
+       "3 March",
+       "3/3"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Fri"
+    },
+    {
+     "call": "append appointments.md",
+     "body": "- 2028-03-03 12:15 PM: dinner with the in-laws"
+    },
+    {
+     "echo": "Saved to your appointments: dinner with the in-laws, Friday 2028-03-03 at 12:15 PM."
+    }
+   ],
+   "plain": "I have dinner with the in-laws this Friday at 12:15 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-02-29T16:29",
+   "block": "log-metric",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "chatty",
+   "intent": "The user's weigh-in today came to 171.6 lb. They want today's reading recorded with the earlier ones, in a table of dates and numbers. It belongs in their weight tracker (described in words, not by file name).",
+   "include": [
+    [
+     "171.6"
+    ]
+   ],
+   "avoid": [
+    "weight-tracker.md"
+   ],
+   "fixed": false,
+   "text": "Last thing, I promise: could you pop today's weigh-in into my weight tracker alongside the earlier ones? It came to 171.6 lb.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "weight-tracker.md",
+     "has": [
+      "2028-02-29",
+      "171.6"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of weight-tracker.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "weight-tracker.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "weight-tracker.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append weight-tracker.md",
+     "body": "| 2028-02-29 | 171.6 |"
+    },
+    {
+     "echo": "Saved to your weight tracker: 171.6 lb."
+    }
+   ],
+   "plain": "Today's weigh-in for my weight tracker: 171.6 lb.",
+   "worded": true
+  }
+ ]
+}

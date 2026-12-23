@@ -1,0 +1,110 @@
+{
+ "id": "m300-463",
+ "now": "2027-08-21T08:23",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-list",
+  "sub": "plain",
+  "person": "a florist above her shop",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "sunday-stall-kit.md": "# Sunday Stall Kit\nThings to take from the shop to my flower stall at Bellwick Market on Sundays.\n\n- Striped tablecloth\n- Folding price board\n- Cash tin\n- Two green buckets",
+  "upstairs-paint.md": "# Upstairs Paint\nPaint colours I've tried in my place above the flower shop.\n\n- Pear White looks cream by the kitchen window.\n- Chalk Blue is darker once it dries.\n- Oat Milk works on the landing even with the light off.\n- Mum likes Dusty Plum for the bedroom door."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-21T08:23",
+   "block": "markdown-ramble-list",
+   "level": 2,
+   "text": "Just got upstairs with my tea and somebody in the lane is playing the same piano bit over and over, honestly I think I know it now. Can you sort out my Sunday stall kit list while I'm thinking about tomorrow? I'll need the secateurs this time because June always wants the stems cut down to fit that tiny jug of hers. She came by today just to tell me my hair looked better short, which I think was a compliment. And the gingham ribbon for tying bunches at the stall, I nearly left that on the counter again. I might have my toast out on the back step in the morning if it's anything like today. Oh and the power bank needs to come with me too, my phone was down to six percent before lunchtime last Sunday. Anyway the tea's cold now, typical.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Secateurs: on the list as a line of its own",
+     "w": 3,
+     "file": "sunday-stall-kit.md",
+     "has": [
+      "secateurs"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "Gingham ribbon: on the list as a line of its own",
+     "w": 3,
+     "file": "sunday-stall-kit.md",
+     "has": [
+      "gingham"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "Power bank: on the list as a line of its own",
+     "w": 3,
+     "file": "sunday-stall-kit.md",
+     "has": [
+      "power"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing else was added to the list",
+     "w": 2,
+     "file": "sunday-stall-kit.md",
+     "re": "^\\s*[-*]\\s",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was on the list is still there",
+     "w": 3,
+     "file": "sunday-stall-kit.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "sunday-stall-kit.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read sunday-stall-kit.md"
+    },
+    {
+     "call": "append sunday-stall-kit.md",
+     "body": "- Secateurs\n- Gingham ribbon\n- Power bank"
+    },
+    {
+     "echo": "Added them to the list."
+    }
+   ]
+  }
+ ]
+}

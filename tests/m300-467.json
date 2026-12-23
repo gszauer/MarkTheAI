@@ -1,0 +1,110 @@
+{
+ "id": "m300-467",
+ "now": "2027-02-18T20:24",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-list",
+  "sub": "checklist",
+  "person": "a park ranger in the hills",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "gorse-edge-welcome-table.md": "# Gorse Edge welcome table\nThings I need to bring for Saturday's volunteer welcome table at the old quarry shelter.\n\n- [x] Sign-in sheets\n- [ ] Spare pencils\n- [x] Trail maps\n- [ ] Hot water flask\n- [ ] Tablecloth",
+  "aunt-jeans-radio.md": "# Aunt Jean's radio\nThese are the details Jean gave me about her kitchen radio.\n\n- The battery cover is in the blue biscuit tin.\n- The volume knob sticks when it's cold.\n- She listens to the local news at 7:05 AM.\n- Len at the market said he could look at it next month."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-18T20:24",
+   "block": "markdown-ramble-list",
+   "level": 2,
+   "text": "Got back from the top gate with one dry sock somehow, no idea how that works. For the welcome table on Saturday I ought to bring some bulldog clips for the sign-in sheets because that shelter catches every bit of wind. Bev waved at me from halfway up the hill and I waved back for ages before I realised she was trying to get the dog to look at her. Oh and a tin of ginger biscuits for the table would be good, people always come down from the bus looking like they skipped breakfast. I'll bring a chalkboard too so folk can see where to check in from the path. Anyway I'm on the sofa now and I don't think the dog plans to let me have my end of it back.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Bulldog clips: on the list as a line of its own",
+     "w": 3,
+     "file": "gorse-edge-welcome-table.md",
+     "has": [
+      "clips"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "Tin of ginger biscuits: on the list as a line of its own",
+     "w": 3,
+     "file": "gorse-edge-welcome-table.md",
+     "has": [
+      "ginger"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "Chalkboard: on the list as a line of its own",
+     "w": 3,
+     "file": "gorse-edge-welcome-table.md",
+     "has": [
+      "chalkboard"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing else was added to the list",
+     "w": 2,
+     "file": "gorse-edge-welcome-table.md",
+     "re": "^\\s*[-*]\\s",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was on the list is still there",
+     "w": 3,
+     "file": "gorse-edge-welcome-table.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "gorse-edge-welcome-table.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read gorse-edge-welcome-table.md"
+    },
+    {
+     "call": "append gorse-edge-welcome-table.md",
+     "body": "- [ ] Bulldog clips\n- [ ] Tin of ginger biscuits\n- [ ] Chalkboard"
+    },
+    {
+     "echo": "Added them to the list."
+    }
+   ]
+  }
+ ]
+}

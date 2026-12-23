@@ -1,0 +1,299 @@
+{
+ "id": "m300-303",
+ "seed": 972363255,
+ "now": "2026-10-13T16:19",
+ "plan": {
+  "trap": "emoji-lines",
+  "voice": "fragments",
+  "start_files": 13,
+  "length": 8,
+  "n_steps": 3,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "bucket-list",
+   "chores-done",
+   "errands",
+   "expenses",
+   "home-reference",
+   "medication",
+   "people",
+   "pets",
+   "plants",
+   "running",
+   "shopping",
+   "work-log"
+  ]
+ },
+ "files": {
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n- Glacier's Housekeeper\n  - Got it from: bookmobile\n  - Finished: 2024-11-25\n- Catalog of Reluctant Neighbors\n  - Recommended by: veterans' group\n  - Read it: while the baby napped\n  - Got it from: publisher giveaway\n  - Verdict: slow start, strong finish\n- Sandhill Requiem\n  - Finished: 2026-08-16\n  - Started: May 6\n  - Paid: $12.49\n  - Verdict: comfort reread",
+  "cleaning-log.md": "# Cleaning log\nLog of cleaning and other household jobs.\n\n## 2026-10-09\n- clutter cleared off the table\n- light cleaning\n\n## 2026-10-11\n- tidy of the bedroom\n- quick sweep\n\n## 2026-10-12\n- darks in the wash",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2026-10-08 9:50 PM: quick fixes around the site, 1.5 hr\n- 2026-10-09 11:55 AM: lunch meeting with a client \u2705, 3.5 hr\n- 2026-10-10 10:55 AM: tidying the desk and files, 1.5 hr\n- 2026-10-10 1:05 PM: brainstorming session \u2b50, 7.0 hr\n- 2026-10-11 7:50 AM: routine tasks on the early shift, 7.0 hr\n- 2026-10-12 4:25 PM: notes from the weekly sync, 3.5 hr",
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n- [x] 2026-11-13: buy tape and boxes \u2b50\n- [ ] 2026-11-15: buy charcoal\n- [ ] 2026-11-15: buy plant food\n- [ ] 2026-10-19: get trash stickers \u2705\n- [ ] 2026-11-19: pick up milk\n- [ ] 2026-11-20: buy light bulbs\n- [ ] 2026-11-11: grab printer paper\n- [ ] 2026-10-15: pick up dog treats\n- [ ] 2026-10-21: pick up kids' snacks \u2705\n- [ ] 2026-11-17: pick up sandwich rolls\n- [ ] 2026-10-14: pick up a pie\n- [x] 2026-10-29: get duct tape \ud83d\udd25\n- [ ] 2026-11-18: buy envelopes\n- [x] 2026-10-31: get lawn mower gas \u2014 ok",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Wrapping paper**\nUnder the guest bed\n\n**Passports**\nFire safe in the office\n\n**Cooler**\nGarage shelf above the bikes\n\n**Grill propane**\nSpare tank beside the shed\n\n**Card table**\nBehind the couch\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Trash bags**\nUnder the kitchen sink\n\n**Tax records**\nDesk, right side drawer\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Vacuum bags**\nType C, hall closet\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Extension cords**\nOrange bin in the garage\n\n**Spare keys for the car**\nHook by the fridge\n\n**Pet carrier**\nBasement by the stairs",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n- [ ] learn to drive a stick shift \u2014 ok\n- [ ] learn to two-step \ud83d\udd25\n- [ ] see a bald eagle in the wild\n- [ ] win a trivia night \u2014 ok\n- [ ] try stand-up paddleboarding \u2014 ok\n- [ ] fish for salmon in the Pacific Northwest\n- [ ] try fried alligator\n- [ ] see a drive-in movie\n- [ ] visit a ghost town \u2b50",
+  "meds.md": "# Meds\nMedications and supplements as I take them.\n\n- 2026-10-05 2:25 PM: morning pills\n- 2026-10-05 5:55 PM: dose taken with milk\n- 2026-10-06 1:20 PM: tablet with dinner\n- 2026-10-06 5:40 PM: travel-day pills \u2b50\n- 2026-10-06 6:50 PM: afternoon dose \ud83d\udd25\n- 2026-10-07 6:25 AM: evening meds an hour late\n- 2026-10-07 9:50 AM: travel-day pills (!!)\n- 2026-10-07 11:25 AM: afternoon dose\n- 2026-10-07 1:00 PM: dose with a full glass of water \ud83d\udd25\n- 2026-10-07 3:15 PM: first dose from the new bottle\n- 2026-10-07 8:05 PM: last dose of the pack\n- 2026-10-07 8:30 PM: regular prescription in the evening\n- 2026-10-08 9:50 PM: pill with yogurt \u2014 ok\n- 2026-10-10 5:30 PM: morning pills \u2705\n- 2026-10-12 11:35 AM: usual dose and nothing new",
+  "miles.md": "# Miles\nMy running miles, logged after each run.\n\n- 2026-10-09 9:10 AM: morning jog\n- 2026-10-11 11:50 AM: birthday miles\n- 2026-10-12 11:25 AM: run after work \ud83d\udd25\n- 2026-10-12 2:10 PM: jog to clear my head",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n- Blueberry\n  - Sitter: groomer who also boards\n  - Age: 7\n  - Birthday: January 12\n  - Last checkup: 2025-04-21\n- Gumbo\n  - Favorite spot: laundry basket\n  - Food: kitten wet food pouches\n- Zucchini\n  - Vet: Dr. Tran on Magnolia\n  - Last checkup: 2025-01-14\n- Snickerdoodle\n  - Sitter: college student from the co-op\n  - Favorite spot: hay loft\n  - Last checkup: 2025-03-19\n  - Birthday: March 8\n- Copper\n  - Kind: border collie\n  - Favorite spot: bathroom sink\n  - Food: senior formula dry food\n- Pancake\n  - Age: 2\n  - Favorite spot: crate with the door open\n  - Kind: chocolate lab\n  - Last checkup: 2025-07-24\n- Fennel\n  - Birthday: May 16\n  - Kind: lop-eared rabbit\n  - Vet: Dr. Lindqvist at Lakeshore\n- Radar\n  - Food: grain-free salmon kibble\n  - Kind: hamster\n  - Vet: Dr. Castellanos downtown\n- Whiskers\n  - Vet: Granite Falls Animal Care\n  - Food: chicken and rice from the stove\n  - Kind: calico kitten\n- Nutmeg\n  - Food: lamb and oatmeal blend\n  - Age: 12\n- Yeti\n  - Birthday: October 24\n  - Kind: bearded dragon\n  - Last checkup: 2026-05-05\n  - Age: 5\n- Jellybean\n  - Last checkup: 2026-06-11\n  - Birthday: February 16\n  - Age: 9\n  - Sitter: farm sitter from the feed store\n- Bagel\n  - Last checkup: 2025-10-16\n  - Birthday: November 17\n- Tugboat\n  - Favorite spot: arm of the recliner\n  - Age: 11\n  - Last checkup: 2026-07-19\n  - Kind: parakeet",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n## marigolds\n- Last repotted: 2026-04-15\n- Got it from: plant swap at the rec center\n- Paid: $166.95\n\n## okra\n- Pot: talavera painted pot\n- Location: south-facing bay window\n\n## sweet potato slips\n- Location: patio table\n- Trouble: rust spots\n\n## crape myrtle\n- Paid: $167.50\n- Last repotted: 2024-12-11",
+  "purchases.md": "# Purchases\nThings I buy and what they cost.\n\n- 2026-10-03 9:05 PM: paper towels and trash bags\n- 2026-10-04 12:40 PM: donuts for the crew \u2705\n- 2026-10-05 6:40 AM: magazine at the checkout\n- 2026-10-05 11:50 AM: snack from the vending machine\n- 2026-10-05 4:45 PM: dinner out with the check split\n- 2026-10-07 6:15 AM: reusable water bottle\n- 2026-10-08 6:55 PM: sandwich at the deli\n- 2026-10-08 9:30 PM: shampoo and toothpaste\n- 2026-10-08 10:55 PM: toiletries for the trip\n- 2026-10-10 1:45 PM: wool hat and gloves \ud83d\udd25\n- 2026-10-11 9:50 AM: tip jar at the cafe\n- 2026-10-12 8:05 AM: wool hat and gloves\n- 2026-10-12 8:55 AM: school supplies\n- 2026-10-12 11:10 AM: snack from the vending machine (!!)",
+  "store-run.md": "# Store run\nRunning list of things we are out of.\n\n## Frozen\n- [ ] peaches\n- [ ] coffee filters\n- [ ] tissues \u2014 ok\n- [x] raisins\n- [ ] sour cream\n- [ ] quinoa\n\n## Pantry\n- [x] dental floss\n- [x] carrots \u2014 ok\n- [ ] deli ham\n- [ ] hamburger buns\n- [x] almonds (!!)\n- [ ] romaine hearts\n\n## Dairy\n- [ ] English muffins\n- [ ] fabric softener \u2705\n- [x] bleach\n- [x] plastic wrap\n- [x] ramen noodles \u2b50\n- [x] black peppercorns\n\n## Produce\n- [ ] honey \u2705\n- [ ] string cheese \ud83d\udd25\n- [x] kosher salt \ud83d\udd25\n- [ ] chocolate chips\n- [ ] red grapes (!!)\n- [ ] lip balm",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n## Anthony\n- Works as: tax preparer\n- Lives in: Hilo\n\n## Anwar\n- Birthday: January 30\n- Works as: kindergarten teacher\n- Lives in: Fresno\n- Allergic to: mango\n\n## Bradley\n- Hobby: crossword puzzles\n- Lives in: Missoula\n- Works as: paralegal\n- Met at: freshman dorm\n\n## Moshe\n- Birthday: December 15\n- Works as: veterinary assistant\n- Allergic to: feathers\n- Phone: 555-0142\n\n## Saeed\n- Favorite food: ramen\n- Allergic to: cat dander\n- Met at: mosque potluck\n- Works as: air traffic controller\n\n## Enrique\n- Works as: barber\n- Favorite food: lamb biryani\n\n## Farid\n- Met at: rodeo grounds\n- Hobby: home brewing\n- Works as: speech therapist\n\n## Travis\n- Favorite food: collard greens\n- Works as: home health aide\n\n## Magnus\n- Allergic to: peanuts\n- Met at: summer camp\n\n## Chester\n- Lives in: Mobile, Alabama\n- Works as: wildland firefighter\n- Favorite food: chicken adobo"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-13T16:19",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "fragments",
+   "intent": "The user wants line 9 of a file to say something else: \"publish a poem\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file life-list.md.",
+   "include": [
+    "9",
+    "poem",
+    "life-list.md"
+   ],
+   "avoid": [
+    "salmon"
+   ],
+   "fixed": false,
+   "text": "life-list.md \u2014 line 9 wording only: \u201cpublish a poem\u201d; tick, date, or number unchanged",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "life-list.md",
+     "has": [
+      "poem"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "life-list.md",
+     "item": [
+      "poem"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "life-list.md",
+     "has": [
+      "salmon"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of life-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "life-list.md",
+     "drop": [
+      [
+       "salmon"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "life-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read life-list.md 9-9"
+    },
+    {
+     "call": "replace life-list.md 9-9",
+     "body": "- [ ] publish a poem"
+    },
+    {
+     "echo": "Line 9 of life-list.md now says publish a poem. It said fish for salmon in the Pacific Northwest."
+    }
+   ],
+   "plain": "Change line 9 of life-list.md to say publish a poem.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-13T16:56",
+   "block": "not-in-notes",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "fragments",
+   "intent": "The user asks this about their own life: What was the name of the plumber we used last time? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer.",
+   "include": [
+    "plumber"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Name of the plumber we used last time?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search plumber"
+    },
+    {
+     "echo": "Nothing in your notes about that. Tell me and I'll save it."
+    }
+   ],
+   "plain": "What was the name of the plumber we used last time?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-13T17:41",
+   "block": "to-bullets",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "fragments",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"Before the move the helpers need to tune the piano and somewhere in there measure the doorways and as well return the rented chairs and after that proofread the program booklet\"",
+   "include": [
+    "Before the move the helpers need to tune the piano and somewhere in there measure the doorways and as well return the rented chairs and after that proofread the program booklet"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Message draft, a bit of a ramble \u2014 better as bullets, one per task. Just here in chat.\n\n\u201cBefore the move the helpers need to tune the piano and somewhere in there measure the doorways and as well return the rented chairs and after that proofread the program booklet\u201d",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: tune the piano",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*piano"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: measure the doorways",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*doorways"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: return the rented chairs",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*chairs"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: proofread the program booklet",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*booklet"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Tune the piano\n- Measure the doorways\n- Return the rented chairs\n- Proofread the program booklet"
+    }
+   ],
+   "plain": "This sentence in my draft is one long ramble, and a list would read better: \"Before the move the helpers need to tune the piano and somewhere in there measure the doorways and as well return the rented chairs and after that proofread the program booklet\"",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "m300-545",
+ "now": "2029-06-23T19:02",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "w_note"
+  ],
+  "person": "Rosa, a tailor living in a busy city flat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "medicine-cabinet.md": "# Medicine cabinet\nThis is my Saturday list for sorting the little mirror cabinet above the bathroom sink.\n\n- [ ] Wipe the sticky shelf under the cough syrup\n- [x] Check the dates on the aspirin and allergy tablets\n- [ ] Ask Dina at the corner pharmacy what to do with the expired tablets\n- [ ] Put the spare button tin back in my sewing drawer\n- [ ] Get more fingertip plasters for pin pricks at work\n- [x] Move the tweezers to the front so I can find them without my glasses\n- [x] Put the thermometer back in its case\n- [ ] Put the pharmacy phone number inside the door\n- [x] Tighten the loose screw on the mirror hinge",
+  "courtyard-supper.md": "# Courtyard supper\nIdeas for supper with Nita and Leon downstairs.\n\n- Bring the blue jug for lemonade\n- Ask Nita if she still has the folding table\n- Get sesame rolls from the bakery on Plover Street\n- Take a cardigan for when the sun goes behind the library"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-06-23T19:02",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Medicine cabinet list, can you add a little note under “phone number”: Use a label big enough to read without my glasses.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- Use a label big enough to read without my glasses.: there",
+     "w": 3,
+     "file": "medicine-cabinet.md",
+     "re": "^\\s+[-*+]\\s+(?=.*\\blabel)(?=.*\\benough).*$"
+    },
+    {
+     "type": "line",
+     "desc": "medicine-cabinet.md has 10 list and table lines",
+     "w": 2,
+     "file": "medicine-cabinet.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 10,
+     "max": 10,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "medicine-cabinet.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Wipe\\ the\\ sticky\\ shelf\\ under\\ the\\ cough\\ syrup\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Check\\ the\\ dates\\ on\\ the\\ aspirin\\ and\\ allergy\\ tablets\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Ask\\ Dina\\ at\\ the\\ corner\\ pharmacy\\ what\\ to\\ do\\ with\\ the\\ expired\\ tablets\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Put\\ the\\ spare\\ button\\ tin\\ back\\ in\\ my\\ sewing\\ drawer\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Get\\ more\\ fingertip\\ plasters\\ for\\ pin\\ pricks\\ at\\ work\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Move\\ the\\ tweezers\\ to\\ the\\ front\\ so\\ I\\ can\\ find\\ them\\ without\\ my\\ glasses\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Put\\ the\\ thermometer\\ back\\ in\\ its\\ case\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Put\\ the\\ pharmacy\\ phone\\ number\\ inside\\ the\\ door\\s*$",
+      "^\\s+[-*+]\\s+(?=.*\\blabel)(?=.*\\benough).*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Tighten\\ the\\ loose\\ screw\\ on\\ the\\ mirror\\ hinge\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "medicine-cabinet.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read medicine-cabinet.md"
+    },
+    {
+     "call": "insert medicine-cabinet.md 11",
+     "body": "  - Use a label big enough to read without my glasses."
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

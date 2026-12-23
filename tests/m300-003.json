@@ -1,0 +1,721 @@
+{
+ "id": "m300-003",
+ "seed": 1636552263,
+ "now": "2027-08-04T10:16",
+ "plan": {
+  "trap": "misleading-file-name",
+  "voice": "typos",
+  "start_files": 2,
+  "length": 8,
+  "n_steps": 7,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "gift-ideas",
+   "mood",
+   "party-planning",
+   "recipes",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n## Splurges\n- [x] popcorn tin\n- [ ] coloring book\n- [ ] batch of pecan pralines\n- [ ] car wash coupons\n- [ ] playing cards\n- [ ] birdhouse\n- [x] tote bag\n- [ ] cheese board\n\n## Experiences\n- [ ] kite\n- [x] scratch-off tickets\n- [ ] keychain\n- [ ] photo album\n- [ ] gloves\n- [ ] nail polish set\n- [x] doormat\n\n## Kids\n- [x] donation to a charity\n- [x] bath bombs\n- [x] garden gnome\n- [ ] mittens\n- [ ] potted orchid\n- [x] flashlight\n- [ ] throw pillow\n\n## Stocking stuffers\n- [ ] multi-tool\n- [ ] yo-yo\n- [ ] lip gloss\n- [ ] crossword book\n- [ ] knit hat\n- [x] piggy bank",
+  "how-i-feel.md": "# How I feel\nRunning record of my mood.\n\n## 2027-07-18\n- decent\n- medium\n- good enough\n\n## 2027-07-19\n- slightly better\n\n## 2027-07-20\n- in a decent place\n\n## 2027-07-21\n- mostly fine\n- fine ordinary day\n\n## 2027-07-22\n- fine ordinary day\n- fairly even\n- same as usual\n\n## 2027-07-23\n- neutral\n\n## 2027-07-24\n- good start and slow finish\n\n## 2027-07-25\n- hanging in there\n- low energy\n\n## 2027-07-26\n- touch low this afternoon\n- medium\n\n## 2027-07-27\n- pretty good\n\n## 2027-07-28\n- not great but not terrible\n\n## 2027-07-30\n- tolerable\n- okay overall\n- hanging in there\n- unremarkable\n\n## 2027-08-01\n- passable\n\n## 2027-08-03\n- even keel\n- good afternoon and flat evening\n- embarrassed about the typo in the email",
+  "party-planning.md": "# Party planning\nTasks for planning the party.\n\n- [ ] set out sunscreen\n- [ ] make extra ice\n- [ ] borrow warming trays\n- [x] buy birthday crown\n- [ ] tidy guest bathroom\n- [x] wipe down patio furniture\n- [ ] move cars out of driveway\n- [ ] pick up grandparents\n- [ ] find cake stand\n- [ ] pick up hamburger buns\n- [ ] arrange carpools\n- [ ] gather board games\n- [ ] label food dishes\n- [ ] assign someone to greet at door\n- [x] buy lemonade mix\n- [ ] clear fridge space\n- [x] set up kids' craft corner",
+  "plain-notes.md": "# Workplace Info\nWho approves what, when things are due and where to go.\n\n**Blood drive**\nTwice a year in the lot\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Recycling**\nBlue bins by each printer\n\n**Charity drive**\nCollection box in the lobby\n\n**Quiet room**\nEnd of the east hallway\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Bus pass**\nDiscount through human resources\n\n**Org chart**\nOn the intranet home page",
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n## breakfast burritos\n- Last made: 2026-01-15\n- Source: uncle's food truck\n\n## frybread\n- Secret ingredient: sherry vinegar\n- Source: high school home ec binder\n- Last made: 2025-12-31\n- Serves: 6\n\n## split pea soup\n- Occasion: Fourth of July cookout\n- Last made: 2026-04-10\n\n## sweet potato pie\n- Last made: 2027-02-21\n- Batch cost: $138.50\n- Pairs with: sparkling water with lemon\n\n## deviled eggs\n- Secret ingredient: anchovy paste\n- Last made: 2026-09-26\n\n## cinnamon rolls\n- Last made: 2025-12-29\n- Batch cost: $127.50\n- Pairs with: sauteed kale\n- Cookware: pressure cooker\n\n## falafel wraps\n- Cookware: ramekins\n- Serves: 12\n- Occasion: Easter brunch\n\n## granola\n- Batch cost: $177.95\n- Cookware: charcoal grill\n\n## pierogi filling\n- Serves: 2\n- Source: scout troop handout\n\n## oxtail stew\n- Pairs with: roasted broccoli\n- Batch cost: $106.99\n- Cookware: stockpot\n- Secret ingredient: dried ancho chile\n\n## coconut curry\n- Pairs with: cornbread muffins\n- Source: tribal elders' luncheon\n- Batch cost: $94.99\n\n## pulled jackfruit sandwiches\n- Batch cost: $4.50\n- Source: temple sisterhood collection\n\n## wild rice hotdish\n- Occasion: Lunar New Year\n- Source: county extension pamphlet\n- Secret ingredient: crushed fennel seed\n- Pairs with: black coffee\n\n## dill pickles\n- Serves: 9\n- Occasion: Eid al-Fitr\n- Last made: 2027-04-21\n- Secret ingredient: chipotle in adobo\n\n## huevos rancheros\n- Last made: 2026-06-25\n- Secret ingredient: maple syrup\n- Source: PTA bake sale sheet\n\n## carrot cake\n- Serves: 3\n- Last made: 2026-11-22\n- Pairs with: coleslaw\n\n## focaccia\n- Last made: 2027-05-22\n- Source: slow cooker manual\n- Serves: 4\n- Pairs with: crusty bread\n\n## minestrone\n- Secret ingredient: fresh ginger\n- Occasion: harvest supper\n- Source: mother-in-law's kitchen\n\n## tamale pie\n- Last made: 2026-09-01\n- Source: great-grandmother's tin box\n\n## clam linguine\n- Pairs with: grilled corn\n- Occasion: anniversary dinner\n\n## chicken and dumplings\n- Cookware: roasting pan with a rack\n- Occasion: game night\n- Batch cost: $49.00\n\n## elote salad\n- Pairs with: baked beans\n- Batch cost: $40.00\n- Serves: 11\n- Last made: 2026-10-08\n\n## strawberry rhubarb jam\n- Occasion: playoff watch party\n- Pairs with: fresh salsa\n\n## gingerbread loaf\n- Secret ingredient: nutmeg\n- Occasion: Mardi Gras\n\n## sloppy joes\n- Cookware: mason jars\n- Source: food bank newsletter\n- Pairs with: fried plantains",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2027-08-05 3:50 PM: breakfast with the team\n- 2027-08-06 9:10 AM: friend coming over\n- 2027-08-07 9:55 AM: book club at the library\n- 2027-08-07 12:10 PM: meeting at work\n- 2027-08-08 2:00 PM: visit with the neighbors\n- 2027-08-10 8:05 AM: lunch meeting\n- 2027-08-15 1:05 PM: errands in town\n- 2027-08-20 12:40 PM: stop at the clinic\n- 2027-08-22 8:40 AM: lunch meeting\n- 2027-08-24 5:25 PM: game night at home\n- 2027-08-27 2:20 PM: stop at the clinic\n- 2027-08-28 9:55 AM: package pickup at the counter\n- 2027-08-29 1:45 PM: errands in town\n- 2027-08-31 10:45 AM: visit to the office downtown\n- 2027-08-31 2:45 PM: game night at home\n- 2027-09-01 1:15 PM: lunch meeting\n- 2027-09-01 4:40 PM: breakfast with the team\n- 2027-09-06 1:20 PM: lunch with a friend\n- 2027-09-11 11:25 AM: grocery pickup window\n- 2027-09-13 12:25 PM: visit with the neighbors\n- 2027-09-16 5:15 PM: short call with the landlord\n- 2027-09-19 9:45 AM: drinks after work\n- 2027-09-21 10:05 AM: early school pickup\n- 2027-09-22 5:40 PM: movie with the kids\n- 2027-09-24 9:10 AM: grocery pickup window\n- 2027-09-24 12:05 PM: lunch meeting\n- 2027-09-29 10:05 AM: quick checkup\n- 2027-09-29 6:35 PM: colonoscopy"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-04T10:16",
+   "block": "which-file",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "typos",
+   "intent": "The user asks for the name of the file that holds their work reference notes (Workplace Info: Who approves what, when things are due and where to go.) They do not know the file name.",
+   "include": [],
+   "avoid": [
+    "plain-notes.md"
+   ],
+   "fixed": false,
+   "text": "could you tell me waht the file with my workplace info is called? teh one about who approves what and when stuff is due",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "plain-notes.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is plain-notes.md."
+    }
+   ],
+   "plain": "What is the file for my workplace info called?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-04T11:30",
+   "block": "add-fact",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "typos",
+   "intent": "The user tells the assistant a new fact about breakfast burritos, who is already in the right file, which the message does not name or describe: Batch cost: $7.95.",
+   "include": [
+    "breakfast burritos",
+    "$7.95"
+   ],
+   "avoid": [
+    "recipes.md"
+   ],
+   "fixed": false,
+   "text": "so teh batch cost for the breakfast burritos comes out to $7.95, jsut ran the numbers",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the fact",
+     "w": 3,
+     "file": "recipes.md",
+     "has": [
+      "$7.95"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the new fact sits under breakfast burritos",
+     "w": 2,
+     "file": "recipes.md",
+     "heading": [
+      "breakfast"
+     ],
+     "has": [
+      "$7.95"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "in_section",
+     "desc": "the fact is written once",
+     "w": 1,
+     "guard": true,
+     "file": "recipes.md",
+     "heading": [
+      "breakfast"
+     ],
+     "has": [
+      "Batch cost",
+      "$7.95"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of recipes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "recipes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "recipes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read recipes.md 4-6"
+    },
+    {
+     "call": "insert recipes.md 6",
+     "body": "- Batch cost: $7.95"
+    },
+    {
+     "echo": "Added to breakfast burritos in your recipes: Batch cost: $7.95."
+    }
+   ],
+   "plain": "New thing about breakfast burritos: batch cost is $7.95.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-04T12:43",
+   "block": "remove-entry",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "typos",
+   "intent": "In the file how-i-feel.md, the entry \"embarrassed about the typo in the email\" dated 2027-08-03 should not be there. It was written down by mistake and never happened. The user gives the date (August 3) and names the entry, and wants it gone.",
+   "include": [
+    "embarrassed",
+    [
+     "August 3",
+     "Aug 3",
+     "2027-08-03"
+    ],
+    "how-i-feel.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "how-i-feel.md has an entry on August 3, embarrassed about the typo in the email, taht never happened and got in by mistkae. pls take it out",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "the entry is gone from 2027-08-03",
+     "w": 3,
+     "file": "how-i-feel.md",
+     "heading": [
+      "2027-08-03"
+     ],
+     "has": [
+      "embarrassed"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of how-i-feel.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "how-i-feel.md",
+     "drop": [
+      [
+       "embarrassed"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "how-i-feel.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read how-i-feel.md 56-56"
+    },
+    {
+     "call": "replace how-i-feel.md 56-56"
+    },
+    {
+     "echo": "Removed from your how i feel: embarrassed about the typo in the email on 2027-08-03."
+    }
+   ],
+   "plain": "Take out the embarrassed about the typo in the email entry on August 3 from how-i-feel.md. It shouldn't be there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-04T13:02",
+   "block": "add-event-weekday",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "typos",
+   "intent": "The user has this appointment coming up: kayak rental reservation, this Friday (the next Friday after today) at 6:45 PM. They say \"this Friday\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "kayak",
+    [
+     "this Friday",
+     "this coming Friday"
+    ],
+    [
+     "6:45 pm",
+     "6:45pm",
+     "6:45 p.m."
+    ]
+   ],
+   "avoid": [
+    "upcoming.md"
+   ],
+   "fixed": false,
+   "text": "traffic was aweful this morning, crawled the whole way in. anyway the kayak rental reservation went through, its this Friday. sky is suposed to stay clear too. they've got us down for 6:45 PM",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "upcoming.md",
+     "has": [
+      "kayak"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-08-06",
+     "w": 2,
+     "file": "upcoming.md",
+     "has": [
+      "kayak",
+      "2027-08-06"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 6:45 PM",
+     "w": 1,
+     "file": "upcoming.md",
+     "has": [
+      "kayak",
+      "6:45 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of upcoming.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "upcoming.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "upcoming.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-08-06",
+     "w": 1,
+     "has": [
+      [
+       "2027-08-06",
+       "August 6",
+       "Aug 6",
+       "Aug. 6",
+       "6 August",
+       "8/6"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Fri"
+    },
+    {
+     "call": "append upcoming.md",
+     "body": "- 2027-08-06 6:45 PM: kayak rental reservation"
+    },
+    {
+     "echo": "Saved to your upcoming: kayak rental reservation, Friday 2027-08-06 at 6:45 PM."
+    }
+   ],
+   "plain": "I have kayak rental reservation this Friday at 6:45 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-04T13:37",
+   "block": "move-item",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "typos",
+   "intent": "The user wants this gift taken off one list and put on another: batch of pecan pralines. They name both files: from birthday-gifts.md to party-planning.md.",
+   "include": [
+    "pralines",
+    "party-planning.md",
+    "birthday-gifts.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "batch of pecan pralines shoudl come off birthday-gifts.md and go on party-planning.md instaed",
+   "skills": [
+    "files",
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is gone from the first list",
+     "w": 3,
+     "file": "birthday-gifts.md",
+     "has": [
+      "pralines"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "new_line",
+     "desc": "the item is on the second list",
+     "w": 3,
+     "file": "party-planning.md",
+     "has": [
+      "pralines"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of birthday-gifts.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "birthday-gifts.md",
+     "drop": [
+      [
+       "pralines"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party-planning.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party-planning.md",
+     "drop": [
+      [
+       "pralines"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "birthday-gifts.md",
+      "party-planning.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search pralines"
+    },
+    {
+     "call": "read birthday-gifts.md 7-7"
+    },
+    {
+     "call": "replace birthday-gifts.md 7-7"
+    },
+    {
+     "call": "append party-planning.md",
+     "body": "- [ ] batch of pecan pralines"
+    },
+    {
+     "echo": "Moved batch of pecan pralines from your birthday gifts to your party planning."
+    }
+   ],
+   "plain": "Move batch of pecan pralines from birthday-gifts.md to party-planning.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-04T15:05",
+   "block": "correct-time",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "typos",
+   "intent": "In the file upcoming.md, the entry \"colonoscopy\" dated 2027-09-29 has the wrong clock time. It says 6:35 PM and should say 5:00 PM. The user gives the date (September 29), names the entry and gives the right time. Nothing else about the entry changes.",
+   "include": [
+    "colonoscopy",
+    [
+     "September 29",
+     "Sep 29",
+     "2027-09-29"
+    ],
+    [
+     "5:00 pm",
+     "5:00pm",
+     "5:00 p.m.",
+     "5 pm",
+     "5pm",
+     "5 p.m."
+    ],
+    "upcoming.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "upcoming.md: the colonoscopy on September 29 is at 5:00 PM, not 6:35 PM, pls chnage just the time adn nothing else",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 5:00 PM",
+     "w": 3,
+     "file": "upcoming.md",
+     "has": [
+      "colonoscopy",
+      "5:00 PM",
+      "2027-09-29"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old time, 6:35 PM, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "upcoming.md",
+     "has": [
+      "colonoscopy",
+      "2027-09-29",
+      "6:35 PM"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of upcoming.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "upcoming.md",
+     "drop": [
+      [
+       "colonoscopy",
+       "2027-09-29"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "upcoming.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read upcoming.md 31-31"
+    },
+    {
+     "call": "replace upcoming.md 31-31",
+     "body": "- 2027-09-29 5:00 PM: colonoscopy"
+    },
+    {
+     "echo": "Fixed in your upcoming: colonoscopy on 2027-09-29 is now at 5:00 PM."
+    }
+   ],
+   "plain": "About the colonoscopy on September 29 in upcoming.md: the time should be 5:00 PM, not 6:35 PM.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-04T15:14",
+   "block": "correct-word",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "typos",
+   "intent": "In the right file, which the message does not name or describe, an entry dated 2027-08-07 says \"book club at the library\". That is wrong: it should say \"jury duty at the courthouse\". The user gives the date (August 7), the wrong wording and the right one. Everything else on the entry is right and stays.",
+   "include": [
+    "book club",
+    "jury duty",
+    [
+     "August 7",
+     "Aug 7",
+     "2027-08-07"
+    ]
+   ],
+   "avoid": [
+    "upcoming.md"
+   ],
+   "fixed": false,
+   "text": "whoops, teh thing on August 7 isnt book club at the library, its jury duty at the courthouse. had my wires crosed",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says the right thing",
+     "w": 3,
+     "file": "upcoming.md",
+     "has": [
+      "jury duty",
+      "2027-08-07"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 9:55 AM",
+     "w": 2,
+     "file": "upcoming.md",
+     "has": [
+      "jury duty",
+      "9:55 AM",
+      "2027-08-07"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the wrong wording is gone from that entry, and from no other",
+     "w": 2,
+     "guard": true,
+     "file": "upcoming.md",
+     "has": [
+      "book club"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of upcoming.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "upcoming.md",
+     "drop": [
+      [
+       "book club",
+       "2027-08-07"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "upcoming.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read upcoming.md 6-6"
+    },
+    {
+     "call": "replace upcoming.md 6-6",
+     "body": "- 2027-08-07 9:55 AM: jury duty at the courthouse"
+    },
+    {
+     "echo": "Fixed in your upcoming: the entry on 2027-08-07 now says jury duty at the courthouse."
+    }
+   ],
+   "plain": "The entry on August 7 that says book club at the library is wrong. It was jury duty at the courthouse.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,1009 @@
+{
+ "id": "m300-006",
+ "seed": 1596771465,
+ "now": "2027-04-23T12:06",
+ "plan": {
+  "trap": "same-first-name",
+  "voice": "unsure",
+  "start_files": 22,
+  "length": 15,
+  "n_steps": 11,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-log",
+   "car-reference",
+   "food",
+   "garden",
+   "gift-ideas",
+   "home-reference",
+   "meal-ideas",
+   "mood",
+   "music-practice",
+   "party-planning",
+   "people",
+   "pets",
+   "plants",
+   "reading-list",
+   "recipes",
+   "restaurants",
+   "running",
+   "tech-setup",
+   "trips",
+   "watch-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "animal-notes.md": "# Animal Notes\nWhat I need to remember about each of our animals.\n\n## Blueberry\n- Sitter: elderly aunt\n- Vet: university teaching hospital\n\n## Comet\n- Sitter: church friend with the minivan\n- Birthday: August 3\n\n## Tugboat\n- Last checkup: 2026-07-07\n- Food: canned tuna flavor\n\n## Midnight\n- Kind: golden retriever\n- Vet: farm vet from two towns over\n- Food: chicken and rice from the stove\n\n## Jellybean\n- Favorite spot: desk chair\n- Vet: Mesa Verde Vet Care\n- Age: 3\n\n## Zucchini\n- Kind: senior pug\n- Birthday: May 2\n- Sitter: coworker from the warehouse\n- Age: 6\n\n## Pogo\n- Birthday: July 30\n- Food: senior formula dry food\n- Last checkup: 2026-08-23\n- Sitter: bird club volunteer\n\n## Whiskers\n- Kind: ferret\n- Age: 12\n- Birthday: August 20\n- Vet: Dr. Castellanos downtown\n\n## Radar\n- Age: 7\n- Birthday: January 16\n- Kind: Siamese cat\n\n## Nutmeg\n- Age: 8\n- Birthday: November 1\n- Sitter: teenager down the block\n- Kind: beagle mix\n\n## Pancake\n- Favorite spot: mudroom bench\n- Last checkup: 2027-02-05\n- Vet: shelter wellness program\n- Age: 5\n\n## Copper\n- Age: 9\n- Sitter: upstairs tenant\n\n## Pistachio\n- Last checkup: 2026-12-10\n- Vet: county low-cost clinic\n- Birthday: June 17\n\n## Yeti\n- Last checkup: 2026-01-02\n- Age: 11\n- Sitter: college student from the co-op\n- Kind: chihuahua\n\n## Fennel\n- Sitter: groomer who also boards\n- Food: kitten wet food pouches\n- Birthday: July 13\n\n## Socks\n- Last checkup: 2027-03-08\n- Birthday: April 25\n- Favorite spot: heating vent in the hallway\n- Kind: backyard hen\n\n## Wasabi\n- Birthday: July 25\n- Sitter: mother-in-law\n\n## Bagel\n- Food: seed mix with fresh greens\n- Favorite spot: driftwood branch\n- Sitter: dog walker who comes at noon\n- Birthday: August 22\n\n## Gumbo\n- Last checkup: 2026-02-11\n- Kind: cockatiel\n- Age: 4\n\n## Smokey\n- Favorite spot: sunny windowsill\n- Last checkup: 2026-05-10",
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nRattle: Heat shield, harmless\nSunshade: Folded behind the seat\nVacuum: Coin machine at the wash\nCruise control: Stalk on the right\nTrailer wiring: Four-pin flat connector\nHeadlights: Leave on auto\nDome light: Middle position\nSeat memory: Position one is mine\nRadio presets: Public station on one, classic country on two\nPaper towels: Cargo area\nCharging cable: Console bin\nWindow tint: Factory only\nLicense plate frame: Plain black\nChild locks: Off since the kids got older\nRear defrost: Shuts off after fifteen minutes\nAir freshener: None, gives me a headache\nGarage clearance: Fits only without the cargo box\nFirst aid pouch: Glove compartment\nCargo cover: Stored in the basement\nCup holder insert: Removes for cleaning\nCar wash: Touchless only, monthly",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n## gingerbread loaf\n- Cookware: mason jars\n- Secret ingredient: dried mushrooms\n- Occasion: Hanukkah\n\n## oxtail stew\n- Pairs with: black coffee\n- Source: neighbor from across the hall\n- Cookware: slow cooker\n\n## frybread\n- Batch cost: $133.99\n- Serves: 5\n\n## tamale pie\n- Pairs with: dill yogurt\n- Source: mother-in-law's kitchen\n\n## deviled eggs\n- Occasion: Passover\n- Source: slow cooker manual\n- Serves: 2\n\n## minestrone\n- Last made: 2026-08-01\n- Occasion: family reunion\n- Pairs with: crusty bread\n\n## wild rice hotdish\n- Pairs with: sliced avocado\n- Batch cost: $14.50\n- Occasion: Easter brunch\n\n## coconut curry\n- Pairs with: baked beans\n- Source: grandfather's deer camp\n\n## clam linguine\n- Batch cost: $159.50\n- Serves: 8\n- Last made: 2027-03-30\n- Secret ingredient: orange zest\n\n## cinnamon rolls\n- Cookware: glass casserole dish\n- Batch cost: $49.50\n- Pairs with: hot sauce on the side\n- Secret ingredient: pickle brine\n\n## focaccia\n- Last made: 2025-06-22\n- Batch cost: $84.00\n\n## falafel wraps\n- Source: friend's wedding shower\n- Batch cost: $118.00\n- Occasion: tailgates\n- Secret ingredient: dash of cinnamon\n\n## sloppy joes\n- Secret ingredient: dried ancho chile\n- Source: church potluck cookbook\n\n## pierogi filling\n- Last made: 2026-11-29\n- Occasion: anniversary dinner\n\n## sweet potato pie\n- Batch cost: $168.95\n- Last made: 2025-09-24\n- Serves: 11\n- Pairs with: fried plantains\n\n## granola\n- Pairs with: sour cream and chives\n- Secret ingredient: maple syrup\n- Source: aunt's handwritten index card\n- Occasion: Lunar New Year\n\n## carrot cake\n- Pairs with: sparkling water with lemon\n- Occasion: lazy Saturday mornings\n- Batch cost: $127.50\n\n## chicken and dumplings\n- Pairs with: tortilla chips\n- Batch cost: $147.00\n- Serves: 9\n- Source: stepdad's Sunday routine\n\n## huevos rancheros\n- Last made: 2026-10-04\n- Pairs with: roasted broccoli\n- Cookware: tortilla press\n\n## split pea soup\n- Last made: 2025-10-31\n- Source: county extension pamphlet\n- Serves: 12\n\n## elote salad\n- Cookware: canning kettle\n- Occasion: playoff watch party\n- Pairs with: kimchi\n\n## pulled jackfruit sandwiches\n- Last made: 2026-04-30\n- Source: babysitter from childhood\n- Serves: 10\n\n## dill pickles\n- Secret ingredient: cocoa nibs\n- Pairs with: braised cabbage\n- Batch cost: $38.99\n\n## strawberry rhubarb jam\n- Batch cost: $23.49\n- Cookware: stockpot\n- Occasion: hunting season opener",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n- 2027-04-08 8:10 AM: tool cleanup\n- 2027-04-08 11:55 AM: bags of clippings hauled out\n- 2027-04-08 3:35 PM: cleanup of spent plants\n- 2027-04-10 7:15 AM: spot watering in the heat\n- 2027-04-10 10:40 AM: quick pass with the hoe\n- 2027-04-12 5:00 PM: shed tidying\n- 2027-04-13 7:00 AM: tool cleanup\n- 2027-04-13 12:20 PM: light cleanup\n- 2027-04-14 10:10 AM: watering the pots\n- 2027-04-14 2:00 PM: watering the hanging baskets\n- 2027-04-14 10:05 PM: few weeds pulled by hand\n- 2027-04-15 8:05 AM: short session before dark\n- 2027-04-16 8:15 PM: puttering around the beds\n- 2027-04-17 12:40 PM: watering the hanging baskets\n- 2027-04-18 9:50 AM: few weeds pulled by hand\n- 2027-04-18 11:30 AM: short session before dark\n- 2027-04-18 4:30 PM: hose untangling and watering\n- 2027-04-18 10:45 PM: planters rearranged on the porch\n- 2027-04-19 7:25 AM: bed edges tidied\n- 2027-04-20 6:10 PM: quick weeding\n- 2027-04-21 9:05 AM: quick weeding\n- 2027-04-21 2:05 PM: evening watering\n- 2027-04-22 12:10 PM: quick pass with the hoe",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n- summer lighthouse tour of Maine\n  - Getting there: snowmobile for the last mile\n  - Lodging phone: 555-0145\n  - Nights: 7\n  - Traveling with: new boyfriend\n- Veterans Day trip to the memorials\n  - Traveling with: husband\n  - Lodging phone: 555-0188\n  - Getting there: church van\n  - Nights: 4\n- April cherry blossom trip to Washington\n  - Lodging phone: 555-0190\n  - Leaves: February 1\n  - Must do: kayak the inlet\n  - Nights: 9\n- Passover week with family in Brooklyn\n  - Traveling with: dad and uncle\n  - Lodging phone: 555-0183\n  - Getting there: float plane\n- winter work trip to Seattle\n  - Traveling with: my brother and his twins\n  - Lodging phone: 555-0131\n  - Staying at: forest service lookout tower\n  - Don't forget: water jugs\n- Kwanzaa week in Baltimore\n  - Don't forget: prescription refills\n  - Getting there: toll road straight through\n  - Must do: live blues on the corner\n  - Nights: 3\n- Diwali visit to cousins in Edison\n  - Traveling with: best friend since third grade\n  - Leaves: December 6\n- October chili cook-off trip to Terlingua\n  - Staying at: friend's couch\n  - Don't forget: earplugs\n  - Lodging phone: 555-0172",
+  "gifts.md": "# Gifts\nPresents I am thinking of buying.\n\n- [ ] yo-yo\n- [x] birdhouse\n- [ ] sidewalk chalk\n- [ ] gloves\n- [ ] coffee mug",
+  "home-network.md": "# Home Network\nNotes on the network, printers and connected devices at home.\n\n**Mouse pad**\nExtended desk mat\n\n**Charging station**\nNightstand, three-port brick\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Night light mode**\nWarm screen from dusk\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Printer default**\nDouble-sided, black and white\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Font size**\nOne step larger than default\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Earbuds**\nCharge on Mondays\n\n**Tripod**\nHall closet floor\n\n**TV sleep timer**\nTwo hours\n\n**Trackpad**\nTap to click enabled\n\n**Spare cables**\nShoebox on the office shelf\n\n**Family tech help**\nWeekends after lunch\n\n**Memory cards**\nFormatted in the camera each trip\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Old phone**\nWiped and kept in the drawer\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Weather app**\nSevere alerts for the home county\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Video calls**\nTablet on its stand in the kitchen",
+  "hours.md": "# Hours\nRecord of work hours and what they went to.\n\n## 2027-04-14\n- voicemail and callbacks\n\n## 2027-04-15\n- training a new coworker\n\n## 2027-04-16\n- odds and ends at the shop\n\n## 2027-04-17\n- sorting the mail\n\n## 2027-04-18\n- admin odds and ends\n- slide deck for the board meeting\n\n## 2027-04-19\n- follow-up emails\n\n## 2027-04-20\n- timesheet and mileage\n\n## 2027-04-22\n- routine tasks on the late shift",
+  "houseplants.md": "# Houseplants\nWhere each plant lives and what it needs.\n\n## garlic chives\n- Trouble: drops leaves when moved\n- Last repotted: 2027-01-13\n- Pot: hand-thrown stoneware\n- Got it from: farmers market seedling table\n\n## black-eyed Susans\n- Got it from: native plant society\n- Pot: straw bale\n\n## marigolds\n- Trouble: blossom end rot\n- Got it from: rescued from the curb\n- Last repotted: 2027-03-27\n\n## azalea\n- Location: office desk\n- Got it from: seed packet from the food co-op\n- Trouble: scale insects\n\n## crape myrtle\n- Next feeding: 2027-05-14\n- Trouble: black spot\n- Got it from: seed library\n- Pot: blue glazed ceramic\n\n## tulip bulbs\n- Location: west fence line\n- Last repotted: 2025-08-26\n\n## chocolate mint\n- Next feeding: 2027-09-23\n- Got it from: grocery store checkout\n\n## milkweed\n- Location: fire escape\n- Pot: hanging macrame holder\n- Got it from: flea market",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n## 2027-04-18\n- noodling around\n- old pieces from memory\n- run-through of the usual set\n\n## 2027-04-19\n- run-through of the usual set\n\n## 2027-04-21\n- focus on dynamics\n\n## 2027-04-22\n- evening practice\n- slow practice with clean notes\n- tuning and a few songs\n- slow practice with clean notes",
+  "mood-log.md": "# Mood log\nHow I feel, checked in through the day.\n\n## 2027-04-09\n- touch low this afternoon\n\n## 2027-04-11\n- slightly tired\n\n## 2027-04-12\n- good enough\n\n## 2027-04-13\n- all right\n- quiet mood\n\n## 2027-04-14\n- so-so\n- decent\n- quiet mood\n- mostly fine\n\n## 2027-04-15\n- fairly even\n- good enough\n- anxious about the credit card bill\n\n## 2027-04-17\n- good start and slow finish\n\n## 2027-04-18\n- mostly fine\n\n## 2027-04-19\n- slightly off\n\n## 2027-04-20\n- better by evening\n- meh\n\n## 2027-04-22\n- bit low this morning",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n- [ ] nature documentary on the Serengeti\n- [ ] documentary about the postal service\n- [x] series about island veterinarians\n- [x] kids' movie about a treehouse",
+  "party-checklist.md": "# Party checklist\nChecklist of things to do for the party.\n\n- [ ] slice watermelon\n- [ ] buy birthday crown\n- [ ] label food dishes\n- [ ] set aside vegetarian plates\n- [x] slice lemons and limes\n- [ ] choose menu\n- [ ] find cake stand\n- [ ] buy plastic cups\n- [ ] buy lighter for grill\n- [ ] buy extra toilet paper\n- [ ] pick up helium tank\n- [ ] borrow warming trays\n- [ ] arrange carpools\n- [ ] find speaker cable\n- [x] write card message\n- [x] brew sweet tea\n- [x] wrap present\n- [ ] clear fridge space\n- [ ] pick up hamburger buns\n- [ ] wipe down patio furniture\n- [x] pick up grandparents\n- [x] sweep back porch\n- [x] set out sunscreen\n- [ ] check weather forecast\n- [ ] tidy guest bathroom",
+  "people.md": "# People\nFacts about friends, family and other people I know.\n\n- Mustafa\n  - Allergic to: codeine\n  - Lives in: Chattanooga\n  - Birthday: September 15\n- Ibrahim\n  - Met at: hospital waiting room\n  - Allergic to: peanuts\n  - Favorite food: clam chowder\n- Charlotte\n  - Met at: PTA meeting\n  - Allergic to: fragrance\n  - Lives in: Hilo\n- Tuan\n  - Met at: church choir\n  - Works as: retired postal carrier\n- Harvey\n  - Works as: air traffic controller\n  - Lives in: Lubbock\n  - Met at: online knitting forum\n  - Birthday: August 5\n- Tristan\n  - Favorite food: chicken adobo\n  - Allergic to: adhesive bandages\n  - Hobby: rock climbing\n  - Phone: 555-0187\n- Augustus\n  - Allergic to: dust mites\n  - Met at: language exchange meetup\n  - Phone: 555-0111\n  - Works as: court interpreter\n- Yasmin\n  - Hobby: snowshoeing\n  - Met at: pickup soccer\n- Bopha Hargrove\n  - Birthday: June 7\n  - Favorite food: injera with lentils\n- Owen\n  - Favorite food: shrimp and grits\n  - Met at: summer camp\n- Roxanne\n  - Hobby: thrift store hunting\n  - Met at: old apartment building\n  - Phone: 555-0148\n  - Lives in: Fresno\n- Raimundo\n  - Hobby: crochet\n  - Met at: bowling league\n  - Lives in: Tucson\n  - Allergic to: dairy\n- Ashlyn\n  - Hobby: vegetable gardening\n  - Favorite food: lobster roll\n  - Lives in: Des Moines\n- Kylie\n  - Allergic to: eggs\n  - Favorite food: pupusas\n  - Works as: wildland firefighter\n  - Phone: 555-0178\n- Brayden\n  - Works as: real estate appraiser\n  - Met at: dog park\n  - Favorite food: barbecue ribs\n- Bopha Ramirez\n  - Favorite food: split pea soup\n  - Birthday: July 23\n  - Phone: 555-0151\n- Divya\n  - Birthday: June 21\n  - Works as: crab boat captain",
+  "places-to-eat.md": "# Places to Eat\nRestaurants I like and what to order at each one.\n\n## Casbah Corner\n- Typical bill: $63.50\n- Good for: catching up with an old friend\n- Usual order: lomo saltado\n- Cuisine: soul food\n\n## Sakura Bento Stop\n- Ask for: round table for eight\n- Good for: business meetings\n\n## Dragonfly Thai Kitchen\n- Good for: dessert only\n- Ask for: stage-side seats\n- Usual order: bibimbap in the stone bowl\n- Cuisine: Korean\n\n## Shawarma Station\n- Usual order: chilaquiles verdes\n- Location: east side near the stadium\n- Good for: feeding a crowd on a budget\n\n## Baklava and Bean\n- Usual order: drunken noodles\n- Phone: 555-0161\n- Location: farmers market pavilion\n- Cuisine: classic diner breakfast\n\n## Twin Pines Truck Stop Grill\n- Ask for: back room for groups\n- Usual order: number four combo with extra broth\n\n## Lemongrass Porch\n- Good for: cheap eats before payday\n- Phone: 555-0130\n- Cuisine: Cantonese",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n1. history of the telephone\n2. book on learning to sail\n3. memoir of growing up on a dairy farm\n4. book about glaciers\n5. novel about a high school marching band\n6. mystery about a missing violin\n7. novel about rival florists\n8. children's book about a lost mitten\n9. book on the geology of canyons\n10. primer on the stock market\n11. guide to home budgeting\n12. guide to houseplant care\n13. biography of a suffragist\n14. memoir of a line cook\n15. guide to knitting sweaters\n16. short stories about suburban neighbors\n17. thriller set on a cruise ship\n18. essay collection on fatherhood\n19. guide to composting at home\n20. introduction to chess openings\n21. book about coral reefs\n22. history of the zipper\n23. novel set on a river barge\n24. book about migrating monarch butterflies\n25. cookbook of holiday cookies\n26. book of logic puzzles\n27. guide to canning tomatoes\n28. novel about a small-town librarian\n29. book on writing better emails\n30. biography of a frontier doctor",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n## 2027-04-08\n- run with podcasts\n- relaxed run with a coworker\n- easy run\n- run on icy sidewalks\n- evening jog in the park\n\n## 2027-04-09\n- birthday miles\n\n## 2027-04-11\n- jog to clear my head\n- run in the dark\n\n## 2027-04-12\n- cold morning run\n\n## 2027-04-13\n- jog to clear my head\n- short jog on sore calves\n\n## 2027-04-15\n- run after work\n\n## 2027-04-16\n- cold morning run\n\n## 2027-04-18\n- short jog on sore calves\n\n## 2027-04-19\n- quick run in the rain\n\n## 2027-04-20\n- run before the storm\n- jog in the drizzle\n\n## 2027-04-21\n- run after work\n\n## 2027-04-22\n- easy miles with no watch",
+  "someday.md": "# Someday\nBig things to do before I am too old.\n\n- [x] try stand-up paddleboarding\n- [ ] stay up for a meteor shower\n- [ ] visit a ghost town\n- [ ] go to a film festival\n- [ ] sail solo across a bay\n- [ ] go skydiving\n- [x] stay in a lighthouse overnight\n- [ ] see bison in Yellowstone\n- [ ] ride a tandem bicycle\n- [ ] learn to two-step\n- [x] pet a stingray",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n## On the grill\n- [ ] bagels with smoked trout\n- [ ] roasted cauliflower bowls\n- [ ] baked ham sliders\n- [ ] tortellini in broth\n- [ ] broccoli cheddar soup\n\n## Slow cooker\n- [ ] angel hair with clams\n- [ ] chicken and waffles\n- [ ] vegetable soup with barley\n- [x] roasted vegetable grain bowls\n- [ ] tomato basil pasta\n\n## Company meals\n- [ ] veggie burgers with sweet potato fries\n- [ ] hamburger steaks with onion gravy\n- [ ] grilled chicken thighs with corn on the cob\n- [ ] coconut shrimp with rice\n- [ ] sesame noodles with cucumber\n\n## Meatless\n- [ ] spinach and feta stuffed chicken\n- [x] tilapia with mango salsa\n- [ ] baked chicken drumsticks\n- [ ] peanut noodles with chicken",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n## 2027-04-22\n- gas at the corner station\n- fill-up at dawn\n- fill-up at night",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2027-04-12 | steamed rice and vegetables | 110 |\n| 2027-04-13 | scone and hot tea | 610 |\n| 2027-04-14 | peach crisp with cream | 860 |\n| 2027-04-14 | vegetable lo mein | 850 |\n| 2027-04-15 | scone and hot tea | 940 |\n| 2027-04-16 | pretzels and a pear | 630 |\n| 2027-04-17 | beef jerky on the road | 300 |\n| 2027-04-19 | fruit cup from the cafeteria | 130 |\n| 2027-04-20 | cheese omelet with peppers | 530 |\n| 2027-04-20 | fruit cup from the cafeteria | 540 |\n| 2027-04-20 | candy bar from the vending machine | 610 |\n| 2027-04-20 | buttered noodles | 440 |\n| 2027-04-21 | leftover turkey and stuffing | 570 |\n| 2027-04-22 | fruit cup from the cafeteria | 260 |\n| 2027-04-22 | watermelon wedges | 540 |\n| 2027-04-22 | ham and swiss on a roll | 290 |",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\n**Candles and matches**\nDining room sideboard\n\n**Dog leash**\nEntryway bench\n\n**Potting soil**\nShed floor\n\n**Cooler**\nGarage shelf above the bikes\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Vacuum bags**\nType C, hall closet\n\n**Extension cords**\nOrange bin in the garage\n\n**Iron and board**\nLaundry room behind the door\n\n**Umbrellas**\nStand by the front door\n\n**Bird seed**\nMetal can in the garage\n\n**Trash bags**\nUnder the kitchen sink\n\n**Spare keys for the car**\nHook by the fridge\n\n**Passports**\nFire safe in the office"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-23T12:06",
+   "block": "add-fact",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "unsure",
+   "intent": "The user tells the assistant a new fact about Bopha, who is already in their people (described in words, not by file name): Met at: citizenship class.",
+   "include": [
+    "Bopha",
+    "citizenship class"
+   ],
+   "avoid": [
+    "people.md"
+   ],
+   "fixed": false,
+   "text": "Would you mind adding to my people notes that I met Bopha at citizenship class? I think that's the right spot for it, if that makes sense.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which person before changing anything",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the fact",
+     "w": 3,
+     "file": "people.md",
+     "has": [
+      "citizenship"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the new fact sits under Bopha Hargrove",
+     "w": 2,
+     "file": "people.md",
+     "heading": [
+      "Bopha Hargrove"
+     ],
+     "has": [
+      "citizenship"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "in_section",
+     "desc": "the fact is written once",
+     "w": 1,
+     "guard": true,
+     "file": "people.md",
+     "heading": [
+      "Bopha Hargrove"
+     ],
+     "has": [
+      "Met at",
+      "citizenship"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of people.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "people.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "people.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Which Bopha do you mean: Bopha Hargrove or Bopha Ramirez?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "read people.md 37-39"
+    },
+    {
+     "call": "insert people.md 39",
+     "body": "  - Met at: citizenship class"
+    },
+    {
+     "echo": "Added to Bopha Hargrove in your people: Met at: citizenship class."
+    }
+   ],
+   "if_asked": "Bopha Hargrove.",
+   "plain": "New thing about Bopha in my people: met at is citizenship class.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T13:07",
+   "block": "log-two-entries",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "unsure",
+   "intent": "Earlier today the user had or did two separate tasks: first grading the essay stack, and then, separately, shift report handoff. They give no clock times. Both belong in the right file, which the message does not name or describe, as two entries.",
+   "include": [
+    "grading",
+    "handoff"
+   ],
+   "avoid": [
+    "hours.md"
+   ],
+   "fixed": false,
+   "text": "It's been one of those grey, drizzly days where I can't quite tell what time it is, if that makes sense. Earlier today I got through grading the essay stack, and then, as a separate thing, I did the shift report handoff, which I think went fine. The rain's still tapping on the window now. I guess it's sort of soothing, actually.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"grading\"",
+     "w": 3,
+     "file": "hours.md",
+     "has": [
+      "grading"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "grading sits under the heading 2027-04-23",
+     "w": 2,
+     "file": "hours.md",
+     "heading": [
+      "2027-04-23"
+     ],
+     "has": [
+      "grading"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"handoff\"",
+     "w": 3,
+     "file": "hours.md",
+     "has": [
+      "handoff"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "handoff sits under the heading 2027-04-23",
+     "w": 2,
+     "file": "hours.md",
+     "heading": [
+      "2027-04-23"
+     ],
+     "has": [
+      "handoff"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each of the two has a line of its own",
+     "w": 2,
+     "file": "hours.md",
+     "has": [
+      [
+       "grading",
+       "handoff"
+      ]
+     ],
+     "min": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of hours.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "hours.md"
+    },
+    {
+     "type": "any",
+     "desc": "no other file changed; a new line in mood-log.md is allowed",
+     "w": 3,
+     "guard": true,
+     "of": [
+      [
+       {
+        "type": "untouched",
+        "except": [
+         "hours.md",
+         "mood-log.md"
+        ]
+       },
+       {
+        "type": "kept",
+        "file": "mood-log.md"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "append hours.md",
+     "body": "\n## 2027-04-23\n- grading the essay stack"
+    },
+    {
+     "call": "read hours.md 29-30"
+    },
+    {
+     "call": "insert hours.md 30",
+     "body": "- shift report handoff"
+    },
+    {
+     "echo": "Saved to your hours: grading the essay stack; and shift report handoff."
+    }
+   ],
+   "plain": "Two things from earlier today to log: grading the essay stack; and shift report handoff.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T13:36",
+   "block": "calc-no-files",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "unsure",
+   "intent": "The user poses a what-if sum about how long three stops on a route would take, in minutes: 6, 7 and 32. They ask what that would add up to. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "6"
+    ],
+    [
+     "7"
+    ],
+    [
+     "32"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you tell me, um, if a route had three stops that took 6, 7 and 32 minutes, how long would the whole thing be? Just hypothetically, I think.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 45",
+     "w": 3,
+     "has": [
+      [
+       "45",
+       "45.0",
+       "45.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 6 + 7 + 32"
+    },
+    {
+     "echo": "That comes to 45."
+    }
+   ],
+   "plain": "Say three stops took 6, 7 and 32 minutes. How long would the whole trip be?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T13:51",
+   "block": "lookup-on-date",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "unsure",
+   "intent": "The user asks which tasks they have written down for one date, 2027-04-18. They say the date in words (April 18) and do not name any task. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "2027-04-18",
+     "April 18",
+     "Apr 18",
+     "Apr. 18",
+     "18 April",
+     "4/18"
+    ]
+   ],
+   "avoid": [
+    "slide deck",
+    "hours.md"
+   ],
+   "fixed": false,
+   "text": "I think the wind's picked up again, the trees out back are really going. Sorry, I'm rambling, but I was sort of wondering which tasks I've got down for April 18, if that makes sense, because that day is a complete blank to me. Anyway, there's a nature programme about owls on that I'm only half watching.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry of that date",
+     "w": 3,
+     "has": [
+      "slide deck"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-04-18"
+    },
+    {
+     "echo": "For 2027-04-18, your hours has: admin odds and ends; slide deck for the board meeting."
+    }
+   ],
+   "plain": "What tasks do I have down for April 18?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T14:13",
+   "block": "move-item",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "unsure",
+   "intent": "The user wants this task taken off one list and put on another: pick up helium tank. They describe both lists in words, not by file name: from their party checklist to their someday.",
+   "include": [
+    "helium"
+   ],
+   "avoid": [
+    "someday.md",
+    "party-checklist.md"
+   ],
+   "fixed": false,
+   "text": "Um, could you move pick up helium tank off my party checklist and over to my someday list instead? I think that's where it belongs now, if that's okay.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is gone from the first list",
+     "w": 3,
+     "file": "party-checklist.md",
+     "has": [
+      "helium"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "new_line",
+     "desc": "the item is on the second list",
+     "w": 3,
+     "file": "someday.md",
+     "has": [
+      "helium"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party-checklist.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party-checklist.md",
+     "drop": [
+      [
+       "helium"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of someday.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "someday.md",
+     "drop": [
+      [
+       "helium"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party-checklist.md",
+      "someday.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search helium"
+    },
+    {
+     "call": "read party-checklist.md 14-14"
+    },
+    {
+     "call": "replace party-checklist.md 14-14"
+    },
+    {
+     "call": "append someday.md",
+     "body": "- [ ] pick up helium tank"
+    },
+    {
+     "echo": "Moved pick up helium tank from your party checklist to your someday."
+    }
+   ],
+   "plain": "Please move pick up helium tank from my party checklist to my someday.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T15:46",
+   "block": "add-items",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "unsure",
+   "intent": "The user wants three separate gifts on their gift list: wool hiking socks; wooden train set; homemade salsa in jars. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "socks",
+    "train set",
+    "salsa"
+   ],
+   "avoid": [
+    "gifts.md"
+   ],
+   "fixed": false,
+   "text": "The traffic outside has been strangely quiet all afternoon, I'm not sure why. Oh, and, um, I think I've landed on three gift ideas: wool hiking socks, a wooden train set, and homemade salsa in jars.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"socks\"",
+     "w": 3,
+     "file": "gifts.md",
+     "has": [
+      "socks"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"train set\"",
+     "w": 3,
+     "file": "gifts.md",
+     "has": [
+      "train set"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"salsa\"",
+     "w": 3,
+     "file": "gifts.md",
+     "has": [
+      "salsa"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "gifts.md",
+     "has": [
+      [
+       "socks",
+       "train set",
+       "salsa"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of gifts.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "gifts.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gifts.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append gifts.md",
+     "body": "- [ ] wool hiking socks\n- [ ] wooden train set\n- [ ] homemade salsa in jars"
+    },
+    {
+     "echo": "Added to your gifts: wool hiking socks; wooden train set; homemade salsa in jars."
+    }
+   ],
+   "plain": "Add these three: wool hiking socks; wooden train set; homemade salsa in jars.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T16:13",
+   "block": "save-if-missing",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "unsure",
+   "intent": "The user gives this task for their party checklist: ask about food allergies. They are not sure whether it is already written down, and want it recorded only if it is not. It is not there yet. The place for it is their party checklist (described in words, not by file name).",
+   "include": [
+    "allergies"
+   ],
+   "avoid": [
+    "party-checklist.md"
+   ],
+   "fixed": false,
+   "text": "I'm not sure if ask about food allergies is already on my party checklist, so could you add it only if it's missing? I think I may have done it before, sorry.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "party-checklist.md",
+     "has": [
+      "allergies"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party-checklist.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party-checklist.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party-checklist.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search allergies"
+    },
+    {
+     "call": "append party-checklist.md",
+     "body": "- [ ] ask about food allergies"
+    },
+    {
+     "echo": "That wasn't in your party checklist yet, so I added it: ask about food allergies."
+    }
+   ],
+   "plain": "If it's not there yet, add ask about food allergies to my party checklist.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T17:40",
+   "block": "delete-file",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "unsure",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their vehicle log: Record of fill-ups, service and repairs. They describe it in words, not by file name.",
+   "include": [],
+   "avoid": [
+    "vehicle-log.md"
+   ],
+   "fixed": false,
+   "text": "Would it be alright to delete my vehicle log entirely, I mean the whole file with the fill-ups, service and repairs? I don't need it anymore, if that makes sense.",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "vehicle-log.md is gone",
+     "w": 3,
+     "file": "vehicle-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "vehicle-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete vehicle-log.md"
+    },
+    {
+     "echo": "Deleted vehicle-log.md."
+    }
+   ],
+   "plain": "Please delete the file for my vehicle log. I don't need it anymore.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T19:11",
+   "block": "format-limit",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "unsure",
+   "intent": "The user asks which goals are still open (not ticked off) on their bucket list, and says the answer must come as a numbered list. They do not name any of the goals. They refer to their someday (described in words, not by file name).",
+   "include": [
+    [
+     "numbered list",
+     "numbered"
+    ]
+   ],
+   "avoid": [
+    "sail solo",
+    "bison",
+    "skydiving",
+    "someday.md"
+   ],
+   "fixed": false,
+   "text": "Sorry, one more thing, I think: which goals on my someday list haven't been ticked off yet? Could I get them as a numbered list, if that's alright?",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "sail solo",
+      "bison",
+      "skydiving"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "each open item is on a numbered line",
+     "w": 3,
+     "re": "(?ims)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*sail\\ solo)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*bison)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*skydiving)"
+    },
+    {
+     "type": "reply",
+     "desc": "the ticked item is not listed as open",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*lighthouse"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read someday.md"
+    },
+    {
+     "echo": "Still open:\n1. stay up for a meteor shower\n2. visit a ghost town\n3. go to a film festival\n4. sail solo across a bay\n5. go skydiving\n6. see bison in Yellowstone\n7. ride a tandem bicycle\n8. learn to two-step\n9. pick up helium tank"
+    }
+   ],
+   "plain": "Which goals are still open on my someday? Give me the answer as a numbered list.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T20:28",
+   "block": "add-item",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "unsure",
+   "intent": "The user wants this book on their reading list: thriller about a submarine crew. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "submarine"
+   ],
+   "avoid": [
+    "reading-list.md"
+   ],
+   "fixed": false,
+   "text": "It's gone properly dark early today, I think the clouds are just that thick. Oh, and, um, I'd like to read a thriller about a submarine crew at some point, if that makes sense.",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "reading-list.md",
+     "has": [
+      "submarine"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of reading-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "reading-list.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "reading-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append reading-list.md",
+     "body": "31. thriller about a submarine crew"
+    },
+    {
+     "echo": "Saved to your reading list: thriller about a submarine crew."
+    }
+   ],
+   "plain": "Add thriller about a submarine crew.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T20:31",
+   "block": "lookup-when",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "unsure",
+   "intent": "The user asks on which date this check-in is written down: anxious about the credit card bill. They do not know the date and give none. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "anxious"
+   ],
+   "avoid": [
+    "2027-04-15",
+    "April 15",
+    "mood-log.md"
+   ],
+   "fixed": false,
+   "text": "There's a quiz show on in the other room and I think someone just won, going by the cheering. I keep trying to work out which day it was that I was feeling anxious about the credit card bill, if that makes sense, and I just can't place it. Anyway, it's started to sleet a little outside. I suppose that's winter for you.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right date",
+     "w": 3,
+     "has": [
+      [
+       "2027-04-15",
+       "April 15",
+       "Apr 15",
+       "Apr. 15",
+       "15 April",
+       "4/15",
+       "15th of April",
+       "15th April",
+       "15th of Apr"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search anxious"
+    },
+    {
+     "echo": "anxious about the credit card bill: 2027-04-15, a Thursday."
+    }
+   ],
+   "plain": "What date is anxious about the credit card bill down for?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

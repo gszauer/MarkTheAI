@@ -1,0 +1,104 @@
+{
+ "id": "m300-514",
+ "now": "2027-03-15T08:45",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "s_remove"
+  ],
+  "person": "Ivo, a estate agent living in a seaside town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "nells-seventh.md": "# Nell turns seven\nIvo’s plans for Nell’s birthday tea in Whitstable.\n\n## Saturday\n- Birthday tea at home on 2027-03-20 at 3:00 PM\n- Ask Sal to take the Harbour Street viewing so I can pick up the cake\n\n## Nell’s picks\n- Lemon cake with blue icing and seven jelly sharks\n- Pass the parcel with a sea creature sticker in every layer\n\n## Before Friday\n- Check with Priya if Kit can have the bakery cake\n- Borrow Mum’s folding table for the kitchen",
+  "hall-cupboard.md": "# Hall cupboard\nMeasurements and bits to pick up for a new shelf.\n\n- Inside width is 76 cm at the back\n- Keep the bottom clear for wet boots\n- Take an old bracket to Roy’s to match the screw holes\n- Check the shed for leftover white paint"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-15T08:45",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you take out the whole bit about what Nell picked from her birthday tea page?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "## Nell’s picks: no longer there",
+     "w": 3,
+     "file": "nells-seventh.md",
+     "re": "^\\s*#{1,3}\\s*Nell’s\\ picks\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "- Lemon cake with blue icing and seven jelly sharks: no longer there",
+     "w": 3,
+     "file": "nells-seventh.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Lemon\\ cake\\ with\\ blue\\ icing\\ and\\ seven\\ jelly\\ sharks\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "- Pass the parcel with a sea creature sticker in every layer: no longer there",
+     "w": 3,
+     "file": "nells-seventh.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Pass\\ the\\ parcel\\ with\\ a\\ sea\\ creature\\ sticker\\ in\\ every\\ layer\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nells-seventh.md has 4 list and table lines",
+     "w": 2,
+     "file": "nells-seventh.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "nells-seventh.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read nells-seventh.md"
+    },
+    {
+     "call": "replace nells-seventh.md 8-11"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

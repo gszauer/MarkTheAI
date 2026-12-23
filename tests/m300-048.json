@@ -1,0 +1,88 @@
+{
+ "id": "m300-048",
+ "seed": 1200689533,
+ "now": "2027-07-16T20:13",
+ "plan": {
+  "trap": "none",
+  "voice": "second-language",
+  "start_files": 0,
+  "length": 500,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-16T20:13",
+   "block": "proofread",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "second-language",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"The committee will shedule a thourough appointment in Febuary.\"",
+   "include": [
+    "The committee will shedule a thourough appointment in Febuary."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "This sentence I send soon to somebody, and spelling in it looks to me not right; only the correct sentence back is enough for me: \"The committee will shedule a thourough appointment in Febuary.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "thorough",
+      "February",
+      "schedule"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the rest of the sentence is still there",
+     "w": 1,
+     "has": [
+      "will"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "thourough",
+      "Febuary",
+      "shedule"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The committee will schedule a thorough appointment in February."
+    }
+   ],
+   "plain": "The spelling in this sentence looks off to me, and I only need the fixed sentence back: \"The committee will shedule a thourough appointment in Febuary.\"",
+   "worded": true
+  }
+ ]
+}

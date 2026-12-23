@@ -1,0 +1,141 @@
+{
+ "id": "m300-477",
+ "now": "2027-02-14T10:04",
+ "plan": {
+  "edition": 5,
+  "kind": "check",
+  "sub": "tick",
+  "person": "a translator working from home",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "orchard-booklet.md": "# Orchard booklet\nThis is my checklist for the English translation of the Valdoro orchard museum booklet.\n\n- [x] Ask Marta for the latest Italian PDF\n- [x] Translate the welcome page\n- [ ] Confirm the spelling of the beekeeper's surname\n- [ ] Convert the harvest weights to pounds\n- [ ] Read the captions aloud\n- [ ] Send the layout draft to Nico",
+  "supper-with-lea.md": "# Supper with Lea\nA few notes for when Lea comes over after her shift.\n\n- 2027-02-14 at 7:15 PM\n- White bean stew with the rosemary from the kitchen sill\n- Lea is bringing sourdough from Bell Street Bakery\n- Put the blue bowls out before she gets here"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-14T10:04",
+   "block": "markdown-check",
+   "level": 2,
+   "text": "The house is finally quiet now that next door's piano lesson is over. For the orchard booklet, Marta got back to me and the last name of the woman who keeps the bees is right. I've also swapped all the kilo figures for lb. Can you tick those two off? Going to get the stew on before Lea gets here.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "Confirm the spelling of the beekeeper's surname: ticked",
+     "w": 3,
+     "file": "orchard-booklet.md",
+     "item": [
+      "surname"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Convert the harvest weights to pounds: ticked",
+     "w": 3,
+     "file": "orchard-booklet.md",
+     "item": [
+      "weights"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Ask Marta for the latest Italian PDF: left as it was",
+     "w": 2,
+     "file": "orchard-booklet.md",
+     "item": [
+      "latest"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Translate the welcome page: left as it was",
+     "w": 2,
+     "file": "orchard-booklet.md",
+     "item": [
+      "welcome"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Read the captions aloud: left as it was",
+     "w": 2,
+     "file": "orchard-booklet.md",
+     "item": [
+      "captions"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Send the layout draft to Nico: left as it was",
+     "w": 2,
+     "file": "orchard-booklet.md",
+     "item": [
+      "layout"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no item was added or removed",
+     "w": 2,
+     "file": "orchard-booklet.md",
+     "re": "^\\s*[-*]\\s*\\[[ xX]\\]",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "orchard-booklet.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read orchard-booklet.md"
+    },
+    {
+     "call": "replace orchard-booklet.md 7-7",
+     "body": "- [x] Convert the harvest weights to pounds"
+    },
+    {
+     "call": "replace orchard-booklet.md 6-6",
+     "body": "- [x] Confirm the spelling of the beekeeper's surname"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

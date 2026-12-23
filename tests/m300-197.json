@@ -1,0 +1,222 @@
+{
+ "id": "m300-197",
+ "seed": 1480295178,
+ "now": "2027-04-06T14:34",
+ "plan": {
+  "trap": "empty-files-present",
+  "voice": "chatty",
+  "start_files": 3,
+  "length": 3,
+  "n_steps": 3,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "errands",
+   "home-reference",
+   "restaurants"
+  ]
+ },
+ "files": {
+  "draft.md": "",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n## Stuffed Pepper\n- Cuisine: Peruvian\n- Usual order: green chile cheeseburger\n\n## Mole Poblano House\n- Good for: watching the game\n- Last visit: 2026-06-25\n- Cuisine: Korean\n- Ask for: seat at the chef's counter\n\n## Borscht and Blini\n- Last visit: 2026-03-09\n- Ask for: family table in the sunroom\n- Location: inside the bowling alley\n- Cuisine: Sichuan\n\n## Olive Branch Meze\n- Typical bill: $33.00\n- Usual order: doner plate\n\n## Buttermilk Junction\n- Ask for: alcove near the host stand\n- Phone: 555-0130\n- Usual order: soup of the day and a grilled cheese\n\n## Frybread Stand\n- Location: suburban plaza with the big fountain\n- Cuisine: Lebanese\n- Last visit: 2026-01-27\n- Phone: 555-0173\n\n## Casbah Corner\n- Cuisine: Greek\n- Typical bill: $137.49",
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n- [x] 2027-04-28: pick up screws and nails\n- [ ] 2027-04-22: drop off mail\n- [ ] 2027-04-11: pick up a pie\n- [ ] 2027-05-03: buy bread\n- [x] 2027-05-08: buy envelopes\n- [ ] 2027-04-25: pick up kids from soccer practice\n- [ ] 2027-05-11: grab coffee beans",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\n**Softener salt**\nPellets, add two sacks when below half\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Paper towels**\nPantry, top shelf",
+  "temp.md": ""
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-06T14:34",
+   "block": "lookup-line-n",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "chatty",
+   "intent": "The user asks what is written on line 5 of the file household-reference.md. They give the line number and the file name, and nothing about what the line says.",
+   "include": [
+    "5",
+    "household-reference.md"
+   ],
+   "avoid": [
+    "Pellets"
+   ],
+   "fixed": false,
+   "text": "household-reference.md, my trusty old house file, has me curious today: what exactly is sitting on line 5 in there? Read it out for me, would you?",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives what line 5 says",
+     "w": 3,
+     "has": [
+      "Pellets"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read household-reference.md 5-5"
+    },
+    {
+     "echo": "Line 5 of household-reference.md says: Pellets, add two sacks when below half"
+    }
+   ],
+   "plain": "What's on line 5 of household-reference.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-06T15:33",
+   "block": "tick-item",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "chatty",
+   "intent": "The user has done or got this errand from their errand list: pick up kids from soccer practice. It should be marked as done. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "soccer"
+   ],
+   "avoid": [
+    "errand-list.md"
+   ],
+   "fixed": false,
+   "text": "Honestly this afternoon has been such a blur, the sky went from sunny to pouring in no time and I got caught without a jacket. I did get the kids picked up from soccer practice though, so that errand is finally behind me. Now I'm on the couch with some home makeover show on that I'm not even really following. The rain is still drumming away out there, and it's actually kind of cozy.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "errand-list.md",
+     "item": [
+      "soccer"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of errand-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "errand-list.md",
+     "drop": [
+      [
+       "soccer"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "errand-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read errand-list.md 9-9"
+    },
+    {
+     "call": "replace errand-list.md 9-9",
+     "body": "- [x] 2027-04-25: pick up kids from soccer practice"
+    },
+    {
+     "echo": "Marked as done in your errand list: pick up kids from soccer practice."
+    }
+   ],
+   "plain": "Done with this one: pick up kids from soccer practice.",
+   "worded": true,
+   "if_asked": "Yes, that is the one I mean. Please go ahead."
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-06T16:10",
+   "block": "delete-file",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "chatty",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their eating out: A reference of restaurants, usual orders and practical details. They name the file: eating-out.md.",
+   "include": [
+    "eating-out.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Okay, one last bit of housekeeping, my friend: go ahead and delete eating-out.md, the whole file with the restaurants and usual orders, because I honestly don't need it anymore.",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "eating-out.md is gone",
+     "w": 3,
+     "file": "eating-out.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "eating-out.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete eating-out.md"
+    },
+    {
+     "echo": "Deleted eating-out.md."
+    }
+   ],
+   "plain": "Delete eating-out.md. I don't need it anymore.",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

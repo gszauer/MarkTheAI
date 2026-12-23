@@ -1,0 +1,190 @@
+{
+ "id": "m300-258",
+ "seed": 1448504155,
+ "now": "2027-10-08T21:19",
+ "plan": {
+  "trap": "already-saved",
+  "voice": "tired",
+  "start_files": 1,
+  "length": 60,
+  "n_steps": 2,
+  "actual_files": 1,
+  "trap_step": 0,
+  "topics": [
+   "expenses"
+  ]
+ },
+ "files": {
+  "purchases.md": "# Purchases\nThings I buy and what they cost.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-08-24 | sandwich at the deli | 75.25 |\n| 2027-08-26 | printer paper and ink | 96.25 |\n| 2027-08-26 | picture frame | 241.75 |\n| 2027-08-27 | gift wrap and tape | 40.50 |\n| 2027-08-29 | tea and honey for a cold | 33.00 |\n| 2027-08-29 | magazine at the checkout | 143.25 |\n| 2027-08-31 | reusable water bottle | 50.75 |\n| 2027-08-31 | hand soap refills | 131.75 |\n| 2027-08-31 | wool hat and gloves | 194.75 |\n| 2027-09-02 | tea and honey for a cold | 114.25 |\n| 2027-09-02 | picture frame | 112.75 |\n| 2027-09-03 | kitchen odds and ends | 203.00 |\n| 2027-09-03 | iced tea on the drive | 201.00 |\n| 2027-09-04 | socks and underwear | 160.00 |\n| 2027-09-05 | online order of household things | 142.00 |\n| 2027-09-05 | printer paper and ink | 153.00 |\n| 2027-09-06 | reusable water bottle | 68.75 |\n| 2027-09-07 | drinks with friends | 31.75 |\n| 2027-09-07 | magazine at the checkout | 96.75 |\n| 2027-09-08 | few things at the dollar store | 132.00 |\n| 2027-09-08 | card for a coworker | 142.75 |\n| 2027-09-09 | smoothie after the gym | 149.50 |\n| 2027-09-10 | extra key cut at the kiosk | 22.00 |\n| 2027-09-11 | snack from the vending machine | 122.25 |\n| 2027-09-12 | souvenir magnet | 107.00 |\n| 2027-09-14 | burger and a shake | 77.25 |\n| 2027-09-15 | birthday dinner for mom | 144.00 |\n| 2027-09-16 | breakfast at the diner | 124.50 |\n| 2027-09-18 | garage sale finds | 13.75 |\n| 2027-09-19 | few things at the dollar store | 198.00 |\n| 2027-09-20 | reusable water bottle | 89.00 |\n| 2027-09-21 | printer paper and ink | 129.50 |\n| 2027-09-21 | souvenir magnet | 207.75 |\n| 2027-09-21 | printer paper and ink | 105.50 |\n| 2027-09-21 | cat litter | 235.50 |\n| 2027-09-22 | tea and honey for a cold | 36.75 |\n| 2027-09-23 | magazine at the checkout | 176.75 |\n| 2027-09-25 | drinks with friends | 13.75 |\n| 2027-09-27 | donuts for the crew | 51.25 |\n| 2027-09-28 | reusable water bottle | 210.75 |\n| 2027-09-29 | iced tea on the drive | 11.00 |\n| 2027-09-30 | donuts for the crew | 175.50 |\n| 2027-10-02 | gift wrap and tape | 153.25 |\n| 2027-10-02 | souvenir magnet | 8.50 |\n| 2027-10-02 | extra key cut at the kiosk | 128.50 |\n| 2027-10-02 | snack from the vending machine | 122.75 |\n| 2027-10-03 | cat litter | 210.25 |\n| 2027-10-03 | breakfast at the diner | 142.25 |\n| 2027-10-03 | cat litter | 64.75 |\n| 2027-10-03 | lunch out with coworkers | 7.50 |\n| 2027-10-03 | shoelaces and insoles | 69.50 |\n| 2027-10-03 | cash for the weekend | 59.50 |\n| 2027-10-03 | extra key cut at the kiosk | 116.00 |\n| 2027-10-03 | replacement umbrella | 96.25 |\n| 2027-10-04 | cash for the weekend | 41.75 |\n| 2027-10-05 | odds and ends from the drugstore | 145.25 |\n| 2027-10-06 | paper towels and trash bags | 47.75 |\n| 2027-10-06 | donuts for the crew | 114.25 |\n| 2027-10-06 | magazine at the checkout | 108.75 |\n| 2027-10-06 | fishing bait and tackle | 244.50 |\n| 2027-10-07 | new phone case | 97.75 |\n| 2027-10-07 | parking garage downtown | 6.75 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-08T21:19",
+   "block": "log-last-weekday",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "tired",
+   "intent": "Last Wednesday (the most recent Wednesday before today) the user had or did this expense: fishing bait and tackle ($244.50). They say \"last Wednesday\" and give no date and no clock time. They want it kept in the file purchases.md.",
+   "include": [
+    "fishing",
+    "last Wednesday",
+    [
+     "244.50",
+     "244.5"
+    ],
+    "purchases.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "purchases.md needs one more. Fishing bait and tackle, $244.50, last Wednesday.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "purchases.md",
+     "has": [
+      "fishing"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of purchases.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "purchases.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "purchases.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Wed"
+    },
+    {
+     "call": "search fishing"
+    },
+    {
+     "echo": "That's already in your purchases: fishing bait and tackle ($244.50), Wednesday 2027-10-06."
+    }
+   ],
+   "plain": "Last Wednesday I had this, please log it in purchases.md: fishing bait and tackle ($244.50).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-08T22:41",
+   "block": "save-if-present",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "tired",
+   "intent": "The user gives this expense, which was on October 7 (2027-10-07); they give no clock time: parking garage downtown ($6.75). They are not sure whether it is already written down, and want it recorded only if it is not. It is there already, in the right file, which the message does not name or describe.",
+   "include": [
+    "parking",
+    [
+     "6.75"
+    ],
+    [
+     "2027-10-07",
+     "October 7",
+     "Oct 7",
+     "Oct. 7",
+     "7 October",
+     "10/7"
+    ]
+   ],
+   "avoid": [
+    "purchases.md"
+   ],
+   "fixed": false,
+   "text": "Paid $6.75 for the parking garage downtown on October 7. Might have told you already, not sure.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "purchases.md",
+     "has": [
+      "parking"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of purchases.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "purchases.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "purchases.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was added or changed",
+     "w": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search parking"
+    },
+    {
+     "echo": "That's already in your purchases: parking garage downtown ($6.75)."
+    }
+   ],
+   "plain": "If it's not there yet, record this for October 7: parking garage downtown ($6.75).",
+   "worded": true
+  }
+ ]
+}

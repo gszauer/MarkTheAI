@@ -1,0 +1,506 @@
+{
+ "id": "m300-070",
+ "seed": 2056703860,
+ "now": "2026-06-01T14:10",
+ "plan": {
+  "trap": "crowded-day",
+  "voice": "lowercase",
+  "start_files": 13,
+  "length": 500,
+  "n_steps": 4,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "errands",
+   "exercise",
+   "garden",
+   "home-reference",
+   "learning-goals",
+   "packing",
+   "pets",
+   "plants",
+   "recipes",
+   "running",
+   "sleep",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n- 2026-05-24 7:20 PM: morning walk with a neighbor\n- 2026-05-25 10:15 AM: neighborhood walk after dinner\n- 2026-05-26 10:50 AM: group fitness class\n- 2026-05-28 6:55 PM: full-body lifting session\n- 2026-05-29 7:05 PM: hike at the state park\n- 2026-05-30 3:35 PM: walk to the store and back\n- 2026-05-31 10:45 PM: balance exercises",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n- okra\n  - Last repotted: 2024-09-23\n  - Pot: directly in the ground\n  - Next feeding: 2026-11-05\n  - Got it from: online trade group\n- creeping thyme\n  - Location: side yard near the spigot\n  - Trouble: scale insects\n  - Got it from: tribal seed bank\n  - Next feeding: 2026-10-02\n- garlic chives\n  - Got it from: free pile at the nursery\n  - Paid: $90.95\n  - Pot: talavera painted pot\n- agave\n  - Trouble: cat chews it\n  - Got it from: master gardener giveaway\n  - Watering: when the top inch is dry\n- purple coneflower\n  - Last repotted: 2025-03-12\n  - Trouble: deer nibbling\n  - Next feeding: 2027-07-05\n  - Watering: soak and drain on the first of the month\n- azalea\n  - Paid: $85.95\n  - Pot: copper kettle\n- desert willow\n  - Location: whiskey barrel by the mailbox\n  - Paid: $13.49\n  - Next feeding: 2027-05-03\n- dwarf apple tree\n  - Trouble: cracked fruit\n  - Got it from: landlord's leftover pots\n- camellia\n  - Location: front porch steps\n  - Pot: resin pot on casters\n  - Trouble: rabbits\n- zinnias\n  - Next feeding: 2027-04-16\n  - Trouble: hornworms\n  - Location: office desk\n  - Got it from: church plant sale\n- black-eyed Susans\n  - Paid: $173.99\n  - Pot: cinder block cavity\n- marigolds\n  - Next feeding: 2026-10-28\n  - Trouble: bolting early\n  - Pot: white plastic self-waterer\n- sunflowers\n  - Paid: $40.99\n  - Trouble: mealybugs\n- barrel cactus\n  - Location: rock garden slope\n  - Next feeding: 2026-09-06\n  - Pot: fiberglass urn\n- prickly pear\n  - Paid: $168.95\n  - Got it from: seed packet from the food co-op\n  - Next feeding: 2026-08-23\n  - Trouble: gophers",
+  "home-info.md": "# Home Info\nFacts about the house that I look up again and again.\n\nCleaning supplies: Under the bathroom sink\nExtra blankets: Chest at the foot of the guest bed\nDog leash: Entryway bench\nPassports: Fire safe in the office\nVacuum bags: Type C, hall closet\nCandles and matches: Dining room sideboard\nOven self-clean: Takes three hours, open a window\nCooler: Garage shelf above the bikes\nGrill propane: Spare tank beside the shed\nBatteries: Kitchen drawer left of the stove\nUmbrellas: Stand by the front door\nCamping gear: Basement shelves, clear totes\nCard table: Behind the couch\nSpare light bulbs: Laundry cabinet, second shelf\nPotting soil: Shed floor\nSpare furnace filters: Stacked beside the water heater\nPet carrier: Basement by the stairs\nBird seed: Metal can in the garage",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\nSuggestion box: Outside human resources\nQuiet room: End of the east hallway\nSmoking area: Picnic table past the dock\nLetterhead: Template on the shared drive\nCompany picnic: Late summer at the county park\nBirthday cards: Circulated by the receptionist\nWater cooler: Jugs swapped by facilities\nCarpool board: Next to the time clock\nLockers: Assigned on the first day\nPotluck sign-up: Sheet on the break room door\nRecycling: Blue bins by each printer\nShredding: Locked bin in the copy room\nBus pass: Discount through human resources\nVending machine: Refunds from the receptionist\nCopy paper: Storage closet by the copier",
+  "kitchen-notes.md": "# Kitchen Notes\nNotes on the dishes I cook and how I make them.\n\n## gingerbread loaf\n- Pairs with: cornbread muffins\n- Batch cost: $33.00\n\n## pulled jackfruit sandwiches\n- Occasion: family reunion\n- Source: scout troop handout\n- Secret ingredient: mustard powder\n\n## clam linguine\n- Serves: 8\n- Pairs with: chili crisp\n- Last made: 2024-10-23\n\n## strawberry rhubarb jam\n- Source: county extension pamphlet\n- Batch cost: $4.00\n- Last made: 2025-05-26\n\n## tamale pie\n- Serves: 12\n- Cookware: roasting pan with a rack\n- Occasion: Mardi Gras\n- Batch cost: $177.00\n\n## elote salad\n- Secret ingredient: brown butter\n- Pairs with: dill yogurt\n\n## pierogi filling\n- Last made: 2025-06-07\n- Batch cost: $113.95\n\n## chicken and dumplings\n- Source: hospital cafeteria chef\n- Secret ingredient: sesame oil\n- Cookware: ceramic tagine\n- Last made: 2025-11-07\n\n## sloppy joes\n- Occasion: sick days\n- Source: slow cooker manual\n- Batch cost: $114.49\n\n## cinnamon rolls\n- Batch cost: $166.49\n- Serves: 10\n- Pairs with: crusty bread\n- Source: back of the cornmeal bag\n\n## frybread\n- Serves: 4\n- Secret ingredient: dried ancho chile\n\n## oxtail stew\n- Occasion: Fourth of July cookout\n- Batch cost: $34.99\n- Cookware: bundt pan\n- Secret ingredient: anchovy paste\n\n## focaccia\n- Source: newspaper holiday insert\n- Pairs with: baked beans\n- Occasion: camping trips\n- Secret ingredient: toasted cumin seeds\n\n## dill pickles\n- Cookware: saucepan with a lid\n- Occasion: tailgates\n- Serves: 9\n- Pairs with: sour cream and chives\n\n## carrot cake\n- Serves: 11\n- Cookware: stockpot\n\n## split pea soup\n- Cookware: pizza stone\n- Pairs with: braised cabbage\n- Occasion: Lunar New Year\n- Serves: 6\n\n## sweet potato pie\n- Secret ingredient: lard\n- Cookware: pellet smoker\n\n## minestrone\n- Cookware: ramekins\n- Source: uncle's food truck\n- Secret ingredient: tamarind concentrate\n\n## huevos rancheros\n- Occasion: potlucks\n- Pairs with: whipped honey butter\n- Source: Navy galley days\n\n## wild rice hotdish\n- Source: food bank newsletter\n- Serves: 3\n\n## granola\n- Occasion: Juneteenth\n- Last made: 2024-10-27\n\n## deviled eggs\n- Last made: 2026-05-06\n- Source: community center workshop\n\n## falafel wraps\n- Serves: 7\n- Occasion: harvest supper\n- Source: high school home ec binder",
+  "learning-goals.md": "# Learning goals\nSkills I want to learn.\n\n## Tech\n- [ ] predicting weather from clouds\n- [ ] cartwheels\n\n## Languages\n- [ ] bowling a hook\n\n## Hands-on\n- [ ] jump rope tricks\n\n## Outdoors\n- [x] hanging pictures level",
+  "miles.md": "# Miles\nMy running miles, logged after each run.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-05-22 | evening jog in the park | 6.0 |\n| 2026-05-23 | early run with deer sightings | 10.5 |\n| 2026-05-23 | run after work | 9.5 |\n| 2026-05-25 | run before the storm | 11.0 |\n| 2026-05-26 | run before the storm | 9.0 |\n| 2026-05-26 | run on vacation | 13.0 |\n| 2026-05-28 | lazy loop | 6.0 |\n| 2026-05-28 | run before the day warmed up | 4.0 |\n| 2026-05-29 | easy miles with no watch | 9.0 |\n| 2026-05-29 | run in new shoes | 7.5 |\n| 2026-05-30 | run at an easy effort | 9.5 |\n| 2026-05-30 | early run with deer sightings | 11.5 |\n| 2026-05-30 | steady run and nothing special | 12.5 |\n| 2026-05-31 | run with a side stitch | 12.0 |\n| 2026-05-31 | run and then stretching | 6.5 |\n| 2026-05-31 | relaxed run with a coworker | 6.0 |",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n## Series\n- [ ] comedy about a substitute teacher\n- [ ] series about a suburban book club\n- [x] holiday special with carolers\n- [ ] romance set in a bookstore\n- [ ] documentary about street food\n\n## Documentaries\n- [ ] show about flea market finds\n- [ ] comedy about a family reunion\n- [x] drama about a lottery winner\n- [x] movie about a talking parrot\n\n## Comedy\n- [ ] movie about a magician\n- [ ] comedy about a pet psychic\n- [x] series about island veterinarians\n- [ ] drama about a college radio station\n\n## Family\n- [ ] drama about twin sisters\n- [x] series on ancient ruins\n- [ ] thriller about a stolen painting\n- [ ] series about a small-town sheriff",
+  "packing-list.md": "# Trip packing\nEverything that needs to go in the bags.\n\n## Gear\n- [x] lantern\n- [ ] reusable tote\n- [ ] slippers\n- [ ] wristwatch\n- [ ] boarding pass printout\n- [ ] matches\n\n## Clothes\n- [x] travel insurance papers\n- [ ] picnic blanket\n- [ ] headlamp\n- [x] tablet\n- [ ] toothpaste\n- [x] allergy pills\n- [ ] sweatshirt\n- [ ] face wash\n\n## Electronics\n- [ ] clothesline\n- [ ] passport\n- [ ] light scarf\n- [ ] wet wipes\n- [ ] safety pins\n- [ ] e-reader\n- [ ] t-shirts\n\n## Documents\n- [ ] compass\n- [x] house key\n- [ ] flying disc\n- [ ] chewing gum\n- [ ] cotton swabs\n- [ ] duct tape",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n## Pancake\n- Vet: Sunflower Veterinary Co-op\n- Favorite spot: driftwood branch\n\n## Fennel\n- Sitter: friend from the climbing gym\n- Food: whitefish and pumpkin\n- Birthday: September 13\n\n## Pogo\n- Sitter: boarding kennel on the highway\n- Age: 11\n- Vet: Dr. Castellanos downtown\n\n## Pistachio\n- Sitter: coworker from the warehouse\n- Last checkup: 2026-04-28\n\n## Mango\n- Last checkup: 2026-04-23\n- Favorite spot: crate with the door open\n- Birthday: November 30\n- Vet: Eastside Pet Hospital\n\n## Smokey\n- Kind: tuxedo cat\n- Age: 10\n\n## Yeti\n- Sitter: pet hotel by the airport\n- Vet: Dr. Haddad at Summit\n- Favorite spot: heating vent in the hallway\n\n## Comet\n- Age: 6\n- Favorite spot: tunnel under the blanket\n- Vet: Mesa Verde Vet Care\n\n## Copper\n- Vet: Maplewood Cat Care\n- Birthday: August 5\n\n## Sparrow\n- Age: 7\n- Birthday: August 4\n\n## Bagel\n- Kind: Siamese cat\n- Favorite spot: bookcase\n- Sitter: college student from the co-op\n\n## Jellybean\n- Favorite spot: behind the couch\n- Vet: Dr. Nakamura on Fulton Avenue\n- Sitter: exotic pet boarding service\n- Birthday: October 26\n\n## Socks\n- Sitter: building superintendent\n- Birthday: February 4\n- Age: 12\n- Vet: county low-cost clinic\n\n## Blueberry\n- Last checkup: 2025-01-04\n- Vet: Dr. Whitehorse at the reservation clinic\n- Sitter: teenager down the block\n- Food: thawed mice every ten days\n\n## Nutmeg\n- Birthday: October 6\n- Sitter: dog walker who comes at noon\n- Kind: bearded dragon\n\n## Gumbo\n- Favorite spot: sunny windowsill\n- Kind: retired racing greyhound\n- Birthday: January 17\n- Food: half a can of pate twice a day\n\n## Snickerdoodle\n- Sitter: elderly aunt\n- Last checkup: 2026-01-11\n- Birthday: April 12\n- Age: 4\n\n## Zucchini\n- Birthday: September 23\n- Sitter: vet tech who does house calls\n- Kind: Maine coon\n- Favorite spot: front stoop\n\n## Whiskers\n- Age: 9\n- Last checkup: 2024-12-15\n\n## Radar\n- Vet: Pine Barrens Veterinary Group\n- Sitter: former roommate\n- Kind: pit bull terrier\n\n## Wasabi\n- Favorite spot: foot of the bed\n- Sitter: ranch hand\n\n## Truffle\n- Food: lamb and oatmeal blend\n- Age: 2\n\n## Tugboat\n- Kind: hamster\n- Last checkup: 2025-04-02\n- Food: sensitive stomach formula\n\n## Midnight\n- Age: 5\n- Sitter: best friend from high school\n- Favorite spot: bathroom sink",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend.\n\n- [ ] 2026-06-06: stop at the deli\n- [ ] 2026-06-21: get trash stickers\n- [ ] 2026-06-11: buy furnace filter\n- [ ] 2026-06-29: drop off mail\n- [x] 2026-06-16: buy greeting cards\n- [ ] 2026-07-09: grab printer paper\n- [ ] 2026-06-11: pick up bagels\n- [ ] 2026-06-27: buy sunscreen\n- [ ] 2026-06-07: buy windshield scraper\n- [ ] 2026-06-04: buy light bulbs\n- [x] 2026-06-14: get cash from ATM\n- [ ] 2026-06-08: pick up Sunday donuts\n- [ ] 2026-07-10: buy envelopes\n- [ ] 2026-06-26: get shoelaces\n- [x] 2026-06-06: buy plant food\n- [x] 2026-06-29: pick up dog treats\n- [x] 2026-07-06: pick up milk\n- [x] 2026-06-26: pick up ice cream",
+  "sleep.md": "# Sleep\nNightly record of my sleep.\n\n- 2025-06-23 8:00 AM: refreshed in the morning, 7.0 hr\n- 2025-06-23 9:50 AM: bed by the usual time, 5.0 hr\n- 2025-06-25 6:15 AM: shallow sleep, 8.0 hr\n- 2025-06-26 9:30 AM: average night, 4.5 hr\n- 2025-06-26 1:35 PM: fine night with sore shoulders, 8.5 hr\n- 2025-06-27 2:40 PM: usual bedtime, 9.5 hr\n- 2025-06-28 7:30 AM: fine night with sore shoulders, 5.0 hr\n- 2025-06-28 10:30 AM: slow to fall asleep, 8.5 hr\n- 2025-06-28 3:35 PM: straight through until morning, 6.5 hr\n- 2025-06-28 5:40 PM: slow to fall asleep, 6.0 hr\n- 2025-06-29 8:10 PM: decent sleep with nothing to note, 9.0 hr\n- 2025-06-30 9:30 AM: rested feeling on waking, 10.0 hr\n- 2025-06-30 6:50 PM: hungry on waking, 6.0 hr\n- 2025-07-01 2:35 PM: up and down for a while, 9.5 hr\n- 2025-07-01 3:45 PM: warm night, 4.5 hr\n- 2025-07-01 8:40 PM: mostly restful, 5.5 hr\n- 2025-07-01 9:35 PM: light sleep, 8.0 hr\n- 2025-07-03 9:25 AM: up and down for a while, 4.5 hr\n- 2025-07-04 7:25 AM: awake before the alarm, 6.5 hr\n- 2025-07-04 6:30 PM: up too late again, 10.0 hr\n- 2025-07-04 9:20 PM: one wake-up, 4.0 hr\n- 2025-07-05 7:40 AM: bit short on sleep, 4.5 hr\n- 2025-07-06 3:50 PM: some dreams I do not remember, 7.5 hr\n- 2025-07-07 6:00 AM: late one again, 6.0 hr\n- 2025-07-09 6:10 PM: bit short on sleep, 7.0 hr\n- 2025-07-09 8:45 PM: short night and a long day, 7.0 hr\n- 2025-07-10 4:45 PM: bed by the usual time, 9.5 hr\n- 2025-07-12 10:10 AM: heavy sleep, 8.0 hr\n- 2025-07-14 7:40 PM: dragging all morning, 6.0 hr\n- 2025-07-15 8:50 PM: awake before the alarm, 5.5 hr\n- 2025-07-16 12:55 PM: refreshed in the morning, 7.5 hr\n- 2025-07-17 12:55 PM: awake before the alarm, 10.0 hr\n- 2025-07-17 5:55 PM: awake before the alarm, 7.0 hr\n- 2025-07-17 7:00 PM: awake before the alarm, 5.5 hr\n- 2025-07-19 2:55 PM: decent sleep with nothing to note, 6.0 hr\n- 2025-07-20 6:30 PM: okay sleep, 6.5 hr\n- 2025-07-21 8:25 AM: chilly night with extra socks, 7.5 hr\n- 2025-07-21 10:40 AM: new puppy whining in the crate, 8.0 hr\n- 2025-07-21 2:40 PM: up too late again, 5.0 hr\n- 2025-07-22 7:00 AM: light sleep, 6.0 hr\n- 2025-07-23 1:10 PM: slow start to the day, 5.5 hr\n- 2025-07-23 1:40 PM: normal night, 4.0 hr\n- 2025-07-23 6:55 PM: light sleep, 4.5 hr\n- 2025-07-24 7:00 AM: warm night, 5.5 hr\n- 2025-07-24 12:25 PM: quiet night, 9.5 hr\n- 2025-07-26 5:55 PM: heavy sleep, 8.0 hr\n- 2025-07-27 1:05 PM: rough start but fine after, 5.0 hr\n- 2025-07-29 6:40 AM: up too late again, 8.0 hr\n- 2025-07-29 7:00 PM: rested feeling on waking, 10.0 hr\n- 2025-07-30 1:45 PM: quiet night, 5.0 hr\n- 2025-08-01 9:00 PM: no trouble sleeping, 8.5 hr\n- 2025-08-01 10:25 PM: late one again, 9.0 hr\n- 2025-08-03 10:05 AM: normal night, 4.5 hr\n- 2025-08-05 8:30 PM: light sleep, 7.0 hr\n- 2025-08-06 7:25 AM: light sleep, 5.0 hr\n- 2025-08-06 6:30 PM: in bed early and up early, 7.0 hr\n- 2025-08-08 10:30 AM: lights out on time, 9.5 hr\n- 2025-08-08 6:20 PM: lights out on time, 9.5 hr\n- 2025-08-09 9:35 AM: heavy sleep, 9.5 hr\n- 2025-08-09 10:50 AM: decent sleep with nothing to note, 7.5 hr\n- 2025-08-10 4:00 PM: normal night, 8.0 hr\n- 2025-08-10 6:30 PM: some dreams I do not remember, 6.5 hr\n- 2025-08-10 9:30 PM: average night, 10.0 hr\n- 2025-08-11 5:15 PM: some dreams I do not remember, 6.5 hr\n- 2025-08-12 11:35 AM: rough start but fine after, 4.0 hr\n- 2025-08-12 9:40 PM: one wake-up, 7.0 hr\n- 2025-08-13 11:40 AM: heavy sleep, 5.0 hr\n- 2025-08-14 10:50 PM: dragging all morning, 5.5 hr\n- 2025-08-15 8:35 PM: shallow sleep, 5.0 hr\n- 2025-08-16 9:55 AM: slow start to the day, 7.5 hr\n- 2025-08-16 6:20 PM: fitful sleep, 10.0 hr\n- 2025-08-17 12:50 PM: thirsty on waking, 9.0 hr\n- 2025-08-18 4:20 PM: one wake-up, 7.0 hr\n- 2025-08-20 7:15 AM: mostly restful, 5.5 hr\n- 2025-08-20 8:10 AM: fine night with sore shoulders, 8.5 hr\n- 2025-08-20 2:00 PM: good night overall, 5.5 hr\n- 2025-08-20 2:20 PM: shallow sleep, 8.0 hr\n- 2025-08-20 3:20 PM: hard time getting up, 4.5 hr\n- 2025-08-20 4:05 PM: light sleep, 10.0 hr\n- 2025-08-20 6:00 PM: some dreams I do not remember, 5.5 hr\n- 2025-08-20 8:25 PM: up and down for a while, 5.5 hr\n- 2025-08-20 8:30 PM: in bed early and up early, 5.0 hr\n- 2025-08-20 8:40 PM: better than the night before, 6.5 hr\n- 2025-08-20 8:45 PM: early night after the harvest, 8.5 hr\n- 2025-08-20 9:20 PM: shallow sleep, 9.5 hr\n- 2025-08-20 10:45 PM: lights out on time, 9.0 hr\n- 2025-08-21 8:15 PM: light sleep, 7.0 hr\n- 2025-08-21 10:50 PM: good night overall, 7.0 hr\n- 2025-08-22 6:25 AM: awake before the alarm, 7.0 hr\n- 2025-08-22 11:35 AM: no trouble sleeping, 4.5 hr\n- 2025-08-22 9:30 PM: warm night, 5.0 hr\n- 2025-08-23 10:30 AM: late bedtime, 8.5 hr\n- 2025-08-24 8:20 AM: refreshed in the morning, 8.0 hr\n- 2025-08-24 11:30 AM: up and down for a while, 6.0 hr\n- 2025-08-24 2:10 PM: short night and a long day, 4.5 hr\n- 2025-08-24 7:10 PM: straight through until morning, 9.5 hr\n- 2025-08-25 11:45 AM: okay sleep, 7.0 hr\n- 2025-08-26 4:40 PM: normal night, 6.0 hr\n- 2025-08-27 12:45 PM: lots of clock checking, 7.0 hr\n- 2025-08-27 2:30 PM: awake before the alarm, 5.0 hr\n- 2025-08-27 10:25 PM: usual bedtime, 9.5 hr\n- 2025-08-28 2:45 PM: warm night, 6.0 hr\n- 2025-08-29 12:30 PM: awake before the alarm, 6.5 hr\n- 2025-08-29 7:50 PM: rested feeling on waking, 7.5 hr\n- 2025-08-30 6:00 PM: lots of clock checking, 8.5 hr\n- 2025-08-31 6:15 AM: decent sleep with nothing to note, 8.0 hr\n- 2025-08-31 12:10 PM: okay sleep, 9.5 hr\n- 2025-09-02 9:05 PM: short night and a long day, 6.5 hr\n- 2025-09-03 4:00 PM: slow to fall asleep, 7.5 hr\n- 2025-09-03 10:45 PM: bed by the usual time, 6.0 hr\n- 2025-09-05 8:10 PM: lots of clock checking, 7.0 hr\n- 2025-09-06 11:00 AM: shallow sleep, 7.0 hr\n- 2025-09-06 1:05 PM: up too late again, 7.0 hr\n- 2025-09-06 7:05 PM: lights out on time, 6.5 hr\n- 2025-09-08 7:35 AM: light sleep, 4.5 hr\n- 2025-09-08 4:55 PM: bed by the usual time, 5.0 hr\n- 2025-09-09 6:10 AM: better than the night before, 10.0 hr\n- 2025-09-09 8:20 AM: bed by the usual time, 9.0 hr\n- 2025-09-09 9:20 AM: thirsty on waking, 6.5 hr\n- 2025-09-10 10:20 AM: light sleep, 6.5 hr\n- 2025-09-10 7:15 PM: normal night, 8.5 hr\n- 2025-09-11 9:10 AM: decent sleep with nothing to note, 6.0 hr\n- 2025-09-11 4:15 PM: hungry on waking, 4.5 hr\n- 2025-09-12 9:55 PM: no trouble sleeping, 5.5 hr\n- 2025-09-13 7:00 PM: no trouble sleeping, 9.0 hr\n- 2025-09-15 5:00 PM: quiet night, 9.0 hr\n- 2025-09-16 8:50 AM: good sleep for once, 5.0 hr\n- 2025-09-17 6:50 PM: okay sleep, 8.0 hr\n- 2025-09-17 10:35 PM: fitful sleep, 6.5 hr\n- 2025-09-17 10:45 PM: rough start but fine after, 10.0 hr\n- 2025-09-18 10:50 AM: good sleep for once, 4.5 hr\n- 2025-09-19 12:30 PM: heavy sleep, 6.5 hr\n- 2025-09-19 2:15 PM: okay sleep, 8.0 hr\n- 2025-09-21 6:55 AM: bed by the usual time, 10.0 hr\n- 2025-09-21 7:05 AM: decent sleep with nothing to note, 9.5 hr\n- 2025-09-21 8:00 AM: thirsty on waking, 8.5 hr\n- 2025-09-22 12:10 PM: rested feeling on waking, 9.0 hr\n- 2025-09-22 5:35 PM: hard time getting up, 8.5 hr\n- 2025-09-22 5:35 PM: good sleep for once, 6.5 hr\n- 2025-09-24 10:10 AM: slow start to the day, 8.5 hr\n- 2025-09-24 6:15 PM: heavy sleep, 7.0 hr\n- 2025-09-24 7:55 PM: so-so night, 7.0 hr\n- 2025-09-24 8:10 PM: lights out on time, 6.5 hr\n- 2025-09-26 8:25 PM: mostly restful, 9.0 hr\n- 2025-09-26 10:10 PM: bit short on sleep, 9.5 hr\n- 2025-09-28 1:35 PM: up and down for a while, 4.5 hr\n- 2025-09-29 6:30 AM: late bedtime, 8.0 hr\n- 2025-09-29 7:05 AM: yawning all afternoon, 5.5 hr\n- 2025-09-29 9:30 AM: refreshed in the morning, 9.0 hr\n- 2025-09-30 2:45 PM: bit short on sleep, 8.0 hr\n- 2025-10-01 7:30 AM: rough start but fine after, 6.5 hr\n- 2025-10-01 8:30 AM: shallow sleep, 6.0 hr\n- 2025-10-02 8:10 AM: no trouble sleeping, 5.0 hr\n- 2025-10-02 4:30 PM: yawning all afternoon, 4.0 hr\n- 2025-10-04 6:55 AM: up too late again, 8.0 hr\n- 2025-10-05 5:20 PM: hard time getting up, 6.0 hr\n- 2025-10-05 6:00 PM: no trouble sleeping, 4.0 hr\n- 2025-10-06 7:05 AM: up too late again, 9.5 hr\n- 2025-10-08 3:40 PM: straight through until morning, 6.0 hr\n- 2025-10-09 11:50 AM: chilly night with extra socks, 8.5 hr\n- 2025-10-10 9:40 AM: fitful sleep, 6.0 hr\n- 2025-10-10 12:55 PM: up and down for a while, 6.5 hr\n- 2025-10-11 6:55 AM: thirsty on waking, 5.0 hr\n- 2025-10-12 8:15 AM: good sleep for once, 4.0 hr\n- 2025-10-12 1:10 PM: good sleep for once, 6.0 hr\n- 2025-10-13 8:10 PM: awake before the alarm, 8.5 hr\n- 2025-10-14 10:25 AM: some dreams I do not remember, 7.5 hr\n- 2025-10-14 11:40 AM: one wake-up, 8.5 hr\n- 2025-10-14 6:10 PM: fine night with sore shoulders, 7.0 hr\n- 2025-10-14 9:25 PM: some dreams I do not remember, 5.0 hr\n- 2025-10-14 10:05 PM: so-so night, 9.0 hr\n- 2025-10-16 1:45 PM: decent sleep with nothing to note, 4.0 hr\n- 2025-10-17 6:30 AM: okay sleep, 6.0 hr\n- 2025-10-19 7:40 PM: good sleep for once, 6.5 hr\n- 2025-10-20 6:30 AM: chilly night with extra socks, 6.0 hr\n- 2025-10-20 6:55 AM: lots of clock checking, 7.0 hr\n- 2025-10-20 9:00 AM: better than the night before, 5.5 hr\n- 2025-10-20 11:20 AM: heavy sleep, 8.0 hr\n- 2025-10-20 11:25 AM: okay sleep, 10.0 hr\n- 2025-10-20 9:55 PM: fitful sleep, 8.5 hr\n- 2025-10-22 8:55 AM: late bedtime, 6.5 hr\n- 2025-10-23 2:45 PM: fitful sleep, 6.0 hr\n- 2025-10-23 8:10 PM: rested feeling on waking, 6.5 hr\n- 2025-10-23 10:05 PM: better than the night before, 7.0 hr\n- 2025-10-25 6:45 AM: decent sleep with nothing to note, 9.5 hr\n- 2025-10-25 7:45 AM: bed by the usual time, 9.5 hr\n- 2025-10-26 10:00 PM: chilly night with extra socks, 10.0 hr\n- 2025-10-27 2:15 PM: tired in the morning, 6.0 hr\n- 2025-10-27 4:00 PM: average night, 7.5 hr\n- 2025-10-27 4:05 PM: awake before the alarm, 8.5 hr\n- 2025-10-28 11:40 AM: straight through until morning, 6.0 hr\n- 2025-10-29 2:55 PM: warm night, 9.0 hr\n- 2025-10-30 9:10 PM: decent sleep with nothing to note, 7.0 hr\n- 2025-10-31 9:45 PM: rough start but fine after, 5.5 hr\n- 2025-11-01 11:35 AM: lots of clock checking, 4.5 hr\n- 2025-11-02 7:15 AM: rough start but fine after, 5.0 hr\n- 2025-11-03 7:40 AM: no trouble sleeping, 7.0 hr\n- 2025-11-03 1:10 PM: dragging all morning, 9.5 hr\n- 2025-11-04 2:25 PM: better than the night before, 9.0 hr\n- 2025-11-05 9:45 PM: late bedtime, 4.5 hr\n- 2025-11-06 9:10 PM: fitful sleep, 8.0 hr\n- 2025-11-07 5:05 PM: yawning all afternoon, 5.5 hr\n- 2025-11-08 8:45 PM: better than the night before, 10.0 hr\n- 2025-11-10 10:50 AM: thirsty on waking, 8.0 hr\n- 2025-11-12 11:20 AM: lights out on time, 6.5 hr\n- 2025-11-12 12:50 PM: some dreams I do not remember, 5.0 hr\n- 2025-11-12 1:05 PM: good sleep for once, 4.5 hr\n- 2025-11-13 10:45 PM: straight through until morning, 8.5 hr\n- 2025-11-13 10:50 PM: fine sleep, 5.0 hr\n- 2025-11-14 7:45 PM: fine sleep, 6.0 hr\n- 2025-11-14 10:40 PM: okay sleep, 6.5 hr\n- 2025-11-15 9:25 AM: average night, 7.5 hr\n- 2025-11-15 12:05 PM: decent sleep with nothing to note, 6.0 hr\n- 2025-11-15 3:15 PM: slow to fall asleep, 4.0 hr\n- 2025-11-16 2:20 PM: usual bedtime, 7.5 hr\n- 2025-11-16 5:30 PM: dragging all morning, 5.0 hr\n- 2025-11-16 8:15 PM: good sleep for once, 6.5 hr\n- 2025-11-17 7:55 AM: better than the night before, 9.0 hr\n- 2025-11-17 9:45 AM: dragging all morning, 8.5 hr\n- 2025-11-17 10:25 AM: thirsty on waking, 4.0 hr\n- 2025-11-19 10:25 PM: rested feeling on waking, 7.5 hr\n- 2025-11-21 9:05 PM: usual bedtime, 5.0 hr\n- 2025-11-22 10:50 AM: fitful sleep, 9.5 hr\n- 2025-11-23 6:25 AM: quiet night, 10.0 hr\n- 2025-11-23 10:00 PM: lots of clock checking, 9.5 hr\n- 2025-11-24 11:30 AM: chilly night with extra socks, 9.0 hr\n- 2025-11-25 10:15 AM: rough start but fine after, 5.0 hr\n- 2025-11-26 7:25 AM: straight through until morning, 4.5 hr\n- 2025-11-26 9:15 AM: average night, 9.5 hr\n- 2025-11-28 12:45 PM: fitful sleep, 7.5 hr\n- 2025-11-28 2:55 PM: so-so night, 10.0 hr\n- 2025-11-28 10:05 PM: bit short on sleep, 7.5 hr\n- 2025-11-28 10:25 PM: lots of clock checking, 10.0 hr\n- 2025-11-29 10:55 AM: light sleep, 10.0 hr\n- 2025-11-29 8:15 PM: good night overall, 4.0 hr\n- 2025-11-30 4:40 PM: in bed early and up early, 10.0 hr\n- 2025-12-02 7:50 PM: fitful sleep, 9.5 hr\n- 2025-12-03 11:15 AM: in bed early and up early, 9.0 hr\n- 2025-12-03 6:45 PM: thirsty on waking, 7.5 hr\n- 2025-12-04 1:55 PM: bit short on sleep, 8.0 hr\n- 2025-12-05 11:35 AM: hard time getting up, 5.5 hr\n- 2025-12-07 8:55 PM: okay sleep, 9.5 hr\n- 2025-12-08 7:20 PM: good night overall, 10.0 hr\n- 2025-12-09 12:40 PM: up and down for a while, 9.0 hr\n- 2025-12-09 9:05 PM: good night overall, 6.5 hr\n- 2025-12-10 3:15 PM: mostly restful, 4.0 hr\n- 2025-12-11 8:00 AM: dragging all morning, 7.0 hr\n- 2025-12-11 5:15 PM: slow start to the day, 6.5 hr\n- 2025-12-11 6:30 PM: slow start to the day, 4.5 hr\n- 2025-12-11 7:55 PM: warm night, 10.0 hr\n- 2025-12-11 10:05 PM: late bedtime, 5.0 hr\n- 2025-12-11 10:10 PM: slow start to the day, 9.0 hr\n- 2025-12-13 10:10 AM: average night, 8.0 hr\n- 2025-12-14 2:35 PM: yawning all afternoon, 9.5 hr\n- 2025-12-14 3:35 PM: straight through until morning, 6.0 hr\n- 2025-12-16 7:15 AM: slow to fall asleep, 7.5 hr\n- 2025-12-16 9:35 AM: normal night, 5.0 hr\n- 2025-12-16 10:10 AM: heavy sleep, 9.5 hr\n- 2025-12-16 11:05 AM: good sleep for once, 8.0 hr\n- 2025-12-17 8:55 AM: hungry on waking, 7.5 hr\n- 2025-12-17 10:00 AM: thirsty on waking, 6.5 hr\n- 2025-12-17 3:55 PM: lights out on time, 8.0 hr\n- 2025-12-18 3:50 PM: quiet night, 6.0 hr\n- 2025-12-18 8:30 PM: so-so night, 7.5 hr\n- 2025-12-18 9:45 PM: up and down for a while, 6.0 hr\n- 2025-12-19 9:00 AM: usual bedtime, 10.0 hr\n- 2025-12-19 9:20 PM: lots of clock checking, 4.5 hr\n- 2025-12-20 11:05 AM: warm night, 8.5 hr\n- 2025-12-21 6:10 AM: usual bedtime, 7.5 hr\n- 2025-12-21 7:55 AM: awake before the alarm, 8.0 hr\n- 2025-12-21 6:00 PM: late bedtime, 4.0 hr\n- 2025-12-22 7:25 PM: lights out on time, 5.0 hr\n- 2025-12-22 9:20 PM: some dreams I do not remember, 5.0 hr\n- 2025-12-23 4:50 PM: fitful sleep, 6.0 hr\n- 2025-12-24 11:40 AM: one wake-up, 5.0 hr\n- 2025-12-24 5:20 PM: usual bedtime, 5.0 hr\n- 2025-12-25 10:25 AM: slow start to the day, 6.0 hr\n- 2025-12-25 5:25 PM: late bedtime, 8.0 hr\n- 2025-12-25 9:35 PM: lots of clock checking, 7.5 hr\n- 2025-12-27 7:30 PM: slow start to the day, 4.0 hr\n- 2025-12-28 7:45 PM: late one again, 9.5 hr\n- 2025-12-30 1:30 PM: up too late again, 7.0 hr\n- 2025-12-31 12:50 PM: decent sleep with nothing to note, 10.0 hr\n- 2025-12-31 4:25 PM: bit short on sleep, 5.0 hr\n- 2026-01-02 6:40 PM: better than the night before, 5.0 hr\n- 2026-01-04 10:00 AM: awake before the alarm, 9.5 hr\n- 2026-01-04 3:05 PM: good sleep for once, 7.0 hr\n- 2026-01-06 7:40 PM: dragging all morning, 8.5 hr\n- 2026-01-08 6:50 PM: slow to fall asleep, 8.5 hr\n- 2026-01-09 9:40 PM: bed by the usual time, 8.5 hr\n- 2026-01-10 11:50 AM: bit short on sleep, 9.0 hr\n- 2026-01-11 9:40 AM: shallow sleep, 6.5 hr\n- 2026-01-12 8:50 AM: in bed early and up early, 9.5 hr\n- 2026-01-14 5:20 PM: late one again, 5.0 hr\n- 2026-01-14 6:20 PM: warm night, 9.0 hr\n- 2026-01-16 8:05 AM: late one again, 5.0 hr\n- 2026-01-17 2:45 PM: awake before the alarm, 7.0 hr\n- 2026-01-18 10:05 PM: quiet night, 5.0 hr\n- 2026-01-19 10:15 AM: usual bedtime, 7.0 hr\n- 2026-01-20 9:10 AM: normal night, 8.5 hr\n- 2026-01-20 6:40 PM: hard time getting up, 9.0 hr\n- 2026-01-22 2:15 PM: straight through until morning, 8.5 hr\n- 2026-01-23 1:30 PM: rough start but fine after, 9.0 hr\n- 2026-01-23 9:40 PM: up and down for a while, 4.0 hr\n- 2026-01-24 10:10 AM: awake before the alarm, 8.0 hr\n- 2026-01-24 2:45 PM: okay sleep, 7.0 hr\n- 2026-01-26 9:05 AM: good night overall, 5.0 hr\n- 2026-01-26 10:40 AM: thirsty on waking, 9.5 hr\n- 2026-01-26 1:00 PM: slow to fall asleep, 6.5 hr\n- 2026-01-26 5:00 PM: one wake-up, 6.0 hr\n- 2026-01-26 9:40 PM: fitful sleep, 4.5 hr\n- 2026-01-27 3:00 PM: normal night, 10.0 hr\n- 2026-01-28 12:40 PM: chilly night with extra socks, 8.0 hr\n- 2026-01-28 8:55 PM: yawning all afternoon, 5.5 hr\n- 2026-01-29 8:35 AM: quiet night, 7.5 hr\n- 2026-01-29 10:55 AM: straight through until morning, 7.0 hr\n- 2026-01-30 7:30 AM: good sleep for once, 9.0 hr\n- 2026-01-30 10:45 AM: dragging all morning, 8.0 hr\n- 2026-01-30 10:55 AM: good night overall, 4.5 hr\n- 2026-01-30 11:20 AM: warm night, 6.0 hr\n- 2026-01-30 3:15 PM: fine sleep, 5.0 hr\n- 2026-01-30 6:10 PM: in bed early and up early, 8.5 hr\n- 2026-01-30 6:40 PM: slow start to the day, 5.5 hr\n- 2026-01-31 4:10 PM: bed by the usual time, 7.5 hr\n- 2026-02-02 10:45 AM: late one again, 6.0 hr\n- 2026-02-02 9:00 PM: bit short on sleep, 4.0 hr\n- 2026-02-03 7:10 AM: hard time getting up, 9.5 hr\n- 2026-02-03 10:55 AM: okay sleep, 5.0 hr\n- 2026-02-04 8:30 AM: better than the night before, 4.5 hr\n- 2026-02-04 10:55 AM: good sleep for once, 7.0 hr\n- 2026-02-05 7:40 AM: one wake-up, 9.0 hr\n- 2026-02-06 6:35 PM: okay sleep, 4.5 hr\n- 2026-02-06 8:20 PM: okay sleep, 5.0 hr\n- 2026-02-07 7:10 AM: up and down for a while, 4.5 hr\n- 2026-02-07 7:45 AM: okay sleep, 7.5 hr\n- 2026-02-07 9:25 PM: good sleep for once, 5.0 hr\n- 2026-02-08 9:25 AM: up and down for a while, 6.5 hr\n- 2026-02-08 10:05 AM: late one again, 4.5 hr\n- 2026-02-08 5:30 PM: fine night with sore shoulders, 5.5 hr\n- 2026-02-08 8:25 PM: slow start to the day, 4.0 hr\n- 2026-02-09 7:15 AM: bed by the usual time, 8.0 hr\n- 2026-02-09 12:30 PM: refreshed in the morning, 9.0 hr\n- 2026-02-09 9:40 PM: rested feeling on waking, 6.5 hr\n- 2026-02-11 6:45 AM: average night, 6.0 hr\n- 2026-02-11 11:50 AM: straight through until morning, 9.0 hr\n- 2026-02-12 9:00 AM: one wake-up, 5.5 hr\n- 2026-02-13 10:05 AM: no trouble sleeping, 7.0 hr\n- 2026-02-13 4:40 PM: good sleep for once, 7.5 hr\n- 2026-02-15 9:40 AM: slow start to the day, 8.0 hr\n- 2026-02-15 3:55 PM: one wake-up, 8.0 hr\n- 2026-02-15 5:30 PM: rested feeling on waking, 6.0 hr\n- 2026-02-15 10:15 PM: mostly restful, 9.5 hr\n- 2026-02-16 9:10 PM: late bedtime, 9.0 hr\n- 2026-02-18 5:15 PM: shallow sleep, 7.5 hr\n- 2026-02-19 6:55 AM: bed by the usual time, 8.5 hr\n- 2026-02-19 10:30 PM: heavy sleep, 7.0 hr\n- 2026-02-20 8:35 AM: hard time getting up, 7.0 hr\n- 2026-02-20 5:10 PM: bed by the usual time, 5.0 hr\n- 2026-02-22 8:45 AM: up and down for a while, 10.0 hr\n- 2026-02-23 7:15 AM: awake before the alarm, 10.0 hr\n- 2026-02-24 3:35 PM: so-so night, 10.0 hr\n- 2026-02-26 6:20 AM: warm night, 8.0 hr\n- 2026-02-26 12:20 PM: shallow sleep, 7.5 hr\n- 2026-02-26 3:55 PM: rested feeling on waking, 9.0 hr\n- 2026-02-26 5:20 PM: yawning all afternoon, 7.5 hr\n- 2026-02-28 3:05 PM: better than the night before, 9.5 hr\n- 2026-02-28 6:30 PM: thirsty on waking, 7.0 hr\n- 2026-03-01 9:30 AM: bed by the usual time, 7.5 hr\n- 2026-03-01 1:30 PM: good night overall, 9.0 hr\n- 2026-03-01 5:10 PM: thirsty on waking, 9.0 hr\n- 2026-03-01 6:20 PM: usual bedtime, 9.5 hr\n- 2026-03-01 7:15 PM: bit short on sleep, 9.0 hr\n- 2026-03-01 9:00 PM: thirsty on waking, 9.0 hr\n- 2026-03-02 4:50 PM: tired in the morning, 5.5 hr\n- 2026-03-02 7:30 PM: chilly night with extra socks, 6.5 hr\n- 2026-03-03 7:20 PM: hard time getting up, 6.0 hr\n- 2026-03-04 10:10 PM: fitful sleep, 10.0 hr\n- 2026-03-05 7:50 PM: warm night, 9.0 hr\n- 2026-03-07 6:25 AM: in bed early and up early, 9.5 hr\n- 2026-03-07 11:25 AM: okay sleep, 9.5 hr\n- 2026-03-07 11:30 AM: fitful sleep, 5.5 hr\n- 2026-03-07 11:35 AM: chilly night with extra socks, 7.0 hr\n- 2026-03-07 12:35 PM: dragging all morning, 6.5 hr\n- 2026-03-07 2:45 PM: in bed early and up early, 5.5 hr\n- 2026-03-07 4:20 PM: bed by the usual time, 10.0 hr\n- 2026-03-07 5:15 PM: fine night with sore shoulders, 6.5 hr\n- 2026-03-07 10:45 PM: bed by the usual time, 4.5 hr\n- 2026-03-08 6:00 AM: fitful sleep, 7.5 hr\n- 2026-03-09 2:10 PM: up and down for a while, 7.5 hr\n- 2026-03-10 7:55 PM: dragging all morning, 9.5 hr\n- 2026-03-11 12:35 PM: up and down for a while, 5.0 hr\n- 2026-03-11 8:20 PM: lots of clock checking, 8.0 hr\n- 2026-03-13 2:45 PM: no trouble sleeping, 6.0 hr\n- 2026-03-14 7:40 AM: fine night with sore shoulders, 9.5 hr\n- 2026-03-14 9:45 PM: up too late again, 8.5 hr\n- 2026-03-15 1:35 PM: average night, 8.5 hr\n- 2026-03-16 8:10 AM: shallow sleep, 6.5 hr\n- 2026-03-16 4:45 PM: awake before the alarm, 9.5 hr\n- 2026-03-17 11:25 AM: refreshed in the morning, 10.0 hr\n- 2026-03-17 6:50 PM: average night, 5.0 hr\n- 2026-03-18 7:15 AM: straight through until morning, 5.5 hr\n- 2026-03-19 1:30 PM: bed by the usual time, 8.0 hr\n- 2026-03-19 4:20 PM: shallow sleep, 5.0 hr\n- 2026-03-19 7:50 PM: thirsty on waking, 7.5 hr\n- 2026-03-21 2:45 PM: no trouble sleeping, 6.5 hr\n- 2026-03-22 8:40 AM: better than the night before, 6.0 hr\n- 2026-03-22 11:00 AM: rested feeling on waking, 4.0 hr\n- 2026-03-22 5:15 PM: bit short on sleep, 5.0 hr\n- 2026-03-23 9:05 AM: late bedtime, 7.5 hr\n- 2026-03-24 12:30 PM: heavy sleep, 7.0 hr\n- 2026-03-24 3:50 PM: okay sleep, 9.0 hr\n- 2026-03-24 4:05 PM: okay sleep, 4.5 hr\n- 2026-03-24 6:40 PM: up too late again, 5.5 hr\n- 2026-03-25 7:50 AM: bed by the usual time, 7.5 hr\n- 2026-03-25 12:05 PM: so-so night, 4.0 hr\n- 2026-03-26 3:55 PM: dragging all morning, 8.5 hr\n- 2026-03-27 8:05 AM: dragging all morning, 7.5 hr\n- 2026-03-27 8:25 AM: slow to fall asleep, 10.0 hr\n- 2026-03-28 6:20 PM: fitful sleep, 9.0 hr\n- 2026-03-30 8:40 PM: good night overall, 6.0 hr\n- 2026-04-01 7:45 AM: slow to fall asleep, 10.0 hr\n- 2026-04-01 12:45 PM: bed by the usual time, 5.0 hr\n- 2026-04-01 5:05 PM: mostly restful, 4.0 hr\n- 2026-04-01 10:25 PM: slow to fall asleep, 8.0 hr\n- 2026-04-02 4:00 PM: lots of clock checking, 4.0 hr\n- 2026-04-03 10:40 AM: heavy sleep, 5.5 hr\n- 2026-04-04 8:45 AM: fine night with sore shoulders, 5.5 hr\n- 2026-04-05 3:00 PM: lots of clock checking, 5.5 hr\n- 2026-04-06 9:20 PM: so-so night, 8.0 hr\n- 2026-04-06 10:35 PM: short night and a long day, 6.0 hr\n- 2026-04-06 10:40 PM: yawning all afternoon, 5.0 hr\n- 2026-04-08 10:35 AM: awake before the alarm, 10.0 hr\n- 2026-04-08 2:00 PM: short night and a long day, 8.0 hr\n- 2026-04-08 4:05 PM: good night overall, 8.0 hr\n- 2026-04-08 5:30 PM: average night, 8.5 hr\n- 2026-04-08 6:55 PM: fitful sleep, 6.5 hr\n- 2026-04-09 8:45 AM: heavy sleep, 9.5 hr\n- 2026-04-09 5:20 PM: late one again, 4.0 hr\n- 2026-04-09 10:15 PM: hard time getting up, 6.0 hr\n- 2026-04-10 7:50 AM: normal night, 4.0 hr\n- 2026-04-12 2:05 PM: straight through until morning, 10.0 hr\n- 2026-04-13 7:35 PM: heavy sleep, 5.0 hr\n- 2026-04-14 10:30 AM: fine sleep, 9.0 hr\n- 2026-04-14 1:50 PM: thirsty on waking, 5.0 hr\n- 2026-04-15 1:55 PM: yawning all afternoon, 5.5 hr\n- 2026-04-16 11:20 AM: lots of clock checking, 7.0 hr\n- 2026-04-18 9:55 PM: awake before the alarm, 6.0 hr\n- 2026-04-19 7:45 PM: tired in the morning, 5.0 hr\n- 2026-04-20 8:10 AM: yawning all afternoon, 10.0 hr\n- 2026-04-21 7:55 AM: slow start to the day, 8.0 hr\n- 2026-04-21 10:20 AM: fine night with sore shoulders, 8.5 hr\n- 2026-04-23 6:40 AM: chilly night with extra socks, 4.0 hr\n- 2026-04-23 11:15 AM: some dreams I do not remember, 5.0 hr\n- 2026-04-24 7:05 PM: tired in the morning, 6.5 hr\n- 2026-04-26 6:35 AM: one wake-up, 4.5 hr\n- 2026-04-26 7:00 PM: up and down for a while, 5.5 hr\n- 2026-04-26 7:45 PM: shallow sleep, 7.0 hr\n- 2026-04-26 9:20 PM: one wake-up, 8.0 hr\n- 2026-04-28 3:35 PM: rough start but fine after, 4.0 hr\n- 2026-04-28 4:10 PM: slow to fall asleep, 8.0 hr\n- 2026-04-28 9:35 PM: average night, 6.0 hr\n- 2026-04-30 12:25 PM: rested feeling on waking, 5.0 hr\n- 2026-05-01 10:55 PM: up and down for a while, 9.0 hr\n- 2026-05-02 6:50 AM: bit short on sleep, 4.0 hr\n- 2026-05-03 2:15 PM: fine night with sore shoulders, 4.5 hr\n- 2026-05-04 6:40 AM: straight through until morning, 9.5 hr\n- 2026-05-04 1:30 PM: dragging all morning, 8.5 hr\n- 2026-05-05 12:45 PM: up too late again, 5.5 hr\n- 2026-05-05 1:55 PM: so-so night, 9.5 hr\n- 2026-05-06 2:15 PM: dragging all morning, 4.0 hr\n- 2026-05-07 3:20 PM: warm night, 6.0 hr\n- 2026-05-08 8:25 AM: fine sleep, 8.5 hr\n- 2026-05-08 5:55 PM: light sleep, 8.5 hr\n- 2026-05-08 6:55 PM: mostly restful, 8.5 hr\n- 2026-05-08 7:00 PM: lights out on time, 6.5 hr\n- 2026-05-09 11:45 AM: slow to fall asleep, 6.0 hr\n- 2026-05-10 12:05 PM: bed by the usual time, 5.0 hr\n- 2026-05-10 2:35 PM: better than the night before, 5.0 hr\n- 2026-05-11 8:45 AM: rough start but fine after, 4.0 hr\n- 2026-05-11 10:20 AM: some dreams I do not remember, 7.5 hr\n- 2026-05-12 7:35 AM: average night, 4.5 hr\n- 2026-05-12 11:35 AM: better than the night before, 8.5 hr\n- 2026-05-14 8:55 AM: fine sleep, 7.0 hr\n- 2026-05-14 10:05 AM: late one again, 10.0 hr\n- 2026-05-15 4:40 PM: hard time getting up, 4.0 hr\n- 2026-05-15 5:00 PM: so-so night, 8.5 hr\n- 2026-05-17 9:35 AM: warm night, 10.0 hr\n- 2026-05-17 5:10 PM: slow start to the day, 9.5 hr\n- 2026-05-18 10:50 AM: slow start to the day, 8.0 hr\n- 2026-05-18 12:00 PM: awake before the alarm, 6.5 hr\n- 2026-05-18 2:15 PM: so-so night, 5.0 hr\n- 2026-05-18 6:10 PM: up and down for a while, 7.5 hr\n- 2026-05-19 6:25 PM: quiet night, 5.0 hr\n- 2026-05-19 7:40 PM: shallow sleep, 4.0 hr\n- 2026-05-21 1:55 PM: yawning all afternoon, 5.0 hr\n- 2026-05-21 2:30 PM: okay sleep, 10.0 hr\n- 2026-05-22 6:10 AM: chilly night with extra socks, 6.0 hr\n- 2026-05-22 2:35 PM: good sleep for once, 7.5 hr\n- 2026-05-24 12:30 PM: yawning all afternoon, 5.0 hr\n- 2026-05-24 12:40 PM: straight through until morning, 8.5 hr\n- 2026-05-24 6:35 PM: usual bedtime, 4.5 hr\n- 2026-05-24 8:25 PM: hungry on waking, 6.0 hr\n- 2026-05-25 9:20 AM: lights out on time, 5.0 hr\n- 2026-05-25 5:20 PM: slow start to the day, 4.5 hr\n- 2026-05-26 9:25 AM: up too late again, 5.0 hr\n- 2026-05-28 7:30 PM: yawning all afternoon, 5.5 hr\n- 2026-05-29 6:55 AM: short night and a long day, 5.0 hr\n- 2026-05-30 9:50 PM: chilly night with extra socks, 9.0 hr\n- 2026-05-31 8:00 AM: mostly restful, 7.5 hr\n- 2026-05-31 9:00 PM: in bed early and up early, 7.5 hr",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n- 2026-05-30 11:15 AM: picking what was ripe\n- 2026-05-30 12:05 PM: garden notes and planning\n- 2026-05-30 10:10 PM: yard waste to the curb\n- 2026-05-31 9:15 PM: harvest basket filled"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-01T14:10",
+   "block": "difference",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "lowercase",
+   "intent": "The user asks how much more the hours of one night was than that of another: early night after the harvest (the larger one) against new puppy whining in the crate. They state neither number. Both are in their sleep (described in words, not by file name).",
+   "include": [
+    "harvest",
+    "puppy"
+   ],
+   "avoid": [
+    "0.5",
+    "sleep.md"
+   ],
+   "fixed": false,
+   "text": "whats the gap in my sleep log how many more hours did i get on early night after the harvest than on new puppy whining in the crate",
+   "skills": [
+    "calculator",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the difference, 0.5",
+     "w": 3,
+     "has": [
+      [
+       "0.5",
+       "0.50"
+      ]
+     ],
+     "unit": "hr"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search harvest"
+    },
+    {
+     "call": "search puppy"
+    },
+    {
+     "call": "calc 8.5 - 8.0"
+    },
+    {
+     "echo": "early night after the harvest (8.5 hr) was 0.5 hr more than new puppy whining in the crate (8.0 hr)."
+    }
+   ],
+   "plain": "What's the difference in hours between early night after the harvest and new puppy whining in the crate in my sleep?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-01T14:30",
+   "block": "log-two-entries",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "lowercase",
+   "intent": "Earlier today the user had or did two separate nights: first rooster next door at first light (8.5 hr), and then, separately, newborn feeding every few hours (9.0 hr). They give no clock times. Both belong in their sleep (described in words, not by file name), as two entries.",
+   "include": [
+    "rooster",
+    "newborn",
+    [
+     "8.5"
+    ],
+    [
+     "9.0",
+     "9"
+    ]
+   ],
+   "avoid": [
+    "sleep.md"
+   ],
+   "fixed": false,
+   "text": "stick two nights in my sleep log from earlier today first rooster next door at first light 8.5 hr and then separately newborn feeding every few hours 9.0 hr",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"rooster\"",
+     "w": 3,
+     "file": "sleep.md",
+     "has": [
+      "rooster"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "rooster carries the date 2026-06-01",
+     "w": 2,
+     "file": "sleep.md",
+     "has": [
+      "rooster",
+      "2026-06-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for rooster",
+     "w": 1,
+     "file": "sleep.md",
+     "has": [
+      "rooster"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "rooster carries the number 8.5",
+     "w": 2,
+     "file": "sleep.md",
+     "has": [
+      "rooster",
+      "8.5"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"newborn\"",
+     "w": 3,
+     "file": "sleep.md",
+     "has": [
+      "newborn"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "newborn carries the date 2026-06-01",
+     "w": 2,
+     "file": "sleep.md",
+     "has": [
+      "newborn",
+      "2026-06-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for newborn",
+     "w": 1,
+     "file": "sleep.md",
+     "has": [
+      "newborn"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "newborn carries the number 9.0",
+     "w": 2,
+     "file": "sleep.md",
+     "has": [
+      "newborn",
+      "9.0"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each of the two has a line of its own",
+     "w": 2,
+     "file": "sleep.md",
+     "has": [
+      [
+       "rooster",
+       "newborn"
+      ]
+     ],
+     "min": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of sleep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "sleep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sleep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "append sleep.md",
+     "body": "- 2026-06-01: rooster next door at first light, 8.5 hr\n- 2026-06-01: newborn feeding every few hours, 9.0 hr"
+    },
+    {
+     "echo": "Saved to your sleep: rooster next door at first light (8.5 hr); and newborn feeding every few hours (9.0 hr)."
+    }
+   ],
+   "plain": "Two things from earlier today to log in my sleep: rooster next door at first light (8.5 hr); and newborn feeding every few hours (9.0 hr).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-01T15:38",
+   "block": "lookup-open-items",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "lowercase",
+   "intent": "The user asks which items on their packing list are still open, meaning not ticked off yet. They name no item. The list is the file packing-list.md.",
+   "include": [
+    "packing-list.md"
+   ],
+   "avoid": [
+    "headlamp",
+    "passport",
+    "insurance"
+   ],
+   "fixed": false,
+   "text": "open packing-list.md and tell me every item thats still not ticked off just the open ones",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "headlamp",
+      "passport"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it does not name an item that is already done",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*insurance"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read packing-list.md"
+    },
+    {
+     "echo": "Still open on your trip packing: reusable tote; slippers; wristwatch; boarding pass printout; matches; picnic blanket; headlamp; toothpaste; sweatshirt; face wash; clothesline; passport; light scarf; wet wipes; safety pins; e-reader; t-shirts; compass; flying disc; chewing gum; cotton swabs; duct tape."
+    }
+   ],
+   "plain": "Which items are still open on packing-list.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-01T16:14",
+   "block": "add-items",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "lowercase",
+   "intent": "The user wants three separate items on their packing list: spare glasses (under \"Clothes\"); tent stakes (under \"Documents\"); nail clippers (under \"Gear\"). They refer to their trip packing (described in words, not by file name).",
+   "include": [
+    "spare glasses",
+    "Clothes",
+    "stakes",
+    "Documents",
+    "clippers",
+    "Gear"
+   ],
+   "avoid": [
+    "packing-list.md"
+   ],
+   "fixed": false,
+   "text": "stick three more things on my trip packing list spare glasses under clothes tent stakes under documents nail clippers under gear",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"spare glasses\"",
+     "w": 3,
+     "file": "packing-list.md",
+     "has": [
+      "spare glasses"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "spare glasses sits under the heading Clothes",
+     "w": 2,
+     "file": "packing-list.md",
+     "heading": [
+      "Clothes"
+     ],
+     "has": [
+      "spare glasses"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"stakes\"",
+     "w": 3,
+     "file": "packing-list.md",
+     "has": [
+      "stakes"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "stakes sits under the heading Documents",
+     "w": 2,
+     "file": "packing-list.md",
+     "heading": [
+      "Documents"
+     ],
+     "has": [
+      "stakes"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"clippers\"",
+     "w": 3,
+     "file": "packing-list.md",
+     "has": [
+      "clippers"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "clippers sits under the heading Gear",
+     "w": 2,
+     "file": "packing-list.md",
+     "heading": [
+      "Gear"
+     ],
+     "has": [
+      "clippers"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "packing-list.md",
+     "has": [
+      [
+       "spare glasses",
+       "stakes",
+       "clippers"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of packing-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "packing-list.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "packing-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read packing-list.md 12-20"
+    },
+    {
+     "call": "insert packing-list.md 20",
+     "body": "- [ ] spare glasses"
+    },
+    {
+     "call": "read packing-list.md 32-38"
+    },
+    {
+     "call": "insert packing-list.md 38",
+     "body": "- [ ] tent stakes"
+    },
+    {
+     "call": "read packing-list.md 4-10"
+    },
+    {
+     "call": "insert packing-list.md 10",
+     "body": "- [ ] nail clippers"
+    },
+    {
+     "echo": "Added to your trip packing: spare glasses; tent stakes; nail clippers."
+    }
+   ],
+   "plain": "Add these three to my trip packing: spare glasses (under \"Clothes\"); tent stakes (under \"Documents\"); nail clippers (under \"Gear\").",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

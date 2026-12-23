@@ -1,0 +1,78 @@
+{
+ "id": "m300-429",
+ "now": "2027-03-21T20:24",
+ "plan": {
+  "edition": 3,
+  "kind": "exact",
+  "person": "a translator working from home",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "cookbook-translation.md": "# The Island Table\nNotes for my English translation of Lucía's cookbook.\n\n- Lucía wants the recipe titles in sentence case.\n- Send the soup chapter to Nina on 2027-03-24.\n- Glossary deadline: 2027-03-26.\n- Ask Lucía whether her grandmother used dried figs in the winter version.",
+  "home-desk.md": "# Home desk\nThings to sort out around my desk in the spare room.\n\n- Spare headset is in the blue pouch under the printer.\n- Move the desk lamp before the video call with Nina.\n- Pick up a new ink cartridge at Patel's on Tuesday.\n- Leave the marked-up recipe pages by the kettle to read over breakfast."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-21T20:24",
+   "block": "find-exact",
+   "level": 2,
+   "text": "when's the cookbook glossary due again?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives 2027-03-26",
+     "w": 3,
+     "has": [
+      "2027-03-26"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "no meaning search when the word is there",
+     "w": 2,
+     "tool": "find",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search glossary"
+    },
+    {
+     "echo": "Glossary deadline: 2027-03-26."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "exact",
+  "answer_line": "- Glossary deadline: 2027-03-26.",
+  "question_word": null,
+  "search_word": "glossary",
+  "note_word": null,
+  "phrase": null
+ }
+}

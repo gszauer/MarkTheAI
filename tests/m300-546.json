@@ -1,0 +1,193 @@
+{
+ "id": "m300-546",
+ "now": "2028-06-17T16:22",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_insert",
+   "u_just"
+  ],
+  "person": "Quinn, a hairdresser living in an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "pier-fair-stock.md": "# Pier Fair Stock\nWhat I’ve made for my table at the summer fair on Lark Island.\n\n1. Twelve gingham scrunchies from the leftover salon curtain fabric\n2. Eight shell hair clips on blue card\n3. Six knotted headbands in sea green linen\n4. Four little comb pouches with embroidered gulls",
+  "dad-ferry.md": "# Dad’s Ferry\nDad’s arrival details for his Sunday visit.\n\n- Arrives 2028-06-18 at 10:40 AM\n- Meet him by the foot passenger gate\n- Bring his yellow raincoat from the hall peg\n- Check if he wants lunch at Dot’s",
+  "salon-sink.md": "# Salon Sink\nThings to tell Nessa when she comes to look at the salon sink.\n\n- The cold tap drips even when it’s tight\n- The basin takes ages to empty after a shampoo\n- Spare washer is in the tea tin under the mirror\n- Tuesday before 9:00 AM suits me best"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-06-17T16:22",
+   "block": "markdown-edit",
+   "level": 3,
+   "text": "On my Pier Fair Stock page, can you add Five velvet bows with pearl buttons right before the comb pouches?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "4. Five velvet bows with pearl buttons: there",
+     "w": 3,
+     "file": "pier-fair-stock.md",
+     "re": "^\\s*4[.)]\\s*(?=.*\\bfive)(?=.*\\bvelvet).*$"
+    },
+    {
+     "type": "line",
+     "desc": "5. Four little comb pouches with embroidered gulls: there",
+     "w": 3.0,
+     "file": "pier-fair-stock.md",
+     "re": "^\\s*5[.)]\\s*Four\\ little\\ comb\\ pouches\\ with\\ embroidered\\ gulls\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "pier-fair-stock.md has 5 list and table lines",
+     "w": 2,
+     "file": "pier-fair-stock.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 5,
+     "max": 5,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "pier-fair-stock.md",
+     "patterns": [
+      "^\\s*1[.)]\\s*Twelve\\ gingham\\ scrunchies\\ from\\ the\\ leftover\\ salon\\ curtain\\ fabric\\s*$",
+      "^\\s*2[.)]\\s*Eight\\ shell\\ hair\\ clips\\ on\\ blue\\ card\\s*$",
+      "^\\s*3[.)]\\s*Six\\ knotted\\ headbands\\ in\\ sea\\ green\\ linen\\s*$",
+      "^\\s*4[.)]\\s*(?=.*\\bfive)(?=.*\\bvelvet).*$",
+      "^\\s*5[.)]\\s*Four\\ little\\ comb\\ pouches\\ with\\ embroidered\\ gulls\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "pier-fair-stock.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read pier-fair-stock.md"
+    },
+    {
+     "call": "replace pier-fair-stock.md 7-7",
+     "body": "4. Five velvet bows with pearl buttons\n5. Four little comb pouches with embroidered gulls"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2028-06-17T17:02",
+   "block": "markdown-edit",
+   "level": 3,
+   "text": "Can you make the one you just added to Pier Fair Stock bold?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "calls",
+     "desc": "the page is changed in this step",
+     "w": 3,
+     "tools": [
+      "replace",
+      "insert",
+      "append",
+      "write"
+     ],
+     "min": 1
+    },
+    {
+     "type": "line",
+     "desc": "4. **Five velvet bows with pearl buttons**: there",
+     "w": 3,
+     "file": "pier-fair-stock.md",
+     "re": "^\\s*4[.)]\\s*(?=.*\\bfive)(?=.*\\bvelvet).*$"
+    },
+    {
+     "type": "line",
+     "desc": "4. Five velvet bows with pearl buttons: no longer there",
+     "w": 3,
+     "file": "pier-fair-stock.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Five\\ velvet\\ bows\\ with\\ pearl\\ buttons\\s*$",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "pier-fair-stock.md has 5 list and table lines",
+     "w": 2,
+     "file": "pier-fair-stock.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 5,
+     "max": 5,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "pier-fair-stock.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "replace pier-fair-stock.md 7-7",
+     "body": "4. **Five velvet bows with pearl buttons**"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

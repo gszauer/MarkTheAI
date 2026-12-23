@@ -1,0 +1,78 @@
+{
+ "id": "m300-298",
+ "seed": 194353999,
+ "now": "2027-04-08T21:24",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 0,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-08T21:24",
+   "block": "rewrite-polite",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "storyteller",
+   "intent": "The user is about to send this sentence to their building manager and wants it reworded to be more polite, with the same meaning. The sentence, word for word: \"Shovel the sidewalk before someone slips.\"",
+   "include": [
+    "Shovel the sidewalk before someone slips."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "The walk in front of our building is a sheet of ice, and I'm about to message my building manager about it. Could you smooth this line out so it's more polite but means the same thing? \"Shovel the sidewalk before someone slips.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses a polite form",
+     "w": 3,
+     "re": "\\b(please|could|would|kindly|mind|appreciate|grateful|thank|may i|sorry|excuse me|when you (get|have) a (chance|moment|minute)|if (it is|it's|that is|that's) (ok|okay|possible)|at your (earliest )?convenience|be able to)"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply is a full sentence",
+     "w": 1,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "the blunt sentence is not handed back unchanged",
+     "w": 2,
+     "guard": true,
+     "not_re": "^\\W*Shovel\\ the\\ sidewalk\\ before\\ someone\\ slips\\W*$"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Could you please shovel the sidewalk before someone slips?"
+    }
+   ],
+   "plain": "Please make this more polite. It is for my building manager: \"Shovel the sidewalk before someone slips.\"",
+   "worded": true
+  }
+ ]
+}

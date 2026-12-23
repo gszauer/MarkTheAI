@@ -1,0 +1,174 @@
+{
+ "id": "m300-014",
+ "seed": 1378770436,
+ "now": "2027-02-21T10:01",
+ "plan": {
+  "trap": "none",
+  "voice": "unsure",
+  "start_files": 13,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "errands",
+   "exercise",
+   "food",
+   "garden",
+   "learning-goals",
+   "meal-ideas",
+   "pets",
+   "reading-sessions",
+   "shopping",
+   "sleep",
+   "tech-setup",
+   "work-log"
+  ]
+ },
+ "files": {
+  "around-town.md": "# Around town\nThings to take care of around town.\n\n- [ ] pick up screws and nails\n- [ ] buy cough drops\n- [x] get trash stickers\n- [ ] buy light bulbs\n- [x] buy furnace filter\n- [ ] buy paper plates\n- [ ] grab printer paper\n- [x] pick up ice cream\n- [ ] pick up takeout\n- [ ] buy tomato cages\n- [ ] pick up bagels\n- [ ] pick up a pie\n- [ ] pick up milk\n- [x] buy envelopes\n- [ ] grab coffee beans",
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.\n\n1. watch a sunset over the desert\n2. go to a hockey game\n3. go to a film festival\n4. send a message in a bottle\n5. walk across a suspension bridge\n6. visit a lavender farm\n7. see a bald eagle in the wild\n8. try stand-up paddleboarding\n9. tour a state capitol\n10. ride a ferris wheel at night\n11. visit a ghost town\n12. learn to juggle\n13. see a geyser erupt\n14. win a pie contest",
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n- 2027-02-09 12:30 PM: sloppy joes\n- 2027-02-09 10:45 PM: banana on the way out the door\n- 2027-02-10 11:25 AM: bean and cheese nachos\n- 2027-02-10 2:15 PM: watermelon wedges\n- 2027-02-11 11:05 AM: fried catfish with hush puppies\n- 2027-02-11 3:45 PM: leftover lasagna\n- 2027-02-12 7:50 AM: vegetable lo mein\n- 2027-02-13 6:35 AM: fruit cup from the cafeteria\n- 2027-02-15 7:15 AM: peach crisp with cream\n- 2027-02-16 4:00 PM: slice of banana bread\n- 2027-02-17 7:55 PM: roast beef on a kaiser roll\n- 2027-02-18 9:15 AM: beef jerky on the road\n- 2027-02-19 7:55 PM: cheese omelet with peppers\n- 2027-02-20 9:35 PM: beef jerky on the road",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Map app**\nAvoids tolls by default",
+  "garden.md": "# Garden\nWhat got done in the garden.\n\n- 2027-02-10 8:00 AM: watering the pots\n- 2027-02-10 10:55 AM: shed tidying\n- 2027-02-11 12:15 PM: glove and tool shopping\n- 2027-02-11 9:00 PM: walk-through to check on everything\n- 2027-02-12 12:40 PM: watering the pots\n- 2027-02-14 2:05 PM: debris pickup after the storm\n- 2027-02-14 4:20 PM: fence line cleanup\n- 2027-02-16 4:55 PM: glove and tool shopping\n- 2027-02-18 7:00 AM: sweeping the walkway\n- 2027-02-18 8:10 AM: bed edges tidied\n- 2027-02-18 8:15 AM: picking what was ripe\n- 2027-02-18 8:55 AM: glove and tool shopping\n- 2027-02-18 7:05 PM: pots moved into the shade\n- 2027-02-19 2:55 PM: tidying of the beds\n- 2027-02-20 11:20 AM: walk-through to check on everything",
+  "learning-goals.md": "# Learning goals\nSkills I want to learn.\n\n- [x] bowling a hook\n- [ ] candle making\n- [x] basic self-defense\n- [ ] tennis serve\n- [ ] flower arranging\n- [x] soap making\n- [ ] painting a room",
+  "pages-read.md": "# Pages read\nPages I read, session by session.\n\n- 2027-02-05 8:55 AM: pages in the waiting area\n- 2027-02-06 5:25 PM: reading until I dozed off\n- 2027-02-08 6:00 AM: middle chapters at a good pace\n- 2027-02-10 5:05 PM: chapter during the kids' practice\n- 2027-02-11 6:40 AM: pages before work\n- 2027-02-11 4:30 PM: catch-up on the library loan\n- 2027-02-12 7:00 AM: reading aloud to the family\n- 2027-02-13 5:15 PM: prologue and first chapter\n- 2027-02-14 1:55 PM: prologue and first chapter\n- 2027-02-15 11:30 AM: morning reading with coffee\n- 2027-02-16 9:10 PM: slow going in a dense chapter\n- 2027-02-17 10:50 AM: reading on the front stoop\n- 2027-02-17 3:00 PM: catch-up on the library loan\n- 2027-02-17 8:20 PM: middle chapters at a good pace\n- 2027-02-18 6:35 AM: reading in the park\n- 2027-02-18 11:05 AM: rest of the chapter I started\n- 2027-02-18 12:45 PM: reading in the hammock\n- 2027-02-18 7:40 PM: morning reading with coffee\n- 2027-02-20 4:30 PM: start of a new book",
+  "pets.md": "# Pets\nCare details for each of my pets.\n\n- Comet\n  - Vet: Dr. Whitehorse at the reservation clinic\n  - Age: 2\n  - Sitter: stepbrother\n- Nutmeg\n  - Kind: Maine coon\n  - Birthday: November 8\n  - Food: puppy chow soaked in water\n- Pistachio\n  - Vet: mobile vet who comes on Thursdays\n  - Sitter: nurse from the night shift\n  - Age: 6\n  - Favorite spot: behind the couch\n- Copper\n  - Vet: Canyon Creek Pet Clinic\n  - Food: raw frozen patties\n- Bagel\n  - Birthday: February 23\n  - Kind: tuxedo cat\n  - Age: 10\n  - Food: lamb and oatmeal blend\n- Mango\n  - Age: 11\n  - Vet: feed store vaccine day\n- Tugboat\n  - Kind: senior pug\n  - Last checkup: 2026-03-05",
+  "rest.md": "# Rest\nNotes on how each night of sleep went.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2026-11-27 | awake before the alarm | 9.0 |\n| 2026-11-27 | slow to fall asleep | 10.0 |\n| 2026-11-29 | lights out on time | 9.0 |\n| 2026-11-29 | up too late again | 8.0 |\n| 2026-11-29 | slow to fall asleep | 7.0 |\n| 2026-11-29 | no trouble sleeping | 4.0 |\n| 2026-12-01 | no trouble sleeping | 9.0 |\n| 2026-12-01 | mostly restful | 6.0 |\n| 2026-12-02 | no trouble sleeping | 4.0 |\n| 2026-12-04 | mostly restful | 5.0 |\n| 2026-12-05 | bit short on sleep | 5.5 |\n| 2026-12-05 | okay sleep | 4.5 |\n| 2026-12-06 | one wake-up | 9.0 |\n| 2026-12-07 | better than the night before | 4.0 |\n| 2026-12-07 | tired in the morning | 10.0 |\n| 2026-12-07 | rested feeling on waking | 8.0 |\n| 2026-12-08 | awake before the alarm | 4.5 |\n| 2026-12-09 | straight through until morning | 5.0 |\n| 2026-12-10 | bed by the usual time | 4.0 |\n| 2026-12-11 | bit short on sleep | 6.0 |\n| 2026-12-11 | quiet night | 9.5 |\n| 2026-12-12 | quiet night | 7.5 |\n| 2026-12-13 | rested feeling on waking | 5.5 |\n| 2026-12-14 | usual bedtime | 7.5 |\n| 2026-12-15 | bit short on sleep | 4.0 |\n| 2026-12-15 | bit short on sleep | 9.5 |\n| 2026-12-16 | late one again | 8.0 |\n| 2026-12-16 | so-so night | 7.0 |\n| 2026-12-16 | one wake-up | 5.0 |\n| 2026-12-18 | short night and a long day | 8.5 |\n| 2026-12-19 | lots of clock checking | 4.5 |\n| 2026-12-20 | usual bedtime | 9.5 |\n| 2026-12-20 | awake before the alarm | 9.5 |\n| 2026-12-20 | chilly night with extra socks | 4.0 |\n| 2026-12-20 | average night | 6.5 |\n| 2026-12-20 | slow start to the day | 8.0 |\n| 2026-12-22 | slow to fall asleep | 7.0 |\n| 2026-12-23 | refreshed in the morning | 5.0 |\n| 2026-12-23 | no trouble sleeping | 7.5 |\n| 2026-12-23 | tossing and turning before the interview | 6.0 |\n| 2026-12-24 | fine night with sore shoulders | 6.0 |\n| 2026-12-24 | tired in the morning | 4.5 |\n| 2026-12-25 | hard time getting up | 5.5 |\n| 2026-12-27 | one wake-up | 9.5 |\n| 2026-12-28 | rough start but fine after | 8.5 |\n| 2026-12-30 | slow start to the day | 6.5 |\n| 2026-12-30 | dragging all morning | 7.0 |\n| 2026-12-30 | heavy sleep | 5.5 |\n| 2026-12-30 | slow to fall asleep | 7.0 |\n| 2026-12-30 | camping trip with cold feet in the tent | 10.0 |\n| 2026-12-31 | warm night | 4.5 |\n| 2027-01-01 | light sleep | 7.0 |\n| 2027-01-02 | light sleep | 4.0 |\n| 2027-01-03 | slow to fall asleep | 4.5 |\n| 2027-01-04 | in bed early and up early | 4.5 |\n| 2027-01-04 | no trouble sleeping | 8.0 |\n| 2027-01-04 | usual bedtime | 8.5 |\n| 2027-01-05 | hard time getting up | 8.5 |\n| 2027-01-05 | yawning all afternoon | 4.5 |\n| 2027-01-07 | rough start but fine after | 8.5 |\n| 2027-01-07 | quiet night | 8.5 |\n| 2027-01-07 | awake before the alarm | 4.0 |\n| 2027-01-08 | bed by the usual time | 6.0 |\n| 2027-01-10 | good night overall | 4.5 |\n| 2027-01-10 | in bed early and up early | 10.0 |\n| 2027-01-11 | up too late again | 7.0 |\n| 2027-01-11 | bit short on sleep | 7.0 |\n| 2027-01-11 | mostly restful | 7.0 |\n| 2027-01-11 | shallow sleep | 5.0 |\n| 2027-01-11 | average night | 9.5 |\n| 2027-01-12 | fine night with sore shoulders | 7.0 |\n| 2027-01-12 | fine sleep | 9.0 |\n| 2027-01-13 | dragging all morning | 5.0 |\n| 2027-01-15 | late bedtime | 6.5 |\n| 2027-01-16 | lots of clock checking | 8.5 |\n| 2027-01-16 | late bedtime | 10.0 |\n| 2027-01-17 | better than the night before | 4.5 |\n| 2027-01-18 | fine night with sore shoulders | 8.0 |\n| 2027-01-18 | up and down for a while | 6.0 |\n| 2027-01-18 | mostly restful | 9.0 |\n| 2027-01-19 | slow to fall asleep | 5.0 |\n| 2027-01-21 | average night | 10.0 |\n| 2027-01-22 | in bed early and up early | 4.5 |\n| 2027-01-24 | fitful sleep | 7.0 |\n| 2027-01-24 | good sleep for once | 9.0 |\n| 2027-01-24 | yawning all afternoon | 5.5 |\n| 2027-01-25 | fine night with sore shoulders | 8.0 |\n| 2027-01-26 | tired in the morning | 5.0 |\n| 2027-01-26 | slow start to the day | 5.5 |\n| 2027-01-27 | late one again | 6.5 |\n| 2027-01-28 | good sleep for once | 9.5 |\n| 2027-01-28 | okay sleep | 7.5 |\n| 2027-01-29 | yawning all afternoon | 7.0 |\n| 2027-01-30 | no trouble sleeping | 6.0 |\n| 2027-01-31 | bed by the usual time | 5.0 |\n| 2027-01-31 | fine sleep | 9.5 |\n| 2027-02-01 | thirsty on waking | 10.0 |\n| 2027-02-02 | good night overall | 4.5 |\n| 2027-02-04 | rough start but fine after | 7.5 |\n| 2027-02-05 | shallow sleep | 4.0 |\n| 2027-02-05 | hard time getting up | 7.5 |\n| 2027-02-05 | refreshed in the morning | 6.5 |\n| 2027-02-05 | good night overall | 4.0 |\n| 2027-02-06 | hard time getting up | 4.0 |\n| 2027-02-06 | fine night with sore shoulders | 10.0 |\n| 2027-02-08 | hungry on waking | 8.0 |\n| 2027-02-09 | late one again | 4.0 |\n| 2027-02-09 | slow start to the day | 7.0 |\n| 2027-02-11 | refreshed in the morning | 4.5 |\n| 2027-02-12 | decent sleep with nothing to note | 4.5 |\n| 2027-02-12 | lights out on time | 8.5 |\n| 2027-02-13 | good sleep for once | 8.0 |\n| 2027-02-13 | hungry on waking | 5.5 |\n| 2027-02-14 | up too late again | 9.5 |\n| 2027-02-16 | heavy sleep | 8.5 |\n| 2027-02-16 | late one again | 10.0 |\n| 2027-02-16 | straight through until morning | 4.0 |\n| 2027-02-17 | in bed early and up early | 6.0 |\n| 2027-02-18 | chilly night with extra socks | 5.0 |\n| 2027-02-19 | yawning all afternoon | 6.5 |\n| 2027-02-20 | tired in the morning | 4.0 |\n| 2027-02-20 | late bedtime | 9.0 |",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n## Meatless\n- [ ] tomato basil pasta\n- [ ] spinach and feta stuffed chicken\n- [ ] baked cod with lemon\n\n## Weeknight dinners\n- [x] bagels with smoked trout\n- [ ] potato soup with chives\n\n## Company meals\n- [ ] honey mustard chicken tenders\n- [ ] cold cut subs\n- [ ] peanut noodles with chicken\n\n## On the grill\n- [ ] garlic butter shrimp over rice\n- [ ] french toast and sausage links",
+  "to-buy.md": "# To buy\nItems to get the next time someone goes shopping.\n\n## Dairy\n- [ ] almonds\n- [x] plastic wrap\n- [ ] cucumbers\n\n## Produce\n- [ ] English muffins\n- [ ] pretzels\n\n## Frozen\n- [ ] tissues\n- [ ] bleach\n- [ ] root beer\n\n## Household\n- [ ] string cheese\n- [ ] celery",
+  "work-done.md": "# Work done\nTasks I finished, by date.\n\n- 2027-02-08 1:45 PM: admin odds and ends\n- 2027-02-08 5:15 PM: miscellaneous requests\n- 2027-02-09 9:00 AM: reading and research\n- 2027-02-09 11:50 AM: cleanup of the work area\n- 2027-02-10 10:40 AM: general maintenance\n- 2027-02-10 10:05 PM: routine rounds\n- 2027-02-11 7:20 AM: errands between jobs\n- 2027-02-11 7:35 PM: loading and unloading\n- 2027-02-13 11:30 AM: prep for the week\n- 2027-02-13 11:50 AM: errands between jobs\n- 2027-02-13 4:50 PM: morning standup and follow-ups\n- 2027-02-13 7:50 PM: reading and research\n- 2027-02-13 8:00 PM: notes from the weekly sync\n- 2027-02-14 7:50 AM: sorting the mail\n- 2027-02-14 9:05 PM: help for a coworker\n- 2027-02-15 2:10 PM: quick fixes around the site\n- 2027-02-16 10:30 PM: miscellaneous requests\n- 2027-02-18 6:40 PM: lunch meeting with a client\n- 2027-02-19 4:40 PM: cleanup after the rush\n- 2027-02-20 12:00 PM: one-on-one with my boss",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-02-06 | low-impact cardio video | 90 |\n| 2027-02-07 | workout video in the living room | 115 |\n| 2027-02-07 | neighborhood walk after dinner | 50 |\n| 2027-02-08 | hill walk with poles | 45 |\n| 2027-02-09 | evening walk around the block | 105 |\n| 2027-02-10 | quick stretch after waking up | 80 |\n| 2027-02-11 | chest and triceps | 50 |\n| 2027-02-12 | gentle movement class | 115 |\n| 2027-02-14 | two walks with the dog | 90 |\n| 2027-02-14 | gentle movement class | 75 |\n| 2027-02-15 | weights with a trainer | 20 |\n| 2027-02-15 | weights with a trainer | 50 |\n| 2027-02-17 | cardio at the gym | 50 |\n| 2027-02-19 | mowing with the push mower | 85 |\n| 2027-02-20 | warm-up and cooldown only | 40 |\n| 2027-02-20 | balance exercises | 75 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-21T10:01",
+   "block": "difference",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "unsure",
+   "intent": "The user asks how much more the hours of one night was than that of another: camping trip with cold feet in the tent (the larger one) against tossing and turning before the interview. They state neither number. Both are in the file rest.md.",
+   "include": [
+    "camping",
+    "interview",
+    "rest.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "In rest.md, I think there's the night of the camping trip with cold feet in the tent and the night of tossing and turning before the interview. How many more hours did I get on the camping one, if that makes sense?",
+   "skills": [
+    "calculator",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the difference, 4.0",
+     "w": 3,
+     "has": [
+      [
+       "4.0",
+       "4",
+       "4.00"
+      ]
+     ],
+     "unit": "hr"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search camping"
+    },
+    {
+     "call": "search interview"
+    },
+    {
+     "call": "calc 10.0 - 6.0"
+    },
+    {
+     "echo": "camping trip with cold feet in the tent (10.0 hr) was 4.0 hr more than tossing and turning before the interview (6.0 hr)."
+    }
+   ],
+   "plain": "What's the difference in hours between camping trip with cold feet in the tent and tossing and turning before the interview in rest.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-21T10:54",
+   "block": "shorten",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "unsure",
+   "intent": "The user has written this paragraph for a message to other people and finds it too long. They want a much shorter version that still says the one thing that matters: the quarterly meeting has moved to Room 204. They want nothing saved. The paragraph, word for word: \"Rest assured that we thought about it carefully. As many of you already know, things have been in flux. The outcome everyone was waiting for is that the quarterly meeting has moved to Room 204. It has been a busy season for the whole group. Several of you have asked about it in the hallway. Nobody takes a change like this lightly.\"",
+   "include": [
+    "Rest assured that we thought about it carefully. As many of you already know, things have been in flux. The outcome everyone was waiting for is that the quarterly meeting has moved to Room 204. It has been a busy season for the whole group. Several of you have asked about it in the hallway. Nobody takes a change like this lightly."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I feel like this paragraph I wrote for the group goes on far longer than it should, I think, when all it really has to say is that the quarterly meeting has moved to Room 204: \"Rest assured that we thought about it carefully. As many of you already know, things have been in flux. The outcome everyone was waiting for is that the quarterly meeting has moved to Room 204. It has been a busy season for the whole group. Several of you have asked about it in the hallway. Nobody takes a change like this lightly.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply keeps the key fact",
+     "w": 3,
+     "has": [
+      "204"
+     ]
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply has at most two thirds of the words (41 of 62)",
+     "w": 3,
+     "min": 4,
+     "max": 41,
+     "quoted": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Shorter: The quarterly meeting has moved to Room 204."
+    }
+   ],
+   "plain": "This paragraph in my draft is far too long for what it says: \"Rest assured that we thought about it carefully. As many of you already know, things have been in flux. The outcome everyone was waiting for is that the quarterly meeting has moved to Room 204. It has been a busy season for the whole group. Several of you have asked about it in the hallway. Nobody takes a change like this lightly.\"",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

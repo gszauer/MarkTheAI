@@ -1,0 +1,120 @@
+{
+ "id": "m300-461",
+ "now": "2027-04-01T17:15",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-list",
+  "sub": "plain",
+  "person": "a park ranger in the hills",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "lookout-hut-tea.md": "# Lookout Hut Tea\nThings to take up to the lookout hut for tea with the Saturday volunteer crew.\n\n- Tea bags\n- Kettle\n- Teaspoons\n- Dish towel",
+  "briar-ridge-sightings.md": "# Briar Ridge Sightings\nWildlife I've spotted on my rounds as the Briar Ridge ranger.\n\n- 2027-03-27: Two ravens over the old quarry\n- 2027-03-29: A hare by the south gate at 7:05 AM\n- 2027-03-30: Frogspawn in the ditch below the stone steps\n- 2027-03-31: A kestrel hovering above the saddle"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-01T17:15",
+   "block": "markdown-ramble-list",
+   "level": 2,
+   "text": "Can you sort out my lookout hut tea list while I'm thinking of it? I was up there this morning and the wind kept lifting the latch, which explains that clacking I could hear halfway down the hill. Ginger biscuits would go down well on Saturday, and I'll take apricot jam too because Mo always brings those little scones. She waved at me from the bottom gate today and I waved back before realising she was trying to get a fly out of her hair. Anyway, enamel mugs for the hut, since the ones up there are all chipped, and oat milk for Mo's tea. It was properly warm on the way back down and I felt a bit daft in my big coat.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Ginger biscuits: on the list as a line of its own",
+     "w": 3,
+     "file": "lookout-hut-tea.md",
+     "has": [
+      "biscuits"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "Apricot jam: on the list as a line of its own",
+     "w": 3,
+     "file": "lookout-hut-tea.md",
+     "has": [
+      "apricot"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "Enamel mugs: on the list as a line of its own",
+     "w": 3,
+     "file": "lookout-hut-tea.md",
+     "has": [
+      "enamel"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "Oat milk: on the list as a line of its own",
+     "w": 3,
+     "file": "lookout-hut-tea.md",
+     "has": [
+      "oat"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing else was added to the list",
+     "w": 2,
+     "file": "lookout-hut-tea.md",
+     "re": "^\\s*[-*]\\s",
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was on the list is still there",
+     "w": 3,
+     "file": "lookout-hut-tea.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "lookout-hut-tea.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read lookout-hut-tea.md"
+    },
+    {
+     "call": "append lookout-hut-tea.md",
+     "body": "- Ginger biscuits\n- Apricot jam\n- Enamel mugs\n- Oat milk"
+    },
+    {
+     "echo": "Added them to the list."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "m300-530",
+ "now": "2028-09-01T18:03",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_split"
+  ],
+  "person": "Bilal, a barista living in a market town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "parcels-sent.md": "# Parcels Sent\nBilal’s record of things he posted from the Market Harborough post office after his café shifts.\n\n| Date | Thing |\n|---|---|\n| 2028-08-26 | 2 Coffee mugs |\n| 2028-08-29 | 1 Recipe notebook |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-09-01T18:03",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Parcels Sent page, can you put the counts in their own column called Quantity, right after Thing?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| Date | Thing | Quantity |: there",
+     "w": 3,
+     "file": "parcels-sent.md",
+     "re": "^\\s*\\|\\s*Date\\s*\\|\\s*Thing\\s*\\|\\s*Quantity\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "|---|---|---|: there",
+     "w": 3,
+     "file": "parcels-sent.md",
+     "re": "^\\s*\\|(\\s*:?-{3,}:?\\s*\\|){3}\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2028-08-26 | Coffee mugs | 2 |: there",
+     "w": 3,
+     "file": "parcels-sent.md",
+     "re": "^\\s*\\|\\s*2028\\-08\\-26\\s*\\|\\s*Coffee\\ mugs\\s*\\|\\s*(?:2|two)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2028-08-29 | Recipe notebook | 1 |: there",
+     "w": 3,
+     "file": "parcels-sent.md",
+     "re": "^\\s*\\|\\s*2028\\-08\\-29\\s*\\|\\s*Recipe\\ notebook\\s*\\|\\s*(?:1|one)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Date | Thing |: no longer there",
+     "w": 3,
+     "file": "parcels-sent.md",
+     "re": "^\\s*\\|\\s*Date\\s*\\|\\s*Thing\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2028-08-26 | 2 Coffee mugs |: no longer there",
+     "w": 3,
+     "file": "parcels-sent.md",
+     "re": "^\\s*\\|\\s*2028\\-08\\-26\\s*\\|\\s*2\\ Coffee\\ mugs\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2028-08-29 | 1 Recipe notebook |: no longer there",
+     "w": 3,
+     "file": "parcels-sent.md",
+     "re": "^\\s*\\|\\s*2028\\-08\\-29\\s*\\|\\s*1\\ Recipe\\ notebook\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "parcels-sent.md has 4 list and table lines",
+     "w": 2,
+     "file": "parcels-sent.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "parcels-sent.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*Thing\\s*\\|\\s*Quantity\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2028\\-08\\-26\\s*\\|\\s*Coffee\\ mugs\\s*\\|\\s*(?:2|two)\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2028\\-08\\-29\\s*\\|\\s*Recipe\\ notebook\\s*\\|\\s*(?:1|one)\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "parcels-sent.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read parcels-sent.md"
+    },
+    {
+     "call": "replace parcels-sent.md 4-7",
+     "body": "| Date | Thing | Quantity |\n|---|---|---|\n| 2028-08-26 | Coffee mugs | 2 |\n| 2028-08-29 | Recipe notebook | 1 |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

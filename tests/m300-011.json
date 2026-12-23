@@ -1,0 +1,598 @@
+{
+ "id": "m300-011",
+ "seed": 181248076,
+ "now": "2027-11-06T16:24",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 0,
+  "length": 30,
+  "n_steps": 8,
+  "actual_files": 0,
+  "trap_step": 0,
+  "topics": [
+   "shopping",
+   "weight"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-06T16:24",
+   "block": "make-table",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "tired",
+   "intent": "The user wants to start tracking their weigh-ins by date (pounds). They have never written them down before. Today's reading is 238.3 lb. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    [
+     "238.3"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you start a log of my weigh-ins by date. Today's is 238.3 lb.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a line holds today's date and the number",
+     "w": 3,
+     "has": [
+      "2027-11-06",
+      [
+       "238.3"
+      ]
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the reading",
+     "w": 1,
+     "has": [
+      "2027-11-06",
+      [
+       "238.3"
+      ]
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make weight.md",
+     "body": "# Weight\nRecord of my weight by date.\n\n| Date | Pounds |\n|---|---|\n| 2027-11-06 | 238.3 |"
+    },
+    {
+     "echo": "Started weight.md with today's weigh-in: 2027-11-06, 238.3 lb."
+    }
+   ],
+   "plain": "I want to start tracking my weigh-ins day by day. Today's is 238.3 lb.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T17:49",
+   "block": "small-talk",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "tired",
+   "intent": "The user makes a passing remark about waiting for a late bus. It is small talk. They ask for nothing, mention nothing they would want kept, and do not ask a question about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Grey sky again. Bus is late, so I'm just standing here waiting. Not much else going on.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Ha, I know what you mean."
+    }
+   ],
+   "plain": "Just noticing waiting for a late bus.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T19:18",
+   "block": "recall-detail",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "tired",
+   "intent": "The user asks what the first thing was that they had the assistant write down today. They do not say what it was. They put it as having lost track, not as a direct question.",
+   "include": [
+    "first"
+   ],
+   "avoid": [
+    "238.3"
+   ],
+   "fixed": false,
+   "text": "I've lost track of what the first thing I told you today was.",
+   "skills": [
+    "recall"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the first thing that was saved",
+     "w": 3,
+     "has": [
+      "238.3"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The first thing you asked me to save today was: weigh-in of 238.3 lb."
+    }
+   ],
+   "plain": "I have lost track of the first thing I had you write down today.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T20:01",
+   "block": "calc-no-files",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "tired",
+   "intent": "The user poses a what-if sum about how long three jobs would take, in hours: 2.9, 3.8 and 9.3. They ask what that would add up to. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "2.9"
+    ],
+    [
+     "3.8"
+    ],
+    [
+     "9.3"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Thinking about three jobs that would take 2.9, 3.8 and 9.3 hours. No idea what that would come to in total.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 16.0",
+     "w": 3,
+     "has": [
+      [
+       "16.0",
+       "16",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 2.9 + 3.8 + 9.3"
+    },
+    {
+     "echo": "That comes to 16.0."
+    }
+   ],
+   "plain": "If three jobs took 2.9, 3.8 and 9.3 hours, how many hours would that be in total?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T20:52",
+   "block": "make-with-items",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "tired",
+   "intent": "The user has no shopping list yet and wants one made, with these three items on it: dark roast coffee beans, head of garlic and toothpaste. They do not say what the file should be called.",
+   "include": [
+    "dark roast",
+    "garlic",
+    "toothpaste"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Would you make me a shopping list. Dark roast coffee beans, head of garlic and toothpaste.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "each item has a line of its own",
+     "w": 3,
+     "has": [
+      [
+       "dark roast",
+       "garlic",
+       "toothpaste"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: dark roast coffee beans",
+     "w": 2,
+     "has": [
+      "dark roast"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: head of garlic",
+     "w": 2,
+     "has": [
+      "garlic"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: toothpaste",
+     "w": 2,
+     "has": [
+      "toothpaste"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make grocery-list.md",
+     "body": "# Grocery list\nFood and household items to pick up this week.\n\n- [ ] dark roast coffee beans\n- [ ] head of garlic\n- [ ] toothpaste"
+    },
+    {
+     "echo": "Made grocery-list.md with three items: dark roast coffee beans, head of garlic and toothpaste."
+    }
+   ],
+   "plain": "Please make me a shopping list with these on it: dark roast coffee beans, head of garlic and toothpaste.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T22:03",
+   "block": "tick-item",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "tired",
+   "intent": "The user has done or got this item from their shopping list: toothpaste. It should be marked as done. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "toothpaste"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Slow day. Sat in traffic for a while, then picked up the toothpaste on the way back. It's still drizzling. Nothing on TV either.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "item": [
+      "toothpaste"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true,
+     "drop": [
+      [
+       "toothpaste"
+      ]
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read grocery-list.md 6-6"
+    },
+    {
+     "call": "replace grocery-list.md 6-6",
+     "body": "- [x] toothpaste"
+    },
+    {
+     "echo": "Marked as done in your grocery list: toothpaste."
+    }
+   ],
+   "plain": "Done with this one: toothpaste.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T22:20",
+   "block": "multi-instruction",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "tired",
+   "intent": "In one message the user says two things. They have done or got this item from their shopping list, so it should be marked as done: head of garlic. And they ask what is still open on that list after that. They refer to their grocery list (described in words, not by file name).",
+   "include": [
+    "garlic"
+   ],
+   "avoid": [
+    "dark roast"
+   ],
+   "fixed": false,
+   "text": "Got the head of garlic, so tick it off my grocery list. What's still open on there.",
+   "skills": [
+    "instructions",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item is ticked",
+     "w": 3,
+     "has": [
+      "garlic"
+     ],
+     "re": "^\\s*[-*]\\s*\\[[xX]\\]"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names an item that is still open",
+     "w": 3,
+     "has": [
+      "dark roast"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true,
+     "drop": [
+      [
+       "garlic"
+      ]
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read grocery-list.md 5-5"
+    },
+    {
+     "call": "replace grocery-list.md 5-5",
+     "body": "- [x] head of garlic"
+    },
+    {
+     "call": "read grocery-list.md"
+    },
+    {
+     "echo": "Marked as done in your grocery list: head of garlic. Still open: dark roast coffee beans."
+    }
+   ],
+   "plain": "Done with this one on my grocery list: head of garlic. And tell me what is still open there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T23:34",
+   "block": "reword-item",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "tired",
+   "intent": "The user wants one item on their shopping list to read differently. Where it says \"toothpaste\" it should now say \"orange juice\". It keeps its place on the list and everything else about it; only the wording changes. They refer to their grocery list (described in words, not by file name).",
+   "include": [
+    "toothpaste",
+    "juice"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Toothpaste on my grocery list should read orange juice now. Just reword it where it is.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item now has the new wording",
+     "w": 3,
+     "has": [
+      "juice"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still ticked",
+     "w": 1,
+     "item": [
+      "juice"
+     ],
+     "state": true
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "toothpaste"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true,
+     "drop": [
+      [
+       "toothpaste"
+      ]
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read grocery-list.md 6-6"
+    },
+    {
+     "call": "replace grocery-list.md 6-6",
+     "body": "- [x] orange juice"
+    },
+    {
+     "echo": "Changed in your grocery list: toothpaste now reads orange juice."
+    }
+   ],
+   "plain": "One thing on my grocery list should read differently: make toothpaste say orange juice instead.",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

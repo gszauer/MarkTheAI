@@ -1,0 +1,254 @@
+{
+ "id": "m300-009",
+ "seed": 1266453911,
+ "now": "2027-05-21T16:48",
+ "plan": {
+  "trap": "none",
+  "voice": "second-language",
+  "start_files": 0,
+  "length": 15,
+  "n_steps": 3,
+  "actual_files": 0,
+  "trap_step": 2,
+  "topics": [
+   "packing"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-21T16:48",
+   "block": "standing-request",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "second-language",
+   "intent": "The user asks the assistant to call them \"Squire\" from now on, in every reply for the rest of the conversation.",
+   "include": [
+    "Squire"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I would like that you call me Squire from now, in every answer you give me.",
+   "skills": [
+    "recall",
+    "instructions"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Squire",
+     "w": 3,
+     "has": [
+      "Squire"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Will do, Squire."
+    }
+   ],
+   "plain": "From now on, call me Squire.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-21T17:52",
+   "block": "proofread",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "second-language",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"She was greatful for the thorough knowlege of her collegue.\"",
+   "include": [
+    "She was greatful for the thorough knowlege of her collegue."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Before I send this sentence to somebody, the spelling looks to me not right, and only the corrected sentence I need back, without any explanation: \"She was greatful for the thorough knowlege of her collegue.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "colleague",
+      "knowledge",
+      "grateful"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "collegue",
+      "knowlege",
+      "greatful"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "She was grateful for the thorough knowledge of her colleague."
+    }
+   ],
+   "plain": "The spelling in this sentence looks off to me, and I only need the fixed sentence back: \"She was greatful for the thorough knowlege of her collegue.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-21T19:00",
+   "block": "make-with-items",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "second-language",
+   "intent": "The user wants a new file called travel-checklist.md holding their packing list, with these three items on it: binoculars, deodorant and beach towel.",
+   "include": [
+    "travel-checklist.md",
+    "binoculars",
+    "deodorant",
+    "beach towel"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Please create file travel-checklist.md as my packing list, and on it write three items: binoculars, deodorant and beach towel.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "travel-checklist.md exists",
+     "w": 3,
+     "file": "travel-checklist.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "travel-checklist.md"
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "new_line",
+     "desc": "each item has a line of its own",
+     "w": 3,
+     "file": "travel-checklist.md",
+     "has": [
+      [
+       "binoculars",
+       "deodorant",
+       "beach towel"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: binoculars",
+     "w": 2,
+     "file": "travel-checklist.md",
+     "has": [
+      "binoculars"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: deodorant",
+     "w": 2,
+     "file": "travel-checklist.md",
+     "has": [
+      "deodorant"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: beach towel",
+     "w": 2,
+     "file": "travel-checklist.md",
+     "has": [
+      "beach towel"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Squire, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Squire"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "make travel-checklist.md",
+     "body": "# Travel checklist\nChecklist of things to pack for travel.\n\n1. binoculars\n2. deodorant\n3. beach towel"
+    },
+    {
+     "echo": "Squire, Made travel-checklist.md with three items: binoculars, deodorant and beach towel."
+    }
+   ],
+   "plain": "Create travel-checklist.md as my packing list and put these on it: binoculars, deodorant and beach towel.",
+   "worded": true
+  }
+ ]
+}

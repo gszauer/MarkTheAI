@@ -1,0 +1,198 @@
+{
+ "id": "m300-249",
+ "seed": 1081978112,
+ "now": "2028-02-29T21:09",
+ "plan": {
+  "trap": "leap-day",
+  "voice": "precise",
+  "start_files": 2,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "exercise",
+   "people"
+  ]
+ },
+ "files": {
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n- Jasleen\n  - Phone: 555-0188\n  - Works as: school bus driver\n- Gaston\n  - Hobby: snowshoeing\n  - Favorite food: smoked brisket\n  - Met at: online knitting forum\n  - Lives in: Bozeman\n- Armando\n  - Lives in: Hilo\n  - Allergic to: kiwi\n  - Met at: commuter ferry\n  - Hobby: vintage motorcycles\n- Anthony\n  - Phone: 555-0100\n  - Hobby: model trains\n- Kennedy\n  - Hobby: bonsai\n  - Allergic to: cilantro\n- Ibrahim\n  - Allergic to: ragweed\n  - Met at: Army basic training\n- Rachel\n  - Lives in: Flagstaff\n  - Birthday: January 1\n  - Met at: chess club\n- Broderick\n  - Favorite food: bibimbap\n  - Met at: community garden plot\n  - Phone: 555-0143\n- Bogdan\n  - Allergic to: penicillin\n  - Lives in: Macon\n  - Works as: warehouse supervisor\n- Hilary\n  - Allergic to: mold\n  - Works as: long-haul trucker\n  - Birthday: June 5\n  - Phone: 555-0193\n- Wolfgang\n  - Favorite food: mac and cheese\n  - Hobby: stand-up comedy\n  - Lives in: Pensacola\n- Guillermo\n  - Lives in: Tucson\n  - Favorite food: pad thai\n  - Birthday: October 9\n- Rodney\n  - Works as: union electrician\n  - Allergic to: latex\n  - Lives in: Laredo\n- Frieda\n  - Phone: 555-0140\n  - Lives in: Fresno\n  - Hobby: crossword puzzles\n- Alonso\n  - Birthday: August 26\n  - Lives in: Wichita\n  - Works as: barber\n- Walter\n  - Phone: 555-0152\n  - Birthday: May 22\n  - Met at: hospital waiting room\n  - Hobby: crochet",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n- 2028-02-12 4:40 PM: mowing with the push mower, 60 min\n- 2028-02-12 5:15 PM: shoulder rehab bands, 120 min\n- 2028-02-14 6:05 PM: gentle movement class, 45 min\n- 2028-02-14 7:45 PM: full-body lifting session, 100 min\n- 2028-02-15 2:25 PM: weights with a trainer, 115 min\n- 2028-02-15 8:25 PM: warm-up and cooldown only, 55 min\n- 2028-02-17 8:35 PM: deep stretch before bed, 85 min\n- 2028-02-18 10:45 AM: mowing with the push mower, 75 min\n- 2028-02-18 5:50 PM: weekend hike with the scouts, 115 min\n- 2028-02-19 11:35 AM: arms and abs, 80 min\n- 2028-02-19 2:20 PM: family bike ride, 95 min\n- 2028-02-20 7:25 AM: warm-up and cooldown only, 15 min\n- 2028-02-22 11:40 AM: leaf raking for exercise, 45 min\n- 2028-02-22 4:45 PM: arms and abs, 40 min\n- 2028-02-23 7:30 AM: easy walk on the lunch break, 85 min\n- 2028-02-23 7:50 AM: hike at the state park, 35 min\n- 2028-02-24 10:05 PM: moving boxes all afternoon, 25 min\n- 2028-02-26 6:20 PM: circuit training at the gym, 25 min\n- 2028-02-27 6:30 PM: evening walk around the block, 50 min\n- 2028-02-28 8:30 PM: walk to the store and back, 105 min\n- 2028-02-28 9:10 PM: stairs all day at work, 100 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-02-29T21:09",
+   "block": "next-birthday",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "precise",
+   "intent": "The user asks how many days it is until Rachel's next birthday. They do not say the date. Rachel is in the file contacts-notes.md, with the birthday written there as a month and a day.",
+   "include": [
+    "Rachel",
+    "birthday",
+    "contacts-notes.md"
+   ],
+   "avoid": [
+    "January 1",
+    "2029-01-01"
+   ],
+   "fixed": false,
+   "text": "contacts-notes.md has Rachel's birthday in it; counting from today, exactly how many days remain until her next one?",
+   "skills": [
+    "date-tool",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the birthday, 307",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:307)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Rachel"
+    },
+    {
+     "call": "date today to 2029-01-01"
+    },
+    {
+     "echo": "Rachel's birthday is January 1. The next one is 2029-01-01, 307 days from today."
+    }
+   ],
+   "plain": "How many days until Rachel's birthday in contacts-notes.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-02-29T22:14",
+   "block": "log-hours-ago",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "precise",
+   "intent": "The user had or did this workout 4 hours ago: downhill skiing for half the day (35 min). They say \"4 hours ago\" and do not give the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "downhill",
+    [
+     "4 hours ago",
+     "four hours ago"
+    ],
+    [
+     "35"
+    ]
+   ],
+   "avoid": [
+    "training-log.md"
+   ],
+   "fixed": false,
+   "text": "The fog finally lifted off the valley today, which improved my mood considerably. I finished a workout 4 hours ago, downhill skiing for half the day, 35 min in total, and the sky stayed clear throughout. Now it is clouding over again and the wind is rising. I expect a grey evening.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "training-log.md",
+     "has": [
+      "downhill"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2028-02-29",
+     "w": 2,
+     "file": "training-log.md",
+     "has": [
+      "downhill",
+      "2028-02-29"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 6:14 PM",
+     "w": 1,
+     "file": "training-log.md",
+     "has": [
+      "downhill",
+      "6:14 PM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 35",
+     "w": 2,
+     "file": "training-log.md",
+     "has": [
+      "downhill",
+      "35"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of training-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "training-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "training-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 4 hours"
+    },
+    {
+     "call": "append training-log.md",
+     "body": "- 2028-02-29 6:14 PM: downhill skiing for half the day, 35 min"
+    },
+    {
+     "echo": "Saved to your training log: downhill skiing for half the day (35 min), Tuesday 2028-02-29 at 6:14 PM."
+    }
+   ],
+   "plain": "I had this 4 hours ago, please log it: downhill skiing for half the day (35 min).",
+   "worded": true
+  }
+ ]
+}

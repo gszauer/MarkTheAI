@@ -1,0 +1,132 @@
+{
+ "id": "m300-211",
+ "seed": 245266775,
+ "now": "2027-05-25T19:02",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 10,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "exercise",
+   "food",
+   "garden",
+   "gift-ideas",
+   "shopping",
+   "tech-setup",
+   "trips",
+   "weight",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n- 2027-05-21 8:50 AM: short hike to the overlook, 20 min\n- 2027-05-22 6:50 AM: two walks with the dog, 115 min\n- 2027-05-22 8:30 AM: leaf raking for exercise, 60 min\n- 2027-05-22 2:55 PM: moving boxes all afternoon, 50 min\n- 2027-05-22 8:45 PM: neighborhood walk after dinner, 80 min\n- 2027-05-23 12:35 PM: game of catch in the yard, 25 min\n- 2027-05-23 4:50 PM: arms and abs, 80 min\n- 2027-05-24 11:05 AM: family bike ride, 25 min",
+  "calories.md": "# Calories\nMeals and snacks with their calorie counts.\n\n- 2027-05-12 7:30 AM: peach crisp with cream\n- 2027-05-12 9:20 AM: peach crisp with cream\n- 2027-05-12 1:45 PM: steamed rice and vegetables\n- 2027-05-12 8:45 PM: watermelon wedges\n- 2027-05-14 11:10 AM: handful of cashews\n- 2027-05-14 5:40 PM: snack-size bag of chips\n- 2027-05-16 8:10 AM: clementine and a cheese stick\n- 2027-05-16 12:55 PM: vegetable lo mein\n- 2027-05-17 11:45 AM: buttered noodles\n- 2027-05-17 11:55 AM: key lime pie slice\n- 2027-05-17 5:00 PM: pork fried rice takeout\n- 2027-05-17 5:45 PM: fried catfish with hush puppies\n- 2027-05-17 6:15 PM: garden salad with vinaigrette\n- 2027-05-17 6:55 PM: snack-size bag of chips\n- 2027-05-18 11:15 AM: peach crisp with cream\n- 2027-05-18 9:45 PM: buttered noodles\n- 2027-05-19 10:25 AM: fruit cup from the cafeteria\n- 2027-05-21 9:40 AM: fried catfish with hush puppies\n- 2027-05-21 10:35 AM: teriyaki chicken bowl\n- 2027-05-21 4:15 PM: fried catfish with hush puppies\n- 2027-05-22 6:00 AM: pretzels and a pear\n- 2027-05-24 9:15 AM: sliced cucumbers with dill dip\n- 2027-05-24 4:30 PM: baked cod with lemon",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n## Stocking stuffers\n- [x] hand cream\n- [ ] kite\n- [ ] tote bag\n- [ ] magnet set\n\n## Handmade\n- [ ] tin of shortbread\n- [x] gloves\n- [ ] lip gloss\n- [ ] restaurant gift certificate\n\n## Experiences\n- [ ] sidewalk chalk\n- [ ] apron\n- [ ] multi-tool\n- [ ] throw pillow\n\n## Kids\n- [ ] cheese board\n- [ ] garden gnome\n- [ ] yo-yo",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\nShredding: Locked bin in the copy room\nWater cooler: Jugs swapped by facilities\nSmoking area: Picnic table past the dock\nJury duty: Give the summons to your supervisor\nCarpool board: Next to the time clock\nLost and found: Front desk drawer\nBus pass: Discount through human resources\nCopy paper: Storage closet by the copier\nBlood drive: Twice a year in the lot\nWhiteboard markers: Supply cabinet, top shelf\nSoftball team: Sign up with the trainer\nLockers: Assigned on the first day\nName tags: Ordered through the supply clerk\nBusiness cards: Order form on the intranet\nSuggestion box: Outside human resources\nVending machine: Refunds from the receptionist\nPotluck sign-up: Sheet on the break room door\nBike rack: Beside the north entrance\nMicrowave: Two in the break room\nAgenda items: To the chair ahead of time\nLetterhead: Template on the shared drive",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2027-05-08 | quick fixes around the site | 7.0 |\n| 2027-05-09 | odds and ends at the shop | 2.5 |\n| 2027-05-09 | follow-up emails | 5.5 |\n| 2027-05-10 | timesheet and mileage | 1.5 |\n| 2027-05-12 | notes from the weekly sync | 3.0 |\n| 2027-05-13 | status update to the team | 4.5 |\n| 2027-05-14 | wrap-up and notes for the next shift | 5.5 |\n| 2027-05-15 | cleanup of the work area | 8.0 |\n| 2027-05-16 | filing and paperwork | 3.5 |\n| 2027-05-16 | errands for the office | 0.5 |\n| 2027-05-18 | lunch meeting with a client | 7.5 |\n| 2027-05-18 | general shop work | 4.0 |\n| 2027-05-18 | email catch-up | 4.5 |\n| 2027-05-18 | routine tasks on the late shift | 3.0 |\n| 2027-05-18 | status update to the team | 5.0 |\n| 2027-05-19 | to-do list triage | 3.0 |\n| 2027-05-21 | to-do list triage | 6.5 |\n| 2027-05-22 | voicemail and callbacks | 4.0 |\n| 2027-05-23 | lunch meeting with a client | 7.5 |\n| 2027-05-23 | timesheet and mileage | 7.0 |\n| 2027-05-24 | supply run | 5.5 |",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\nPhone case: Rugged one with the card slot\nDesk lamp: Dimmable, plugged into the monitor hub\nRingtone: Default chime, vibrate at work\nMap app: Avoids tolls by default\nTripod: Hall closet floor\nVideo calls: Tablet on its stand in the kitchen\nTV picture mode: Movie mode, motion smoothing turned off\nMusic library: Streaming playlists, downloads for flights\nPhoto editing: Free editor on the tower\nScreen protector: Tempered glass, replaced in spring\nNight light mode: Warm screen from dusk\nFont size: One step larger than default\nWeather app: Severe alerts for the home county\nCharging station: Nightstand, three-port brick\nKeyboard layout: US English\nTrackpad: Tap to click enabled\nEarbuds: Charge on Mondays\nThumb drives: Small tin in the desk\nTV sleep timer: Two hours\nWallpaper: Photo from the lake trip\nMouse pad: Extended desk mat\nCamera: Mirrorless, charger in the camera bag\nRemote batteries: AAA, kitchen drawer\nLaptop lid: Closing it puts the machine to sleep",
+  "to-buy.md": "# To buy\nItems to get the next time someone goes shopping.\n\n- [ ] romaine hearts\n- [ ] tissues\n- [ ] shrimp\n- [ ] popcorn kernels\n- [ ] lemonade\n- [x] kosher salt\n- [ ] plastic wrap\n- [ ] pork chops\n- [ ] English muffins\n- [x] carrots\n- [ ] hamburger buns\n- [ ] lip balm\n- [ ] hot dogs\n- [x] string cheese\n- [ ] chocolate chips\n- [x] bagels\n- [ ] fish sticks\n- [x] vanilla extract\n- [ ] coffee filters\n- [x] broccoli crowns\n- [ ] peaches",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n## June music festival in the Tennessee hills\n- Lodging phone: 555-0153\n- Don't forget: thermos\n\n## winter solstice at the Grand Canyon\n- Traveling with: my teenager and her classmate\n- Getting there: hybrid sedan\n- Leaves: October 14\n\n## Kwanzaa week in Baltimore\n- Don't forget: guitar\n- Staying at: timeshare\n- Getting there: borrowed station wagon\n\n## summer houseboat week on Lake Powell\n- Traveling with: best friend since third grade\n- Nights: 12\n- Leaves: June 11\n- Getting there: red-eye flight with one layover\n\n## Veterans Day trip to the memorials\n- Getting there: park-and-ride then light rail\n- Must do: barbecue joint everyone talks about\n- Traveling with: wife\n- Don't forget: garment bag\n\n## October chili cook-off trip to Terlingua\n- Traveling with: aunt\n- Staying at: college dorm guest suite\n\n## Halloween weekend in Salem\n- Leaves: September 14\n- Lodging phone: 555-0118\n- Staying at: casino resort\n- Must do: catch a minor league game\n\n## Passover week with family in Brooklyn\n- Traveling with: old bandmates\n- Must do: watch the parade\n- Getting there: water taxi\n- Staying at: uncle's trailer\n\n## September class reunion in Tulsa\n- Getting there: carpool with cousins\n- Traveling with: bowling team\n\n## winter work trip to Seattle\n- Don't forget: fishing license\n- Getting there: standby tickets\n- Leaves: September 18\n- Nights: 8\n\n## April cherry blossom trip to Washington\n- Traveling with: cousins from Fresno\n- Nights: 9\n\n## summer lighthouse tour of Maine\n- Nights: 10\n- Traveling with: my brother and his twins\n- Getting there: rideshare from the airport\n- Don't forget: paper maps\n\n## Diwali visit to cousins in Edison\n- Leaves: February 26\n- Lodging phone: 555-0183\n- Traveling with: fishing buddies",
+  "weight.md": "# Weight\nRecord of my weight by date.\n\n| Date | Pounds |\n|---|---|\n| 2027-05-06 | 229.5 |\n| 2027-05-07 | 229.9 |\n| 2027-05-08 | 230.1 |\n| 2027-05-09 | 230.1 |\n| 2027-05-10 | 230.1 |\n| 2027-05-11 | 229.5 |\n| 2027-05-12 | 229.7 |\n| 2027-05-13 | 230.1 |\n| 2027-05-14 | 230.5 |\n| 2027-05-15 | 230.3 |\n| 2027-05-17 | 230.3 |\n| 2027-05-18 | 231.1 |\n| 2027-05-20 | 230.7 |\n| 2027-05-21 | 230.3 |\n| 2027-05-22 | 230.1 |\n| 2027-05-23 | 230.3 |\n| 2027-05-24 | 230.5 |",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n## 2026-12-01\n- cleanup of spent plants\n- deadwood pickup after the wind\n\n## 2026-12-02\n- tidying of the beds\n\n## 2026-12-03\n- watering after the dry spell\n\n## 2026-12-04\n- fence line cleanup\n- filling the watering cans\n- fence line cleanup\n\n## 2026-12-05\n- quick pass with the hoe\n\n## 2026-12-06\n- walk-through to check on everything\n\n## 2026-12-07\n- few weeds pulled by hand\n\n## 2026-12-08\n- garden notes and planning\n\n## 2026-12-10\n- short session before dark\n- evening watering\n- watering the pots\n- tidying of the beds\n\n## 2026-12-11\n- bags of clippings hauled out\n- puttering around the beds\n\n## 2026-12-13\n- bags of clippings hauled out\n\n## 2026-12-14\n- few weeds pulled by hand\n\n## 2026-12-15\n- evening watering\n\n## 2026-12-17\n- puttering around the beds\n\n## 2026-12-18\n- puttering around the beds\n\n## 2026-12-19\n- morning walk-through\n- fence line cleanup\n\n## 2026-12-20\n- few weeds pulled by hand\n- watering the new plantings\n- shed tidying\n- glove and tool shopping\n- yard waste to the curb\n\n## 2026-12-22\n- quick look for pests\n- glove and tool shopping\n- watering after the dry spell\n\n## 2026-12-24\n- yard waste to the curb\n\n## 2026-12-25\n- watering the pots\n- quick weeding\n\n## 2026-12-27\n- tool cleanup\n\n## 2026-12-28\n- harvest basket filled\n- little bit of everything\n\n## 2026-12-29\n- small cleanup by the shed\n- pots moved into the shade\n- filling the watering cans\n\n## 2026-12-30\n- harvest basket filled\n\n## 2027-01-01\n- cleanup of spent plants\n- harvest basket filled\n- puttering around the beds\n\n## 2027-01-02\n- hose untangling and watering\n\n## 2027-01-04\n- watering the hanging baskets\n\n## 2027-01-05\n- planters rearranged on the porch\n\n## 2027-01-06\n- morning walk-through\n\n## 2027-01-07\n- morning walk-through\n\n## 2027-01-08\n- hose repair\n\n## 2027-01-09\n- tool cleanup\n- quick look for pests\n- watering the hanging baskets\n\n## 2027-01-11\n- watering after the dry spell\n\n## 2027-01-12\n- garden notes and planning\n\n## 2027-01-13\n- watering while on the phone\n- glove and tool shopping\n\n## 2027-01-14\n- fence line cleanup\n\n## 2027-01-15\n- tidying of the beds\n- little bit of everything\n\n## 2027-01-16\n- quick pass with the hoe\n\n## 2027-01-17\n- tidying of the beds\n- light cleanup\n\n## 2027-01-18\n- puttering around the beds\n- short session before dark\n- pots moved into the shade\n- filling the watering cans\n\n## 2027-01-19\n- quick pass with the hoe\n- deadwood pickup after the wind\n\n## 2027-01-20\n- bed edges tidied\n- debris pickup after the storm\n- bucket of weeds to the bin\n\n## 2027-01-22\n- deadwood pickup after the wind\n\n## 2027-01-23\n- glove and tool shopping\n- few weeds pulled by hand\n\n## 2027-01-24\n- quick look for pests\n- quick weeding\n- little bit of everything\n- debris pickup after the storm\n\n## 2027-01-25\n- morning walk-through\n- tool cleanup\n\n## 2027-01-26\n- harvest basket filled\n- watering while on the phone\n- hand watering the dry corner\n\n## 2027-01-28\n- yard waste to the curb\n- hose untangling and watering\n- quick weeding\n\n## 2027-01-29\n- bucket of weeds to the bin\n- small cleanup by the shed\n\n## 2027-01-30\n- watering the new plantings\n- quick pass with the hoe\n- cleanup of spent plants\n- yard waste to the curb\n\n## 2027-01-31\n- plant labels rewritten\n\n## 2027-02-01\n- watering after the dry spell\n- watering the hanging baskets\n\n## 2027-02-03\n- glove and tool shopping\n\n## 2027-02-04\n- watering the hanging baskets\n\n## 2027-02-05\n- watering after the dry spell\n\n## 2027-02-06\n- bags of clippings hauled out\n- watering while on the phone\n\n## 2027-02-07\n- garden notes and planning\n- watering while on the phone\n- cleanup of spent plants\n- debris pickup after the storm\n\n## 2027-02-08\n- few weeds pulled by hand\n\n## 2027-02-10\n- cleanup of spent plants\n- twine and stakes restocked\n- quick weeding\n\n## 2027-02-12\n- pots moved into the shade\n- pots moved into the shade\n\n## 2027-02-13\n- bucket of weeds to the bin\n- puttering around the beds\n\n## 2027-02-15\n- debris pickup after the storm\n- general yard work\n\n## 2027-02-17\n- garden notes and planning\n\n## 2027-02-18\n- deadwood pickup after the wind\n\n## 2027-02-19\n- yard waste to the curb\n- quick weeding\n- garden notes and planning\n- sweeping the walkway\n- quick weeding\n- watering after the dry spell\n\n## 2027-02-20\n- fence line cleanup\n- evening watering\n- cleanup of spent plants\n- short session before dark\n- general yard work\n\n## 2027-02-21\n- watering after the dry spell\n\n## 2027-02-23\n- watering the new plantings\n- evening watering\n\n## 2027-02-24\n- garden notes and planning\n\n## 2027-02-25\n- light cleanup\n- morning walk-through\n- short session before dark\n\n## 2027-02-27\n- picking what was ripe\n- garden notes and planning\n\n## 2027-03-01\n- tidying of the beds\n- harvest basket filled\n\n## 2027-03-02\n- tidying of the beds\n\n## 2027-03-04\n- twine and stakes restocked\n\n## 2027-03-05\n- pots moved into the shade\n- shed tidying\n- tying up loose stems\n- small cleanup by the shed\n- quick weeding\n- debris pickup after the storm\n\n## 2027-03-07\n- tool cleanup\n- quick weeding\n- pots moved into the shade\n\n## 2027-03-08\n- filling the watering cans\n\n## 2027-03-09\n- debris pickup after the storm\n\n## 2027-03-10\n- small cleanup by the shed\n\n## 2027-03-11\n- watering while on the phone\n\n## 2027-03-12\n- bed edges tidied\n\n## 2027-03-13\n- debris pickup after the storm\n\n## 2027-03-14\n- shed tidying\n\n## 2027-03-16\n- planters rearranged on the porch\n\n## 2027-03-18\n- tidying of the beds\n\n## 2027-03-19\n- watering after the dry spell\n\n## 2027-03-21\n- tying up loose stems\n\n## 2027-03-22\n- glove and tool shopping\n\n## 2027-03-23\n- quick look for pests\n- hose untangling and watering\n- small cleanup by the shed\n- harvest basket filled\n\n## 2027-03-24\n- bed edges tidied\n\n## 2027-03-26\n- hose untangling and watering\n\n## 2027-03-28\n- puttering around the beds\n- hose repair\n\n## 2027-03-29\n- watering after the dry spell\n- debris pickup after the storm\n- tool cleanup\n\n## 2027-03-31\n- shed tidying\n\n## 2027-04-01\n- plant labels rewritten\n- twine and stakes restocked\n\n## 2027-04-02\n- watering the pots\n- picking what was ripe\n\n## 2027-04-04\n- quick pass with the hoe\n\n## 2027-04-06\n- walk-through to check on everything\n\n## 2027-04-08\n- hose untangling and watering\n- small cleanup by the shed\n\n## 2027-04-09\n- watering the pots\n- bed edges tidied\n\n## 2027-04-11\n- small cleanup by the shed\n\n## 2027-04-12\n- planters rearranged on the porch\n- debris pickup after the storm\n- little bit of everything\n\n## 2027-04-14\n- watering the hanging baskets\n- quick weeding\n- quick weeding\n- deadwood pickup after the wind\n- harvest basket filled\n- bucket of weeds to the bin\n- puttering around the beds\n\n## 2027-04-16\n- cleanup of spent plants\n\n## 2027-04-17\n- fence line cleanup\n\n## 2027-04-19\n- plant labels rewritten\n\n## 2027-04-20\n- watering while on the phone\n\n## 2027-04-21\n- cleanup of spent plants\n- sweeping the walkway\n- yard waste to the curb\n\n## 2027-04-23\n- general watering\n\n## 2027-04-24\n- tool cleanup\n\n## 2027-04-25\n- puttering around the beds\n\n## 2027-04-26\n- glove and tool shopping\n\n## 2027-04-27\n- few weeds pulled by hand\n- short session before dark\n\n## 2027-04-28\n- watering while on the phone\n- plant labels rewritten\n\n## 2027-04-29\n- harvest basket filled\n\n## 2027-04-30\n- watering while on the phone\n- deadwood pickup after the wind\n- small cleanup by the shed\n\n## 2027-05-02\n- walk-through to check on everything\n\n## 2027-05-03\n- planters rearranged on the porch\n\n## 2027-05-04\n- puttering around the beds\n- light cleanup\n\n## 2027-05-05\n- bucket of weeds to the bin\n\n## 2027-05-07\n- spot watering in the heat\n\n## 2027-05-09\n- tidying of the beds\n\n## 2027-05-10\n- garden notes and planning\n- bags of clippings hauled out\n- fence line cleanup\n\n## 2027-05-11\n- little bit of everything\n- hose repair\n- deadwood pickup after the wind\n\n## 2027-05-12\n- planters rearranged on the porch\n\n## 2027-05-13\n- little bit of everything\n- hose untangling and watering\n\n## 2027-05-14\n- evening watering\n\n## 2027-05-15\n- small cleanup by the shed\n- twine and stakes restocked\n- sweeping the walkway\n\n## 2027-05-16\n- hose untangling and watering\n\n## 2027-05-18\n- glove and tool shopping\n- twine and stakes restocked\n\n## 2027-05-19\n- yard waste to the curb\n\n## 2027-05-20\n- watering the new plantings\n- hand watering the dry corner\n- filling the watering cans\n- quick look for pests\n- sweeping the walkway\n\n## 2027-05-21\n- small cleanup by the shed\n\n## 2027-05-22\n- few weeds pulled by hand\n\n## 2027-05-23\n- hose untangling and watering\n\n## 2027-05-24\n- tying up loose stems\n- little bit of everything\n- little bit of everything"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-25T19:02",
+   "block": "log-last-weekday",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "tired",
+   "intent": "Last Sunday (the most recent Sunday before today) the user had or did this garden task: bamboo barrier dig. They say \"last Sunday\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "bamboo",
+    "last Sunday"
+   ],
+   "avoid": [
+    "yard-work.md"
+   ],
+   "fixed": false,
+   "text": "Slow day. Did the bamboo barrier dig in the yard. That was last Sunday. Still overcast.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"bamboo\"",
+     "w": 3,
+     "file": "yard-work.md",
+     "has": [
+      "bamboo"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "bamboo sits under the heading 2027-05-23",
+     "w": 2,
+     "file": "yard-work.md",
+     "heading": [
+      "2027-05-23"
+     ],
+     "has": [
+      "bamboo"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of yard-work.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "yard-work.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "yard-work.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Sun"
+    },
+    {
+     "call": "read yard-work.md 518-519"
+    },
+    {
+     "call": "insert yard-work.md 519",
+     "body": "- bamboo barrier dig"
+    },
+    {
+     "echo": "Saved to your yard work: bamboo barrier dig, Sunday 2027-05-23."
+    }
+   ],
+   "plain": "Last Sunday I had this, please log it: bamboo barrier dig.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  }
+ ],
+ "revision": 2
+}

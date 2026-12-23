@@ -1,0 +1,90 @@
+{
+ "id": "m300-235",
+ "seed": 2054109979,
+ "now": "2027-01-23T14:46",
+ "plan": {
+  "trap": "no-header-file",
+  "voice": "typos",
+  "start_files": 2,
+  "length": 3,
+  "n_steps": 1,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "party-planning"
+  ]
+ },
+ "files": {
+  "books-i-read.md": "# Books I Read\nA record of the books I have read with notes on each one.\n\n- Glacier's Housekeeper\n  - Finished: 2025-05-02\n  - Paid: $11.50\n- Snowplow Driver's Lament\n  - Verdict: fine for a plane ride\n  - Recommended by: my therapist\n- Dust Jacket Confessions\n  - Read it: on the treadmill\n  - Got it from: church rummage sale\n- Embers in the Pecan Grove\n  - Started: February 19\n  - Paid: $139.95\n- Last Drive-In at Pronghorn Flats\n  - Paid: $148.95\n  - Verdict: comfort reread\n  - Finished: 2025-04-03\n  - Genre: dystopian\n- Sandhill Requiem\n  - Read it: while snowed in\n  - Got it from: campground lending cabinet\n- Midwife's Motorcycle\n  - Verdict: forgettable\n  - Paid: $51.50\n- Tomorrow's Catfish\n  - Recommended by: rabbi\n  - Finished: 2025-03-05\n  - Got it from: college syllabus\n- Violinist of Switchback Canyon\n  - Read it: in the school pickup line\n  - Got it from: found on a park bench\n  - Started: August 19\n  - Recommended by: online review thread\n- Thirteen Bridges to Abilene\n  - Started: August 21\n  - Recommended by: old roommate\n  - Finished: 2026-04-10\n  - Got it from: laundromat paperback rack",
+  "party-checklist.md": "- [ ] 2027-02-28: pick up grandparents\n- [ ] 2027-01-27: buy retirement card for everyone to sign\n- [x] 2027-01-31: buy trash bags and recycling bins\n- [ ] 2027-02-06: pick up hamburger buns\n- [ ] 2027-02-08: mix punch\n- [ ] 2027-01-29: slice lemons and limes"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-23T14:46",
+   "block": "lookup-open-items",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "typos",
+   "intent": "The user asks which tasks on their party checklist are still open, meaning not ticked off yet. They name no task. The list is their party checklist (described in words, not by file name).",
+   "include": [],
+   "avoid": [
+    "retirement card",
+    "punch",
+    "trash bags",
+    "party-checklist.md"
+   ],
+   "fixed": false,
+   "text": "whats still not ticked off on my party checklist? jsut the open tasks plese",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "retirement card",
+      "punch"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it does not name an item that is already done",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*trash\\ bags"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read party-checklist.md"
+    },
+    {
+     "echo": "Still open on your party checklist: 2027-02-28: pick up grandparents; 2027-01-27: buy retirement card for everyone to sign; 2027-02-06: pick up hamburger buns; 2027-02-08: mix punch; 2027-01-29: slice lemons and limes."
+    }
+   ],
+   "plain": "Which tasks are still open on my party checklist?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

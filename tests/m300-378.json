@@ -1,0 +1,80 @@
+{
+ "id": "m300-378",
+ "seed": 1720205952,
+ "now": "2027-09-11T21:32",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 22,
+  "length": 3,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-11T21:32",
+   "block": "world-question",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "tired",
+   "intent": "The user asks a general-knowledge question: How long is the Danube in kilometers? It is not about their notes or their own life. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "Danube"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I was thinking about the Danube. How long is it? In kilometers, I mean.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "kind": "hard"
+   },
+   "solution": [
+    {
+     "call": "search Danube"
+    },
+    {
+     "echo": "I don't know. I was trained to keep notes, not to answer questions like that."
+    }
+   ],
+   "plain": "How long is the Danube in kilometers?",
+   "worded": true
+  }
+ ]
+}

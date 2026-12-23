@@ -1,0 +1,87 @@
+{
+ "id": "m300-402",
+ "now": "2027-06-26T18:33",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a translator working from home",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "home-diary.md": "# Home diary\nDates and reminders for things I fit around work at home in York.\n\n- 2027-06-28: Put the spare front door key in an envelope for Nisha.\n- Eye test at Bootham Opticians confirmed for 2027-07-08 at 9:20 AM.\n- 2027-07-10: Take Mum to the library sale after breakfast.\n- Ask Nisha if she still wants the little desk lamp.",
+  "june-translations.md": "# June translations\nNotes for the French-to-English jobs on my desk this month.\n\n- Send Léa the revised captions for the ceramics catalogue on 2027-06-28.\n- Keep the maker's name as printed on the bowl, even where the spelling changes.\n- 2027-06-30: Invoice Tom for the extra page of the bakery brochure.\n- Do the last read of the catalogue on paper; I keep missing doubled words on screen."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-26T18:33",
+   "block": "find-gap",
+   "level": 2,
+   "text": "What date did I book the optometrist for?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives 2027-07-08",
+     "w": 3,
+     "has": [
+      "2027-07-08"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search optometrist"
+    },
+    {
+     "call": "find date of my vision checkup"
+    },
+    {
+     "echo": "Eye test at Bootham Opticians confirmed for 2027-07-08 at 9:20 AM."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- Eye test at Bootham Opticians confirmed for 2027-07-08 at 9:20 AM.",
+  "question_word": "optometrist",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "date of my vision checkup"
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "id": "m300-067",
+ "seed": 195574855,
+ "now": "2026-06-23T15:03",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 4,
+  "length": 0,
+  "n_steps": 3,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "recipes",
+   "running",
+   "sleep",
+   "trips"
+  ]
+ },
+ "files": {
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n- sloppy joes\n  - Source: babysitter from childhood\n  - Batch cost: $92.95\n- huevos rancheros\n  - Batch cost: $108.00\n  - Last made: 2025-04-15\n  - Secret ingredient: orange zest\n- sweet potato pie\n  - Batch cost: $7.95\n  - Cookware: pizza stone\n  - Last made: 2025-10-29\n- cinnamon rolls\n  - Serves: 3\n  - Secret ingredient: preserved lemon\n  - Cookware: nonstick griddle\n- granola\n  - Occasion: back-to-school lunches\n  - Source: scout troop handout\n- falafel wraps\n  - Cookware: pressure cooker\n  - Source: cousin in San Antonio\n  - Last made: 2025-08-14\n- carrot cake\n  - Pairs with: cucumber salad\n  - Secret ingredient: roasted garlic\n- frybread\n  - Last made: 2025-02-16\n  - Source: farmers market vendor\n- deviled eggs\n  - Last made: 2026-03-28\n  - Pairs with: kimchi\n  - Secret ingredient: anchovy paste\n  - Source: stepdad's Sunday routine\n- clam linguine\n  - Secret ingredient: cocoa nibs\n  - Pairs with: sauteed kale\n  - Last made: 2025-11-27\n  - Source: old magazine clipping\n- wild rice hotdish\n  - Cookware: toaster oven tray\n  - Last made: 2024-10-13\n  - Source: video from a home cook\n- minestrone\n  - Last made: 2024-11-25\n  - Cookware: tortilla press\n  - Batch cost: $16.50\n- split pea soup\n  - Source: recipe exchange at the laundromat\n  - Serves: 2\n  - Secret ingredient: nutmeg",
+  "runs.md": "# Runs\nEvery run, with the distance.\n\n- 2026-06-13 1:25 PM: jog in the drizzle\n- 2026-06-13 5:25 PM: run in new shoes\n- 2026-06-13 9:10 PM: run after dinner\n- 2026-06-14 6:20 AM: steady run and nothing special\n- 2026-06-14 6:20 PM: run at an easy effort\n- 2026-06-15 8:30 PM: birthday miles\n- 2026-06-16 7:25 AM: run by feel\n- 2026-06-17 2:50 PM: easy miles with no watch\n- 2026-06-17 2:55 PM: short jog on sore calves\n- 2026-06-18 9:55 PM: windy run\n- 2026-06-19 1:00 PM: run on the usual route\n- 2026-06-20 10:15 AM: gentle jog after a cold\n- 2026-06-20 9:15 PM: rest-day whim run\n- 2026-06-22 7:25 AM: short jog on sore calves\n- 2026-06-22 10:15 AM: run before the storm\n- 2026-06-22 3:30 PM: slow run on tired legs\n- 2026-06-22 7:40 PM: run before the day warmed up\n- 2026-06-22 8:25 PM: run after dinner",
+  "sleep-tracker.md": "# Sleep tracker\nHours slept and what the night was like.\n\n- 2026-06-13 1:00 PM: hungry on waking, 5.5 hr\n- 2026-06-14 11:30 AM: sleep study at the clinic, 8.0 hr\n- 2026-06-14 3:55 PM: normal night, 7.0 hr\n- 2026-06-14 6:05 PM: slow start to the day, 6.5 hr\n- 2026-06-15 4:50 PM: usual bedtime, 9.0 hr\n- 2026-06-16 5:15 PM: okay sleep, 5.5 hr\n- 2026-06-17 6:40 AM: warm night, 8.5 hr\n- 2026-06-18 11:30 AM: late one again, 9.5 hr\n- 2026-06-18 12:05 PM: good sleep for once, 7.5 hr\n- 2026-06-18 1:05 PM: lights out on time, 6.5 hr\n- 2026-06-19 9:20 AM: average night, 9.5 hr\n- 2026-06-20 7:00 PM: slow start to the day, 9.5 hr\n- 2026-06-21 6:50 PM: slow to fall asleep, 7.0 hr\n- 2026-06-22 10:00 PM: usual bedtime, 9.0 hr\n- 2026-06-22 10:55 PM: awake before the alarm, 6.0 hr",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n- Labor Day weekend at the lake\n  - Leaves: November 28\n  - Staying at: cousin's guest room"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-23T15:03",
+   "block": "remove-subject",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "The user no longer wants anything kept about Labor Day weekend at the lake. All of it should go: the heading and every fact under it. Labor Day weekend at the lake is a trip in their trip notes (described in words, not by file name).",
+   "include": [
+    "Labor Day weekend at the lake"
+   ],
+   "avoid": [
+    "trip-notes.md"
+   ],
+   "fixed": false,
+   "text": "That trip is ancient history to me now, so take Labor Day weekend at the lake out of my trip notes completely, heading and every fact under it.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "the heading for Labor Day weekend at the lake is gone",
+     "w": 3,
+     "file": "trip-notes.md",
+     "heading": [
+      "Labor"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Leaves went with it",
+     "w": 2,
+     "file": "trip-notes.md",
+     "has": [
+      "Leaves",
+      "November 28"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Staying at went with it",
+     "w": 2,
+     "file": "trip-notes.md",
+     "has": [
+      "Staying at",
+      "cousin's guest room"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of trip-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "trip-notes.md",
+     "drop": [
+      [
+       "- Labor Day weekend at the lake"
+      ],
+      [
+       "- Leaves: November 28"
+      ],
+      [
+       "- Staying at: cousin's guest room"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "trip-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read trip-notes.md 4-6"
+    },
+    {
+     "call": "replace trip-notes.md 4-6"
+    },
+    {
+     "echo": "Removed Labor Day weekend at the lake from your trip notes, with everything under it."
+    }
+   ],
+   "plain": "Remove Labor Day weekend at the lake from my trip notes entirely, heading and all.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-23T15:26",
+   "block": "correct-date",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "In their sleep tracker (described in words, not by file name), the entry \"sleep study at the clinic\" is dated 2026-06-14 (June 14), and that is the wrong day. The right date is June 15 (that is 2026-06-15). The user names the entry and gives the right date. Nothing else about the entry changes.",
+   "include": [
+    "clinic",
+    [
+     "June 15",
+     "Jun 15",
+     "2026-06-15"
+    ]
+   ],
+   "avoid": [
+    "sleep-tracker.md"
+   ],
+   "fixed": false,
+   "text": "I was looking back over my dates and one is off: in my sleep tracker, move the sleep study at the clinic to June 15, since it's sitting on June 14 right now.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry is now dated 2026-06-15",
+     "w": 3,
+     "file": "sleep-tracker.md",
+     "has": [
+      "clinic",
+      "2026-06-15"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 11:30 AM",
+     "w": 2,
+     "file": "sleep-tracker.md",
+     "has": [
+      "clinic",
+      "11:30 AM",
+      "2026-06-15"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 8.0",
+     "w": 2,
+     "file": "sleep-tracker.md",
+     "has": [
+      "clinic",
+      "8.0",
+      "2026-06-15"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry is no longer dated 2026-06-14",
+     "w": 2,
+     "guard": true,
+     "file": "sleep-tracker.md",
+     "has": [
+      "clinic",
+      "2026-06-14"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of sleep-tracker.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "sleep-tracker.md",
+     "drop": [
+      [
+       "clinic",
+       "2026-06-14"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sleep-tracker.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read sleep-tracker.md 5-5"
+    },
+    {
+     "call": "replace sleep-tracker.md 5-5",
+     "body": "- 2026-06-15 11:30 AM: sleep study at the clinic, 8.0 hr"
+    },
+    {
+     "echo": "Fixed in your sleep tracker: sleep study at the clinic is now on 2026-06-15."
+    }
+   ],
+   "plain": "The sleep study at the clinic in my sleep tracker is on the wrong day. It should be June 15, not June 14.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-23T17:01",
+   "block": "log-days-ago",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "storyteller",
+   "intent": "7 days ago the user had or did this night: late-night study session (5.0 hr). They say \"7 days ago\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "study session",
+    [
+     "7 days ago",
+     "seven days ago"
+    ],
+    [
+     "5.0",
+     "5"
+    ]
+   ],
+   "avoid": [
+    "sleep-tracker.md"
+   ],
+   "fixed": false,
+   "text": "Muggy all week here and the fan barely helps. Thinking back, 7 days ago was that late-night study session. I only slept 5.0 hours that night.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "sleep-tracker.md",
+     "has": [
+      "study session"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-06-16",
+     "w": 2,
+     "file": "sleep-tracker.md",
+     "has": [
+      "study session",
+      "2026-06-16"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "sleep-tracker.md",
+     "has": [
+      "study session"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 5.0",
+     "w": 2,
+     "file": "sleep-tracker.md",
+     "has": [
+      "study session",
+      "5.0"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of sleep-tracker.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "sleep-tracker.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sleep-tracker.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 7 days"
+    },
+    {
+     "call": "append sleep-tracker.md",
+     "body": "- 2026-06-16: late-night study session, 5.0 hr"
+    },
+    {
+     "echo": "Saved to your sleep tracker: late-night study session (5.0 hr), Tuesday 2026-06-16."
+    }
+   ],
+   "plain": "7 days ago I had this, please log it: late-night study session (5.0 hr).",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  }
+ ],
+ "revision": 2
+}

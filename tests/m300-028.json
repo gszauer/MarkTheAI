@@ -1,0 +1,489 @@
+{
+ "id": "m300-028",
+ "seed": 2064884306,
+ "now": "2027-06-19T12:43",
+ "plan": {
+  "trap": "empty-files-present",
+  "voice": "rushed",
+  "start_files": 3,
+  "length": 3,
+  "n_steps": 6,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "gift-ideas",
+   "packing",
+   "reading-sessions",
+   "restaurants",
+   "subscriptions"
+  ]
+ },
+ "files": {
+  "appointment-questions.md": "# Appointment questions\nWhat to ask at the next checkup.\n\n## Medications\n- [ ] copy of last visit summary\n\n## Tests\n- [ ] bruising easily\n\n## Referrals\n- [ ] bug repellent safe for kids",
+  "gift-list.md": "# Gift list\nRunning list of gift ideas for upcoming occasions.\n\n- [ ] potted orchid\n- [x] tote bag\n- [ ] coloring book\n- [x] sticker book\n- [ ] popcorn tin\n- [x] picture frame\n- [x] multi-tool\n- [x] hand cream\n- [ ] car wash coupons\n- [ ] kite\n- [x] apron\n- [ ] nail polish set\n- [ ] flashlight\n- [ ] gloves\n- [x] throw pillow",
+  "pages-read.md": "# Pages read\nPages I read, session by session.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2027-06-01 | dent in the paperback | 22 |\n| 2027-06-01 | morning reading with coffee | 41 |\n| 2027-06-03 | prologue and first chapter | 90 |\n| 2027-06-03 | middle chapters at a good pace | 7 |\n| 2027-06-04 | another chapter down | 89 |\n| 2027-06-06 | rainy afternoon reading | 96 |\n| 2027-06-08 | reading at lunch | 29 |\n| 2027-06-09 | return to the book I set down | 83 |\n| 2027-06-11 | pages before work | 46 |\n| 2027-06-11 | half a chapter at the laundromat | 77 |\n| 2027-06-13 | introduction and preface | 35 |\n| 2027-06-14 | reading on the flight | 17 |\n| 2027-06-15 | pages in the waiting area | 18 |\n| 2027-06-15 | reading at lunch | 30 |\n| 2027-06-15 | sailing manual before the lesson | 105 |\n| 2027-06-16 | fable collection with the grandkids | 20 |\n| 2027-06-17 | quick read before the meeting | 102 |\n| 2027-06-17 | pages before work | 76 |\n| 2027-06-17 | reading aloud to the family | 108 |\n| 2027-06-17 | catch-up on the library loan | 94 |\n| 2027-06-17 | reading at the campsite | 108 |\n| 2027-06-17 | sci-fi paperback from the thrift shop | 120 |\n| 2027-06-18 | introduction and preface | 99 |\n| 2027-06-18 | reading at the campsite | 5 |",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n## satellite radio\n- Note: consider downgrading\n- Shared with: grandpa\n- Paid from: credit union savings\n- Started: 2026-07-20\n\n## telehealth membership\n- Plan: premium, four screens\n- Note: need to update the card\n\n## propane tank refills\n- Started: 2026-05-25\n- Shared with: teenage son\n- Cost: $176.99\n- Paid from: split through a payment app\n\n## woodworking magazine\n- Cost: $58.49\n- Plan: professional tier\n\n## makerspace membership\n- Renews: 2027-08-09\n- Started: 2026-08-26\n- Note: price went up in spring\n\n## snow plowing contract\n- Started: 2025-09-23\n- Note: promo expires after twelve months\n\n## genealogy records site\n- Note: decide by end of quarter\n- Cost: $99.00\n\n## vitamin refill plan\n- Shared with: coworker carpool\n- Paid from: money order",
+  "restaurants.md": "# Restaurants\nPlaces I eat out, with notes on each.\n\n## Midnight Griddle\n- Last visit: 2026-01-07\n- Phone: 555-0163\n- Typical bill: $74.49\n- Location: industrial park by the brewery\n\n## Copper Ladle\n- Location: farmers market pavilion\n- Cuisine: Polish\n\n## Sakura Bento Stop\n- Cuisine: Filipino\n- Last visit: 2026-03-13\n- Typical bill: $16.99\n\n## Wildflower Tea Room\n- Phone: 555-0173\n- Good for: watching the game\n- Usual order: crawfish boil for two\n- Location: historic square downtown\n\n## Hacienda Girasol\n- Usual order: lomo saltado\n- Cuisine: soul food\n\n## Mole Poblano House\n- Phone: 555-0141\n- Location: county highway past the grain elevator\n- Last visit: 2026-06-29\n- Good for: celebrating a promotion\n\n## Arepa Avenue\n- Cuisine: Ethiopian\n- Phone: 555-0155\n- Typical bill: $172.99\n- Good for: dog-friendly patio afternoons\n\n## Sweetgrass Supper Club\n- Usual order: chicken shawarma wrap\n- Phone: 555-0180\n- Location: upstairs over the bookstore\n- Good for: book club dinners",
+  "temp.md": "",
+  "untitled.md": "",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n- [ ] cardigan\n- [ ] travel mug\n- [ ] tank tops\n- [x] rope\n- [ ] clothesline\n- [ ] whistle\n- [ ] trekking poles\n- [x] tablet\n- [x] snacks for the drive\n- [ ] house key\n- [x] reusable tote\n- [ ] notebook and pen\n- [ ] pocket knife\n- [x] duct tape\n- [ ] guidebook\n- [ ] toothpaste\n- [ ] cotton swabs\n- [ ] wet wipes\n- [ ] t-shirts\n- [ ] wristwatch\n- [x] sweatshirt\n- [ ] itinerary\n- [ ] folding chairs\n- [x] lantern"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-19T12:43",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "rushed",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "appointment-questions.md"
+   ],
+   "fixed": false,
+   "text": "ok so it goes in with the others too, thx",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "Just add it to the rest.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-19T13:51",
+   "block": "move-item",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "rushed",
+   "intent": "The user wants this item taken off one list and put on another: cardigan. They name both files: from what-to-bring.md to gift-list.md.",
+   "include": [
+    "cardigan",
+    "gift-list.md",
+    "what-to-bring.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "cardigan: off what-to-bring.md, onto gift-list.md pls",
+   "skills": [
+    "files",
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is gone from the first list",
+     "w": 3,
+     "file": "what-to-bring.md",
+     "has": [
+      "cardigan"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "new_line",
+     "desc": "the item is on the second list",
+     "w": 3,
+     "file": "gift-list.md",
+     "has": [
+      "cardigan"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of what-to-bring.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "what-to-bring.md",
+     "drop": [
+      [
+       "cardigan"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of gift-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "gift-list.md",
+     "drop": [
+      [
+       "cardigan"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "what-to-bring.md",
+      "gift-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search cardigan"
+    },
+    {
+     "call": "read what-to-bring.md 4-4"
+    },
+    {
+     "call": "replace what-to-bring.md 4-4"
+    },
+    {
+     "call": "append gift-list.md",
+     "body": "- [ ] cardigan"
+    },
+    {
+     "echo": "Moved cardigan from your what to bring to your gift list."
+    }
+   ],
+   "plain": "Move cardigan from what-to-bring.md to gift-list.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-19T15:01",
+   "block": "which-file",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "rushed",
+   "intent": "The user asks for the name of the file that holds their list of questions for the doctor (Appointment questions: What to ask at the next checkup.) They do not know the file name. They ask where it is kept, without using the file's title.",
+   "include": [],
+   "avoid": [
+    "appointment-questions.md"
+   ],
+   "fixed": false,
+   "text": "no idea where my questions for the doctor are kept, or what that one's even called tbh",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "appointment-questions.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is appointment-questions.md."
+    }
+   ],
+   "plain": "Where do you keep my list of questions for the doctor? I mean which file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-19T15:29",
+   "block": "delete-file",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "rushed",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their restaurants: Places I eat out, with notes on each. They name the file: restaurants.md.",
+   "include": [
+    "restaurants.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "restaurants.md can go, whole file, done with it. delete pls",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "restaurants.md is gone",
+     "w": 3,
+     "file": "restaurants.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "restaurants.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete restaurants.md"
+    },
+    {
+     "echo": "Deleted restaurants.md."
+    }
+   ],
+   "plain": "Delete restaurants.md. I don't need it anymore.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-19T16:57",
+   "block": "total-range",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "rushed",
+   "intent": "The user asks for the total pages over three days in a row: 2027-06-15, 2027-06-16 and 2027-06-17, first and last day included. It is the numbers of all reading sessions on those days, added up. They give the first and the last day in words (June 15, June 17) and state no numbers. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "2027-06-15",
+     "June 15",
+     "Jun 15",
+     "Jun. 15",
+     "15 June",
+     "6/15"
+    ],
+    [
+     "2027-06-17",
+     "June 17",
+     "Jun 17",
+     "Jun. 17",
+     "17 June",
+     "6/17"
+    ]
+   ],
+   "avoid": [
+    "781",
+    "pages-read.md"
+   ],
+   "fixed": false,
+   "text": "Stuck in traffic, total gridlock, ugh. Btw how many pages did I read altogether from June 15 through June 17, pls? Curious. Ok light's green, gotta go. Sun's finally out at least, thx",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the three-day total, 781",
+     "w": 3,
+     "has": [
+      [
+       "781",
+       "781.0",
+       "781.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-06-15"
+    },
+    {
+     "call": "search 2027-06-16"
+    },
+    {
+     "call": "search 2027-06-17"
+    },
+    {
+     "call": "calc 18 + 30 + 105 + 20 + 102 + 76 + 108 + 94 + 108 + 120"
+    },
+    {
+     "echo": "From 2027-06-15 through 2027-06-17 the total in your pages read is 781 pages, from 10 reading sessions."
+    }
+   ],
+   "plain": "What's my total pages from June 15 through June 17?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-19T17:33",
+   "block": "add-fact",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "rushed",
+   "intent": "The user tells the assistant a new fact about woodworking magazine, who is already in the file renewals.md: Started: 2026-12-13.",
+   "include": [
+    "woodworking magazine",
+    "2026-12-13",
+    "renewals.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "renewals.md, woodworking magazine, new line: Started 2026-12-13, thx",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the fact",
+     "w": 3,
+     "file": "renewals.md",
+     "has": [
+      "2026-12-13"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the new fact sits under woodworking magazine",
+     "w": 2,
+     "file": "renewals.md",
+     "heading": [
+      "woodworking"
+     ],
+     "has": [
+      "2026-12-13"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "in_section",
+     "desc": "the fact is written once",
+     "w": 1,
+     "guard": true,
+     "file": "renewals.md",
+     "heading": [
+      "woodworking"
+     ],
+     "has": [
+      "Started",
+      "2026-12-13"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of renewals.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "renewals.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "renewals.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read renewals.md 20-22"
+    },
+    {
+     "call": "insert renewals.md 22",
+     "body": "- Started: 2026-12-13"
+    },
+    {
+     "echo": "Added to woodworking magazine in your renewals: Started: 2026-12-13."
+    }
+   ],
+   "plain": "New thing about woodworking magazine in renewals.md: started is 2026-12-13.",
+   "worded": true
+  }
+ ]
+}

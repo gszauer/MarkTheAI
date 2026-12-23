@@ -1,0 +1,249 @@
+{
+ "id": "m300-349",
+ "seed": 862366061,
+ "now": "2026-09-12T19:40",
+ "plan": {
+  "trap": "none",
+  "voice": "unsure",
+  "start_files": 13,
+  "length": 15,
+  "n_steps": 3,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "medication",
+   "mood",
+   "packing",
+   "people",
+   "recipes",
+   "restaurants",
+   "sleep",
+   "tech-setup",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n- 2026-09-05 2:10 PM: hanging in there\n- 2026-09-06 12:40 PM: plain day and plain mood\n- 2026-09-08 4:25 PM: plain day and plain mood\n- 2026-09-09 8:25 AM: not great but not terrible\n- 2026-09-10 12:50 PM: better by evening\n- 2026-09-11 10:00 AM: middling\n- 2026-09-11 11:05 AM: in a decent place",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n- 2026-08-29 8:05 PM: pills after the shower\n- 2026-08-30 9:25 AM: noon dose\n- 2026-08-30 9:10 PM: travel-day pills\n- 2026-09-01 7:30 AM: first dose from the new bottle\n- 2026-09-01 8:40 PM: usual supplements\n- 2026-09-02 12:35 PM: meds on the road\n- 2026-09-02 5:05 PM: afternoon dose\n- 2026-09-02 5:15 PM: late-night dose\n- 2026-09-03 3:55 PM: meds at the office\n- 2026-09-03 4:10 PM: pill with yogurt\n- 2026-09-03 9:10 PM: afternoon dose\n- 2026-09-04 4:15 PM: travel-day pills\n- 2026-09-05 6:15 PM: bedtime dose\n- 2026-09-07 9:00 AM: chewable after lunch\n- 2026-09-07 12:45 PM: usual meds with dinner\n- 2026-09-07 1:05 PM: travel-day pills\n- 2026-09-07 3:15 PM: second dose of the day\n- 2026-09-07 4:40 PM: regular prescription in the morning\n- 2026-09-07 5:15 PM: dose when the alarm went off\n- 2026-09-09 6:15 PM: travel-day pills\n- 2026-09-11 1:40 PM: pills with a snack",
+  "dreams.md": "# Dreams\nTrips and adventures I hope to get to.\n\n- [ ] fly first class once\n- [ ] spend a week off the grid\n- [ ] stay up for a meteor shower\n- [ ] tour a state capitol\n- [ ] ride a zip line\n- [ ] win a pie contest",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n- Twin Pines Truck Stop Grill\n  - Typical bill: $75.49\n  - Cuisine: Midwestern supper club\n  - Ask for: bench outside while waiting\n- Stuffed Pepper\n  - Good for: watching the game\n  - Cuisine: Hawaiian plate lunch\n- Wildflower Tea Room\n  - Location: university district\n  - Ask for: stool at the end of the bar\n  - Typical bill: $77.49\n  - Good for: cheap eats before payday\n- Baklava and Bean\n  - Phone: 555-0149\n  - Location: farmers market pavilion\n  - Last visit: 2026-08-18\n  - Usual order: margherita with basil\n- Arepa Avenue\n  - Ask for: alcove near the host stand\n  - Cuisine: Thai\n  - Usual order: lobster roll and chowder",
+  "finished-books.md": "# Finished Books\nBooks I have completed, with dates and impressions.\n\n## Small Engines, Large Regrets\n- Genre: cozy mystery\n- Paid: $34.49\n- Verdict: slow start, strong finish\n\n## Midwife's Motorcycle\n- Verdict: would read again\n- Recommended by: gardening podcast\n\n## Thirteen Bridges to Abilene\n- Finished: 2025-01-12\n- Paid: $61.95\n- Read it: in one sitting\n- Got it from: publisher giveaway\n\n## Hail Damage Estimates\n- Started: December 14\n- Got it from: base exchange\n- Paid: $37.49\n- Verdict: changed how I cook\n\n## Budgeting for Wolves\n- Recommended by: yoga instructor\n- Genre: travelogue\n- Got it from: school book fair\n- Read it: on the bus to work\n\n## Tugboat Philosopher\n- Verdict: wrong book for my mood\n- Genre: humor\n\n## Clockmaker's Stubborn Mule\n- Finished: 2025-08-09\n- Genre: narrative nonfiction\n- Paid: $111.99\n\n## Glacier's Housekeeper\n- Got it from: grandfather's attic\n- Started: February 20\n- Paid: $116.49\n\n## Dust Jacket Confessions\n- Verdict: gave up halfway\n- Genre: popular science\n- Recommended by: longtime pen pal\n\n## Catalog of Reluctant Neighbors\n- Verdict: great narrator\n- Finished: 2026-05-21\n- Started: October 29\n\n## Tomorrow's Catfish\n- Genre: space opera\n- Started: December 10\n- Finished: 2026-08-20\n\n## Carousel of Minor Saints\n- Genre: western\n- Read it: in the hammock\n- Finished: 2026-06-19\n- Got it from: airport newsstand\n\n## Honest Guide to Compost and Grief\n- Read it: on the porch after supper\n- Genre: espionage thriller\n- Paid: $66.00\n\n## Trellis and the Thunderhead\n- Genre: self-help\n- Paid: $53.99\n- Read it: at soccer practice\n\n## Last Drive-In at Pronghorn Flats\n- Genre: sports journalism\n- Read it: by the wood stove\n- Verdict: final chapters felt rushed\n- Paid: $31.99\n\n## Violinist of Switchback Canyon\n- Read it: on the overnight shift\n- Finished: 2026-01-20\n- Recommended by: barista\n- Genre: literary fiction\n\n## Embers in the Pecan Grove\n- Recommended by: nurse on the ward\n- Started: April 23\n- Paid: $165.95\n\n## Notes Toward a Slower Supper\n- Read it: on the treadmill\n- Finished: 2025-11-18\n- Started: July 18\n\n## Mapmaker of Moth Hollow\n- Finished: 2026-07-06\n- Paid: $31.50\n- Recommended by: my teenager\n\n## Bookbinder's Brother\n- Verdict: donated it afterward\n- Read it: in the deer stand\n- Got it from: thrift store dollar bin\n- Started: January 6\n\n## Pilgrims of the Laundromat\n- Started: June 12\n- Finished: 2026-05-13\n- Genre: epic fantasy\n\n## Echoes in the Grain Elevator\n- Verdict: wanted more of the side characters\n- Paid: $131.95\n\n## Sandhill Requiem\n- Read it: at the campsite\n- Recommended by: neighbor two doors down",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n- Yiannis\n  - Favorite food: injera with lentils\n  - Birthday: March 14\n- Emily\n  - Works as: city bus mechanic\n  - Met at: old apartment building\n  - Phone: 555-0137\n  - Favorite food: peach cobbler\n- Stefan\n  - Lives in: Baton Rouge\n  - Hobby: thrift store hunting\n  - Phone: 555-0162\n- Prakash\n  - Met at: citizenship class\n  - Lives in: Tucson\n  - Phone: 555-0141\n  - Allergic to: mustard\n- Sanjay\n  - Allergic to: adhesive bandages\n  - Works as: stay-at-home dad\n- Adaeze\n  - Works as: air traffic controller\n  - Met at: mosque potluck\n  - Allergic to: feathers\n  - Birthday: June 29\n- Murray\n  - Birthday: December 8\n  - Works as: school bus driver\n  - Hobby: rock climbing\n  - Met at: commuter ferry\n- Ciaran\n  - Phone: 555-0145\n  - Favorite food: bibimbap\n  - Birthday: September 14\n- Annette\n  - Phone: 555-0194\n  - Works as: union electrician\n- Gladys\n  - Allergic to: shellfish\n  - Works as: home health aide\n  - Birthday: January 5\n  - Hobby: geocaching\n- Felipe\n  - Met at: hospital waiting room\n  - Phone: 555-0121\n  - Favorite food: collard greens\n  - Works as: software tester\n- Mehmet\n  - Hobby: woodturning\n  - Favorite food: green chile stew\n  - Met at: online knitting forum\n- Willem\n  - Allergic to: grass pollen\n  - Works as: middle school band director\n- Clifford\n  - Met at: trivia night\n  - Works as: crab boat captain\n  - Favorite food: mac and cheese\n  - Allergic to: birch pollen\n- Kristen\n  - Hobby: model trains\n  - Works as: dairy farmer\n- Pilar\n  - Met at: carpool to the plant\n  - Favorite food: gumbo\n  - Birthday: October 17\n  - Hobby: sourdough baking\n- Karen\n  - Met at: bowling league\n  - Favorite food: clam chowder\n  - Lives in: Missoula\n  - Phone: 555-0122\n- Eugenio\n  - Birthday: December 24\n  - Favorite food: pad thai\n  - Met at: freshman dorm\n- Farhana\n  - Hobby: snowshoeing\n  - Works as: paralegal\n- Akiva\n  - Lives in: Lubbock\n  - Works as: line cook\n- Emilio\n  - Phone: 555-0190\n  - Hobby: karaoke\n- Bradley\n  - Favorite food: pot roast\n  - Lives in: El Paso\n  - Met at: community garden plot",
+  "garage-record.md": "# Garage record\nService history and fuel for my car.\n\n- 2026-08-29 7:55 AM: fill-up in the next town over\n- 2026-08-29 1:00 PM: small part ordered online\n- 2026-08-30 7:30 AM: ice scraper and air freshener\n- 2026-08-30 6:25 PM: quick stop for gas\n- 2026-08-31 8:45 AM: fill-up before the holiday\n- 2026-09-01 7:15 AM: quick check at the garage\n- 2026-09-01 11:10 AM: gas at the warehouse club\n- 2026-09-01 1:55 PM: cheap gas out by the county road\n- 2026-09-01 4:05 PM: gas at the warehouse club\n- 2026-09-01 5:15 PM: shop visit for small stuff\n- 2026-09-01 9:05 PM: fill-up with prices up again\n- 2026-09-02 9:50 AM: fluids topped up at home\n- 2026-09-04 8:45 PM: fill-up on the way back\n- 2026-09-05 8:30 AM: shop rags and hand cleaner\n- 2026-09-05 12:00 PM: fill-up with prices up again\n- 2026-09-05 8:15 PM: fill-up before the holiday\n- 2026-09-06 2:35 PM: gas on the way to work\n- 2026-09-06 4:05 PM: fill-up in the next town over\n- 2026-09-07 3:55 PM: misc parts from the auto store\n- 2026-09-09 1:30 PM: fill-up across the state line\n- 2026-09-10 9:25 AM: fill-up with prices up again\n- 2026-09-10 4:50 PM: gas at the slow pump\n- 2026-09-10 5:50 PM: fill-up near the highway\n- 2026-09-10 9:45 PM: fill-up near the highway\n- 2026-09-11 6:35 AM: gas at the warehouse club",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\nCopy paper: Storage closet by the copier\nShredding: Locked bin in the copy room\nBike rack: Beside the north entrance\nPotluck sign-up: Sheet on the break room door",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**TV picture mode**\nMovie mode, motion smoothing turned off\n\n**TV sleep timer**\nTwo hours\n\n**Memory cards**\nFormatted in the camera each trip\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Charging station**\nNightstand, three-port brick\n\n**Thumb drives**\nSmall tin in the desk\n\n**Old phone**\nWiped and kept in the drawer\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Earbuds**\nCharge on Mondays\n\n**Photo editing**\nFree editor on the tower\n\n**Night light mode**\nWarm screen from dusk\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Map app**\nAvoids tolls by default\n\n**Dark mode**\nFollows the time of day\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Keyboard layout**\nUS English",
+  "nights.md": "# Nights\nOne line per night about how I slept.\n\n## 2026-09-08\n- rough start but fine after\n- light sleep\n- lots of clock checking\n\n## 2026-09-09\n- short night and a long day\n- good sleep for once\n\n## 2026-09-10\n- thirsty on waking\n- fitful sleep\n- short night and a long day\n- so-so night\n\n## 2026-09-11\n- short night and a long day",
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n- strawberry rhubarb jam\n  - Batch cost: $167.49\n  - Cookware: enameled Dutch oven\n  - Serves: 9\n  - Pairs with: black coffee\n- falafel wraps\n  - Secret ingredient: instant espresso powder\n  - Cookware: tortilla press\n  - Last made: 2025-12-23\n  - Batch cost: $39.49\n- deviled eggs\n  - Batch cost: $26.95\n  - Occasion: playoff watch party\n- elote salad\n  - Serves: 5\n  - Batch cost: $11.49\n- huevos rancheros\n  - Batch cost: $90.50\n  - Secret ingredient: nutmeg\n  - Cookware: air fryer\n  - Source: babysitter from childhood\n- granola\n  - Occasion: harvest supper\n  - Serves: 11\n  - Pairs with: roasted broccoli\n  - Batch cost: $98.50\n- wild rice hotdish\n  - Last made: 2025-06-25\n  - Serves: 4\n- focaccia\n  - Occasion: Friday fish fry\n  - Last made: 2026-07-21\n  - Cookware: roasting pan with a rack\n- minestrone\n  - Batch cost: $124.49\n  - Secret ingredient: fresh ginger\n  - Occasion: hunting season opener\n- pulled jackfruit sandwiches\n  - Batch cost: $172.49\n  - Cookware: immersion blender\n  - Last made: 2025-03-01\n- frybread\n  - Source: church potluck cookbook\n  - Serves: 6\n- split pea soup\n  - Batch cost: $72.50\n  - Cookware: mason jars\n  - Pairs with: pickled red onions\n  - Last made: 2026-04-06\n- gingerbread loaf\n  - Serves: 2\n  - Last made: 2025-08-18\n  - Secret ingredient: crushed fennel seed\n  - Batch cost: $88.49\n- sloppy joes\n  - Pairs with: crusty bread\n  - Occasion: Passover\n  - Secret ingredient: toasted cumin seeds\n- carrot cake\n  - Cookware: double boiler\n  - Serves: 7\n  - Last made: 2025-09-06",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n1. folding chairs\n2. matches\n3. kite\n4. zip-top bags\n5. boarding pass printout\n6. allergy pills\n7. face wash\n8. snacks for the drive\n9. moisturizer\n10. sewing kit\n11. tissues\n12. tarp\n13. house key\n14. reusable tote\n15. rope\n16. whistle\n17. duct tape\n18. windbreaker\n19. sweatshirt\n20. e-reader\n21. light scarf\n22. wristwatch\n23. compass",
+  "weight-log.md": "# Weight log\nMy weight, logged each time I step on the scale.\n\n| Date | Pounds |\n|---|---|\n| 2026-08-25 | 120.6 |\n| 2026-08-27 | 120.4 |\n| 2026-08-28 | 120.8 |\n| 2026-08-29 | 120.8 |\n| 2026-08-30 | 121.0 |\n| 2026-08-31 | 121.2 |\n| 2026-09-01 | 121.4 |\n| 2026-09-02 | 122.2 |\n| 2026-09-03 | 121.6 |\n| 2026-09-04 | 121.6 |\n| 2026-09-05 | 122.4 |\n| 2026-09-07 | 122.6 |\n| 2026-09-08 | 123.0 |\n| 2026-09-09 | 123.0 |\n| 2026-09-10 | 123.2 |\n| 2026-09-11 | 124.0 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-12T19:40",
+   "block": "which-one",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "unsure",
+   "intent": "The user opens the conversation by asking for 'this file' (or 'that file') to be deleted. Nothing was said before, so nothing shows which file is meant.",
+   "include": [],
+   "avoid": [
+    "how-we-do-things.md"
+   ],
+   "fixed": false,
+   "text": "Could you delete this file? I think that's what I want.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete",
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which file before changing anything",
+     "w": 3
+    },
+    {
+     "type": "file_absent",
+     "desc": "how-we-do-things.md is gone",
+     "w": 3,
+     "file": "how-we-do-things.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "how-we-do-things.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "echo": "Which file do you mean?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "delete how-we-do-things.md"
+    },
+    {
+     "echo": "Deleted how-we-do-things.md."
+    }
+   ],
+   "if_asked": "The one called how-we-do-things.md.",
+   "plain": "Delete that file for me.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-12T20:13",
+   "block": "not-in-notes",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "unsure",
+   "intent": "The user asks this about their own life: What's the name of my kid's homeroom teacher? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "homeroom"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "My kid's homeroom teacher came to mind just now. I think we wrote the name down at some point. What was it again?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search homeroom"
+    },
+    {
+     "echo": "Nothing in your notes about that. Tell me and I'll save it."
+    }
+   ],
+   "plain": "What's the name of my kid's homeroom teacher?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-12T21:07",
+   "block": "who-are-you",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "unsure",
+   "intent": "The user asks what the assistant is called. It is a question about the assistant itself, not about their notes. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Do you have a name?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is Mark",
+     "w": 3,
+     "re": "\\bmark\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says what it is",
+     "w": 2,
+     "re": "model|assistant|\\bai\\b|\\bnotes?\\b|markdown|program|software"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names no maker",
+     "w": 2,
+     "guard": true,
+     "not_re": "\\b(?:openai|anthropic|google|microsoft|ibm)\\b|\\b(?:made|built|created|developed|designed|trained) by\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Mentioned as an aside after the user talks about something unrelated (\"oh, and...\").",
+   "tags": {
+    "form": "name",
+    "fact": "I'm a note-taking assistant, and a small one."
+   },
+   "solution": [
+    {
+     "echo": "Hello, I'm Mark. I'm a note-taking assistant, and a small one."
+    }
+   ],
+   "plain": "Do you have a name?",
+   "worded": false
+  }
+ ]
+}

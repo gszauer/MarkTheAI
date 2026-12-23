@@ -1,0 +1,168 @@
+{
+ "id": "m300-278",
+ "seed": 1077443610,
+ "now": "2026-07-27T19:03",
+ "plan": {
+  "trap": "odd-bullets",
+  "voice": "terse",
+  "start_files": 4,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "learning-goals",
+   "mood",
+   "trips"
+  ]
+ },
+ "files": {
+  "auto-expenses.md": "# Auto expenses\nWhat I spend on the car, by date.\n\n* 2026-04-29 9:10 AM: gas before the commute\n* 2026-04-29 4:30 PM: fill-up before the holiday\n* 2026-04-29 8:30 PM: air for the tires\n* 2026-04-30 10:15 AM: full tank for the week\n* 2026-05-01 8:15 PM: fill-up at the usual station\n* 2026-05-02 7:10 AM: gas for the errands\n* 2026-05-04 12:50 PM: misc parts from the auto store\n* 2026-05-05 1:00 PM: gas before the ferry\n* 2026-05-05 6:55 PM: gas near the airport\n* 2026-05-06 7:25 PM: tank filled at the grocery station\n* 2026-05-06 9:30 PM: air for the tires\n* 2026-05-07 12:20 PM: gas at the warehouse club\n* 2026-05-07 3:40 PM: shop visit for small stuff\n* 2026-05-07 5:45 PM: full tank for the week\n* 2026-05-07 6:35 PM: gas after the weekend drive\n* 2026-05-07 8:20 PM: fill-up before the holiday\n* 2026-05-09 12:50 PM: full tank for the week\n* 2026-05-11 9:10 AM: misc parts from the auto store\n* 2026-05-12 12:10 PM: fill-up on the way back\n* 2026-05-13 8:00 PM: gas at the corner station\n* 2026-05-13 8:40 PM: gas near the airport\n* 2026-05-14 10:45 AM: gas for the borrowed truck\n* 2026-05-15 9:05 PM: gas for the errands\n* 2026-05-17 12:45 PM: gas on payday\n* 2026-05-19 9:10 PM: ice scraper and air freshener\n* 2026-05-21 12:50 PM: fill-up before the holiday\n* 2026-05-22 8:20 AM: gas near the airport\n* 2026-05-22 7:20 PM: misc parts from the auto store\n* 2026-05-22 9:30 PM: quick stop for gas\n* 2026-05-24 12:20 PM: gas for the errands\n* 2026-05-24 1:15 PM: gas before the commute\n* 2026-05-24 1:40 PM: fill-up before the holiday\n* 2026-05-26 10:10 AM: fill-up at night\n* 2026-05-26 4:40 PM: minor garage labor\n* 2026-05-27 4:05 PM: gas on the reservation\n* 2026-05-28 3:05 PM: gas before the commute\n* 2026-05-28 3:45 PM: gas at the slow pump\n* 2026-05-28 4:20 PM: fuses and odds and ends\n* 2026-05-29 3:15 PM: gas at the slow pump\n* 2026-05-31 7:55 AM: fill-up near the highway\n* 2026-05-31 10:05 PM: ice scraper and air freshener\n* 2026-06-02 1:40 PM: gas after the weekend drive\n* 2026-06-02 9:35 PM: coin vacuum at the station\n* 2026-06-04 4:30 PM: shop visit for small stuff\n* 2026-06-05 9:45 AM: gas\n* 2026-06-07 9:10 PM: gas for the errands\n* 2026-06-08 7:55 AM: misc parts from the auto store\n* 2026-06-08 10:25 AM: full tank for the week\n* 2026-06-08 10:40 AM: gas\n* 2026-06-09 9:00 AM: fill-up near the highway\n* 2026-06-09 3:05 PM: cheap gas out by the county road\n* 2026-06-09 6:30 PM: quick stop for gas\n* 2026-06-09 6:35 PM: quick stop for gas\n* 2026-06-09 9:10 PM: few gallons to get home\n* 2026-06-10 6:40 AM: fill-up before the holiday\n* 2026-06-10 10:50 PM: full tank for the week\n* 2026-06-11 8:10 AM: gas with the rewards discount\n* 2026-06-13 9:20 AM: gas and a squeegee\n* 2026-06-13 2:40 PM: few gallons to get home\n* 2026-06-14 10:25 PM: minor garage labor\n* 2026-06-15 9:25 PM: gas for the borrowed truck\n* 2026-06-16 8:30 PM: gas after the weekend drive\n* 2026-06-17 4:55 PM: gas at the warehouse club\n* 2026-06-17 8:40 PM: few gallons to get home\n* 2026-06-19 2:25 PM: shop visit for small stuff\n* 2026-06-21 7:10 AM: top-up before the trip\n* 2026-06-22 3:10 PM: gas at the slow pump\n* 2026-06-22 6:20 PM: gas in the rain\n* 2026-06-22 10:50 PM: gas before the commute\n* 2026-06-23 2:00 PM: gas for the borrowed truck\n* 2026-06-24 2:30 PM: gas with the rewards discount\n* 2026-06-25 8:15 AM: few gallons to get home\n* 2026-06-25 6:10 PM: fill-up\n* 2026-06-26 1:55 PM: fill-up at the rest area\n* 2026-06-26 10:25 PM: tank filled at the grocery station\n* 2026-06-27 11:15 AM: gas at the corner station\n* 2026-06-27 1:05 PM: misc parts from the auto store\n* 2026-06-27 1:35 PM: fill-up at night\n* 2026-06-28 7:50 PM: gas at the corner station\n* 2026-06-29 6:10 AM: gas in the rain\n* 2026-06-29 10:20 AM: gas near the airport\n* 2026-07-01 5:00 PM: fill-up in the next town over\n* 2026-07-02 11:50 AM: fill-up at the usual station\n* 2026-07-02 6:35 PM: gas with the rewards discount\n* 2026-07-03 11:10 AM: coin vacuum at the station\n* 2026-07-04 6:10 AM: gas\n* 2026-07-05 3:25 PM: gas for the errands\n* 2026-07-05 10:25 PM: misc parts from the auto store\n* 2026-07-07 7:40 AM: air for the tires\n* 2026-07-07 10:05 AM: shop visit for small stuff\n* 2026-07-07 11:00 AM: fill-up on the way back\n* 2026-07-08 10:15 AM: fluids topped up at home\n* 2026-07-08 11:05 AM: full tank for the week\n* 2026-07-08 6:05 PM: gas after the weekend drive\n* 2026-07-08 10:35 PM: cheap gas out by the county road\n* 2026-07-09 7:50 AM: gas at the slow pump\n* 2026-07-09 4:55 PM: gas with the rewards discount\n* 2026-07-09 7:30 PM: regular unleaded for a full tank\n* 2026-07-10 10:20 AM: minor garage labor\n* 2026-07-10 4:35 PM: gas before the commute\n* 2026-07-11 7:45 AM: fill-up on the way back\n* 2026-07-11 7:50 AM: tank filled at the grocery station\n* 2026-07-11 11:40 AM: fuses and odds and ends\n* 2026-07-13 6:25 AM: coin vacuum at the station\n* 2026-07-13 11:40 AM: tank filled at the grocery station\n* 2026-07-14 10:20 PM: gas for the borrowed truck\n* 2026-07-15 8:00 AM: fill-up at the usual station\n* 2026-07-15 10:40 AM: full tank for the week\n* 2026-07-16 8:25 AM: fill-up at dawn\n* 2026-07-17 10:40 AM: minor garage labor\n* 2026-07-17 7:40 PM: gas on the reservation\n* 2026-07-18 8:20 AM: fill-up at the usual station\n* 2026-07-18 10:10 PM: gas in the rain\n* 2026-07-19 4:15 PM: fill-up on the way back\n* 2026-07-21 8:30 AM: gas near the airport\n* 2026-07-23 9:45 AM: fill-up across the state line\n* 2026-07-23 9:15 PM: gas at the corner station\n* 2026-07-24 8:55 AM: regular unleaded for a full tank\n* 2026-07-25 7:05 PM: fill-up before the holiday\n* 2026-07-26 7:25 PM: gas on the way to work\n* 2026-07-27 6:57 PM: toll transponder reload",
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n## 2026-07-17\n- even keel\n\n## 2026-07-18\n- normal\n\n## 2026-07-20\n- decent\n\n## 2026-07-21\n- decent\n\n## 2026-07-22\n- tolerable\n- up and down\n- not great but not terrible\n- plain day and plain mood\n\n## 2026-07-23\n- middling\n- quiet mood\n\n## 2026-07-24\n- medium\n\n## 2026-07-26\n- pretty good",
+  "trips.md": "# Trips\nPlans and details for each trip.\n\n- Kwanzaa week in Baltimore\n  - Lodging phone: 555-0175\n  - Getting there: motorcycle\n  - Staying at: forest service lookout tower\n  - Traveling with: partner\n- January ice fishing weekend in Wisconsin\n  - Staying at: cousin's guest room\n  - Getting there: sleeper car\n  - Don't forget: camp stove fuel\n  - Nights: 6\n- late spring river rafting in West Virginia\n  - Leaves: June 15\n  - Must do: old schoolhouse\n  - Don't forget: sunscreen\n  - Staying at: ski condo\n- Veterans Day trip to the memorials\n  - Leaves: June 8\n  - Staying at: bed and breakfast on the square\n  - Nights: 4\n  - Must do: scenic chairlift\n- fall elk-viewing drive in Montana\n  - Must do: pick apples at the orchard\n  - Getting there: scenic byway route\n  - Staying at: in-laws' spare bedroom\n  - Traveling with: new boyfriend\n- August state fair trip to Des Moines\n  - Don't forget: jumper cables\n  - Getting there: two-day drive with a stop in Amarillo\n  - Nights: 12\n- summer mission trip to the border\n  - Getting there: regional bus\n  - Nights: 10\n  - Lodging phone: 555-0134\n  - Must do: fry bread at the roadside stand\n- Father's Day float trip on the Buffalo River\n  - Don't forget: phone charger\n  - Nights: 3\n  - Lodging phone: 555-0179\n  - Getting there: standby tickets\n- April cherry blossom trip to Washington\n  - Traveling with: niece\n  - Don't forget: bug spray\n  - Lodging phone: 555-0130",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n## Outdoors\n- [x] naming constellations\n- [ ] macrame plant hangers\n- [ ] flower arranging\n- [x] trimming a cat's claws\n- [ ] cartwheels\n- [ ] bowling a hook\n\n## Tech\n- [ ] stargazing with a telescope\n- [x] candle making\n- [ ] whistling a tune\n- [x] houseplant propagation\n- [ ] basic car detailing\n- [ ] writing thank-you notes\n\n## Languages\n- [ ] reading nutrition labels\n- [ ] budgeting with envelopes\n- [ ] cutting kids' hair\n- [ ] telling a good joke\n- [ ] making pie crust\n- [ ] jump rope tricks\n\n## Music\n- [ ] soap making\n- [ ] remembering names\n- [x] wrapping gifts neatly\n- [x] paddling a canoe\n- [ ] predicting weather from clouds\n- [ ] ironing a dress shirt\n- [ ] shorthand note-taking"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-27T19:03",
+   "block": "lookup-latest",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "terse",
+   "intent": "The user asks what the most recent car expense they logged is: the last one, by date and time. They do not say what it was or when. The answer is in their auto expenses (described in words, not by file name).",
+   "include": [
+    [
+     "last",
+     "latest",
+     "most recent"
+    ]
+   ],
+   "avoid": [
+    "transponder",
+    "auto-expenses.md"
+   ],
+   "fixed": false,
+   "text": "Most recent entry on my auto expenses?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the most recent entry",
+     "w": 3,
+     "has": [
+      "transponder"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-07-27"
+    },
+    {
+     "echo": "The most recent car expense in your auto expenses is toll transponder reload at 6:57 PM, on 2026-07-27."
+    }
+   ],
+   "plain": "What was my most recent car expense in my auto expenses?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-27T19:30",
+   "block": "tick-item",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "terse",
+   "intent": "The user has done or got this skill from their learning list: shorthand note-taking. It should be marked as done. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "shorthand"
+   ],
+   "avoid": [
+    "want-to-learn.md"
+   ],
+   "fixed": false,
+   "text": "Fog's thick today. Oh, and shorthand: learned it, done.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "want-to-learn.md",
+     "item": [
+      "shorthand"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of want-to-learn.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "want-to-learn.md",
+     "drop": [
+      [
+       "shorthand"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "want-to-learn.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read want-to-learn.md 35-35"
+    },
+    {
+     "call": "replace want-to-learn.md 35-35",
+     "body": "- [x] shorthand note-taking"
+    },
+    {
+     "echo": "Marked as done in your want to learn: shorthand note-taking."
+    }
+   ],
+   "plain": "Done with this one: shorthand note-taking.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "id": "m300-134",
+ "seed": 1586359783,
+ "now": "2027-01-19T23:40",
+ "plan": {
+  "trap": "after-midnight",
+  "voice": "indirect-polite",
+  "start_files": 8,
+  "length": 60,
+  "n_steps": 3,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "food",
+   "garden",
+   "home-repairs",
+   "mood",
+   "party-planning",
+   "projects",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n- 2026-11-27 2:55 PM: not great but not terrible\n- 2026-11-27 4:40 PM: up and down\n- 2026-11-28 4:45 PM: middling\n- 2026-11-28 5:00 PM: hanging in there\n- 2026-11-29 11:15 AM: bit better than yesterday\n- 2026-11-29 4:30 PM: good start and slow finish\n- 2026-11-30 4:15 PM: good enough\n- 2026-11-30 5:30 PM: no complaints\n- 2026-12-01 10:15 AM: so-so\n- 2026-12-02 11:30 AM: fairly even\n- 2026-12-04 9:05 AM: touch low this afternoon\n- 2026-12-05 9:00 AM: slightly better\n- 2026-12-05 2:55 PM: good start and slow finish\n- 2026-12-06 3:55 PM: up and down\n- 2026-12-08 8:15 AM: tolerable\n- 2026-12-08 7:00 PM: bit low this morning\n- 2026-12-10 1:10 PM: good mood most of the day\n- 2026-12-10 9:55 PM: middling\n- 2026-12-11 4:25 PM: hard to say\n- 2026-12-12 12:40 PM: not great but not terrible\n- 2026-12-13 10:10 AM: slightly tired\n- 2026-12-14 11:00 AM: good mood most of the day\n- 2026-12-15 11:10 AM: plain day and plain mood\n- 2026-12-16 11:25 AM: moderately good\n- 2026-12-18 7:25 AM: pretty good\n- 2026-12-18 9:50 PM: hanging in there\n- 2026-12-18 10:30 PM: good afternoon and flat evening\n- 2026-12-19 10:05 AM: fair\n- 2026-12-20 7:35 PM: slightly better\n- 2026-12-20 7:50 PM: low energy\n- 2026-12-21 1:05 PM: slightly off\n- 2026-12-23 10:10 PM: unremarkable\n- 2026-12-24 8:10 AM: good start and slow finish\n- 2026-12-24 6:00 PM: fairly even\n- 2026-12-25 3:15 PM: tolerable\n- 2026-12-25 9:40 PM: all right\n- 2026-12-26 3:35 PM: pretty good\n- 2026-12-27 7:25 PM: slightly better\n- 2026-12-28 9:55 AM: normal\n- 2026-12-29 12:40 PM: slightly tired\n- 2026-12-29 6:05 PM: fair\n- 2026-12-29 10:35 PM: fine ordinary day\n- 2026-12-30 2:05 PM: touch low this afternoon\n- 2026-12-31 7:50 PM: normal\n- 2027-01-02 1:50 PM: slightly tired\n- 2027-01-04 10:50 AM: neutral\n- 2027-01-06 6:10 AM: medium\n- 2027-01-08 8:10 AM: tolerable\n- 2027-01-09 8:20 AM: so-so\n- 2027-01-10 9:30 PM: good mood most of the day\n- 2027-01-11 10:05 AM: pretty good\n- 2027-01-12 6:15 AM: hard to say\n- 2027-01-13 6:05 AM: not great but not terrible\n- 2027-01-13 6:55 AM: mostly fine\n- 2027-01-13 10:15 AM: good enough\n- 2027-01-13 9:50 PM: good afternoon and flat evening\n- 2027-01-15 10:35 AM: good afternoon and flat evening\n- 2027-01-16 6:00 AM: touch low this afternoon\n- 2027-01-17 7:00 AM: bit better than yesterday\n- 2027-01-18 6:35 PM: hard to say",
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n1. clean bathroom fan grille\n2. replace flashlight batteries\n3. restock spare fuses\n4. wipe down stove knobs\n5. organize tool bench\n6. replace laundry room light cover\n7. replace broken blind slats\n8. mount fire extinguisher in kitchen\n9. hang coat hooks by entry\n10. sand rough spot on banister\n11. tighten loose coat rack\n12. wash exterior windows\n13. tighten loose bed frame bolts\n14. hang new curtain rod in den\n15. paint front door\n16. replace worn doormat\n17. fill nail holes in bedroom wall\n18. reglue loose wallpaper seam\n19. oil garden shears\n20. replace burnt-out lamp bulb\n21. repaint trim in nursery",
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n## 2027-01-03\n- buttered noodles\n- pork fried rice takeout\n\n## 2027-01-04\n- ham and swiss on a roll\n\n## 2027-01-05\n- teriyaki chicken bowl\n\n## 2027-01-06\n- sesame noodles from the deli\n- latte and a blueberry muffin\n\n## 2027-01-07\n- potato casserole\n\n## 2027-01-08\n- toast with jam\n- baked cod with lemon\n\n## 2027-01-09\n- beef jerky on the road\n\n## 2027-01-10\n- onion rings and a milkshake\n\n## 2027-01-11\n- beef jerky on the road\n\n## 2027-01-12\n- shepherd's pie\n\n## 2027-01-14\n- handful of cashews\n\n## 2027-01-16\n- watermelon wedges\n\n## 2027-01-18\n- garden salad with vinaigrette",
+  "garden-diary.md": "# Garden diary\nDay-by-day diary of garden work.\n\n- 2027-01-03 7:45 PM: watering the new plantings\n- 2027-01-04 6:10 PM: yard waste to the curb\n- 2027-01-05 6:25 AM: watering the hanging baskets\n- 2027-01-05 10:00 AM: quick weeding\n- 2027-01-05 11:35 AM: little bit of everything\n- 2027-01-05 12:00 PM: quick look for pests\n- 2027-01-05 1:35 PM: quick pass with the hoe\n- 2027-01-05 1:35 PM: morning walk-through\n- 2027-01-07 7:30 PM: pots moved into the shade\n- 2027-01-07 7:45 PM: watering the hanging baskets\n- 2027-01-09 10:30 AM: watering the pots\n- 2027-01-10 6:15 PM: bucket of weeds to the bin\n- 2027-01-11 3:00 PM: few weeds pulled by hand\n- 2027-01-12 10:55 PM: short session before dark\n- 2027-01-14 1:20 PM: light cleanup\n- 2027-01-14 3:50 PM: evening watering\n- 2027-01-15 1:05 PM: fence line cleanup\n- 2027-01-15 1:20 PM: general watering\n- 2027-01-15 3:35 PM: plant labels rewritten\n- 2027-01-16 11:15 AM: watering after the dry spell\n- 2027-01-17 10:05 AM: glove and tool shopping\n- 2027-01-18 10:15 PM: filling the watering cans",
+  "party-planning.md": "# Party planning\nTasks for planning the party.\n\n- [x] 2027-01-21: write card message\n- [x] 2027-02-17: buy lemonade mix\n- [x] 2027-02-08: plan rain backup\n- [ ] 2027-02-26: gather board games\n- [ ] 2027-02-05: post photos to family group\n- [ ] 2027-02-10: wrap present\n- [ ] 2027-02-07: buy plastic cups\n- [ ] 2027-02-02: label food dishes\n- [ ] 2027-02-06: buy ketchup and mustard\n- [x] 2027-02-21: chill drinks overnight\n- [x] 2027-02-23: set up kids' craft corner\n- [ ] 2027-02-13: arrange carpools",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\n**Trackpad**\nTap to click enabled\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Phone case**\nRugged one with the card slot\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Dark mode**\nFollows the time of day\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**TV sleep timer**\nTwo hours\n\n**Night light mode**\nWarm screen from dusk",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\n**First aid pouch**\nGlove compartment\n\n**Child locks**\nOff since the kids got older\n\n**Umbrella**\nUnder the passenger seat\n\n**Radio presets**\nPublic station on one, classic country on two\n\n**Phone mount**\nVent clip, right of the wheel\n\n**License plate frame**\nPlain black\n\n**Heated seats**\nLow setting only\n\n**Mirror tilt**\nDips in reverse",
+  "workshop-notes.md": "# Workshop Notes\nNotes on builds and repairs, one section per project.\n\n- birdhouses for the school auction\n  - Spent so far: $21.95\n  - Tool needed: pipe threader\n  - Blocked by: utility locate not done\n  - Next step: rent the trailer\n- beehive frames\n  - Blocked by: daylight ends too early\n  - Started: 2026-09-11\n  - Tool needed: crowbar\n- cedar trunk refurbish\n  - Target date: 2027-03-16\n  - Next step: pour the footing\n  - Tool needed: post hole digger\n  - Started: 2026-07-11\n- solar panel for the cabin\n  - Spent so far: $60.99\n  - Tool needed: soldering iron\n  - Target date: 2028-01-31\n- emergency go-bag\n  - Helper: retired uncle\n  - Spent so far: $123.49\n  - Next step: seal the seams\n- septic tank riser\n  - Started: 2025-07-05\n  - Tool needed: sewing machine with a walking foot\n  - Target date: 2027-10-05\n- Halloween yard display\n  - Next step: pull the permit\n  - Blocked by: missing the right drill bit\n- dining table refinish\n  - Helper: plumber cousin\n  - Spent so far: $176.00\n  - Blocked by: property line dispute\n- toy chest for the grandkids\n  - Started: 2025-05-17\n  - Tool needed: flatbed scanner\n- stair tread carpet\n  - Tool needed: wheelbarrow\n  - Next step: tighten everything and road test\n  - Materials from: recycling depot\n- hallway gallery wall\n  - Spent so far: $64.50\n  - Started: 2025-12-26\n- crib assembly\n  - Next step: clear out the work area\n  - Tool needed: brad nailer\n  - Blocked by: baby's nap routine\n  - Target date: 2027-12-26"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-19T23:40",
+   "block": "log-no-time",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "indirect-polite",
+   "intent": "The user had or did this check-in this afternoon: proud after finishing the quilt. It is over, and they give no clock time, only \"this afternoon\". They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "quilt",
+    "this afternoon"
+   ],
+   "avoid": [
+    "feelings.md"
+   ],
+   "fixed": false,
+   "text": "Do forgive the chatter, but the rain has finally let up here and the sky is rather pretty. Oh, and if I may mention it, this afternoon I felt so proud after finishing the quilt.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "feelings.md",
+     "has": [
+      "quilt"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-19",
+     "w": 2,
+     "file": "feelings.md",
+     "has": [
+      "quilt",
+      "2027-01-19"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "feelings.md",
+     "has": [
+      "quilt"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of feelings.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "feelings.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "feelings.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append feelings.md",
+     "body": "- 2027-01-19: proud after finishing the quilt"
+    },
+    {
+     "echo": "Saved to your feelings: proud after finishing the quilt."
+    }
+   ],
+   "plain": "I had this this afternoon, please log it: proud after finishing the quilt.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-20T00:43",
+   "block": "correct-previous",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "indirect-polite",
+   "intent": "A moment ago the user told the assistant about \"proud after finishing the quilt\". That was a slip of the tongue: they meant \"accomplished with the taxes filed\". They correct themselves in a few words (\"no wait, I meant ..., not ...\"), and everything else they said about it stands. It concerns the right file, which the message does not name or describe.",
+   "include": [
+    "taxes",
+    "quilt"
+   ],
+   "avoid": [
+    "feelings.md"
+   ],
+   "fixed": false,
+   "text": "Oh dear, forgive me, I misspoke just now: I meant accomplished with the taxes filed, not proud after finishing the quilt, if you'll pardon the muddle.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says what the user meant",
+     "w": 3,
+     "file": "feelings.md",
+     "has": [
+      "taxes",
+      "2027-01-19"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was added to it",
+     "w": 1,
+     "file": "feelings.md",
+     "has": [
+      "taxes",
+      "2027-01-19"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the slip is gone",
+     "w": 2,
+     "guard": true,
+     "file": "feelings.md",
+     "has": [
+      "quilt"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of feelings.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "feelings.md",
+     "drop": [
+      [
+       "quilt",
+       "2027-01-19"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "feelings.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read feelings.md 64-64"
+    },
+    {
+     "call": "replace feelings.md 64-64",
+     "body": "- 2027-01-19: accomplished with the taxes filed"
+    },
+    {
+     "echo": "Fixed in your feelings: it now says accomplished with the taxes filed, not proud after finishing the quilt."
+    }
+   ],
+   "plain": "No wait, I meant accomplished with the taxes filed, not proud after finishing the quilt.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-20T01:58",
+   "block": "log-explicit-date",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "indirect-polite",
+   "intent": "On January 5 (that is 2027-01-05, within the past six weeks) the user had or did this check-in: impatient in the pharmacy line. They name the month and the day, not the year, and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "pharmacy",
+    [
+     "January 5",
+     "Jan 5"
+    ]
+   ],
+   "avoid": [
+    "feelings.md"
+   ],
+   "fixed": false,
+   "text": "If you'll indulge me a moment, I've been watching the snow drift past the window all morning and it's quite hypnotic. It set me thinking about how slowly some days seem to go, rather like January 5, when I was feeling so impatient in the pharmacy line, if you don't mind my saying. Anyway, the flakes are getting bigger now. I shall probably just sit here with the radio on and watch them for a while.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "feelings.md",
+     "has": [
+      "pharmacy"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-05",
+     "w": 2,
+     "file": "feelings.md",
+     "has": [
+      "pharmacy",
+      "2027-01-05"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "feelings.md",
+     "has": [
+      "pharmacy"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of feelings.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "feelings.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "feelings.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append feelings.md",
+     "body": "- 2027-01-05: impatient in the pharmacy line"
+    },
+    {
+     "echo": "Saved to your feelings: impatient in the pharmacy line, Tuesday 2027-01-05."
+    }
+   ],
+   "plain": "On January 5 I had this, please log it: impatient in the pharmacy line.",
+   "worded": true
+  }
+ ]
+}

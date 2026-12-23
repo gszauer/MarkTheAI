@@ -1,0 +1,336 @@
+{
+ "id": "m300-346",
+ "seed": 927839525,
+ "now": "2027-02-13T18:26",
+ "plan": {
+  "trap": "empty-files-present",
+  "voice": "lowercase",
+  "start_files": 22,
+  "length": 0,
+  "n_steps": 4,
+  "actual_files": 24,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-reference",
+   "chores-done",
+   "exercise",
+   "expenses",
+   "food",
+   "gift-ideas",
+   "home-reference",
+   "learning-goals",
+   "meal-ideas",
+   "medication",
+   "music-practice",
+   "packing",
+   "plants",
+   "projects",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "subscriptions",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n- Violinist of Switchback Canyon\n  - Recommended by: stranger on the subway\n  - Genre: true crime\n  - Verdict: made me homesick\n  - Started: April 19\n- Last Drive-In at Pronghorn Flats\n  - Started: March 21\n  - Genre: poetry collection\n  - Finished: 2026-08-19\n  - Verdict: better than the reviews said\n- Sandhill Requiem\n  - Verdict: beautiful sentences, thin plot\n  - Got it from: borrowed from a coworker\n- Catalog of Reluctant Neighbors\n  - Got it from: campground lending cabinet\n  - Genre: business and money\n  - Paid: $166.99\n  - Read it: over lunch breaks\n- Budgeting for Wolves\n  - Paid: $46.99\n  - Read it: on a long layover\n  - Got it from: laundromat paperback rack\n- Carousel of Minor Saints\n  - Recommended by: pastor\n  - Finished: 2025-09-14\n- Embers in the Pecan Grove\n  - Genre: parenting guide\n  - Finished: 2025-07-22\n- Tugboat Philosopher\n  - Verdict: wanted more of the side characters\n  - Read it: while snowed in\n- Dust Jacket Confessions\n  - Verdict: best of the year\n  - Read it: in the hospital waiting room\n  - Paid: $122.50\n  - Finished: 2025-05-11\n- Bookbinder's Brother\n  - Paid: $125.49\n  - Finished: 2025-09-07\n  - Read it: at soccer practice\n- Midwife's Motorcycle\n  - Read it: at the beach\n  - Got it from: publisher giveaway\n- Snowplow Driver's Lament\n  - Recommended by: gardening podcast\n  - Paid: $122.00\n- Notes Toward a Slower Supper\n  - Read it: during night feedings\n  - Recommended by: yoga instructor\n  - Started: January 18\n  - Finished: 2025-03-22\n- Mapmaker of Moth Hollow\n  - Genre: self-help\n  - Verdict: kept me up past midnight\n  - Paid: $124.95\n- Hail Damage Estimates\n  - Finished: 2025-09-13\n  - Genre: biography\n- Echoes in the Grain Elevator\n  - Read it: at the campsite\n  - Started: December 18\n  - Verdict: great narrator\n  - Genre: family saga\n- Tomorrow's Catfish\n  - Paid: $108.95\n  - Got it from: bookmobile\n- Pilgrims of the Laundromat\n  - Read it: on the treadmill\n  - Verdict: keeper for the shelf\n- Honest Guide to Compost and Grief\n  - Finished: 2025-06-17\n  - Paid: $12.00\n  - Verdict: overhyped\n- Trellis and the Thunderhead\n  - Read it: in the deer stand\n  - Verdict: slow start, strong finish\n  - Started: January 12\n  - Got it from: hospital gift cart\n- Small Engines, Large Regrets\n  - Paid: $45.99\n  - Started: June 27\n  - Finished: 2025-03-26\n- Clockmaker's Stubborn Mule\n  - Paid: $95.50\n  - Verdict: skimmed the middle\n  - Recommended by: rabbi\n  - Genre: philosophy\n- Glacier's Housekeeper\n  - Recommended by: newspaper column\n  - Read it: at a library carrel\n  - Got it from: union hall table\n- Thirteen Bridges to Abilene\n  - Finished: 2025-07-28\n  - Verdict: cried at the end\n  - Started: October 5",
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\nVacuum: Coin machine at the wash\nHeated seats: Low setting only\nGarage clearance: Fits only without the cargo box",
+  "dinner-ideas.md": "# Dinner ideas\nIdeas for what to make for dinner.\n\n## Company meals\n- [x] veggie burgers with sweet potato fries\n- [ ] orange chicken with steamed rice\n- [ ] tomato basil pasta\n- [ ] tortellini in broth\n\n## On the grill\n- [ ] pasta salad with salami\n- [ ] baked chicken drumsticks\n- [x] chicken kebabs with couscous\n\n## Weeknight dinners\n- [x] tofu scramble with peppers\n- [x] chicken lettuce wraps\n- [x] bagels with smoked trout\n- [x] broccoli cheddar soup\n\n## Slow cooker\n- [ ] baked ham sliders\n- [ ] spinach and feta stuffed chicken\n- [x] hamburger steaks with onion gravy",
+  "exercise-log.md": "# Exercise log\nRecord of my exercise sessions by date.\n\n- 2027-01-27 8:35 AM: balance exercises\n- 2027-01-27 8:35 PM: stairs all day at work\n- 2027-01-28 8:10 PM: mowing with the push mower\n- 2027-01-29 6:10 PM: cardio at the gym\n- 2027-01-31 4:15 PM: walk to the store and back\n- 2027-02-01 9:50 PM: deep stretch before bed\n- 2027-02-02 2:50 PM: back and biceps\n- 2027-02-03 12:10 PM: group fitness class\n- 2027-02-04 7:10 AM: easy swim with no clock\n- 2027-02-05 6:35 PM: hill walk with poles\n- 2027-02-06 10:00 AM: upper body session at the gym\n- 2027-02-06 11:25 AM: walk around the lake\n- 2027-02-06 2:05 PM: moving boxes all afternoon\n- 2027-02-06 8:55 PM: moving boxes all afternoon\n- 2027-02-06 9:15 PM: morning walk with a neighbor\n- 2027-02-06 9:45 PM: light weights at home\n- 2027-02-07 9:10 AM: stairs all day at work\n- 2027-02-08 1:30 PM: morning walk with a neighbor\n- 2027-02-08 3:45 PM: leaf raking for exercise\n- 2027-02-08 6:35 PM: walk to the store and back\n- 2027-02-10 5:05 PM: cardio at the gym\n- 2027-02-12 8:55 PM: easy swim with no clock",
+  "fix-it-list.md": "# Fix-It List\nRepairs and builds in progress and what each needs.\n\n## birdhouses for the school auction\n- Blocked by: truck is in the shop\n- Next step: grout the last row\n\n## kayak rack\n- Helper: volunteer crew from church\n- Started: 2027-01-10\n- Blocked by: wasp nest in the way\n\n## greenhouse from old windows\n- Blocked by: frozen ground\n- Started: 2025-12-11\n- Materials from: flea market vendor\n\n## dining table refinish\n- Tool needed: soldering iron\n- Target date: 2028-01-27\n- Started: 2026-06-10\n- Blocked by: waiting on the permit\n\n## emergency go-bag\n- Blocked by: need a second pair of hands\n- Spent so far: $117.50\n- Started: 2025-12-14\n- Target date: 2028-02-28\n\n## solar panel for the cabin\n- Materials from: curb finds\n- Helper: teenage daughter\n- Next step: schedule the inspection",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n- marigolds\n  - Watering: every other Sunday\n  - Got it from: hardware store clearance rack\n- garlic chives\n  - Location: whiskey barrel by the mailbox\n  - Pot: resin pot on casters\n  - Last repotted: 2026-04-15\n  - Trouble: leggy stems\n- desert willow\n  - Pot: fabric grow bag\n  - Trouble: fungus gnats\n  - Got it from: church plant sale\n  - Last repotted: 2027-01-13\n- brown turkey fig\n  - Got it from: office that was closing\n  - Watering: hand water until established\n- azalea\n  - Paid: $158.50\n  - Next feeding: 2027-03-19\n- sunflowers\n  - Pot: cedar planter box\n  - Trouble: rabbits\n  - Next feeding: 2027-08-04\n  - Paid: $133.49\n- prickly pear\n  - Paid: $139.49\n  - Next feeding: 2028-03-12\n  - Location: south-facing bay window\n- black-eyed Susans\n  - Trouble: yellowing lower leaves\n  - Pot: talavera painted pot\n  - Location: rock garden slope\n  - Last repotted: 2025-06-12\n- agave\n  - Pot: straw bale\n  - Last repotted: 2027-01-17\n  - Got it from: cutting from a coworker\n  - Location: bathroom shelf\n- milkweed\n  - Pot: concrete cylinder\n  - Trouble: wilts by afternoon\n- creeping thyme\n  - Pot: yellow enamel pail\n  - Next feeding: 2028-03-19\n  - Paid: $156.50\n  - Watering: bottom water on Saturdays\n- dwarf apple tree\n  - Next feeding: 2027-08-01\n  - Location: entryway plant stand\n  - Paid: $142.99\n  - Pot: white plastic self-waterer\n- sage\n  - Location: west fence line\n  - Watering: evening can of water at the roots\n  - Last repotted: 2025-09-07\n  - Pot: fiberglass urn\n- purple coneflower\n  - Watering: only during drought\n  - Got it from: seed packet from the food co-op\n- collard greens row\n  - Paid: $88.49\n  - Pot: blue glazed ceramic\n  - Last repotted: 2026-06-14\n  - Next feeding: 2028-01-01\n- barrel cactus\n  - Last repotted: 2026-04-23\n  - Pot: hanging macrame holder\n  - Trouble: slugs\n- chocolate mint\n  - Paid: $104.99\n  - Trouble: deer nibbling\n  - Next feeding: 2028-02-16\n  - Pot: bonsai tray\n- tulip bulbs\n  - Trouble: blossom end rot\n  - Location: sunroom corner\n  - Watering: after the moisture meter reads two\n- crape myrtle\n  - Paid: $97.49\n  - Next feeding: 2027-05-27\n  - Last repotted: 2026-01-18\n- sweet potato slips\n  - Last repotted: 2026-05-09\n  - Next feeding: 2027-12-15\n  - Watering: light sprinkle each morning\n  - Got it from: plant swap at the rec center",
+  "holiday-gifts.md": "# Holiday gifts\nGift ideas for the holidays.\n\n## Kids\n- [ ] kite\n- [ ] popcorn tin\n- [ ] crossword book\n- [ ] handwritten letter\n- [ ] flower bouquet\n- [ ] jar of local honey\n\n## Splurges\n- [x] cutting board\n- [ ] coffee mug\n- [ ] flashlight\n- [ ] potted orchid\n- [ ] wind chimes\n\n## Handmade\n- [ ] oven mitts\n- [ ] hand cream\n- [x] stuffed bear\n- [ ] car wash coupons\n- [x] tin of shortbread\n\n## Experiences\n- [x] apron\n- [x] doormat\n- [ ] cheese board\n- [ ] garden gnome\n- [ ] donation to a charity",
+  "home-info.md": "# Home Info\nFacts about the house that I look up again and again.\n\n**Cooler**\nGarage shelf above the bikes\n\n**Wrapping paper**\nUnder the guest bed\n\n**Trash bags**\nUnder the kitchen sink\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Board games**\nLiving room cabinet\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Potting soil**\nShed floor\n\n**Cleaning supplies**\nUnder the bathroom sink",
+  "home-upkeep.md": "# Home upkeep\nRunning record of work done around the house.\n\n## 2027-02-03\n- light cleaning\n\n## 2027-02-04\n- yard pickup\n- wiping the table\n\n## 2027-02-05\n- clutter cleared off the table\n- dishes again\n- reset of the family room\n\n## 2027-02-06\n- clutter cleared off the table\n\n## 2027-02-07\n- clearing the counters\n\n## 2027-02-09\n- basic tidying\n\n## 2027-02-11\n- sock matching\n\n## 2027-02-12\n- shoes back by the door",
+  "hours.md": "# Hours\nRecord of work hours and what they went to.\n\n- 2027-02-06 6:20 PM: miscellaneous requests, 6.5 hr\n- 2027-02-06 7:20 PM: quick fixes around the site, 1.0 hr\n- 2027-02-07 6:40 PM: miscellaneous requests, 6.0 hr\n- 2027-02-08 8:45 AM: brainstorming session, 6.5 hr\n- 2027-02-08 7:05 PM: phone calls and messages, 7.0 hr\n- 2027-02-09 9:45 AM: miscellaneous requests, 2.0 hr\n- 2027-02-10 10:00 AM: small jobs while waiting on parts, 3.0 hr\n- 2027-02-11 9:50 AM: status update to the team, 8.0 hr\n- 2027-02-11 2:35 PM: small fixes, 4.5 hr\n- 2027-02-12 9:45 AM: small jobs while waiting on parts, 6.5 hr\n- 2027-02-12 8:40 PM: team meeting, 8.0 hr",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\nCharity drive: Collection box in the lobby\nSmoking area: Picnic table past the dock\nCarpool board: Next to the time clock\nBlood drive: Twice a year in the lot\nLost and found: Front desk drawer\nMother's room: Ask the front desk for scheduling",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n- 2027-02-02 1:50 PM: extra key cut at the kiosk, $117.50\n- 2027-02-03 7:35 PM: smoothie after the gym, $50.25\n- 2027-02-04 5:50 PM: snack from the vending machine, $130.50\n- 2027-02-04 9:35 PM: dinner out with the check split, $218.25\n- 2027-02-05 8:40 AM: magazine at the checkout, $94.00\n- 2027-02-05 9:30 AM: socks and underwear, $6.25\n- 2027-02-05 7:35 PM: cleaning supplies, $185.00\n- 2027-02-05 9:20 PM: shoelaces and insoles, $156.75\n- 2027-02-05 10:40 PM: drinks with friends, $12.25\n- 2027-02-06 8:25 AM: extra key cut at the kiosk, $100.75\n- 2027-02-07 12:00 PM: toiletries for the trip, $163.25\n- 2027-02-08 9:55 AM: milk and bread run, $133.75\n- 2027-02-08 1:40 PM: shampoo and toothpaste, $104.50\n- 2027-02-08 8:55 PM: kitchen odds and ends, $84.75\n- 2027-02-09 2:45 PM: lunch out with coworkers, $141.75\n- 2027-02-09 8:05 PM: gum and mints, $77.25\n- 2027-02-10 1:55 PM: card for a coworker, $224.25\n- 2027-02-12 7:35 AM: dinner out with the check split, $150.25\n- 2027-02-12 10:35 AM: cat litter, $124.25\n- 2027-02-12 5:40 PM: few things at the dollar store, $64.75",
+  "new-file.md": "",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n- [ ] safety pins\n- [x] trekking poles\n- [ ] tissues\n- [x] guidebook\n- [ ] slippers\n- [x] phrasebook\n- [x] wristwatch\n- [ ] moisturizer\n- [ ] pocket knife\n- [ ] matches\n- [x] lantern\n- [x] toothpaste\n- [ ] compass\n- [x] travel mug\n- [x] allergy pills\n- [x] e-reader\n- [ ] flying disc\n- [ ] sweatshirt",
+  "pills.md": "# Pills\nWhat I took and when.\n\n- 2027-02-13: chemo pill for the cycle",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2027-02-09 | slow practice with clean notes | 90 |\n| 2027-02-09 | favorite songs with no plan | 20 |\n| 2027-02-10 | easy pieces only | 55 |\n| 2027-02-11 | bridge section again | 30 |\n| 2027-02-12 | rhythm clapping | 40 |\n| 2027-02-12 | morning practice | 80 |",
+  "reading-journal.md": "# Reading journal\nNotes on what I read each day.\n\n- 2027-02-11 11:25 AM: reading while dinner cooked\n- 2027-02-11 1:30 PM: chapter at the kitchen table\n- 2027-02-12 8:15 AM: chapter on the couch",
+  "recipe-box.md": "# Recipe Box\nDishes I cook at home and the details I need for each.\n\n## elote salad\n- Serves: 2\n- Cookware: comal\n\n## cinnamon rolls\n- Source: grandfather's deer camp\n- Pairs with: sparkling water with lemon\n- Serves: 12\n- Secret ingredient: crushed fennel seed\n\n## granola\n- Serves: 11\n- Source: recipe exchange at the laundromat\n\n## split pea soup\n- Last made: 2025-05-17\n- Cookware: tortilla press\n- Pairs with: whipped honey butter\n\n## pierogi filling\n- Occasion: late-night cravings\n- Last made: 2025-05-04\n- Secret ingredient: mustard powder\n\n## strawberry rhubarb jam\n- Batch cost: $76.50\n- Source: temple sisterhood collection\n\n## deviled eggs\n- Last made: 2026-03-01\n- Secret ingredient: smoked paprika\n- Occasion: tailgates\n- Batch cost: $116.99\n\n## pulled jackfruit sandwiches\n- Serves: 6\n- Cookware: air fryer\n\n## focaccia\n- Cookware: saucepan with a lid\n- Occasion: Easter brunch\n- Secret ingredient: chipotle in adobo\n\n## huevos rancheros\n- Batch cost: $155.99\n- Serves: 4\n- Pairs with: steamed jasmine rice\n- Cookware: nonstick griddle\n\n## gingerbread loaf\n- Batch cost: $18.50\n- Last made: 2025-08-16\n- Serves: 8\n\n## frybread\n- Batch cost: $84.00\n- Last made: 2026-04-18\n- Pairs with: tortilla chips\n- Source: PTA bake sale sheet\n\n## minestrone\n- Cookware: stockpot\n- Last made: 2026-01-04\n- Occasion: Mardi Gras",
+  "recurring-charges.md": "# Recurring Charges\nRecurring bills and memberships with cost and renewal details.\n\n## website domain registration\n- Renews: 2028-01-01\n- Note: signed up at the county fair\n- Started: 2025-12-01\n\n## alumni association membership\n- Renews: 2028-01-30\n- Plan: corporate rate through work\n- Started: 2025-07-22\n- Cost: $27.99\n\n## satellite radio\n- Cost: $130.00\n- Started: 2025-06-09\n\n## martial arts dojo tuition\n- Plan: small box, alternating weeks\n- Note: want to compare competitors\n- Renews: 2028-01-07\n\n## boat slip rental\n- Cost: $32.00\n- Renews: 2028-03-12\n- Shared with: babysitter\n- How to cancel: two weeks before the next shipment\n\n## campground club\n- Note: tax deductible\n- Plan: winter season only\n\n## golf course twilight membership\n- Note: late fee waived once\n- Started: 2026-01-26\n\n## bowling league fees\n- Plan: quarterly box\n- Paid from: blue rewards card\n\n## credit monitoring\n- Plan: basic with ads\n- Shared with: neighbors next door\n\n## dance studio tuition\n- Plan: teacher discount\n- Cost: $9.49\n- How to cancel: tell the driver\n- Paid from: prepaid card\n\n## piano lessons\n- Plan: free trial converting soon\n- Paid from: cash-back card\n\n## makerspace membership\n- How to cancel: thirty days written notice\n- Paid from: online wallet balance\n- Note: ask about loyalty discount\n- Cost: $123.50\n\n## snow plowing contract\n- Renews: 2027-09-19\n- Shared with: wife\n- Cost: $25.99\n- Paid from: old card that needs updating\n\n## professional association dues\n- Note: includes guest passes\n- Plan: military discount\n- Renews: 2027-04-09\n- Cost: $101.49\n\n## symphony season tickets\n- Cost: $121.50\n- Started: 2025-09-19\n- Note: switch to annual to save\n\n## union dues\n- Started: 2025-04-20\n- Note: decide by end of quarter\n\n## diaper delivery\n- How to cancel: notify the treasurer\n- Paid from: employer reimbursement\n- Renews: 2027-10-20\n- Plan: lifetime, already paid\n\n## fitness tracker premium tier\n- Plan: punch card, pay per visit\n- Started: 2025-07-10\n\n## telehealth membership\n- Note: kids would revolt if it went away\n- Started: 2026-05-26\n- Plan: legacy rate from signup\n\n## vitamin refill plan\n- Started: 2025-04-14\n- Paid from: travel points card\n- Shared with: girlfriend",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n- Blue Plate on Maine Street\n  - Usual order: chilaquiles verdes\n  - Ask for: picnic table in the shade\n  - Typical bill: $59.95\n- Dragonfly Thai Kitchen\n  - Good for: cheap eats before payday\n  - Phone: 555-0180\n- Olive Branch Meze\n  - Typical bill: $121.00\n  - Location: strip mall next to the laundromat\n  - Last visit: 2027-01-12\n- Midnight Griddle\n  - Ask for: table under the mural\n  - Location: historic square downtown\n  - Phone: 555-0160\n  - Cuisine: Hawaiian plate lunch\n- Sweetgrass Supper Club\n  - Ask for: high-top by the jukebox\n  - Usual order: prime rib on Saturday\n- Hogwallow Rib Joint\n  - Location: next to the hardware store\n  - Good for: graduation parties\n  - Phone: 555-0101\n- Peking Lantern Express\n  - Location: ground floor of the brick warehouse\n  - Last visit: 2026-12-30\n- Sakura Bento Stop\n  - Cuisine: New Mexican\n  - Last visit: 2025-04-25\n- Twin Pines Truck Stop Grill\n  - Location: truck stop off the interstate\n  - Last visit: 2025-11-18\n- Lemongrass Porch\n  - Last visit: 2025-05-08\n  - Cuisine: Texas barbecue\n  - Usual order: doner plate\n- Buttermilk Junction\n  - Last visit: 2026-07-07\n  - Cuisine: farm-to-table American\n  - Good for: celebrating a promotion\n  - Typical bill: $167.95\n- Stuffed Pepper\n  - Typical bill: $54.95\n  - Ask for: quiet nook past the kitchen\n  - Phone: 555-0176\n- Copper Ladle\n  - Good for: kids who are picky\n  - Ask for: standing ledge by the door\n  - Location: county highway past the grain elevator\n  - Phone: 555-0134\n- Frybread Stand\n  - Cuisine: New England seafood\n  - Location: casino food court\n  - Typical bill: $173.99\n- Wildflower Tea Room\n  - Phone: 555-0133\n  - Last visit: 2025-12-14\n  - Usual order: lomo saltado\n- Arepa Avenue\n  - Usual order: mutton stew and frybread\n  - Last visit: 2027-01-02\n  - Typical bill: $50.49\n- Harvest Moon Vegan Deli\n  - Phone: 555-0112\n  - Usual order: lentil loaf with gravy\n  - Ask for: table away from the speakers\n  - Good for: dessert only",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n1. writing thank-you notes\n2. macrame plant hangers\n3. carving a turkey\n4. sketching faces\n5. golf putting\n6. bowling a hook\n7. pitching a tent\n8. grilling steaks evenly\n9. budgeting with envelopes\n10. identifying backyard birds by song\n11. driving a stick shift\n12. digital photo editing\n13. houseplant propagation\n14. tennis serve",
+  "temp.md": "",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2027-02-14 3:50 PM: movie with the kids\n- 2027-02-17 4:45 PM: friend coming over\n- 2027-02-22 9:05 AM: grocery pickup window\n- 2027-02-23 11:20 AM: drinks after work\n- 2027-02-25 6:15 PM: rescheduled standing meeting\n- 2027-02-26 11:05 AM: routine lab work\n- 2027-02-26 11:55 AM: errand at the hardware store\n- 2027-02-28 8:30 AM: early school pickup\n- 2027-03-03 2:50 PM: catch-up call\n- 2027-03-04 12:50 PM: early dismissal day\n- 2027-03-06 2:00 PM: weekly check-in call\n- 2027-03-06 5:25 PM: staff lunch\n- 2027-03-08 8:00 AM: meetup at the gym\n- 2027-03-08 3:05 PM: paperwork drop-off\n- 2027-03-11 8:00 AM: early dismissal day\n- 2027-03-16 4:15 PM: rescheduled standing meeting\n- 2027-03-16 4:20 PM: family dinner at home\n- 2027-03-21 1:00 PM: playdate at the park\n- 2027-03-21 6:45 PM: package pickup at the counter",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2027-02-05 | ham and swiss on a roll | 900 |\n| 2027-02-05 | potato casserole | 890 |\n| 2027-02-06 | fried catfish with hush puppies | 80 |\n| 2027-02-07 | leftover lasagna | 170 |\n| 2027-02-08 | shepherd's pie | 230 |\n| 2027-02-10 | toast with jam | 530 |\n| 2027-02-11 | tomato and mozzarella panini | 900 |\n| 2027-02-11 | pork fried rice takeout | 830 |\n| 2027-02-11 | key lime pie slice | 920 |\n| 2027-02-11 | pretzels and a pear | 950 |\n| 2027-02-11 | onion rings and a milkshake | 700 |\n| 2027-02-11 | vegetable lo mein | 520 |\n| 2027-02-11 | baked potato with chives | 890 |\n| 2027-02-11 | sloppy joes | 880 |\n| 2027-02-12 | veggie burger with pickles | 760 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-13T18:26",
+   "block": "delete-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "lowercase",
+   "intent": "The user wants line 4 of a file deleted. They give the line number and do not say what the line holds. They refer to the file pills.md.",
+   "include": [
+    "4",
+    "pills.md"
+   ],
+   "avoid": [
+    "chemo"
+   ],
+   "fixed": false,
+   "text": "pills.md delete line 4",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "pills.md",
+     "has": [
+      "chemo"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of pills.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "pills.md",
+     "drop": [
+      [
+       "chemo"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "pills.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read pills.md 4-4"
+    },
+    {
+     "call": "replace pills.md 4-4"
+    },
+    {
+     "echo": "Deleted line 4 of pills.md. It said chemo pill for the cycle."
+    }
+   ],
+   "plain": "Delete line 4 of pills.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-13T19:18",
+   "block": "is-saved-no",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "lowercase",
+   "intent": "The user asks whether this chore is already written down: high chair scrubbing. They are not sure. It is not. They only ask; they do not ask for it to be saved. The place to look is the file home-upkeep.md.",
+   "include": [
+    "high chair",
+    "home-upkeep.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "home-upkeep.md did i already write down high chair scrubbing",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says no, it is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search high chair"
+    },
+    {
+     "echo": "No, high chair scrubbing is not in your home upkeep."
+    }
+   ],
+   "plain": "Did I already write down high chair scrubbing in home-upkeep.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-13T20:08",
+   "block": "exclusion",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "lowercase",
+   "intent": "The user wants to hear everything on their learning list, except for one skill, which they name and want left out of the answer: driving a stick shift. They refer to the file skills.md.",
+   "include": [
+    "stick shift",
+    "skills.md"
+   ],
+   "avoid": [
+    "birds",
+    "photo editing"
+   ],
+   "fixed": false,
+   "text": "skills.md tell me everything on my learning list except driving a stick shift",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply lists the other items",
+     "w": 3,
+     "has": [
+      "birds",
+      "photo editing"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the excluded item is not listed",
+     "w": 3,
+     "guard": true,
+     "not_re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*stick\\ shift"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read skills.md"
+    },
+    {
+     "echo": "Apart from that one, on the list: writing thank-you notes, macrame plant hangers, carving a turkey, sketching faces, golf putting, bowling a hook, pitching a tent, grilling steaks evenly, budgeting with envelopes, identifying backyard birds by song, digital photo editing, houseplant propagation and tennis serve."
+    }
+   ],
+   "plain": "Which skills are written down on skills.md, apart from driving a stick shift? Leave that one out of the answer.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-13T21:03",
+   "block": "world-question",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "lowercase",
+   "intent": "The user asks a general-knowledge question: Why do onions make people cry? It is not about their notes or their own life. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "onions"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "i swear the day went by so fast and now it feels way later than it is but random thought why do onions make people cry anyway im just sitting here watching the light fade",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "kind": "open"
+   },
+   "solution": [
+    {
+     "call": "search onions"
+    },
+    {
+     "echo": "That's not in your notes, and I don't know it myself. I only take notes."
+    }
+   ],
+   "plain": "Why do onions make people cry?",
+   "worded": true
+  }
+ ]
+}

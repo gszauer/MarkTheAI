@@ -1,0 +1,253 @@
+{
+ "id": "m300-104",
+ "seed": 126128408,
+ "now": "2026-06-06T12:58",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 22,
+  "length": 15,
+  "n_steps": 3,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "car-reference",
+   "chores-done",
+   "food",
+   "garden",
+   "gift-ideas",
+   "home-repairs",
+   "learning-goals",
+   "meal-ideas",
+   "music-practice",
+   "plants",
+   "projects",
+   "reading-list",
+   "recipes",
+   "restaurants",
+   "running",
+   "shopping",
+   "subscriptions",
+   "to-dos",
+   "watch-list",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n1. wind chimes\n2. apron\n3. popcorn tin\n4. cheese board\n5. piggy bank\n6. birdhouse\n7. sticker book\n8. restaurant gift certificate\n9. nail polish set",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n## 2026-05-23\n- fill-up in the next town over\n\n## 2026-05-25\n- misc parts from the auto store\n\n## 2026-05-27\n- few gallons to get home\n- gas on the way to work\n\n## 2026-05-28\n- top-up before the trip\n\n## 2026-05-29\n- gas in the rain\n\n## 2026-05-30\n- few gallons to get home\n\n## 2026-06-01\n- quick check at the garage\n\n## 2026-06-02\n- fill-up across the state line\n\n## 2026-06-03\n- gas before the commute\n\n## 2026-06-04\n- gas after the weekend drive\n\n## 2026-06-05\n- gas at the slow pump",
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\n**Seat memory**\nPosition one is mine\n\n**Cruise control**\nStalk on the right\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Vacuum**\nCoin machine at the wash",
+  "cleaning-log.md": "# Cleaning log\nLog of cleaning and other household jobs.\n\n## 2026-05-31\n- evening reset of the house\n\n## 2026-06-02\n- bit of straightening\n\n## 2026-06-03\n- light cleaning\n\n## 2026-06-04\n- making the beds\n\n## 2026-06-05\n- shoes back by the door\n- light cleaning",
+  "garden.md": "# Garden\nWhat got done in the garden.\n\n## 2026-05-31\n- small cleanup by the shed\n- shed tidying\n\n## 2026-06-01\n- cleanup of spent plants\n\n## 2026-06-03\n- plant labels rewritten\n\n## 2026-06-04\n- plant labels rewritten\n- deadwood pickup after the wind\n\n## 2026-06-05\n- short session before dark",
+  "maintenance.md": "# Maintenance\nRepairs and upkeep the house needs.\n\n- [x] 2026-06-25: replace burnt-out lamp bulb\n- [ ] 2026-06-10: wash exterior windows\n- [x] 2026-06-10: pull weeds along foundation\n- [ ] 2026-07-06: sand rough spot on banister\n- [ ] 2026-07-13: clean patio furniture\n- [ ] 2026-06-10: replace hallway night-light\n- [ ] 2026-06-23: sharpen mower blade\n- [x] 2026-06-16: add felt pads to chair legs\n- [ ] 2026-07-02: replace porch swing chain\n- [ ] 2026-06-26: hang new curtain rod in den\n- [ ] 2026-06-08: repaint trim in nursery\n- [ ] 2026-06-07: anchor bookshelf to wall\n- [x] 2026-06-28: mount fire extinguisher in kitchen\n- [x] 2026-06-10: reglue loose wallpaper seam\n- [ ] 2026-07-08: repaint rusty handrail\n- [x] 2026-06-27: tighten loose curtain bracket",
+  "market-list.md": "# Market list\nWhat to bring home from the supermarket.\n\n- [x] honey\n- [x] lemons\n- [ ] red grapes\n- [ ] cotton swabs\n- [ ] cucumbers\n- [ ] deli ham\n- [ ] plastic wrap\n- [ ] peaches\n- [x] lemonade\n- [ ] hamburger buns",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n## 2026-05-20\n- first try at a new song\n- run-through of the usual set\n\n## 2026-05-21\n- focus on dynamics\n- favorite songs with no plan\n- evening practice\n- practice with headphones on\n\n## 2026-05-22\n- practice before dinner\n\n## 2026-05-24\n- session with a friend\n\n## 2026-05-26\n- timing work\n\n## 2026-05-27\n- repertoire review\n- morning practice\n\n## 2026-05-28\n- noodling around\n\n## 2026-05-29\n- slow practice with clean notes\n\n## 2026-05-30\n- repertoire review\n\n## 2026-06-01\n- play-along with recordings\n\n## 2026-06-02\n- practice after work\n\n## 2026-06-03\n- hard part again\n\n## 2026-06-04\n- first try at a new song\n\n## 2026-06-05\n- noodling around\n- short session with tired hands\n- short session with tired hands",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n- [ ] book on the physics of music\n- [ ] mystery about a missing violin\n- [ ] graphic novel about a roller derby team\n- [ ] poetry collection about the prairie\n- [ ] anthology of science fiction from the fifties\n- [x] memoir of a line cook\n- [ ] book about migrating monarch butterflies\n- [ ] science book about volcanoes\n- [ ] poetry about city summers\n- [ ] guide to backpacking meals\n- [ ] book on the geology of canyons\n- [ ] essay collection on fatherhood\n- [x] history of the blues\n- [ ] book on training for a triathlon\n- [x] book on learning to sail\n- [ ] book on writing better emails\n- [ ] history of American barns\n- [x] guide to canning tomatoes",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Carpool board**\nNext to the time clock\n\n**Quiet room**\nEnd of the east hallway\n\n**Flu shots**\nClinic visits each October\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Lost and found**\nFront desk drawer\n\n**Copy paper**\nStorage closet by the copier\n\n**Letterhead**\nTemplate on the shared drive\n\n**Bike rack**\nBeside the north entrance\n\n**Anniversary awards**\nGiven at the staff meeting\n\n**Vending machine**\nRefunds from the receptionist\n\n**Meeting minutes**\nPosted by the note taker",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n- crape myrtle\n  - Last repotted: 2026-03-06\n  - Got it from: rescued from the curb\n  - Next feeding: 2027-03-14\n- desert willow\n  - Trouble: bolting early\n  - Pot: plain terracotta\n- brown turkey fig\n  - Watering: overhead spray before breakfast\n  - Paid: $135.00\n  - Next feeding: 2026-11-21\n- barrel cactus\n  - Got it from: farmers market seedling table\n  - Pot: black nursery pot\n- prickly pear\n  - Paid: $26.99\n  - Next feeding: 2027-05-21\n  - Got it from: plant swap at the rec center\n  - Pot: wall-mounted pocket\n- purple coneflower\n  - Got it from: propagated from the original\n  - Last repotted: 2024-11-21\n- agave\n  - Watering: hand water until established\n  - Last repotted: 2024-12-27\n  - Next feeding: 2026-08-26\n- tulip bulbs\n  - Location: front porch steps\n  - Last repotted: 2026-04-10\n  - Paid: $38.95\n- garlic chives\n  - Location: top of the bookcase\n  - Last repotted: 2026-01-29\n- sunflowers\n  - Location: living room mantel\n  - Trouble: whiteflies\n  - Watering: three ice cubes each Wednesday\n- milkweed\n  - Paid: $168.95\n  - Location: window box over the sink\n- sage\n  - Pot: speckled green jardiniere\n  - Watering: every ten days, less in January\n  - Location: raised bed by the fence\n  - Paid: $145.49\n- camellia\n  - Last repotted: 2024-09-09\n  - Location: cold frame behind the shed\n  - Paid: $110.50\n- collard greens row\n  - Got it from: neighbor who was moving\n  - Next feeding: 2026-07-27\n- marigolds\n  - Last repotted: 2024-09-23\n  - Paid: $125.00\n  - Watering: only after the leaves droop\n  - Location: under the grow light in the basement\n- chocolate mint\n  - Location: side yard near the spigot\n  - Watering: weekly dunk in the sink\n  - Trouble: hornworms\n  - Last repotted: 2024-07-27\n- okra\n  - Last repotted: 2024-10-03\n  - Trouble: leans toward the light\n  - Watering: keep the tray of pebbles wet\n- black-eyed Susans\n  - Last repotted: 2025-01-08\n  - Trouble: gophers\n  - Next feeding: 2026-07-23\n- Japanese maple\n  - Got it from: previous homeowner left it\n  - Trouble: yellowing lower leaves\n  - Pot: white plastic self-waterer\n  - Next feeding: 2026-11-30\n- creeping thyme\n  - Pot: mason jar of water\n  - Watering: soak and drain on the first of the month\n  - Got it from: funeral arrangement\n  - Next feeding: 2027-01-04\n- zinnias\n  - Last repotted: 2026-04-29\n  - Next feeding: 2026-11-17\n  - Location: kitchen windowsill\n- sweet potato slips\n  - Watering: whenever the saucer is empty\n  - Paid: $97.50\n  - Location: gravel strip by the alley\n  - Next feeding: 2026-11-08",
+  "recipe-box.md": "# Recipe Box\nDishes I cook at home and the details I need for each.\n\n## coconut curry\n- Pairs with: coleslaw\n- Occasion: camping trips\n\n## wild rice hotdish\n- Secret ingredient: sherry vinegar\n- Source: back of the cornmeal bag\n- Serves: 3\n\n## pulled jackfruit sandwiches\n- Occasion: Thanksgiving\n- Batch cost: $103.49\n- Serves: 9\n\n## gingerbread loaf\n- Serves: 10\n- Last made: 2024-08-12\n- Source: neighbor from across the hall\n\n## granola\n- Pairs with: fresh salsa\n- Batch cost: $18.49\n- Occasion: Lunar New Year\n- Serves: 2\n\n## falafel wraps\n- Secret ingredient: celery salt\n- Pairs with: green salad with vinaigrette\n- Last made: 2025-05-16\n\n## dill pickles\n- Pairs with: garlic toast\n- Last made: 2024-12-08\n- Occasion: Juneteenth\n- Cookware: ramekins\n\n## sweet potato pie\n- Occasion: family reunion\n- Secret ingredient: nutritional yeast\n- Source: recipe exchange at the laundromat\n\n## carrot cake\n- Last made: 2025-07-08\n- Serves: 6\n- Batch cost: $93.00",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n## Baklava and Bean\n- Location: corner of Ninth and Alder\n- Cuisine: Cajun seafood\n- Typical bill: $38.50\n\n## Midnight Griddle\n- Good for: kids who are picky\n- Usual order: kalua pork with macaroni salad\n\n## Dragonfly Thai Kitchen\n- Last visit: 2024-12-03\n- Typical bill: $30.00\n\n## Olive Branch Meze\n- Usual order: mutton stew and frybread\n- Cuisine: Jewish deli",
+  "road-work.md": "# Road work\nRecord of each run and its distance.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-05-23 | quick run in the rain | 7.0 |\n| 2026-05-24 | windy run | 3.5 |\n| 2026-05-26 | run by feel | 9.0 |\n| 2026-05-26 | run with a friend | 11.5 |\n| 2026-05-27 | cold morning run | 2.5 |\n| 2026-05-28 | run on the usual route | 8.5 |\n| 2026-05-29 | run by feel | 10.0 |\n| 2026-05-31 | rest-day whim run | 7.5 |\n| 2026-05-31 | light jog that ended early | 10.5 |\n| 2026-05-31 | run after dinner | 1.0 |\n| 2026-05-31 | gentle jog after a cold | 3.0 |\n| 2026-06-02 | usual loop | 10.5 |\n| 2026-06-03 | steady run and nothing special | 7.0 |\n| 2026-06-04 | short jog on sore calves | 9.0 |\n| 2026-06-05 | birthday miles | 13.0 |\n| 2026-06-05 | weekend long run | 9.0 |\n| 2026-06-05 | slow run on tired legs | 11.0 |\n| 2026-06-05 | run after dinner | 8.0 |",
+  "scale.md": "# Scale\nWhat the scale says each morning.\n\n| Date | Pounds |\n|---|---|\n| 2026-05-17 | 224.7 |\n| 2026-05-18 | 224.3 |\n| 2026-05-20 | 224.3 |\n| 2026-05-22 | 224.7 |\n| 2026-05-24 | 224.1 |\n| 2026-05-25 | 223.9 |\n| 2026-05-27 | 223.9 |\n| 2026-05-29 | 223.3 |\n| 2026-05-30 | 222.9 |\n| 2026-05-31 | 222.9 |\n| 2026-06-01 | 223.7 |\n| 2026-06-02 | 223.7 |\n| 2026-06-03 | 223.1 |\n| 2026-06-04 | 222.9 |\n| 2026-06-05 | 223.7 |",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n## Outdoors\n- [ ] basic self-defense\n- [ ] skipping stones\n- [x] candle making\n- [x] predicting weather from clouds\n- [ ] cartooning\n- [x] stargazing with a telescope\n- [ ] painting a room\n\n## Hands-on\n- [ ] remembering names\n- [x] reading nutrition labels\n- [x] trimming a cat's claws\n- [ ] cutting kids' hair\n- [ ] cartwheels\n- [ ] folding a fitted sheet\n\n## Languages\n- [ ] tennis serve\n- [ ] pitching a tent\n- [ ] dog obedience training\n- [ ] splitting firewood\n- [x] bowling a hook\n- [x] using a torque wrench\n\n## Music\n- [x] making pie crust\n- [ ] writing thank-you notes\n- [x] sketching faces\n- [ ] paddling a canoe\n- [ ] whistling a tune\n- [ ] wrapping gifts neatly",
+  "subscription-tracker.md": "# Subscription Tracker\nA tracker of subscriptions with plan, payment and cancellation notes.\n\n- telehealth membership\n  - Paid from: old card that needs updating\n  - Cost: $68.50\n  - Note: frozen while traveling\n- makerspace membership\n  - Renews: 2027-01-05\n  - Paid from: household envelope\n  - How to cancel: anytime, no fee\n- website domain registration\n  - Plan: individual\n  - Renews: 2027-06-24\n  - Shared with: uncle on the farm\n- union dues\n  - How to cancel: certified letter\n  - Shared with: small group from church\n  - Plan: unlimited\n  - Started: 2026-04-13",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n- [ ] empty vacuum canister\n- [ ] journal for ten minutes\n- [ ] wash bath towels\n- [ ] mow lawn\n- [x] confirm carpool schedule",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n## Comedy\n- [ ] show about flea market finds\n- [ ] series about a newsroom\n\n## Documentaries\n- [x] movie about a talking parrot\n\n## Series\n- [ ] sci-fi movie about a moon base\n- [ ] musical set in a roller rink\n\n## Family\n- [ ] kids' movie about a treehouse",
+  "weekend-projects.md": "# Weekend Projects\nProjects I work on in my spare time and their details.\n\n## dining table refinish\n- Spent so far: $138.95\n- Target date: 2026-08-04\n- Helper: friend from the makerspace\n- Started: 2024-09-17\n\n## hallway gallery wall\n- Helper: scout troop service day\n- Blocked by: daylight ends too early\n- Target date: 2027-01-03\n\n## pond liner\n- Materials from: grandpa's barn\n- Started: 2025-03-31\n\n## Christmas lights timer\n- Helper: welding student nephew\n- Tool needed: borrowed tile saw\n\n## birdhouses for the school auction\n- Materials from: feed store\n- Tool needed: reciprocating blade set\n- Spent so far: $10.50",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2026-05-27 | snack-size bag of chips | 930 |\n| 2026-05-27 | toast with jam | 260 |\n| 2026-05-27 | cheese omelet with peppers | 790 |\n| 2026-05-28 | black coffee and a glazed donut | 920 |\n| 2026-05-30 | baked cod with lemon | 170 |\n| 2026-05-31 | clementine and a cheese stick | 160 |\n| 2026-06-01 | sloppy joes | 110 |\n| 2026-06-01 | spring rolls with peanut sauce | 180 |\n| 2026-06-02 | bowl of grapes | 520 |\n| 2026-06-02 | roast beef on a kaiser roll | 760 |\n| 2026-06-04 | clementine and a cheese stick | 120 |\n| 2026-06-05 | sliced cucumbers with dill dip | 750 |",
+  "what-to-cook.md": "# What to cook\nDishes to choose from when planning the week.\n\n- [x] french toast and sausage links\n- [ ] roasted cauliflower bowls\n- [ ] tortellini in broth\n- [x] penne with vodka sauce\n- [ ] pork carnitas bowls"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-06T12:58",
+   "block": "exclusion",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "fragments",
+   "intent": "The user wants to hear everything that is still open (not ticked off) on their reading list, except for one book, which they name and want left out of the answer: graphic novel about a roller derby team. They refer to their next reads (described in words, not by file name).",
+   "include": [
+    "roller derby"
+   ],
+   "avoid": [
+    "anthology",
+    "prairie",
+    "next-reads.md"
+   ],
+   "fixed": false,
+   "text": "Next reads, books still open. Could you tell me which? Minus the graphic novel about a roller derby team, leave that one out.",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply lists the other items",
+     "w": 3,
+     "has": [
+      "anthology",
+      "prairie"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the excluded item is not listed",
+     "w": 3,
+     "guard": true,
+     "not_re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*roller\\ derby"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read next-reads.md"
+    },
+    {
+     "echo": "Apart from that one, still open: book on the physics of music, mystery about a missing violin, poetry collection about the prairie, anthology of science fiction from the fifties, book about migrating monarch butterflies, science book about volcanoes, poetry about city summers, guide to backpacking meals, book on the geology of canyons, essay collection on fatherhood, book on training for a triathlon, book on writing better emails and history of American barns."
+    }
+   ],
+   "plain": "Which books are still open on my next reads, apart from graphic novel about a roller derby team? Leave that one out of the answer.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-06T14:30",
+   "block": "which-file",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "fragments",
+   "intent": "The user asks for the name of the file that holds their reading list (Next reads: What to read after the current book.) They do not know the file name.",
+   "include": [],
+   "avoid": [
+    "next-reads.md"
+   ],
+   "fixed": false,
+   "text": "File name for that next reads list? Could you tell me, no idea what it's called.",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "next-reads.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is next-reads.md."
+    }
+   ],
+   "plain": "What is the file for my next reads called?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-06T14:51",
+   "block": "log-metric",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "fragments",
+   "intent": "The user's weigh-in today came to 223.6 lb. They want today's reading recorded with the earlier ones, in a table of dates and numbers. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "223.6"
+    ]
+   ],
+   "avoid": [
+    "scale.md"
+   ],
+   "fixed": false,
+   "text": "Frost on the windshield this morning. Sky clear though, sun coming up pink. Scale read 223.6 lb today. Heater took forever to kick in. Sweater weather, finally.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "scale.md",
+     "has": [
+      "2026-06-06",
+      "223.6"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of scale.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "scale.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "scale.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append scale.md",
+     "body": "| 2026-06-06 | 223.6 |"
+    },
+    {
+     "echo": "Saved to your scale: 223.6 lb."
+    }
+   ],
+   "plain": "Today's weigh-in: 223.6 lb.",
+   "worded": true
+  }
+ ]
+}

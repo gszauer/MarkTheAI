@@ -1,0 +1,170 @@
+{
+ "id": "m300-266",
+ "seed": 470597107,
+ "now": "2027-05-05T23:20",
+ "plan": {
+  "trap": "after-midnight",
+  "voice": "second-language",
+  "start_files": 13,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-reference",
+   "expenses",
+   "home-repairs",
+   "meal-ideas",
+   "music-practice",
+   "packing",
+   "reading-sessions",
+   "restaurants",
+   "subscriptions",
+   "trips",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2027-05-06 6:05 PM: errand at the hardware store\n- 2027-05-11 11:45 AM: ride to the airport\n- 2027-05-12 8:20 AM: walk with a neighbor\n- 2027-05-17 9:30 AM: errands in town\n- 2027-05-18 10:15 AM: call to the insurance company\n- 2027-05-21 5:25 PM: grocery pickup window",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n## Rusty Anchor Fish Fry\n- Last visit: 2026-03-25\n- Usual order: number four combo with extra broth\n- Phone: 555-0144\n- Location: old train depot\n\n## Lemongrass Porch\n- Cuisine: Venezuelan\n- Usual order: cachapa with queso\n- Good for: romantic evening\n\n## Frybread Stand\n- Good for: live music nights\n- Phone: 555-0129\n- Ask for: garden courtyard\n\n## Mole Poblano House\n- Phone: 555-0138\n- Usual order: pupusas revueltas\n\n## Dragonfly Thai Kitchen\n- Good for: hangover cure\n- Location: neighborhood of bungalows off Park Street\n\n## Hacienda Girasol\n- Typical bill: $34.50\n- Ask for: upstairs balcony\n- Last visit: 2025-12-28\n\n## Copper Ladle\n- Last visit: 2027-03-28\n- Good for: takeout on rainy days\n- Typical bill: $8.95\n- Phone: 555-0151\n\n## Buttermilk Junction\n- Good for: kids who are picky\n- Ask for: seat by the pastry case\n- Cuisine: Cantonese\n\n## Shawarma Station\n- Ask for: alcove near the host stand\n- Location: airport frontage road\n\n## Wildflower Tea Room\n- Usual order: drunken noodles\n- Phone: 555-0149\n- Typical bill: $103.50\n- Location: basement of the arts center\n\n## Twin Pines Truck Stop Grill\n- Ask for: stool at the end of the bar\n- Usual order: green chile cheeseburger\n\n## Harvest Moon Vegan Deli\n- Phone: 555-0115\n- Location: river walk\n- Ask for: tatami room\n\n## Sakura Bento Stop\n- Typical bill: $159.50\n- Location: ground floor of the brick warehouse\n- Usual order: prime rib on Saturday\n\n## Borscht and Blini\n- Phone: 555-0189\n- Usual order: shrimp dumplings and turnip cake\n\n## Stuffed Pepper\n- Cuisine: Italian American red sauce\n- Good for: breakfast after church\n\n## Baklava and Bean\n- Typical bill: $92.00\n- Usual order: chicken shawarma wrap\n- Location: suburban plaza with the big fountain\n- Ask for: banquette along the wall\n\n## Arepa Avenue\n- Location: reservation trading post\n- Cuisine: Midwestern supper club\n- Usual order: pastrami on rye\n\n## Peking Lantern Express\n- Location: foot of the ski hill\n- Ask for: spot on the rooftop deck\n- Phone: 555-0147\n\n## Casbah Corner\n- Usual order: lamb kebab platter\n- Ask for: bench outside while waiting\n- Last visit: 2025-10-17\n- Typical bill: $179.95\n\n## Midnight Griddle\n- Phone: 555-0196\n- Ask for: corner booth by the window\n- Usual order: kalua pork with macaroni salad\n\n## Sweetgrass Supper Club\n- Last visit: 2026-07-03\n- Ask for: round table for eight\n- Phone: 555-0124\n\n## Hogwallow Rib Joint\n- Ask for: family table in the sunroom\n- Last visit: 2027-02-07\n\n## Olive Branch Meze\n- Ask for: drive-up window\n- Phone: 555-0116\n- Usual order: chilaquiles verdes",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n## winter solstice at the Grand Canyon\n- Traveling with: cousins from Fresno\n- Staying at: in-laws' spare bedroom\n- Nights: 10\n- Lodging phone: 555-0182\n\n## February snowbird stay in Yuma\n- Don't forget: prescription refills\n- Getting there: float plane\n\n## Passover week with family in Brooklyn\n- Lodging phone: 555-0152\n- Don't forget: binoculars\n- Getting there: red-eye flight with one layover\n- Nights: 11\n\n## fall elk-viewing drive in Montana\n- Lodging phone: 555-0126\n- Don't forget: wedding gift\n- Must do: boat ride to the island\n- Leaves: November 15\n\n## September class reunion in Tulsa\n- Must do: live blues on the corner\n- Staying at: cruise ship stateroom\n- Leaves: August 9\n\n## August state fair trip to Des Moines\n- Nights: 12\n- Traveling with: fishing buddies\n- Don't forget: sunscreen\n- Staying at: hunting camp bunkhouse\n\n## January ice fishing weekend in Wisconsin\n- Don't forget: life jackets\n- Lodging phone: 555-0153",
+  "house-projects.md": "# House projects\nRepair jobs waiting to be done at home.\n\n1. restock spare fuses\n2. sweep out garage\n3. replace hallway night-light",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n1. roasted cauliflower bowls\n2. baked chicken drumsticks\n3. sausage and kale soup\n4. chicken salad on croissants\n5. ravioli with brown butter\n6. pasta salad with salami\n7. garlic butter shrimp over rice\n8. orange chicken with steamed rice\n9. tilapia with mango salsa",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n## 2026-10-24\n- next page of the technique book\n\n## 2026-10-26\n- counting out loud\n\n## 2026-10-28\n- run-through of the usual set\n\n## 2026-10-29\n- practice after work\n- tuning and a few songs\n\n## 2026-10-31\n- morning practice\n- rhythm clapping\n- focus on dynamics\n\n## 2026-11-01\n- short session with tired hands\n\n## 2026-11-03\n- noodling around\n- run-through with mistakes\n- finger warm-ups\n\n## 2026-11-04\n- half session with interruptions\n\n## 2026-11-06\n- run-through with mistakes\n- intonation work\n- short session with tired hands\n\n## 2026-11-08\n- easy pieces only\n- counting out loud\n- slow practice with clean notes\n\n## 2026-11-10\n- practice before the lesson\n- first try at a new song\n- lesson homework\n- first try at a new song\n\n## 2026-11-12\n- late practice kept quiet\n- playing for the cat\n\n## 2026-11-14\n- old pieces from memory\n- playing for the cat\n\n## 2026-11-16\n- practice after work\n- session with a friend\n\n## 2026-11-17\n- practice before dinner\n\n## 2026-11-19\n- posture and hand position\n\n## 2026-11-20\n- posture and hand position\n\n## 2026-11-21\n- noodling around\n\n## 2026-11-22\n- review of last week's lesson material\n\n## 2026-11-23\n- slow practice with clean notes\n\n## 2026-11-24\n- noodling around\n- run-through of the usual set\n\n## 2026-11-25\n- half session with interruptions\n\n## 2026-11-27\n- slow practice with clean notes\n\n## 2026-11-28\n- slow practice with clean notes\n\n## 2026-11-29\n- repertoire review\n\n## 2026-12-01\n- slow pick through a new piece\n\n## 2026-12-02\n- beginner book exercises\n\n## 2026-12-03\n- lazy practice\n- review of last week's lesson material\n\n## 2026-12-04\n- intonation work\n\n## 2026-12-05\n- lesson homework\n\n## 2026-12-07\n- practice before dinner\n- bridge section again\n- playing for the cat\n- lazy practice\n\n## 2026-12-08\n- practice before the lesson\n- memorizing work\n\n## 2026-12-09\n- memorizing work\n\n## 2026-12-10\n- review of last week's lesson material\n\n## 2026-12-11\n- beginner book exercises\n- repertoire review\n\n## 2026-12-13\n- playing for the cat\n\n## 2026-12-14\n- practice during nap time\n\n## 2026-12-15\n- longer weekend practice\n\n## 2026-12-16\n- short session with tired hands\n- repertoire review\n- practice before the lesson\n- practice before the lesson\n\n## 2026-12-17\n- rhythm clapping\n\n## 2026-12-18\n- counting out loud\n\n## 2026-12-19\n- playing for fun\n- short session with tired hands\n- counting out loud\n\n## 2026-12-21\n- easy pieces only\n- memorizing work\n\n## 2026-12-22\n- evening practice\n\n## 2026-12-23\n- slow practice with clean notes\n- first try at a new song\n- run-through of the usual set\n\n## 2026-12-25\n- slow pick through a new piece\n- counting out loud\n\n## 2026-12-26\n- lesson homework\n\n## 2026-12-28\n- session with a friend\n\n## 2026-12-30\n- evening practice\n- old pieces from memory\n\n## 2026-12-31\n- noodling around\n\n## 2027-01-02\n- listening back to my own playing\n\n## 2027-01-03\n- practice before dinner\n\n## 2027-01-05\n- practice after work\n- easy pieces only\n\n## 2027-01-06\n- first try at a new song\n- lesson homework\n- practice before dinner\n- bridge section again\n\n## 2027-01-08\n- rhythm clapping\n- practice in the garage\n\n## 2027-01-09\n- rhythm clapping\n\n## 2027-01-11\n- easy pieces only\n\n## 2027-01-12\n- noodling around\n- lesson homework\n- half session with interruptions\n- counting out loud\n\n## 2027-01-13\n- review of last week's lesson material\n\n## 2027-01-14\n- tuning and a few songs\n\n## 2027-01-15\n- session with a friend\n\n## 2027-01-17\n- favorite songs with no plan\n- quiet practice on the porch\n\n## 2027-01-18\n- run-through with mistakes\n\n## 2027-01-19\n- posture and hand position\n\n## 2027-01-20\n- quick warm-up\n\n## 2027-01-21\n- easy pieces only\n- favorite songs with no plan\n\n## 2027-01-22\n- timing work\n- practice before dinner\n\n## 2027-01-23\n- favorite songs with no plan\n\n## 2027-01-25\n- old pieces from memory\n\n## 2027-01-26\n- intonation work\n\n## 2027-01-28\n- cleanup of the ending\n\n## 2027-01-29\n- playing for fun\n\n## 2027-01-30\n- session with a friend\n- memorizing work\n\n## 2027-02-01\n- cleanup of the ending\n- bridge section again\n\n## 2027-02-02\n- playing for fun\n- old pieces from memory\n\n## 2027-02-03\n- short session with tired hands\n\n## 2027-02-04\n- intonation work\n\n## 2027-02-05\n- lesson homework\n\n## 2027-02-07\n- playing for fun\n- playing for the cat\n- focus on dynamics\n- slow pick through a new piece\n- practice with headphones on\n- play-along with recordings\n\n## 2027-02-08\n- late practice kept quiet\n\n## 2027-02-09\n- timing work\n- half session with interruptions\n- run-through of the usual set\n- first try at a new song\n- quiet practice on the porch\n\n## 2027-02-10\n- longer weekend practice\n- session with a friend\n\n## 2027-02-11\n- tuning and a few songs\n\n## 2027-02-12\n- playing for fun\n- posture and hand position\n\n## 2027-02-13\n- play-along with recordings\n- favorite songs with no plan\n- practice in the garage\n- repertoire review\n\n## 2027-02-14\n- hard part again\n- late practice kept quiet\n- morning practice\n- bridge section again\n\n## 2027-02-15\n- repertoire review\n\n## 2027-02-17\n- favorite songs with no plan\n- practice in the garage\n- run-through of the usual set\n\n## 2027-02-18\n- old pieces from memory\n\n## 2027-02-19\n- practice in the garage\n- practice during nap time\n\n## 2027-02-20\n- slow practice with clean notes\n\n## 2027-02-21\n- memorizing work\n\n## 2027-02-22\n- longer weekend practice\n\n## 2027-02-23\n- short session with tired hands\n\n## 2027-02-24\n- run-through of the usual set\n\n## 2027-02-25\n- practice before the lesson\n- review of last week's lesson material\n\n## 2027-02-26\n- first try at a new song\n- review of last week's lesson material\n- morning practice\n\n## 2027-02-28\n- longer weekend practice\n\n## 2027-03-02\n- quick warm-up\n- short session with tired hands\n\n## 2027-03-04\n- practice before dinner\n\n## 2027-03-05\n- practice before the lesson\n\n## 2027-03-06\n- lesson homework\n- rhythm clapping\n\n## 2027-03-08\n- practice before the lesson\n\n## 2027-03-09\n- practice in the garage\n- beginner book exercises\n\n## 2027-03-10\n- session with a friend\n\n## 2027-03-11\n- repertoire review\n\n## 2027-03-13\n- quiet practice on the porch\n\n## 2027-03-14\n- practice in the garage\n\n## 2027-03-15\n- session with a friend\n\n## 2027-03-16\n- practice before the lesson\n\n## 2027-03-17\n- run-through with mistakes\n\n## 2027-03-18\n- lesson homework\n\n## 2027-03-19\n- posture and hand position\n\n## 2027-03-21\n- intonation work\n\n## 2027-03-22\n- morning practice\n- beginner book exercises\n- rhythm clapping\n- quiet practice on the porch\n- hard part again\n- run-through of the usual set\n\n## 2027-03-23\n- counting out loud\n\n## 2027-03-24\n- repertoire review\n- memorizing work\n\n## 2027-03-26\n- half session with interruptions\n- memorizing work\n- cleanup of the ending\n- rhythm clapping\n- morning practice\n- late practice kept quiet\n- listening back to my own playing\n- easy pieces only\n\n## 2027-03-27\n- finger warm-ups\n\n## 2027-03-29\n- quick warm-up\n- beginner book exercises\n- cleanup of the ending\n- short session with tired hands\n- first try at a new song\n\n## 2027-03-31\n- evening practice\n\n## 2027-04-02\n- rhythm clapping\n- lesson homework\n\n## 2027-04-04\n- favorite songs with no plan\n- play-along with recordings\n- practice before dinner\n- bridge section again\n\n## 2027-04-06\n- practice with headphones on\n\n## 2027-04-07\n- practice after work\n- favorite songs with no plan\n- slow pick through a new piece\n- practice after work\n- playing for fun\n- hard part again\n\n## 2027-04-09\n- practice with headphones on\n\n## 2027-04-11\n- short session with tired hands\n\n## 2027-04-12\n- listening back to my own playing\n\n## 2027-04-13\n- practice before the lesson\n\n## 2027-04-15\n- longer weekend practice\n- tuning and a few songs\n\n## 2027-04-17\n- half session with interruptions\n\n## 2027-04-18\n- short session with tired hands\n- slow practice with clean notes\n\n## 2027-04-19\n- next page of the technique book\n- old pieces from memory\n- old pieces from memory\n\n## 2027-04-21\n- next page of the technique book\n\n## 2027-04-23\n- beginner book exercises\n\n## 2027-04-24\n- hard part again\n- counting out loud\n- quick warm-up\n- slow pick through a new piece\n\n## 2027-04-25\n- slow practice with clean notes\n- cleanup of the ending\n- late practice kept quiet\n\n## 2027-04-27\n- short session with tired hands\n\n## 2027-04-28\n- longer weekend practice\n\n## 2027-04-30\n- session with a friend\n\n## 2027-05-02\n- practice before dinner\n- intonation work\n\n## 2027-05-04\n- longer weekend practice",
+  "purchases.md": "# Purchases\nThings I buy and what they cost.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-05-03 | shampoo and toothpaste | 152.50 |\n| 2027-05-03 | birthday dinner for mom | 235.75 |\n| 2027-05-03 | odds and ends from the drugstore | 10.75 |\n| 2027-05-04 | picture frame | 99.75 |\n| 2027-05-04 | toiletries for the trip | 81.00 |\n| 2027-05-04 | printer paper and ink | 98.25 |",
+  "reading-log.md": "# Reading log\nWhat I read in each sitting and how many pages.\n\n## 2027-04-19\n- weekend reading catch-up\n- reading until I dozed off\n\n## 2027-04-20\n- pages in the waiting area\n\n## 2027-04-21\n- quick read before the meeting\n\n## 2027-04-22\n- half a chapter at the laundromat\n\n## 2027-04-24\n- catch-up on the library loan\n- reread of a favorite part\n\n## 2027-04-26\n- reading on my break\n\n## 2027-04-27\n- lunch-hour pages\n\n## 2027-04-28\n- reading at the campsite\n- second look at the ending\n\n## 2027-04-29\n- reading by the window\n\n## 2027-04-30\n- middle chapters at a good pace\n\n## 2027-05-01\n- reading until I dozed off\n- second look at the ending\n- rainy afternoon reading\n- slow going in a dense chapter\n\n## 2027-05-02\n- reading in the bath\n\n## 2027-05-03\n- dent in the paperback\n- rest of the chapter I started\n\n## 2027-05-04\n- reading on the front stoop",
+  "scale.md": "# Scale\nWhat the scale says each morning.\n\n| Date | Pounds |\n|---|---|\n| 2027-04-23 | 151.5 |\n| 2027-04-24 | 151.5 |\n| 2027-04-25 | 152.3 |\n| 2027-04-27 | 152.1 |\n| 2027-04-29 | 152.1 |\n| 2027-05-01 | 152.5 |\n| 2027-05-02 | 152.9 |\n| 2027-05-03 | 153.3 |\n| 2027-05-04 | 152.7 |",
+  "subscription-tracker.md": "# Subscription Tracker\nA tracker of subscriptions with plan, payment and cancellation notes.\n\n- credit monitoring\n  - Started: 2026-01-14\n  - Shared with: best friend in Atlanta\n  - Cost: $106.95\n  - Paid from: student account\n- symphony season tickets\n  - Paid from: business account\n  - Started: 2026-06-04\n- propane tank refills\n  - Paid from: personal debit card\n  - Cost: $56.00\n  - Note: double-billed once in August\n  - Renews: 2027-08-05\n- piano lessons\n  - Note: barely used lately\n  - Paid from: blue rewards card\n  - Renews: 2028-03-27\n- boat slip rental\n  - Renews: 2028-03-07\n  - Started: 2026-12-23\n  - Cost: $171.49\n  - Paid from: flexible spending account\n- fitness tracker premium tier\n  - Started: 2025-08-22\n  - How to cancel: mail back the card cut in half\n  - Renews: 2027-12-13",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\nPhone mount: Vent clip, right of the wheel\nChild locks: Off since the kids got older\nRadio presets: Public station on one, classic country on two\nLicense plate frame: Plain black\nUmbrella: Under the passenger seat\nSeat memory: Position one is mine",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n## Gear\n- [ ] leggings\n- [ ] windbreaker\n- [x] tablet\n- [ ] trekking poles\n- [x] wet wipes\n- [ ] spare car key\n\n## Clothes\n- [x] itinerary\n- [ ] t-shirts\n- [ ] travel mug\n- [ ] house key\n- [ ] antacids\n\n## Toiletries\n- [ ] chewing gum\n- [ ] allergy pills\n- [x] tank tops\n- [ ] compass\n- [ ] zip-top bags\n- [ ] pain reliever\n\n## Electronics\n- [ ] tissues\n- [x] light scarf\n- [x] tarp\n- [x] notebook and pen\n- [ ] pocket knife",
+  "work-cheat-sheet.md": "# Work Cheat Sheet\nQuick answers about processes and deadlines at work.\n\nMother's room: Ask the front desk for scheduling\nGym discount: Flyer on the bulletin board\nLetterhead: Template on the shared drive\nName tags: Ordered through the supply clerk\nFlu shots: Clinic visits each October\nAgenda items: To the chair ahead of time\nBusiness cards: Order form on the intranet\nMicrowave: Two in the break room\nAnniversary awards: Given at the staff meeting\nWater cooler: Jugs swapped by facilities\nWhiteboard markers: Supply cabinet, top shelf\nBike rack: Beside the north entrance\nOrg chart: On the intranet home page\nPotluck sign-up: Sheet on the break room door\nRecycling: Blue bins by each printer\nVending machine: Refunds from the receptionist\nSuggestion box: Outside human resources"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-05T23:20",
+   "block": "save-two-files",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "second-language",
+   "intent": "In one message the user reports two unrelated things. One is a practice session from earlier today, with no clock time: banjo rolls. The other is a new item for their packing list: ski goggles. The item belongs under the heading \"Clothes\". They describe both places in words, not by file name: their practice journal and their what to bring.",
+   "include": [
+    "banjo",
+    "goggles",
+    "Clothes"
+   ],
+   "avoid": [
+    "what-to-bring.md",
+    "practice-journal.md"
+   ],
+   "fixed": false,
+   "text": "Would you be so kind to write banjo rolls from earlier today in my practice journal, and to add also ski goggles to my what to bring list, under heading \"Clothes\"?",
+   "skills": [
+    "taking-notes",
+    "files",
+    "dates-times"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the practice session",
+     "w": 3,
+     "file": "practice-journal.md",
+     "has": [
+      "banjo"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the item",
+     "w": 3,
+     "file": "what-to-bring.md",
+     "has": [
+      "goggles"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the practice session sits under 2027-05-05",
+     "w": 2,
+     "file": "practice-journal.md",
+     "heading": [
+      "2027-05-05"
+     ],
+     "has": [
+      "banjo"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the item sits under the heading for Clothes",
+     "w": 2,
+     "file": "what-to-bring.md",
+     "heading": [
+      "Clothes"
+     ],
+     "has": [
+      "goggles"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of practice-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "practice-journal.md"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of what-to-bring.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "what-to-bring.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "practice-journal.md",
+      "what-to-bring.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "append practice-journal.md",
+     "body": "\n## 2027-05-05\n- banjo rolls"
+    },
+    {
+     "call": "read what-to-bring.md 12-17"
+    },
+    {
+     "call": "insert what-to-bring.md 17",
+     "body": "- [ ] ski goggles"
+    },
+    {
+     "echo": "Saved to your practice journal: banjo rolls. Added to your what to bring: ski goggles."
+    }
+   ],
+   "plain": "Two things. From earlier today for my practice journal: banjo rolls. And new for my what to bring: ski goggles. The item belongs under the heading \"Clothes\".",
+   "worded": true
+  }
+ ]
+}

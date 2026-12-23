@@ -1,0 +1,130 @@
+{
+ "id": "m300-021",
+ "seed": 1564038218,
+ "now": "2026-07-30T15:21",
+ "plan": {
+  "trap": "key-in-two-files",
+  "voice": "precise",
+  "start_files": 6,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 7,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "car-reference",
+   "packing",
+   "party-planning",
+   "sleep",
+   "work-log"
+  ]
+ },
+ "files": {
+  "car-facts.md": "# Car Facts\nQuick answers about the car and its maintenance.\n\nBike rack: Hitch mount, 1.25 inch receiver\nCruise control: Stalk on the right\nMirror tilt: Dips in reverse\nAir freshener: None, gives me a headache\nDog hammock: Hooks to the headrests\nLicense plate frame: Plain black\nSeat covers: Front pair, machine washable\nTire gauge: Glove compartment\nCup holder insert: Removes for cleaning\nChild locks: Off since the kids got older\nRear defrost: Shuts off after fifteen minutes\nPhone mount: Vent clip, right of the wheel\nSeat memory: Position one is mine\nWindow tint: Factory only\nDome light: Middle position\nSunshade: Folded behind the seat\nHeadlights: Leave on auto\nRattle: Heat shield, harmless\nCar wash: Touchless only, monthly\nFloor mats: Rubber set from November through April\nVacuum: Coin machine at the wash\nBumper sticker: Only the park pass decal",
+  "garage-record.md": "# Garage record\nService history and fuel for my car.\n\n- 2026-07-16 4:20 PM: gas at the warehouse club\n- 2026-07-18 10:00 AM: full tank for the week\n- 2026-07-19 11:10 AM: gas at the corner station\n- 2026-07-20 8:00 PM: fluids topped up at home\n- 2026-07-21 6:45 AM: gas for the errands\n- 2026-07-21 9:10 AM: small part ordered online\n- 2026-07-21 2:55 PM: ice scraper and air freshener\n- 2026-07-23 11:40 AM: shop rags and hand cleaner\n- 2026-07-25 8:25 AM: quick check at the garage\n- 2026-07-25 6:20 PM: minor garage labor\n- 2026-07-26 4:55 PM: gas near the airport\n- 2026-07-27 2:00 PM: shop rags and hand cleaner\n- 2026-07-28 12:25 PM: shop visit for small stuff\n- 2026-07-29 7:30 PM: gas with the rewards discount",
+  "jottings.md": "# Scratch notes\nLoose thoughts and reminders, in no order.\n\nSort the garage shelves when there is time.\nThinking about make welcome sign at some point.\nCome back to order sheet cake at some point.",
+  "party.md": "# Party\nWhat needs doing before the party.\n\n- [x] 2026-08-21: make welcome sign\n- [x] 2026-08-11: order sheet cake",
+  "sleep-log.md": "# Sleep log\nHow I slept each night and for how long.\n\n## 2026-07-23\n- normal night\n\n## 2026-07-24\n- usual bedtime\n\n## 2026-07-25\n- straight through until morning\n\n## 2026-07-26\n- in bed early and up early\n\n## 2026-07-27\n- late one again\n- light sleep\n\n## 2026-07-29\n- in bed early and up early",
+  "timesheet.md": "# Timesheet\nHours I put into each piece of work.\n\n## 2026-07-16\n- admin odds and ends\n\n## 2026-07-17\n- calendar cleanup\n- notes from the weekly sync\n- training a new coworker\n- phone calls and messages\n\n## 2026-07-18\n- tidying the desk and files\n\n## 2026-07-19\n- filing and paperwork\n- general shop work\n\n## 2026-07-20\n- one-on-one with my boss\n\n## 2026-07-22\n- loading and unloading\n\n## 2026-07-24\n- quick fixes around the site\n\n## 2026-07-25\n- brainstorming session\n\n## 2026-07-26\n- morning standup and follow-ups\n\n## 2026-07-28\n- routine tasks on the early shift\n\n## 2026-07-29\n- travel to the job site\n- loading and unloading\n- one-on-one with my boss",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n1. pain reliever\n2. house key\n3. light scarf\n4. allergy pills\n5. matches\n6. itinerary\n7. slippers\n8. moisturizer\n9. duct tape\n10. guidebook\n11. compass\n12. hair ties\n13. pocket knife\n14. boarding pass printout\n15. chewing gum"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-30T15:21",
+   "block": "clear-done",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "precise",
+   "intent": "The user wants every task that is marked as done taken off their party checklist. The ones that are still open stay. They refer to the file party.md.",
+   "include": [
+    "party.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "party.md: remove every task on the checklist that is already ticked off as done, and leave every task that is still open exactly as it is.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "no ticked line remains",
+     "w": 3,
+     "file": "party.md",
+     "re": "^\\s*[-*]\\s*\\[x\\]",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "welcome sign was removed, not just unticked",
+     "w": 2,
+     "file": "party.md",
+     "has": [
+      "welcome sign"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "sheet cake was removed, not just unticked",
+     "w": 2,
+     "file": "party.md",
+     "has": [
+      "sheet cake"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party.md",
+     "drop": [
+      [
+       "[x]"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read party.md 1-5"
+    },
+    {
+     "call": "replace party.md 4-5"
+    },
+    {
+     "echo": "Cleared 2 finished tasks from your party."
+    }
+   ],
+   "plain": "Clear out everything that's already ticked off in party.md. Keep what's still open.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "m300-438",
+ "now": "2027-04-21T16:52",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "lbs",
+   "asked": "pounds"
+  },
+  "person": "a sous-chef in a busy city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "prep-log.md": "# Prep Log\nI keep track of what I get through on prep at Juniper in Chicago.\n\n- 2027-04-12: Trimmed 14 lbs of leeks for the soup.\n- 2027-04-13: Showed Mina where we keep the spare apron hooks.\n- 2027-04-14: Sliced 9.5 lbs of leeks for the tart filling.\n- 2027-04-15: Cleaned 12 lbs of leeks before lunch service.\n- 2027-04-16: Moved the herb crates away from the walk-in fan.\n- 2027-04-17: Trimmed 16 lbs of leeks for the Saturday special.\n- 2027-04-19: Washed and sliced 8 lbs of leeks for the staff meal.\n- 2027-04-20: Prepped 11.5 lbs of leeks for tomorrow's soup.",
+  "sunday-with-nina.md": "# Sunday with Nina\nIdeas for when my sister comes down from Milwaukee.\n\n- Meet Nina at Union Station at 10:40 AM.\n- Get coffee near the river if it's warm out.\n- Bring her the blue scarf she left at my place.\n- Stop at the Art Institute if her train home is late enough."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-21T16:52",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How many pounds of leeks have I prepped so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 71 pounds",
+     "w": 3,
+     "has": [
+      [
+       "71"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search leeks"
+    },
+    {
+     "call": "calc 14 + 9.5 + 12 + 16 + 8 + 11.5"
+    },
+    {
+     "echo": "71 pounds so far."
+    }
+   ]
+  }
+ ]
+}

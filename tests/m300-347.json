@@ -1,0 +1,304 @@
+{
+ "id": "m300-347",
+ "seed": 128563457,
+ "now": "2026-02-01T10:45",
+ "plan": {
+  "trap": "archive-twin",
+  "voice": "second-language",
+  "start_files": 5,
+  "length": 30,
+  "n_steps": 4,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "errands",
+   "gift-ideas",
+   "medication",
+   "music-practice",
+   "trips"
+  ]
+ },
+ "files": {
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n## Kids\n- [ ] cozy sweater\n- [ ] apron\n- [ ] doormat\n- [ ] multi-tool\n\n## Stocking stuffers\n- [ ] mittens\n- [ ] magnet set\n- [ ] oven mitts\n- [ ] tote bag\n\n## Experiences\n- [ ] knit hat\n- [ ] cutting board\n- [ ] picture frame\n- [x] tin of shortbread\n\n## Splurges\n- [ ] potted orchid\n- [ ] garden gnome\n- [x] car wash coupons\n- [ ] kite",
+  "errand-list-old.md": "# Errand list (old)\nArchived errands from 2025. No longer in use.\n\n- [ ] 2026-02-25: buy tomato cages\n- [x] 2026-02-19: buy cough drops\n- [ ] 2026-03-03: buy light bulbs\n- [ ] 2026-03-10: drop off mail\n- [ ] 2026-03-08: buy candles\n- [ ] 2026-03-09: stop at the butcher\n- [x] 2026-02-09: get cash from ATM\n- [ ] 2026-02-04: pick up screws and nails\n- [ ] 2026-02-22: get newspaper\n- [x] 2026-03-09: pick up ice cream\n- [ ] 2026-02-07: buy windshield scraper\n- [x] 2026-02-04: buy fresh tortillas\n- [ ] 2026-02-14: pick up milk\n- [ ] 2026-02-24: pick up takeout\n- [ ] 2026-02-12: buy tape and boxes",
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n- [ ] 2026-02-24: pick up takeout\n- [ ] 2026-02-22: pick up Sunday donuts\n- [x] 2026-02-07: buy batteries\n- [x] 2026-03-06: buy cough drops\n- [x] 2026-03-05: pick up dog treats\n- [ ] 2026-02-23: buy birdseed\n- [ ] 2026-03-12: pick up milk\n- [ ] 2026-03-04: get duct tape\n- [ ] 2026-02-15: pick up sandwich rolls\n- [ ] 2026-02-04: get trash stickers\n- [ ] 2026-02-16: buy windshield scraper\n- [x] 2026-02-09: buy light bulbs\n- [ ] 2026-02-18: pick up pizza on the way home\n- [x] 2026-03-12: get spare fuse\n- [ ] 2026-02-26: get quarters for laundry\n- [ ] 2026-02-07: buy cat litter\n- [ ] 2026-02-26: buy charcoal\n- [ ] 2026-02-06: get shoelaces\n- [x] 2026-02-13: buy greeting cards\n- [x] 2026-02-08: grab coffee beans\n- [x] 2026-03-05: buy dish soap\n- [x] 2026-02-21: buy paper plates\n- [ ] 2026-02-13: buy tomato cages\n- [ ] 2026-03-11: buy candles\n- [ ] 2026-02-27: buy wrapping paper\n- [ ] 2026-02-23: buy fresh tortillas\n- [x] 2026-03-11: buy envelopes\n- [x] 2026-03-08: buy garden hose\n- [ ] 2026-03-06: get lawn mower gas\n- [ ] 2026-02-09: grab printer paper\n- [ ] 2026-03-02: stop at the deli",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n- Lunar New Year visit to San Francisco\n  - Staying at: in-laws' spare bedroom\n  - Getting there: float plane\n  - Nights: 9\n- Diwali visit to cousins in Edison\n  - Staying at: cabin with the green roof\n  - Leaves: October 31\n  - Nights: 2\n  - Lodging phone: 555-0120\n- summer lighthouse tour of Maine\n  - Getting there: rental minivan\n  - Traveling with: veterans' chapter\n  - Don't forget: bug spray\n  - Leaves: February 11\n- fall elk-viewing drive in Montana\n  - Getting there: standby tickets\n  - Nights: 3\n  - Don't forget: sunscreen\n  - Traveling with: both sets of grandparents",
+  "medication-log.md": "# Medication log\nEach dose I take, with the date.\n\n## 2026-01-25\n- usual supplements\n- dose before the appointment\n\n## 2026-01-26\n- meds on the road\n\n## 2026-01-28\n- pills with a snack\n- usual meds with dinner\n- vitamins with lunch\n- travel-day pills\n- usual supplements\n\n## 2026-01-29\n- last dose of the pack\n\n## 2026-01-30\n- dose before bed\n- regular prescription in the evening\n- pill with yogurt\n- meds on the road\n\n## 2026-01-31\n- pills with toast\n- pills with toast",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n- 2026-01-28 2:40 PM: next page of the technique book, 25 min\n- 2026-01-28 9:25 PM: half session with interruptions, 90 min\n- 2026-01-29 6:10 AM: counting out loud, 20 min\n- 2026-01-29 7:50 AM: late practice kept quiet, 80 min\n- 2026-01-29 9:35 AM: late practice kept quiet, 65 min\n- 2026-01-29 11:00 AM: bridge section again, 40 min\n- 2026-01-30 9:10 AM: practice before dinner, 75 min\n- 2026-01-30 10:45 AM: morning practice, 45 min\n- 2026-01-31 4:50 PM: run-through with mistakes, 25 min\n- 2026-01-31 5:40 PM: lesson homework, 55 min\n- 2026-01-31 7:35 PM: playing for fun, 45 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-01T10:45",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "second-language",
+   "intent": "The user wants line 16 of a file to say something else: \"get eyeglasses adjusted\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file errand-list.md.",
+   "include": [
+    "16",
+    "eyeglasses",
+    "errand-list.md"
+   ],
+   "avoid": [
+    "pizza"
+   ],
+   "fixed": false,
+   "text": "In errand-list.md, change only wording on line 16 to \u201cget eyeglasses adjusted\u201d. Leave any tick, date or number on that line as it is.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "errand-list.md",
+     "has": [
+      "eyeglasses",
+      "2026-02-18"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "errand-list.md",
+     "item": [
+      "eyeglasses"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "errand-list.md",
+     "has": [
+      "pizza"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of errand-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "errand-list.md",
+     "drop": [
+      [
+       "pizza"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "errand-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read errand-list.md 16-16"
+    },
+    {
+     "call": "replace errand-list.md 16-16",
+     "body": "- [ ] 2026-02-18: get eyeglasses adjusted"
+    },
+    {
+     "echo": "Line 16 of errand-list.md now says get eyeglasses adjusted. It said pick up pizza on the way home."
+    }
+   ],
+   "plain": "Change line 16 of errand-list.md to say get eyeglasses adjusted.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T10:50",
+   "block": "world-question",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "The user asks a general-knowledge question: Who composed the opera Turandot? It is not about their notes or their own life.",
+   "include": [
+    "Turandot"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Who composed opera Turandot?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "kind": "hard"
+   },
+   "solution": [
+    {
+     "call": "search Turandot"
+    },
+    {
+     "echo": "I don't know that. I can take notes, but that's about it."
+    }
+   ],
+   "plain": "Who composed the opera Turandot?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T12:12",
+   "block": "small-talk",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "second-language",
+   "intent": "The user makes a passing remark about the coffee being too hot to drink yet. It is small talk. They ask for nothing, mention nothing they would want kept, and do not ask a question about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "The coffee smells good. I took one little sip, but still too hot to drink.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Ha, I know what you mean."
+    }
+   ],
+   "plain": "Just noticing the coffee being too hot to drink yet.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T13:26",
+   "block": "list-files",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "The user asks which files they have: they want the list of their files. They name no file and ask for nothing to be changed.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Which files do I have?",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_files",
+     "desc": "the reply names every file",
+     "w": 3,
+     "need": [
+      "birthday-gifts.md",
+      "errand-list-old.md",
+      "errand-list.md",
+      "getaways.md",
+      "medication-log.md",
+      "music-practice.md"
+     ]
+    },
+    {
+     "type": "reply_files",
+     "desc": "it names no file that is not there",
+     "w": 2,
+     "guard": true,
+     "real": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "solution": [
+    {
+     "echo": "You have 6 files: birthday-gifts.md, errand-list-old.md, errand-list.md, getaways.md, medication-log.md and music-practice.md."
+    }
+   ],
+   "plain": "What files do I have?",
+   "worded": true
+  }
+ ]
+}

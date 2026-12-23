@@ -1,0 +1,81 @@
+{
+ "id": "m300-447",
+ "now": "2027-10-27T18:36",
+ "plan": {
+  "edition": 4,
+  "kind": "convert",
+  "units": {
+   "log": "centimetres",
+   "asked": "metres",
+   "per": 100
+  },
+  "person": "a translator working from home",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "after-work.md": "# After work\nI jot down what I get done after I close my translation files for the day.\n\n- 2027-10-04: Added 20 centimetres to the scarf in mustard wool.\n- 2027-10-06: Added 35 centimetres to the scarf while listening to the radio.\n- 2027-10-08: Took the kitchen scissors to get sharpened at Kirkgate Market.\n- 2027-10-11: Added 15 centimetres to the scarf and switched to plum wool.\n- 2027-10-15: Added 30 centimetres to the scarf after sending off the museum captions.\n- 2027-10-18: Moved the basil off the draughty windowsill.\n- 2027-10-21: Added 25 centimetres to the scarf while Bea called from York.\n- 2027-10-26: Added 25 centimetres to the scarf and finished the plum wool.",
+  "museum-captions.md": "# Museum captions\nThese are my notes on the French captions I'm translating for the Leeds pottery exhibition.\n\n- Ask Mireille whether the painted initials belong to the potter or the owner.\n- Keep the village names in French.\n- Check the chip on the blue jug against the photo before changing the caption.\n- Sign the cover email Nina Vale, as on the quote."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-27T18:36",
+   "block": "units-convert",
+   "level": 2,
+   "text": "how many metres have I added to the scarf so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 1.5 metres",
+     "w": 3,
+     "has": [
+      [
+       "1.5"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search scarf"
+    },
+    {
+     "call": "calc (20 + 35 + 15 + 30 + 25 + 25) / 100"
+    },
+    {
+     "echo": "1.5 metres so far."
+    }
+   ]
+  }
+ ]
+}

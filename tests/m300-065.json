@@ -1,0 +1,232 @@
+{
+ "id": "m300-065",
+ "seed": 1819270597,
+ "now": "2027-03-29T16:04",
+ "plan": {
+  "trap": "none",
+  "voice": "second-language",
+  "start_files": 13,
+  "length": 3,
+  "n_steps": 2,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "car-log",
+   "chores-done",
+   "doctor-questions",
+   "learning-goals",
+   "music-practice",
+   "party-planning",
+   "projects",
+   "restaurants",
+   "sleep",
+   "subscriptions",
+   "tech-setup",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "appointment-questions.md": "# Appointment questions\nWhat to ask at the next checkup.\n\n## Symptoms\n- [ ] dry eyes from screens\n- [ ] bug repellent safe for kids\n- [ ] jet lag tips\n- [x] sore gums\n- [ ] updated medication list\n\n## Prevention\n- [x] probiotic recommendation\n- [ ] sore calf after flights\n- [ ] constant thirst\n- [ ] brittle nails\n\n## Tests\n- [ ] salt intake\n- [ ] twitching eyelid\n- [ ] diet for high triglycerides\n- [ ] daily water goal\n- [ ] telehealth follow-up option\n\n## Medications\n- [x] standing desk advice\n- [ ] step count goal\n- [x] shaky hands in the morning\n- [ ] copy of last visit summary",
+  "book-journal.md": "# Book Journal\nMy journal of books read, one section per title.\n\n- Notes Toward a Slower Supper\n  - Recommended by: barista\n  - Read it: in the hospital waiting room\n  - Genre: business and money\n  - Got it from: borrowed from a coworker\n- Midwife's Motorcycle\n  - Paid: $78.49\n  - Verdict: would read again\n- Bookbinder's Brother\n  - Verdict: made me homesick\n  - Genre: nature essays\n  - Read it: while recovering from surgery\n- Thirteen Bridges to Abilene\n  - Recommended by: gardening podcast\n  - Finished: 2026-01-07\n- Last Drive-In at Pronghorn Flats\n  - Verdict: will try the sequel\n  - Paid: $22.50\n  - Genre: biography\n  - Recommended by: rabbi\n- Mapmaker of Moth Hollow\n  - Got it from: hospital gift cart\n  - Recommended by: yoga instructor\n  - Read it: in the staff lounge\n  - Genre: young adult\n- Catalog of Reluctant Neighbors\n  - Read it: in bed with a fever\n  - Genre: espionage thriller\n- Carousel of Minor Saints\n  - Read it: on the commuter train\n  - Paid: $100.95\n  - Genre: political history\n  - Started: December 26\n- Hail Damage Estimates\n  - Got it from: senior center book cart\n  - Recommended by: nobody, just liked the cover\n  - Paid: $117.99\n- Clockmaker's Stubborn Mule\n  - Got it from: monthly subscription crate\n  - Genre: epic fantasy\n  - Paid: $58.50\n- Sandhill Requiem\n  - Read it: during jury duty\n  - Got it from: public library hold shelf\n- Echoes in the Grain Elevator\n  - Paid: $120.99\n  - Started: March 29\n- Dust Jacket Confessions\n  - Recommended by: stranger on the subway\n  - Read it: by the wood stove\n- Small Engines, Large Regrets\n  - Started: October 29\n  - Genre: spirituality\n- Glacier's Housekeeper\n  - Finished: 2026-04-10\n  - Recommended by: grandmother\n  - Genre: philosophy\n- Trellis and the Thunderhead\n  - Verdict: couldn't put it down\n  - Got it from: yard sale\n  - Finished: 2025-07-15\n  - Read it: at the lake cabin\n- Pilgrims of the Laundromat\n  - Paid: $40.50\n  - Verdict: confusing timeline\n  - Got it from: base exchange\n  - Genre: dystopian\n- Budgeting for Wolves\n  - Genre: magical realism\n  - Read it: on the porch after supper\n  - Finished: 2026-09-29\n  - Got it from: birthday gift from Mom\n- Snowplow Driver's Lament\n  - Genre: true crime\n  - Got it from: church rummage sale",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n## 2027-03-21\n- small part ordered online\n\n## 2027-03-23\n- fluids topped up at home\n\n## 2027-03-24\n- fuses and odds and ends\n\n## 2027-03-25\n- gas on the reservation\n\n## 2027-03-26\n- gas on the way to work\n- fill-up before the holiday\n- few gallons to get home\n- gas for the borrowed truck\n\n## 2027-03-27\n- gas on payday\n- fill-up at the usual station\n- fill-up at night\n\n## 2027-03-28\n- fill-up before the holiday\n- fill-up before the holiday\n- fluids topped up at home",
+  "home-upkeep.md": "# Home upkeep\nRunning record of work done around the house.\n\n- 2027-03-11 5:00 PM: laundry started\n- 2027-03-13 6:45 AM: dishes again\n- 2027-03-15 9:35 PM: putting things back where they go\n- 2027-03-17 6:55 PM: sticky spot on the floor wiped\n- 2027-03-17 7:10 PM: bit of straightening\n- 2027-03-19 12:30 PM: desk tidying\n- 2027-03-20 4:45 PM: wiping the table\n- 2027-03-20 9:35 PM: laundry moved to the dryer\n- 2027-03-21 8:45 AM: kitchen bag out to the bin\n- 2027-03-21 1:00 PM: wiping the table\n- 2027-03-21 3:05 PM: tidying the kitchen\n- 2027-03-21 6:15 PM: few small chores\n- 2027-03-23 10:15 PM: making the beds\n- 2027-03-24 4:20 PM: basic tidying\n- 2027-03-24 6:10 PM: general pickup\n- 2027-03-25 1:35 PM: tidy before company\n- 2027-03-25 6:00 PM: load of laundry\n- 2027-03-27 9:10 PM: clearing the counters\n- 2027-03-28 10:05 AM: cleaning as I went",
+  "memberships.md": "# Memberships\nMemberships and plans I hold and when each renews.\n\n## website domain registration\n- Note: switch to annual to save\n- Renews: 2027-09-15\n- Started: 2026-12-07\n- Paid from: business account\n\n## alumni association membership\n- Cost: $152.00\n- Note: late fee waived once\n- Plan: senior rate\n\n## propane tank refills\n- Shared with: coworker carpool\n- Started: 2026-02-24\n- Note: price went up in spring",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\nSpare cables: Shoebox on the office shelf\nCharging station: Nightstand, three-port brick\nPhoto editing: Free editor on the tower\nTV picture mode: Movie mode, motion smoothing turned off\nDark mode: Follows the time of day\nCamera: Mirrorless, charger in the camera bag\nNight light mode: Warm screen from dusk\nPrinter default: Double-sided, black and white\nPhone case: Rugged one with the card slot\nThumb drives: Small tin in the desk\nRingtone: Default chime, vibrate at work\nMouse pad: Extended desk mat\nDesk lamp: Dimmable, plugged into the monitor hub\nMemory cards: Formatted in the camera each trip\nLabel maker: Top desk drawer, uses half-inch tape\nScreen protector: Tempered glass, replaced in spring\nPodcast app: Skips silence, speed one and a quarter",
+  "nights.md": "# Nights\nOne line per night about how I slept.\n\n- 2027-03-25 9:30 PM: one wake-up, 9.0 hr\n- 2027-03-26 10:10 AM: bit short on sleep, 4.0 hr\n- 2027-03-27 3:25 PM: straight through until morning, 6.0 hr\n- 2027-03-27 10:30 PM: shallow sleep, 7.0 hr\n- 2027-03-28 6:55 AM: good night overall, 6.0 hr\n- 2027-03-28 4:25 PM: yawning all afternoon, 5.5 hr",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] 2027-05-02: make extra ice\n- [ ] 2027-05-03: assign someone to greet at door\n- [ ] 2027-05-07: plan arrival time for honoree\n- [ ] 2027-04-01: buy birthday crown\n- [ ] 2027-04-23: buy extra toilet paper\n- [x] 2027-04-28: check weather forecast\n- [ ] 2027-04-25: make guest list\n- [ ] 2027-05-01: choose menu\n- [ ] 2027-04-29: choose outfit\n- [x] 2027-04-02: empty dishwasher beforehand\n- [x] 2027-04-17: sweep back porch\n- [ ] 2027-04-04: set out sunscreen\n- [ ] 2027-04-29: slice watermelon\n- [ ] 2027-04-07: tidy guest bathroom\n- [ ] 2027-04-03: buy lighter for grill\n- [ ] 2027-04-03: clear fridge space\n- [ ] 2027-04-07: find speaker cable\n- [ ] 2027-04-22: chill drinks overnight\n- [ ] 2027-04-21: buy lemonade mix\n- [x] 2027-04-24: borrow warming trays\n- [ ] 2027-05-02: set out hand towels\n- [ ] 2027-04-26: buy plastic cups",
+  "projects.md": "# Projects\nPersonal and home projects with status details for each.\n\n## birdhouses for the school auction\n- Next step: sand the second coat\n- Started: 2025-12-30\n- Target date: 2028-02-20\n\n## water heater flush\n- Materials from: auto parts counter\n- Helper: nobody, doing it alone\n\n## septic tank riser\n- Next step: watch the tutorial again\n- Started: 2026-08-28\n- Helper: tribal housing office staff",
+  "restaurants.md": "# Restaurants\nPlaces I eat out, with notes on each.\n\n- Frybread Stand\n  - Good for: quiet reading over coffee\n  - Location: inside the bowling alley\n  - Ask for: patio table under the heater\n- Buttermilk Junction\n  - Typical bill: $106.49\n  - Phone: 555-0114\n  - Cuisine: Vietnamese\n  - Location: farmers market pavilion\n- Borscht and Blini\n  - Good for: late night after a shift\n  - Usual order: lomo saltado\n- Casbah Corner\n  - Phone: 555-0160\n  - Last visit: 2026-03-16\n  - Typical bill: $4.50\n  - Usual order: crawfish boil for two\n- Twin Pines Truck Stop Grill\n  - Typical bill: $168.50\n  - Good for: out-of-town guests\n- Sweetgrass Supper Club\n  - Ask for: quiet nook past the kitchen\n  - Good for: takeout on rainy days\n  - Last visit: 2026-10-15\n- Shawarma Station\n  - Location: marina parking lot\n  - Good for: anniversary splurge\n  - Usual order: drunken noodles\n  - Typical bill: $63.00\n- Peking Lantern Express\n  - Good for: celebrating a promotion\n  - Last visit: 2026-08-02\n  - Usual order: mutton stew and frybread\n  - Typical bill: $163.99\n- Arepa Avenue\n  - Location: old train depot\n  - Usual order: margherita with basil\n  - Phone: 555-0168\n  - Ask for: upstairs balcony\n- Sakura Bento Stop\n  - Last visit: 2025-09-26\n  - Ask for: stage-side seats\n  - Usual order: gyro and lemon potatoes\n  - Phone: 555-0177\n- Midnight Griddle\n  - Cuisine: Texas barbecue\n  - Last visit: 2026-08-23\n  - Usual order: spaghetti and meatballs\n- Blue Plate on Maine Street\n  - Location: back of the grocery on Elm\n  - Usual order: half rack with slaw\n  - Last visit: 2026-06-05\n- Lemongrass Porch\n  - Good for: brunch with friends\n  - Usual order: chicken shawarma wrap\n- Dragonfly Thai Kitchen\n  - Ask for: bench outside while waiting\n  - Usual order: doner plate\n  - Location: river walk\n- Olive Branch Meze\n  - Typical bill: $150.50\n  - Last visit: 2027-01-28\n- Stuffed Pepper\n  - Cuisine: Oaxacan\n  - Location: casino food court\n- Copper Ladle\n  - Cuisine: Sichuan\n  - Good for: feeding a crowd on a budget\n  - Phone: 555-0198\n  - Usual order: saag paneer and garlic naan\n- Harvest Moon Vegan Deli\n  - Phone: 555-0102\n  - Ask for: to-go shelf pickup",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n- [ ] wrapping gifts neatly\n- [ ] video editing\n- [x] carving a turkey\n- [x] pitching a tent",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n- [ ] 2027-05-08: clean out car trunk\n- [ ] 2027-04-08: wash bath towels\n- [x] 2027-04-09: set alarm for early flight\n- [ ] 2027-04-29: shred old bank statements",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n- 2027-03-08 7:40 AM: session with a friend, 45 min\n- 2027-03-10 5:35 PM: playing for fun, 20 min\n- 2027-03-11 2:50 PM: playing for fun, 40 min\n- 2027-03-12 7:55 AM: practice before dinner, 20 min\n- 2027-03-13 11:35 AM: slow pick through a new piece, 25 min\n- 2027-03-13 4:10 PM: counting out loud, 85 min\n- 2027-03-14 1:10 PM: late practice kept quiet, 40 min\n- 2027-03-15 8:05 AM: run-through of the usual set, 10 min\n- 2027-03-15 11:35 AM: rhythm clapping, 85 min\n- 2027-03-17 3:15 PM: short session with tired hands, 20 min\n- 2027-03-18 7:55 PM: listening back to my own playing, 45 min\n- 2027-03-20 12:45 PM: longer weekend practice, 30 min\n- 2027-03-22 10:15 AM: session with a friend, 50 min\n- 2027-03-24 6:10 PM: run-through of the usual set, 15 min\n- 2027-03-26 6:25 AM: practice during nap time, 75 min\n- 2027-03-28 5:10 PM: focus on dynamics, 75 min\n- 2027-03-28 5:25 PM: playing for fun, 30 min\n- 2027-03-28 9:05 PM: longer weekend practice, 55 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-29T16:04",
+   "block": "remove-item",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "second-language",
+   "intent": "This skill no longer belongs on the user's learning list: video editing. It is not done or bought; it is simply not wanted any more, so it should come off the list. They refer to their skills (described in words, not by file name).",
+   "include": [
+    "video editing"
+   ],
+   "avoid": [
+    "skills.md"
+   ],
+   "fixed": false,
+   "text": "Can you take off video editing from my skills, please? Not that I finished it, simply I do not want it anymore.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is no longer on the list",
+     "w": 3,
+     "file": "skills.md",
+     "has": [
+      "video editing"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of skills.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "skills.md",
+     "drop": [
+      [
+       "video editing"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "skills.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read skills.md 5-5"
+    },
+    {
+     "call": "replace skills.md 5-5"
+    },
+    {
+     "echo": "Removed from your skills: video editing."
+    }
+   ],
+   "plain": "Take this off of my skills, I don't need it after all: video editing.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-29T17:02",
+   "block": "add-subject",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "second-language",
+   "intent": "The user tells the assistant about a restaurant that is not in their notes yet: Mesquite Moon Grill. They give two facts: Cuisine: New Mexican; and Last visit: 2025-05-28. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "Mesquite Moon Grill",
+    "New Mexican",
+    "2025-05-28"
+   ],
+   "avoid": [
+    "restaurants.md"
+   ],
+   "fixed": false,
+   "text": "There is restaurant I like, Mesquite Moon Grill, the cuisine is New Mexican, and my last visit there was 2025-05-28.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "there is a new heading for Mesquite Moon Grill",
+     "w": 3,
+     "file": "restaurants.md",
+     "heading": [
+      "Mesquite"
+     ],
+     "style": "outline",
+     "min": 1
+    },
+    {
+     "type": "in_section",
+     "desc": "Cuisine is under that heading",
+     "w": 2,
+     "file": "restaurants.md",
+     "heading": [
+      "Mesquite"
+     ],
+     "has": [
+      "Mexican"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "in_section",
+     "desc": "Last visit is under that heading",
+     "w": 2,
+     "file": "restaurants.md",
+     "heading": [
+      "Mesquite"
+     ],
+     "has": [
+      "2025-05-28"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of restaurants.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "restaurants.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "restaurants.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "append restaurants.md",
+     "body": "- Mesquite Moon Grill\n  - Cuisine: New Mexican"
+    },
+    {
+     "call": "read restaurants.md 77-78"
+    },
+    {
+     "call": "insert restaurants.md 78",
+     "body": "  - Last visit: 2025-05-28"
+    },
+    {
+     "echo": "Added Mesquite Moon Grill to your restaurants: Cuisine: New Mexican; Last visit: 2025-05-28."
+    }
+   ],
+   "plain": "A new restaurant to keep: Mesquite Moon Grill. Cuisine: New Mexican. Last visit: 2025-05-28.",
+   "worded": true
+  }
+ ]
+}

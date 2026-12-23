@@ -1,0 +1,80 @@
+{
+ "id": "m300-436",
+ "now": "2027-02-21T08:32",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "m",
+   "asked": "metres"
+  },
+  "person": "a beekeeper on a smallholding",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "willow-bank-february.md": "# February at Willow Bank\nMy notes on winter jobs around the smallholding.\n\n- 2027-02-02: Laid 8 m of hedge from the apiary gate towards the ditch.\n- 2027-02-04: Laid 11 m of hedge along the ditch, mostly hawthorn.\n- 2027-02-06: Put spare hive roofs in the feed shed before the rain.\n- 2027-02-08: Laid 6 m of hedge where the old elder came out.\n- 2027-02-11: Laid 9 m of hedge up to the stone trough.\n- 2027-02-14: Mair dropped off some empty honey jars from the village shop.\n- 2027-02-17: Laid 7 m of hedge past the trough towards the lane.\n- 2027-02-20: Laid 10 m of hedge along the lane before the ground got too soft.",
+  "mums-birthday-tea.md": "# Mum's birthday tea\nIdeas for having Mum and the family over for tea.\n\n- Ask Rhys to bring the folding chairs from his porch.\n- Mum wants lemon drizzle cake with no icing.\n- Put the blue tablecloth on once the kitchen table is clear.\n- Dig out the photo of Mum and Auntie Nia at Aberaeron harbour."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-21T08:32",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How many metres of hedge have I laid so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 51 metres",
+     "w": 3,
+     "has": [
+      [
+       "51"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search hedge"
+    },
+    {
+     "call": "calc 8 + 11 + 6 + 9 + 7 + 10"
+    },
+    {
+     "echo": "51 metres so far."
+    }
+   ]
+  }
+ ]
+}

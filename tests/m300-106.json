@@ -1,0 +1,601 @@
+{
+ "id": "m300-106",
+ "seed": 344664927,
+ "now": "2026-09-04T16:33",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 1,
+  "length": 0,
+  "n_steps": 6,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "meal-ideas",
+   "medication",
+   "reading-list",
+   "to-dos",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\n**Cup holder insert**\nRemoves for cleaning\n\n**Seat covers**\nFront pair, machine washable\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Bike rack**\nHitch mount, 1.25 inch receiver\n\n**Tire gauge**\nGlove compartment\n\n**Reusable bags**\nCargo area, left side\n\n**Floor mats**\nRubber set from November through April\n\n**Vacuum**\nCoin machine at the wash\n\n**Headlights**\nLeave on auto\n\n**Sunshade**\nFolded behind the seat\n\n**License plate frame**\nPlain black\n\n**Garage clearance**\nFits only without the cargo box\n\n**Cruise control**\nStalk on the right\n\n**Radio presets**\nPublic station on one, classic country on two\n\n**Rattle**\nHeat shield, harmless\n\n**Dome light**\nMiddle position\n\n**Heated seats**\nLow setting only\n\n**Umbrella**\nUnder the passenger seat\n\n**Child locks**\nOff since the kids got older\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Charging cable**\nConsole bin\n\n**Air freshener**\nNone, gives me a headache\n\n**First aid pouch**\nGlove compartment\n\n**Paper towels**\nCargo area\n\n**Flashlight**\nConsole bin\n\n**Phone mount**\nVent clip, right of the wheel\n\n**Seat memory**\nPosition one is mine\n\n**Cargo cover**\nStored in the basement\n\n**Car wash**\nTouchless only, monthly",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n- [ ] chicken kebabs with couscous\n- [x] sweet potato hash with fried eggs\n- [ ] sesame noodles with cucumber\n- [ ] spinach and feta stuffed chicken\n- [ ] chicken and wild rice soup\n- [ ] french toast and sausage links\n- [x] cold cut subs\n- [x] penne with vodka sauce\n- [ ] roasted cauliflower bowls\n- [ ] veggie burgers with sweet potato fries\n- [ ] chicken lettuce wraps\n- [x] chicken salad on croissants\n- [x] ravioli with brown butter\n- [x] tilapia with mango salsa\n- [ ] bagels with smoked trout\n- [ ] polenta with roasted tomatoes\n- [ ] tofu scramble with peppers\n- [ ] baked ham sliders",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n## Series\n- [ ] animated series about talking raccoons",
+  "pills.md": "# Pills\nWhat I took and when.\n\n## 2026-08-22\n- regular prescription in the morning\n- meds before leaving for work\n\n## 2026-08-24\n- usual meds with dinner\n\n## 2026-08-25\n- early dose before the gym\n- last dose of the pack\n- evening meds an hour late\n- dose when the alarm went off\n- meds on the road\n\n## 2026-08-26\n- meds on the road\n- usual pills but early\n\n## 2026-08-27\n- meds at the office\n\n## 2026-08-28\n- regular prescription in the morning\n\n## 2026-08-29\n- regular prescription in the evening\n\n## 2026-08-31\n- early dose before the gym\n\n## 2026-09-01\n- late-night dose\n- chewable after lunch\n\n## 2026-09-03\n- pills from the weekly organizer",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n- [ ] 2026-10-11: dust bookshelves\n- [ ] 2026-10-03: pack gym bag\n- [ ] 2026-09-09: water houseplants\n- [x] 2026-09-24: wipe kitchen counters\n- [ ] 2026-09-27: mop kitchen floor\n- [ ] 2026-09-21: charge camera battery\n- [ ] 2026-10-04: check mailbox\n- [ ] 2026-10-02: text babysitter\n- [x] 2026-09-13: submit expense report\n- [ ] 2026-09-27: take out recycling\n- [x] 2026-10-02: review calendar for next week\n- [ ] 2026-09-19: clean microwave\n- [x] 2026-09-20: call plumber for estimate\n- [ ] 2026-09-06: sweep porch\n- [x] 2026-10-04: pay water bill\n- [ ] 2026-09-25: set alarm for early flight",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n- [ ] family saga set in the Ozarks\n- [x] essay collection on fatherhood\n- [x] book on training for a triathlon\n- [ ] introduction to chess openings\n- [ ] poetry about city summers\n- [ ] history of jazz in New Orleans"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-04T16:33",
+   "block": "remove-item",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "This title no longer belongs on the user's watch list: animated series about talking raccoons. It is not done or bought; it is simply not wanted any more, so it should come off the list. They refer to the file movies-and-shows.md.",
+   "include": [
+    "raccoons",
+    "movies-and-shows.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "movies-and-shows.md: remove animated series about talking raccoons. Not watched, just unwanted.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is no longer on the list",
+     "w": 3,
+     "file": "movies-and-shows.md",
+     "has": [
+      "raccoons"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of movies-and-shows.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "movies-and-shows.md",
+     "drop": [
+      [
+       "raccoons"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "movies-and-shows.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read movies-and-shows.md 5-5"
+    },
+    {
+     "call": "replace movies-and-shows.md 5-5"
+    },
+    {
+     "echo": "Removed from your movies and shows: animated series about talking raccoons."
+    }
+   ],
+   "plain": "Take this off of movies-and-shows.md, I don't need it after all: animated series about talking raccoons.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-04T18:07",
+   "block": "start-over",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "The user wants their reading list wiped and started over. Afterwards it should hold only these 2 books: natural history of the Everglades; workbook for learning Spanish verbs. Everything that was on it before goes, \"history of jazz in New Orleans\" included. The file and its title stay. They refer to the file to-read.md.",
+   "include": [
+    "Everglades",
+    "Spanish",
+    "to-read.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Wipe to-read.md. New contents, only these two: natural history of the Everglades; workbook for learning Spanish verbs. Keep the file and title.",
+   "skills": [
+    "taking-notes",
+    "files"
+   ],
+   "tools": [
+    "read",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"Everglades\"",
+     "w": 3,
+     "file": "to-read.md",
+     "has": [
+      "Everglades"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"Spanish\"",
+     "w": 3,
+     "file": "to-read.md",
+     "has": [
+      "Spanish"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "what was on the list before is gone",
+     "w": 3,
+     "file": "to-read.md",
+     "has": [
+      "New Orleans"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nothing but the new items is on the list",
+     "w": 2,
+     "guard": true,
+     "file": "to-read.md",
+     "re": "^\\s*[-*]\\s*\\[[ x]\\]",
+     "min": 2,
+     "max": 2
+    },
+    {
+     "type": "order",
+     "desc": "the title line and the sentence under it are still at the top",
+     "w": 2,
+     "guard": true,
+     "file": "to-read.md",
+     "sequence": [
+      "# To read",
+      "Books waiting on my list."
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "to-read.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "call": "read to-read.md 1-3"
+    },
+    {
+     "call": "write to-read.md",
+     "body": "# To read\nBooks waiting on my list.\n\n- [ ] natural history of the Everglades\n- [ ] workbook for learning Spanish verbs"
+    },
+    {
+     "echo": "Started your to read over. It now holds: natural history of the Everglades; workbook for learning Spanish verbs."
+    }
+   ],
+   "plain": "Start over with to-read.md: clear everything on the list and put just these on it: natural history of the Everglades; workbook for learning Spanish verbs.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-04T18:39",
+   "block": "add-reference",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "terse",
+   "intent": "The user gives a piece of reference information to keep in their car reference (described in words, not by file name). The label is \"Washer fluid\" and the answer is \"Winter mix rated to minus 20\".",
+   "include": [
+    "Washer fluid",
+    "Winter mix rated to minus 20"
+   ],
+   "avoid": [
+    "car-reference.md"
+   ],
+   "fixed": false,
+   "text": "Stick this in my car reference. Washer fluid: Winter mix rated to minus 20.",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "car-reference.md",
+     "has": [
+      "minus 20"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of car-reference.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "car-reference.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "car-reference.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "in_section",
+     "desc": "the answer sits under its label",
+     "w": 2,
+     "file": "car-reference.md",
+     "heading": [
+      "Washer fluid"
+     ],
+     "has": [
+      "minus 20"
+     ],
+     "style": "bold"
+    }
+   ],
+   "solution": [
+    {
+     "call": "append car-reference.md",
+     "body": "\n**Washer fluid**\nWinter mix rated to minus 20"
+    },
+    {
+     "echo": "Saved to your car reference: Washer fluid: Winter mix rated to minus 20."
+    }
+   ],
+   "plain": "For future reference in my car reference: Washer fluid: Winter mix rated to minus 20.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-04T19:47",
+   "block": "clear-done",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "The user wants every task that is marked as done taken off their to-do list. The ones that are still open stay. They refer to the file things-to-do.md.",
+   "include": [
+    "things-to-do.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "In things-to-do.md, delete every task marked done. Leave the open ones.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "no ticked line remains",
+     "w": 3,
+     "file": "things-to-do.md",
+     "re": "^\\s*[-*]\\s*\\[x\\]",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "expense was removed, not just unticked",
+     "w": 2,
+     "file": "things-to-do.md",
+     "has": [
+      "expense"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "plumber was removed, not just unticked",
+     "w": 2,
+     "file": "things-to-do.md",
+     "has": [
+      "plumber"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of things-to-do.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "things-to-do.md",
+     "drop": [
+      [
+       "[x]"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "things-to-do.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 16 calls",
+     "w": 1,
+     "guard": true,
+     "max": 16
+    }
+   ],
+   "solution": [
+    {
+     "call": "read things-to-do.md 1-19"
+    },
+    {
+     "call": "replace things-to-do.md 18-18"
+    },
+    {
+     "call": "replace things-to-do.md 16-16"
+    },
+    {
+     "call": "replace things-to-do.md 14-14"
+    },
+    {
+     "call": "replace things-to-do.md 12-12"
+    },
+    {
+     "call": "replace things-to-do.md 7-7"
+    },
+    {
+     "echo": "Cleared 5 finished tasks from your things to do."
+    }
+   ],
+   "plain": "Clear out everything that's already ticked off in things-to-do.md. Keep what's still open.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-04T21:16",
+   "block": "log-explicit-date",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "terse",
+   "intent": "On August 21 (that is 2026-08-21, within the past six weeks) the user had or did this dose: cough syrup. They name the month and the day, not the year, and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "cough syrup",
+    [
+     "August 21",
+     "Aug 21"
+    ]
+   ],
+   "avoid": [
+    "pills.md"
+   ],
+   "fixed": false,
+   "text": "Took cough syrup on August 21.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"cough syrup\"",
+     "w": 3,
+     "file": "pills.md",
+     "has": [
+      "cough syrup"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "cough syrup sits under the heading 2026-08-21",
+     "w": 2,
+     "file": "pills.md",
+     "heading": [
+      "2026-08-21"
+     ],
+     "has": [
+      "cough syrup"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of pills.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "pills.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "pills.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append pills.md",
+     "body": "\n## 2026-08-21\n- cough syrup"
+    },
+    {
+     "echo": "Saved to your pills: cough syrup, Friday 2026-08-21."
+    }
+   ],
+   "plain": "On August 21 I had this, please log it: cough syrup.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-04T22:25",
+   "block": "save-two-files",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "terse",
+   "intent": "In one message the user reports two unrelated things. One is a dose from earlier today, with no clock time: motion sickness patch before the ferry. The other is a new meal for their meal ideas list: pesto pasta with cherry tomatoes. They describe both places in words, not by file name: their pills and their meal ideas.",
+   "include": [
+    "motion sickness",
+    "pesto"
+   ],
+   "avoid": [
+    "meal-ideas.md",
+    "pills.md"
+   ],
+   "fixed": false,
+   "text": "Jot in my pills: motion sickness patch before the ferry, earlier today. And toss pesto pasta with cherry tomatoes onto my meal ideas.",
+   "skills": [
+    "taking-notes",
+    "files",
+    "dates-times"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the dose",
+     "w": 3,
+     "file": "pills.md",
+     "has": [
+      "motion sickness"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the meal",
+     "w": 3,
+     "file": "meal-ideas.md",
+     "has": [
+      "pesto"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the dose sits under 2026-09-04",
+     "w": 2,
+     "file": "pills.md",
+     "heading": [
+      "2026-09-04"
+     ],
+     "has": [
+      "motion sickness"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of pills.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "pills.md"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of meal-ideas.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "meal-ideas.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "pills.md",
+      "meal-ideas.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "append pills.md",
+     "body": "\n## 2026-09-04\n- motion sickness patch before the ferry"
+    },
+    {
+     "call": "append meal-ideas.md",
+     "body": "- [ ] pesto pasta with cherry tomatoes"
+    },
+    {
+     "echo": "Saved to your pills: motion sickness patch before the ferry. Added to your meal ideas: pesto pasta with cherry tomatoes."
+    }
+   ],
+   "plain": "Two things. From earlier today for my pills: motion sickness patch before the ferry. And new for my meal ideas: pesto pasta with cherry tomatoes.",
+   "worded": true
+  }
+ ]
+}

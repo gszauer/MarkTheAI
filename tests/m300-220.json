@@ -1,0 +1,195 @@
+{
+ "id": "m300-220",
+ "seed": 1545374486,
+ "now": "2028-01-01T07:31",
+ "plan": {
+  "trap": "year-boundary",
+  "voice": "precise",
+  "start_files": 0,
+  "length": 120,
+  "n_steps": 3,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-01-01T07:31",
+   "block": "date-no-files",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "precise",
+   "intent": "The user asks for the date that falls 18 days after the coming Monday (the first Monday after today). No file is involved, and nothing is to be saved.",
+   "include": [
+    "Monday",
+    [
+     "18 days",
+     "eighteen days"
+    ]
+   ],
+   "avoid": [
+    "2028-01-21",
+    "January 21",
+    "2028-01-03",
+    "January 3"
+   ],
+   "fixed": false,
+   "text": "I wonder what date falls exactly 18 days after this coming Monday, by which I mean the first Monday after today.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the date, 2028-01-21",
+     "w": 3,
+     "has": [
+      [
+       "2028-01-21",
+       "January 21",
+       "Jan 21",
+       "Jan. 21",
+       "21 January",
+       "1/21",
+       "21st of January",
+       "21st January",
+       "21st of Jan"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Mon"
+    },
+    {
+     "call": "date 2028-01-03 + 18 days"
+    },
+    {
+     "echo": "That is Friday, 2028-01-21."
+    }
+   ],
+   "plain": "What's the date 18 days after this coming Monday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T08:20",
+   "block": "small-talk",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "precise",
+   "intent": "The user makes a passing remark about a dog barking down the street. It is small talk. They ask for nothing, mention nothing they would want kept, and do not ask a question about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "The afternoon light is coming in at a low angle through the front window. There is a dog barking somewhere down the street, at fairly regular intervals. Otherwise the block is entirely quiet. The air has that still quality it sometimes gets.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Ha, I know what you mean."
+    }
+   ],
+   "plain": "Just noticing a dog barking down the street.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-01-01T09:50",
+   "block": "rewrite-polite",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "precise",
+   "intent": "The user is about to send this sentence to their tenant and wants it reworded to be more polite, with the same meaning. The sentence, word for word: \"I need the keys back tomorrow.\"",
+   "include": [
+    "I need the keys back tomorrow."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I am about to send the following sentence to my tenant, and it strikes me as blunter than I intend: \"I need the keys back tomorrow.\" I wonder how the same meaning would read if it were worded more politely.",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses a polite form",
+     "w": 3,
+     "re": "\\b(please|could|would|kindly|mind|appreciate|grateful|thank|may i|sorry|excuse me|when you (get|have) a (chance|moment|minute)|if (it is|it's|that is|that's) (ok|okay|possible)|at your (earliest )?convenience|be able to)"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply is a full sentence",
+     "w": 1,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "the blunt sentence is not handed back unchanged",
+     "w": 2,
+     "guard": true,
+     "not_re": "^\\W*I\\ need\\ the\\ keys\\ back\\ tomorrow\\W*$"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Could I please have the keys back tomorrow?"
+    }
+   ],
+   "plain": "I am about to send this to my tenant and it sounds rude to me: \"I need the keys back tomorrow.\"",
+   "worded": true
+  }
+ ]
+}

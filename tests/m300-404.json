@@ -1,0 +1,87 @@
+{
+ "id": "m300-404",
+ "now": "2027-10-19T13:51",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a ferry deckhand on an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "oban-shopping.md": "# Oban shopping\nThings I picked up on my day off the Lismore ferry.\n\n- 2027-10-16: Got two pairs of wool socks from the outdoor shop on George Street.\n- Vacuum flask for early shifts: bought a green Stanley at the same shop.\n- Put the spare boot laces in the tin by the back door.\n- Dropped Morag's library books off before heading to the pier.",
+  "ferry-week.md": "# Ferry week\nMy deck shifts and things to remember at the Point slip.\n\n- 2027-10-19: Meet Iona at the slip at 6:40 AM to check the lines.\n- Leave the spare gloves in the wheelhouse for Calum.\n- 2027-10-21: Swap the first crossing with Calum so I can take Mum to the dentist.\n- Ask Iona where she wants the new deck brush hung."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-19T13:51",
+   "block": "find-gap",
+   "level": 2,
+   "text": "what make was that thermos i bought for the early shifts?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives Stanley",
+     "w": 3,
+     "has": [
+      "Stanley"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search thermos"
+    },
+    {
+     "call": "find brand of my new insulated bottle"
+    },
+    {
+     "echo": "Vacuum flask for early shifts: bought a green Stanley at the same shop."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- Vacuum flask for early shifts: bought a green Stanley at the same shop.",
+  "question_word": "thermos",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "brand of my new insulated bottle"
+ }
+}

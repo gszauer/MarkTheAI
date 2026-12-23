@@ -1,0 +1,90 @@
+{
+ "id": "m300-156",
+ "seed": 667948130,
+ "now": "2027-11-28T13:34",
+ "plan": {
+  "trap": "crowded-day",
+  "voice": "precise",
+  "start_files": 3,
+  "length": 3,
+  "n_steps": 1,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "expenses",
+   "gift-ideas",
+   "music-practice"
+  ]
+ },
+ "files": {
+  "holiday-gifts.md": "# Holiday gifts\nGift ideas for the holidays.\n\n1. mittens\n2. popcorn tin\n3. knit hat\n4. scratch-off tickets\n5. keychain\n6. bookmark\n7. spice rack\n8. multi-tool\n9. sticker book\n10. car wash coupons\n11. playing cards\n12. apron\n13. tin of shortbread\n14. magnet set\n15. handwritten letter\n16. yo-yo\n17. cheese board\n18. hand cream\n19. piggy bank\n20. restaurant gift certificate\n21. jar of local honey",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n- 2027-11-21 9:15 AM: practice in the garage, 60 min\n- 2027-11-21 3:40 PM: play-along with recordings, 35 min\n- 2027-11-21 9:55 PM: playing for the cat, 50 min\n- 2027-11-22 6:00 PM: lesson homework, 75 min\n- 2027-11-24 7:05 PM: noodling around, 80 min\n- 2027-11-25 5:05 PM: session with a friend, 25 min\n- 2027-11-25 10:55 PM: repertoire review, 50 min\n- 2027-11-26 3:15 PM: finger warm-ups, 55 min\n- 2027-11-26 4:35 PM: session with a friend, 85 min\n- 2027-11-27 7:05 PM: timing work, 20 min",
+  "ledger.md": "# Ledger\nPayments and purchases with their amounts.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-11-26 | kitchen odds and ends | 54.50 |\n| 2027-11-26 | few things at the dollar store | 89.25 |\n| 2027-11-27 | gift wrap and tape | 139.75 |\n| 2027-11-28 | car wash | 41.00 |\n| 2027-11-28 | rideshare to the airport | 237.00 |\n| 2027-11-28 | streaming subscription renewal | 194.75 |\n| 2027-11-28 | snack from the vending machine | 10.75 |\n| 2027-11-28 | quick stop at the corner store | 167.50 |\n| 2027-11-28 | lunch out with coworkers | 227.50 |\n| 2027-11-28 | bottled water for the game | 180.25 |\n| 2027-11-28 | reusable water bottle | 138.50 |\n| 2027-11-28 | kitchen odds and ends | 125.50 |\n| 2027-11-28 | reusable water bottle | 176.00 |\n| 2027-11-28 | breakfast at the diner | 154.00 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-28T13:34",
+   "block": "total-day",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "precise",
+   "intent": "The user asks for today's total amount: the numbers of all of today's expenses, added up. They state no numbers themselves. The entries are in their ledger (described in words, not by file name).",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "1652.75",
+    "ledger.md"
+   ],
+   "fixed": false,
+   "text": "From my ledger, I would like the total of all of today's expenses, every amount dated today added together.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's total, 1652.75",
+     "w": 3,
+     "has": [
+      [
+       "1652.75"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-11-28"
+    },
+    {
+     "call": "calc 41.00 + 237.00 + 194.75 + 10.75 + 167.50 + 227.50 + 180.25 + 138.50 + 125.50 + 176.00 + 154.00"
+    },
+    {
+     "echo": "Today's total in your ledger is $1652.75, from 11 expenses."
+    }
+   ],
+   "plain": "What's my total amount for today in my ledger?",
+   "worded": true
+  }
+ ]
+}

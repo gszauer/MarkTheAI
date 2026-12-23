@@ -1,0 +1,109 @@
+{
+ "id": "m300-522",
+ "now": "2031-05-09T10:44",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_row"
+  ],
+  "person": "Tova, a carpenter living in a farm",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "tovas-meal-notes.md": "# What I Ate at Bracken Farm\nMeals and snacks I fit in between carpentry jobs and chores at Bracken Farm.\n\n| Date | Meal or snack | Food | Where I ate |\n|---|---|---|---|\n| 2031-04-29 | Breakfast | Fried eggs on rye | Kitchen bench |\n| 2031-04-29 | Afternoon snack | Apple slices and cheddar | Workshop doorstep |\n| 2031-04-30 | Lunch | Leek and potato soup | Beside the gate I was rehanging |\n| 2031-05-03 | Supper | Roast carrots and butter beans | Kitchen table with Elsie |\n| 2031-05-05 | Morning snack | Ginger biscuit | Feed shed |\n| 2031-05-06 | Lunch | Egg and pickle sandwich | Under the pear tree |",
+  "choir-thursday.md": "# Thursday Choir\nNotes for Thursday choir practice at Alder Hall.\n\n- Warmups at 7:05 PM.\n- Elsie has my blue folder.\n- Ask Mae about the high part in The Water Is Wide.\n- Leave the side door on the latch for Tom."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2031-05-09T10:44",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "In my Bracken Farm meal notes, the entry for the 30th is wrong. It was breakfast: porridge with honey, out on Elsie’s porch.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| 2031-04-30 | Breakfast | Porridge with honey | Elsie’s porch |: there",
+     "w": 3,
+     "file": "tovas-meal-notes.md",
+     "re": "^\\s*\\|\\s*2031\\-04\\-30\\s*\\|(?=[^|]*\\bbreakfast)[^|]*\\|(?=[^|]*\\bporridge)(?=[^|]*\\bhoney)[^|]*\\|(?=[^|]*\\belsie’s)(?=[^|]*\\bporch)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2031-04-30 | Lunch | Leek and potato soup | Beside the gate I was re: no longer there",
+     "w": 3,
+     "file": "tovas-meal-notes.md",
+     "re": "^\\s*\\|\\s*2031\\-04\\-30\\s*\\|\\s*Lunch\\s*\\|\\s*Leek\\ and\\ potato\\ soup\\s*\\|\\s*Beside\\ the\\ gate\\ I\\ was\\ rehanging\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "tovas-meal-notes.md has 8 list and table lines",
+     "w": 2,
+     "file": "tovas-meal-notes.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "tovas-meal-notes.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*Meal\\ or\\ snack\\s*\\|\\s*Food\\s*\\|\\s*Where\\ I\\ ate\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-04\\-29\\s*\\|\\s*Breakfast\\s*\\|\\s*Fried\\ eggs\\ on\\ rye\\s*\\|\\s*Kitchen\\ bench\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-04\\-29\\s*\\|\\s*Afternoon\\ snack\\s*\\|\\s*Apple\\ slices\\ and\\ cheddar\\s*\\|\\s*Workshop\\ doorstep\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-04\\-30\\s*\\|(?=[^|]*\\bbreakfast)[^|]*\\|(?=[^|]*\\bporridge)(?=[^|]*\\bhoney)[^|]*\\|(?=[^|]*\\belsie’s)(?=[^|]*\\bporch)[^|]*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-05\\-03\\s*\\|\\s*Supper\\s*\\|\\s*Roast\\ carrots\\ and\\ butter\\ beans\\s*\\|\\s*Kitchen\\ table\\ with\\ Elsie\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-05\\-05\\s*\\|\\s*Morning\\ snack\\s*\\|\\s*Ginger\\ biscuit\\s*\\|\\s*Feed\\ shed\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-05\\-06\\s*\\|\\s*Lunch\\s*\\|\\s*Egg\\ and\\ pickle\\ sandwich\\s*\\|\\s*Under\\ the\\ pear\\ tree\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "tovas-meal-notes.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read tovas-meal-notes.md"
+    },
+    {
+     "call": "replace tovas-meal-notes.md 8-8",
+     "body": "| 2031-04-30 | Breakfast | Porridge with honey | Elsie’s porch |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,606 @@
+{
+ "id": "m300-022",
+ "seed": 1790476625,
+ "now": "2026-03-16T11:15",
+ "plan": {
+  "trap": "near-duplicate-entries",
+  "voice": "formal",
+  "start_files": 6,
+  "length": 250,
+  "n_steps": 6,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "chores-done",
+   "garden",
+   "meal-ideas",
+   "mood",
+   "pets",
+   "running"
+  ]
+ },
+ "files": {
+  "cleaning-log.md": "# Cleaning log\nLog of cleaning and other household jobs.\n\n## 2025-09-23\n- laundry started\n- tidy before company\n- laundry moved to the dryer\n\n## 2025-09-24\n- tidy before company\n- tidy before company\n- morning dishes\n\n## 2025-09-25\n- laundry started\n\n## 2025-09-26\n- general straightening before bed\n- general cleaning for an hour or so\n- small cleanup\n- sock matching\n\n## 2025-09-27\n- load of laundry\n\n## 2025-09-28\n- spot cleaning here and there\n\n## 2025-09-29\n- laundry moved to the dryer\n- after-dinner cleanup\n\n## 2025-10-01\n- straightening up the den\n- cleaning as I went\n\n## 2025-10-02\n- picking up after the kids\n\n## 2025-10-03\n- quick tidy of the house\n\n## 2025-10-04\n- darks in the wash\n\n## 2025-10-06\n- yard pickup\n- whites in the wash\n\n## 2025-10-08\n- weekend cleanup\n- dishes after dinner\n\n## 2025-10-09\n- small cleanup\n\n## 2025-10-10\n- general pickup\n- craft mess cleanup\n- small cleanup\n\n## 2025-10-12\n- sweeping the kitchen\n\n## 2025-10-14\n- counter wiping\n- dishes after dinner\n\n## 2025-10-15\n- craft mess cleanup\n- evening reset of the house\n- few small chores\n\n## 2025-10-17\n- load of laundry\n\n## 2025-10-19\n- bit of straightening\n\n## 2025-10-20\n- shoes back by the door\n- wiping the table\n- tidy of the bedroom\n- counter wiping\n\n## 2025-10-22\n- dishes again\n\n## 2025-10-23\n- few small chores\n\n## 2025-10-24\n- bit of straightening\n- laundry moved to the dryer\n\n## 2025-10-26\n- picking up after the kids\n- putting things back where they go\n- general cleaning for an hour or so\n- yard pickup\n- general cleaning for an hour or so\n\n## 2025-10-28\n- wiping the table\n- reset of the family room\n- quick sweep\n- basic tidying\n- shoes back by the door\n\n## 2025-10-29\n- weekend cleanup\n- tidying the kitchen\n\n## 2025-10-31\n- wiping the table\n\n## 2025-11-02\n- putting things back where they go\n- desk tidying\n\n## 2025-11-04\n- evening reset of the house\n\n## 2025-11-05\n- sock matching\n\n## 2025-11-06\n- spot cleaning here and there\n- kitchen bag out to the bin\n- whites in the wash\n\n## 2025-11-07\n- general straightening before bed\n\n## 2025-11-08\n- general cleaning for an hour or so\n- reset of the family room\n- quick tidy of the house\n\n## 2025-11-09\n- light cleaning\n- few small chores\n- few small chores\n- bit of straightening\n- picking up after the kids\n\n## 2025-11-10\n- quick tidy of the house\n- quick tidy of the house\n\n## 2025-11-11\n- morning dishes\n- clearing the counters\n\n## 2025-11-12\n- laundry moved to the dryer\n\n## 2025-11-13\n- clutter cleared off the table\n- yard pickup\n- sweeping the kitchen\n- tidy before company\n\n## 2025-11-14\n- weekend cleanup\n\n## 2025-11-15\n- small cleanup\n- laundry started\n- desk tidying\n\n## 2025-11-16\n- making the beds\n- straightening up the den\n\n## 2025-11-17\n- laundry started\n- evening reset of the house\n- light cleaning\n\n## 2025-11-18\n- general pickup\n\n## 2025-11-19\n- spot cleaning here and there\n\n## 2025-11-21\n- general pickup\n- cleanup after breakfast\n\n## 2025-11-22\n- basic tidying\n- mudroom cubby cleanout\n\n## 2025-11-23\n- laundry moved to the dryer\n\n## 2025-11-24\n- dishes after dinner\n- reset of the family room\n\n## 2025-11-25\n- putting things back where they go\n- general straightening before bed\n\n## 2025-11-26\n- making the beds\n- mudroom cubby cleanout\n\n## 2025-11-28\n- desk tidying\n\n## 2025-11-29\n- desk tidying\n- quick tidy of the house\n\n## 2025-11-30\n- tidying the kitchen\n\n## 2025-12-01\n- tidying the kitchen\n- kitchen bag out to the bin\n- morning dishes\n- craft mess cleanup\n\n## 2025-12-02\n- kitchen bag out to the bin\n\n## 2025-12-04\n- small cleanup\n\n## 2025-12-05\n- shoes back by the door\n- bit of straightening\n- laundry moved to the dryer\n\n## 2025-12-07\n- quick tidy of the house\n\n## 2025-12-08\n- reset of the family room\n\n## 2025-12-09\n- general straightening before bed\n\n## 2025-12-10\n- light cleaning\n\n## 2025-12-11\n- morning dishes\n\n## 2025-12-12\n- tidying the kitchen\n\n## 2025-12-14\n- basic tidying\n\n## 2025-12-15\n- straightening up the den\n- basic tidying\n\n## 2025-12-17\n- sweeping the kitchen\n\n## 2025-12-18\n- sticky spot on the floor wiped\n- mudroom cubby cleanout\n\n## 2025-12-19\n- cleaning as I went\n\n## 2025-12-21\n- bit of straightening\n\n## 2025-12-22\n- laundry moved to the dryer\n- few small chores\n\n## 2025-12-23\n- bit of straightening\n- light cleaning\n- few small chores\n- tidy before company\n\n## 2025-12-24\n- quick tidy of the house\n- putting things back where they go\n- sweeping the kitchen\n\n## 2025-12-25\n- after-dinner cleanup\n\n## 2025-12-26\n- picking up after the kids\n- morning dishes\n- load of laundry\n- tidy before company\n- craft mess cleanup\n\n## 2025-12-28\n- laundry started\n\n## 2025-12-29\n- putting things back where they go\n\n## 2025-12-30\n- shoes back by the door\n\n## 2025-12-31\n- bit of straightening\n- sweeping the kitchen\n\n## 2026-01-02\n- kitchen bag out to the bin\n\n## 2026-01-03\n- straightening up the den\n- general pickup\n\n## 2026-01-04\n- sock matching\n\n## 2026-01-05\n- reset of the family room\n- counter wiping\n\n## 2026-01-07\n- clearing the counters\n- morning dishes\n- tidying the kitchen\n- dishes again\n\n## 2026-01-08\n- laundry moved to the dryer\n- spot cleaning here and there\n- yard pickup\n\n## 2026-01-09\n- bit of straightening\n\n## 2026-01-10\n- tidy of the bedroom\n\n## 2026-01-11\n- darks in the wash\n- laundry moved to the dryer\n- counter wiping\n\n## 2026-01-12\n- sock matching\n- basic tidying\n\n## 2026-01-13\n- clearing the counters\n\n## 2026-01-14\n- basic tidying\n- counter wiping\n\n## 2026-01-15\n- evening reset of the house\n\n## 2026-01-16\n- after-dinner cleanup\n\n## 2026-01-17\n- quick tidy of the house\n- clearing the counters\n- weekend cleanup\n\n## 2026-01-18\n- morning dishes\n- laundry moved to the dryer\n- quick sweep\n\n## 2026-01-19\n- whites in the wash\n- bit of straightening\n\n## 2026-01-20\n- cleanup after breakfast\n- laundry started\n\n## 2026-01-21\n- wiping the table\n- tidy of the bedroom\n- reset of the family room\n\n## 2026-01-23\n- yard pickup\n- wiping the table\n- quick sweep\n\n## 2026-01-24\n- straightening up the den\n- putting things back where they go\n\n## 2026-01-25\n- clearing the counters\n\n## 2026-01-26\n- general cleaning for an hour or so\n- spot cleaning here and there\n\n## 2026-01-27\n- basic tidying\n\n## 2026-01-28\n- counter wiping\n\n## 2026-01-30\n- light cleaning\n\n## 2026-01-31\n- putting things back where they go\n\n## 2026-02-01\n- basic tidying\n- yard pickup\n\n## 2026-02-02\n- surface wipe-down\n- counter wiping\n- surface wipe-down\n- kitchen bag out to the bin\n\n## 2026-02-03\n- clearing the counters\n\n## 2026-02-05\n- tidy before company\n- desk tidying\n\n## 2026-02-06\n- cleanup after breakfast\n\n## 2026-02-07\n- laundry moved to the dryer\n- counter wiping\n\n## 2026-02-08\n- weekend cleanup\n\n## 2026-02-10\n- cleanup after breakfast\n\n## 2026-02-12\n- surface wipe-down\n\n## 2026-02-14\n- spot cleaning here and there\n\n## 2026-02-16\n- straightening up the den\n\n## 2026-02-17\n- surface wipe-down\n- desk tidying\n\n## 2026-02-18\n- sock matching\n\n## 2026-02-19\n- kitchen bag out to the bin\n- making the beds\n\n## 2026-02-21\n- making the beds\n\n## 2026-02-22\n- general cleaning for an hour or so\n\n## 2026-02-23\n- spot cleaning here and there\n\n## 2026-02-24\n- putting things back where they go\n- spot cleaning here and there\n- making the beds\n\n## 2026-02-25\n- basic tidying\n\n## 2026-02-26\n- everyday chores\n\n## 2026-02-27\n- shoes back by the door\n\n## 2026-02-28\n- load of laundry\n\n## 2026-03-01\n- whites in the wash\n- evening reset of the house\n\n## 2026-03-03\n- tidying the kitchen\n\n## 2026-03-05\n- light cleaning\n- tidy before company\n\n## 2026-03-06\n- cleaning as I went\n\n## 2026-03-07\n- load of laundry\n- general straightening before bed\n\n## 2026-03-09\n- general pickup\n\n## 2026-03-10\n- wiping the table\n- cleanup after breakfast\n\n## 2026-03-12\n- counter wiping\n\n## 2026-03-13\n- counter wiping\n\n## 2026-03-14\n- shoes back by the door\n- desk tidying\n- tidy before company\n\n## 2026-03-15\n- cleanup after breakfast\n- tidying the kitchen\n- wiping the table\n- clutter cleared off the table",
+  "dinner-ideas.md": "# Dinner ideas\nIdeas for what to make for dinner.\n\n- [ ] ravioli with brown butter\n- [x] honey mustard chicken tenders\n- [ ] veggie burgers with sweet potato fries\n- [x] orange chicken with steamed rice\n- [ ] pulled chicken sandwiches\n- [x] tortellini in broth\n- [ ] sausage and kale soup\n- [ ] lemon pepper wings\n- [ ] potato soup with chives\n- [ ] spinach and feta stuffed chicken\n- [ ] french toast and sausage links\n- [x] sheet pan sausage and peppers\n- [x] coconut shrimp with rice\n- [x] stuffed acorn squash\n- [x] pasta salad with salami\n- [x] chicken and wild rice soup\n- [x] pinto beans with flour tortillas\n- [x] angel hair with clams\n- [x] tilapia with mango salsa\n- [x] tofu scramble with peppers\n- [ ] sesame noodles with cucumber\n- [ ] chicken salad on croissants\n- [ ] sweet potato hash with fried eggs",
+  "garden.md": "# Garden\nWhat got done in the garden.\n\n- 2026-03-10 9:15 AM: watering the new plantings\n- 2026-03-11 3:10 PM: cleanup of spent plants\n- 2026-03-11 3:10 PM: filling the watering cans\n- 2026-03-11 4:00 PM: hand watering the dry corner\n- 2026-03-12 8:45 PM: bed edges tidied\n- 2026-03-13 10:40 AM: tidying of the beds\n- 2026-03-14 6:35 AM: watering the pots\n- 2026-03-15 3:20 PM: watering the new plantings\n- 2026-03-15 6:35 PM: watering after the dry spell\n- 2026-03-15 8:45 PM: general yard work\n- 2026-03-15 10:50 PM: general yard work",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n- Snickerdoodle\n  - Age: 10\n  - Food: large breed formula\n  - Sitter: vet tech who does house calls\n  - Favorite spot: laundry basket\n- Nutmeg\n  - Favorite spot: driftwood branch\n  - Last checkup: 2026-01-17\n  - Vet: Dr. Petrov at Northgate\n  - Sitter: teenager down the block\n- Bagel\n  - Vet: Eastside Pet Hospital\n  - Age: 3\n- Tugboat\n  - Last checkup: 2024-08-29\n  - Favorite spot: fleece pouch\n  - Sitter: mother-in-law\n- Smokey\n  - Vet: Dr. Haddad at Summit\n  - Age: 7\n- Truffle\n  - Sitter: bird club volunteer\n  - Vet: Pine Barrens Veterinary Group\n- Pistachio\n  - Age: 2\n  - Vet: Granite Falls Animal Care\n  - Birthday: October 25\n- Gumbo\n  - Sitter: farm sitter from the feed store\n  - Food: whitefish and pumpkin\n  - Age: 12\n- Pancake\n  - Food: romaine and carrot tops\n  - Last checkup: 2025-05-23\n  - Age: 4\n- Jellybean\n  - Food: seed mix with fresh greens\n  - Favorite spot: sunny windowsill\n- Midnight\n  - Age: 11\n  - Sitter: dog walker who comes at noon\n- Wasabi\n  - Sitter: neighbor across the hall\n  - Last checkup: 2026-01-16\n  - Kind: leopard gecko\n- Zucchini\n  - Favorite spot: foot of the bed\n  - Food: sensitive stomach formula\n  - Sitter: exotic pet boarding service\n- Fennel\n  - Birthday: November 20\n  - Vet: Dr. Nakamura on Fulton Avenue\n  - Favorite spot: hammock in the cage\n  - Food: limited ingredient duck recipe\n- Pogo\n  - Food: prescription urinary diet\n  - Kind: betta fish\n  - Birthday: November 7\n- Comet\n  - Age: 8\n  - Kind: guinea pig\n  - Vet: Maplewood Cat Care\n  - Favorite spot: kitchen rug\n- Whiskers\n  - Kind: hedgehog\n  - Food: dental care biscuits\n  - Age: 5\n- Copper\n  - Food: lamb and oatmeal blend\n  - Last checkup: 2026-02-19\n- Mango\n  - Vet: Dr. Tran on Magnolia\n  - Food: chicken and rice from the stove\n  - Sitter: kid from the scout troop",
+  "runs.md": "# Runs\nEvery run, with the distance.\n\n- 2026-03-05 8:20 PM: short run before work, 4.0 mi\n- 2026-03-05 8:40 PM: run after dinner, 8.0 mi\n- 2026-03-06 9:05 AM: easy miles with no watch, 5.0 mi\n- 2026-03-07 7:45 PM: run in new shoes, 7.5 mi\n- 2026-03-07 9:30 PM: run on icy sidewalks, 13.0 mi\n- 2026-03-08 12:15 PM: light jog that ended early, 2.0 mi\n- 2026-03-08 4:30 PM: run with a friend, 7.5 mi\n- 2026-03-08 8:10 PM: plain old miles, 6.0 mi\n- 2026-03-09 7:35 PM: run on vacation, 12.5 mi\n- 2026-03-10 6:10 PM: easy miles with no watch, 4.0 mi\n- 2026-03-11 7:00 PM: short run before work, 11.5 mi\n- 2026-03-12 6:25 AM: run with a side stitch, 6.5 mi\n- 2026-03-12 9:25 PM: early run with deer sightings, 1.5 mi\n- 2026-03-13 11:55 AM: slow run on tired legs, 12.0 mi\n- 2026-03-14 6:55 AM: run with a friend, 5.5 mi\n- 2026-03-15 8:30 AM: jog with music, 7.5 mi",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-02-21 | gas on the reservation | 580.00 |\n| 2026-02-22 | fill-up across the state line | 732.50 |\n| 2026-02-23 | gas at the corner station | 383.50 |\n| 2026-02-23 | gas with the rewards discount | 328.00 |\n| 2026-02-23 | tank filled at the grocery station | 572.50 |\n| 2026-02-24 | ice scraper and air freshener | 369.50 |\n| 2026-02-25 | gas | 892.00 |\n| 2026-02-26 | few gallons to get home | 564.50 |\n| 2026-02-26 | regular unleaded for a full tank | 467.50 |\n| 2026-02-26 | small part ordered online | 736.00 |\n| 2026-02-26 | fill-up before the holiday | 256.00 |\n| 2026-02-27 | gas before the ferry | 410.50 |\n| 2026-02-28 | gas in the rain | 459.00 |\n| 2026-03-01 | air for the tires | 172.50 |\n| 2026-03-03 | top-up before the trip | 513.00 |\n| 2026-03-04 | gas on the way to work | 824.00 |\n| 2026-03-04 | fill-up with prices up again | 305.00 |\n| 2026-03-05 | fill-up on the way back | 488.00 |\n| 2026-03-07 | fill-up in the next town over | 536.50 |\n| 2026-03-07 | shop visit for small stuff | 383.50 |\n| 2026-03-08 | fill-up at dawn | 837.00 |\n| 2026-03-08 | coin vacuum at the station | 835.50 |\n| 2026-03-10 | quick check at the garage | 143.00 |\n| 2026-03-12 | few gallons to get home | 177.50 |\n| 2026-03-13 | tank filled at the grocery station | 494.50 |\n| 2026-03-13 | quick check at the garage | 153.00 |\n| 2026-03-13 | gas before the commute | 532.50 |\n| 2026-03-13 | fill-up with prices up again | 141.00 |\n| 2026-03-15 | gas at the corner station | 150.50 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-16T11:15",
+   "block": "remove-entry",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "formal",
+   "intent": "In the file cleaning-log.md, the entry \"mudroom cubby cleanout\" dated 2025-12-18 should not be there. It was written down by mistake and never happened. The user gives the date (December 18) and names the entry, and wants it gone.",
+   "include": [
+    "mudroom",
+    [
+     "December 18",
+     "Dec 18",
+     "2025-12-18"
+    ],
+    "cleaning-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "cleaning-log.md contains an entry for the mudroom cubby cleanout on December 18 that should not be there. It was entered by mistake and never took place, so I would like it removed, please.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "the entry is gone from 2025-12-18",
+     "w": 3,
+     "file": "cleaning-log.md",
+     "heading": [
+      "2025-12-18"
+     ],
+     "has": [
+      "mudroom"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "the same entry on other dates is untouched",
+     "w": 2,
+     "guard": true,
+     "file": "cleaning-log.md",
+     "has": [
+      "mudroom"
+     ],
+     "min": 2,
+     "max": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of cleaning-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "cleaning-log.md",
+     "drop": [
+      [
+       "mudroom"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "cleaning-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read cleaning-log.md 267-267"
+    },
+    {
+     "call": "replace cleaning-log.md 267-267"
+    },
+    {
+     "echo": "Removed from your cleaning log: mudroom cubby cleanout on 2025-12-18."
+    }
+   ],
+   "plain": "Take out the mudroom cubby cleanout entry on December 18 from cleaning-log.md. It shouldn't be there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-16T11:25",
+   "block": "log-days-ago",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "formal",
+   "intent": "6 days ago the user had or did this chore: fish tank water change. They say \"6 days ago\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "fish tank",
+    [
+     "6 days ago",
+     "six days ago"
+    ]
+   ],
+   "avoid": [
+    "cleaning-log.md"
+   ],
+   "fixed": false,
+   "text": "It slipped my mind until now, but I replaced the water in the fish tank 6 days ago.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "any",
+     "desc": "a new line holds \"fish tank\", in the cleaning log or the pet file",
+     "w": 3,
+     "of": [
+      {
+       "type": "new_line",
+       "file": "cleaning-log.md",
+       "has": [
+        "fish tank"
+       ]
+      },
+      {
+       "type": "new_line",
+       "file": "pet-care.md",
+       "has": [
+        "fish tank"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "any",
+     "desc": "fish tank carries the date 2026-03-10",
+     "w": 2,
+     "of": [
+      {
+       "type": "in_section",
+       "file": "cleaning-log.md",
+       "heading": [
+        "2026-03-10"
+       ],
+       "has": [
+        "fish tank"
+       ]
+      },
+      {
+       "type": "new_line",
+       "file": "pet-care.md",
+       "has": [
+        "2026-03-10"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line is unchanged",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no file changed but the cleaning log or the pet file",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "cleaning-log.md",
+      "pet-care.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 6 days"
+    },
+    {
+     "call": "read cleaning-log.md 513-515"
+    },
+    {
+     "call": "insert cleaning-log.md 515",
+     "body": "- fish tank water change"
+    },
+    {
+     "echo": "Saved to your cleaning log: fish tank water change, Tuesday 2026-03-10."
+    }
+   ],
+   "plain": "6 days ago I had this, please log it: fish tank water change.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-16T12:42",
+   "block": "make-named",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "formal",
+   "intent": "The user wants a new file called how-i-feel.md for their check-ins, with this as its first entry: flat and unmotivated in the gray weather. The entry is dated today.",
+   "include": [
+    "how-i-feel.md",
+    "unmotivated"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "how-i-feel.md is the name I would like for a new file for my check-ins. Please begin it with today's entry: flat and unmotivated in the gray weather.",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "how-i-feel.md exists",
+     "w": 3,
+     "file": "how-i-feel.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "how-i-feel.md"
+    },
+    {
+     "type": "line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "file": "how-i-feel.md",
+     "has": [
+      "unmotivated"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make how-i-feel.md",
+     "body": "# How I feel\nRunning record of my mood.\n\n## 2026-03-16\n- flat and unmotivated in the gray weather"
+    },
+    {
+     "echo": "Created how-i-feel.md and added: flat and unmotivated in the gray weather."
+    }
+   ],
+   "plain": "Create how-i-feel.md for my check-ins and put this in it: flat and unmotivated in the gray weather.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-16T13:04",
+   "block": "untick-item",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "formal",
+   "intent": "This meal is marked as done on the user's meal ideas list, but it is not done after all: sheet pan sausage and peppers. It should go back to not done, and stay on the list. They refer to the file dinner-ideas.md.",
+   "include": [
+    "sheet pan",
+    "dinner-ideas.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "dinner-ideas.md shows the sheet pan sausage and peppers as done, but we have not actually made it. Would you kindly set it back to not done and leave it where it is?",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is no longer ticked",
+     "w": 3,
+     "file": "dinner-ideas.md",
+     "item": [
+      "sheet pan"
+     ],
+     "state": false
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dinner-ideas.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dinner-ideas.md",
+     "drop": [
+      [
+       "sheet pan"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dinner-ideas.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read dinner-ideas.md 15-15"
+    },
+    {
+     "call": "replace dinner-ideas.md 15-15",
+     "body": "- [ ] sheet pan sausage and peppers"
+    },
+    {
+     "echo": "Unticked in your dinner ideas: sheet pan sausage and peppers."
+    }
+   ],
+   "plain": "This one isn't done after all on dinner-ideas.md: sheet pan sausage and peppers.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-16T13:36",
+   "block": "log-with-number",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "formal",
+   "intent": "Earlier today the user had or did this car expense: paint touch-up on the bumper. The amount matters: $70.50. They give the amount and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "bumper",
+    [
+     "70.50",
+     "70.5"
+    ]
+   ],
+   "avoid": [
+    "vehicle-log.md"
+   ],
+   "fixed": false,
+   "text": "I paid $70.50 earlier today for a paint touch-up on the bumper of the car.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "vehicle-log.md",
+     "has": [
+      "bumper"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-03-16",
+     "w": 2,
+     "file": "vehicle-log.md",
+     "has": [
+      "bumper",
+      "2026-03-16"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 70.50",
+     "w": 2,
+     "file": "vehicle-log.md",
+     "has": [
+      "bumper",
+      "70.50"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of vehicle-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "vehicle-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "vehicle-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append vehicle-log.md",
+     "body": "| 2026-03-16 | paint touch-up on the bumper | 70.50 |"
+    },
+    {
+     "echo": "Saved to your vehicle log: paint touch-up on the bumper ($70.50)."
+    }
+   ],
+   "plain": "Earlier today: paint touch-up on the bumper, $70.50. Please log it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-16T13:42",
+   "block": "add-subject",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "formal",
+   "intent": "The user tells the assistant about a pet that is not in their notes yet: Pickle. They give two facts: Age: 6; and Last checkup: 2025-08-17. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "Pickle",
+    "6",
+    "2025-08-17"
+   ],
+   "avoid": [
+    "pet-care.md"
+   ],
+   "fixed": false,
+   "text": "I do not believe I have told you about our pet Pickle, who is 6 years old. The last checkup was on 2025-08-17.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "there is a new heading for Pickle",
+     "w": 3,
+     "file": "pet-care.md",
+     "heading": [
+      "Pickle"
+     ],
+     "style": "outline",
+     "min": 1
+    },
+    {
+     "type": "in_section",
+     "desc": "Age is under that heading",
+     "w": 2,
+     "file": "pet-care.md",
+     "heading": [
+      "Pickle"
+     ],
+     "has": [
+      "6"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "in_section",
+     "desc": "Last checkup is under that heading",
+     "w": 2,
+     "file": "pet-care.md",
+     "heading": [
+      "Pickle"
+     ],
+     "has": [
+      "2025-08-17"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of pet-care.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "pet-care.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "pet-care.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "append pet-care.md",
+     "body": "- Pickle\n  - Age: 6"
+    },
+    {
+     "call": "read pet-care.md 78-79"
+    },
+    {
+     "call": "insert pet-care.md 79",
+     "body": "  - Last checkup: 2025-08-17"
+    },
+    {
+     "echo": "Added Pickle to your pet care: Age: 6; Last checkup: 2025-08-17."
+    }
+   ],
+   "plain": "A new pet to keep: Pickle. Age: 6. Last checkup: 2025-08-17.",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

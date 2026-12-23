@@ -1,0 +1,82 @@
+{
+ "id": "m300-359",
+ "seed": 1374974428,
+ "now": "2026-06-20T21:39",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 8,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-20T21:39",
+   "block": "not-in-notes",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "fragments",
+   "intent": "The user asks this about their own life: What's my blood type? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "blood type"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Rain again. My blood type, from that old note. Which one?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search blood type"
+    },
+    {
+     "echo": "I don't see anything about that in your notes."
+    }
+   ],
+   "plain": "What's my blood type?",
+   "worded": true
+  }
+ ]
+}

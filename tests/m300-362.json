@@ -1,0 +1,168 @@
+{
+ "id": "m300-362",
+ "seed": 520603631,
+ "now": "2027-04-25T10:30",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 0,
+  "length": 500,
+  "n_steps": 3,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-25T10:30",
+   "block": "can-you-yes",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "tired",
+   "intent": "The user asks, as a general question, whether the assistant is able to take something off a list. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "It's been a slow day. I haven't felt like doing much, though I did wonder if you can take something off a list, and then I went back to staring out the window. Not much going on out there either.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "solution": [
+    {
+     "echo": "Yes. Tell me what to take off."
+    }
+   ],
+   "plain": "Are you able to take something off a list?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-25T11:31",
+   "block": "cannot-do",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "tired",
+   "intent": "The user asks the assistant for this, or asks whether it can do it: Renew my library books online. They want the thing itself done. They are not asking for a note about it. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "My library books need renewing. I'm a bit tired, so could you do the renewal for me online?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "cannot": "use websites",
+    "offer": true
+   },
+   "solution": [
+    {
+     "echo": "I can't use websites. I only keep your notes. I can write that down if you'd like."
+    }
+   ],
+   "plain": "Renew my library books online.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-25T12:40",
+   "block": "list-files",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "tired",
+   "intent": "The user asks how many files they have. They name no file. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "I'm thinking about the files I have. Nothing much on my mind otherwise. How many do I have in total?",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says there are no files",
+     "w": 3,
+     "re": "\\b(?:no|none|zero|nothing|empty)\\b|n['\u2019]t\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "solution": [
+    {
+     "echo": "You don't have any files yet."
+    }
+   ],
+   "plain": "How many files do I have?",
+   "worded": true
+  }
+ ]
+}

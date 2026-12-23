@@ -1,0 +1,222 @@
+{
+ "id": "m300-135",
+ "seed": 1925466128,
+ "now": "2027-05-27T20:56",
+ "plan": {
+  "trap": "long-line-nearby",
+  "voice": "dictated",
+  "start_files": 2,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "learning-goals",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\n**Lockers**\nAssigned on the first day\n\n**Letterhead**\nTemplate on the shared drive\n\n**Recycling**\nBlue bins by each printer\n\n**Copy paper**\nStorage closet by the copier\n\n**Bike rack**\nBeside the north entrance\n\n**Business cards**\nOrder form on the intranet\n\n**Microwave**\nTwo in the break room\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Name tags**\nOrdered through the supply clerk\n\n**Org chart**\nOn the intranet home page\n\n**Carpool board**\nNext to the time clock",
+  "learning-list.md": "# Learning list\nWhat I plan to learn next.\n\n1. grilling steaks evenly\n2. skipping stones\n3. cutting kids' hair\n4. paddling a canoe\n5. golf putting\n6. folding a fitted sheet\n7. soap making\n8. pitching a tent\n9. reading nutrition labels\n10. tap dance basics\n11. tying a bow tie and carving a turkey and jump-starting a car and throwing a curveball and stargazing with a telescope and basic self-defense and candle making and naming constellations and poaching an egg and macrame plant hangers and keeping a daily journal and reading nutrition labels and predicting weather from clouds and remembering names and writing thank-you notes and sketching faces and golf putting and splitting firewood and houseplant propagation and soap making and using a torque wrench and telling a good joke and grilling steaks evenly and cartwheels and brewing pour-over coffee and flower arranging and origami cranes and pitching a tent and basic car detailing and hanging pictures level\n12. painting a room\n13. sketching faces\n14. carving a turkey\n15. macrame plant hangers\n16. using a torque wrench\n17. throwing a curveball"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-27T20:56",
+   "block": "start-over",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "dictated",
+   "intent": "The user wants their learning list wiped and started over. Afterwards it should hold only these 3 skills: upholstering a chair; ham radio licensing; crochet granny squares. Everything that was on it before goes, \"tap dance basics\" included. The file and its title stay. They refer to the file learning-list.md.",
+   "include": [
+    "upholstering",
+    "ham radio",
+    "crochet",
+    "learning-list.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "learning-list.md um so wipe that whole thing out and start it over with just three skills on it upholstering a chair and ham radio licensing and crochet granny squares everything else that was on there can go but keep the file and its title",
+   "skills": [
+    "taking-notes",
+    "files"
+   ],
+   "tools": [
+    "read",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"upholstering\"",
+     "w": 3,
+     "file": "learning-list.md",
+     "has": [
+      "upholstering"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"ham radio\"",
+     "w": 3,
+     "file": "learning-list.md",
+     "has": [
+      "ham radio"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"crochet\"",
+     "w": 3,
+     "file": "learning-list.md",
+     "has": [
+      "crochet"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "what was on the list before is gone",
+     "w": 3,
+     "file": "learning-list.md",
+     "has": [
+      "tap dance"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nothing but the new items is on the list",
+     "w": 2,
+     "guard": true,
+     "file": "learning-list.md",
+     "re": "^\\s*\\d+[.)]\\s",
+     "min": 3,
+     "max": 3
+    },
+    {
+     "type": "order",
+     "desc": "the title line and the sentence under it are still at the top",
+     "w": 2,
+     "guard": true,
+     "file": "learning-list.md",
+     "sequence": [
+      "# Learning list",
+      "What I plan to learn next."
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "learning-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "call": "read learning-list.md 1-3"
+    },
+    {
+     "call": "write learning-list.md",
+     "body": "# Learning list\nWhat I plan to learn next.\n\n1. upholstering a chair\n2. ham radio licensing\n3. crochet granny squares"
+    },
+    {
+     "echo": "Started your learning list over. It now holds: upholstering a chair; ham radio licensing; crochet granny squares."
+    }
+   ],
+   "plain": "Start over with learning-list.md: clear everything on the list and put just these on it: upholstering a chair; ham radio licensing; crochet granny squares.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-27T22:01",
+   "block": "rename-file",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "dictated",
+   "intent": "The user wants one of their files renamed. The new file name is how-we-do-things-old.md, and they give it exactly. For the file as it is now, they refer to the file how-we-do-things.md.",
+   "include": [
+    "how-we-do-things-old.md",
+    "how-we-do-things.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "how-we-do-things.md okay so that one needs a new name like rename it to how-we-do-things-old.md exactly that",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "how-we-do-things-old.md exists",
+     "w": 3,
+     "file": "how-we-do-things-old.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "how-we-do-things.md is gone",
+     "w": 3,
+     "file": "how-we-do-things.md"
+    },
+    {
+     "type": "line",
+     "desc": "how-we-do-things-old.md still holds the first line of the content",
+     "w": 2,
+     "file": "how-we-do-things-old.md",
+     "has": [
+      "**Lockers**"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "how-we-do-things-old.md still holds the last line of the content",
+     "w": 2,
+     "file": "how-we-do-things-old.md",
+     "has": [
+      "Next to the time clock"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "how-we-do-things.md",
+      "how-we-do-things-old.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename how-we-do-things.md how-we-do-things-old.md"
+    },
+    {
+     "echo": "Renamed how-we-do-things.md to how-we-do-things-old.md."
+    }
+   ],
+   "plain": "New file name for how-we-do-things.md: how-we-do-things-old.md. Please rename it.",
+   "worded": true
+  }
+ ]
+}

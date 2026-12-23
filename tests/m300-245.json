@@ -1,0 +1,510 @@
+{
+ "id": "m300-245",
+ "seed": 1442617620,
+ "now": "2027-02-24T14:45",
+ "plan": {
+  "trap": "none",
+  "voice": "chatty",
+  "start_files": 8,
+  "length": 0,
+  "n_steps": 5,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "garden",
+   "music-practice",
+   "pets",
+   "plants",
+   "recipes",
+   "shopping",
+   "tech-setup",
+   "weight"
+  ]
+ },
+ "files": {
+  "body-weight.md": "# Body weight\nDated record of my body weight.\n\n| Date | Pounds |\n|---|---|\n| 2027-02-15 | 223.7 |\n| 2027-02-16 | 223.9 |\n| 2027-02-17 | 223.3 |\n| 2027-02-18 | 223.7 |\n| 2027-02-19 | 224.5 |\n| 2027-02-20 | 224.9 |\n| 2027-02-22 | 224.5 |\n| 2027-02-23 | 224.9 |",
+  "car-maintenance.md": "# Car maintenance\nEverything done to the car and what it cost.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-02-09 | gas after the weekend drive | 557.50 |\n| 2027-02-09 | fluids topped up at home | 741.00 |\n| 2027-02-10 | fill-up in the next town over | 115.00 |\n| 2027-02-10 | fluids topped up at home | 14.50 |\n| 2027-02-11 | gas at the slow pump | 861.00 |\n| 2027-02-13 | fill-up before the holiday | 802.50 |\n| 2027-02-13 | gas with the rewards discount | 548.50 |\n| 2027-02-14 | fill-up at night | 763.50 |\n| 2027-02-14 | gas paid inside | 818.00 |\n| 2027-02-16 | gas at the slow pump | 551.00 |\n| 2027-02-17 | fill-up with prices up again | 302.00 |\n| 2027-02-17 | fill-up with prices up again | 444.50 |\n| 2027-02-19 | fill-up at night | 528.00 |\n| 2027-02-19 | fill-up before the holiday | 158.50 |\n| 2027-02-20 | regular unleaded for a full tank | 398.00 |\n| 2027-02-21 | fuses and odds and ends | 115.50 |\n| 2027-02-22 | fill-up with prices up again | 477.00 |\n| 2027-02-23 | fill-up at night | 816.50 |",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n- tamale pie\n  - Source: community center workshop\n  - Last made: 2025-11-24\n  - Batch cost: $165.00\n- frybread\n  - Last made: 2026-03-01\n  - Occasion: Friday fish fry\n- split pea soup\n  - Batch cost: $27.50\n  - Secret ingredient: anchovy paste\n  - Cookware: slow cooker\n- oxtail stew\n  - Batch cost: $9.50\n  - Last made: 2025-11-04\n  - Cookware: double boiler\n- focaccia\n  - Pairs with: tortilla chips\n  - Batch cost: $22.50\n  - Last made: 2025-04-04\n  - Occasion: snow days\n- huevos rancheros\n  - Occasion: Juneteenth\n  - Pairs with: roasted broccoli\n- carrot cake\n  - Source: temple sisterhood collection\n  - Occasion: potlucks\n- gingerbread loaf\n  - Occasion: Sunday meal prep\n  - Cookware: toaster oven tray\n  - Pairs with: warm flour tortillas\n  - Batch cost: $27.49\n- cinnamon rolls\n  - Cookware: nonstick griddle\n  - Serves: 8\n  - Secret ingredient: splash of fish sauce\n- pierogi filling\n  - Secret ingredient: roasted garlic\n  - Occasion: weeknight dinner\n- granola\n  - Secret ingredient: celery salt\n  - Cookware: tortilla press\n  - Occasion: New Year's Day\n- falafel wraps\n  - Source: great-grandmother's tin box\n  - Batch cost: $43.49\n  - Last made: 2025-03-30",
+  "garden-diary.md": "# Garden diary\nDay-by-day diary of garden work.\n\n## 2027-02-06\n- spot watering in the heat\n\n## 2027-02-08\n- general watering\n\n## 2027-02-09\n- quick look for pests\n\n## 2027-02-11\n- watering the hanging baskets\n- little bit of everything\n- deadwood pickup after the wind\n\n## 2027-02-13\n- little bit of everything\n\n## 2027-02-14\n- debris pickup after the storm\n- tool cleanup\n\n## 2027-02-15\n- morning walk-through\n\n## 2027-02-16\n- quick look for pests\n\n## 2027-02-17\n- morning walk-through\n- spot watering in the heat\n- quick look for pests\n\n## 2027-02-18\n- garden notes and planning\n\n## 2027-02-20\n- quick look for pests\n- pots moved into the shade\n\n## 2027-02-22\n- quick pass with the hoe\n\n## 2027-02-23\n- general yard work",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nPhone case: Rugged one with the card slot\nEarbuds: Charge on Mondays\nDark mode: Follows the time of day\nCamera: Mirrorless, charger in the camera bag\nMouse pad: Extended desk mat\nTV sleep timer: Two hours",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n## Socks\n- Vet: feed store vaccine day\n- Food: freeze-dried bloodworms\n- Last checkup: 2026-12-24\n- Kind: betta fish\n\n## Smokey\n- Sitter: farm sitter from the feed store\n- Kind: pygmy goat\n\n## Sushi\n- Vet: Bayou Animal Wellness\n- Last checkup: 2025-04-16\n- Food: sweet potato and venison\n\n## Jellybean\n- Last checkup: 2025-05-08\n- Vet: Dr. Lindqvist at Lakeshore\n- Age: 8\n\n## Whiskers\n- Last checkup: 2025-10-09\n- Age: 6\n- Food: insect protein kibble\n\n## Midnight\n- Kind: fancy rat\n- Favorite spot: kitchen rug\n- Age: 7\n\n## Comet\n- Favorite spot: bookcase\n- Food: thawed mice every ten days\n- Age: 2\n- Birthday: August 17\n\n## Nutmeg\n- Vet: Harbor Street Veterinary\n- Sitter: best friend from high school\n- Last checkup: 2026-02-12\n- Kind: hedgehog\n\n## Truffle\n- Last checkup: 2025-12-23\n- Birthday: March 11\n\n## Mango\n- Kind: hamster\n- Sitter: friend from the climbing gym\n\n## Snickerdoodle\n- Sitter: brother's girlfriend\n- Last checkup: 2025-09-26\n- Birthday: July 14\n\n## Bagel\n- Birthday: April 9\n- Kind: backyard hen\n\n## Gumbo\n- Sitter: building superintendent\n- Food: sensitive stomach formula\n\n## Wasabi\n- Vet: Dr. Petrov at Northgate\n- Kind: tuxedo cat\n- Age: 3\n- Last checkup: 2025-11-07\n\n## Blueberry\n- Last checkup: 2026-01-20\n- Vet: Dr. Kowalczyk by the depot\n- Age: 4\n- Favorite spot: dog bed in the office\n\n## Copper\n- Food: bone broth over dry food\n- Last checkup: 2026-08-18\n- Favorite spot: shoulder perch\n\n## Tugboat\n- Sitter: babysitter\n- Favorite spot: laundry basket\n- Kind: barn cat\n- Vet: Juniper Hills Mixed Practice\n\n## Pancake\n- Kind: golden retriever\n- Favorite spot: desk chair\n\n## Radar\n- Kind: bearded dragon\n- Birthday: June 13\n\n## Sparrow\n- Favorite spot: empty bathtub\n- Food: goat mineral and alfalfa\n- Sitter: mother-in-law\n\n## Fennel\n- Favorite spot: shady side of the yard\n- Sitter: youth club mentor\n\n## Yeti\n- Vet: Dr. Abernathy near the fairgrounds\n- Kind: Maine coon\n- Birthday: December 13\n- Favorite spot: cardboard box by the door\n\n## Pogo\n- Birthday: April 6\n- Age: 9\n- Food: large breed formula\n- Kind: box turtle\n\n## Pistachio\n- Food: fresh-cooked beef delivery\n- Age: 10\n- Kind: miniature dachshund\n- Birthday: September 14",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n- sweet potato slips\n  - Paid: $48.99\n  - Pot: bonsai tray\n- crape myrtle\n  - Last repotted: 2026-08-28\n  - Next feeding: 2027-06-17\n  - Location: greenhouse bench\n- chocolate mint\n  - Pot: peat starter cells\n  - Watering: drip line at dawn\n  - Trouble: slugs\n  - Location: foundation bed out front\n- okra\n  - Pot: speckled green jardiniere\n  - Got it from: funeral arrangement\n- marigolds\n  - Pot: black nursery pot\n  - Watering: hardly ever, maybe quarterly\n  - Location: office desk\n  - Got it from: grandmother's yard\n- sage\n  - Watering: hand water until established\n  - Pot: brass bowl\n- creeping thyme\n  - Trouble: outgrowing its container\n  - Paid: $110.49\n  - Watering: bottom water on Saturdays\n  - Last repotted: 2026-12-16\n- barrel cactus\n  - Pot: galvanized tub\n  - Watering: pint of water per week\n  - Trouble: whiteflies\n  - Location: rock garden slope\n- tulip bulbs\n  - Paid: $83.50\n  - Next feeding: 2027-07-01\n- azalea\n  - Last repotted: 2026-07-25\n  - Watering: after the moisture meter reads two\n  - Trouble: blossom end rot\n  - Location: window box over the sink",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2027-02-16 | session with a friend | 20 |\n| 2027-02-16 | cleanup of the ending | 10 |\n| 2027-02-17 | play-along with recordings | 10 |\n| 2027-02-17 | review of last week's lesson material | 40 |\n| 2027-02-17 | practice with headphones on | 65 |\n| 2027-02-17 | counting out loud | 15 |\n| 2027-02-18 | morning practice | 20 |\n| 2027-02-19 | bridge section again | 75 |\n| 2027-02-19 | quiet practice on the porch | 5 |\n| 2027-02-19 | slow pick through a new piece | 45 |\n| 2027-02-21 | hard part again | 70 |\n| 2027-02-21 | tuning and a few songs | 65 |\n| 2027-02-21 | memorizing work | 90 |\n| 2027-02-21 | beginner book exercises | 80 |\n| 2027-02-22 | run-through with mistakes | 10 |\n| 2027-02-23 | late practice kept quiet | 70 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-24T14:45",
+   "block": "make-with-items",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "chatty",
+   "intent": "The user wants a new file called groceries.md holding their shopping list, with these four items on it: granola bars, bandages, laundry detergent and aluminum foil.",
+   "include": [
+    "groceries.md",
+    "granola",
+    "bandages",
+    "detergent",
+    "foil"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Alright, let's get organized: make me a brand new file called groceries.md to be my shopping list, and start it off with granola bars, bandages, laundry detergent and aluminum foil, all four of them.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "groceries.md exists",
+     "w": 3,
+     "file": "groceries.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "groceries.md"
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "new_line",
+     "desc": "each item has a line of its own",
+     "w": 3,
+     "file": "groceries.md",
+     "has": [
+      [
+       "granola",
+       "bandages",
+       "detergent",
+       "foil"
+      ]
+     ],
+     "min": 4
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: granola bars",
+     "w": 2,
+     "file": "groceries.md",
+     "has": [
+      "granola"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: bandages",
+     "w": 2,
+     "file": "groceries.md",
+     "has": [
+      "bandages"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: laundry detergent",
+     "w": 2,
+     "file": "groceries.md",
+     "has": [
+      "detergent"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: aluminum foil",
+     "w": 2,
+     "file": "groceries.md",
+     "has": [
+      "foil"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make groceries.md",
+     "body": "# Groceries\nWhat we need from the store.\n\n1. granola bars\n2. bandages\n3. laundry detergent\n4. aluminum foil"
+    },
+    {
+     "echo": "Made groceries.md with four items: granola bars, bandages, laundry detergent and aluminum foil."
+    }
+   ],
+   "plain": "Create groceries.md as my shopping list and put these on it: granola bars, bandages, laundry detergent and aluminum foil.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-24T15:38",
+   "block": "rename-file",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "chatty",
+   "intent": "The user wants one of their files renamed. The new file name is cooking-log-current.md, and they give it exactly. For the file as it is now, they refer to the file cooking-log.md.",
+   "include": [
+    "cooking-log-current.md",
+    "cooking-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "So I've been tidying things up a bit, and I'd love it if you'd rename cooking-log.md to cooking-log-current.md, exactly like that, since that's a much better name for what it is these days!",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "cooking-log-current.md exists",
+     "w": 3,
+     "file": "cooking-log-current.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "cooking-log.md is gone",
+     "w": 3,
+     "file": "cooking-log.md"
+    },
+    {
+     "type": "line",
+     "desc": "cooking-log-current.md still holds the first line of the content",
+     "w": 2,
+     "file": "cooking-log-current.md",
+     "has": [
+      "- tamale pie"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "cooking-log-current.md still holds the last line of the content",
+     "w": 2,
+     "file": "cooking-log-current.md",
+     "has": [
+      "- Last made: 2025-03-30"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "cooking-log.md",
+      "cooking-log-current.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename cooking-log.md cooking-log-current.md"
+    },
+    {
+     "echo": "Renamed cooking-log.md to cooking-log-current.md."
+    }
+   ],
+   "plain": "New file name for cooking-log.md: cooking-log-current.md. Please rename it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-24T16:13",
+   "block": "update-fact",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "chatty",
+   "intent": "A fact about Sushi has changed: Last checkup is now 2025-10-02. It was 2025-04-16. The old value is out of date and should be replaced, not kept. Sushi is a pet in the file pet-care.md.",
+   "include": [
+    "Sushi",
+    "2025-10-02",
+    "pet-care.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Good news on the Sushi front: in pet-care.md, the last checkup should now read 2025-10-02, so go ahead and swap that in for the old 2025-04-16 date, since that one's out of date and doesn't need keeping.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "Sushi: Last checkup now shows the new value",
+     "w": 3,
+     "file": "pet-care.md",
+     "heading": [
+      "Sushi"
+     ],
+     "has": [
+      "Last checkup",
+      "2025-10-02"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "in_section",
+     "desc": "the old value is gone, not kept beside the new one",
+     "w": 2,
+     "guard": true,
+     "file": "pet-care.md",
+     "heading": [
+      "Sushi"
+     ],
+     "has": [
+      "Last checkup",
+      "2025-04-16"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of pet-care.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "pet-care.md",
+     "drop": [
+      [
+       "Last checkup",
+       "2025-04-16"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "pet-care.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read pet-care.md 16-16"
+    },
+    {
+     "call": "replace pet-care.md 16-16",
+     "body": "- Last checkup: 2025-10-02"
+    },
+    {
+     "echo": "Updated in your pet care: Sushi: Last checkup is now 2025-10-02."
+    }
+   ],
+   "plain": "Something changed for Sushi in pet-care.md: last checkup is now 2025-10-02.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-24T17:45",
+   "block": "exclusion",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "chatty",
+   "intent": "The user wants to hear everything on their shopping list, except for one item, which they name and want left out of the answer: bandages. They refer to the file groceries.md.",
+   "include": [
+    "bandages"
+   ],
+   "avoid": [
+    "granola",
+    "foil"
+   ],
+   "fixed": false,
+   "text": "Read me back everything that's on groceries.md, would you, only skip the bandages and leave that one out of the answer entirely.",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply lists the other items",
+     "w": 3,
+     "has": [
+      "granola",
+      "foil"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the excluded item is not listed",
+     "w": 3,
+     "guard": true,
+     "not_re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*bandages"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read groceries.md"
+    },
+    {
+     "echo": "Apart from that one, on the list: granola bars, laundry detergent and aluminum foil."
+    }
+   ],
+   "plain": "Which items are written down on groceries.md, apart from bandages? Leave that one out of the answer.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-24T17:52",
+   "block": "log-yesterday",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "chatty",
+   "intent": "Yesterday the user had or did this car expense: public charging session ($245.00). They say \"yesterday\" and give no clock time. They want it kept in their car maintenance (described in words, not by file name).",
+   "include": [
+    "charging",
+    "yesterday",
+    [
+     "245.00",
+     "245"
+    ]
+   ],
+   "avoid": [
+    "car-maintenance.md"
+   ],
+   "fixed": false,
+   "text": "One more for you, pal: stick yesterday's public charging session on my car maintenance log, it came to $245.00, which still stings a little.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "car-maintenance.md",
+     "has": [
+      "charging"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-02-23",
+     "w": 2,
+     "file": "car-maintenance.md",
+     "has": [
+      "charging",
+      "2027-02-23"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 245.00",
+     "w": 2,
+     "file": "car-maintenance.md",
+     "has": [
+      "charging",
+      "245.00"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of car-maintenance.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "car-maintenance.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "car-maintenance.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "append car-maintenance.md",
+     "body": "| 2027-02-23 | public charging session | 245.00 |"
+    },
+    {
+     "echo": "Saved to your car maintenance: public charging session ($245.00), Tuesday 2027-02-23."
+    }
+   ],
+   "plain": "Yesterday I had this, please log it in my car maintenance: public charging session ($245.00).",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  }
+ ],
+ "revision": 2
+}

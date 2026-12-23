@@ -1,0 +1,80 @@
+{
+ "id": "m300-427",
+ "now": "2027-03-14T08:04",
+ "plan": {
+  "edition": 3,
+  "kind": "exact",
+  "person": "a carpenter on a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "marsh-wren-jobs.md": "# Marsh Wren jobs\nJobs to do aboard my boat before I leave Stoke Bruerne.\n\n- Plane the galley drawer just enough to clear the lip.\n- Hatch bolt screws: 4 x 20 mm brass countersunk.\n- Cut a new oak wedge for the folding table leg.\n- Rub beeswax on the sliding cabin door track.\n- Put the spare stove rope in the tin under the steps.",
+  "tess-shop-fit.md": "# Tess's shop fit\nMeasurements and reminders for Tess's flower shop counter in Yardley Gobion.\n\n- Counter top needs a soft front edge so it doesn't snag apron pockets.\n- Tess wants the card reader on the left by the till.\n- Take the ash offcut so she can see how it looks with oil on.\n- Meet Tess at the shop at 8:30 AM on 2027-03-16."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-14T08:04",
+   "block": "find-exact",
+   "level": 2,
+   "text": "What screws did I need for the hatch bolt on Marsh Wren?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives 4 x 20 mm, brass, countersunk",
+     "w": 3,
+     "has": [
+      "4 x 20 mm",
+      "brass",
+      "countersunk"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "no meaning search when the word is there",
+     "w": 2,
+     "tool": "find",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search screws"
+    },
+    {
+     "echo": "Hatch bolt screws: 4 x 20 mm brass countersunk."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "exact",
+  "answer_line": "- Hatch bolt screws: 4 x 20 mm brass countersunk.",
+  "question_word": null,
+  "search_word": "screws",
+  "note_word": null,
+  "phrase": null
+ }
+}

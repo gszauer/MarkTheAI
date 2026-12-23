@@ -1,0 +1,221 @@
+{
+ "id": "m300-251",
+ "seed": 2009915283,
+ "now": "2026-08-31T21:40",
+ "plan": {
+  "trap": "misleading-file-name",
+  "voice": "chatty",
+  "start_files": 17,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-reference",
+   "chores-done",
+   "garden",
+   "gift-ideas",
+   "learning-goals",
+   "meal-ideas",
+   "packing",
+   "party-planning",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "sleep",
+   "subscriptions",
+   "trips",
+   "watch-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-09-01 3:50 PM: stop by the bank\n- 2026-09-04 11:40 AM: quick checkup\n- 2026-09-07 3:15 PM: carpool turn\n- 2026-09-10 9:25 AM: family dinner at home\n- 2026-09-13 3:00 PM: movie with the kids\n- 2026-09-16 10:35 AM: early pickup for the kids\n- 2026-09-17 8:50 AM: lunch meeting\n- 2026-09-17 6:55 PM: call to the insurance company\n- 2026-09-18 6:50 PM: breakfast with the team\n- 2026-09-19 6:00 PM: lunch meeting\n- 2026-09-20 12:10 PM: short call with the landlord\n- 2026-09-22 10:10 AM: phone call with the school\n- 2026-09-25 1:45 PM: paperwork drop-off\n- 2026-09-30 11:45 AM: catch-up call\n- 2026-09-30 5:15 PM: breakfast with the team\n- 2026-10-03 9:20 AM: meeting at work\n- 2026-10-03 2:50 PM: package pickup at the counter\n- 2026-10-08 9:50 AM: short call with the landlord\n- 2026-10-08 12:40 PM: phone call with the school\n- 2026-10-13 3:55 PM: coffee with a coworker",
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\n**License plate frame**\nPlain black\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Charging cable**\nConsole bin\n\n**Flashlight**\nConsole bin\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Window tint**\nFactory only\n\n**Air freshener**\nNone, gives me a headache\n\n**Cup holder insert**\nRemoves for cleaning\n\n**Car wash**\nTouchless only, monthly\n\n**Sunshade**\nFolded behind the seat\n\n**Heated seats**\nLow setting only\n\n**Mirror tilt**\nDips in reverse\n\n**Bike rack**\nHitch mount, 1.25 inch receiver\n\n**Dog hammock**\nHooks to the headrests\n\n**Rattle**\nHeat shield, harmless\n\n**Floor mats**\nRubber set from November through April\n\n**Phone mount**\nVent clip, right of the wheel",
+  "chores-done.md": "# Chores done\nRecord of chores as they get done.\n\n## 2026-08-26\n- sock matching\n- kitchen bag out to the bin\n- making the beds\n- yard pickup\n\n## 2026-08-28\n- tidying the kitchen\n\n## 2026-08-29\n- whites in the wash\n\n## 2026-08-30\n- yard pickup\n- putting things back where they go\n- cleanup after breakfast",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n## clam linguine\n- Last made: 2024-10-30\n- Pairs with: sparkling water with lemon\n\n## chicken and dumplings\n- Serves: 12\n- Pairs with: tortilla chips\n\n## cinnamon rolls\n- Pairs with: baked beans\n- Secret ingredient: crushed fennel seed\n- Source: community center workshop\n\n## pierogi filling\n- Serves: 9\n- Pairs with: fresh salsa\n- Last made: 2025-10-01\n- Occasion: Fourth of July cookout\n\n## huevos rancheros\n- Last made: 2026-02-06\n- Pairs with: hot sauce on the side",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n- 2026-08-21 5:20 PM: tidying of the beds\n- 2026-08-22 8:20 AM: deadwood pickup after the wind\n- 2026-08-22 10:30 AM: little bit of everything\n- 2026-08-22 11:20 AM: glove and tool shopping\n- 2026-08-22 2:25 PM: evening watering\n- 2026-08-23 4:40 PM: watering the hanging baskets\n- 2026-08-23 6:35 PM: tying up loose stems\n- 2026-08-25 6:40 AM: plant labels rewritten\n- 2026-08-25 10:20 AM: general watering\n- 2026-08-26 3:20 PM: general yard work\n- 2026-08-26 10:15 PM: sweeping the walkway\n- 2026-08-28 6:25 AM: debris pickup after the storm\n- 2026-08-28 11:15 AM: yard waste to the curb\n- 2026-08-28 10:55 PM: watering the pots\n- 2026-08-30 6:25 PM: morning walk-through",
+  "gifts.md": "# Gifts\nPresents I am thinking of buying.\n\n## Experiences\n- [ ] coffee mug\n- [ ] garden gnome\n\n## Splurges\n- [ ] birdhouse\n- [ ] playing cards\n\n## Handmade\n- [ ] cheese board\n- [x] jar of local honey\n\n## Stocking stuffers\n- [ ] picture frame",
+  "gribbit.md": "# Sleep tracker\nHours slept and what the night was like.\n\n- 2026-05-27 6:05 AM: mostly restful\n- 2026-05-27 12:05 PM: lights out on time\n- 2026-05-28 7:55 AM: late glass of merlot with dinner\n- 2026-05-28 1:40 PM: bed by the usual time\n- 2026-05-28 6:30 PM: cat walking on my face before sunrise\n- 2026-05-29 11:15 AM: mostly restful\n- 2026-05-30 8:00 AM: hungry on waking\n- 2026-05-30 12:25 PM: lights out on time\n- 2026-05-31 3:05 PM: some dreams I do not remember\n- 2026-06-01 6:15 AM: good sleep for once\n- 2026-06-01 10:50 PM: light sleep\n- 2026-06-02 4:40 PM: up too late again\n- 2026-06-03 12:35 PM: light sleep\n- 2026-06-04 9:20 AM: hard time getting up\n- 2026-06-04 7:30 PM: fine night with sore shoulders\n- 2026-06-04 10:10 PM: normal night\n- 2026-06-05 11:15 AM: awake before the alarm\n- 2026-06-07 11:10 AM: yawning all afternoon\n- 2026-06-07 6:50 PM: usual bedtime\n- 2026-06-07 7:50 PM: short night and a long day\n- 2026-06-07 10:35 PM: heavy sleep\n- 2026-06-08 7:25 PM: dragging all morning\n- 2026-06-09 12:50 PM: up too late again\n- 2026-06-09 8:55 PM: up and down for a while\n- 2026-06-11 4:45 PM: no trouble sleeping\n- 2026-06-11 6:45 PM: average night\n- 2026-06-11 7:15 PM: fine night with sore shoulders\n- 2026-06-13 8:15 PM: usual bedtime\n- 2026-06-15 2:45 PM: awake before the alarm\n- 2026-06-15 4:40 PM: good sleep for once\n- 2026-06-17 8:55 AM: awake before the alarm\n- 2026-06-18 10:30 AM: heavy sleep\n- 2026-06-19 2:50 PM: warm night\n- 2026-06-19 8:45 PM: bed by the usual time\n- 2026-06-20 10:05 AM: lots of clock checking\n- 2026-06-20 9:20 PM: light sleep\n- 2026-06-22 6:40 AM: mostly restful\n- 2026-06-22 9:15 AM: up and down for a while\n- 2026-06-22 8:05 PM: usual bedtime\n- 2026-06-23 7:50 AM: up and down for a while\n- 2026-06-24 11:10 AM: late one again\n- 2026-06-26 8:15 PM: good sleep for once\n- 2026-06-28 6:30 AM: chilly night with extra socks\n- 2026-06-30 7:30 AM: fine sleep\n- 2026-06-30 8:00 AM: in bed early and up early\n- 2026-06-30 8:05 PM: usual bedtime\n- 2026-07-02 11:20 AM: hungry on waking\n- 2026-07-03 1:20 PM: thirsty on waking\n- 2026-07-04 10:50 AM: no trouble sleeping\n- 2026-07-04 5:45 PM: yawning all afternoon\n- 2026-07-05 1:40 PM: tired in the morning\n- 2026-07-06 10:25 PM: straight through until morning\n- 2026-07-07 6:30 AM: short night and a long day\n- 2026-07-07 10:45 AM: one wake-up\n- 2026-07-07 7:00 PM: up too late again\n- 2026-07-09 10:35 PM: some dreams I do not remember\n- 2026-07-10 1:05 PM: no trouble sleeping\n- 2026-07-10 1:10 PM: light sleep\n- 2026-07-11 6:20 AM: slow to fall asleep\n- 2026-07-11 7:25 PM: average night\n- 2026-07-12 4:25 PM: heavy sleep\n- 2026-07-13 6:30 AM: heavy sleep\n- 2026-07-15 6:25 AM: awake before the alarm\n- 2026-07-15 8:40 AM: good night overall\n- 2026-07-16 9:20 AM: rested feeling on waking\n- 2026-07-17 6:10 PM: mostly restful\n- 2026-07-18 9:40 AM: late one again\n- 2026-07-18 9:35 PM: bit short on sleep\n- 2026-07-19 9:25 PM: slow to fall asleep\n- 2026-07-20 10:45 AM: normal night\n- 2026-07-21 3:45 PM: good sleep for once\n- 2026-07-22 9:50 PM: straight through until morning\n- 2026-07-23 6:15 AM: no trouble sleeping\n- 2026-07-23 10:30 AM: straight through until morning\n- 2026-07-24 11:10 AM: shallow sleep\n- 2026-07-25 9:45 AM: so-so night\n- 2026-07-25 11:35 AM: so-so night\n- 2026-07-25 1:05 PM: average night\n- 2026-07-26 10:55 PM: straight through until morning\n- 2026-07-27 7:20 AM: one wake-up\n- 2026-07-28 6:15 AM: usual bedtime\n- 2026-07-28 11:45 AM: lights out on time\n- 2026-07-28 12:20 PM: dragging all morning\n- 2026-07-29 4:00 PM: good sleep for once\n- 2026-07-31 9:45 AM: slow to fall asleep\n- 2026-07-31 3:10 PM: normal night\n- 2026-08-01 9:35 PM: late one again\n- 2026-08-03 9:05 AM: hard time getting up\n- 2026-08-03 4:45 PM: okay sleep\n- 2026-08-05 12:35 PM: late bedtime\n- 2026-08-06 3:25 PM: good night overall\n- 2026-08-07 11:00 AM: fine night with sore shoulders\n- 2026-08-09 2:00 PM: rough start but fine after\n- 2026-08-10 6:25 AM: no trouble sleeping\n- 2026-08-10 6:05 PM: fitful sleep\n- 2026-08-11 5:10 PM: up and down for a while\n- 2026-08-11 5:40 PM: warm night\n- 2026-08-12 9:25 AM: better than the night before\n- 2026-08-12 9:45 AM: chilly night with extra socks\n- 2026-08-13 3:15 PM: good night overall\n- 2026-08-14 7:55 PM: fitful sleep\n- 2026-08-16 11:55 AM: bed by the usual time\n- 2026-08-17 1:50 PM: mostly restful\n- 2026-08-18 8:35 AM: short night and a long day\n- 2026-08-18 12:05 PM: late bedtime\n- 2026-08-18 2:15 PM: late bedtime\n- 2026-08-19 5:15 PM: up and down for a while\n- 2026-08-19 8:00 PM: yawning all afternoon\n- 2026-08-21 5:30 PM: usual bedtime\n- 2026-08-22 6:20 PM: no trouble sleeping\n- 2026-08-22 7:10 PM: short night and a long day\n- 2026-08-22 9:15 PM: normal night\n- 2026-08-23 1:45 PM: lots of clock checking\n- 2026-08-23 1:50 PM: hungry on waking\n- 2026-08-23 6:15 PM: so-so night\n- 2026-08-24 10:35 PM: awake before the alarm\n- 2026-08-25 8:25 AM: slow start to the day\n- 2026-08-25 8:50 AM: light sleep\n- 2026-08-26 8:25 PM: late bedtime\n- 2026-08-27 9:35 AM: quiet night\n- 2026-08-28 3:00 PM: rough start but fine after\n- 2026-08-30 3:15 PM: mostly restful",
+  "meals.md": "# Meals\nMeals we like and want to make again.\n\n- [ ] hash brown breakfast bake\n- [ ] sausage and kale soup\n- [ ] veggie burgers with sweet potato fries\n- [ ] pulled chicken sandwiches\n- [x] french toast and sausage links\n- [ ] roasted cauliflower bowls\n- [ ] penne with vodka sauce\n- [x] chicken lettuce wraps\n- [x] baked cod with lemon\n- [x] spinach and feta stuffed chicken\n- [ ] angel hair with clams\n- [ ] roasted vegetable grain bowls\n- [x] tilapia with mango salsa\n- [ ] coconut shrimp with rice\n- [x] potato soup with chives\n- [ ] garlic butter shrimp over rice\n- [x] ravioli with brown butter\n- [ ] stuffed acorn squash\n- [ ] lemon pepper wings\n- [ ] bagels with smoked trout",
+  "memberships.md": "# Memberships\nMemberships and plans I hold and when each renews.\n\n- symphony season tickets\n  - Paid from: partner's card\n  - How to cancel: skip the renewal\n  - Cost: $138.99\n  - Plan: teacher discount\n- makerspace membership\n  - Note: ask about loyalty discount\n  - Shared with: nephew at trade school\n  - Renews: 2027-04-14\n- propane tank refills\n  - Plan: professional tier\n  - Shared with: stepmom\n  - Paid from: blue rewards card\n  - How to cancel: form at the customer service counter\n- genealogy records site\n  - Note: decide by end of quarter\n  - Paid from: household envelope\n- golf course twilight membership\n  - Shared with: small group from church\n  - Started: 2025-08-08\n- campground club\n  - Note: worth every penny\n  - Cost: $153.50\n  - Paid from: travel points card\n- martial arts dojo tuition\n  - Shared with: book club\n  - Renews: 2026-12-06\n  - How to cancel: let the term lapse\n- credit monitoring\n  - Shared with: bandmates\n  - How to cancel: before the fifth of the month\n- website domain registration\n  - How to cancel: mail back the card cut in half\n  - Note: switch to annual to save\n  - Cost: $95.99\n  - Started: 2024-10-11\n- bowling league fees\n  - Note: reimbursed by employer\n  - Cost: $90.49\n  - Started: 2025-05-09\n  - Paid from: backup checking account\n- podcast supporter tier\n  - Shared with: old Army buddy\n  - Renews: 2027-07-19\n- snow plowing contract\n  - Cost: $120.00\n  - Paid from: mom's account\n- alumni association membership\n  - Cost: $133.00\n  - Shared with: sister's family\n  - Note: device limit is two\n  - Renews: 2027-09-30\n- piano lessons\n  - Started: 2026-04-11\n  - Paid from: automatic bank draft",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] set budget\n- [x] slice watermelon\n- [ ] set out hand towels\n- [x] pick up hamburger buns\n- [ ] set aside vegetarian plates\n- [ ] plan arrival time for honoree\n- [ ] buy ketchup and mustard\n- [ ] wipe down patio furniture\n- [ ] buy forks and spoons\n- [x] move cars out of driveway\n- [ ] brew sweet tea\n- [ ] clear fridge space\n- [ ] write card message\n- [ ] find cake stand\n- [x] plan rain backup",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-08-09 | chapter at the kitchen table | 42 |\n| 2026-08-10 | reading in the park | 88 |\n| 2026-08-11 | reading past bedtime | 98 |\n| 2026-08-13 | reading on the flight | 112 |\n| 2026-08-14 | chapter on the couch | 82 |\n| 2026-08-16 | chapter on the couch | 75 |\n| 2026-08-16 | introduction and preface | 104 |\n| 2026-08-16 | reading at the campsite | 117 |\n| 2026-08-17 | chapter on the couch | 89 |\n| 2026-08-18 | reading by the window | 28 |\n| 2026-08-18 | half a chapter at the laundromat | 109 |\n| 2026-08-18 | few pages before sleep | 83 |\n| 2026-08-19 | chapter at the kitchen table | 95 |\n| 2026-08-20 | another chapter down | 95 |\n| 2026-08-22 | morning reading with coffee | 70 |\n| 2026-08-23 | chapter on the couch | 75 |\n| 2026-08-23 | reading aloud to the family | 93 |\n| 2026-08-24 | reading on the back steps | 117 |\n| 2026-08-25 | rainy afternoon reading | 22 |\n| 2026-08-26 | reading aloud to the family | 30 |\n| 2026-08-26 | pages at the coffee shop | 98 |\n| 2026-08-27 | chapter during the kids' practice | 55 |\n| 2026-08-28 | reading at lunch | 96 |\n| 2026-08-29 | reading at lunch | 8 |\n| 2026-08-30 | reading past bedtime | 77 |",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n## Arepa Avenue\n- Cuisine: Oaxacan\n- Last visit: 2025-04-24\n- Typical bill: $40.99\n- Ask for: spot on the rooftop deck\n\n## Dragonfly Thai Kitchen\n- Ask for: to-go shelf pickup\n- Location: upstairs over the bookstore\n\n## Rusty Anchor Fish Fry\n- Usual order: bibimbap in the stone bowl\n- Typical bill: $172.49\n- Last visit: 2024-11-27\n- Phone: 555-0129\n\n## Baklava and Bean\n- Typical bill: $15.99\n- Usual order: number four combo with extra broth\n\n## Wildflower Tea Room\n- Cuisine: Thai\n- Location: beach road by the pier\n\n## Twin Pines Truck Stop Grill\n- Typical bill: $129.49\n- Last visit: 2025-05-26\n- Cuisine: soul food\n- Good for: quiet reading over coffee\n\n## Sakura Bento Stop\n- Cuisine: Italian American red sauce\n- Last visit: 2025-06-30\n\n## Hacienda Girasol\n- Cuisine: Polish\n- Typical bill: $147.00\n- Usual order: green chile cheeseburger\n- Ask for: family table in the sunroom\n\n## Blue Plate on Maine Street\n- Usual order: saag paneer and garlic naan\n- Typical bill: $51.49\n- Ask for: server named in the regulars' book\n- Phone: 555-0124\n\n## Borscht and Blini\n- Cuisine: wood-fired pizza\n- Usual order: kalua pork with macaroni salad\n\n## Buttermilk Junction\n- Ask for: stage-side seats\n- Usual order: potato and cheese pierogi\n\n## Hogwallow Rib Joint\n- Phone: 555-0135\n- Last visit: 2026-07-02\n- Usual order: two eggs over easy with hash browns\n\n## Harvest Moon Vegan Deli\n- Last visit: 2026-01-23\n- Usual order: mutton stew and frybread\n- Good for: post-hike refuel\n\n## Shawarma Station\n- Last visit: 2025-02-22\n- Good for: anniversary splurge\n- Usual order: doner plate\n- Phone: 555-0130\n\n## Stuffed Pepper\n- Phone: 555-0102\n- Location: county highway past the grain elevator\n\n## Mole Poblano House\n- Ask for: booth with the cracked red vinyl\n- Location: across from the courthouse\n- Last visit: 2025-08-02\n- Cuisine: Peruvian\n\n## Lemongrass Porch\n- Typical bill: $114.00\n- Last visit: 2025-05-31\n\n## Frybread Stand\n- Good for: road trip stop\n- Typical bill: $57.99\n- Ask for: table next to the wood oven\n\n## Peking Lantern Express\n- Location: ferry terminal\n- Good for: celebrating a promotion",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n- [ ] stargazing with a telescope\n- [ ] painting a room\n- [ ] throwing a curveball\n- [ ] sketching faces\n- [x] paddling a canoe\n- [x] using a torque wrench\n- [ ] skipping stones\n- [ ] macrame plant hangers\n- [ ] houseplant propagation\n- [x] wrapping gifts neatly\n- [x] bowling a hook\n- [ ] keeping a daily journal\n- [x] poaching an egg\n- [ ] brewing pour-over coffee\n- [ ] golf putting\n- [ ] cartooning\n- [ ] grilling steaks evenly\n- [ ] origami cranes\n- [ ] telling a good joke\n- [ ] jump-starting a car\n- [x] jump rope tricks\n- [ ] whistling a tune\n- [ ] budgeting with envelopes\n- [ ] soap making\n- [ ] predicting weather from clouds",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n1. thriller set on a cargo ship\n2. comedy about neighbors feuding\n3. series about a law school class\n4. thriller about a stolen painting\n5. kids' movie about a treehouse\n6. nature documentary on the Serengeti\n7. documentary about street murals\n8. drama about a lottery winner\n9. series about a suburban book club\n10. romance set in a bookstore\n11. documentary about the postal service\n12. series on ancient ruins\n13. film about a county fair\n14. documentary about the desert at night\n15. drama about twin sisters\n16. drama about a border town\n17. documentary about street food\n18. documentary about typewriters",
+  "travel-plans.md": "# Travel Plans\nWhere I am going, how I am getting there and what to bring.\n\n- Kwanzaa week in Baltimore\n  - Lodging phone: 555-0188\n  - Leaves: July 6\n- Passover week with family in Brooklyn\n  - Don't forget: cooler with the casserole\n  - Must do: see the bats fly out at dusk\n  - Lodging phone: 555-0167\n- summer lighthouse tour of Maine\n  - Lodging phone: 555-0124\n  - Getting there: electric car with two charging stops\n  - Must do: pie at the diner\n- April cherry blossom trip to Washington\n  - Lodging phone: 555-0107\n  - Getting there: motorcycle\n  - Staying at: rented beach house\n  - Nights: 5\n- January ice fishing weekend in Wisconsin\n  - Lodging phone: 555-0146\n  - Must do: drive the covered bridge loop\n  - Don't forget: hand warmers\n  - Leaves: July 21\n- October chili cook-off trip to Terlingua\n  - Nights: 10\n  - Must do: eat boiled peanuts\n- Lunar New Year visit to San Francisco\n  - Leaves: October 18\n  - Lodging phone: 555-0192\n  - Getting there: overnight train\n- autumn antiquing drive through Pennsylvania\n  - Must do: old schoolhouse\n  - Lodging phone: 555-0181\n  - Staying at: ski condo\n- Father's Day float trip on the Buffalo River\n  - Don't forget: sunscreen\n  - Traveling with: hiking club\n  - Nights: 12\n  - Lodging phone: 555-0197\n- June music festival in the Tennessee hills\n  - Lodging phone: 555-0183\n  - Must do: scenic chairlift\n  - Nights: 8\n- fall elk-viewing drive in Montana\n  - Getting there: bikes on the commuter rail\n  - Nights: 6\n  - Lodging phone: 555-0141\n  - Traveling with: godson\n- winter solstice at the Grand Canyon\n  - Traveling with: church youth group\n  - Staying at: bed and breakfast on the square\n  - Leaves: September 1\n- Eid visit to Dearborn\n  - Don't forget: bear canister\n  - Nights: 11\n  - Getting there: borrowed station wagon\n- winter work trip to Seattle\n  - Getting there: ferry and then a shuttle\n  - Traveling with: college roommates\n  - Don't forget: water jugs",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n- [x] tablet\n- [x] lantern\n- [ ] hair ties\n- [ ] phrasebook",
+  "work-done.md": "# Work done\nTasks I finished, by date.\n\n## 2026-08-29\n- phone calls and messages\n- questions from the crew\n\n## 2026-08-30\n- calendar cleanup"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-31T21:40",
+   "block": "correct-time",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "chatty",
+   "intent": "In their sleep tracker (described in words, not by file name), the entry \"cat walking on my face before sunrise\" dated 2026-05-28 has the wrong clock time. It says 6:30 PM and should say 3:30 PM. The user gives the date (May 28), names the entry and gives the right time. Nothing else about the entry changes.",
+   "include": [
+    "sunrise",
+    [
+     "May 28",
+     "2026-05-28"
+    ],
+    [
+     "3:30 pm",
+     "3:30pm",
+     "3:30 p.m."
+    ]
+   ],
+   "avoid": [
+    "gribbit.md"
+   ],
+   "fixed": false,
+   "text": "Okay, funny thing, I was scrolling back through my sleep tracker and the May 28 entry, the one about the cat walking on my face before sunrise, has 6:30 PM on it when it really should say 3:30 PM, so could you switch just the time for me?",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 3:30 PM",
+     "w": 3,
+     "file": "gribbit.md",
+     "has": [
+      "sunrise",
+      "3:30 PM",
+      "2026-05-28"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old time, 6:30 PM, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "gribbit.md",
+     "has": [
+      "sunrise",
+      "2026-05-28",
+      "6:30 PM"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of gribbit.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "gribbit.md",
+     "drop": [
+      [
+       "sunrise",
+       "2026-05-28"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gribbit.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read gribbit.md 8-8"
+    },
+    {
+     "call": "replace gribbit.md 8-8",
+     "body": "- 2026-05-28 3:30 PM: cat walking on my face before sunrise"
+    },
+    {
+     "echo": "Fixed in your sleep tracker: cat walking on my face before sunrise on 2026-05-28 is now at 3:30 PM."
+    }
+   ],
+   "plain": "About the cat walking on my face before sunrise on May 28 in my sleep tracker: the time should be 3:30 PM, not 6:30 PM.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-31T22:11",
+   "block": "weekday-of",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "chatty",
+   "intent": "The user asks which day of the week this night falls on: late glass of merlot with dinner. They do not say its date. It is written down in their sleep tracker (described in words, not by file name).",
+   "include": [
+    "merlot"
+   ],
+   "avoid": [
+    "Thursday",
+    "2026-05-28",
+    "May 28",
+    "gribbit.md"
+   ],
+   "fixed": false,
+   "text": "Oh, and while you're in my sleep tracker anyway, I've been itching to know which day of the week that night with the late glass of merlot with dinner landed on, can you look that up?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the weekday, Thursday",
+     "w": 3,
+     "re": "\\b(?:Thursday|thu(?:rs?)?)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search merlot"
+    },
+    {
+     "call": "date 2026-05-28"
+    },
+    {
+     "echo": "late glass of merlot with dinner is dated 2026-05-28, a Thursday."
+    }
+   ],
+   "plain": "What day of the week was late glass of merlot with dinner in my sleep tracker?",
+   "worded": true
+  }
+ ]
+}

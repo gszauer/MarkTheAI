@@ -1,0 +1,220 @@
+{
+ "id": "m300-074",
+ "seed": 101508076,
+ "now": "2026-12-29T10:19",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 22,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "car-reference",
+   "errands",
+   "food",
+   "garden",
+   "gift-ideas",
+   "home-reference",
+   "home-repairs",
+   "meal-ideas",
+   "medication",
+   "music-practice",
+   "people",
+   "pets",
+   "plants",
+   "reading-sessions",
+   "running",
+   "shopping",
+   "subscriptions",
+   "to-dos",
+   "trips",
+   "watch-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "around-town.md": "# Around town\nThings to take care of around town.\n\n1. pick up takeout\n2. buy cough drops\n3. get newspaper\n4. stop at the butcher\n5. buy light bulbs\n6. buy windshield scraper\n7. buy garden hose\n8. buy tape and boxes\n9. buy greeting cards\n10. buy fresh tortillas\n11. pick up a pie\n12. buy batteries\n13. buy plant food\n14. stop by the bank\n15. buy cat litter\n16. pick up Sunday donuts\n17. stop at the deli\n18. pick up bagels\n19. pick up screws and nails\n20. get lawn mower gas\n21. buy envelopes\n22. buy paper plates\n23. get duct tape\n24. buy candles",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n- Pogo\n  - Age: 7\n  - Birthday: October 2\n- Tugboat\n  - Birthday: August 5\n  - Age: 12\n  - Food: insect protein kibble\n- Wasabi\n  - Age: 10\n  - Kind: standard poodle\n  - Vet: Maplewood Cat Care\n  - Favorite spot: sunny windowsill\n- Gumbo\n  - Last checkup: 2025-11-10\n  - Favorite spot: basking rock\n  - Age: 2\n  - Sitter: stepbrother\n- Yeti\n  - Sitter: landlord's daughter\n  - Last checkup: 2025-11-06\n- Snickerdoodle\n  - Last checkup: 2026-03-04\n  - Age: 9\n  - Kind: senior pug\n- Comet\n  - Vet: Pine Barrens Veterinary Group\n  - Favorite spot: kitchen rug\n  - Sitter: groomer who also boards\n  - Birthday: September 6\n- Socks\n  - Favorite spot: stair landing\n  - Food: lamb and oatmeal blend\n  - Sitter: cousin on the east side\n- Jellybean\n  - Kind: Maine coon\n  - Age: 6\n  - Sitter: friend from the climbing gym\n- Truffle\n  - Favorite spot: closet shelf\n  - Age: 4\n- Radar\n  - Kind: tuxedo cat\n  - Birthday: February 26\n  - Last checkup: 2025-06-28\n  - Vet: Canyon Creek Pet Clinic\n- Pancake\n  - Kind: bearded dragon\n  - Food: scratch grains and layer feed\n  - Last checkup: 2025-07-23\n- Sparrow\n  - Age: 5\n  - Kind: African grey parrot\n- Fennel\n  - Birthday: October 7\n  - Age: 8\n  - Food: limited ingredient duck recipe\n- Mango\n  - Sitter: dog walker who comes at noon\n  - Food: fresh-cooked beef delivery\n  - Last checkup: 2026-05-01\n  - Birthday: February 14\n- Smokey\n  - Last checkup: 2025-11-01\n  - Food: turkey stew topper\n  - Vet: county low-cost clinic\n  - Age: 11\n- Whiskers\n  - Last checkup: 2025-12-27\n  - Birthday: September 20\n  - Kind: retired racing greyhound\n  - Food: whitefish and pumpkin",
+  "finished-books.md": "# Finished Books\nBooks I have completed, with dates and impressions.\n\n- Midwife's Motorcycle\n  - Verdict: donated it afterward\n  - Finished: 2026-08-19\n  - Genre: horror\n- Violinist of Switchback Canyon\n  - Paid: $9.99\n  - Got it from: found on a park bench\n  - Genre: parenting guide\n- Snowplow Driver's Lament\n  - Genre: espionage thriller\n  - Got it from: publisher giveaway\n  - Read it: in the hammock\n- Bookbinder's Brother\n  - Genre: epic fantasy\n  - Verdict: forgettable\n- Honest Guide to Compost and Grief\n  - Finished: 2025-05-07\n  - Verdict: better than the reviews said\n  - Paid: $118.50\n  - Got it from: book club pick\n- Budgeting for Wolves\n  - Recommended by: coworker in accounting\n  - Verdict: laughed out loud\n  - Read it: in one sitting\n- Carousel of Minor Saints\n  - Recommended by: nurse on the ward\n  - Genre: western",
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\n**First aid pouch**\nGlove compartment\n\n**License plate frame**\nPlain black\n\n**Headlights**\nLeave on auto\n\n**Cargo cover**\nStored in the basement",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\n**Cooler**\nGarage shelf above the bikes\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Luggage**\nAttic, far end\n\n**Spare light bulbs**\nLaundry cabinet, second shelf\n\n**Umbrellas**\nStand by the front door\n\n**Board games**\nLiving room cabinet\n\n**Spare furnace filters**\nStacked beside the water heater",
+  "maintenance.md": "# Maintenance\nRepairs and upkeep the house needs.\n\n## Electrical\n- [x] replace hallway night-light\n- [ ] paint front door\n- [x] replace burnt-out lamp bulb\n- [x] replace worn doormat\n\n## Yard\n- [ ] rehang fallen pantry shelf\n- [ ] anchor bookshelf to wall\n- [ ] hang coat hooks by entry\n- [ ] clean bathroom fan grille\n\n## Plumbing\n- [ ] replace broken toilet paper holder\n- [ ] wipe down stove knobs\n- [ ] sweep out garage\n- [ ] add felt pads to chair legs\n\n## Interior\n- [ ] fill nail holes in bedroom wall\n- [x] replace cracked flowerpot\n- [ ] tighten loose chair screws",
+  "meals.md": "# Meals\nEverything I eat, logged as I go.\n\n- 2026-12-25 12:55 PM: grilled chicken thighs with zucchini\n- 2026-12-25 3:05 PM: candy bar from the vending machine\n- 2026-12-26 7:45 AM: grilled chicken thighs with zucchini\n- 2026-12-26 11:25 AM: leftover lasagna\n- 2026-12-28 9:50 AM: spring rolls with peanut sauce",
+  "med-tracker.md": "# Med tracker\nTracker for doses, one line each.\n\n- 2026-12-18 10:35 PM: usual dose and nothing new\n- 2026-12-19 8:20 AM: meds before leaving for work\n- 2026-12-20 8:25 AM: tablet with dinner\n- 2026-12-20 3:05 PM: meds at the office\n- 2026-12-22 11:20 AM: meds at the office\n- 2026-12-22 10:50 PM: dose taken with milk\n- 2026-12-23 8:20 PM: late dose after forgetting\n- 2026-12-24 6:55 AM: vitamins with lunch\n- 2026-12-24 1:50 PM: morning meds on schedule\n- 2026-12-24 10:00 PM: pills with toast\n- 2026-12-25 12:40 PM: noon dose\n- 2026-12-25 12:50 PM: dose before the appointment\n- 2026-12-25 4:10 PM: last dose of the pack\n- 2026-12-26 8:00 AM: pills with toast\n- 2026-12-28 4:50 PM: pills from the weekly organizer",
+  "memberships.md": "# Memberships\nMemberships and plans I hold and when each renews.\n\n- piano lessons\n  - Paid from: cash-back card\n  - Shared with: twin\n  - How to cancel: anytime, no fee\n  - Started: 2025-05-08\n- podcast supporter tier\n  - Plan: premium, four screens\n  - Cost: $90.49\n  - Renews: 2027-12-23\n  - Shared with: partner\n- telehealth membership\n  - Note: referral credit pending\n  - Cost: $8.99\n- professional association dues\n  - Started: 2025-05-29\n  - How to cancel: form at the customer service counter\n  - Renews: 2027-06-02\n  - Cost: $92.50\n- campground club\n  - Cost: $5.00\n  - Started: 2025-11-12\n  - Note: using it more in winter\n  - How to cancel: HR benefits site",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-12-19 | early run with deer sightings | 7.0 |\n| 2026-12-19 | run after dinner | 3.0 |\n| 2026-12-20 | slow run on tired legs | 4.5 |\n| 2026-12-21 | run in the dark | 7.0 |\n| 2026-12-22 | weekend long run | 7.0 |\n| 2026-12-22 | jog with music | 6.0 |\n| 2026-12-22 | short run before work | 6.0 |\n| 2026-12-22 | weekend long run | 6.0 |\n| 2026-12-22 | evening jog in the park | 13.0 |\n| 2026-12-22 | run at an easy effort | 1.0 |\n| 2026-12-24 | gentle jog after a cold | 2.5 |\n| 2026-12-25 | jog with music | 10.0 |\n| 2026-12-25 | run at an easy effort | 12.0 |\n| 2026-12-25 | run after work | 1.0 |\n| 2026-12-25 | run with a few pickups | 13.0 |\n| 2026-12-25 | birthday miles | 5.5 |\n| 2026-12-25 | jog with music | 10.0 |\n| 2026-12-27 | evening jog in the park | 8.0 |\n| 2026-12-28 | jog with music | 11.0 |",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n## zinnias\n- Paid: $28.49\n- Trouble: brown leaf tips\n- Location: greenhouse bench\n\n## creeping thyme\n- Trouble: bolting early\n- Paid: $145.49\n\n## marigolds\n- Pot: wooden crate\n- Paid: $22.50\n\n## okra\n- Got it from: church plant sale\n- Last repotted: 2026-08-08\n- Trouble: deer nibbling\n- Next feeding: 2027-11-15\n\n## milkweed\n- Location: patio table\n- Next feeding: 2027-07-12\n- Watering: self-watering reservoir refill on Mondays\n\n## sweet potato slips\n- Next feeding: 2027-12-20\n- Watering: hardly ever, maybe quarterly\n\n## camellia\n- Pot: speckled green jardiniere\n- Got it from: native plant society\n- Watering: twice a week in summer\n\n## prickly pear\n- Last repotted: 2026-08-29\n- Location: balcony railing planter\n- Paid: $125.95\n- Watering: bottom water on Saturdays",
+  "planting-notes.md": "# Planting notes\nNotes on what I plant and tend.\n\n## 2026-12-26\n- bags of clippings hauled out\n\n## 2026-12-27\n- cleanup of spent plants\n\n## 2026-12-28\n- light cleanup",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n- 2026-12-09 9:50 AM: practice after work\n- 2026-12-11 10:50 AM: old pieces from memory\n- 2026-12-11 12:50 PM: beginner book exercises\n- 2026-12-11 5:05 PM: first try at a new song\n- 2026-12-11 5:50 PM: counting out loud\n- 2026-12-12 8:00 PM: finger warm-ups\n- 2026-12-13 8:55 AM: play-along with recordings\n- 2026-12-13 11:50 AM: short session with tired hands\n- 2026-12-13 12:10 PM: lesson homework\n- 2026-12-13 5:20 PM: playing for fun\n- 2026-12-14 9:00 AM: counting out loud\n- 2026-12-14 6:35 PM: late practice kept quiet\n- 2026-12-16 7:10 AM: lesson homework\n- 2026-12-18 12:50 PM: counting out loud\n- 2026-12-18 9:20 PM: memorizing work\n- 2026-12-20 9:00 PM: rhythm clapping\n- 2026-12-22 6:50 PM: session with a friend\n- 2026-12-24 8:20 PM: practice during nap time\n- 2026-12-25 6:40 AM: short session with tired hands\n- 2026-12-25 1:20 PM: counting out loud\n- 2026-12-25 4:55 PM: playing for fun\n- 2026-12-26 9:40 PM: slow practice with clean notes\n- 2026-12-26 10:00 PM: review of last week's lesson material\n- 2026-12-27 7:25 PM: session with a friend\n- 2026-12-28 9:40 AM: slow practice with clean notes",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n## Splurges\n- [ ] gloves\n- [ ] nail polish set\n- [ ] doormat\n- [ ] birdhouse\n- [x] playing cards\n- [x] handwritten letter\n\n## Handmade\n- [ ] yo-yo\n- [ ] multi-tool\n- [ ] garden gnome\n- [ ] cheese board\n- [ ] donation to a charity\n\n## Stocking stuffers\n- [ ] flower bouquet\n- [ ] car wash coupons\n- [x] coffee mug\n- [x] sunglasses\n- [x] tote bag\n- [x] crossword book\n\n## Kids\n- [ ] sticker book\n- [ ] hand cream\n- [ ] scratch-off tickets\n- [ ] potted orchid\n- [ ] coloring book",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n- 2026-12-19 3:30 PM: dent in the paperback, 89 pages\n- 2026-12-20 7:30 AM: bit of the current novel, 46 pages\n- 2026-12-20 7:30 AM: reading by the window, 89 pages\n- 2026-12-20 9:40 AM: reading on my break, 44 pages\n- 2026-12-20 3:50 PM: chapter at the kitchen table, 72 pages\n- 2026-12-20 7:10 PM: bit of the current novel, 67 pages\n- 2026-12-21 1:10 PM: half a chapter at the laundromat, 52 pages\n- 2026-12-21 1:30 PM: reading on the bus, 60 pages\n- 2026-12-21 3:15 PM: weekend reading catch-up, 68 pages\n- 2026-12-21 9:25 PM: lunch-hour pages, 14 pages\n- 2026-12-22 9:55 AM: lunch-hour pages, 89 pages\n- 2026-12-22 10:35 AM: reading while dinner cooked, 80 pages\n- 2026-12-22 12:55 PM: dent in the paperback, 57 pages\n- 2026-12-23 11:40 AM: morning reading with coffee, 117 pages\n- 2026-12-25 12:45 PM: reading past bedtime, 33 pages\n- 2026-12-25 3:05 PM: reading under a blanket, 32 pages\n- 2026-12-26 6:30 AM: morning reading with coffee, 84 pages\n- 2026-12-26 11:05 AM: middle chapters at a good pace, 5 pages\n- 2026-12-26 1:35 PM: quick read before the meeting, 11 pages\n- 2026-12-28 2:30 PM: chapter during the kids' practice, 7 pages",
+  "store-run.md": "# Store run\nRunning list of things we are out of.\n\n- [ ] fabric softener\n- [ ] cinnamon\n- [x] celery\n- [ ] hamburger buns\n- [ ] pork chops\n- [ ] tissues",
+  "task-list.md": "# Task list\nOpen tasks, checked off as they get done.\n\n- [x] 2027-01-31: wipe kitchen counters\n- [ ] 2027-01-08: take out recycling\n- [x] 2027-01-20: tidy desk\n- [ ] 2027-01-27: clean bathroom mirror\n- [x] 2027-01-11: organize spice rack\n- [ ] 2026-12-30: plan weekly meals\n- [x] 2027-01-01: buy stamps\n- [x] 2027-01-18: shred old bank statements\n- [ ] 2027-01-23: refill bird feeder\n- [ ] 2027-01-15: journal for ten minutes\n- [ ] 2027-01-26: pull weeds\n- [ ] 2027-01-22: brush the cat\n- [x] 2027-01-08: change bed sheets\n- [x] 2027-01-03: clean microwave\n- [x] 2027-01-28: dust bookshelves\n- [ ] 2027-01-07: sweep porch",
+  "timesheet.md": "# Timesheet\nHours I put into each piece of work.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2026-10-10 | odds and ends at the shop | 2.0 |\n| 2026-10-10 | miscellaneous requests | 1.5 |\n| 2026-10-11 | status update to the team | 0.5 |\n| 2026-10-11 | cattle vaccinations | 6.5 |\n| 2026-10-12 | morning standup and follow-ups | 0.5 |\n| 2026-10-12 | cleanup of the work area | 8.0 |\n| 2026-10-12 | odds and ends at the shop | 3.0 |\n| 2026-10-13 | travel to the job site | 5.0 |\n| 2026-10-15 | help for a coworker | 4.0 |\n| 2026-10-16 | admin odds and ends | 6.0 |\n| 2026-10-17 | training a new coworker | 2.0 |\n| 2026-10-18 | cleanup of the work area | 0.5 |\n| 2026-10-19 | routine rounds | 1.5 |\n| 2026-10-21 | cleanup after the rush | 2.5 |\n| 2026-10-22 | to-do list triage | 6.5 |\n| 2026-10-23 | follow-up emails | 3.5 |\n| 2026-10-23 | to-do list triage | 4.0 |\n| 2026-10-23 | project check-in | 5.5 |\n| 2026-10-24 | cleanup after the rush | 2.0 |\n| 2026-10-26 | filing and paperwork | 4.5 |\n| 2026-10-27 | team meeting | 2.0 |\n| 2026-10-28 | cleanup after the rush | 5.0 |\n| 2026-10-29 | notes from the weekly sync | 8.0 |\n| 2026-10-30 | sorting the mail | 2.5 |\n| 2026-10-30 | loading and unloading | 4.5 |\n| 2026-11-01 | one-on-one with my boss | 5.5 |\n| 2026-11-03 | meetings most of the afternoon | 1.5 |\n| 2026-11-03 | routine rounds | 1.0 |\n| 2026-11-04 | supply run | 7.5 |\n| 2026-11-04 | to-do list triage | 1.0 |\n| 2026-11-04 | routine tasks on the late shift | 6.0 |\n| 2026-11-04 | project check-in | 4.5 |\n| 2026-11-05 | phone calls and messages | 4.0 |\n| 2026-11-05 | one-on-one with my boss | 2.0 |\n| 2026-11-05 | follow-up emails | 0.5 |\n| 2026-11-05 | errands for the office | 4.5 |\n| 2026-11-05 | meetings most of the afternoon | 7.5 |\n| 2026-11-06 | follow-up emails | 1.0 |\n| 2026-11-06 | tidying the desk and files | 1.5 |\n| 2026-11-07 | one-on-one with my boss | 4.0 |\n| 2026-11-07 | status update to the team | 7.5 |\n| 2026-11-07 | travel to the job site | 2.5 |\n| 2026-11-07 | to-do list triage | 8.0 |\n| 2026-11-09 | small fixes | 0.5 |\n| 2026-11-09 | project check-in | 5.0 |\n| 2026-11-09 | calendar cleanup | 1.0 |\n| 2026-11-10 | one-on-one with my boss | 1.0 |\n| 2026-11-11 | general shop work | 7.0 |\n| 2026-11-11 | supply run | 6.0 |\n| 2026-11-12 | wrap-up and notes for the next shift | 6.0 |\n| 2026-11-13 | tool cleanup and put-away | 5.5 |\n| 2026-11-14 | reading and research | 4.5 |\n| 2026-11-15 | phone calls and messages | 8.0 |\n| 2026-11-15 | brainstorming session | 0.5 |\n| 2026-11-15 | routine rounds | 5.0 |\n| 2026-11-16 | meetings most of the afternoon | 8.0 |\n| 2026-11-17 | routine tasks on the late shift | 7.5 |\n| 2026-11-18 | supply run | 1.5 |\n| 2026-11-18 | routine tasks on the late shift | 5.5 |\n| 2026-11-19 | one-on-one with my boss | 5.0 |\n| 2026-11-19 | lunch meeting with a client | 6.0 |\n| 2026-11-20 | email catch-up | 7.5 |\n| 2026-11-21 | tool cleanup and put-away | 3.0 |\n| 2026-11-23 | to-do list triage | 2.5 |\n| 2026-11-23 | admin odds and ends | 5.5 |\n| 2026-11-24 | travel to the job site | 3.0 |\n| 2026-11-24 | voicemail and callbacks | 7.5 |\n| 2026-11-24 | lunch meeting with a client | 7.0 |\n| 2026-11-25 | routine tasks on the late shift | 2.0 |\n| 2026-11-26 | filing and paperwork | 0.5 |\n| 2026-11-28 | tidying the desk and files | 7.0 |\n| 2026-11-29 | status update to the team | 1.0 |\n| 2026-11-30 | meetings most of the afternoon | 1.0 |\n| 2026-11-30 | cleanup after the rush | 7.0 |\n| 2026-11-30 | team meeting | 8.0 |\n| 2026-11-30 | admin odds and ends | 8.0 |\n| 2026-12-01 | to-do list triage | 1.0 |\n| 2026-12-03 | prep for the week | 1.0 |\n| 2026-12-03 | quick fixes around the site | 5.0 |\n| 2026-12-05 | routine tasks on the late shift | 4.0 |\n| 2026-12-05 | voicemail and callbacks | 5.5 |\n| 2026-12-05 | cleanup after the rush | 2.0 |\n| 2026-12-05 | cleanup of the work area | 7.5 |\n| 2026-12-05 | brainstorming session | 4.0 |\n| 2026-12-06 | follow-up emails | 5.5 |\n| 2026-12-06 | project check-in | 2.5 |\n| 2026-12-06 | follow-up emails | 1.5 |\n| 2026-12-06 | loading and unloading | 3.0 |\n| 2026-12-07 | phone calls and messages | 3.0 |\n| 2026-12-08 | miscellaneous requests | 2.5 |\n| 2026-12-09 | timesheet and mileage | 1.5 |\n| 2026-12-11 | lunch meeting with a client | 2.0 |\n| 2026-12-11 | supply run | 6.0 |\n| 2026-12-12 | routine tasks on the late shift | 3.0 |\n| 2026-12-12 | timesheet and mileage | 7.5 |\n| 2026-12-12 | quick fixes around the site | 2.0 |\n| 2026-12-13 | timesheet and mileage | 5.0 |\n| 2026-12-13 | quick fixes around the site | 7.0 |\n| 2026-12-14 | planning for tomorrow | 7.5 |\n| 2026-12-15 | prep for the week | 7.5 |\n| 2026-12-16 | routine rounds | 8.0 |\n| 2026-12-16 | travel to the job site | 5.5 |\n| 2026-12-16 | errands between jobs | 4.0 |\n| 2026-12-16 | travel to the job site | 3.0 |\n| 2026-12-16 | help for a coworker | 6.5 |\n| 2026-12-16 | odds and ends at the shop | 7.5 |\n| 2026-12-16 | reading and research | 6.5 |\n| 2026-12-16 | timesheet and mileage | 1.5 |\n| 2026-12-16 | calendar cleanup | 6.5 |\n| 2026-12-18 | meetings most of the afternoon | 8.0 |\n| 2026-12-18 | admin odds and ends | 6.0 |\n| 2026-12-19 | loading and unloading | 5.5 |\n| 2026-12-20 | supply run | 0.5 |\n| 2026-12-22 | training a new coworker | 3.5 |\n| 2026-12-22 | project check-in | 6.0 |\n| 2026-12-22 | odds and ends at the shop | 1.5 |\n| 2026-12-22 | supply run | 2.0 |\n| 2026-12-24 | small fixes | 1.5 |\n| 2026-12-25 | reading and research | 1.5 |\n| 2026-12-27 | quick fixes around the site | 4.0 |\n| 2026-12-28 | tidying the desk and files | 5.5 |",
+  "travel-plans.md": "# Travel Plans\nWhere I am going, how I am getting there and what to bring.\n\n- Lunar New Year visit to San Francisco\n  - Lodging phone: 555-0182\n  - Traveling with: my brother and his twins\n  - Staying at: college dorm guest suite\n  - Don't forget: cash for tolls\n- Diwali visit to cousins in Edison\n  - Getting there: ferry and then a shuttle\n  - Don't forget: garment bag\n  - Leaves: January 22\n  - Traveling with: quilting guild\n- June music festival in the Tennessee hills\n  - Getting there: puddle jumper from the hub\n  - Staying at: RV park with hookups\n  - Don't forget: water jugs\n- April cherry blossom trip to Washington\n  - Leaves: August 6\n  - Traveling with: old bandmates\n- winter solstice at the Grand Canyon\n  - Leaves: December 12\n  - Must do: bonfire on the beach\n  - Traveling with: veterans' chapter\n  - Lodging phone: 555-0112\n- Veterans Day trip to the memorials\n  - Leaves: June 22\n  - Must do: barbecue joint everyone talks about\n  - Nights: 10\n- October chili cook-off trip to Terlingua\n  - Lodging phone: 555-0196\n  - Traveling with: nephew\n  - Don't forget: hiking poles\n  - Getting there: toll road straight through\n- summer mission trip to the border\n  - Nights: 12\n  - Traveling with: fishing buddies\n- February snowbird stay in Yuma\n  - Getting there: float plane\n  - Staying at: rented beach house\n  - Traveling with: coworkers from the plant\n  - Must do: pie at the diner\n- August state fair trip to Des Moines\n  - Leaves: May 10\n  - Must do: tide pools at low tide\n  - Staying at: timeshare\n  - Lodging phone: 555-0163\n- Passover week with family in Brooklyn\n  - Leaves: December 10\n  - Lodging phone: 555-0185\n  - Staying at: roadside inn with the neon sign\n- Halloween weekend in Salem\n  - Leaves: December 25\n  - Must do: museum of local history\n  - Traveling with: neighbors\n  - Getting there: motorcycle\n- Father's Day float trip on the Buffalo River\n  - Getting there: red-eye flight with one layover\n  - Leaves: August 30\n- Kwanzaa week in Baltimore\n  - Traveling with: daughter\n  - Must do: antique mall on the main drag",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n- [ ] comedy about a family reunion\n- [ ] show about flea market finds\n- [ ] comedy about a pet psychic\n- [ ] documentary about skateboarding\n- [ ] series about a law school class\n- [ ] kids' movie about a treehouse\n- [x] series about a small-town sheriff\n- [ ] holiday special with carolers",
+  "what-to-cook.md": "# What to cook\nDishes to choose from when planning the week.\n\n1. sausage and kale soup\n2. chicken kebabs with couscous\n3. peanut noodles with chicken\n4. veggie burgers with sweet potato fries\n5. grilled chicken thighs with corn on the cob\n6. pork carnitas bowls\n7. pinto beans with flour tortillas\n8. sesame noodles with cucumber\n9. chicken and waffles\n10. ravioli with brown butter\n11. hamburger steaks with onion gravy\n12. chicken salad on croissants\n13. vegetable soup with barley\n14. black-eyed peas and ham hocks\n15. pulled chicken sandwiches\n16. stuffed acorn squash\n17. honey mustard chicken tenders\n18. coconut shrimp with rice\n19. scrambled eggs and toast\n20. bean and cheese nachos\n21. spinach and feta stuffed chicken\n22. tomato basil pasta\n23. polenta with roasted tomatoes\n24. sweet potato hash with fried eggs",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n## Asif\n- Met at: volunteer fire department\n- Hobby: model trains\n\n## Benjamin\n- Met at: trivia night\n- Phone: 555-0172\n\n## Julius\n- Lives in: Lubbock\n- Phone: 555-0189\n- Met at: church choir\n- Works as: real estate appraiser\n\n## Frieda\n- Works as: dairy farmer\n- Hobby: embroidery\n- Lives in: Flagstaff"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-29T10:19",
+   "block": "lookup-number",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "precise",
+   "intent": "The user asks for the hours written with one task: cattle vaccinations, dated 2026-10-11. They say the date in words (October 11) and do not know the number. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "vaccinations",
+    [
+     "2026-10-11",
+     "October 11",
+     "Oct 11",
+     "Oct. 11",
+     "11 October",
+     "10/11"
+    ]
+   ],
+   "avoid": [
+    "6.5",
+    "timesheet.md"
+   ],
+   "fixed": false,
+   "text": "It is unusually still outside this evening, not a breath of wind. The date I have in mind is October 11. The task that day was the cattle vaccinations, and what I cannot recall is how many hours it took.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right number",
+     "w": 3,
+     "has": [
+      [
+       "6.5"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search vaccinations"
+    },
+    {
+     "echo": "cattle vaccinations on 2026-10-11: 6.5 hr."
+    }
+   ],
+   "plain": "What was the hours for cattle vaccinations on October 11?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-29T11:05",
+   "block": "log-now",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "precise",
+   "intent": "The user just now had or did this dose: blood pressure pill. It is happening or just finished as they write, so they give no time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "blood pressure"
+   ],
+   "avoid": [
+    "med-tracker.md"
+   ],
+   "fixed": false,
+   "text": "Outside, the streetlights have just come on. I have, this very minute, taken a dose of my medication. To be precise, it was the blood pressure pill.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "med-tracker.md",
+     "has": [
+      "blood pressure"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-12-29",
+     "w": 2,
+     "file": "med-tracker.md",
+     "has": [
+      "blood pressure",
+      "2026-12-29"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 11:05 AM",
+     "w": 1,
+     "file": "med-tracker.md",
+     "has": [
+      "blood pressure",
+      "11:05 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of med-tracker.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "med-tracker.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "med-tracker.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append med-tracker.md",
+     "body": "- 2026-12-29 11:05 AM: blood pressure pill"
+    },
+    {
+     "echo": "Saved to your med tracker: blood pressure pill."
+    }
+   ],
+   "plain": "Just had this, please log it: blood pressure pill.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "id": "m300-035",
+ "seed": 1706663854,
+ "now": "2027-02-16T16:49",
+ "plan": {
+  "trap": "none",
+  "voice": "rushed",
+  "start_files": 8,
+  "length": 3,
+  "n_steps": 2,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "gift-ideas",
+   "home-repairs",
+   "learning-goals",
+   "mood",
+   "music-practice",
+   "people",
+   "reading-sessions"
+  ]
+ },
+ "files": {
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n## 2027-02-02\n- second look at the ending\n\n## 2027-02-03\n- skim of the next section\n- reading in the hammock\n\n## 2027-02-04\n- quick read before the meeting\n\n## 2027-02-05\n- skim of the next section\n\n## 2027-02-06\n- middle chapters at a good pace\n\n## 2027-02-07\n- quick read before the meeting\n\n## 2027-02-08\n- reading past bedtime\n\n## 2027-02-09\n- chapter during the kids' practice\n\n## 2027-02-11\n- reading by the window\n\n## 2027-02-12\n- reading at the campsite\n- return to the book I set down\n\n## 2027-02-13\n- reading while dinner cooked\n\n## 2027-02-14\n- pages before work\n\n## 2027-02-15\n- rest of the chapter I started\n- reading at lunch",
+  "doctor-visit.md": "# Doctor visit\nTopics to cover at the doctor's office.\n\n1. dry eyes from screens\n2. telehealth follow-up option\n3. daily water goal\n4. blood donor eligibility\n5. jet lag tips\n6. hiccups that last hours\n7. itchy scalp\n8. probiotic recommendation\n9. organ donor form\n10. specialist wait times\n11. updated medication list\n12. dandruff shampoo recommendation\n13. calcium chews\n14. constant thirst\n15. sunscreen for sensitive skin\n16. nausea on car rides\n17. twitching eyelid\n18. safe exercise after sixty\n19. diet for high triglycerides\n20. salt intake\n21. sore calf after flights\n22. sore gums\n23. bug repellent safe for kids\n24. ingrown hair bump\n25. insurance pre-approval",
+  "honey-do.md": "# Honey-do list\nFixes around the house to get to.\n\n1. add felt pads to chair legs\n2. anchor bookshelf to wall\n3. replace porch swing chain\n4. restock spare fuses\n5. trim tree branch over roof",
+  "mood-journal.md": "# Mood journal\nJournal of my moods and what was behind them.\n\n- 2027-02-12 9:20 AM: good mood most of the day\n- 2027-02-12 8:30 PM: on the quiet side\n- 2027-02-14 10:15 PM: low energy\n- 2027-02-15 11:10 AM: fair",
+  "people-i-know.md": "# People I Know\nOne section per person with the facts I want to remember.\n\n## Matthew\n- Birthday: November 10\n- Works as: freelance illustrator\n\n## Esteban\n- Met at: quilting guild\n- Works as: grant writer\n- Birthday: January 10\n- Phone: 555-0173\n\n## Floyd\n- Hobby: bonsai\n- Works as: tax preparer\n\n## Socorro\n- Birthday: May 7\n- Favorite food: collard greens\n- Works as: warehouse supervisor\n- Phone: 555-0186\n\n## Alfonso\n- Allergic to: fragrance\n- Favorite food: cornbread\n- Lives in: Lubbock\n- Works as: hospice nurse\n\n## Elisheva\n- Phone: 555-0104\n- Hobby: restoring old radios\n- Birthday: February 6\n\n## Percy\n- Allergic to: mango\n- Lives in: Wichita\n- Birthday: January 7\n- Favorite food: mac and cheese\n\n## Clyde\n- Works as: crab boat captain\n- Allergic to: tree nuts\n- Phone: 555-0196",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2027-02-07 | counting out loud | 55 |\n| 2027-02-08 | favorite songs with no plan | 75 |\n| 2027-02-08 | practice after work | 45 |\n| 2027-02-09 | quiet practice on the porch | 50 |\n| 2027-02-09 | lesson homework | 35 |\n| 2027-02-09 | pedal technique on the organ | 45 |\n| 2027-02-10 | noodling around | 10 |\n| 2027-02-10 | practice with headphones on | 60 |\n| 2027-02-10 | wedding march for my cousin | 40 |\n| 2027-02-11 | hard part again | 85 |\n| 2027-02-11 | xylophone part for the school concert | 80 |\n| 2027-02-12 | easy pieces only | 90 |\n| 2027-02-13 | slow practice with clean notes | 80 |\n| 2027-02-15 | easy pieces only | 5 |",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n1. knit hat\n2. photo album\n3. wind chimes\n4. throw pillow\n5. birdhouse\n6. popcorn tin\n7. donation to a charity\n8. garden gnome\n9. nail polish set\n10. mittens\n11. bath bombs\n12. multi-tool\n13. sidewalk chalk\n14. sticker book\n15. tin of shortbread\n16. cutting board\n17. jump rope\n18. scratch-off tickets\n19. keychain\n20. flower bouquet\n21. doormat\n22. kite\n23. stuffed bear\n24. apron",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n## Languages\n- [x] negotiating a salary\n- [ ] cartwheels\n- [x] spreadsheet pivot tables\n\n## Music\n- [ ] macrame plant hangers\n\n## Tech\n- [ ] trimming a cat's claws"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-16T16:49",
+   "block": "clear-done",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "rushed",
+   "intent": "The user wants every skill that is marked as done taken off their learning list. The ones that are still open stay. They refer to their skill goals (described in words, not by file name).",
+   "include": [],
+   "avoid": [
+    "skill-goals.md"
+   ],
+   "fixed": false,
+   "text": "toss everything already ticked off from my skill goals pls, keep the open ones. thx",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "no ticked line remains",
+     "w": 3,
+     "file": "skill-goals.md",
+     "re": "^\\s*[-*]\\s*\\[x\\]",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "pivot tables was removed, not just unticked",
+     "w": 2,
+     "file": "skill-goals.md",
+     "has": [
+      "pivot tables"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "negotiating was removed, not just unticked",
+     "w": 2,
+     "file": "skill-goals.md",
+     "has": [
+      "negotiating"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of skill-goals.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "skill-goals.md",
+     "drop": [
+      [
+       "[x]"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "skill-goals.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "read skill-goals.md 1-13"
+    },
+    {
+     "call": "replace skill-goals.md 7-7"
+    },
+    {
+     "call": "replace skill-goals.md 5-5"
+    },
+    {
+     "echo": "Cleared 2 finished skills from your skill goals."
+    }
+   ],
+   "plain": "Clear out everything that's already ticked off in my skill goals. Keep what's still open.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-16T17:41",
+   "block": "total-range",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "rushed",
+   "intent": "The user asks for the total minutes over three days in a row: 2027-02-09, 2027-02-10 and 2027-02-11, first and last day included. It is the numbers of all practice sessions on those days, added up. They give the first and the last day in words (February 9, February 11) and state no numbers. The entries are in their practice journal (described in words, not by file name).",
+   "include": [
+    [
+     "2027-02-09",
+     "February 9",
+     "Feb 9",
+     "Feb. 9",
+     "9 February",
+     "2/9"
+    ],
+    [
+     "2027-02-11",
+     "February 11",
+     "Feb 11",
+     "Feb. 11",
+     "11 February",
+     "2/11"
+    ]
+   ],
+   "avoid": [
+    "405",
+    "practice-journal.md"
+   ],
+   "fixed": false,
+   "text": "any chance you could total my minutes from Feb 9 thru Feb 11 in my practice journal? both end days included, thx",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the three-day total, 405",
+     "w": 3,
+     "has": [
+      [
+       "405",
+       "405.0",
+       "405.00"
+      ]
+     ],
+     "unit": "min"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-02-09"
+    },
+    {
+     "call": "search 2027-02-10"
+    },
+    {
+     "call": "search 2027-02-11"
+    },
+    {
+     "call": "calc 50 + 35 + 45 + 10 + 60 + 40 + 85 + 80"
+    },
+    {
+     "echo": "From 2027-02-09 through 2027-02-11 the total in your practice journal is 405 min, from 8 practice sessions."
+    }
+   ],
+   "plain": "What's my total minutes from February 9 through February 11 in my practice journal?",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

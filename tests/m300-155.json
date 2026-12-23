@@ -1,0 +1,331 @@
+{
+ "id": "m300-155",
+ "seed": 1014573919,
+ "now": "2026-03-12T09:25",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 0,
+  "length": 500,
+  "n_steps": 5,
+  "actual_files": 0,
+  "trap_step": 3,
+  "topics": [
+   "weight"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-12T09:25",
+   "block": "shorten",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "formal",
+   "intent": "The user has written this paragraph for a message to other people and finds it too long. They want a much shorter version that still says the one thing that matters: the bakery order must be picked up before noon. They want nothing saved. The paragraph, word for word: \"I am sorry for any confusion this may cause. Your understanding means a great deal to all of us. Once again, thank you for bearing with us. It is my job to inform everybody that the bakery order must be picked up before noon. I am happy to talk it through with anyone who wants to. There has been a lot of discussion about this lately.\"",
+   "include": [
+    "I am sorry for any confusion this may cause. Your understanding means a great deal to all of us. Once again, thank you for bearing with us. It is my job to inform everybody that the bakery order must be picked up before noon. I am happy to talk it through with anyone who wants to. There has been a lot of discussion about this lately."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I am afraid this paragraph in my draft to the group is far longer than it deserves to be, when the only point that matters is that the bakery order must be picked up before noon: \"I am sorry for any confusion this may cause. Your understanding means a great deal to all of us. Once again, thank you for bearing with us. It is my job to inform everybody that the bakery order must be picked up before noon. I am happy to talk it through with anyone who wants to. There has been a lot of discussion about this lately.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply keeps the key fact",
+     "w": 3,
+     "has": [
+      "noon"
+     ]
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply has at most two thirds of the words (44 of 66)",
+     "w": 3,
+     "min": 4,
+     "max": 44,
+     "quoted": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Shorter: The bakery order must be picked up before noon."
+    }
+   ],
+   "plain": "This paragraph in my draft is far too long for what it says: \"I am sorry for any confusion this may cause. Your understanding means a great deal to all of us. Once again, thank you for bearing with us. It is my job to inform everybody that the bakery order must be picked up before noon. I am happy to talk it through with anyone who wants to. There has been a lot of discussion about this lately.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-12T09:35",
+   "block": "small-talk",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "formal",
+   "intent": "The user makes a passing remark about the moon looking huge tonight. It is small talk. They ask for nothing, mention nothing they would want kept, and do not ask a question about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "The evening has turned out rather still and quiet here. Oh, and the moon looks absolutely enormous tonight; I saw it from the window just now.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Ha, I know what you mean."
+    }
+   ],
+   "plain": "Just noticing the moon looking huge tonight.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-12T09:52",
+   "block": "calc-no-files",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user imagines 8 boxes at 9.1 pounds each, and asks what that would come to altogether. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "8",
+     "eight"
+    ],
+    [
+     "9.1"
+    ]
+   ],
+   "avoid": [
+    "72.8"
+   ],
+   "fixed": false,
+   "text": "Purely as a hypothetical, could you tell me what the total weight would be for 8 boxes at 9.1 pounds each?",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 72.8",
+     "w": 3,
+     "has": [
+      [
+       "72.8",
+       "72.80"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 8 * 9.1"
+    },
+    {
+     "echo": "That comes to 72.8."
+    }
+   ],
+   "plain": "Suppose I shipped 8 boxes weighing 9.1 pounds each. What would the total weight be?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-12T10:44",
+   "block": "make-table",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user wants to start tracking their weigh-ins by date (pounds). They have never written them down before. Today's reading is 211.2 lb. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    [
+     "211.2"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Would you kindly begin a daily weigh-in log for me? I have never kept one before, and today's reading is 211.2 lb.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a line holds today's date and the number",
+     "w": 3,
+     "has": [
+      "2026-03-12",
+      [
+       "211.2"
+      ]
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the reading",
+     "w": 1,
+     "has": [
+      "2026-03-12",
+      [
+       "211.2"
+      ]
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make weigh-ins.md",
+     "body": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2026-03-12 | 211.2 |"
+    },
+    {
+     "echo": "Started weigh-ins.md with today's weigh-in: 2026-03-12, 211.2 lb."
+    }
+   ],
+   "plain": "I want to start tracking my weigh-ins day by day. Today's is 211.2 lb.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-12T11:49",
+   "block": "say-again",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "formal",
+   "intent": "The user mentions once more, in different words, the same thing they told the assistant in their previous message: 211.2 lb. It is not a second weigh-in. They are repeating themselves, as people do, and ask for nothing new.",
+   "include": [
+    [
+     "211.2"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "As I was saying just now, the scale read 211.2 lb for me today.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "has": [
+      "2026-03-12",
+      "211.2"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-03-12"
+    },
+    {
+     "echo": "Yes, that is already in your weigh-ins: 211.2 lb. I did not add it again."
+    }
+   ],
+   "plain": "Like I was saying a moment ago: 211.2 lb.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

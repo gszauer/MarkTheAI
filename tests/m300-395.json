@@ -1,0 +1,224 @@
+{
+ "id": "m300-395",
+ "seed": 2007055724,
+ "now": "2026-12-25T17:09",
+ "plan": {
+  "trap": "archive-twin",
+  "voice": "fragments",
+  "start_files": 4,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "errands",
+   "gift-ideas",
+   "home-repairs",
+   "mood"
+  ]
+ },
+ "files": {
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n- [ ] pick up screws and nails\n- [ ] grab printer paper\n- [ ] buy birdseed\n- [ ] get shoelaces\n- [ ] stop at the deli\n- [ ] get spare fuse\n- [ ] buy tape and boxes\n- [ ] buy paper plates\n- [ ] stop at the butcher\n- [ ] buy batteries\n- [ ] buy cough drops",
+  "feelings-2025.md": "# Feelings 2025\nArchived check-ins from 2025. No longer in use.\n\n## 2025-12-15\n- hard to say\n\n## 2025-12-16\n- good start and slow finish\n- normal\n\n## 2025-12-17\n- quiet mood\n\n## 2025-12-19\n- even keel\n- quiet mood\n\n## 2025-12-20\n- all right\n- quiet mood\n- middling\n\n## 2025-12-22\n- average\n\n## 2025-12-23\n- meh\n- slightly off\n\n## 2025-12-24\n- good enough",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n## 2026-12-04\n- not great but not terrible\n\n## 2026-12-05\n- pretty good\n\n## 2026-12-06\n- quiet mood\n- in a decent place\n\n## 2026-12-08\n- good mood most of the day\n- kind of blah\n- touch low this afternoon\n\n## 2026-12-09\n- good start and slow finish\n- slightly tired\n\n## 2026-12-11\n- good start and slow finish\n\n## 2026-12-13\n- better by evening\n\n## 2026-12-14\n- bit better than yesterday\n- okay overall\n- passable\n\n## 2026-12-15\n- slightly off\n- fine ordinary day\n\n## 2026-12-16\n- feeling okay\n- on the quiet side\n- bit low this morning\n- pretty good\n- meh\n\n## 2026-12-18\n- touch low this afternoon\n- tolerable\n\n## 2026-12-19\n- better by evening\n\n## 2026-12-21\n- good afternoon and flat evening\n\n## 2026-12-23\n- up and down\n\n## 2026-12-24\n- hard to say\n- decent\n- tolerable\n- good enough",
+  "holiday-gifts.md": "# Holiday gifts\nGift ideas for the holidays.\n\n## Kids\n- [x] salt and pepper grinders\n- [ ] potted orchid\n- [x] jump rope\n\n## Experiences\n- [x] coloring book\n- [ ] doormat\n\n## Handmade\n- [ ] jar of local honey\n- [ ] donation to a charity\n\n## Stocking stuffers\n- [x] car wash coupons\n- [ ] knit hat",
+  "home-repairs.md": "# Home repairs\nThings around the house that need fixing.\n\n## Interior\n- [x] paint over water stain on ceiling\n- [ ] stain picnic table\n- [x] repaint trim in nursery\n- [ ] tighten loose coat rack\n\n## Electrical\n- [ ] replace stove burner drip pans\n- [ ] repaint rusty handrail\n- [x] paint front door\n- [ ] repaint garden bench\n\n## Plumbing\n- [ ] oil garden shears\n- [ ] tighten loose chair screws\n- [ ] replace cracked soap dish\n- [ ] restock spare fuses\n\n## Exterior\n- [ ] replace flashlight batteries\n- [ ] replace shower curtain rod\n- [ ] sand rough spot on banister\n- [x] wipe down stove knobs"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-25T17:09",
+   "block": "log-two-entries",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "fragments",
+   "intent": "Earlier today the user had or did two separate check-ins: first discouraged by the rejection letter, and then, separately, defeated by the leaky roof. They give no clock times. Both belong in the file feelings.md, as two entries.",
+   "include": [
+    "rejection",
+    "defeated",
+    "feelings.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "feelings.md \u2014 two separate check-ins from earlier today: first, discouraged by the rejection letter; then, defeated by the leaky roof.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"rejection\"",
+     "w": 3,
+     "file": "feelings.md",
+     "has": [
+      "rejection"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "rejection sits under the heading 2026-12-25",
+     "w": 2,
+     "file": "feelings.md",
+     "heading": [
+      "2026-12-25"
+     ],
+     "has": [
+      "rejection"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"defeated\"",
+     "w": 3,
+     "file": "feelings.md",
+     "has": [
+      "defeated"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "defeated sits under the heading 2026-12-25",
+     "w": 2,
+     "file": "feelings.md",
+     "heading": [
+      "2026-12-25"
+     ],
+     "has": [
+      "defeated"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each of the two has a line of its own",
+     "w": 2,
+     "file": "feelings.md",
+     "has": [
+      [
+       "rejection",
+       "defeated"
+      ]
+     ],
+     "min": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of feelings.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "feelings.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "feelings.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "append feelings.md",
+     "body": "\n## 2026-12-25\n- discouraged by the rejection letter"
+    },
+    {
+     "call": "read feelings.md 64-65"
+    },
+    {
+     "call": "insert feelings.md 65",
+     "body": "- defeated by the leaky roof"
+    },
+    {
+     "echo": "Saved to your feelings: discouraged by the rejection letter; and defeated by the leaky roof."
+    }
+   ],
+   "plain": "Two things from earlier today to log in feelings.md: discouraged by the rejection letter; and defeated by the leaky roof.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-25T18:42",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "fragments",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: feelings-backup.md.",
+   "include": [
+    "feelings-backup.md"
+   ],
+   "avoid": [
+    "feelings.md"
+   ],
+   "fixed": false,
+   "text": "Rename that file \u2192 feelings-backup.md",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "feelings-backup.md exists",
+     "w": 3,
+     "file": "feelings-backup.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "feelings.md is gone",
+     "w": 3,
+     "file": "feelings.md"
+    },
+    {
+     "type": "carried",
+     "desc": "feelings-backup.md holds what feelings.md held",
+     "w": 2,
+     "file": "feelings-backup.md",
+     "was": "feelings.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "feelings.md",
+      "feelings-backup.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename feelings.md feelings-backup.md"
+    },
+    {
+     "echo": "Renamed feelings.md to feelings-backup.md."
+    }
+   ],
+   "plain": "Rename that file to feelings-backup.md.",
+   "worded": true
+  }
+ ]
+}

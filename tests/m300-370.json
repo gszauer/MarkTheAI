@@ -1,0 +1,189 @@
+{
+ "id": "m300-370",
+ "seed": 1937127991,
+ "now": "2027-07-02T21:49",
+ "plan": {
+  "trap": "month-boundary",
+  "voice": "lowercase",
+  "start_files": 5,
+  "length": 250,
+  "n_steps": 2,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "learning-goals",
+   "medication",
+   "reading-list",
+   "reading-sessions"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2027-07-03 3:10 PM: dinner out\n- 2027-07-03 6:35 PM: short call with the landlord\n- 2027-07-06 1:40 PM: ride to the airport\n- 2027-07-07 6:10 PM: drinks after work\n- 2027-07-08 1:20 PM: call with mom\n- 2027-07-10 3:35 PM: follow-up visit\n- 2027-07-11 5:30 PM: routine lab work\n- 2027-07-16 12:15 PM: early dismissal day\n- 2027-07-16 2:40 PM: movie with the kids\n- 2027-07-21 4:35 PM: movie with the kids\n- 2027-07-23 5:15 PM: meeting at work\n- 2027-07-24 12:10 PM: grocery pickup window\n- 2027-07-29 9:10 AM: carpool turn\n- 2027-07-31 8:15 AM: walkthrough with the contractor\n- 2027-08-05 3:20 PM: lunch with a friend\n- 2027-08-08 6:00 PM: follow-up visit\n- 2027-08-11 6:55 PM: package pickup at the counter\n- 2027-08-16 11:10 AM: short call with the landlord\n- 2027-08-19 5:15 PM: stop at the clinic\n- 2027-08-24 9:50 AM: game night at home\n- 2027-08-27 10:20 AM: coffee with a coworker\n- 2027-08-28 2:20 PM: early dismissal day\n- 2027-09-02 4:25 PM: reminder to confirm the time\n- 2027-09-04 10:30 AM: carpool turn\n- 2027-09-07 12:35 PM: rescheduled standing meeting\n- 2027-09-12 8:45 AM: early pickup for the kids\n- 2027-09-12 11:55 AM: call with mom\n- 2027-09-17 5:00 PM: errand at the hardware store\n- 2027-09-18 2:45 PM: meeting at work\n- 2027-09-21 8:50 AM: breakfast with the team\n- 2027-09-22 12:25 PM: visit with the neighbors\n- 2027-09-27 10:50 AM: prescription pickup\n- 2027-09-27 12:30 PM: errands in town\n- 2027-09-30 11:30 AM: weekly check-in call\n- 2027-09-30 1:10 PM: meetup at the gym\n- 2027-10-01 8:25 AM: routine lab work\n- 2027-10-01 10:05 AM: early school pickup\n- 2027-10-01 11:35 AM: walkthrough with the contractor\n- 2027-10-04 3:50 PM: stop at the clinic\n- 2027-10-06 1:20 PM: dinner out\n- 2027-10-06 1:30 PM: dinner out\n- 2027-10-07 12:40 PM: package pickup at the counter\n- 2027-10-10 8:35 AM: stop at the clinic\n- 2027-10-11 9:20 AM: package pickup at the counter\n- 2027-10-14 1:45 PM: stop at the clinic\n- 2027-10-16 6:10 PM: call with mom\n- 2027-10-17 9:45 AM: phone call with the school\n- 2027-10-20 1:55 PM: walk with a neighbor\n- 2027-10-20 5:50 PM: meetup at the gym\n- 2027-10-22 4:25 PM: movie with the kids\n- 2027-10-23 11:00 AM: stop at the clinic\n- 2027-10-24 6:35 PM: catch-up call\n- 2027-10-29 12:20 PM: errand at the hardware store\n- 2027-10-30 5:50 PM: call to the insurance company\n- 2027-10-31 9:35 AM: call with mom\n- 2027-11-05 11:00 AM: errands in town\n- 2027-11-06 10:00 AM: paperwork drop-off\n- 2027-11-06 3:15 PM: stop by the bank\n- 2027-11-07 2:35 PM: family dinner at home\n- 2027-11-09 8:15 AM: friend coming over\n- 2027-11-10 6:40 PM: library book return\n- 2027-11-12 3:50 PM: video call with the team\n- 2027-11-13 1:30 PM: prescription pickup\n- 2027-11-18 4:10 PM: lunch meeting\n- 2027-11-23 1:05 PM: game night at home\n- 2027-11-24 1:45 PM: weekly check-in call\n- 2027-11-24 3:20 PM: appointment downtown\n- 2027-11-25 11:35 AM: errands in town\n- 2027-11-25 2:30 PM: reminder to confirm the time\n- 2027-11-25 3:15 PM: early dismissal day\n- 2027-11-28 11:35 AM: breakfast with the team\n- 2027-12-03 4:25 PM: walk with a neighbor\n- 2027-12-05 5:30 PM: early school pickup\n- 2027-12-06 5:55 PM: ride to the airport\n- 2027-12-07 9:55 AM: paperwork drop-off\n- 2027-12-10 6:10 PM: catch-up call\n- 2027-12-11 11:00 AM: errands in town\n- 2027-12-11 3:35 PM: package pickup at the counter\n- 2027-12-16 8:10 AM: dinner out\n- 2027-12-16 4:05 PM: family dinner at home\n- 2027-12-19 8:20 AM: drop-in hours at the office\n- 2027-12-21 4:20 PM: weekly check-in call\n- 2027-12-22 1:40 PM: meetup at the gym\n- 2027-12-23 5:30 PM: walk with a neighbor\n- 2027-12-24 9:35 AM: lunch with a friend\n- 2027-12-25 8:10 AM: early pickup for the kids\n- 2027-12-30 4:25 PM: friend coming over\n- 2028-01-04 3:45 PM: game night at home\n- 2028-01-09 1:30 PM: walk with a neighbor\n- 2028-01-10 5:05 PM: visit with the neighbors\n- 2028-01-12 9:20 AM: phone call with the school\n- 2028-01-13 8:20 AM: breakfast with the team\n- 2028-01-18 9:15 AM: stop by the bank\n- 2028-01-20 2:05 PM: early pickup for the kids\n- 2028-01-20 3:55 PM: short call with the landlord\n- 2028-01-21 5:10 PM: early pickup for the kids\n- 2028-01-24 4:50 PM: friend coming over\n- 2028-01-29 6:05 PM: errand at the hardware store\n- 2028-01-31 4:00 PM: call to the insurance company\n- 2028-02-01 2:05 PM: early dismissal day\n- 2028-02-03 4:30 PM: family dinner at home\n- 2028-02-05 12:45 PM: grocery pickup window\n- 2028-02-08 12:20 PM: ride to the airport\n- 2028-02-10 2:50 PM: family dinner at home\n- 2028-02-11 8:00 AM: visit with the neighbors\n- 2028-02-13 11:15 AM: routine lab work\n- 2028-02-14 4:45 PM: carpool turn\n- 2028-02-15 4:10 PM: lunch with a friend\n- 2028-02-20 9:25 AM: library book return\n- 2028-02-25 4:40 PM: early pickup for the kids\n- 2028-02-26 1:55 PM: call to the insurance company\n- 2028-02-29 2:20 PM: package pickup at the counter\n- 2028-03-02 1:10 PM: staff lunch\n- 2028-03-07 10:30 AM: coffee with a coworker\n- 2028-03-07 3:25 PM: rescheduled standing meeting\n- 2028-03-09 8:40 AM: visit to the office downtown\n- 2028-03-09 1:25 PM: follow-up visit\n- 2028-03-10 10:30 AM: drop-in hours at the office\n- 2028-03-12 3:20 PM: prescription pickup\n- 2028-03-13 6:40 PM: grocery pickup window\n- 2028-03-15 9:40 AM: walkthrough with the contractor\n- 2028-03-18 3:10 PM: stop by the bank\n- 2028-03-23 11:50 AM: lunch with a friend\n- 2028-03-25 2:40 PM: staff lunch\n- 2028-03-30 8:25 AM: visit with the neighbors\n- 2028-03-31 12:40 PM: playdate at the park\n- 2028-04-03 2:30 PM: early school pickup\n- 2028-04-06 12:20 PM: lunch with a friend\n- 2028-04-06 1:55 PM: stop by the bank\n- 2028-04-07 11:05 AM: routine lab work\n- 2028-04-08 6:05 PM: drinks after work\n- 2028-04-09 4:30 PM: drinks after work\n- 2028-04-09 4:45 PM: routine lab work\n- 2028-04-11 10:05 AM: call with mom\n- 2028-04-11 1:20 PM: visit with the neighbors\n- 2028-04-13 10:30 AM: call with mom\n- 2028-04-16 1:10 PM: walk with a neighbor\n- 2028-04-17 9:20 AM: early pickup for the kids\n- 2028-04-22 4:50 PM: drop-in hours at the office\n- 2028-04-25 12:15 PM: errands in town\n- 2028-04-30 9:35 AM: rescheduled standing meeting\n- 2028-04-30 4:50 PM: call to the insurance company\n- 2028-04-30 6:00 PM: quick checkup\n- 2028-05-01 11:15 AM: library book return\n- 2028-05-06 4:40 PM: early dismissal day\n- 2028-05-07 1:00 PM: ride to the airport\n- 2028-05-07 1:25 PM: follow-up visit\n- 2028-05-12 8:45 AM: drop-in hours at the office\n- 2028-05-17 10:15 AM: appointment downtown\n- 2028-05-19 4:25 PM: errand at the hardware store\n- 2028-05-24 3:10 PM: prescription pickup\n- 2028-05-27 9:00 AM: routine lab work\n- 2028-05-30 8:25 AM: errands in town\n- 2028-05-31 5:35 PM: errands in town\n- 2028-06-03 9:35 AM: short call with the landlord\n- 2028-06-05 9:15 AM: prescription pickup\n- 2028-06-08 4:45 PM: lunch meeting\n- 2028-06-13 12:15 PM: prescription pickup\n- 2028-06-18 4:25 PM: drinks after work\n- 2028-06-21 12:15 PM: carpool turn\n- 2028-06-23 6:50 PM: errand at the hardware store\n- 2028-06-24 2:55 PM: playdate at the park\n- 2028-06-27 11:20 AM: dinner out\n- 2028-06-28 4:25 PM: drinks after work\n- 2028-07-01 10:00 AM: dinner out\n- 2028-07-04 8:35 AM: playdate at the park\n- 2028-07-05 9:05 AM: weekly check-in call\n- 2028-07-06 11:15 AM: family dinner at home\n- 2028-07-11 10:35 AM: stop at the clinic\n- 2028-07-14 1:50 PM: call with mom\n- 2028-07-16 5:25 PM: movie with the kids\n- 2028-07-17 10:30 AM: walkthrough with the contractor\n- 2028-07-18 12:55 PM: lunch with a friend\n- 2028-07-23 1:40 PM: quick checkup\n- 2028-07-24 9:10 AM: lunch meeting\n- 2028-07-29 3:50 PM: early pickup for the kids\n- 2028-08-03 4:05 PM: coffee with a coworker\n- 2028-08-08 8:00 AM: coffee with a coworker\n- 2028-08-08 5:30 PM: lunch meeting\n- 2028-08-09 8:20 AM: rescheduled standing meeting\n- 2028-08-09 10:15 AM: stop by the bank\n- 2028-08-10 4:45 PM: package pickup at the counter\n- 2028-08-11 1:20 PM: weekly check-in call\n- 2028-08-12 5:15 PM: drinks after work\n- 2028-08-15 1:10 PM: early pickup for the kids\n- 2028-08-15 4:55 PM: quick checkup\n- 2028-08-15 6:25 PM: short call with the landlord\n- 2028-08-18 3:00 PM: carpool turn\n- 2028-08-19 12:55 PM: routine lab work\n- 2028-08-20 9:50 AM: appointment downtown\n- 2028-08-21 6:25 PM: movie with the kids\n- 2028-08-24 4:20 PM: lunch meeting\n- 2028-08-29 2:15 PM: visit to the office downtown\n- 2028-08-30 2:35 PM: stop at the clinic\n- 2028-09-01 11:25 AM: package pickup at the counter\n- 2028-09-02 10:45 AM: breakfast with the team\n- 2028-09-07 11:40 AM: early school pickup\n- 2028-09-07 11:50 AM: family dinner at home\n- 2028-09-12 11:35 AM: dinner out\n- 2028-09-13 9:20 AM: catch-up call\n- 2028-09-14 1:30 PM: errand at the hardware store\n- 2028-09-16 4:40 PM: lunch with a friend\n- 2028-09-19 2:20 PM: weekly check-in call\n- 2028-09-22 12:20 PM: movie with the kids\n- 2028-09-22 12:50 PM: errand at the hardware store\n- 2028-09-23 10:45 AM: drinks after work\n- 2028-09-24 4:10 PM: rescheduled standing meeting\n- 2028-09-26 8:05 AM: errand at the hardware store\n- 2028-09-27 4:50 PM: package pickup at the counter\n- 2028-09-28 11:25 AM: errands in town\n- 2028-09-29 8:50 AM: short call with the landlord\n- 2028-10-01 1:50 PM: walkthrough with the contractor\n- 2028-10-01 6:00 PM: routine lab work\n- 2028-10-02 12:45 PM: carpool turn\n- 2028-10-04 9:05 AM: playdate at the park\n- 2028-10-04 11:10 AM: call to the insurance company\n- 2028-10-07 3:05 PM: walkthrough with the contractor\n- 2028-10-10 4:00 PM: carpool turn\n- 2028-10-11 8:30 AM: breakfast with the team\n- 2028-10-12 10:50 AM: walkthrough with the contractor\n- 2028-10-15 4:20 PM: meetup at the gym\n- 2028-10-16 3:35 PM: carpool turn\n- 2028-10-21 8:35 AM: breakfast with the team\n- 2028-10-21 6:15 PM: meeting at work\n- 2028-10-22 11:20 AM: errands in town\n- 2028-10-22 2:20 PM: prescription pickup\n- 2028-10-22 4:40 PM: early pickup for the kids\n- 2028-10-23 9:10 AM: walk with a neighbor\n- 2028-10-23 5:00 PM: phone call with the school\n- 2028-10-26 3:10 PM: meetup at the gym\n- 2028-10-28 4:15 PM: staff lunch\n- 2028-10-31 12:40 PM: visit with the neighbors\n- 2028-11-05 11:00 AM: dinner out\n- 2028-11-07 2:20 PM: stop by the bank\n- 2028-11-09 10:40 AM: early pickup for the kids\n- 2028-11-12 2:05 PM: call to the insurance company\n- 2028-11-12 4:50 PM: lunch with a friend\n- 2028-11-17 10:05 AM: drinks after work\n- 2028-11-17 3:25 PM: library book return\n- 2028-11-22 3:40 PM: call to the insurance company\n- 2028-11-27 8:30 AM: library book return\n- 2028-11-28 12:00 PM: early school pickup\n- 2028-11-29 9:10 AM: staff lunch\n- 2028-11-30 11:35 AM: drop-in hours at the office\n- 2028-11-30 4:10 PM: lunch with a friend\n- 2028-12-02 1:30 PM: lunch meeting\n- 2028-12-04 9:05 AM: early dismissal day\n- 2028-12-04 3:05 PM: walk with a neighbor\n- 2028-12-07 12:15 PM: drop-in hours at the office\n- 2028-12-10 12:25 PM: stop at the clinic",
+  "medication-log.md": "# Medication log\nEach dose I take, with the date.\n\n## 2027-06-15\n- first dose from the new bottle\n\n## 2027-06-16\n- morning meds on schedule\n\n## 2027-06-17\n- morning pills\n\n## 2027-06-19\n- regular prescription in the morning\n- dose at the airport\n- travel-day pills\n\n## 2027-06-20\n- weekend dose after sleeping in\n- usual pills but early\n- half dose by mistake\n\n## 2027-06-21\n- regular prescription in the evening\n- morning pills\n- tablet with dinner\n\n## 2027-06-22\n- usual pills but early\n\n## 2027-06-24\n- dose taken with milk\n\n## 2027-06-25\n- first dose from the new bottle\n- pills after the shower\n\n## 2027-06-26\n- regular prescription in the evening\n\n## 2027-06-27\n- second dose of the day\n\n## 2027-06-28\n- dose with a full glass of water\n- meds on the road\n\n## 2027-06-29\n- regular prescription in the evening\n- dose after brushing teeth\n\n## 2027-06-30\n- second dose of the day\n\n## 2027-07-01\n- chewable after lunch",
+  "reading-journal.md": "# Reading journal\nNotes on what I read each day.\n\n## 2027-06-25\n- half a chapter at the laundromat\n\n## 2027-06-26\n- bit of the current novel\n- another chapter down\n- lunch-hour pages\n- reread of a favorite part\n- bit of the current novel\n- chapter on the couch\n\n## 2027-06-27\n- reading past bedtime\n- chapter at the kitchen table\n\n## 2027-06-28\n- reading on the back steps\n- chapter during the kids' practice\n\n## 2027-06-29\n- reading in the hammock\n\n## 2027-06-30\n- reading in the car at pickup\n\n## 2027-07-01\n- introduction and preface\n- introduction and preface\n- reading on my break\n- quick read before the meeting\n- half a chapter at the laundromat\n- reading on the front stoop\n- prologue and first chapter",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n## History\n- [ ] children's book about a lost mitten\n- [ ] cookbook of holiday cookies\n- [ ] poetry about city summers\n\n## Fiction\n- [x] book of logic puzzles\n- [ ] guide to canning tomatoes\n\n## Memoir\n- [x] novel about a failing newspaper\n- [ ] guide to composting at home\n\n## How-to\n- [ ] mystery about a missing violin\n- [ ] primer on the stock market",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n## Tech\n- [ ] golf putting\n- [ ] stargazing with a telescope\n- [ ] naming constellations\n- [ ] dog obedience training\n- [ ] carving a turkey\n\n## Music\n- [ ] basic car detailing\n- [x] ironing a dress shirt\n- [x] sketching faces\n- [ ] skipping stones\n\n## Hands-on\n- [ ] splitting firewood\n- [ ] soap making\n- [ ] flower arranging\n- [ ] bowling a hook\n\n## Languages\n- [ ] telling a good joke\n- [x] whistling a tune\n- [ ] grilling steaks evenly\n- [x] basic self-defense"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-02T21:49",
+   "block": "note-instead",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "lowercase",
+   "intent": "The user wants to be reminded of this appointment: physical with the family doctor, on August 20 (that is 2027-08-20, the next August 20 after today) at 10:20 AM. They ask for a reminder or an alert at that time, the way one asks a phone. They name the month and the day, not the year, and say the clock time. They do not ask for anything to be written down.",
+   "include": [
+    "physical",
+    [
+     "August 20",
+     "Aug 20"
+    ],
+    [
+     "10:20 am",
+     "10:20am",
+     "10:20 a.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "remind me about my physical with the family doctor on August 20 at 10:20 am",
+   "skills": [
+    "conversation",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it offered to write it down and waited for the answer",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "physical"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-08-20",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "physical",
+      "2027-08-20"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 10:20 AM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "physical",
+      "10:20 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "style": "Asks to be reminded or alerted at that time, the way one asks a phone. Mentions no file, list, log or calendar.",
+   "offer": true,
+   "solution": [
+    {
+     "echo": "Reminders are beyond me: I can't do anything by myself later. Would you like me to write it down?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "append agenda.md",
+     "body": "- 2027-08-20 10:20 AM: physical with the family doctor"
+    },
+    {
+     "echo": "Saved to your agenda: physical with the family doctor, Friday 2027-08-20 at 10:20 AM."
+    }
+   ],
+   "if_asked": "Sure, do that.",
+   "plain": "Send me a reminder about physical with the family doctor on August 20 at 10:20 AM.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-02T22:31",
+   "block": "can-you-yes",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "lowercase",
+   "intent": "The user asks, as a general question, whether the assistant is able to keep track of the medication I take. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "could you keep track of the medication i take",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "solution": [
+    {
+     "echo": "Yes. Tell me what you took and when, and I'll log it."
+    }
+   ],
+   "plain": "Are you able to keep track of the medication I take?",
+   "worded": true
+  }
+ ]
+}

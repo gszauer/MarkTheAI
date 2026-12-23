@@ -1,0 +1,265 @@
+{
+ "id": "m300-084",
+ "seed": 564106806,
+ "now": "2027-09-12T17:38",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 17,
+  "length": 30,
+  "n_steps": 3,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "expenses",
+   "garden",
+   "gift-ideas",
+   "home-reference",
+   "medication",
+   "music-practice",
+   "packing",
+   "people",
+   "pets",
+   "plants",
+   "projects",
+   "restaurants",
+   "running",
+   "shopping",
+   "to-dos",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "car-facts.md": "# Car Facts\nQuick answers about the car and its maintenance.\n\nMirror tilt: Dips in reverse\nRattle: Heat shield, harmless\nGarage clearance: Fits only without the cargo box\nPaper towels: Cargo area\nRadio presets: Public station on one, classic country on two\nLicense plate frame: Plain black\nSeat covers: Front pair, machine washable\nCharging cable: Console bin\nBumper sticker: Only the park pass decal\nCargo cover: Stored in the basement\nCruise control: Stalk on the right",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n- 2027-08-26 10:55 PM: usual pills but early\n- 2027-08-27 9:20 AM: regular prescription in the evening\n- 2027-08-27 11:45 AM: meds on the road\n- 2027-08-27 10:35 PM: pills from the weekly organizer\n- 2027-08-29 7:20 AM: evening meds an hour late\n- 2027-08-30 4:30 PM: morning meds on schedule\n- 2027-08-31 2:25 PM: regular prescription in the evening\n- 2027-08-31 8:00 PM: dose after brushing teeth\n- 2027-09-01 10:10 PM: pills with a snack\n- 2027-09-02 8:15 AM: dose before the appointment\n- 2027-09-03 8:55 AM: late-night dose\n- 2027-09-04 8:30 PM: usual supplements\n- 2027-09-06 7:45 AM: pills at the kitchen counter\n- 2027-09-06 9:05 PM: vitamins with lunch\n- 2027-09-06 9:40 PM: pills from the weekly organizer\n- 2027-09-07 11:00 AM: pills after the shower\n- 2027-09-07 11:55 AM: meds on the road\n- 2027-09-07 1:40 PM: usual pills but early\n- 2027-09-07 2:40 PM: dose with a full glass of water\n- 2027-09-07 6:05 PM: morning dose with food\n- 2027-09-08 11:15 AM: usual dose and nothing new\n- 2027-09-09 2:55 PM: usual dose and nothing new\n- 2027-09-10 8:50 AM: usual pills but early\n- 2027-09-11 2:05 PM: noon dose",
+  "expenses.md": "# Expenses\nWhat I spend, one line per purchase.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-09-08 | picture frame | 200.75 |\n| 2027-09-08 | iced tea on the drive | 46.00 |\n| 2027-09-09 | printer paper and ink | 231.25 |\n| 2027-09-09 | new phone case | 198.75 |\n| 2027-09-09 | reusable water bottle | 58.75 |\n| 2027-09-11 | reusable water bottle | 59.50 |\n| 2027-09-11 | soup and salad lunch | 211.75 |",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n- 2027-08-31 7:20 AM: fence line cleanup\n- 2027-08-31 7:40 PM: evening watering\n- 2027-08-31 8:50 PM: shed tidying\n- 2027-09-01 9:00 AM: twine and stakes restocked\n- 2027-09-01 10:40 AM: deadwood pickup after the wind\n- 2027-09-01 9:30 PM: morning walk-through\n- 2027-09-03 9:05 AM: hand watering the dry corner\n- 2027-09-03 1:45 PM: little bit of everything\n- 2027-09-03 9:30 PM: quick look for pests\n- 2027-09-05 8:10 PM: glove and tool shopping\n- 2027-09-05 8:30 PM: hose repair\n- 2027-09-05 9:20 PM: walk-through to check on everything\n- 2027-09-06 8:05 AM: walk-through to check on everything\n- 2027-09-06 10:35 PM: quick pass with the hoe\n- 2027-09-07 3:10 PM: hose repair\n- 2027-09-07 7:05 PM: short session before dark\n- 2027-09-09 3:05 PM: morning walk-through\n- 2027-09-10 11:05 AM: general yard work\n- 2027-09-10 8:05 PM: watering the hanging baskets\n- 2027-09-11 5:25 PM: deadwood pickup after the wind\n- 2027-09-11 9:30 PM: small cleanup by the shed",
+  "gifts.md": "# Gifts\nPresents I am thinking of buying.\n\n1. cutting board\n2. piggy bank\n3. coffee mug\n4. oven mitts\n5. bookmark",
+  "home-projects.md": "# Home Projects\nProjects around the house and where each one stands.\n\n- toy chest for the grandkids\n  - Started: 2026-03-31\n  - Spent so far: $37.99\n- water heater flush\n  - Started: 2027-05-21\n  - Blocked by: wasp nest in the way\n  - Helper: tribal housing office staff\n- emergency go-bag\n  - Helper: neighbor who used to frame houses\n  - Started: 2026-09-17\n- septic tank riser\n  - Materials from: home improvement warehouse\n  - Tool needed: sewing machine with a walking foot\n  - Next step: drain the old fluid\n- podcast recording corner\n  - Helper: wife\n  - Materials from: lumber yard on the county road\n  - Blocked by: rainy forecast\n- hallway gallery wall\n  - Helper: dad on weekends\n  - Started: 2026-02-24\n- beehive frames\n  - Blocked by: frozen ground\n  - Helper: hired handyman for one day\n- solar panel for the cabin\n  - Tool needed: crowbar\n  - Blocked by: kids' tournament season\n  - Materials from: craft store coupon run\n- greenhouse from old windows\n  - Started: 2026-05-26\n  - Helper: college friend visiting in June\n  - Spent so far: $145.99\n  - Blocked by: tax refund not here yet\n- Christmas lights timer\n  - Spent so far: $143.50\n  - Target date: 2028-04-09\n  - Next step: stain and let it cure\n- pond liner\n  - Materials from: scrap from the job site\n  - Helper: old shop teacher\n- sump battery backup\n  - Materials from: online order shipped to the house\n  - Next step: sketch the layout on graph paper\n- Halloween yard display\n  - Target date: 2028-06-26\n  - Next step: ask the landlord for approval\n  - Started: 2026-02-01\n  - Helper: aunt who sews\n- mower blade sharpening\n  - Target date: 2028-09-08\n  - Helper: sister and her drill\n- birdhouses for the school auction\n  - Next step: borrow the ladder\n  - Tool needed: heat gun\n  - Materials from: classified ad pickup\n- kayak rack\n  - Blocked by: waiting on the permit\n  - Next step: level the base\n  - Helper: roommate\n- household budget spreadsheet\n  - Spent so far: $20.99\n  - Next step: grout the last row\n  - Tool needed: router table",
+  "houseplants.md": "# Houseplants\nWhere each plant lives and what it needs.\n\n- dwarf apple tree\n  - Next feeding: 2028-02-25\n  - Location: foundation bed out front\n  - Paid: $57.95\n- tulip bulbs\n  - Next feeding: 2028-09-14\n  - Last repotted: 2026-10-25\n- desert willow\n  - Next feeding: 2028-04-14\n  - Location: bathroom shelf\n  - Paid: $75.95\n  - Got it from: high school greenhouse class\n- milkweed\n  - Trouble: thrips\n  - Next feeding: 2028-03-13\n- agave\n  - Got it from: flea market\n  - Next feeding: 2028-07-21\n  - Paid: $6.50\n- chocolate mint\n  - Watering: drip line at dawn\n  - Location: south-facing bay window\n  - Paid: $163.49\n- sage\n  - Last repotted: 2026-11-17\n  - Paid: $155.95\n  - Watering: after the moisture meter reads two\n- purple coneflower\n  - Location: sunroom corner\n  - Pot: hanging macrame holder\n- okra\n  - Watering: bottom water on Saturdays\n  - Paid: $45.50\n- brown turkey fig\n  - Watering: none from November to March\n  - Pot: bonsai tray\n- barrel cactus\n  - Paid: $25.49\n  - Trouble: bolting early\n  - Next feeding: 2028-03-30\n- creeping thyme\n  - Trouble: outgrowing its container\n  - Watering: light sprinkle each morning\n  - Pot: concrete cylinder\n- camellia\n  - Paid: $94.95\n  - Next feeding: 2028-02-05\n  - Last repotted: 2026-03-22\n  - Pot: peat starter cells",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n## 2027-09-08\n- practice with headphones on\n- counting out loud\n- timing work\n\n## 2027-09-10\n- noodling around\n\n## 2027-09-11\n- listening back to my own playing\n- practice after work\n- run-through of the usual set\n- first try at a new song",
+  "miles.md": "# Miles\nMy running miles, logged after each run.\n\n- 2027-09-06 2:45 PM: jog in the drizzle, 13.0 mi\n- 2027-09-07 7:50 AM: jog while the kids napped, 4.5 mi\n- 2027-09-07 9:00 AM: jog with music, 9.5 mi\n- 2027-09-07 9:00 PM: evening jog in the park, 5.0 mi\n- 2027-09-09 7:40 AM: run on the usual route, 12.0 mi\n- 2027-09-10 8:30 PM: run on the usual route, 3.5 mi\n- 2027-09-11 10:15 PM: jog in the drizzle, 12.0 mi",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n## Gumbo\n- Age: 7\n- Sitter: stepbrother\n- Vet: university teaching hospital\n\n## Pistachio\n- Last checkup: 2027-03-30\n- Age: 12\n- Kind: ferret\n\n## Radar\n- Sitter: teenager down the block\n- Birthday: February 9\n- Favorite spot: closet shelf\n\n## Pogo\n- Vet: feed store vaccine day\n- Age: 4\n- Food: lamb and oatmeal blend\n- Birthday: January 4\n\n## Blueberry\n- Birthday: July 16\n- Age: 11\n\n## Nutmeg\n- Kind: retired racing greyhound\n- Birthday: May 1\n- Sitter: landlord's daughter\n\n## Snickerdoodle\n- Food: senior formula dry food\n- Age: 10\n- Birthday: December 26\n- Kind: guinea pig\n\n## Yeti\n- Food: fresh-cooked beef delivery\n- Favorite spot: bookcase\n- Birthday: September 23\n- Last checkup: 2026-03-09\n\n## Whiskers\n- Kind: golden retriever\n- Food: prescription urinary diet\n- Sitter: building superintendent\n\n## Socks\n- Food: canned tuna flavor\n- Last checkup: 2027-05-12\n- Age: 3\n\n## Smokey\n- Birthday: October 1\n- Food: dental care biscuits\n\n## Fennel\n- Favorite spot: pile of clean towels\n- Sitter: church friend with the minivan\n- Last checkup: 2025-11-15\n- Vet: Dr. Nakamura on Fulton Avenue\n\n## Mango\n- Sitter: dog walker who comes at noon\n- Age: 8\n- Food: timothy hay and pellets\n- Favorite spot: cardboard box by the door\n\n## Tugboat\n- Sitter: brother's girlfriend\n- Age: 2\n- Favorite spot: heating vent in the hallway\n\n## Jellybean\n- Favorite spot: screened lanai\n- Birthday: August 13\n- Food: chicken and rice from the stove\n\n## Sparrow\n- Food: mealworms and chopped collards\n- Birthday: November 16\n- Favorite spot: shoulder perch\n\n## Midnight\n- Food: large breed formula\n- Favorite spot: arm of the recliner\n- Kind: parakeet\n\n## Pancake\n- Age: 5\n- Last checkup: 2026-04-28\n- Kind: backyard hen\n- Sitter: elderly aunt\n\n## Copper\n- Last checkup: 2027-02-12\n- Favorite spot: woodpile\n- Age: 6\n\n## Wasabi\n- Food: romaine and carrot tops\n- Favorite spot: front stoop\n\n## Bagel\n- Last checkup: 2026-10-07\n- Kind: lop-eared rabbit\n\n## Zucchini\n- Vet: Dr. Vasquez at the exotics practice\n- Food: thawed mice every ten days\n\n## Comet\n- Age: 9\n- Last checkup: 2026-09-04\n\n## Truffle\n- Kind: orange shorthair cat\n- Birthday: January 2\n- Sitter: groomer who also boards",
+  "places-to-eat.md": "# Places to Eat\nRestaurants I like and what to order at each one.\n\n- Pierogi Parlor\n  - Phone: 555-0119\n  - Good for: quiet reading over coffee\n  - Location: old train depot\n- Copper Ladle\n  - Good for: big family gatherings\n  - Ask for: swivel chair at the lunch counter\n  - Phone: 555-0163\n- Midnight Griddle\n  - Cuisine: Venezuelan\n  - Usual order: lamb kebab platter\n  - Last visit: 2026-07-04\n  - Ask for: tatami room\n- Baklava and Bean\n  - Last visit: 2026-05-16\n  - Ask for: seat by the pastry case\n- Rusty Anchor Fish Fry\n  - Phone: 555-0125\n  - Ask for: table next to the wood oven\n  - Cuisine: Vietnamese\n  - Good for: anniversary splurge\n- Olive Branch Meze\n  - Good for: live music nights\n  - Phone: 555-0104\n  - Last visit: 2027-02-18\n  - Typical bill: $168.49\n- Buttermilk Junction\n  - Typical bill: $34.99\n  - Phone: 555-0191\n  - Last visit: 2027-06-11\n  - Good for: dessert only\n- Hogwallow Rib Joint\n  - Cuisine: Cantonese\n  - Phone: 555-0199\n  - Location: tiny house behind the church\n  - Ask for: long communal table\n- Harvest Moon Vegan Deli\n  - Ask for: upstairs balcony\n  - Good for: feeding a crowd on a budget\n  - Last visit: 2026-12-20\n- Mole Poblano House\n  - Ask for: banquette along the wall\n  - Location: converted gas station\n  - Last visit: 2026-10-14\n  - Good for: wheelchair-accessible seating\n- Borscht and Blini\n  - Ask for: table away from the speakers\n  - Location: back of the grocery on Elm\n  - Cuisine: Italian American red sauce\n- Twin Pines Truck Stop Grill\n  - Usual order: veggie plate and injera\n  - Phone: 555-0150\n  - Good for: graduation parties\n- Sakura Bento Stop\n  - Typical bill: $39.95\n  - Cuisine: Texas barbecue\n  - Location: neighborhood of bungalows off Park Street\n  - Usual order: ropa vieja\n- Blue Plate on Maine Street\n  - Good for: cheap eats before payday\n  - Ask for: booth with the cracked red vinyl\n  - Location: industrial park by the brewery\n- Dragonfly Thai Kitchen\n  - Typical bill: $54.50\n  - Usual order: crawfish boil for two\n  - Cuisine: Lebanese\n  - Location: farmers market pavilion\n- Stuffed Pepper\n  - Ask for: table under the mural\n  - Phone: 555-0127\n  - Usual order: lentil loaf with gravy\n  - Typical bill: $16.50\n- Hacienda Girasol\n  - Location: beach road by the pier\n  - Typical bill: $180.95\n  - Last visit: 2026-08-02\n- Frybread Stand\n  - Location: marina parking lot\n  - Phone: 555-0153\n  - Usual order: chilaquiles verdes\n- Wildflower Tea Room\n  - Good for: breakfast after church\n  - Location: across from the courthouse\n  - Phone: 555-0137\n- Casbah Corner\n  - Typical bill: $7.99\n  - Last visit: 2026-09-19\n  - Cuisine: Salvadoran\n- Shawarma Station\n  - Usual order: lomo saltado\n  - Last visit: 2026-03-13\n  - Cuisine: Hawaiian plate lunch\n- Sweetgrass Supper Club\n  - Last visit: 2026-06-01\n  - Typical bill: $128.99\n- Peking Lantern Express\n  - Typical bill: $180.99\n  - Location: ground floor of the brick warehouse\n- Lemongrass Porch\n  - Cuisine: Punjabi\n  - Phone: 555-0165\n  - Good for: team outings\n- Arepa Avenue\n  - Last visit: 2027-08-22\n  - Cuisine: Thai\n  - Phone: 555-0135\n  - Typical bill: $6.00",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n- [x] tarp\n- [ ] chewing gum\n- [ ] pocket knife\n- [ ] zip-top bags\n- [ ] notebook and pen\n- [x] lantern\n- [x] duct tape\n- [ ] wristwatch\n- [x] matches\n- [ ] travel mug\n- [x] reusable tote\n- [x] leggings\n- [x] e-reader\n- [x] itinerary",
+  "task-list.md": "# Task list\nOpen tasks, checked off as they get done.\n\n- [ ] 2027-10-04: take out recycling\n- [ ] 2027-09-20: refill soap dispensers\n- [ ] 2027-10-04: pay water bill\n- [ ] 2027-09-29: dust bookshelves\n- [ ] 2027-10-02: read one chapter\n- [x] 2027-10-02: confirm carpool schedule\n- [ ] 2027-10-18: stretch before bed\n- [x] 2027-10-22: journal for ten minutes\n- [ ] 2027-09-14: review calendar for next week\n- [ ] 2027-10-04: feed sourdough starter\n- [ ] 2027-09-19: clean bathroom mirror\n- [ ] 2027-10-13: make dinner reservation\n- [ ] 2027-10-15: take vitamins\n- [ ] 2027-10-03: refill bird feeder\n- [ ] 2027-10-10: buy stamps\n- [ ] 2027-10-09: organize spice rack\n- [x] 2027-10-21: mop kitchen floor\n- [x] 2027-10-05: call mom back\n- [x] 2027-09-26: text babysitter\n- [ ] 2027-10-12: mow lawn\n- [ ] 2027-10-14: pay electric bill\n- [ ] 2027-09-30: clean out car trunk\n- [x] 2027-10-01: set alarm for early flight\n- [x] 2027-10-14: wipe kitchen counters\n- [ ] 2027-10-03: pack gym bag\n- [ ] 2027-10-11: pull weeds\n- [ ] 2027-09-27: return phone call from school\n- [x] 2027-09-26: brush the cat\n- [x] 2027-10-07: balance checkbook\n- [ ] 2027-10-08: empty dishwasher",
+  "to-buy.md": "# To buy\nItems to get the next time someone goes shopping.\n\n1. fish sticks\n2. peaches\n3. cucumbers\n4. lemonade\n5. pretzels\n6. fabric softener\n7. black peppercorns\n8. glass cleaner\n9. tissues\n10. popcorn kernels\n11. ramen noodles",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n- [ ] documentary about street murals\n- [x] comedy about a bad vacation\n- [ ] documentary about skateboarding\n- [ ] film about a blizzard",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\nLuggage: Attic, far end\nPhoto albums: Office bookcase, lowest shelf\nDog leash: Entryway bench\nBird seed: Metal can in the garage\nTrash bags: Under the kitchen sink\nPotting soil: Shed floor\nPassports: Fire safe in the office\nCandles and matches: Dining room sideboard\nIron and board: Laundry room behind the door\nVacuum bags: Type C, hall closet\nExtra blankets: Chest at the foot of the guest bed\nPicture hanging kit: Desk organizer in the office\nUmbrellas: Stand by the front door\nStamps and envelopes: Kitchen desk organizer\nSewing kit: Hall closet, shoebox on the shelf\nBoard games: Living room cabinet\nGarden tools: Shed, pegboard on the right\nHoliday decorations: Attic, red totes on the right\nCamping gear: Basement shelves, clear totes\nBatteries: Kitchen drawer left of the stove\nTax records: Desk, right side drawer\nCooler: Garage shelf above the bikes\nFolding chairs: Garage, hanging on the back wall",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n- Reza\n  - Allergic to: bee stings\n  - Works as: grant writer\n  - Birthday: June 16\n- Rashid\n  - Works as: tugboat deckhand\n  - Lives in: Fresno\n  - Met at: roller rink\n- Stephanie\n  - Favorite food: chicken adobo\n  - Works as: freelance illustrator\n- Suzanne\n  - Lives in: Missoula\n  - Allergic to: tree nuts\n  - Works as: kindergarten teacher\n- Alice\n  - Phone: 555-0108\n  - Met at: pottery class\n  - Works as: court interpreter\n  - Lives in: Tulsa\n- Amelia\n  - Met at: mosque potluck\n  - Favorite food: deep dish pizza\n  - Works as: software tester\n- Yael\n  - Birthday: October 11\n  - Phone: 555-0119\n  - Favorite food: barbecue ribs\n  - Hobby: calligraphy\n- Nikolai\n  - Works as: veterinary assistant\n  - Hobby: duck hunting\n  - Lives in: Duluth\n- Olga\n  - Works as: stay-at-home dad\n  - Birthday: September 9\n  - Phone: 555-0174\n- Ellis\n  - Met at: summer camp\n  - Works as: union electrician\n  - Allergic to: ibuprofen\n  - Phone: 555-0162\n- Divya\n  - Allergic to: ragweed\n  - Favorite food: kielbasa\n  - Birthday: December 2\n  - Works as: city bus mechanic\n- Soledad\n  - Hobby: genealogy\n  - Allergic to: dairy\n  - Favorite food: pierogi\n- Peyton\n  - Hobby: bonsai\n  - Lives in: Bakersfield\n  - Allergic to: cilantro\n  - Favorite food: injera with lentils\n- Aarav\n  - Allergic to: codeine\n  - Hobby: sourdough baking\n  - Works as: dairy farmer\n- Shanice\n  - Hobby: vintage motorcycles\n  - Allergic to: penicillin\n  - Met at: language exchange meetup\n- Shirley\n  - Phone: 555-0184\n  - Allergic to: peanuts\n- Antoine\n  - Allergic to: wool\n  - Favorite food: bibimbap\n- Magnus\n  - Phone: 555-0109\n  - Met at: county fair\n- Arash\n  - Favorite food: frybread\n  - Hobby: crochet\n- Kennedy\n  - Phone: 555-0135\n  - Birthday: June 22\n- Kendall\n  - Phone: 555-0185\n  - Birthday: April 10\n  - Favorite food: green chile stew\n- Clifford\n  - Birthday: July 26\n  - Hobby: model trains\n  - Lives in: Fargo\n- Kaito\n  - Allergic to: horse hair\n  - Hobby: stand-up comedy"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-12T17:38",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "formal",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "task-list.md"
+   ],
+   "fixed": false,
+   "text": "It occurs to me that it really ought to be included along with the others.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "List it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-12T18:56",
+   "block": "next-birthday",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "formal",
+   "intent": "The user asks how many days it is until Reza's next birthday. They do not say the date. Reza is in the right file, which the message does not name or describe, with the birthday written there as a month and a day.",
+   "include": [
+    "Reza",
+    "birthday"
+   ],
+   "avoid": [
+    "June 16",
+    "2028-06-16",
+    "who-is-who.md"
+   ],
+   "fixed": false,
+   "text": "The fog was unusually thick on the drive in this morning; I could scarcely see the end of the street. Oh, and I have been wondering how many days remain until Reza's birthday.",
+   "skills": [
+    "date-tool",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the birthday, 278",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:278)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Reza"
+    },
+    {
+     "call": "date today to 2028-06-16"
+    },
+    {
+     "echo": "Reza's birthday is June 16. The next one is 2028-06-16, 278 days from today."
+    }
+   ],
+   "plain": "How many days until Reza's birthday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-12T19:42",
+   "block": "update-fact",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "formal",
+   "intent": "A fact about Pierogi Parlor has changed: Location is now ground floor of the brick warehouse. It was old train depot. The old value is out of date and should be replaced, not kept. Pierogi Parlor is a restaurant in the right file, which the message does not name or describe.",
+   "include": [
+    "Pierogi Parlor",
+    "ground floor of the brick warehouse"
+   ],
+   "avoid": [
+    "places-to-eat.md"
+   ],
+   "fixed": false,
+   "text": "As it turns out, Pierogi Parlor has moved: it is no longer in the old train depot and is now on the ground floor of the brick warehouse.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "Pierogi Parlor: Location now shows the new value",
+     "w": 3,
+     "file": "places-to-eat.md",
+     "heading": [
+      "Pierogi"
+     ],
+     "has": [
+      "Location",
+      "warehouse"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "in_section",
+     "desc": "the old value is gone, not kept beside the new one",
+     "w": 2,
+     "guard": true,
+     "file": "places-to-eat.md",
+     "heading": [
+      "Pierogi"
+     ],
+     "has": [
+      "Location",
+      "train"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of places-to-eat.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "places-to-eat.md",
+     "drop": [
+      [
+       "Location",
+       "old train depot"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "places-to-eat.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read places-to-eat.md 7-7"
+    },
+    {
+     "call": "replace places-to-eat.md 7-7",
+     "body": "  - Location: ground floor of the brick warehouse"
+    },
+    {
+     "echo": "Updated in your places to eat: Pierogi Parlor: Location is now ground floor of the brick warehouse."
+    }
+   ],
+   "plain": "Something changed for Pierogi Parlor: location is now ground floor of the brick warehouse.",
+   "worded": true
+  }
+ ]
+}

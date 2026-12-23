@@ -1,0 +1,221 @@
+{
+ "id": "m300-299",
+ "seed": 1235111672,
+ "now": "2027-04-17T21:44",
+ "plan": {
+  "trap": "near-duplicate-entries",
+  "voice": "unsure",
+  "start_files": 13,
+  "length": 60,
+  "n_steps": 2,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "bucket-list",
+   "chores-done",
+   "exercise",
+   "gift-ideas",
+   "home-reference",
+   "meal-ideas",
+   "mood",
+   "projects",
+   "reading-list",
+   "tech-setup",
+   "to-dos",
+   "trips"
+  ]
+ },
+ "files": {
+  "books.md": "# Books\nBooks to pick up next.\n\n1. book about honeybee decline\n2. novel about rival florists\n3. novel about a high school marching band",
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n## Midwife's Motorcycle\n- Genre: craft how-to\n- Paid: $146.99\n- Finished: 2027-02-18\n\n## Dust Jacket Confessions\n- Read it: during night feedings\n- Started: August 19\n- Paid: $92.95\n- Recommended by: coworker in accounting\n\n## Glacier's Housekeeper\n- Genre: popular science\n- Finished: 2025-11-07\n- Recommended by: veterans' group\n- Read it: at soccer practice\n\n## Bookbinder's Brother\n- Got it from: college syllabus\n- Read it: on the porch after supper\n\n## Last Drive-In at Pronghorn Flats\n- Paid: $16.49\n- Recommended by: branch librarian\n- Read it: while snowed in\n\n## Pilgrims of the Laundromat\n- Finished: 2026-01-13\n- Paid: $143.49\n- Recommended by: stranger on the subway",
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n1. spend a week off the grid\n2. watch a sunset over the desert\n3. throw a surprise party\n4. learn to whistle with two fingers\n5. pick apples at an orchard\n6. win a trivia night\n7. see a drive-in movie\n8. write a letter to future self",
+  "chores.md": "# Chores\nHousework I finished, with the date.\n\n## 2027-04-03\n- wiping the table\n\n## 2027-04-04\n- cleanup after breakfast\n\n## 2027-04-05\n- small cleanup\n\n## 2027-04-06\n- dishes again\n\n## 2027-04-08\n- dishes after dinner\n\n## 2027-04-10\n- after-dinner cleanup\n- cleaning as I went\n\n## 2027-04-11\n- dishes again\n- surface wipe-down\n- kitchen bag out to the bin\n\n## 2027-04-12\n- straightening up the den\n- basic tidying\n\n## 2027-04-13\n- kitchen bag out to the bin\n- clutter cleared off the table\n- general cleaning for an hour or so\n\n## 2027-04-14\n- everyday chores\n\n## 2027-04-15\n- morning dishes\n- bit of straightening\n\n## 2027-04-16\n- quick sweep",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n## 2027-04-06\n- good mood most of the day\n\n## 2027-04-07\n- all right\n- unremarkable\n\n## 2027-04-08\n- good mood most of the day\n- tolerable\n\n## 2027-04-09\n- neutral\n\n## 2027-04-11\n- all right\n\n## 2027-04-12\n- in a decent place\n\n## 2027-04-13\n- even keel\n- tolerable\n- bit low this morning\n- decent\n\n## 2027-04-14\n- touch low this afternoon\n- same as usual\n- hard to say\n\n## 2027-04-15\n- slightly tired\n- mostly fine\n\n## 2027-04-16\n- medium",
+  "fix-it-list.md": "# Fix-It List\nRepairs and builds in progress and what each needs.\n\n- emergency go-bag\n  - Helper: hardware store clerk\n  - Spent so far: $87.00\n  - Started: 2025-09-09\n  - Tool needed: trowel and float\n- Christmas lights timer\n  - Target date: 2028-04-12\n  - Materials from: brickyard\n  - Next step: rent the trailer\n  - Blocked by: lumber prices\n- cedar trunk refurbish\n  - Tool needed: chainsaw\n  - Helper: tool library volunteer\n  - Started: 2027-02-20\n- beehive frames\n  - Spent so far: $27.00\n  - Target date: 2027-09-13\n  - Materials from: craft store coupon run\n- Halloween yard display\n  - Target date: 2027-11-27\n  - Started: 2026-11-23\n  - Helper: brother-in-law with the truck\n- hallway gallery wall\n  - Spent so far: $167.49\n  - Started: 2025-06-02\n  - Next step: sketch the layout on graph paper\n- birdhouses for the school auction\n  - Spent so far: $21.49\n  - Target date: 2028-04-26\n- well pump swap\n  - Materials from: thrift shop\n  - Blocked by: dust allergy\n  - Target date: 2028-03-06\n- motorcycle carburetor overhaul\n  - Started: 2025-06-16\n  - Blocked by: wrong size delivered\n  - Materials from: feed store\n- sump battery backup\n  - Started: 2026-09-22\n  - Target date: 2028-02-23\n  - Helper: electrician from the union hall\n- swamp cooler tune-up\n  - Next step: return the wrong parts\n  - Blocked by: frozen ground\n  - Materials from: curb finds\n  - Spent so far: $61.50\n- greenhouse from old windows\n  - Next step: dig the post holes\n  - Target date: 2028-04-02\n- dining table refinish\n  - Tool needed: hand plane\n  - Materials from: grandpa's barn\n- podcast recording corner\n  - Blocked by: contractor quote too high\n  - Started: 2025-09-30\n  - Tool needed: post hole digger\n  - Helper: wife\n- dryer vent cleaning\n  - Blocked by: glue still curing\n  - Started: 2026-02-26\n  - Tool needed: crowbar\n  - Target date: 2027-11-14\n- water heater flush\n  - Helper: aunt who sews\n  - Target date: 2028-03-30\n  - Blocked by: landlord has not answered\n- mower blade sharpening\n  - Started: 2026-05-11\n  - Materials from: fabric shop on Main\n  - Blocked by: utility locate not done",
+  "gifts.md": "# Gifts\nPresents I am thinking of buying.\n\n- [x] sidewalk chalk\n- [ ] picture frame\n- [ ] cutting board\n- [ ] kite\n- [ ] stuffed bear\n- [ ] doormat\n- [x] jump rope\n- [ ] salt and pepper grinders",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\nCamping gear: Basement shelves, clear totes\nHoliday decorations: Attic, red totes on the right\nCleaning supplies: Under the bathroom sink\nTrash bags: Under the kitchen sink\nPet carrier: Basement by the stairs\nPaper towels: Pantry, top shelf\nLuggage: Attic, far end\nWrapping paper: Under the guest bed\nSpare light bulbs: Laundry cabinet, second shelf\nCandles and matches: Dining room sideboard",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nKeyboard layout: US English\nLaptop sleeve: Gray felt, in the backpack\nScreen protector: Tempered glass, replaced in spring\nCamera: Mirrorless, charger in the camera bag\nFamily tech help: Weekends after lunch\nWeather app: Severe alerts for the home county\nMemory cards: Formatted in the camera each trip\nPodcast app: Skips silence, speed one and a quarter\nPhoto editing: Free editor on the tower\nEarbuds: Charge on Mondays\nNight light mode: Warm screen from dusk\nMouse pad: Extended desk mat\nMusic library: Streaming playlists, downloads for flights\nSpare cables: Shoebox on the office shelf\nThumb drives: Small tin in the desk\nTripod: Hall closet floor\nPhone case: Rugged one with the card slot\nVideo calls: Tablet on its stand in the kitchen\nAlarm clock: Phone on the dresser, 6:15 weekdays\nTrackpad: Tap to click enabled\nDark mode: Follows the time of day\nTV picture mode: Movie mode, motion smoothing turned off\nMap app: Avoids tolls by default\nPrinter default: Double-sided, black and white",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n## On the grill\n- [ ] polenta with roasted tomatoes\n- [x] garlic butter shrimp over rice\n- [ ] roasted vegetable grain bowls\n- [x] black-eyed peas and ham hocks\n- [x] pulled chicken sandwiches\n- [ ] baked cod with lemon\n\n## Company meals\n- [x] veggie burgers with sweet potato fries\n- [ ] angel hair with clams\n- [ ] tofu scramble with peppers\n- [ ] cold cut subs\n- [ ] tortellini in broth\n\n## Meatless\n- [ ] pinto beans with flour tortillas\n- [ ] broccoli cheddar soup\n- [ ] chicken and wild rice soup\n- [ ] bean and cheese nachos\n- [x] sweet potato hash with fried eggs\n- [ ] roasted cauliflower bowls\n\n## Slow cooker\n- [ ] tilapia with mango salsa\n- [ ] vegetable soup with barley\n- [ ] hash brown breakfast bake\n- [x] spinach and feta stuffed chicken\n- [x] pasta salad with salami",
+  "todo.md": "# To-do list\nTasks that still need doing.\n\n- [x] refill bird feeder\n- [ ] clean out car trunk\n- [ ] call mom back\n- [ ] journal for ten minutes\n- [ ] empty vacuum canister\n- [ ] write grocery list\n- [ ] charge camera battery\n- [x] empty dishwasher\n- [x] pack gym bag\n- [ ] wipe kitchen counters\n- [ ] tidy desk\n- [ ] return phone call from school\n- [x] change bed sheets\n- [ ] wash bath towels",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n- 2027-02-22 5:40 PM: parkour class, 20 min\n- 2027-03-05 6:45 AM: parkour class, 35 min\n- 2027-03-08 1:25 PM: parkour class, 35 min\n- 2027-03-08 2:50 PM: hill walk with poles, 20 min\n- 2027-03-10 8:55 PM: easy walk on the lunch break, 120 min\n- 2027-03-12 8:20 PM: posture exercises at the desk, 15 min\n- 2027-03-13 7:55 AM: upper body session at the gym, 25 min\n- 2027-03-13 4:10 PM: workout video in the living room, 70 min\n- 2027-03-13 7:25 PM: moving boxes all afternoon, 55 min\n- 2027-03-15 11:25 AM: game of catch in the yard, 60 min\n- 2027-03-16 6:35 AM: walk around the lake, 115 min\n- 2027-03-17 7:15 AM: gentle movement class, 55 min\n- 2027-03-18 7:25 AM: warm-up and cooldown only, 75 min\n- 2027-03-18 9:15 PM: short hike to the overlook, 100 min\n- 2027-03-19 11:55 AM: bike commute to work, 35 min\n- 2027-03-20 9:05 AM: posture exercises at the desk, 60 min\n- 2027-03-20 12:50 PM: weekend hike with the scouts, 45 min\n- 2027-03-20 1:35 PM: cardio at the gym, 35 min\n- 2027-03-20 2:25 PM: moving boxes all afternoon, 45 min\n- 2027-03-21 8:30 PM: group fitness class, 115 min\n- 2027-03-22 8:30 PM: balance exercises, 120 min\n- 2027-03-23 5:15 PM: warm-up and cooldown only, 60 min\n- 2027-03-24 8:30 AM: stairs all day at work, 80 min\n- 2027-03-24 3:55 PM: evening walk around the block, 10 min\n- 2027-03-25 5:05 PM: two walks with the dog, 60 min\n- 2027-03-26 5:05 PM: chest and triceps, 115 min\n- 2027-03-28 6:35 PM: arms and abs, 65 min\n- 2027-03-29 6:25 AM: easy walk on the lunch break, 120 min\n- 2027-03-29 9:20 AM: neighborhood walk after dinner, 65 min\n- 2027-03-30 7:55 AM: shoulder rehab bands, 90 min\n- 2027-03-30 10:55 AM: balance exercises, 75 min\n- 2027-03-30 12:00 PM: hill walk with poles, 75 min\n- 2027-03-30 6:25 PM: upper body session at the gym, 115 min\n- 2027-03-30 7:00 PM: stairs all day at work, 85 min\n- 2027-03-31 11:30 AM: low-impact cardio video, 50 min\n- 2027-03-31 7:25 PM: free weights at the rec center, 60 min\n- 2027-04-01 2:10 PM: upper body session at the gym, 55 min\n- 2027-04-01 3:05 PM: group fitness class, 50 min\n- 2027-04-02 2:40 PM: posture exercises at the desk, 25 min\n- 2027-04-04 6:50 AM: light weights at home, 10 min\n- 2027-04-05 12:25 PM: walk to the store and back, 100 min\n- 2027-04-05 6:20 PM: back and biceps, 40 min\n- 2027-04-06 6:30 AM: full-body lifting session, 90 min\n- 2027-04-07 10:30 AM: weights with a trainer, 115 min\n- 2027-04-07 12:15 PM: easy walk on the lunch break, 105 min\n- 2027-04-07 12:20 PM: workout video in the living room, 100 min\n- 2027-04-07 12:30 PM: weights with a trainer, 40 min\n- 2027-04-07 12:50 PM: gentle movement class, 55 min\n- 2027-04-07 1:15 PM: low-impact cardio video, 40 min\n- 2027-04-07 7:10 PM: posture exercises at the desk, 30 min\n- 2027-04-08 9:35 PM: leaf raking for exercise, 105 min\n- 2027-04-09 7:50 PM: workout video in the living room, 20 min\n- 2027-04-10 12:10 PM: balance exercises, 55 min\n- 2027-04-10 5:50 PM: quick stretch after waking up, 85 min\n- 2027-04-11 9:55 AM: short hike to the overlook, 115 min\n- 2027-04-11 7:15 PM: walk around the lake, 25 min\n- 2027-04-11 7:25 PM: back and biceps, 105 min\n- 2027-04-12 6:05 AM: cardio at the gym, 55 min\n- 2027-04-12 7:00 PM: weekend hike with the scouts, 45 min\n- 2027-04-13 8:40 PM: cardio at the gym, 75 min\n- 2027-04-14 3:05 PM: chest and triceps, 15 min\n- 2027-04-15 7:15 PM: mowing with the push mower, 115 min\n- 2027-04-16 8:30 PM: interval workout on the machines, 45 min",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n- winter solstice at the Grand Canyon\n  - Traveling with: veterans' chapter\n  - Lodging phone: 555-0106\n  - Leaves: March 4\n- summer mission trip to the border\n  - Nights: 5\n  - Lodging phone: 555-0107\n  - Getting there: borrowed station wagon\n- January ice fishing weekend in Wisconsin\n  - Must do: visit the family cemetery\n  - Leaves: August 1\n- Passover week with family in Brooklyn\n  - Staying at: ski condo\n  - Traveling with: my teenager and her classmate\n  - Nights: 7\n- Eid visit to Dearborn\n  - Don't forget: beach umbrella\n  - Nights: 12\n  - Lodging phone: 555-0165\n  - Leaves: March 16\n- fall elk-viewing drive in Montana\n  - Getting there: rideshare from the airport\n  - Don't forget: dress shoes\n  - Traveling with: daughter\n  - Leaves: March 26\n- June music festival in the Tennessee hills\n  - Staying at: vacation rental above the bakery\n  - Lodging phone: 555-0133\n  - Don't forget: folding chairs\n- winter work trip to Seattle\n  - Staying at: college dorm guest suite\n  - Lodging phone: 555-0199\n- October chili cook-off trip to Terlingua\n  - Leaves: May 29\n  - Don't forget: hearing aid batteries\n  - Traveling with: bowling team\n- August state fair trip to Des Moines\n  - Must do: tour the lighthouse\n  - Leaves: August 6\n  - Staying at: RV park with hookups\n  - Traveling with: fishing buddies"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-17T21:44",
+   "block": "correct-word",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "unsure",
+   "intent": "In the right file, which the message does not name or describe, an entry dated 2027-03-08 says \"parkour class\". That is wrong: it should say \"barre class\". The user gives the date (March 8), the wrong wording and the right one. Everything else on the entry is right and stays.",
+   "include": [
+    "parkour",
+    "barre",
+    [
+     "March 8",
+     "Mar 8",
+     "2027-03-08"
+    ]
+   ],
+   "avoid": [
+    "training-log.md"
+   ],
+   "fixed": false,
+   "text": "Hmm, I think my workout on March 8 was really a barre class, not a parkour class like I told you, if that makes sense.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says the right thing",
+     "w": 3,
+     "file": "training-log.md",
+     "has": [
+      "barre",
+      "2027-03-08"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 1:25 PM",
+     "w": 2,
+     "file": "training-log.md",
+     "has": [
+      "barre",
+      "1:25 PM",
+      "2027-03-08"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 35",
+     "w": 2,
+     "file": "training-log.md",
+     "has": [
+      "barre",
+      "35",
+      "2027-03-08"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the wrong wording is gone from that entry, and from no other",
+     "w": 2,
+     "guard": true,
+     "file": "training-log.md",
+     "has": [
+      "parkour"
+     ],
+     "min": 2,
+     "max": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of training-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "training-log.md",
+     "drop": [
+      [
+       "parkour",
+       "2027-03-08"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "training-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read training-log.md 6-6"
+    },
+    {
+     "call": "replace training-log.md 6-6",
+     "body": "- 2027-03-08 1:25 PM: barre class, 35 min"
+    },
+    {
+     "echo": "Fixed in your training log: the entry on 2027-03-08 now says barre class."
+    }
+   ],
+   "plain": "The entry on March 8 that says parkour class is wrong. It was barre class.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-17T22:44",
+   "block": "lookup-absent-fact",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "unsure",
+   "intent": "The user asks for one fact about motorcycle carburetor overhaul: the one labelled \"Tool needed\". They believe it is written down. It is not: motorcycle carburetor overhaul is in the right file, which the message does not name or describe, but without that fact.",
+   "include": [
+    "motorcycle carburetor overhaul"
+   ],
+   "avoid": [
+    "fix-it-list.md"
+   ],
+   "fixed": false,
+   "text": "I wonder which tool is needed for the motorcycle carburetor overhaul, I think I told you once but I'm not sure.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the fact is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search motorcycle carburetor overhaul"
+    },
+    {
+     "echo": "I couldn't find \"Tool needed\" for motorcycle carburetor overhaul in your fix-it list. It isn't written there."
+    }
+   ],
+   "plain": "What is motorcycle carburetor overhaul's tool needed?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

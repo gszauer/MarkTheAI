@@ -1,0 +1,323 @@
+{
+ "id": "m300-010",
+ "seed": 1073758905,
+ "now": "2026-08-22T21:52",
+ "plan": {
+  "trap": "none",
+  "voice": "typos",
+  "start_files": 22,
+  "length": 3,
+  "n_steps": 4,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-log",
+   "car-reference",
+   "chores-done",
+   "errands",
+   "exercise",
+   "expenses",
+   "garden",
+   "home-reference",
+   "learning-goals",
+   "meal-ideas",
+   "medication",
+   "music-practice",
+   "packing",
+   "party-planning",
+   "people",
+   "plants",
+   "subscriptions",
+   "watch-list",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "books-i-read.md": "# Books I Read\nA record of the books I have read with notes on each one.\n\n## Pilgrims of the Laundromat\n- Recommended by: my therapist\n- Paid: $138.49\n- Read it: while snowed in\n\n## Last Drive-In at Pronghorn Flats\n- Recommended by: dentist\n- Read it: on the porch after supper\n- Verdict: wrong book for my mood\n- Paid: $64.50\n\n## Snowplow Driver's Lament\n- Got it from: friend's moving purge\n- Started: November 27\n- Genre: sports journalism",
+  "car-maintenance.md": "# Car maintenance\nEverything done to the car and what it cost.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-08-18 | gas before the commute | 268.50 |\n| 2026-08-18 | quick check at the garage | 329.00 |\n| 2026-08-19 | gas with the rewards discount | 528.50 |\n| 2026-08-20 | gas paid inside | 818.00 |\n| 2026-08-20 | fill-up with prices up again | 446.00 |\n| 2026-08-21 | gas in the rain | 323.00 |\n| 2026-08-21 | gas | 221.00 |",
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\nCargo cover: Stored in the basement\nWax: Twice a year\nPhone mount: Vent clip, right of the wheel\nLicense plate frame: Plain black\nFloor mats: Rubber set from November through April\nRear defrost: Shuts off after fifteen minutes\nMirror tilt: Dips in reverse\nUmbrella: Under the passenger seat\nHeated seats: Low setting only\nVacuum: Coin machine at the wash\nCar wash: Touchless only, monthly\nHeadlights: Leave on auto\nBike rack: Hitch mount, 1.25 inch receiver\nFirst aid pouch: Glove compartment\nChild locks: Off since the kids got older\nRattle: Heat shield, harmless\nWindow tint: Factory only\nBumper sticker: Only the park pass decal\nDome light: Middle position\nGarage clearance: Fits only without the cargo box\nFlashlight: Console bin",
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n- [ ] label food dishes\n- [x] buy extra toilet paper\n- [ ] buy lighter for grill\n- [x] brew sweet tea\n- [ ] set up kids' craft corner\n- [x] plan arrival time for honoree\n- [ ] choose outfit\n- [ ] make extra ice\n- [ ] move cars out of driveway\n- [ ] chill drinks overnight\n- [ ] put up directional signs\n- [ ] find cake stand\n- [x] set out sunscreen\n- [x] post photos to family group\n- [ ] buy forks and spoons\n- [x] wrap present\n- [ ] assign someone to greet at door\n- [ ] choose menu\n- [x] pick up grandparents\n- [ ] sweep back porch\n- [ ] buy plastic cups\n- [x] pick up hamburger buns\n- [ ] set budget",
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n1. buy cat litter\n2. get lawn mower gas\n3. drop off mail\n4. buy plant food\n5. pick up a pie\n6. buy birdseed\n7. get spare fuse\n8. stop at the deli\n9. buy furnace filter\n10. pick up takeout\n11. pick up bagels\n12. pick up Sunday donuts\n13. get duct tape\n14. buy charcoal\n15. get quarters for laundry\n16. pick up screws and nails\n17. buy windshield scraper\n18. buy wrapping paper",
+  "expenses.md": "# Expenses\nWhat I spend, one line per purchase.\n\n## 2026-08-16\n- picture frame\n- wool hat and gloves\n\n## 2026-08-17\n- donuts for the crew\n\n## 2026-08-18\n- tip jar at the cafe\n\n## 2026-08-19\n- garage sale finds\n\n## 2026-08-21\n- milk and bread run\n- snack from the vending machine",
+  "fitness.md": "# Fitness\nWorkouts and other physical activity, logged as I go.\n\n- 2026-08-13 8:45 PM: easy swim with no clock, 40 min\n- 2026-08-15 10:00 PM: group fitness class, 50 min\n- 2026-08-16 10:55 AM: walk to the store and back, 55 min\n- 2026-08-16 3:00 PM: short hike to the overlook, 95 min\n- 2026-08-16 3:20 PM: swim with the kids at the pool, 100 min\n- 2026-08-17 12:20 PM: playground time with the kids, 115 min\n- 2026-08-18 4:25 PM: light weights at home, 115 min\n- 2026-08-20 1:15 PM: light weights at home, 65 min\n- 2026-08-21 11:30 AM: open gym with friends, 50 min",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n- Arturo\n  - Birthday: March 29\n  - Met at: high school marching band\n  - Favorite food: matzo ball soup\n- Zaire\n  - Phone: 555-0187\n  - Works as: air traffic controller\n  - Lives in: Bozeman\n- Mordechai\n  - Allergic to: grass pollen\n  - Birthday: April 28\n  - Met at: mosque potluck\n- Ellis\n  - Allergic to: adhesive bandages\n  - Met at: kids' swim lessons\n  - Hobby: geocaching\n  - Works as: dairy farmer\n- Usman\n  - Favorite food: chicken adobo\n  - Birthday: December 28\n  - Allergic to: bee stings\n- Martha\n  - Works as: dental hygienist\n  - Phone: 555-0156\n  - Allergic to: aspirin\n- Tuan\n  - Allergic to: kiwi\n  - Hobby: marathon training\n- Megan\n  - Met at: county fair\n  - Lives in: Baton Rouge\n- Natalie\n  - Phone: 555-0175\n  - Met at: language exchange meetup\n  - Allergic to: cat dander\n  - Hobby: birdwatching\n- Naima\n  - Favorite food: pupusas\n  - Hobby: salsa dancing\n- Agnieszka\n  - Met at: roller rink\n  - Hobby: beekeeping\n- Giuseppe\n  - Birthday: January 13\n  - Hobby: bonsai\n- Lillian\n  - Met at: pottery class\n  - Works as: court interpreter\n  - Lives in: Anchorage\n- Miriam\n  - Favorite food: enchiladas verdes\n  - Met at: dog park\n  - Allergic to: sesame\n  - Works as: union electrician\n- Olga\n  - Phone: 555-0137\n  - Hobby: watercolor painting\n  - Favorite food: lamb biryani\n- Claire\n  - Phone: 555-0124\n  - Hobby: home brewing\n- Thabo\n  - Allergic to: avocado\n  - Birthday: October 16\n  - Lives in: Queens",
+  "garden-diary.md": "# Garden diary\nDay-by-day diary of garden work.\n\n- 2026-08-10 2:45 PM: hose untangling and watering\n- 2026-08-11 8:45 AM: glove and tool shopping\n- 2026-08-11 3:20 PM: watering before work\n- 2026-08-12 11:10 AM: general yard work\n- 2026-08-12 8:05 PM: cleanup of spent plants\n- 2026-08-12 8:30 PM: quick look for pests\n- 2026-08-13 10:25 PM: fence line cleanup\n- 2026-08-14 8:45 AM: evening watering\n- 2026-08-14 8:50 AM: sweeping the walkway\n- 2026-08-14 11:10 AM: bags of clippings hauled out\n- 2026-08-14 1:20 PM: deadwood pickup after the wind\n- 2026-08-14 5:35 PM: harvest basket filled\n- 2026-08-14 6:55 PM: shed tidying\n- 2026-08-14 8:40 PM: garden notes and planning\n- 2026-08-15 4:10 PM: short session before dark\n- 2026-08-16 4:30 PM: light cleanup\n- 2026-08-16 10:05 PM: bags of clippings hauled out\n- 2026-08-17 2:15 PM: picking what was ripe\n- 2026-08-17 4:05 PM: shed tidying\n- 2026-08-18 1:25 PM: planters rearranged on the porch\n- 2026-08-20 2:20 PM: sweeping the walkway\n- 2026-08-20 2:20 PM: glove and tool shopping\n- 2026-08-20 8:30 PM: tool cleanup\n- 2026-08-20 8:40 PM: glove and tool shopping\n- 2026-08-21 7:10 PM: watering the new plantings",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n## zinnias\n- Next feeding: 2027-02-27\n- Location: dining table centerpiece\n- Got it from: propagated from the original\n- Pot: mounted on cork bark\n\n## dwarf apple tree\n- Pot: plain terracotta\n- Last repotted: 2025-09-15\n- Paid: $26.00\n- Next feeding: 2027-08-16\n\n## chocolate mint\n- Pot: wall-mounted pocket\n- Watering: hand water until established\n- Trouble: mealybugs\n- Last repotted: 2026-04-28\n\n## brown turkey fig\n- Pot: old rain boot\n- Next feeding: 2026-12-22\n- Last repotted: 2025-07-17\n\n## okra\n- Next feeding: 2027-09-14\n- Paid: $136.99\n- Watering: mist daily\n\n## Japanese maple\n- Next feeding: 2026-10-31\n- Got it from: office that was closing\n\n## desert willow\n- Last repotted: 2026-03-26\n- Location: south-facing bay window\n\n## crape myrtle\n- Watering: only after the leaves droop\n- Next feeding: 2027-04-13\n\n## marigolds\n- Location: under the grow light in the basement\n- Trouble: cat chews it\n- Pot: galvanized tub\n- Paid: $49.99\n\n## azalea\n- Pot: half wine cask\n- Trouble: deer nibbling\n- Next feeding: 2026-09-20\n- Last repotted: 2025-01-16\n\n## barrel cactus\n- Paid: $172.50\n- Got it from: master gardener giveaway\n- Watering: every two weeks with distilled water\n- Pot: copper kettle\n\n## tulip bulbs\n- Watering: every ten days, less in January\n- Pot: directly in the ground\n- Got it from: tent sale in the mall parking lot\n- Trouble: fungus gnats\n\n## garlic chives\n- Last repotted: 2026-05-25\n- Trouble: scale insects\n\n## sweet potato slips\n- Next feeding: 2027-08-26\n- Trouble: leans toward the light\n- Pot: hanging macrame holder\n\n## black-eyed Susans\n- Watering: rain barrel when it has not rained\n- Paid: $66.00\n- Got it from: farmers market seedling table\n\n## agave\n- Location: greenhouse bench\n- Trouble: leggy stems\n- Paid: $88.00\n\n## sage\n- Pot: white plastic self-waterer\n- Got it from: botanical garden gift shop\n- Trouble: black spot\n- Watering: hardly ever, maybe quarterly",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\n**Candles and matches**\nDining room sideboard\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Bird seed**\nMetal can in the garage",
+  "housework.md": "# Housework\nWhat got cleaned or tidied and when.\n\n- 2026-08-12 10:35 PM: evening reset of the house\n- 2026-08-13 6:50 AM: making the beds\n- 2026-08-13 12:55 PM: weekend cleanup\n- 2026-08-13 3:30 PM: few small chores\n- 2026-08-13 4:25 PM: darks in the wash\n- 2026-08-13 5:00 PM: cleanup after breakfast\n- 2026-08-15 11:00 AM: counter wiping\n- 2026-08-16 6:05 AM: bit of straightening\n- 2026-08-16 12:35 PM: sock matching\n- 2026-08-17 4:10 PM: tidy of the bedroom\n- 2026-08-18 11:35 AM: clearing the counters\n- 2026-08-18 1:20 PM: laundry started\n- 2026-08-18 9:05 PM: making the beds\n- 2026-08-19 3:15 PM: clutter cleared off the table\n- 2026-08-19 9:35 PM: kitchen bag out to the bin\n- 2026-08-20 11:40 AM: yard pickup\n- 2026-08-20 1:45 PM: wiping the table\n- 2026-08-20 7:30 PM: tidying the kitchen\n- 2026-08-20 8:00 PM: bit of straightening\n- 2026-08-21 3:55 PM: sticky spot on the floor wiped",
+  "meds.md": "# Meds\nMedications and supplements as I take them.\n\n## 2026-07-08\n- eye drops for dryness\n\n## 2026-08-14\n- second dose of the day\n\n## 2026-08-15\n- dose taken with milk\n- supplement with a snack\n\n## 2026-08-16\n- pills from the weekly organizer\n- regular prescription in the morning\n\n## 2026-08-17\n- late-night dose\n\n## 2026-08-19\n- everything taken on time\n- supplement with a snack\n\n## 2026-08-20\n- supplement with a snack\n\n## 2026-08-21\n- dose with a full glass of water\n- dose at the airport",
+  "menu-ideas.md": "# Menu ideas\nMeals to try on a night with time to cook.\n\n- [x] bean and cheese nachos\n- [ ] roasted vegetable grain bowls\n- [ ] french toast and sausage links\n- [x] black-eyed peas and ham hocks\n- [ ] pork carnitas bowls\n- [ ] peanut noodles with chicken\n- [x] bagels with smoked trout\n- [ ] sesame noodles with cucumber\n- [ ] chicken and wild rice soup\n- [ ] stuffed acorn squash\n- [x] chicken lettuce wraps\n- [ ] honey mustard chicken tenders\n- [x] tilapia with mango salsa\n- [ ] angel hair with clams\n- [ ] tomato basil pasta\n- [x] vegetable soup with barley\n- [x] garlic butter shrimp over rice\n- [ ] grilled chicken thighs with corn on the cob",
+  "monthly-bills.md": "# Monthly Bills\nServices billed on a schedule and how each one is paid.\n\n## podcast supporter tier\n- Cost: $133.50\n- How to cancel: notify the treasurer\n- Renews: 2026-12-02\n\n## satellite radio\n- Renews: 2027-06-07\n- Shared with: nobody\n\n## website domain registration\n- How to cancel: mail back the card cut in half\n- Note: billing date moved to the fifteenth\n\n## genealogy records site\n- Paid from: tax refund set-aside\n- Started: 2025-04-15\n- Plan: annual prepaid\n- How to cancel: form at the customer service counter\n\n## piano lessons\n- Started: 2025-11-21\n- Plan: lifetime, already paid\n- Shared with: partner\n\n## professional association dues\n- Started: 2025-12-29\n- Plan: plus tier with guest passes\n- Shared with: old Army buddy\n- Note: worth every penny\n\n## fitness tracker premium tier\n- Plan: individual\n- Cost: $34.00\n- Renews: 2027-06-13\n- How to cancel: ask the organizer to remove me\n\n## alumni association membership\n- Started: 2025-03-03\n- Paid from: split through a payment app\n\n## martial arts dojo tuition\n- Plan: family tier, six seats\n- How to cancel: kiosk in the lobby\n- Paid from: mailed check each month\n- Note: cancel before the trial ends\n\n## symphony season tickets\n- Shared with: twin\n- Paid from: roommate fund jar\n- Plan: sliding scale\n\n## telehealth membership\n- Paid from: side-gig account\n- Started: 2025-06-09\n\n## campground club\n- Cost: $103.49\n- Note: price went up in spring\n- How to cancel: member portal\n- Paid from: automatic bank draft\n\n## union dues\n- Started: 2025-04-01\n- Renews: 2027-08-31\n\n## propane tank refills\n- How to cancel: app store subscriptions page\n- Started: 2025-05-09\n- Renews: 2027-08-30\n- Cost: $31.95\n\n## diaper delivery\n- How to cancel: chat with support\n- Paid from: cash at the front desk\n\n## bowling league fees\n- Started: 2025-06-24\n- How to cancel: visit the county office\n\n## kids' science kit box\n- Renews: 2026-11-20\n- Started: 2024-10-22\n- How to cancel: online under account settings\n- Shared with: husband",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n## 2026-08-02\n- morning practice\n\n## 2026-08-04\n- play-along with recordings\n- easy pieces only\n\n## 2026-08-05\n- play-along with recordings\n- memorizing work\n\n## 2026-08-07\n- hard part again\n\n## 2026-08-08\n- memorizing work\n\n## 2026-08-10\n- session with a friend\n\n## 2026-08-11\n- practice during nap time\n- practice during nap time\n\n## 2026-08-12\n- bridge section again\n\n## 2026-08-14\n- focus on dynamics\n\n## 2026-08-15\n- run-through with mistakes\n- old pieces from memory\n\n## 2026-08-16\n- timing work\n\n## 2026-08-18\n- cleanup of the ending\n- intonation work\n- next page of the technique book\n- evening practice\n- old pieces from memory\n- timing work\n- first try at a new song\n\n## 2026-08-20\n- counting out loud\n\n## 2026-08-21\n- slow practice with clean notes",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2026-08-23 3:00 PM: errands in town\n- 2026-08-26 10:20 AM: grocery pickup window\n- 2026-08-31 9:20 AM: meetup at the gym\n- 2026-08-31 12:25 PM: drop-in hours at the office\n- 2026-08-31 2:25 PM: call with mom\n- 2026-09-02 11:30 AM: phone call with the school\n- 2026-09-05 2:05 PM: meeting at work\n- 2026-09-05 4:55 PM: library book return\n- 2026-09-07 9:50 AM: dinner out\n- 2026-09-07 1:35 PM: lunch with a friend\n- 2026-09-12 2:10 PM: library book return\n- 2026-09-14 3:55 PM: stop at the clinic\n- 2026-09-14 6:20 PM: reminder to confirm the time\n- 2026-09-16 12:50 PM: errand at the hardware store\n- 2026-09-17 3:50 PM: early dismissal day\n- 2026-09-18 4:50 PM: appointment downtown\n- 2026-09-23 4:10 PM: family dinner at home\n- 2026-09-25 12:00 PM: phone call with the school\n- 2026-09-27 4:10 PM: breakfast with the team\n- 2026-09-30 8:30 AM: playdate at the park\n- 2026-09-30 4:55 PM: meetup at the gym\n- 2026-10-03 9:25 AM: visit to the office downtown\n- 2026-10-08 4:25 PM: video call with the team\n- 2026-10-10 8:55 AM: appointment downtown",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n1. jump rope tricks\n2. poaching an egg\n3. origami cranes\n4. brewing pour-over coffee\n5. using a torque wrench\n6. whistling a tune\n7. cartwheels\n8. painting a room\n9. candle making\n10. paddling a canoe\n11. keeping a daily journal\n12. splitting firewood\n13. basic car detailing\n14. budgeting with envelopes\n15. houseplant propagation\n16. flower arranging\n17. tennis serve",
+  "travel-checklist.md": "# Travel checklist\nChecklist of things to pack for travel.\n\n- [ ] duct tape\n- [ ] cotton swabs\n- [ ] moisturizer\n- [ ] travel mug\n- [x] wet wipes\n- [ ] antacids\n- [ ] allergy pills\n- [ ] boarding pass printout\n- [x] lantern\n- [x] wristwatch\n- [x] whistle\n- [x] hair ties\n- [x] sweatshirt\n- [x] t-shirts\n- [x] house key\n- [ ] guidebook\n- [ ] tank tops\n- [x] pocket knife\n- [ ] matches\n- [x] light scarf\n- [x] slippers\n- [ ] flying disc\n- [x] rope\n- [x] trekking poles\n- [ ] windbreaker\n- [ ] tarp\n- [x] itinerary\n- [x] tablet",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n- [ ] romance set in a bookstore\n- [ ] thriller set on a cargo ship\n- [ ] historical drama about the Dust Bowl\n- [ ] documentary about street food\n- [ ] documentary about cheese makers\n- [x] film about a piano competition\n- [ ] documentary about typewriters\n- [ ] drama about a border town\n- [ ] series about a small-town sheriff\n- [ ] documentary about skateboarding\n- [ ] movie about a kite festival\n- [ ] series about a law school class\n- [ ] series on ancient ruins\n- [ ] thriller about a stolen painting\n- [x] comedy about a substitute teacher\n- [ ] series about a vet clinic\n- [x] comedy about summer lifeguards",
+  "work-done.md": "# Work done\nTasks I finished, by date.\n\n- 2026-08-16 4:55 PM: planning for tomorrow, 3.0 hr\n- 2026-08-17 6:45 AM: wrap-up and notes for the next shift, 6.0 hr\n- 2026-08-18 10:15 PM: supply run, 4.5 hr\n- 2026-08-19 8:55 PM: status update to the team, 6.5 hr\n- 2026-08-21 10:20 PM: admin odds and ends, 3.5 hr",
+  "workplace-notes.md": "# Workplace Notes\nAnswers to the questions about work I keep having to look up.\n\n**Vending machine**\nRefunds from the receptionist\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Holiday party**\nMid-December, families welcome\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Microwave**\nTwo in the break room\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Bus pass**\nDiscount through human resources\n\n**Smoking area**\nPicnic table past the dock\n\n**Company picnic**\nLate summer at the county park\n\n**Mother's room**\nAsk the front desk for scheduling\n\n**Suggestion box**\nOutside human resources\n\n**Water cooler**\nJugs swapped by facilities\n\n**Softball team**\nSign up with the trainer\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Flu shots**\nClinic visits each October\n\n**Carpool board**\nNext to the time clock\n\n**Recycling**\nBlue bins by each printer\n\n**Bike rack**\nBeside the north entrance\n\n**Org chart**\nOn the intranet home page\n\n**Blood drive**\nTwice a year in the lot\n\n**Business cards**\nOrder form on the intranet"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-22T21:52",
+   "block": "which-file",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "typos",
+   "intent": "The user asks for the name of the file that holds their home reference notes (House Manual: A reference for shutoffs, schedules and where things are kept.) They do not know the file name. They ask where it is kept, without using the file's title.",
+   "include": [],
+   "avoid": [
+    "house-manual.md"
+   ],
+   "fixed": false,
+   "text": "hmm i wodner where you keep all teh house reference stuff, the shutoffs and schedules and where things are kept. no idea what thats called",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "house-manual.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is house-manual.md."
+    }
+   ],
+   "plain": "Where do you keep my home reference notes? I mean which file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-22T22:22",
+   "block": "add-item",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "typos",
+   "intent": "The user wants this item on their packing list: travel pillow. They refer to their travel checklist (described in words, not by file name).",
+   "include": [
+    "pillow"
+   ],
+   "avoid": [
+    "travel-checklist.md"
+   ],
+   "fixed": false,
+   "text": "stick a travel pillow on my travel checklist, dont wnat to forget it agian",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "travel-checklist.md",
+     "has": [
+      "pillow"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of travel-checklist.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "travel-checklist.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "travel-checklist.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append travel-checklist.md",
+     "body": "- [ ] travel pillow"
+    },
+    {
+     "echo": "Saved to your travel checklist: travel pillow."
+    }
+   ],
+   "plain": "Add travel pillow to my travel checklist.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-22T23:26",
+   "block": "remove-item",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "typos",
+   "intent": "This title no longer belongs on the user's watch list: historical drama about the Dust Bowl. It is not done or bought; it is simply not wanted any more, so it should come off the list. They refer to their watchlist (described in words, not by file name).",
+   "include": [
+    "Dust Bowl"
+   ],
+   "avoid": [
+    "watchlist.md"
+   ],
+   "fixed": false,
+   "text": "knock that historical drama about the Dust Bowl off my watchlist, didnt wacth it, just lost intrest",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is no longer on the list",
+     "w": 3,
+     "file": "watchlist.md",
+     "has": [
+      "Dust Bowl"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of watchlist.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "watchlist.md",
+     "drop": [
+      [
+       "Dust Bowl"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "watchlist.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read watchlist.md 6-6"
+    },
+    {
+     "call": "replace watchlist.md 6-6"
+    },
+    {
+     "echo": "Removed from your watchlist: historical drama about the Dust Bowl."
+    }
+   ],
+   "plain": "Take this off of my watchlist, I don't need it after all: historical drama about the Dust Bowl.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-22T23:32",
+   "block": "days-since",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "typos",
+   "intent": "The user asks how many days it has been since this dose: eye drops for dryness. They do not say its date. It is written down in their meds (described in words, not by file name).",
+   "include": [
+    "eye drops"
+   ],
+   "avoid": [
+    "2026-07-08",
+    "July 8",
+    "meds.md"
+   ],
+   "fixed": false,
+   "text": "pull up my meds log real quick, how mnay days since teh eye drops for dryness?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days since the entry, 45",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:45|forty\\-five|forty\\ five)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search eye drops"
+    },
+    {
+     "call": "date 2026-07-08 to today"
+    },
+    {
+     "echo": "eye drops for dryness was on 2026-07-08, which is 45 days ago."
+    }
+   ],
+   "plain": "How many days has it been since eye drops for dryness in my meds?",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "m300-517",
+ "now": "2029-03-09T19:59",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_add"
+  ],
+  "person": "Bilal, a night porter living in a busy city flat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "desk-crosswords.md": "# Crosswords at the Night Desk\nMy tally of puzzles finished between late check-ins at the Calder Hotel.\n\n| Date | Item | Qty |\n|---|---|---|\n| 2029-03-06 | Metro quick crossword | 2 |\n| 2029-03-06 | Guardian cryptic crossword | 1 |",
+  "hallway-draft.md": "# Draft by the Front Door\nThings to sort out before the next cold snap.\n\n- Measure the gap under the door after breakfast.\n- Ask Nadiya if she still has the spare draft strip.\n- Wipe the threshold before sticking it down.\n- Check that the door still shuts without a shove."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-03-09T19:59",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "For my night desk crossword tally: finished 2 Metro quick crosswords and 1 Guardian cryptic crossword.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| 2029-03-09 | Metro quick crossword | 2 |: there",
+     "w": 3,
+     "file": "desk-crosswords.md",
+     "re": "^\\s*\\|\\s*2029\\-03\\-09\\s*\\|(?=[^|]*\\bmetro)(?=[^|]*\\bquick)[^|]*\\|\\s*(?:2|two)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2029-03-09 | Guardian cryptic crossword | 1 |: there",
+     "w": 3,
+     "file": "desk-crosswords.md",
+     "re": "^\\s*\\|\\s*2029\\-03\\-09\\s*\\|(?=[^|]*\\bguardian)(?=[^|]*\\bcryptic)[^|]*\\|\\s*(?:1|one)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "desk-crosswords.md has 6 list and table lines",
+     "w": 2,
+     "file": "desk-crosswords.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "desk-crosswords.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*Item\\s*\\|\\s*Qty\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2029\\-03\\-06\\s*\\|\\s*Metro\\ quick\\ crossword\\s*\\|\\s*(?:2|two)\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2029\\-03\\-06\\s*\\|\\s*Guardian\\ cryptic\\ crossword\\s*\\|\\s*(?:1|one)\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2029\\-03\\-09\\s*\\|(?=[^|]*\\bmetro)(?=[^|]*\\bquick)[^|]*\\|\\s*(?:2|two)\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2029\\-03\\-09\\s*\\|(?=[^|]*\\bguardian)(?=[^|]*\\bcryptic)[^|]*\\|\\s*(?:1|one)\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "desk-crosswords.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read desk-crosswords.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append desk-crosswords.md",
+     "body": "| 2029-03-09 | Metro quick crossword | 2 |\n| 2029-03-09 | Guardian cryptic crossword | 1 |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

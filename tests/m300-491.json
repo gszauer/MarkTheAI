@@ -1,0 +1,144 @@
+{
+ "id": "m300-491",
+ "now": "2027-08-08T13:30",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_remove"
+  ],
+  "person": "Bram, a baker living in a houseshare",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "landing-fish-tank.md": "# The tank on the landing\nBram's notes on looking after the fish tank he shares with Nisha.\n\n1. Feed the ember tetras when I get home from the bakery, not when I leave at 4:40 AM.\n2. Flip the blue peg on the food tub after feeding so Nisha knows they've eaten.\n3. Check that the smallest tetra comes out from behind the fern at feeding time.\n4. Leave the lamp on its timer so the fish get a dark stretch even when we're up late.\n5. Use the white bucket marked FISH for water changes, not the grey one under the sink.\n6. Do the Sunday water change after lunch, when nobody needs the landing clear.\n7. Wipe flour off my glasses before deciding the front glass needs a clean.\n8. Ask Nisha to feed them on 2027-08-14 while I'm at the bakery stall in Frome.",
+  "mums-birthday-parcel.md": "# Mum's birthday parcel\nWhat to put in Mum's parcel and when to post it.\n\n- Wrap the blue mug in the tea towel from Wells.\n- Tuck the photo of Gran at the beach inside the card.\n- Check Mum's new postcode with Elsie.\n- Take it to the post office on 2027-08-10 after my shift."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-08T13:30",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On the landing fish tank page, can you take off the reminder about turning the clip over to show dinner’s done?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "2. Check that the smallest tetra comes out from behind the fern at fee: there",
+     "w": 0.5,
+     "file": "landing-fish-tank.md",
+     "re": "^\\s*2[.)]\\s*Check\\ that\\ the\\ smallest\\ tetra\\ comes\\ out\\ from\\ behind\\ the\\ fern\\ at\\ feeding\\ time\\.\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "3. Leave the lamp on its timer so the fish get a dark stretch even whe: there",
+     "w": 0.5,
+     "file": "landing-fish-tank.md",
+     "re": "^\\s*3[.)]\\s*Leave\\ the\\ lamp\\ on\\ its\\ timer\\ so\\ the\\ fish\\ get\\ a\\ dark\\ stretch\\ even\\ when\\ we're\\ up\\ late\\.\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "4. Use the white bucket marked FISH for water changes, not the grey on: there",
+     "w": 0.5,
+     "file": "landing-fish-tank.md",
+     "re": "^\\s*4[.)]\\s*Use\\ the\\ white\\ bucket\\ marked\\ FISH\\ for\\ water\\ changes,\\ not\\ the\\ grey\\ one\\ under\\ the\\ sink\\.\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "5. Do the Sunday water change after lunch, when nobody needs the landi: there",
+     "w": 0.5,
+     "file": "landing-fish-tank.md",
+     "re": "^\\s*5[.)]\\s*Do\\ the\\ Sunday\\ water\\ change\\ after\\ lunch,\\ when\\ nobody\\ needs\\ the\\ landing\\ clear\\.\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "6. Wipe flour off my glasses before deciding the front glass needs a c: there",
+     "w": 0.5,
+     "file": "landing-fish-tank.md",
+     "re": "^\\s*6[.)]\\s*Wipe\\ flour\\ off\\ my\\ glasses\\ before\\ deciding\\ the\\ front\\ glass\\ needs\\ a\\ clean\\.\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "7. Ask Nisha to feed them on 2027-08-14 while I'm at the bakery stall : there",
+     "w": 0.5,
+     "file": "landing-fish-tank.md",
+     "re": "^\\s*7[.)]\\s*Ask\\ Nisha\\ to\\ feed\\ them\\ on\\ 2027\\-08\\-14\\ while\\ I'm\\ at\\ the\\ bakery\\ stall\\ in\\ Frome\\.\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "2. Flip the blue peg on the food tub after feeding so Nisha knows they: no longer there",
+     "w": 3,
+     "file": "landing-fish-tank.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Flip\\ the\\ blue\\ peg\\ on\\ the\\ food\\ tub\\ after\\ feeding\\ so\\ Nisha\\ knows\\ they've\\ eaten\\.\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "landing-fish-tank.md has 7 list and table lines",
+     "w": 2,
+     "file": "landing-fish-tank.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 7,
+     "max": 7,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "landing-fish-tank.md",
+     "patterns": [
+      "^\\s*1[.)]\\s*Feed\\ the\\ ember\\ tetras\\ when\\ I\\ get\\ home\\ from\\ the\\ bakery,\\ not\\ when\\ I\\ leave\\ at\\ 4:40\\ AM\\.\\s*$",
+      "^\\s*2[.)]\\s*Check\\ that\\ the\\ smallest\\ tetra\\ comes\\ out\\ from\\ behind\\ the\\ fern\\ at\\ feeding\\ time\\.\\s*$",
+      "^\\s*3[.)]\\s*Leave\\ the\\ lamp\\ on\\ its\\ timer\\ so\\ the\\ fish\\ get\\ a\\ dark\\ stretch\\ even\\ when\\ we're\\ up\\ late\\.\\s*$",
+      "^\\s*4[.)]\\s*Use\\ the\\ white\\ bucket\\ marked\\ FISH\\ for\\ water\\ changes,\\ not\\ the\\ grey\\ one\\ under\\ the\\ sink\\.\\s*$",
+      "^\\s*5[.)]\\s*Do\\ the\\ Sunday\\ water\\ change\\ after\\ lunch,\\ when\\ nobody\\ needs\\ the\\ landing\\ clear\\.\\s*$",
+      "^\\s*6[.)]\\s*Wipe\\ flour\\ off\\ my\\ glasses\\ before\\ deciding\\ the\\ front\\ glass\\ needs\\ a\\ clean\\.\\s*$",
+      "^\\s*7[.)]\\s*Ask\\ Nisha\\ to\\ feed\\ them\\ on\\ 2027\\-08\\-14\\ while\\ I'm\\ at\\ the\\ bakery\\ stall\\ in\\ Frome\\.\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "landing-fish-tank.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read landing-fish-tank.md"
+    },
+    {
+     "call": "replace landing-fish-tank.md 5-11",
+     "body": "2. Check that the smallest tetra comes out from behind the fern at feeding time.\n3. Leave the lamp on its timer so the fish get a dark stretch even when we're up late.\n4. Use the white bucket marked FISH for water changes, not the grey one under the sink.\n5. Do the Sunday water change after lunch, when nobody needs the landing clear.\n6. Wipe flour off my glasses before deciding the front glass needs a clean.\n7. Ask Nisha to feed them on 2027-08-14 while I'm at the bakery stall in Frome."
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

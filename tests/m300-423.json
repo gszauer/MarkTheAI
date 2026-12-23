@@ -1,0 +1,92 @@
+{
+ "id": "m300-423",
+ "now": "2027-06-02T09:41",
+ "plan": {
+  "edition": 3,
+  "kind": "total",
+  "person": "a student in a houseshare",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "may-and-june-log.md": "# May and June log\nA quick record of what I got up to after lectures and at weekends.\n\n- 2027-05-24: Anatomy revision, 35 minutes on shoulder diagrams at the kitchen table.\n- 2027-05-25: Anatomy revision, 20 minutes with muscle flashcards on the bus home.\n- 2027-05-26: Nisha left me a bowl of her dal in the fridge.\n- 2027-05-27: Anatomy revision, 45 minutes labelling diagrams in the library.\n- 2027-05-28: Anatomy revision, 25 minutes on the bones of the hand.\n- 2027-05-29: Took my chipped blue mug home to use as a plant pot.\n- 2027-05-30: Anatomy revision, 50 minutes on the practice quiz Dr Shah posted.\n- 2027-06-01: Anatomy revision, 30 minutes going over the quiz questions I missed.\n- 2027-06-02: Anatomy revision, 40 minutes on nerves in the arm before breakfast.",
+  "house-supper.md": "# Friday house supper\nWhat we settled on for supper at our place on Hatherley Road.\n\n- Nisha is making chickpea curry.\n- I said I'd pick up limes from the shop by the library.\n- Owen has a late shift, so save him a bowl.\n- Use the big blue tablecloth from the drawer under the kettle."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-02T09:41",
+   "block": "find-total",
+   "level": 2,
+   "text": "hey, how many minutes have I spent studying for anatomy so far?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 245",
+     "w": 3,
+     "has": [
+      "245"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 1,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched with the log's own word to get every line",
+     "w": 2,
+     "tool": "search",
+     "min": 2
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search studying"
+    },
+    {
+     "call": "find time spent going over anatomy"
+    },
+    {
+     "call": "search revision"
+    },
+    {
+     "call": "calc 35 + 20 + 45 + 25 + 50 + 30 + 40"
+    },
+    {
+     "echo": "245 minutes so far."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "total",
+  "answer_line": null,
+  "question_word": "studying",
+  "search_word": null,
+  "note_word": "revision",
+  "phrase": "time spent going over anatomy"
+ }
+}

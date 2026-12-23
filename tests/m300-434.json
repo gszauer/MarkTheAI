@@ -1,0 +1,80 @@
+{
+ "id": "m300-434",
+ "now": "2027-05-07T09:49",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "MB",
+   "asked": "megabytes"
+  },
+  "person": "a signal engineer on the railways",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "marshgate-uploads.md": "# Marshgate uploads\nThis is my log of signal fault recordings I send from Marshgate to the workshop.\n\n- 2027-04-20: Uploaded 18 MB of relay chatter recordings.\n- 2027-04-22: Uploaded 24.5 MB of point movement recordings.\n- 2027-04-23: Priya left the cabinet key with the duty manager.\n- 2027-04-26: Uploaded 9 MB of track circuit recordings.\n- 2027-04-28: Uploaded 31 MB of recordings from the west crossover.\n- 2027-05-03: Wiped the condensation off the cabinet door.\n- 2027-05-04: Uploaded 14 MB of recordings from the platform starter.\n- 2027-05-06: Uploaded 22.5 MB of recordings from the evening checks.",
+  "sunday-lunch.md": "# Sunday lunch\nThings to sort before Mum comes over for lunch in Barrowby.\n\n- Ask Leanne if she still has the big pie dish.\n- Pick up rhubarb from the stall by the church.\n- Put the folding chair by the kitchen window.\n- Get the old Scarborough photos out for Mum."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-07T09:49",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How many megabytes have I uploaded from Marshgate so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 119 megabytes",
+     "w": 3,
+     "has": [
+      [
+       "119"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search uploaded"
+    },
+    {
+     "call": "calc 18 + 24.5 + 9 + 31 + 14 + 22.5"
+    },
+    {
+     "echo": "119 megabytes so far."
+    }
+   ]
+  }
+ ]
+}

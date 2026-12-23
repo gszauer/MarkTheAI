@@ -1,0 +1,261 @@
+{
+ "id": "m300-036",
+ "seed": 1784441655,
+ "now": "2026-11-02T08:00",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 8,
+  "length": 120,
+  "n_steps": 3,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "exercise",
+   "home-repairs",
+   "medication",
+   "mood",
+   "restaurants",
+   "shopping"
+  ]
+ },
+ "files": {
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2026-07-29 7:50 AM: gas on the reservation, $576.00\n- 2026-07-29 6:05 PM: fill-up before the holiday, $105.00\n- 2026-07-29 10:40 PM: minor garage labor, $250.00\n- 2026-07-30 10:45 PM: gas at the slow pump, $145.50\n- 2026-07-31 6:10 PM: fill-up with prices up again, $546.50\n- 2026-08-02 12:20 PM: few gallons to get home, $434.00\n- 2026-08-02 10:45 PM: gas, $754.50\n- 2026-08-03 7:55 AM: top-up before the trip, $804.00\n- 2026-08-03 1:00 PM: fuses and odds and ends, $163.50\n- 2026-08-04 10:35 AM: gas on the reservation, $414.50\n- 2026-08-04 7:00 PM: gas, $192.00\n- 2026-08-06 2:25 PM: gas near the airport, $677.00\n- 2026-08-07 9:45 AM: gas on the reservation, $625.00\n- 2026-08-09 4:20 PM: cheap gas out by the county road, $853.50\n- 2026-08-11 7:20 AM: gas with the rewards discount, $622.50\n- 2026-08-11 10:25 AM: small part ordered online, $876.00\n- 2026-08-11 9:30 PM: gas before the ferry, $875.00\n- 2026-08-13 3:10 PM: fill-up on the way back, $237.00\n- 2026-08-14 8:15 AM: few gallons to get home, $857.00\n- 2026-08-14 2:05 PM: tank filled at the grocery station, $22.00\n- 2026-08-15 6:25 AM: minor garage labor, $701.00\n- 2026-08-15 6:40 PM: fill-up in the next town over, $892.50\n- 2026-08-16 7:00 PM: gas before the ferry, $488.00\n- 2026-08-18 6:00 AM: gas in the rain, $296.50\n- 2026-08-20 6:20 AM: few gallons to get home, $412.50\n- 2026-08-20 12:15 PM: fill-up at night, $447.50\n- 2026-08-22 10:50 AM: fill-up at night, $752.00\n- 2026-08-22 11:40 AM: fill-up, $483.00\n- 2026-08-22 12:25 PM: quick stop for gas, $449.00\n- 2026-08-24 8:10 AM: gas at the slow pump, $848.50\n- 2026-08-25 9:55 PM: fill-up with prices up again, $414.50\n- 2026-08-26 7:00 PM: gas near the airport, $454.00\n- 2026-08-28 7:30 AM: few gallons to get home, $438.00\n- 2026-08-28 9:00 AM: gas at the corner station, $809.50\n- 2026-08-28 3:50 PM: gas and a squeegee, $744.50\n- 2026-08-29 7:35 PM: gas, $871.00\n- 2026-08-30 7:55 PM: gas for the errands, $659.50\n- 2026-08-31 7:35 PM: cheap gas out by the county road, $89.00\n- 2026-09-01 6:50 AM: quick stop for gas, $539.50\n- 2026-09-02 5:45 PM: gas paid inside, $826.50\n- 2026-09-03 8:10 AM: regular unleaded for a full tank, $431.50\n- 2026-09-03 10:15 PM: tank filled at the grocery station, $764.00\n- 2026-09-04 5:45 PM: gas in the rain, $717.00\n- 2026-09-06 6:50 AM: fluids topped up at home, $861.00\n- 2026-09-07 12:30 PM: top-up before the trip, $707.00\n- 2026-09-08 11:05 AM: few gallons to get home, $792.00\n- 2026-09-08 3:10 PM: gas for the errands, $887.50\n- 2026-09-08 5:55 PM: gas with the rewards discount, $102.50\n- 2026-09-09 10:50 AM: fluids topped up at home, $369.00\n- 2026-09-09 7:55 PM: gas at the slow pump, $402.50\n- 2026-09-10 6:00 AM: fill-up on the way back, $829.00\n- 2026-09-10 8:05 PM: fuses and odds and ends, $875.50\n- 2026-09-11 9:20 AM: tank filled at the grocery station, $566.50\n- 2026-09-12 3:50 PM: gas at the warehouse club, $512.50\n- 2026-09-12 8:30 PM: fill-up in the next town over, $285.00\n- 2026-09-13 9:25 AM: gas at the slow pump, $685.00\n- 2026-09-14 2:25 PM: gas before the commute, $656.50\n- 2026-09-15 7:25 PM: gas at the slow pump, $882.00\n- 2026-09-17 4:30 PM: gas at the corner station, $632.00\n- 2026-09-18 8:55 PM: shop rags and hand cleaner, $627.00\n- 2026-09-20 10:35 AM: fill-up at night, $495.50\n- 2026-09-20 1:55 PM: full tank for the week, $436.50\n- 2026-09-22 8:15 PM: gas with the rewards discount, $28.50\n- 2026-09-23 6:50 PM: fill-up, $65.50\n- 2026-09-24 6:05 AM: gas before the ferry, $518.00\n- 2026-09-25 12:15 PM: cheap gas out by the county road, $445.50\n- 2026-09-26 9:10 PM: top-up before the trip, $400.00\n- 2026-09-27 7:20 AM: fill-up near the highway, $442.50\n- 2026-09-28 6:35 PM: full tank for the week, $826.00\n- 2026-09-30 3:50 PM: gas near the airport, $132.00\n- 2026-09-30 10:40 PM: gas before the commute, $685.50\n- 2026-10-02 8:00 AM: gas at the warehouse club, $726.50\n- 2026-10-02 10:30 AM: fill-up across the state line, $307.00\n- 2026-10-04 8:55 AM: gas, $46.00\n- 2026-10-04 3:25 PM: gas at the corner station, $517.50\n- 2026-10-04 8:35 PM: gas with the rewards discount, $394.00\n- 2026-10-04 8:50 PM: fill-up at night, $102.50\n- 2026-10-04 10:05 PM: state inspection, $117.50\n- 2026-10-05 11:30 AM: gas with the rewards discount, $285.00\n- 2026-10-05 9:00 PM: air for the tires, $632.50\n- 2026-10-06 10:25 AM: few gallons to get home, $607.00\n- 2026-10-08 12:00 PM: gas before the ferry, $29.50\n- 2026-10-09 7:25 AM: regular unleaded for a full tank, $11.50\n- 2026-10-09 12:30 PM: gas at the corner station, $34.50\n- 2026-10-10 1:10 PM: quick check at the garage, $469.50\n- 2026-10-10 8:20 PM: few gallons to get home, $872.50\n- 2026-10-11 7:15 PM: quick stop for gas, $813.50\n- 2026-10-12 7:05 PM: quick stop for gas, $74.50\n- 2026-10-13 5:35 PM: gas at the corner station, $186.00\n- 2026-10-14 12:40 PM: fill-up with prices up again, $479.00\n- 2026-10-14 1:00 PM: fill-up in the next town over, $681.00\n- 2026-10-14 2:45 PM: tank filled at the grocery station, $592.50\n- 2026-10-14 6:20 PM: gas before the commute, $324.00\n- 2026-10-16 9:10 AM: gas on the reservation, $734.00\n- 2026-10-16 9:20 AM: ice scraper and air freshener, $777.00\n- 2026-10-16 10:15 AM: full tank for the week, $264.50\n- 2026-10-16 10:35 AM: fill-up on the way back, $322.50\n- 2026-10-16 2:15 PM: tank filled at the grocery station, $630.50\n- 2026-10-16 4:20 PM: fill-up at the rest area, $163.00\n- 2026-10-16 9:40 PM: fill-up before the holiday, $140.00\n- 2026-10-17 4:55 PM: shop visit for small stuff, $445.00\n- 2026-10-17 5:20 PM: gas at the corner station, $745.00\n- 2026-10-18 7:25 PM: gas near the airport, $200.50\n- 2026-10-19 3:10 PM: full tank for the week, $436.00\n- 2026-10-19 8:30 PM: fuses and odds and ends, $27.50\n- 2026-10-19 10:25 PM: gas on the way to work, $64.00\n- 2026-10-21 1:05 PM: fill-up at night, $728.50\n- 2026-10-22 8:50 AM: gas in the rain, $898.00\n- 2026-10-24 1:25 PM: coin vacuum at the station, $10.50\n- 2026-10-24 6:20 PM: air for the tires, $512.50\n- 2026-10-25 7:50 AM: full tank for the week, $783.00\n- 2026-10-26 8:05 AM: gas with the rewards discount, $783.00\n- 2026-10-26 1:05 PM: air for the tires, $442.00\n- 2026-10-27 11:30 AM: fuses and odds and ends, $12.00\n- 2026-10-28 7:45 PM: gas and a squeegee, $248.00\n- 2026-10-29 1:10 PM: fill-up at the usual station, $738.50\n- 2026-10-29 8:25 PM: fill-up at dawn, $128.50\n- 2026-10-30 9:10 AM: gas on payday, $800.00\n- 2026-10-30 7:10 PM: gas near the airport, $98.50\n- 2026-10-31 2:15 PM: minor garage labor, $476.50\n- 2026-11-01 7:00 AM: gas with the rewards discount, $622.00\n- 2026-11-02 6:37 AM: fill-up at the truck stop, $461.00\n- 2026-11-02 6:43 AM: hubcap from the junkyard, $280.50\n- 2026-11-02 7:01 AM: car wash and vacuum, $730.00",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n## Lemongrass Porch\n- Phone: 555-0190\n- Usual order: crawfish boil for two\n- Last visit: 2025-09-23\n\n## Baklava and Bean\n- Cuisine: Hawaiian plate lunch\n- Last visit: 2026-08-29\n- Usual order: ropa vieja\n\n## Twin Pines Truck Stop Grill\n- Usual order: veggie plate and injera\n- Good for: first dates\n\n## Blue Plate on Maine Street\n- Cuisine: Navajo\n- Last visit: 2025-10-16\n- Usual order: lumpia and pancit\n- Typical bill: $144.00\n\n## Mole Poblano House\n- Typical bill: $145.49\n- Usual order: chilaquiles verdes\n- Good for: kids who are picky\n- Phone: 555-0130\n\n## Dragonfly Thai Kitchen\n- Ask for: to-go shelf pickup\n- Last visit: 2025-10-04\n\n## Wildflower Tea Room\n- Typical bill: $23.99\n- Cuisine: Texas barbecue\n\n## Borscht and Blini\n- Good for: post-hike refuel\n- Typical bill: $93.49\n\n## Sweetgrass Supper Club\n- Phone: 555-0110\n- Good for: hangover cure\n\n## Copper Ladle\n- Ask for: upstairs balcony\n- Location: waterfront boardwalk\n- Cuisine: Cajun seafood\n- Phone: 555-0165\n\n## Arepa Avenue\n- Phone: 555-0172\n- Usual order: chicken shawarma wrap\n- Good for: live music nights\n- Last visit: 2024-12-27\n\n## Hogwallow Rib Joint\n- Typical bill: $160.95\n- Good for: out-of-town guests\n- Usual order: margherita with basil\n- Cuisine: Korean\n\n## Midnight Griddle\n- Typical bill: $173.50\n- Location: farmers market pavilion\n\n## Casbah Corner\n- Typical bill: $86.49\n- Ask for: swivel chair at the lunch counter\n- Cuisine: Turkish\n\n## Stuffed Pepper\n- Last visit: 2026-05-24\n- Phone: 555-0101\n\n## Peking Lantern Express\n- Last visit: 2026-04-22\n- Good for: birthday dinners\n- Usual order: green chile cheeseburger\n- Ask for: round table for eight",
+  "gym-notes.md": "# Gym notes\nNotes on each workout, one per line.\n\n## 2026-10-25\n- hike at the state park\n- leaf raking for exercise\n- playground time with the kids\n- interval workout on the machines\n\n## 2026-10-27\n- leaf raking for exercise\n- chest and triceps\n- morning walk with a neighbor\n- stairs all day at work\n- moving boxes all afternoon\n\n## 2026-10-28\n- easy swim with no clock\n\n## 2026-10-30\n- easy walk on the lunch break\n- posture exercises at the desk\n- lower body session at the gym\n\n## 2026-11-01\n- leaf raking for exercise\n- hill walk with poles\n- mowing with the push mower",
+  "maintenance.md": "# Maintenance\nRepairs and upkeep the house needs.\n\n- [ ] 2026-12-10: restock spare fuses\n- [ ] 2026-11-14: pressure wash walkway\n- [ ] 2026-12-08: sweep out garage\n- [ ] 2026-12-01: clean patio furniture\n- [ ] 2026-11-16: wash exterior windows\n- [ ] 2026-11-13: replace shower curtain rod\n- [x] 2026-11-05: replace worn doormat",
+  "meds.md": "# Meds\nMedications and supplements as I take them.\n\n## 2026-10-23\n- first dose from the new bottle\n- dose taken with milk\n\n## 2026-10-24\n- pills at the kitchen counter\n\n## 2026-10-25\n- everything taken on time\n\n## 2026-10-26\n- meds on the road\n\n## 2026-10-27\n- weekend dose after sleeping in\n- tablet with dinner\n\n## 2026-10-28\n- meds at the office\n\n## 2026-10-29\n- usual pills but early\n- early dose before the gym\n\n## 2026-10-30\n- pills after the shower\n\n## 2026-10-31\n- vitamins with lunch\n\n## 2026-11-01\n- morning pills",
+  "mood-log.md": "# Mood log\nHow I feel, checked in through the day.\n\n- 2026-10-26 8:45 AM: touch low this afternoon\n- 2026-10-26 10:00 PM: on the quiet side\n- 2026-10-28 3:20 PM: passable\n- 2026-10-30 2:25 PM: okay overall\n- 2026-10-30 5:25 PM: hard to say\n- 2026-11-01 6:30 AM: average\n- 2026-11-01 2:00 PM: bit better than yesterday\n- 2026-11-01 7:25 PM: even keel",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2026-11-03 4:25 PM: call with mom\n- 2026-11-06 9:00 AM: stop at the clinic\n- 2026-11-06 1:30 PM: meetup at the gym\n- 2026-11-09 12:55 PM: carpool turn\n- 2026-11-10 8:10 AM: playdate at the park\n- 2026-11-12 9:00 AM: appointment downtown\n- 2026-11-13 9:25 AM: prescription pickup\n- 2026-11-18 10:05 AM: staff lunch\n- 2026-11-18 12:25 PM: weekly check-in call\n- 2026-11-20 10:00 AM: walkthrough with the contractor\n- 2026-11-20 1:25 PM: call to the insurance company\n- 2026-11-23 2:45 PM: walk with a neighbor\n- 2026-11-26 5:50 PM: drop-in hours at the office\n- 2026-11-27 12:05 PM: follow-up visit\n- 2026-11-27 5:30 PM: early pickup for the kids\n- 2026-11-29 9:20 AM: visit to the office downtown\n- 2026-11-30 12:35 PM: meetup at the gym\n- 2026-11-30 1:05 PM: ride to the airport\n- 2026-12-03 9:45 AM: visit with the neighbors\n- 2026-12-04 10:30 AM: lunch meeting\n- 2026-12-05 3:15 PM: call with mom",
+  "shopping.md": "# Shopping list\nThings to buy on the next grocery run.\n\n## Dairy\n- [x] pork chops\n- [ ] deodorant\n- [x] napkins\n\n## Produce\n- [x] fabric softener\n- [ ] fish sticks\n\n## Household\n- [ ] frozen berries\n- [x] popcorn kernels\n- [ ] pretzels\n\n## Pantry\n- [x] vanilla extract\n- [ ] dental floss"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-11-02T08:00",
+   "block": "total-day",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "tired",
+   "intent": "The user asks for today's total cost: the numbers of all of today's car expenses, added up. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "1471.5",
+    "car-log.md"
+   ],
+   "fixed": false,
+   "text": "Grey sky all day. The car kept costing me today. No idea what the day's total comes to.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's total, 1471.50",
+     "w": 3,
+     "has": [
+      [
+       "1471.50",
+       "1471.5"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-11-02"
+    },
+    {
+     "call": "calc 461.00 + 280.50 + 730.00"
+    },
+    {
+     "echo": "Today's total in your car log is $1471.50, from 3 car expenses."
+    }
+   ],
+   "plain": "What's my total cost for today?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-02T08:39",
+   "block": "add-event-date",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "tired",
+   "intent": "The user has this appointment coming up: high school graduation, on January 3 (that is 2027-01-03, the next January 3 after today) at 3:40 PM. They name the month and the day, not the year, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "graduation",
+    [
+     "January 3",
+     "Jan 3"
+    ],
+    [
+     "3:40 pm",
+     "3:40pm",
+     "3:40 p.m."
+    ]
+   ],
+   "avoid": [
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "Feels like winter already. High school graduation is January 3. They said 3:40 PM.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "schedule.md",
+     "has": [
+      "graduation"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-01-03",
+     "w": 2,
+     "file": "schedule.md",
+     "has": [
+      "graduation",
+      "2027-01-03"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 3:40 PM",
+     "w": 1,
+     "file": "schedule.md",
+     "has": [
+      "graduation",
+      "3:40 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of schedule.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append schedule.md",
+     "body": "- 2027-01-03 3:40 PM: high school graduation"
+    },
+    {
+     "echo": "Saved to your schedule: high school graduation, Sunday 2027-01-03 at 3:40 PM."
+    }
+   ],
+   "plain": "I have high school graduation on January 3 at 3:40 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-02T08:52",
+   "block": "weekday-of",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "tired",
+   "intent": "The user asks which day of the week this car expense falls on: state inspection. They do not say its date. It is written down in the right file, which the message does not name or describe.",
+   "include": [
+    "inspection"
+   ],
+   "avoid": [
+    "Sunday",
+    "2026-10-04",
+    "October 4",
+    "car-log.md"
+   ],
+   "fixed": false,
+   "text": "Nothing on TV tonight. Oh, and I can't think what day of the week the state inspection for the car was.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the weekday, Sunday",
+     "w": 3,
+     "re": "\\b(?:Sunday|sun)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search inspection"
+    },
+    {
+     "call": "date 2026-10-04"
+    },
+    {
+     "echo": "state inspection is dated 2026-10-04, a Sunday."
+    }
+   ],
+   "plain": "What day of the week was state inspection?",
+   "worded": true
+  }
+ ]
+}

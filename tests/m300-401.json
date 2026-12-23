@@ -1,0 +1,87 @@
+{
+ "id": "m300-401",
+ "now": "2027-09-11T08:15",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a dog groomer by the sea",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "harbour-paws.md": "# Harbour Paws\nLittle things I need to remember at my grooming shop in Brixham.\n\n- Rear entrance PIN: 6824\n- Lift the back gate a little before sliding the bolt.\n- The blue towels are for dogs that come in sandy from Breakwater Beach.\n- Spare clipper blades are in the tea tin above the sink.\n- Leave the dryer filter on the draining board to dry on Saturdays.",
+  "saturday-dogs.md": "# Saturday dogs\nThese are my grooming appointments for 2027-09-11.\n\n- 8:30 AM — Pickle, border terrier. Jo wants his eyebrows left bushy.\n- 10:00 AM — Nell, cocker spaniel. Use the unscented shampoo.\n- 11:45 AM — Mabel, shih tzu. Give Len a ring ten minutes before she's ready.\n- 2:00 PM — Gus, labrador. Put the mat down before he steps into the bath."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-11T08:15",
+   "block": "find-gap",
+   "level": 2,
+   "text": "what’s the keypad number for the back door at the shop?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives 6824",
+     "w": 3,
+     "has": [
+      "6824"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search keypad"
+    },
+    {
+     "call": "find digits to unlock the shop’s back door"
+    },
+    {
+     "echo": "Rear entrance PIN: 6824"
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- Rear entrance PIN: 6824",
+  "question_word": "keypad",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "digits to unlock the shop’s back door"
+ }
+}

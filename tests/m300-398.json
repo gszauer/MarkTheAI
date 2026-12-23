@@ -1,0 +1,165 @@
+{
+ "id": "m300-398",
+ "seed": 1524927709,
+ "now": "2026-10-12T07:50",
+ "plan": {
+  "trap": "messy-whitespace",
+  "voice": "typos",
+  "start_files": 5,
+  "length": 3,
+  "n_steps": 2,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "gift-ideas",
+   "meal-ideas",
+   "medication",
+   "reading-sessions"
+  ]
+ },
+ "files": {
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-09-23 | misc parts from the auto store | 245.00 |\n| 2026-09-23 | air for the tires | 550.50 |\n| 2026-09-24 | misc parts from the auto store | 162.50 |\n| 2026-09-25 | fill-up | 866.50 |\n| 2026-09-26 | gas and a squeegee | 355.50 |\n| 2026-09-28 | gas at the warehouse club | 315.00 |\n| 2026-09-30 | fill-up at night | 642.00 |\n| 2026-10-01 | coin vacuum at the station | 719.50 |\n| 2026-10-01 | air for the tires | 12.00 |\n| 2026-10-02 | fill-up near the highway | 556.50 |\n| 2026-10-03 | fill-up at the rest area | 274.50 |\n| 2026-10-04 | fill-up at the usual station | 897.50 |\n| 2026-10-05 | gas near the airport | 791.00 |\n| 2026-10-05 | gas for the borrowed truck | 361.50 |\n| 2026-10-06 | fill-up in the next town over | 508.50 |\n| 2026-10-06 | gas with the rewards discount | 390.00 |\n| 2026-10-07 | coin vacuum at the station | 326.50 |\n| 2026-10-08 | fill-up with prices up again | 174.50 |\n| 2026-10-08 | gas on the reservation | 517.50 |\n| 2026-10-09 | fluids topped up at home | 501.50 |\n| 2026-10-09 | fill-up | 512.50 |\n| 2026-10-11 | gas after the weekend drive | 125.00 |",
+  "gift-list.md": "# Gift list\nRunning list of gift ideas for upcoming occasions.\n\n## Experiences\n- [x] yo-yo\n- [x] coffee mug\n- [ ] stuffed bear\n- [ ] wind chimes\n- [ ] potted orchid\n- [ ] multi-tool\n\n## Stocking stuffers\n- [ ] magnet set\n- [ ] crossword book\n- [x] mittens\n- [ ] coloring book\n- [ ] bookmark\n- [ ] birdhouse\n\n## Kids\n- [x] jump rope\n- [ ] doormat\n- [ ] jar of local honey\n- [ ] sunglasses\n- [ ] handwritten letter\n- [x] lip gloss\n\n## Splurges\n- [ ] throw pillow\n- [x] oven mitts\n- [ ] flashlight\n- [ ] cozy sweater\n- [x] hand cream",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n- [x] black-eyed peas and ham hocks  \n- [x] grilled cheese and tomato soup\n\n- [ ] bean and cheese nachos\n- [ ] chicken and waffles",
+  "meds.md": "# Meds\nMedications and supplements as I take them.\n\n## 2026-09-29\n- dose before the appointment\n\n## 2026-09-30\n- morning meds on schedule\n- meds before leaving for work\n- late-night dose\n\n## 2026-10-01\n- weekend dose after sleeping in\n\n## 2026-10-03\n- dose before the appointment\n\n## 2026-10-04\n- pill with yogurt\n- tablet with dinner\n\n## 2026-10-06\n- pills with toast\n- pills after the shower\n\n## 2026-10-07\n- dose before the appointment\n- last dose of the pack\n\n## 2026-10-08\n- meds before leaving for work\n\n## 2026-10-10\n- usual pills but early\n\n## 2026-10-11\n- morning pills",
+  "reading-journal.md": "# Reading journal\nNotes on what I read each day.\n\n- 2026-10-10 6:25 PM: chapter on the couch\n- 2026-10-10 8:45 PM: lunch-hour pages\n- 2026-10-11 10:25 AM: late-night pages\n- 2026-10-11 10:25 PM: reading on the back steps\n- 2026-10-11 10:55 PM: few pages before sleep"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-12T07:50",
+   "block": "untick-item",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "typos",
+   "intent": "This meal is marked as done on the user's meal ideas list, but it is not done after all: grilled cheese and tomato soup. It should go back to not done, and stay on the list. They refer to the file meal-ideas.md.",
+   "include": [
+    "grilled cheese",
+    "meal-ideas.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "In meal-ideas.md, mark grilled cheese and tomato soup as not done agian. Leav it on the list.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is no longer ticked",
+     "w": 3,
+     "file": "meal-ideas.md",
+     "item": [
+      "grilled cheese"
+     ],
+     "state": false
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of meal-ideas.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "meal-ideas.md",
+     "drop": [
+      [
+       "grilled cheese"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "meal-ideas.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read meal-ideas.md 5-5"
+    },
+    {
+     "call": "replace meal-ideas.md 5-5",
+     "body": "- [ ] grilled cheese and tomato soup"
+    },
+    {
+     "echo": "Unticked in your meal ideas: grilled cheese and tomato soup."
+    }
+   ],
+   "plain": "This one isn't done after all on meal-ideas.md: grilled cheese and tomato soup.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-12T08:27",
+   "block": "delete-this",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "typos",
+   "intent": "Right after the last request, which was about one file, the user wants that whole file deleted for good. They point at it with the words 'this file' or 'that file'.",
+   "include": [],
+   "avoid": [
+    "meal-ideas.md"
+   ],
+   "fixed": false,
+   "text": "Delete this file.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "meal-ideas.md is gone",
+     "w": 3,
+     "file": "meal-ideas.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "meal-ideas.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "delete meal-ideas.md"
+    },
+    {
+     "echo": "Deleted meal-ideas.md."
+    }
+   ],
+   "plain": "Delete this file.",
+   "worded": false
+  }
+ ]
+}

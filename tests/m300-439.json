@@ -1,0 +1,81 @@
+{
+ "id": "m300-439",
+ "now": "2027-10-20T08:41",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "ml",
+   "asked": "millilitres"
+  },
+  "person": "a park ranger in the hills",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "creek-samples.md": "# Creek clarity checks\nThis is my log of water collected for clarity checks at Alder Fold Park.\n\n- 2027-10-03: Took a 240 ml sample below the footbridge.\n- 2027-10-06: Took a 225 ml sample at the willow bend.\n- 2027-10-08: Cleared wet leaves off the steps by the footbridge.\n- 2027-10-09: Took a 260 ml sample by the old sheep ford.\n- 2027-10-12: Took a 245 ml sample at the willow bend.\n- 2027-10-15: Took a 280 ml sample below the footbridge.\n- 2027-10-17: Told Niall the ford sign had come loose.\n- 2027-10-19: Took a 250 ml sample by the old sheep ford.",
+  "mums-birthday.md": "# Mum's birthday\nThings to sort out before Mum comes over to my cottage in Tarn End.\n\n- Ask Leah to pick up a lemon cake from the bakery.\n- Bring the folding chairs in from the shed.\n- Find the photo of Mum and Aunt Jean at the fell show.\n- Put fresh batteries in the kitchen radio."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-20T08:41",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "What's my total sample volume so far, in millilitres?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 1,500 millilitres",
+     "w": 3,
+     "has": [
+      [
+       "1,500",
+       "1500"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search sample"
+    },
+    {
+     "call": "calc 240 + 225 + 260 + 245 + 280 + 250"
+    },
+    {
+     "echo": "1,500 millilitres so far."
+    }
+   ]
+  }
+ ]
+}

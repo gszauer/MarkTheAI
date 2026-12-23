@@ -1,0 +1,80 @@
+{
+ "id": "m300-442",
+ "now": "2027-09-28T14:44",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "cm",
+   "asked": "centimetres"
+  },
+  "person": "a bus mechanic in a suburb",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "depot-trim.md": "# Depot cutting log\nI keep track of the rubber edging I cut for jobs at the Coburg bus depot.\n\n- 2027-09-06: Cut 42 cm of trim for the battery hatch.\n- 2027-09-08: Cut 68 cm of trim for the luggage bay lip.\n- 2027-09-09: Left the shop keys with Priya at the front desk.\n- 2027-09-13: Cut 35 cm of trim for the panel below the driver's seat.\n- 2027-09-16: Cut 91 cm of trim for the rear service hatch.\n- 2027-09-20: Moved the spare work lamp to the wash bay.\n- 2027-09-23: Cut 54 cm of trim for the fuse box cover.\n- 2027-09-27: Cut 76 cm of trim for the heater access panel.",
+  "lunch-at-mums.md": "# Lunch at Mum's\nMy notes for Sunday lunch at Mum's place in Pascoe Vale.\n\n- Mum's making lemon chicken.\n- Pick up a loaf from the bakery on Bell Street.\n- Ask Priya if she still has my big salad bowl.\n- Bring the old beach photos for Uncle Vic."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-28T14:44",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How much trim have I cut so far, in centimetres?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 366 centimetres",
+     "w": 3,
+     "has": [
+      [
+       "366"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search trim"
+    },
+    {
+     "call": "calc 42 + 68 + 35 + 91 + 54 + 76"
+    },
+    {
+     "echo": "366 centimetres so far."
+    }
+   ]
+  }
+ ]
+}

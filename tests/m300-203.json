@@ -1,0 +1,661 @@
+{
+ "id": "m300-203",
+ "seed": 1631155672,
+ "now": "2026-08-09T08:17",
+ "plan": {
+  "trap": "already-saved",
+  "voice": "second-language",
+  "start_files": 5,
+  "length": 500,
+  "n_steps": 8,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "errands",
+   "medication",
+   "packing",
+   "reading-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-08-10 9:35 AM: rescheduled standing meeting\n- 2026-08-11 3:45 PM: friend coming over\n- 2026-08-12 4:00 PM: prescription pickup\n- 2026-08-13 5:30 PM: meeting at work\n- 2026-08-14 10:25 AM: visit to the office downtown\n- 2026-08-15 10:55 AM: stop by the bank\n- 2026-08-20 12:30 PM: grocery pickup window\n- 2026-08-22 1:05 PM: drop-in hours at the office\n- 2026-08-24 2:45 PM: catch-up call\n- 2026-08-29 6:45 PM: early dismissal day\n- 2026-08-31 3:00 PM: movie with the kids\n- 2026-09-05 6:25 PM: visit with the neighbors\n- 2026-09-06 12:45 PM: package pickup at the counter\n- 2026-09-11 9:05 AM: lunch with a friend\n- 2026-09-12 5:45 PM: grocery pickup window\n- 2026-10-03 11:40 AM: coffee with an old roommate",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2026-07-16 | calendar cleanup | 0.5 |\n| 2026-07-17 | filing and paperwork | 8.0 |\n| 2026-07-17 | miscellaneous requests | 6.0 |\n| 2026-07-18 | to-do list triage | 7.0 |\n| 2026-07-18 | help for a coworker | 4.5 |\n| 2026-07-19 | errands for the office | 5.5 |\n| 2026-07-20 | routine tasks on the late shift | 1.5 |\n| 2026-07-21 | sorting the mail | 6.0 |\n| 2026-07-21 | small fixes | 1.5 |\n| 2026-07-22 | timesheet and mileage | 1.5 |\n| 2026-07-22 | errands for the office | 2.0 |\n| 2026-07-23 | wrap-up and notes for the next shift | 2.5 |\n| 2026-07-25 | voicemail and callbacks | 1.5 |\n| 2026-07-25 | training a new coworker | 1.0 |\n| 2026-07-26 | loading and unloading | 2.5 |\n| 2026-07-26 | to-do list triage | 6.0 |\n| 2026-07-28 | catch-up after time off | 7.5 |\n| 2026-07-28 | loading and unloading | 6.0 |\n| 2026-07-29 | admin odds and ends | 0.5 |\n| 2026-07-30 | loading and unloading | 1.5 |\n| 2026-07-31 | sorting the mail | 7.5 |\n| 2026-08-01 | small jobs while waiting on parts | 4.0 |\n| 2026-08-03 | one-on-one with my boss | 2.5 |\n| 2026-08-03 | email catch-up | 3.5 |\n| 2026-08-04 | prep for the week | 8.0 |\n| 2026-08-06 | catch-up after time off | 6.0 |\n| 2026-08-07 | errands between jobs | 7.5 |\n| 2026-08-08 | travel to the job site | 6.0 |\n| 2026-08-08 | notes from the weekly sync | 6.5 |\n| 2026-08-09 | lesson plans for the fractions unit | 8.0 |\n| 2026-08-09 | truck route planning | 4.0 |\n| 2026-08-09 | catering order for the retirement party | 5.0 |",
+  "med-tracker.md": "# Med tracker\nTracker for doses, one line each.\n\n- 2025-08-26 4:55 PM: dose before bed\n- 2025-08-27 11:50 AM: weekend dose after sleeping in\n- 2025-08-28 7:05 AM: evening pills\n- 2025-08-28 10:30 AM: chewable after lunch\n- 2025-08-28 11:00 AM: daily capsule\n- 2025-08-28 11:30 AM: dose at the airport\n- 2025-08-28 3:20 PM: late dose after forgetting\n- 2025-08-28 8:30 PM: bedtime dose\n- 2025-08-28 10:00 PM: usual pills but early\n- 2025-08-30 3:10 PM: half dose by mistake\n- 2025-08-31 10:55 AM: half dose by mistake\n- 2025-08-31 3:50 PM: meds on the road\n- 2025-08-31 7:30 PM: usual meds with dinner\n- 2025-08-31 10:10 PM: dose with a full glass of water\n- 2025-08-31 10:50 PM: supplement with a snack\n- 2025-09-01 2:35 PM: early dose before the gym\n- 2025-09-01 5:20 PM: dose when the alarm went off\n- 2025-09-02 8:15 AM: late dose after forgetting\n- 2025-09-02 9:40 PM: evening meds an hour late\n- 2025-09-04 5:35 PM: dose after brushing teeth\n- 2025-09-05 9:20 AM: pill with yogurt\n- 2025-09-06 5:40 PM: last dose of the pack\n- 2025-09-07 6:20 PM: dose before bed\n- 2025-09-07 9:30 PM: morning pills\n- 2025-09-09 4:45 PM: dose when the alarm went off\n- 2025-09-10 4:25 PM: travel-day pills\n- 2025-09-10 10:55 PM: dose taken with milk\n- 2025-09-11 6:10 PM: late dose after forgetting\n- 2025-09-11 10:25 PM: chewable after lunch\n- 2025-09-13 9:35 PM: vitamins with lunch\n- 2025-09-14 8:10 PM: afternoon dose\n- 2025-09-15 7:00 AM: vitamins with lunch\n- 2025-09-15 8:50 AM: late dose after forgetting\n- 2025-09-15 12:50 PM: morning meds on schedule\n- 2025-09-16 6:55 AM: morning dose with food\n- 2025-09-16 2:50 PM: afternoon dose\n- 2025-09-17 3:15 PM: pills with a snack\n- 2025-09-18 2:50 PM: meds at the office\n- 2025-09-19 6:05 AM: pills with toast\n- 2025-09-19 12:15 PM: bedtime dose\n- 2025-09-19 1:00 PM: pills with toast\n- 2025-09-19 3:10 PM: dose after brushing teeth\n- 2025-09-21 11:45 AM: first dose from the new bottle\n- 2025-09-21 8:35 PM: regular prescription in the morning\n- 2025-09-22 8:35 AM: regular prescription in the morning\n- 2025-09-22 12:00 PM: dose at the airport\n- 2025-09-22 12:55 PM: afternoon dose\n- 2025-09-22 3:25 PM: dose after brushing teeth\n- 2025-09-24 12:00 PM: dose before bed\n- 2025-09-25 12:55 PM: second dose of the day\n- 2025-09-25 2:40 PM: half dose by mistake\n- 2025-09-25 4:30 PM: first dose from the new bottle\n- 2025-09-26 1:30 PM: half dose by mistake\n- 2025-09-26 8:20 PM: meds before leaving for work\n- 2025-09-26 8:40 PM: dose with a full glass of water\n- 2025-09-27 10:05 AM: evening meds an hour late\n- 2025-09-27 10:20 AM: dose at the airport\n- 2025-09-27 4:05 PM: morning meds on schedule\n- 2025-09-28 10:40 AM: morning pills\n- 2025-09-28 9:05 PM: dose taken with milk\n- 2025-09-29 7:55 AM: regular prescription in the evening\n- 2025-09-30 1:45 PM: pill with yogurt\n- 2025-09-30 5:20 PM: morning dose with food\n- 2025-10-01 4:50 PM: chewable after lunch\n- 2025-10-02 9:35 AM: regular prescription in the evening\n- 2025-10-03 9:10 AM: daily capsule\n- 2025-10-03 5:10 PM: dose before the appointment\n- 2025-10-04 7:10 AM: early dose before the gym\n- 2025-10-06 7:00 AM: everything taken on time\n- 2025-10-08 9:10 PM: usual meds with dinner\n- 2025-10-09 3:30 PM: dose at the airport\n- 2025-10-09 3:40 PM: noon dose\n- 2025-10-09 6:10 PM: pills after the shower\n- 2025-10-10 7:20 AM: regular prescription in the evening\n- 2025-10-10 7:25 AM: usual supplements\n- 2025-10-10 2:55 PM: dose when the alarm went off\n- 2025-10-10 5:50 PM: first dose from the new bottle\n- 2025-10-11 9:15 AM: dose after brushing teeth\n- 2025-10-11 6:25 PM: early dose before the gym\n- 2025-10-11 9:15 PM: regular prescription in the evening\n- 2025-10-13 8:15 PM: usual pills but early\n- 2025-10-14 6:00 AM: weekend dose after sleeping in\n- 2025-10-14 1:05 PM: morning dose with food\n- 2025-10-14 3:10 PM: chewable after lunch\n- 2025-10-15 3:05 PM: meds before leaving for work\n- 2025-10-17 4:35 PM: afternoon dose\n- 2025-10-18 6:30 PM: noon dose\n- 2025-10-19 11:00 AM: vitamins with lunch\n- 2025-10-21 4:55 PM: dose when the alarm went off\n- 2025-10-23 11:00 AM: dose before bed\n- 2025-10-23 1:25 PM: evening meds an hour late\n- 2025-10-23 3:45 PM: pills at the kitchen counter\n- 2025-10-24 9:50 AM: early dose before the gym\n- 2025-10-24 10:20 PM: evening pills\n- 2025-10-25 7:10 AM: supplement with a snack\n- 2025-10-25 11:15 AM: morning pills\n- 2025-10-25 7:50 PM: pills after the shower\n- 2025-10-26 1:25 PM: chewable after lunch\n- 2025-10-28 1:25 PM: first dose from the new bottle\n- 2025-10-28 10:00 PM: usual supplements\n- 2025-10-30 3:25 PM: second dose of the day\n- 2025-10-30 4:40 PM: tablet with dinner\n- 2025-11-01 4:40 PM: usual pills but early\n- 2025-11-03 10:40 AM: dose before bed\n- 2025-11-04 3:30 PM: pills with toast\n- 2025-11-05 3:20 PM: pills at the kitchen counter\n- 2025-11-05 7:20 PM: dose taken with milk\n- 2025-11-07 8:10 AM: regular prescription in the morning\n- 2025-11-08 1:15 PM: pill with yogurt\n- 2025-11-09 2:10 PM: pills with toast\n- 2025-11-10 7:50 AM: first dose from the new bottle\n- 2025-11-10 9:35 AM: daily capsule\n- 2025-11-11 2:05 PM: evening pills\n- 2025-11-12 11:25 AM: daily capsule\n- 2025-11-12 5:05 PM: regular prescription in the evening\n- 2025-11-12 9:10 PM: regular prescription in the evening\n- 2025-11-13 7:25 AM: pills from the weekly organizer\n- 2025-11-14 11:55 AM: evening meds an hour late\n- 2025-11-15 5:05 PM: pills from the weekly organizer\n- 2025-11-16 3:20 PM: afternoon dose\n- 2025-11-16 4:55 PM: dose before the appointment\n- 2025-11-16 7:15 PM: evening pills\n- 2025-11-17 6:15 PM: usual supplements\n- 2025-11-18 1:00 PM: first dose from the new bottle\n- 2025-11-19 6:40 AM: pills from the weekly organizer\n- 2025-11-19 6:55 AM: meds before leaving for work\n- 2025-11-19 8:10 AM: dose when the alarm went off\n- 2025-11-19 11:05 AM: daily capsule\n- 2025-11-19 1:00 PM: morning dose with food\n- 2025-11-19 6:25 PM: pills with toast\n- 2025-11-20 11:15 AM: vitamins with lunch\n- 2025-11-22 7:25 PM: morning dose with food\n- 2025-11-23 10:05 AM: early dose before the gym\n- 2025-11-23 6:35 PM: meds before leaving for work\n- 2025-11-23 9:40 PM: late-night dose\n- 2025-11-24 8:55 AM: bedtime dose\n- 2025-11-24 12:00 PM: first dose from the new bottle\n- 2025-11-25 3:20 PM: vitamins with lunch\n- 2025-11-26 7:35 AM: chewable after lunch\n- 2025-11-26 2:30 PM: morning pills\n- 2025-11-26 3:05 PM: evening meds an hour late\n- 2025-11-27 4:35 PM: dose when the alarm went off\n- 2025-11-28 2:50 PM: evening meds an hour late\n- 2025-11-28 4:45 PM: travel-day pills\n- 2025-11-29 1:40 PM: usual supplements\n- 2025-11-30 6:05 PM: everything taken on time\n- 2025-12-01 12:40 PM: second dose of the day\n- 2025-12-02 3:55 PM: first dose from the new bottle\n- 2025-12-04 8:25 PM: chewable after lunch\n- 2025-12-06 12:15 PM: travel-day pills\n- 2025-12-08 8:25 PM: meds at the office\n- 2025-12-09 6:25 AM: pills at the kitchen counter\n- 2025-12-11 8:45 AM: tablet with dinner\n- 2025-12-11 9:05 AM: evening pills\n- 2025-12-12 10:30 PM: evening pills\n- 2025-12-13 7:25 AM: pills with a snack\n- 2025-12-13 11:05 AM: tablet with dinner\n- 2025-12-13 11:20 AM: daily capsule\n- 2025-12-13 4:00 PM: pills after the shower\n- 2025-12-13 9:45 PM: dose after brushing teeth\n- 2025-12-15 10:10 AM: dose with a full glass of water\n- 2025-12-15 10:25 AM: pill with yogurt\n- 2025-12-15 10:40 AM: regular prescription in the evening\n- 2025-12-15 10:10 PM: regular prescription in the morning\n- 2025-12-16 11:55 AM: late dose after forgetting\n- 2025-12-17 2:40 PM: vitamins with lunch\n- 2025-12-19 10:50 PM: evening pills\n- 2025-12-20 10:30 AM: pills after the shower\n- 2025-12-20 12:10 PM: dose before bed\n- 2025-12-20 8:00 PM: dose taken with milk\n- 2025-12-21 9:55 AM: meds on the road\n- 2025-12-21 8:50 PM: first dose from the new bottle\n- 2025-12-22 9:20 PM: pills with a snack\n- 2025-12-23 8:25 PM: tablet with dinner\n- 2025-12-24 7:25 AM: usual dose and nothing new\n- 2025-12-24 8:00 PM: pills from the weekly organizer\n- 2025-12-25 1:40 PM: weekend dose after sleeping in\n- 2025-12-26 7:40 AM: morning dose with food\n- 2025-12-26 10:20 AM: meds at the office\n- 2025-12-28 6:55 AM: weekend dose after sleeping in\n- 2025-12-29 8:05 AM: meds before leaving for work\n- 2025-12-29 4:20 PM: evening meds an hour late\n- 2025-12-29 8:05 PM: bedtime dose\n- 2025-12-30 10:40 AM: vitamins with lunch\n- 2025-12-30 1:25 PM: pills from the weekly organizer\n- 2025-12-30 6:30 PM: chewable after lunch\n- 2025-12-30 7:15 PM: dose at the airport\n- 2026-01-01 11:45 AM: afternoon dose\n- 2026-01-01 10:00 PM: early dose before the gym\n- 2026-01-03 10:45 PM: dose when the alarm went off\n- 2026-01-04 10:25 PM: usual meds with dinner\n- 2026-01-05 6:15 AM: bedtime dose\n- 2026-01-05 12:25 PM: chewable after lunch\n- 2026-01-05 1:10 PM: dose when the alarm went off\n- 2026-01-06 5:00 PM: morning pills\n- 2026-01-06 8:55 PM: second dose of the day\n- 2026-01-07 9:55 AM: daily capsule\n- 2026-01-07 9:25 PM: late-night dose\n- 2026-01-08 9:35 AM: usual supplements\n- 2026-01-10 10:15 AM: dose when the alarm went off\n- 2026-01-11 8:20 AM: morning dose with food\n- 2026-01-11 3:20 PM: everything taken on time\n- 2026-01-11 8:15 PM: travel-day pills\n- 2026-01-12 4:10 PM: morning dose with food\n- 2026-01-14 2:00 PM: travel-day pills\n- 2026-01-15 6:40 AM: pill with yogurt\n- 2026-01-16 5:05 PM: first dose from the new bottle\n- 2026-01-16 6:00 PM: morning dose with food\n- 2026-01-16 6:25 PM: vitamins with lunch\n- 2026-01-17 11:40 AM: weekend dose after sleeping in\n- 2026-01-17 3:05 PM: dose before the appointment\n- 2026-01-19 12:15 PM: half dose by mistake\n- 2026-01-20 12:35 PM: evening pills\n- 2026-01-20 5:00 PM: pills at the kitchen counter\n- 2026-01-21 6:05 AM: late dose after forgetting\n- 2026-01-21 7:10 AM: bedtime dose\n- 2026-01-21 11:20 AM: dose at the airport\n- 2026-01-22 8:20 AM: half dose by mistake\n- 2026-01-23 1:05 PM: usual meds with dinner\n- 2026-01-24 2:05 PM: dose with a full glass of water\n- 2026-01-24 10:10 PM: meds before leaving for work\n- 2026-01-25 8:25 AM: evening meds an hour late\n- 2026-01-25 12:40 PM: meds before leaving for work\n- 2026-01-26 6:30 AM: bedtime dose\n- 2026-01-26 3:30 PM: pills from the weekly organizer\n- 2026-01-27 4:20 PM: evening meds an hour late\n- 2026-01-27 9:20 PM: usual supplements\n- 2026-01-28 9:00 AM: chewable after lunch\n- 2026-01-28 2:05 PM: morning meds on schedule\n- 2026-01-30 7:55 PM: dose with a full glass of water\n- 2026-01-30 9:55 PM: morning meds on schedule\n- 2026-01-31 4:15 PM: last dose of the pack\n- 2026-02-02 6:50 PM: dose when the alarm went off\n- 2026-02-03 1:10 PM: last dose of the pack\n- 2026-02-05 10:55 PM: pills from the weekly organizer\n- 2026-02-06 7:30 AM: usual dose and nothing new\n- 2026-02-06 10:20 PM: regular prescription in the morning\n- 2026-02-07 2:20 PM: meds before leaving for work\n- 2026-02-08 9:50 AM: daily capsule\n- 2026-02-10 6:10 AM: early dose before the gym\n- 2026-02-10 5:35 PM: pills at the kitchen counter\n- 2026-02-11 7:20 PM: late-night dose\n- 2026-02-12 12:00 PM: morning pills\n- 2026-02-12 1:50 PM: chewable after lunch\n- 2026-02-14 8:55 PM: meds before leaving for work\n- 2026-02-15 8:10 AM: supplement with a snack\n- 2026-02-15 7:40 PM: dose at the airport\n- 2026-02-15 9:40 PM: chewable after lunch\n- 2026-02-16 2:15 PM: late dose after forgetting\n- 2026-02-17 1:10 PM: evening pills\n- 2026-02-17 2:20 PM: meds at the office\n- 2026-02-19 6:35 PM: chewable after lunch\n- 2026-02-21 6:05 AM: usual supplements\n- 2026-02-22 10:45 PM: morning pills\n- 2026-02-23 7:45 AM: second dose of the day\n- 2026-02-23 4:10 PM: dose when the alarm went off\n- 2026-02-23 4:50 PM: early dose before the gym\n- 2026-02-24 6:15 AM: weekend dose after sleeping in\n- 2026-02-24 10:05 PM: pills at the kitchen counter\n- 2026-02-25 1:55 PM: pills with toast\n- 2026-02-26 9:55 AM: pills with toast\n- 2026-02-26 12:25 PM: regular prescription in the evening\n- 2026-02-26 8:35 PM: first dose from the new bottle\n- 2026-02-26 9:10 PM: vitamins with lunch\n- 2026-02-27 7:40 AM: regular prescription in the evening\n- 2026-02-27 10:30 AM: dose with a full glass of water\n- 2026-02-27 10:55 AM: regular prescription in the evening\n- 2026-03-01 8:20 AM: supplement with a snack\n- 2026-03-01 5:20 PM: pills with toast\n- 2026-03-03 1:30 PM: dose before bed\n- 2026-03-05 6:25 PM: noon dose\n- 2026-03-05 7:40 PM: usual dose and nothing new\n- 2026-03-07 12:05 PM: travel-day pills\n- 2026-03-07 12:55 PM: dose before the appointment\n- 2026-03-07 1:00 PM: pills with a snack\n- 2026-03-07 4:55 PM: bedtime dose\n- 2026-03-07 6:25 PM: usual dose and nothing new\n- 2026-03-07 7:05 PM: morning dose with food\n- 2026-03-08 1:50 PM: tablet with dinner\n- 2026-03-09 12:45 PM: usual meds with dinner\n- 2026-03-10 1:50 PM: first dose from the new bottle\n- 2026-03-11 7:30 AM: everything taken on time\n- 2026-03-11 10:55 AM: second dose of the day\n- 2026-03-12 3:10 PM: morning meds on schedule\n- 2026-03-13 3:25 PM: usual dose and nothing new\n- 2026-03-15 10:10 AM: dose before bed\n- 2026-03-15 11:20 AM: afternoon dose\n- 2026-03-15 12:05 PM: vitamins with lunch\n- 2026-03-16 9:50 PM: supplement with a snack\n- 2026-03-17 8:50 AM: daily capsule\n- 2026-03-18 9:15 PM: vitamins with lunch\n- 2026-03-19 6:00 AM: evening meds an hour late\n- 2026-03-19 7:30 AM: usual pills but early\n- 2026-03-19 12:00 PM: late dose after forgetting\n- 2026-03-19 1:50 PM: usual meds with dinner\n- 2026-03-19 4:55 PM: dose after brushing teeth\n- 2026-03-19 6:15 PM: afternoon dose\n- 2026-03-19 8:20 PM: pill with yogurt\n- 2026-03-19 8:40 PM: second dose of the day\n- 2026-03-19 9:35 PM: morning meds on schedule\n- 2026-03-20 6:30 AM: evening meds an hour late\n- 2026-03-20 7:05 AM: pills from the weekly organizer\n- 2026-03-20 7:20 AM: early dose before the gym\n- 2026-03-21 12:05 PM: meds on the road\n- 2026-03-22 10:05 AM: morning pills\n- 2026-03-22 7:55 PM: meds at the office\n- 2026-03-23 5:30 PM: weekend dose after sleeping in\n- 2026-03-24 8:35 PM: usual supplements\n- 2026-03-26 10:30 AM: meds on the road\n- 2026-03-26 1:15 PM: dose before the appointment\n- 2026-03-27 11:15 AM: vitamins with lunch\n- 2026-03-28 11:50 AM: weekend dose after sleeping in\n- 2026-03-28 12:30 PM: dose after brushing teeth\n- 2026-03-28 5:55 PM: usual supplements\n- 2026-03-28 6:30 PM: weekend dose after sleeping in\n- 2026-03-29 8:55 PM: pills with a snack\n- 2026-03-31 7:40 AM: everything taken on time\n- 2026-04-01 6:45 AM: weekend dose after sleeping in\n- 2026-04-03 12:35 PM: dose when the alarm went off\n- 2026-04-03 4:20 PM: daily capsule\n- 2026-04-03 6:35 PM: morning pills\n- 2026-04-03 7:05 PM: chewable after lunch\n- 2026-04-04 6:40 PM: late dose after forgetting\n- 2026-04-04 9:00 PM: meds at the office\n- 2026-04-06 6:45 AM: weekend dose after sleeping in\n- 2026-04-06 10:40 AM: late dose after forgetting\n- 2026-04-06 9:15 PM: half dose by mistake\n- 2026-04-07 10:10 AM: weekend dose after sleeping in\n- 2026-04-07 12:40 PM: last dose of the pack\n- 2026-04-09 6:45 AM: bedtime dose\n- 2026-04-09 10:35 AM: travel-day pills\n- 2026-04-10 9:05 PM: late dose after forgetting\n- 2026-04-11 11:00 AM: morning dose with food\n- 2026-04-12 6:10 AM: last dose of the pack\n- 2026-04-13 7:55 AM: regular prescription in the morning\n- 2026-04-14 8:45 AM: morning meds on schedule\n- 2026-04-14 4:05 PM: usual dose and nothing new\n- 2026-04-14 8:05 PM: morning pills\n- 2026-04-15 9:35 AM: afternoon dose\n- 2026-04-17 5:35 PM: pills with toast\n- 2026-04-18 1:00 PM: travel-day pills\n- 2026-04-20 11:40 AM: late-night dose\n- 2026-04-20 1:35 PM: meds before leaving for work\n- 2026-04-20 6:50 PM: early dose before the gym\n- 2026-04-21 12:35 PM: dose after brushing teeth\n- 2026-04-21 2:40 PM: dose taken with milk\n- 2026-04-21 5:05 PM: second dose of the day\n- 2026-04-21 6:20 PM: dose before bed\n- 2026-04-22 1:25 PM: chewable after lunch\n- 2026-04-22 5:40 PM: usual supplements\n- 2026-04-23 9:25 PM: evening pills\n- 2026-04-24 8:55 PM: pills after the shower\n- 2026-04-25 7:25 PM: dose when the alarm went off\n- 2026-04-26 2:35 PM: usual dose and nothing new\n- 2026-04-27 9:30 PM: usual meds with dinner\n- 2026-04-27 10:50 PM: vitamins with lunch\n- 2026-04-28 8:45 AM: meds on the road\n- 2026-04-28 10:25 AM: vitamins with lunch\n- 2026-04-28 8:55 PM: pills at the kitchen counter\n- 2026-04-29 10:05 AM: usual pills but early\n- 2026-04-30 12:25 PM: pills with a snack\n- 2026-05-01 12:40 PM: noon dose\n- 2026-05-02 12:25 PM: pills with toast\n- 2026-05-03 7:25 AM: travel-day pills\n- 2026-05-03 10:15 AM: bedtime dose\n- 2026-05-05 12:15 PM: regular prescription in the morning\n- 2026-05-05 2:50 PM: dose at the airport\n- 2026-05-05 2:50 PM: dose with a full glass of water\n- 2026-05-06 3:45 PM: pills with toast\n- 2026-05-07 8:20 PM: half dose by mistake\n- 2026-05-08 7:05 PM: bedtime dose\n- 2026-05-09 10:45 AM: bedtime dose\n- 2026-05-09 6:45 PM: usual pills but early\n- 2026-05-09 9:40 PM: last dose of the pack\n- 2026-05-10 10:05 PM: dose when the alarm went off\n- 2026-05-11 8:15 AM: second dose of the day\n- 2026-05-11 10:10 AM: everything taken on time\n- 2026-05-12 12:50 PM: early dose before the gym\n- 2026-05-14 11:50 AM: dose before the appointment\n- 2026-05-14 10:20 PM: morning pills\n- 2026-05-15 8:00 PM: pills after the shower\n- 2026-05-17 12:25 PM: dose when the alarm went off\n- 2026-05-17 4:50 PM: pills after the shower\n- 2026-05-17 5:45 PM: noon dose\n- 2026-05-19 9:35 PM: dose taken with milk\n- 2026-05-20 9:45 AM: dose before the appointment\n- 2026-05-20 3:25 PM: evening pills\n- 2026-05-20 6:30 PM: meds on the road\n- 2026-05-21 4:05 PM: dose before bed\n- 2026-05-22 4:00 PM: second dose of the day\n- 2026-05-23 5:45 PM: travel-day pills\n- 2026-05-25 7:15 AM: morning dose with food\n- 2026-05-25 8:00 AM: chewable after lunch\n- 2026-05-25 9:20 AM: pills from the weekly organizer\n- 2026-05-25 12:05 PM: morning meds on schedule\n- 2026-05-25 3:45 PM: dose when the alarm went off\n- 2026-05-27 9:25 AM: dose taken with milk\n- 2026-05-28 10:50 PM: pills at the kitchen counter\n- 2026-05-30 9:05 PM: morning pills\n- 2026-05-31 3:00 PM: afternoon dose\n- 2026-05-31 9:10 PM: pills at the kitchen counter\n- 2026-06-01 7:15 AM: pills with a snack\n- 2026-06-03 8:00 PM: meds before leaving for work\n- 2026-06-04 11:10 AM: usual dose and nothing new\n- 2026-06-04 6:00 PM: late dose after forgetting\n- 2026-06-05 6:20 AM: pills with toast\n- 2026-06-07 6:20 PM: pills from the weekly organizer\n- 2026-06-09 5:30 PM: afternoon dose\n- 2026-06-10 1:55 PM: weekend dose after sleeping in\n- 2026-06-10 9:20 PM: regular prescription in the morning\n- 2026-06-11 9:40 PM: early dose before the gym\n- 2026-06-12 6:50 AM: usual pills but early\n- 2026-06-12 8:10 PM: chewable after lunch\n- 2026-06-13 2:20 PM: late-night dose\n- 2026-06-14 8:15 AM: evening pills\n- 2026-06-14 2:00 PM: usual dose and nothing new\n- 2026-06-14 6:30 PM: pills with toast\n- 2026-06-15 6:20 AM: morning pills\n- 2026-06-15 2:40 PM: daily capsule\n- 2026-06-15 8:10 PM: dose before bed\n- 2026-06-15 9:20 PM: meds at the office\n- 2026-06-16 6:25 PM: second dose of the day\n- 2026-06-18 6:20 AM: vitamins with lunch\n- 2026-06-18 9:45 AM: usual pills but early\n- 2026-06-18 4:25 PM: everything taken on time\n- 2026-06-18 5:45 PM: second dose of the day\n- 2026-06-19 7:15 PM: morning dose with food\n- 2026-06-20 1:30 PM: weekend dose after sleeping in\n- 2026-06-21 9:40 AM: last dose of the pack\n- 2026-06-22 6:50 AM: first dose from the new bottle\n- 2026-06-22 2:05 PM: pills after the shower\n- 2026-06-22 5:30 PM: dose before bed\n- 2026-06-23 4:50 PM: evening pills\n- 2026-06-23 6:20 PM: chewable after lunch\n- 2026-06-23 7:15 PM: meds before leaving for work\n- 2026-06-23 8:20 PM: first dose from the new bottle\n- 2026-06-24 7:25 AM: second dose of the day\n- 2026-06-24 8:50 AM: evening pills\n- 2026-06-24 1:15 PM: travel-day pills\n- 2026-06-24 8:35 PM: regular prescription in the evening\n- 2026-06-25 8:55 PM: noon dose\n- 2026-06-27 4:35 PM: pills from the weekly organizer\n- 2026-06-27 7:30 PM: dose before bed\n- 2026-06-28 10:00 AM: usual dose and nothing new\n- 2026-06-29 8:55 AM: vitamins with lunch\n- 2026-06-29 11:20 AM: bedtime dose\n- 2026-06-29 7:15 PM: first dose from the new bottle\n- 2026-06-30 10:50 PM: usual pills but early\n- 2026-07-02 6:30 AM: dose after brushing teeth\n- 2026-07-03 10:15 AM: pills with a snack\n- 2026-07-04 10:50 AM: meds on the road\n- 2026-07-06 3:40 PM: regular prescription in the evening\n- 2026-07-08 10:45 PM: pills from the weekly organizer\n- 2026-07-09 11:10 AM: pill with yogurt\n- 2026-07-09 3:35 PM: pill with yogurt\n- 2026-07-10 10:55 PM: usual meds with dinner\n- 2026-07-11 6:00 PM: meds on the road\n- 2026-07-12 1:55 PM: pills at the kitchen counter\n- 2026-07-14 6:55 AM: afternoon dose\n- 2026-07-16 8:40 AM: vitamins with lunch\n- 2026-07-17 6:50 AM: dose before the appointment\n- 2026-07-18 12:55 PM: pills from the weekly organizer\n- 2026-07-18 4:30 PM: meds before leaving for work\n- 2026-07-19 6:20 AM: early dose before the gym\n- 2026-07-19 7:00 AM: meds at the office\n- 2026-07-19 8:10 AM: weekend dose after sleeping in\n- 2026-07-19 12:10 PM: dose before bed\n- 2026-07-19 12:20 PM: morning dose with food\n- 2026-07-19 7:20 PM: evening meds an hour late\n- 2026-07-20 9:30 AM: pills from the weekly organizer\n- 2026-07-20 5:45 PM: half dose by mistake\n- 2026-07-21 2:15 PM: regular prescription in the evening\n- 2026-07-23 2:35 PM: vitamins with lunch\n- 2026-07-25 9:00 PM: travel-day pills\n- 2026-07-26 12:05 PM: morning meds on schedule\n- 2026-07-26 6:20 PM: evening meds an hour late\n- 2026-07-27 8:20 PM: afternoon dose\n- 2026-07-28 6:35 PM: pills from the weekly organizer\n- 2026-07-28 10:25 PM: usual dose and nothing new\n- 2026-07-29 8:30 AM: chewable after lunch\n- 2026-07-29 9:55 AM: daily capsule\n- 2026-07-29 6:05 PM: morning meds on schedule\n- 2026-07-29 6:55 PM: bedtime dose\n- 2026-07-29 8:40 PM: pills from the weekly organizer\n- 2026-07-29 10:35 PM: last dose of the pack\n- 2026-07-30 3:00 PM: vitamins with lunch\n- 2026-07-30 6:20 PM: usual supplements\n- 2026-07-30 8:15 PM: chewable after lunch\n- 2026-07-31 12:50 PM: meds on the road\n- 2026-07-31 1:20 PM: dose before the appointment\n- 2026-08-01 12:05 PM: chewable after lunch\n- 2026-08-01 7:00 PM: evening pills\n- 2026-08-02 8:30 AM: second dose of the day\n- 2026-08-03 6:50 AM: pills at the kitchen counter\n- 2026-08-04 9:00 AM: pills at the kitchen counter\n- 2026-08-04 4:35 PM: pills from the weekly organizer\n- 2026-08-05 10:05 AM: pill with yogurt\n- 2026-08-05 8:25 PM: dose taken with milk\n- 2026-08-06 8:40 PM: pills at the kitchen counter\n- 2026-08-08 11:45 AM: arthritis rub on the knees\n- 2026-08-08 5:25 PM: supplement with a snack\n- 2026-08-09 3:17 AM: wart treatment on the thumb",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n1. guide to home budgeting\n2. history of the county fair\n3. novel about a small-town librarian\n4. thriller set on a cruise ship\n5. memoir of a line cook\n6. short stories about suburban neighbors",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend.\n\n- [ ] 2026-08-29: pick up ice cream\n- [ ] 2026-08-31: pick up kids' snacks\n- [ ] 2026-09-11: pick up Sunday donuts\n- [ ] 2026-08-10: buy dish soap\n- [ ] 2026-08-10: buy batteries\n- [ ] 2026-09-16: drop off mail\n- [ ] 2026-09-11: get newspaper\n- [ ] 2026-08-22: buy cough drops\n- [x] 2026-09-15: stop at the deli\n- [x] 2026-09-04: pick up a pie\n- [ ] 2026-09-04: buy sunscreen\n- [ ] 2026-08-31: get shoelaces\n- [ ] 2026-08-21: return rented tuxedo",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n1. cotton swabs\n2. guidebook\n3. hair ties\n4. wristwatch\n5. t-shirts\n6. picnic blanket\n7. zip-top bags\n8. flying disc\n9. tarp\n10. lantern\n11. windbreaker\n12. pocket knife\n13. face wash\n14. compass\n15. leggings\n16. clothesline\n17. itinerary\n18. snacks for the drive\n19. notebook and pen\n20. slippers\n21. e-reader\n22. toothpaste\n23. house key"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-09T08:17",
+   "block": "log-hours-ago",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "second-language",
+   "intent": "The user had or did this dose 5 hours ago: wart treatment on the thumb. They say \"5 hours ago\" and do not give the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "wart treatment",
+    [
+     "5 hours ago",
+     "five hours ago"
+    ]
+   ],
+   "avoid": [
+    "med-tracker.md"
+   ],
+   "fixed": false,
+   "text": "Outside is so grey today, whole sky like one cloud. I did the wart treatment on the thumb, by the way. It was 5 hours ago, time is going fast.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "med-tracker.md",
+     "has": [
+      "wart treatment"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of med-tracker.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "med-tracker.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "med-tracker.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 5 hours"
+    },
+    {
+     "call": "search wart treatment"
+    },
+    {
+     "echo": "That's already in your med tracker: wart treatment on the thumb, Sunday 2026-08-09 at 3:17 AM."
+    }
+   ],
+   "plain": "I had this 5 hours ago, please log it: wart treatment on the thumb.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-09T08:46",
+   "block": "add-items",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "second-language",
+   "intent": "The user wants three separate items on their packing list: noise-canceling headphones; baseball cap; snorkel and fins. They refer to the file what-to-bring.md.",
+   "include": [
+    "headphones",
+    "baseball cap",
+    "snorkel",
+    "what-to-bring.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "what-to-bring.md needs three more things, each one as separate item: noise-canceling headphones; baseball cap; snorkel and fins.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"headphones\"",
+     "w": 3,
+     "file": "what-to-bring.md",
+     "has": [
+      "headphones"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"baseball cap\"",
+     "w": 3,
+     "file": "what-to-bring.md",
+     "has": [
+      "baseball cap"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"snorkel\"",
+     "w": 3,
+     "file": "what-to-bring.md",
+     "has": [
+      "snorkel"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "what-to-bring.md",
+     "has": [
+      [
+       "headphones",
+       "baseball cap",
+       "snorkel"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of what-to-bring.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "what-to-bring.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "what-to-bring.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append what-to-bring.md",
+     "body": "24. noise-canceling headphones\n25. baseball cap\n26. snorkel and fins"
+    },
+    {
+     "echo": "Added to your what to bring: noise-canceling headphones; baseball cap; snorkel and fins."
+    }
+   ],
+   "plain": "Add these three to what-to-bring.md: noise-canceling headphones; baseball cap; snorkel and fins.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-09T08:57",
+   "block": "percentage",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "second-language",
+   "intent": "The user has a goal of 35 hr (hours) for today, and asks what percent of that goal today's tasks add up to. They state the goal, and none of the entries' numbers. The entries are in the file daily-work.md.",
+   "include": [
+    [
+     "35"
+    ],
+    "today",
+    [
+     "percent",
+     "%"
+    ],
+    "daily-work.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Check please daily-work.md and tell me what percent of my goal for today I reached; goal is 35 hr.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the percentage, about 48.6",
+     "w": 3,
+     "has": [
+      [
+       "48.57142857",
+       "49",
+       "48.6",
+       "48.57",
+       "48.571"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-08-09"
+    },
+    {
+     "call": "calc (8.0 + 4.0 + 5.0) / 35 * 100"
+    },
+    {
+     "echo": "Today's total in your daily work is 17.0 hr, which is 48.6% of 35 hr."
+    }
+   ],
+   "plain": "My goal for today is 35 hr. What percent of that have I reached in daily-work.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-09T09:33",
+   "block": "add-item",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "second-language",
+   "intent": "The user wants this errand on their errand list: return rented tuxedo. It is for 2026-08-21. They refer to the file saturday-errands.md.",
+   "include": [
+    "tuxedo",
+    "2026-08-21",
+    "saturday-errands.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Add to saturday-errands.md this errand: return rented tuxedo, it is for 2026-08-21.",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "saturday-errands.md",
+     "has": [
+      "tuxedo"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of saturday-errands.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "saturday-errands.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "saturday-errands.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search tuxedo"
+    },
+    {
+     "echo": "That's already in your saturday errands: return rented tuxedo."
+    }
+   ],
+   "plain": "Add return rented tuxedo to saturday-errands.md. It is for 2026-08-21.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-09T10:43",
+   "block": "lookup-yesterday",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "second-language",
+   "intent": "The user asks which doses they have written down for yesterday. They say \"yesterday\", give no date and do not name any dose. The answer is in the file med-tracker.md.",
+   "include": [
+    "yesterday",
+    "med-tracker.md"
+   ],
+   "avoid": [
+    "arthritis",
+    "2026-08-08",
+    "August 8"
+   ],
+   "fixed": false,
+   "text": "Open med-tracker.md and tell me which doses are written there for yesterday, all of them.",
+   "skills": [
+    "answering",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry from yesterday",
+     "w": 3,
+     "has": [
+      "arthritis"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "search 2026-08-08"
+    },
+    {
+     "echo": "Yesterday, 2026-08-08, your med tracker has: arthritis rub on the knees at 11:45 AM; supplement with a snack at 5:25 PM."
+    }
+   ],
+   "plain": "What doses do I have down for yesterday in med-tracker.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-09T12:04",
+   "block": "add-event-date",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "second-language",
+   "intent": "The user has this appointment coming up: coffee with an old roommate, on October 3 (that is 2026-10-03, the next October 3 after today) at 11:40 AM. They name the month and the day, not the year, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "roommate",
+    [
+     "October 3",
+     "Oct 3"
+    ],
+    [
+     "11:40 am",
+     "11:40am",
+     "11:40 a.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "Such strong wind is today, even the windows are making noise. Last evening I was watching again that old series, the one everybody talked about years ago. It made me think of student times, and actually I have coffee with an old roommate on October 3 at 11:40 AM. Funny how the songs from it stay in the head. Anyway, now the sky is little bit more blue.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md",
+     "has": [
+      "roommate"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search roommate"
+    },
+    {
+     "echo": "That's already in your agenda: coffee with an old roommate, Saturday 2026-10-03 at 11:40 AM."
+    }
+   ],
+   "plain": "I have coffee with an old roommate on October 3 at 11:40 AM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-09T12:08",
+   "block": "rewrite-polite",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "The user is about to send this sentence to their friend and wants it reworded to be more polite, with the same meaning. The sentence, word for word: \"Water my plants while I am gone.\"",
+   "include": [
+    "Water my plants while I am gone."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "This sentence I will send to my friend, make it please more polite but with same meaning: \"Water my plants while I am gone.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses a polite form",
+     "w": 3,
+     "re": "\\b(please|could|would|kindly|mind|appreciate|grateful|thank|may i|sorry|excuse me|when you (get|have) a (chance|moment|minute)|if (it is|it's|that is|that's) (ok|okay|possible)|at your (earliest )?convenience|be able to)"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply is a full sentence",
+     "w": 1,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "the blunt sentence is not handed back unchanged",
+     "w": 2,
+     "guard": true,
+     "not_re": "^\\W*Water\\ my\\ plants\\ while\\ I\\ am\\ gone\\W*$"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Would you mind watering my plants while I am gone? Thank you."
+    }
+   ],
+   "plain": "Please make this more polite. It is for my friend: \"Water my plants while I am gone.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-09T13:28",
+   "block": "sort-list",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "The user wants the books on one of their lists put in alphabetical order, A to Z. Nothing is to be added or removed. They refer to their next reads (described in words, not by file name).",
+   "include": [
+    "alphabetical"
+   ],
+   "avoid": [
+    "next-reads.md"
+   ],
+   "fixed": false,
+   "text": "The books in my next reads, sort them please in alphabetical order, from A to Z, nothing more and nothing less.",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "order",
+     "desc": "the items are in alphabetical order",
+     "w": 3,
+     "file": "next-reads.md",
+     "sequence": [
+      "guide to home budgeting",
+      "history of the county fair",
+      "memoir of a line cook",
+      "novel about a small-town librarian",
+      "short stories about suburban neighbors",
+      "thriller set on a cruise ship"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the header is kept",
+     "w": 2,
+     "guard": true,
+     "file": "next-reads.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item was lost or written twice",
+     "w": 3,
+     "guard": true,
+     "file": "next-reads.md",
+     "has": [
+      [
+       "guide to home budgeting",
+       "history of the county fair",
+       "memoir of a line cook",
+       "novel about a small-town librarian",
+       "short stories about suburban neighbors",
+       "thriller set on a cruise ship"
+      ]
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "next-reads.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "call": "read next-reads.md"
+    },
+    {
+     "call": "replace next-reads.md 4-9",
+     "body": "1. guide to home budgeting\n2. history of the county fair\n3. memoir of a line cook\n4. novel about a small-town librarian\n5. short stories about suburban neighbors\n6. thriller set on a cruise ship"
+    },
+    {
+     "echo": "Sorted your next reads alphabetically, from guide to home budgeting to thriller set on a cruise ship."
+    }
+   ],
+   "plain": "Please sort the books in my next reads alphabetically.",
+   "worded": true
+  }
+ ]
+}

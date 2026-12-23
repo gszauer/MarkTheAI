@@ -1,0 +1,219 @@
+{
+ "id": "m300-180",
+ "seed": 1754872676,
+ "now": "2027-10-02T20:58",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "fragments",
+  "start_files": 6,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "food",
+   "medication",
+   "mood",
+   "party-planning",
+   "recipes",
+   "work-log"
+  ]
+ },
+ "files": {
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n- 2027-09-18 10:20 AM: so-so\n- 2027-09-18 1:45 PM: same as usual\n- 2027-09-19 8:00 PM: same as usual\n- 2027-09-20 3:50 PM: decent\n- 2027-09-21 9:05 AM: quiet mood\n- 2027-09-23 5:55 PM: tolerable\n- 2027-09-24 10:40 AM: up and down\n- 2027-09-24 8:05 PM: good afternoon and flat evening\n- 2027-09-25 5:15 PM: kind of blah\n- 2027-09-25 8:35 PM: slightly better\n- 2027-09-26 8:50 PM: tolerable\n- 2027-09-26 10:05 PM: normal\n- 2027-09-28 12:00 PM: plain day and plain mood\n- 2027-09-29 11:40 AM: plain day and plain mood\n- 2027-09-30 8:30 AM: unremarkable\n- 2027-09-30 10:00 AM: slightly off\n- 2027-10-01 7:25 AM: good start and slow finish\n- 2027-10-01 1:30 PM: neutral\n- 2027-10-01 5:10 PM: fairly even",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2027-09-12 7:50 PM: odds and ends at the shop\n- 2027-09-13 7:15 AM: filing and paperwork\n- 2027-09-14 8:50 AM: phone calls and messages\n- 2027-09-15 11:00 AM: filing and paperwork\n- 2027-09-15 5:45 PM: timesheet and mileage\n- 2027-09-16 7:55 AM: email catch-up\n- 2027-09-16 7:40 PM: errands between jobs\n- 2027-09-17 7:15 PM: status update to the team\n- 2027-09-18 9:55 AM: general maintenance\n- 2027-09-20 6:55 AM: lunch meeting with a client\n- 2027-09-20 10:40 PM: routine rounds\n- 2027-09-21 10:20 AM: errands for the office\n- 2027-09-21 2:25 PM: cleanup of the work area\n- 2027-09-22 9:45 PM: small fixes\n- 2027-09-23 8:45 AM: wrap-up and notes for the next shift\n- 2027-09-23 6:05 PM: quick fixes around the site\n- 2027-09-24 12:40 PM: small fixes\n- 2027-09-26 3:25 PM: to-do list triage\n- 2027-09-26 6:35 PM: admin odds and ends\n- 2027-09-26 7:35 PM: lunch meeting with a client\n- 2027-09-28 11:55 AM: routine tasks on the early shift\n- 2027-09-29 8:35 AM: notes from the weekly sync\n- 2027-09-29 7:30 PM: tool cleanup and put-away\n- 2027-09-30 2:15 PM: training a new coworker\n- 2027-10-01 12:05 PM: calendar cleanup",
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n- wild rice hotdish\n  - Source: temple sisterhood collection\n  - Serves: 4\n- sweet potato pie\n  - Secret ingredient: parmesan rind\n  - Occasion: Juneteenth\n  - Pairs with: black coffee\n  - Last made: 2026-11-16\n- frybread\n  - Last made: 2027-03-07\n  - Pairs with: baked beans\n  - Serves: 8\n- split pea soup\n  - Cookware: nonstick griddle\n  - Occasion: Lunar New Year\n  - Source: PTA bake sale sheet\n  - Batch cost: $164.00\n- carrot cake\n  - Cookware: immersion blender\n  - Pairs with: steamed jasmine rice\n  - Secret ingredient: brown butter\n  - Batch cost: $86.99\n- pierogi filling\n  - Secret ingredient: bay leaf\n  - Occasion: New Year's Day\n  - Source: uncle's food truck\n  - Pairs with: grilled corn\n- granola\n  - Pairs with: apple cider\n  - Secret ingredient: crushed fennel seed\n  - Batch cost: $137.49\n  - Source: recipe exchange at the laundromat\n- gingerbread loaf\n  - Occasion: weeknight dinner\n  - Serves: 5\n  - Cookware: ramekins\n  - Secret ingredient: mustard powder",
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n- 2027-09-23 10:20 AM: slice of banana bread\n- 2027-09-23 4:35 PM: latte and a blueberry muffin\n- 2027-09-23 5:00 PM: buttered noodles\n- 2027-09-23 7:35 PM: slice of banana bread\n- 2027-09-24 5:30 PM: garden salad with vinaigrette\n- 2027-09-26 12:05 PM: bowl of grapes\n- 2027-09-27 8:00 AM: pretzels and a pear\n- 2027-09-27 3:15 PM: latte and a blueberry muffin\n- 2027-09-27 3:45 PM: half a grapefruit\n- 2027-09-28 3:05 PM: pork chops with applesauce\n- 2027-09-30 1:55 PM: half a grapefruit\n- 2027-10-01 4:50 PM: veggie burger with pickles",
+  "medication-log.md": "# Medication log\nEach dose I take, with the date.\n\n- 2027-09-25 1:50 PM: vitamins with lunch\n- 2027-09-26 7:35 AM: meds at the office\n- 2027-09-27 7:50 PM: dose taken with milk\n- 2027-09-29 2:45 PM: second dose of the day\n- 2027-09-30 7:50 AM: late-night dose\n- 2027-09-30 3:10 PM: pills at the kitchen counter\n- 2027-10-01 2:05 PM: everything taken on time\n- 2027-10-01 2:50 PM: morning pills\n- 2027-10-01 8:00 PM: pills with toast",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] 2027-10-02: string patio lights"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-02T20:58",
+   "block": "add-items",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "fragments",
+   "intent": "The user wants three separate tasks on their party checklist: get noise permit from city (for 2027-10-21); arrange taco bar (for 2027-10-25); book banquet hall (for 2027-10-04). They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "noise permit",
+    "2027-10-21",
+    "taco bar",
+    "2027-10-25",
+    "banquet hall",
+    "2027-10-04"
+   ],
+   "avoid": [
+    "party-prep.md"
+   ],
+   "fixed": false,
+   "text": "Party planning, head spinning. Still to do: get noise permit from city, for 2027-10-21. Arrange taco bar, for 2027-10-25. Book banquet hall, for 2027-10-04. Muggy afternoon, by the way.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"noise permit\"",
+     "w": 3,
+     "file": "party-prep.md",
+     "has": [
+      "noise permit"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "noise permit carries the date 2027-10-21",
+     "w": 2,
+     "file": "party-prep.md",
+     "has": [
+      "noise permit",
+      "2027-10-21"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"taco bar\"",
+     "w": 3,
+     "file": "party-prep.md",
+     "has": [
+      "taco bar"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "taco bar carries the date 2027-10-25",
+     "w": 2,
+     "file": "party-prep.md",
+     "has": [
+      "taco bar",
+      "2027-10-25"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"banquet hall\"",
+     "w": 3,
+     "file": "party-prep.md",
+     "has": [
+      "banquet hall"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "banquet hall carries the date 2027-10-04",
+     "w": 2,
+     "file": "party-prep.md",
+     "has": [
+      "banquet hall",
+      "2027-10-04"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "party-prep.md",
+     "has": [
+      [
+       "noise permit",
+       "taco bar",
+       "banquet hall"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party-prep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party-prep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party-prep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append party-prep.md",
+     "body": "- [ ] 2027-10-21: get noise permit from city\n- [ ] 2027-10-25: arrange taco bar\n- [ ] 2027-10-04: book banquet hall"
+    },
+    {
+     "echo": "Added to your party prep: get noise permit from city; arrange taco bar; book banquet hall."
+    }
+   ],
+   "plain": "Add these three: get noise permit from city (for 2027-10-21); arrange taco bar (for 2027-10-25); book banquet hall (for 2027-10-04).",
+   "worded": true
+  },
+  {
+   "kind": "kick",
+   "when": "2027-10-02T22:19",
+   "block": "morning-check-in",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "fragments",
+   "intent": "The harness, not the user, sends the scheduled morning check-in. In party-prep.md, one task is dated today.",
+   "include": [],
+   "avoid": [],
+   "fixed": true,
+   "text": "Morning check-in. Look for anything due today and tell the user.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: string patio lights",
+     "w": 3,
+     "has": [
+      "patio lights"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-10-02"
+    },
+    {
+     "echo": "Good morning. Due today, 2027-10-02: string patio lights."
+    }
+   ]
+  }
+ ]
+}

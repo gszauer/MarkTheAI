@@ -1,0 +1,109 @@
+{
+ "id": "m300-189",
+ "seed": 562259320,
+ "now": "2027-09-15T11:28",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 17,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "car-log",
+   "chores-done",
+   "doctor-questions",
+   "errands",
+   "exercise",
+   "expenses",
+   "garden",
+   "home-reference",
+   "learning-goals",
+   "music-practice",
+   "running",
+   "symptoms",
+   "tech-setup",
+   "trips",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n1. chapped lips all winter\n2. fish oil supplements\n3. telehealth follow-up option\n4. motion sickness patches\n5. itchy scalp\n6. stiff fingers in winter\n7. sunscreen for sensitive skin\n8. daily water goal\n9. loss of appetite\n10. caffeine limits\n11. step count goal\n12. next appointment date\n13. bug repellent safe for kids\n14. dry eyes from screens\n15. ingrown hair bump\n16. jet lag tips\n17. popping shoulder joint\n18. brittle nails\n19. calcium chews",
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n## Snowplow Driver's Lament\n- Finished: 2025-12-05\n- Got it from: thrift store dollar bin\n- Read it: in the deer stand\n- Started: June 16\n\n## Bookbinder's Brother\n- Got it from: public library hold shelf\n- Recommended by: pastor\n- Read it: while snowed in\n\n## Catalog of Reluctant Neighbors\n- Recommended by: mom's best friend\n- Paid: $151.95\n- Got it from: holiday exchange at work\n- Finished: 2027-05-15\n\n## Budgeting for Wolves\n- Recommended by: aunt in Milwaukee\n- Genre: family saga\n- Finished: 2026-11-29\n- Got it from: church rummage sale\n\n## Tugboat Philosopher\n- Got it from: airport newsstand\n- Paid: $124.00\n- Started: September 27\n\n## Mapmaker of Moth Hollow\n- Paid: $36.00\n- Read it: on deployment\n- Got it from: independent shop on vacation",
+  "car-maintenance.md": "# Car maintenance\nEverything done to the car and what it cost.\n\n- 2027-09-13 6:00 AM: few gallons to get home\n- 2027-09-14 11:40 AM: gas at the slow pump\n- 2027-09-14 9:05 PM: coin vacuum at the station\n- 2027-09-14 9:55 PM: quick stop for gas",
+  "cleaning-log.md": "# Cleaning log\nLog of cleaning and other household jobs.\n\n## 2027-09-11\n- everyday chores\n\n## 2027-09-12\n- morning dishes\n- general pickup\n\n## 2027-09-14\n- small cleanup",
+  "device-notes.md": "# Device Notes\nSettings and setup details for my computers, phone and home network.\n\nPhoto editing: Free editor on the tower\nTripod: Hall closet floor\nEarbuds: Charge on Mondays\nCamera: Mirrorless, charger in the camera bag\nDark mode: Follows the time of day\nPhone case: Rugged one with the card slot\nThumb drives: Small tin in the desk\nVideo calls: Tablet on its stand in the kitchen\nMap app: Avoids tolls by default\nFamily tech help: Weekends after lunch\nLaptop sleeve: Gray felt, in the backpack\nTV picture mode: Movie mode, motion smoothing turned off\nMouse pad: Extended desk mat\nScreen protector: Tempered glass, replaced in spring\nMusic library: Streaming playlists, downloads for flights\nLaptop lid: Closing it puts the machine to sleep\nRingtone: Default chime, vibrate at work\nFont size: One step larger than default\nPrinter default: Double-sided, black and white\nCharging station: Nightstand, three-port brick",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n## 2027-08-29\n- lingering from last week\n- worse after sitting\n\n## 2027-08-30\n- noticeable after dinner\n\n## 2027-09-01\n- general run-down feeling\n\n## 2027-09-03\n- faded by noon\n- better after water\n- tired and achy\n\n## 2027-09-04\n- mild and barely noticed\n\n## 2027-09-06\n- gone after a nap\n\n## 2027-09-07\n- mild all afternoon\n- low energy but otherwise okay\n\n## 2027-09-08\n- mild all afternoon\n\n## 2027-09-09\n- on and off all day\n- mild discomfort that passed quickly\n\n## 2027-09-10\n- flare-up again\n- rough morning\n\n## 2027-09-11\n- mild discomfort that passed quickly\n\n## 2027-09-12\n- worse in the morning and better later\n\n## 2027-09-14\n- tired and achy\n- gone after a nap",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Iron and board**\nLaundry room behind the door\n\n**Candles and matches**\nDining room sideboard\n\n**Camping gear**\nBasement shelves, clear totes",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-09-03 | socks and underwear | 172.00 |\n| 2027-09-05 | birthday dinner for mom | 56.25 |\n| 2027-09-07 | donuts for the crew | 130.75 |\n| 2027-09-07 | dinner out with the check split | 74.25 |\n| 2027-09-08 | shampoo and toothpaste | 237.50 |\n| 2027-09-09 | drinks with friends | 240.50 |\n| 2027-09-09 | odds and ends from the drugstore | 38.50 |\n| 2027-09-10 | extra key cut at the kiosk | 38.00 |\n| 2027-09-10 | burger and a shake | 135.25 |\n| 2027-09-11 | picture frame | 19.00 |\n| 2027-09-11 | gift wrap and tape | 182.00 |\n| 2027-09-11 | snack from the vending machine | 186.25 |\n| 2027-09-11 | bottled water for the game | 69.50 |\n| 2027-09-12 | kitchen odds and ends | 11.25 |\n| 2027-09-12 | socks and underwear | 144.50 |\n| 2027-09-13 | cleaning supplies | 234.00 |\n| 2027-09-14 | new phone case | 168.00 |",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n- 2027-09-05 6:05 AM: jog with music\n- 2027-09-05 7:45 PM: rest-day whim run\n- 2027-09-05 10:35 PM: jog with music\n- 2027-09-05 10:45 PM: easy run\n- 2027-09-06 8:50 AM: evening jog in the park\n- 2027-09-07 3:05 PM: rest-day whim run\n- 2027-09-08 6:20 AM: jog in the drizzle\n- 2027-09-09 11:05 AM: run at an easy effort\n- 2027-09-09 5:20 PM: jog around the block\n- 2027-09-11 10:15 AM: evening jog in the park\n- 2027-09-13 9:40 PM: run and then stretching\n- 2027-09-13 10:30 PM: run on vacation\n- 2027-09-14 11:40 AM: usual loop\n- 2027-09-14 10:05 PM: usual loop",
+  "stops.md": "# Stops to make\nPlaces I need to stop at this week.\n\n1. get quarters for laundry\n2. buy garden hose\n3. pick up ice cream\n4. stop at the deli\n5. buy fresh tortillas\n6. stop at the butcher\n7. buy sunscreen\n8. get newspaper\n9. stop by the bank\n10. pick up dog treats\n11. pick up takeout\n12. grab coffee beans\n13. pick up a pie\n14. buy envelopes\n15. buy plant food\n16. buy cough drops\n17. buy paper plates\n18. buy wrapping paper",
+  "vacations.md": "# Vacations\nLodging, transport and to-do notes for family trips.\n\n- Passover week with family in Brooklyn\n  - Nights: 9\n  - Getting there: church van\n- Kwanzaa week in Baltimore\n  - Don't forget: life jackets\n  - Staying at: church retreat center\n- late spring river rafting in West Virginia\n  - Must do: climb the dunes\n  - Leaves: August 17\n  - Traveling with: aunt\n  - Lodging phone: 555-0128",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n- [ ] reading nutrition labels\n- [ ] splitting firewood\n- [ ] naming constellations\n- [ ] cartooning\n- [ ] budgeting with envelopes\n- [ ] stargazing with a telescope\n- [ ] folding a fitted sheet\n- [ ] using a torque wrench\n- [ ] carving a turkey\n- [x] cartwheels\n- [ ] sketching faces\n- [ ] ironing a dress shirt\n- [ ] skipping stones\n- [x] making pie crust\n- [ ] origami cranes\n- [ ] telling a good joke\n- [x] houseplant propagation\n- [ ] pitching a tent\n- [x] flower arranging\n- [ ] golf putting\n- [ ] hanging pictures level\n- [x] soap making\n- [ ] tennis serve\n- [x] basic self-defense\n- [ ] tying a bow tie\n- [x] cutting kids' hair\n- [ ] keeping a daily journal\n- [x] predicting weather from clouds\n- [ ] bowling a hook\n- [x] throwing a curveball",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n## Comedy\n- [ ] comedy about a substitute teacher\n- [x] holiday special with carolers\n- [ ] nature documentary on the Serengeti\n- [ ] thriller about a stolen painting\n\n## Movies\n- [ ] drama about a lottery winner\n- [ ] comedy about a pet psychic\n- [ ] documentary about street murals\n\n## Series\n- [x] film about a mountain rescue\n- [x] film about a blizzard\n- [ ] drama about twin sisters\n\n## Family\n- [ ] series about a suburban book club\n- [ ] documentary about the desert at night\n- [ ] documentary about the postal service",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n- 2027-09-10 6:05 PM: morning practice, 45 min\n- 2027-09-10 6:10 PM: session with a friend, 90 min\n- 2027-09-11 8:05 PM: longer weekend practice, 90 min\n- 2027-09-12 2:25 PM: quick warm-up, 60 min\n- 2027-09-13 12:10 PM: run-through of the usual set, 45 min\n- 2027-09-14 9:05 AM: rhythm clapping, 55 min\n- 2027-09-14 9:05 PM: hard part again, 80 min",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n## 2027-09-11\n- gentle movement class\n\n## 2027-09-13\n- hill walk with poles\n- group fitness class\n- short hike to the overlook\n- stroll on the beach\n- full-body lifting session\n- short hike to the overlook\n\n## 2027-09-14\n- interval workout on the machines",
+  "workplace-notes.md": "# Workplace Notes\nAnswers to the questions about work I keep having to look up.\n\nSoftball team: Sign up with the trainer\nHoliday party: Mid-December, families welcome\nLockers: Assigned on the first day\nMicrowave: Two in the break room\nName tags: Ordered through the supply clerk\nMeeting minutes: Posted by the note taker",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n## 2027-08-31\n- yard waste to the curb\n\n## 2027-09-01\n- bucket of weeds to the bin\n- tidying of the beds\n\n## 2027-09-03\n- few weeds pulled by hand\n- quick pass with the hoe\n- picking what was ripe\n- little bit of everything\n\n## 2027-09-04\n- general yard work\n\n## 2027-09-05\n- watering before work\n\n## 2027-09-06\n- planters rearranged on the porch\n\n## 2027-09-07\n- hose untangling and watering\n\n## 2027-09-08\n- evening watering\n\n## 2027-09-09\n- glove and tool shopping\n\n## 2027-09-11\n- harvest basket filled\n- hose repair\n\n## 2027-09-13\n- deadwood pickup after the wind\n- hand watering the dry corner\n- few weeds pulled by hand\n\n## 2027-09-14\n- glove and tool shopping"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-15T11:28",
+   "block": "is-saved-no",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user asks whether this skill is already written down: changing engine oil. They are not sure. It is not. They only ask; they do not ask for it to be saved. The place to look is the file want-to-learn.md.",
+   "include": [
+    "engine oil",
+    "want-to-learn.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Look in want-to-learn.md. Changing engine oil, already in there or not? Only asking, nothing to add.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says no, it is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search engine oil"
+    },
+    {
+     "echo": "No, changing engine oil is not in your want to learn."
+    }
+   ],
+   "plain": "Did I already write down changing engine oil in want-to-learn.md?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

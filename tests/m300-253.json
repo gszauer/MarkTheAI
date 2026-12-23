@@ -1,0 +1,445 @@
+{
+ "id": "m300-253",
+ "seed": 545739707,
+ "now": "2026-08-10T15:21",
+ "plan": {
+  "trap": "none",
+  "voice": "unsure",
+  "start_files": 3,
+  "length": 500,
+  "n_steps": 6,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "people",
+   "reading-list",
+   "sleep",
+   "tech-setup",
+   "work-log"
+  ]
+ },
+ "files": {
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2025-08-25 8:10 PM: general maintenance\n- 2025-08-25 9:10 PM: small fixes\n- 2025-08-27 5:30 PM: odds and ends at the shop\n- 2025-08-27 7:25 PM: wrap-up and notes for the next shift\n- 2025-08-28 9:15 AM: help for a coworker\n- 2025-08-28 4:50 PM: small jobs while waiting on parts\n- 2025-08-29 12:25 PM: reading and research\n- 2025-08-29 9:40 PM: to-do list triage\n- 2025-08-31 10:45 AM: routine tasks on the late shift\n- 2025-09-01 6:05 PM: loading and unloading\n- 2025-09-02 1:00 PM: errands for the office\n- 2025-09-02 5:30 PM: catch-up after time off\n- 2025-09-03 12:45 PM: tidying the desk and files\n- 2025-09-05 10:05 PM: tidying the desk and files\n- 2025-09-07 10:35 AM: project check-in\n- 2025-09-09 9:35 PM: sorting the mail\n- 2025-09-10 8:10 PM: planning for tomorrow\n- 2025-09-11 1:55 PM: quick fixes around the site\n- 2025-09-12 12:10 PM: loading and unloading\n- 2025-09-12 12:40 PM: odds and ends at the shop\n- 2025-09-12 4:05 PM: timesheet and mileage\n- 2025-09-12 7:55 PM: meetings most of the afternoon\n- 2025-09-12 10:15 PM: reading and research\n- 2025-09-13 7:00 PM: tool cleanup and put-away\n- 2025-09-14 7:25 AM: calendar cleanup\n- 2025-09-14 8:45 AM: meetings most of the afternoon\n- 2025-09-14 10:10 AM: filing and paperwork\n- 2025-09-14 11:35 AM: cleanup after the rush\n- 2025-09-14 12:30 PM: quick fixes around the site\n- 2025-09-14 2:10 PM: odds and ends at the shop\n- 2025-09-14 3:25 PM: errands between jobs\n- 2025-09-14 4:05 PM: wrap-up and notes for the next shift\n- 2025-09-16 9:10 AM: help for a coworker\n- 2025-09-17 5:40 PM: status update to the team\n- 2025-09-18 9:35 PM: morning standup and follow-ups\n- 2025-09-19 11:25 AM: general shop work\n- 2025-09-20 8:50 AM: cleanup after the rush\n- 2025-09-20 5:45 PM: small jobs while waiting on parts\n- 2025-09-21 10:40 AM: odds and ends at the shop\n- 2025-09-22 6:40 PM: tidying the desk and files\n- 2025-09-24 8:55 AM: morning standup and follow-ups\n- 2025-09-25 10:00 PM: team meeting\n- 2025-09-26 4:30 PM: voicemail and callbacks\n- 2025-09-28 6:15 AM: tool cleanup and put-away\n- 2025-09-29 6:05 AM: wrap-up and notes for the next shift\n- 2025-09-30 10:50 AM: routine tasks on the early shift\n- 2025-09-30 3:10 PM: brainstorming session\n- 2025-10-01 8:40 AM: to-do list triage\n- 2025-10-02 9:20 PM: general shop work\n- 2025-10-04 8:10 AM: reading and research\n- 2025-10-04 7:40 PM: timesheet and mileage\n- 2025-10-04 10:40 PM: meetings most of the afternoon\n- 2025-10-05 7:35 PM: errands between jobs\n- 2025-10-06 10:45 PM: status update to the team\n- 2025-10-08 7:10 PM: voicemail and callbacks\n- 2025-10-10 1:25 PM: notes from the weekly sync\n- 2025-10-11 9:10 AM: sorting the mail\n- 2025-10-11 2:35 PM: help for a coworker\n- 2025-10-11 8:50 PM: reading and research\n- 2025-10-12 10:10 PM: loading and unloading\n- 2025-10-13 6:00 PM: questions from the crew\n- 2025-10-14 8:50 AM: email catch-up\n- 2025-10-15 10:15 PM: filing and paperwork\n- 2025-10-16 6:40 AM: team meeting\n- 2025-10-16 8:55 PM: tool cleanup and put-away\n- 2025-10-17 7:25 AM: timesheet and mileage\n- 2025-10-17 8:50 AM: general maintenance\n- 2025-10-17 12:40 PM: timesheet and mileage\n- 2025-10-18 4:50 PM: lunch meeting with a client\n- 2025-10-18 8:35 PM: routine tasks on the early shift\n- 2025-10-19 7:20 AM: general shop work\n- 2025-10-19 10:35 AM: admin odds and ends\n- 2025-10-19 2:15 PM: supply run\n- 2025-10-19 7:15 PM: miscellaneous requests\n- 2025-10-20 10:30 AM: status update to the team\n- 2025-10-20 11:25 AM: sorting the mail\n- 2025-10-21 1:50 PM: team meeting\n- 2025-10-21 2:05 PM: general shop work\n- 2025-10-21 4:55 PM: errands between jobs\n- 2025-10-22 5:50 PM: to-do list triage\n- 2025-10-24 10:10 PM: to-do list triage\n- 2025-10-25 7:35 AM: status update to the team\n- 2025-10-25 1:30 PM: admin odds and ends\n- 2025-10-26 11:40 AM: wrap-up and notes for the next shift\n- 2025-10-27 6:45 AM: planning for tomorrow\n- 2025-10-28 9:40 AM: routine tasks on the late shift\n- 2025-10-28 2:15 PM: timesheet and mileage\n- 2025-10-28 10:40 PM: status update to the team\n- 2025-10-30 6:50 AM: brainstorming session\n- 2025-10-30 8:20 AM: reading and research\n- 2025-10-30 10:25 PM: cleanup after the rush\n- 2025-10-31 4:35 PM: training a new coworker\n- 2025-11-02 9:00 AM: wrap-up and notes for the next shift\n- 2025-11-04 8:25 AM: one-on-one with my boss\n- 2025-11-04 10:05 AM: status update to the team\n- 2025-11-04 1:15 PM: tool cleanup and put-away\n- 2025-11-05 7:40 AM: notes from the weekly sync\n- 2025-11-06 7:15 PM: loading and unloading\n- 2025-11-07 9:00 AM: email catch-up\n- 2025-11-07 3:30 PM: project check-in\n- 2025-11-08 8:05 PM: voicemail and callbacks\n- 2025-11-10 4:35 PM: small fixes\n- 2025-11-12 6:25 AM: brainstorming session\n- 2025-11-12 7:30 AM: routine tasks on the late shift\n- 2025-11-12 10:30 PM: project check-in\n- 2025-11-13 3:25 PM: wrap-up and notes for the next shift\n- 2025-11-13 3:40 PM: general maintenance\n- 2025-11-13 4:10 PM: one-on-one with my boss\n- 2025-11-13 8:50 PM: routine tasks on the late shift\n- 2025-11-14 5:15 PM: to-do list triage\n- 2025-11-14 6:40 PM: supply run\n- 2025-11-14 10:05 PM: travel to the job site\n- 2025-11-16 3:10 PM: status update to the team\n- 2025-11-16 6:00 PM: training a new coworker\n- 2025-11-16 6:00 PM: loading and unloading\n- 2025-11-17 6:40 AM: small fixes\n- 2025-11-17 9:40 AM: meetings most of the afternoon\n- 2025-11-17 4:15 PM: email catch-up\n- 2025-11-17 5:05 PM: routine tasks on the early shift\n- 2025-11-17 5:30 PM: team meeting\n- 2025-11-17 8:10 PM: catch-up after time off\n- 2025-11-19 1:40 PM: team meeting\n- 2025-11-20 8:30 AM: routine tasks on the early shift\n- 2025-11-20 9:05 AM: morning standup and follow-ups\n- 2025-11-21 7:40 AM: routine rounds\n- 2025-11-22 5:40 PM: questions from the crew\n- 2025-11-22 7:40 PM: wrap-up and notes for the next shift\n- 2025-11-22 9:15 PM: supply run\n- 2025-11-23 4:40 PM: morning standup and follow-ups\n- 2025-11-24 1:45 PM: sorting the mail\n- 2025-11-24 4:35 PM: meetings most of the afternoon\n- 2025-11-25 10:30 PM: training a new coworker\n- 2025-11-26 1:25 PM: voicemail and callbacks\n- 2025-11-26 7:20 PM: status update to the team\n- 2025-11-26 10:40 PM: timesheet and mileage\n- 2025-11-28 7:50 AM: voicemail and callbacks\n- 2025-11-30 11:00 AM: cleanup after the rush\n- 2025-12-01 11:05 AM: project check-in\n- 2025-12-01 7:00 PM: timesheet and mileage\n- 2025-12-02 7:30 PM: errands between jobs\n- 2025-12-04 6:40 AM: training a new coworker\n- 2025-12-04 3:00 PM: timesheet and mileage\n- 2025-12-04 3:30 PM: miscellaneous requests\n- 2025-12-05 9:00 AM: supply run\n- 2025-12-05 5:55 PM: calendar cleanup\n- 2025-12-05 8:20 PM: miscellaneous requests\n- 2025-12-06 10:30 PM: team meeting\n- 2025-12-07 9:45 AM: loading and unloading\n- 2025-12-07 2:30 PM: planning for tomorrow\n- 2025-12-07 4:10 PM: filing and paperwork\n- 2025-12-09 7:35 AM: small fixes\n- 2025-12-10 4:40 PM: brainstorming session\n- 2025-12-11 8:30 PM: errands for the office\n- 2025-12-11 10:20 PM: questions from the crew\n- 2025-12-13 6:10 PM: odds and ends at the shop\n- 2025-12-13 10:35 PM: tool cleanup and put-away\n- 2025-12-14 8:30 AM: prep for the week\n- 2025-12-14 5:25 PM: cleanup of the work area\n- 2025-12-15 1:40 PM: phone calls and messages\n- 2025-12-16 3:55 PM: team meeting\n- 2025-12-18 6:05 AM: follow-up emails\n- 2025-12-18 6:50 PM: phone calls and messages\n- 2025-12-18 7:05 PM: meetings most of the afternoon\n- 2025-12-18 8:05 PM: general maintenance\n- 2025-12-18 8:25 PM: travel to the job site\n- 2025-12-20 7:25 AM: email catch-up\n- 2025-12-21 11:30 AM: calendar cleanup\n- 2025-12-22 8:45 AM: errands for the office\n- 2025-12-23 8:30 AM: morning standup and follow-ups\n- 2025-12-23 5:45 PM: email catch-up\n- 2025-12-23 7:10 PM: project check-in\n- 2025-12-24 8:55 AM: timesheet and mileage\n- 2025-12-25 6:45 PM: admin odds and ends\n- 2025-12-26 9:20 AM: prep for the week\n- 2025-12-26 9:25 AM: sorting the mail\n- 2025-12-26 10:35 PM: one-on-one with my boss\n- 2025-12-28 1:50 PM: filing and paperwork\n- 2025-12-28 10:15 PM: sorting the mail\n- 2025-12-29 9:20 AM: errands between jobs\n- 2025-12-29 10:10 AM: morning standup and follow-ups\n- 2025-12-29 10:10 AM: phone calls and messages\n- 2025-12-29 2:05 PM: morning standup and follow-ups\n- 2025-12-29 10:20 PM: wrap-up and notes for the next shift\n- 2025-12-30 11:05 AM: team meeting\n- 2025-12-31 11:45 AM: status update to the team\n- 2025-12-31 3:15 PM: morning standup and follow-ups\n- 2025-12-31 3:35 PM: routine tasks on the late shift\n- 2025-12-31 6:30 PM: errands between jobs\n- 2026-01-01 6:15 AM: sorting the mail\n- 2026-01-02 6:05 AM: planning for tomorrow\n- 2026-01-02 9:00 AM: odds and ends at the shop\n- 2026-01-04 3:00 PM: travel to the job site\n- 2026-01-04 3:50 PM: small fixes\n- 2026-01-04 6:40 PM: errands between jobs\n- 2026-01-04 6:45 PM: general maintenance\n- 2026-01-05 6:15 PM: small jobs while waiting on parts\n- 2026-01-07 7:50 PM: routine rounds\n- 2026-01-08 6:45 AM: to-do list triage\n- 2026-01-09 10:40 AM: planning for tomorrow\n- 2026-01-10 12:35 PM: to-do list triage\n- 2026-01-11 7:30 AM: to-do list triage\n- 2026-01-11 8:05 AM: database migration\n- 2026-01-11 7:45 PM: email catch-up\n- 2026-01-13 6:30 AM: small fixes\n- 2026-01-13 6:55 AM: voicemail and callbacks\n- 2026-01-15 11:30 AM: reading and research\n- 2026-01-15 9:10 PM: errands for the office\n- 2026-01-15 9:15 PM: calendar cleanup\n- 2026-01-16 4:30 PM: admin odds and ends\n- 2026-01-18 8:20 PM: planning for tomorrow\n- 2026-01-18 9:55 PM: brainstorming session\n- 2026-01-19 8:55 AM: catch-up after time off\n- 2026-01-19 12:35 PM: planning for tomorrow\n- 2026-01-19 1:10 PM: miscellaneous requests\n- 2026-01-19 6:45 PM: training a new coworker\n- 2026-01-19 7:05 PM: routine tasks on the late shift\n- 2026-01-19 10:20 PM: brainstorming session\n- 2026-01-20 5:35 PM: general shop work\n- 2026-01-21 1:55 PM: small fixes\n- 2026-01-22 10:35 AM: status update to the team\n- 2026-01-23 9:45 AM: phone calls and messages\n- 2026-01-23 10:45 AM: travel to the job site\n- 2026-01-23 12:15 PM: one-on-one with my boss\n- 2026-01-25 2:05 PM: prep for the week\n- 2026-01-25 9:45 PM: miscellaneous requests\n- 2026-01-27 1:30 PM: routine tasks on the early shift\n- 2026-01-28 5:15 PM: morning standup and follow-ups\n- 2026-01-29 11:05 AM: routine tasks on the late shift\n- 2026-01-29 9:05 PM: one-on-one with my boss\n- 2026-01-31 8:45 AM: quick fixes around the site\n- 2026-01-31 4:25 PM: catch-up after time off\n- 2026-02-01 7:55 AM: small fixes\n- 2026-02-02 4:00 PM: tidying the desk and files\n- 2026-02-03 8:15 AM: prep for the week\n- 2026-02-03 12:35 PM: calendar cleanup\n- 2026-02-03 7:30 PM: one-on-one with my boss\n- 2026-02-05 7:50 AM: errands for the office\n- 2026-02-05 5:35 PM: status update to the team\n- 2026-02-05 8:45 PM: routine tasks on the late shift\n- 2026-02-07 2:15 PM: supply run\n- 2026-02-08 12:50 PM: questions from the crew\n- 2026-02-08 6:35 PM: tool cleanup and put-away\n- 2026-02-09 9:20 AM: lunch meeting with a client\n- 2026-02-11 8:45 PM: routine rounds\n- 2026-02-12 11:00 AM: cleanup of the work area\n- 2026-02-13 10:40 AM: routine rounds\n- 2026-02-14 4:20 PM: timesheet and mileage\n- 2026-02-14 4:40 PM: to-do list triage\n- 2026-02-15 9:05 AM: reading and research\n- 2026-02-16 5:50 PM: notes from the weekly sync\n- 2026-02-18 11:10 AM: quick fixes around the site\n- 2026-02-18 6:15 PM: project check-in\n- 2026-02-18 8:15 PM: loading and unloading\n- 2026-02-18 9:30 PM: routine rounds\n- 2026-02-19 9:35 PM: help for a coworker\n- 2026-02-20 1:10 PM: help for a coworker\n- 2026-02-20 9:10 PM: cleanup of the work area\n- 2026-02-21 1:10 PM: general shop work\n- 2026-02-21 6:40 PM: lunch meeting with a client\n- 2026-02-22 10:50 AM: small jobs while waiting on parts\n- 2026-02-22 6:25 PM: to-do list triage\n- 2026-02-23 6:45 AM: small jobs while waiting on parts\n- 2026-02-23 8:50 PM: follow-up emails\n- 2026-02-23 9:50 PM: voicemail and callbacks\n- 2026-02-24 9:00 PM: errands between jobs\n- 2026-02-26 11:10 AM: supply run\n- 2026-02-27 8:45 AM: status update to the team\n- 2026-02-27 12:55 PM: one-on-one with my boss\n- 2026-02-27 9:40 PM: prep for the week\n- 2026-02-28 9:00 PM: reading and research\n- 2026-03-02 8:55 AM: admin odds and ends\n- 2026-03-03 9:35 PM: general maintenance\n- 2026-03-04 6:50 PM: filing and paperwork\n- 2026-03-05 6:30 AM: filing and paperwork\n- 2026-03-05 10:20 AM: routine tasks on the early shift\n- 2026-03-05 12:55 PM: cleanup of the work area\n- 2026-03-05 3:35 PM: tool cleanup and put-away\n- 2026-03-05 4:15 PM: status update to the team\n- 2026-03-06 9:05 PM: project check-in\n- 2026-03-07 2:50 PM: supply run\n- 2026-03-07 5:20 PM: sorting the mail\n- 2026-03-09 2:15 PM: tidying the desk and files\n- 2026-03-10 7:05 AM: help for a coworker\n- 2026-03-11 7:00 PM: one-on-one with my boss\n- 2026-03-12 11:05 AM: email catch-up\n- 2026-03-13 11:15 AM: quick fixes around the site\n- 2026-03-13 6:30 PM: routine rounds\n- 2026-03-14 6:15 AM: routine rounds\n- 2026-03-16 7:10 AM: general maintenance\n- 2026-03-17 7:55 AM: routine tasks on the early shift\n- 2026-03-17 4:35 PM: questions from the crew\n- 2026-03-18 8:20 AM: loading and unloading\n- 2026-03-18 5:55 PM: filing and paperwork\n- 2026-03-19 4:30 PM: sorting the mail\n- 2026-03-21 10:25 PM: phone calls and messages\n- 2026-03-23 9:25 AM: odds and ends at the shop\n- 2026-03-25 1:30 PM: tidying the desk and files\n- 2026-03-25 3:15 PM: routine tasks on the late shift\n- 2026-03-26 8:00 PM: sorting the mail\n- 2026-03-27 8:20 AM: cleanup after the rush\n- 2026-03-29 7:30 AM: cleanup after the rush\n- 2026-03-29 2:25 PM: reading and research\n- 2026-03-29 7:50 PM: routine tasks on the early shift\n- 2026-03-31 2:30 PM: sorting the mail\n- 2026-04-01 7:55 AM: follow-up emails\n- 2026-04-01 1:40 PM: routine rounds\n- 2026-04-01 2:10 PM: timesheet and mileage\n- 2026-04-02 7:00 AM: odds and ends at the shop\n- 2026-04-04 6:20 AM: odds and ends at the shop\n- 2026-04-06 12:15 PM: sorting the mail\n- 2026-04-06 12:25 PM: routine rounds\n- 2026-04-07 10:05 PM: email catch-up\n- 2026-04-08 6:50 AM: follow-up emails\n- 2026-04-09 12:50 PM: travel to the job site\n- 2026-04-09 9:50 PM: small fixes\n- 2026-04-10 4:20 PM: brainstorming session\n- 2026-04-11 3:25 PM: project check-in\n- 2026-04-11 8:45 PM: general maintenance\n- 2026-04-11 10:45 PM: notes from the weekly sync\n- 2026-04-12 2:10 PM: follow-up emails\n- 2026-04-14 8:40 PM: lunch meeting with a client\n- 2026-04-15 9:50 AM: reading and research\n- 2026-04-15 2:55 PM: to-do list triage\n- 2026-04-16 10:50 AM: status update to the team\n- 2026-04-17 12:30 PM: to-do list triage\n- 2026-04-17 2:55 PM: lunch meeting with a client\n- 2026-04-17 4:05 PM: calendar cleanup\n- 2026-04-18 11:55 AM: filing and paperwork\n- 2026-04-18 5:00 PM: planning for tomorrow\n- 2026-04-20 7:10 AM: email catch-up\n- 2026-04-20 12:45 PM: miscellaneous requests\n- 2026-04-21 1:10 PM: email catch-up\n- 2026-04-22 6:55 PM: cleanup of the work area\n- 2026-04-23 10:35 AM: odds and ends at the shop\n- 2026-04-24 8:25 PM: odds and ends at the shop\n- 2026-04-25 7:40 AM: brainstorming session\n- 2026-04-26 6:30 PM: voicemail and callbacks\n- 2026-04-27 10:30 AM: morning standup and follow-ups\n- 2026-04-28 6:05 AM: project check-in\n- 2026-04-28 6:30 PM: cleanup of the work area\n- 2026-04-28 8:05 PM: routine tasks on the early shift\n- 2026-04-30 8:20 AM: odds and ends at the shop\n- 2026-05-01 7:40 AM: odds and ends at the shop\n- 2026-05-01 5:25 PM: follow-up emails\n- 2026-05-01 7:40 PM: prep for the week\n- 2026-05-02 10:15 AM: tool cleanup and put-away\n- 2026-05-02 9:50 PM: small jobs while waiting on parts\n- 2026-05-04 8:20 AM: sorting the mail\n- 2026-05-04 8:55 AM: meetings most of the afternoon\n- 2026-05-04 12:35 PM: general shop work\n- 2026-05-05 10:40 AM: help for a coworker\n- 2026-05-05 6:40 PM: tidying the desk and files\n- 2026-05-07 1:40 PM: errands between jobs\n- 2026-05-08 12:00 PM: routine rounds\n- 2026-05-09 12:55 PM: team meeting\n- 2026-05-09 1:25 PM: tidying the desk and files\n- 2026-05-10 9:30 AM: admin odds and ends\n- 2026-05-10 9:40 AM: wrap-up and notes for the next shift\n- 2026-05-10 6:35 PM: small jobs while waiting on parts\n- 2026-05-10 8:40 PM: filing and paperwork\n- 2026-05-11 7:35 AM: help for a coworker\n- 2026-05-13 3:40 PM: general shop work\n- 2026-05-13 6:20 PM: email catch-up\n- 2026-05-15 6:35 AM: errands for the office\n- 2026-05-15 8:55 AM: tool cleanup and put-away\n- 2026-05-15 1:40 PM: to-do list triage\n- 2026-05-15 2:35 PM: timesheet and mileage\n- 2026-05-15 4:55 PM: to-do list triage\n- 2026-05-16 7:25 PM: help for a coworker\n- 2026-05-18 5:00 PM: admin odds and ends\n- 2026-05-19 10:35 AM: questions from the crew\n- 2026-05-19 4:25 PM: email catch-up\n- 2026-05-20 6:35 AM: phone calls and messages\n- 2026-05-20 11:25 AM: routine tasks on the early shift\n- 2026-05-20 2:55 PM: filing and paperwork\n- 2026-05-20 10:00 PM: prep for the week\n- 2026-05-21 8:00 PM: prep for the week\n- 2026-05-22 10:20 AM: prep for the week\n- 2026-05-22 9:05 PM: timesheet and mileage\n- 2026-05-24 12:50 PM: planning for tomorrow\n- 2026-05-24 1:25 PM: timesheet and mileage\n- 2026-05-24 3:15 PM: routine tasks on the early shift\n- 2026-05-24 3:35 PM: planning for tomorrow\n- 2026-05-24 7:00 PM: admin odds and ends\n- 2026-05-24 7:10 PM: routine tasks on the late shift\n- 2026-05-24 7:35 PM: email catch-up\n- 2026-05-25 10:55 PM: routine rounds\n- 2026-05-26 4:40 PM: general maintenance\n- 2026-05-28 7:25 AM: wrap-up and notes for the next shift\n- 2026-05-29 5:40 PM: tool cleanup and put-away\n- 2026-05-30 6:20 AM: filing and paperwork\n- 2026-05-30 1:40 PM: routine tasks on the early shift\n- 2026-05-30 4:25 PM: voicemail and callbacks\n- 2026-05-30 6:50 PM: email catch-up\n- 2026-05-31 3:55 PM: brainstorming session\n- 2026-06-01 11:40 AM: errands between jobs\n- 2026-06-01 3:45 PM: calendar cleanup\n- 2026-06-01 6:10 PM: small fixes\n- 2026-06-01 8:05 PM: wrap-up and notes for the next shift\n- 2026-06-02 6:05 AM: prep for the week\n- 2026-06-02 10:05 AM: help for a coworker\n- 2026-06-03 6:45 AM: voicemail and callbacks\n- 2026-06-03 11:20 AM: notes from the weekly sync\n- 2026-06-03 12:50 PM: one-on-one with my boss\n- 2026-06-03 4:40 PM: odds and ends at the shop\n- 2026-06-03 7:45 PM: small fixes\n- 2026-06-03 8:10 PM: brainstorming session\n- 2026-06-03 8:30 PM: follow-up emails\n- 2026-06-03 10:30 PM: email catch-up\n- 2026-06-04 8:10 PM: cleanup after the rush\n- 2026-06-06 8:15 AM: team meeting\n- 2026-06-08 11:00 AM: to-do list triage\n- 2026-06-09 7:35 AM: email catch-up\n- 2026-06-10 11:10 AM: email catch-up\n- 2026-06-10 12:35 PM: quick fixes around the site\n- 2026-06-11 5:45 PM: follow-up emails\n- 2026-06-13 7:20 AM: reading and research\n- 2026-06-13 5:00 PM: loading and unloading\n- 2026-06-14 8:35 AM: routine rounds\n- 2026-06-14 9:40 PM: loading and unloading\n- 2026-06-15 1:50 PM: tidying the desk and files\n- 2026-06-15 4:35 PM: help for a coworker\n- 2026-06-15 7:20 PM: project check-in\n- 2026-06-15 8:55 PM: routine tasks on the early shift\n- 2026-06-16 7:00 PM: status update to the team\n- 2026-06-17 6:10 AM: general shop work\n- 2026-06-17 8:05 AM: follow-up emails\n- 2026-06-17 4:45 PM: follow-up emails\n- 2026-06-17 4:50 PM: cleanup of the work area\n- 2026-06-17 7:45 PM: loading and unloading\n- 2026-06-19 12:55 PM: prep for the week\n- 2026-06-19 3:35 PM: routine rounds\n- 2026-06-20 11:00 AM: to-do list triage\n- 2026-06-20 5:25 PM: team meeting\n- 2026-06-21 3:00 PM: one-on-one with my boss\n- 2026-06-22 1:15 PM: email catch-up\n- 2026-06-22 2:10 PM: wrap-up and notes for the next shift\n- 2026-06-23 5:10 PM: phone calls and messages\n- 2026-06-24 9:20 AM: notes from the weekly sync\n- 2026-06-25 1:50 PM: routine rounds\n- 2026-06-25 5:00 PM: cleanup after the rush\n- 2026-06-25 8:40 PM: lunch meeting with a client\n- 2026-06-26 9:30 PM: training a new coworker\n- 2026-06-26 9:35 PM: notes from the weekly sync\n- 2026-06-27 3:35 PM: email catch-up\n- 2026-06-27 5:50 PM: lunch meeting with a client\n- 2026-06-28 12:15 PM: wrap-up and notes for the next shift\n- 2026-06-28 6:50 PM: cleanup of the work area\n- 2026-06-29 6:15 AM: general shop work\n- 2026-06-29 3:30 PM: calendar cleanup\n- 2026-06-29 6:40 PM: miscellaneous requests\n- 2026-06-29 7:20 PM: voicemail and callbacks\n- 2026-06-29 9:50 PM: brainstorming session\n- 2026-06-30 6:30 AM: lunch meeting with a client\n- 2026-06-30 7:30 AM: lunch meeting with a client\n- 2026-06-30 2:40 PM: training a new coworker\n- 2026-06-30 3:20 PM: timesheet and mileage\n- 2026-06-30 7:30 PM: calendar cleanup\n- 2026-06-30 9:20 PM: training a new coworker\n- 2026-07-02 9:50 AM: catch-up after time off\n- 2026-07-03 9:45 PM: miscellaneous requests\n- 2026-07-04 1:55 PM: team meeting\n- 2026-07-05 12:00 PM: sorting the mail\n- 2026-07-07 7:40 PM: cleanup of the work area\n- 2026-07-07 9:45 PM: small fixes\n- 2026-07-08 12:10 PM: project check-in\n- 2026-07-10 6:30 PM: cleanup after the rush\n- 2026-07-12 4:20 PM: supply run\n- 2026-07-13 6:30 AM: help for a coworker\n- 2026-07-14 10:30 PM: email catch-up\n- 2026-07-15 10:15 AM: reading and research\n- 2026-07-16 2:50 PM: wrap-up and notes for the next shift\n- 2026-07-18 11:45 AM: loading and unloading\n- 2026-07-18 2:10 PM: status update to the team\n- 2026-07-18 3:35 PM: odds and ends at the shop\n- 2026-07-18 6:40 PM: to-do list triage\n- 2026-07-18 8:10 PM: loading and unloading\n- 2026-07-19 8:50 AM: follow-up emails\n- 2026-07-19 4:45 PM: general maintenance\n- 2026-07-19 6:15 PM: filing and paperwork\n- 2026-07-20 4:30 PM: cleanup after the rush\n- 2026-07-21 11:15 AM: prep for the week\n- 2026-07-22 3:50 PM: cleanup after the rush\n- 2026-07-22 5:20 PM: supply run\n- 2026-07-23 1:45 PM: tidying the desk and files\n- 2026-07-24 9:05 AM: small jobs while waiting on parts\n- 2026-07-25 10:05 AM: brainstorming session\n- 2026-07-26 8:25 AM: cleanup after the rush\n- 2026-07-27 9:10 AM: email catch-up\n- 2026-07-27 12:00 PM: timesheet and mileage\n- 2026-07-28 10:35 AM: small jobs while waiting on parts\n- 2026-07-29 8:00 AM: travel to the job site\n- 2026-07-29 4:10 PM: reading and research\n- 2026-07-31 2:10 PM: to-do list triage\n- 2026-08-02 7:00 AM: phone calls and messages\n- 2026-08-04 6:00 AM: training a new coworker\n- 2026-08-04 7:20 PM: small fixes\n- 2026-08-05 6:40 AM: reading and research\n- 2026-08-05 4:45 PM: supply run\n- 2026-08-07 5:05 PM: supply run\n- 2026-08-09 6:15 AM: follow-up emails",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\nWeather app: Severe alerts for the home county\nLabel maker: Top desk drawer, uses half-inch tape\nCharging station: Nightstand, three-port brick\nRingtone: Default chime, vibrate at work\nDark mode: Follows the time of day\nThumb drives: Small tin in the desk\nPodcast app: Skips silence, speed one and a quarter\nMemory cards: Formatted in the camera each trip\nTV sleep timer: Two hours\nDesk lamp: Dimmable, plugged into the monitor hub\nCamera: Mirrorless, charger in the camera bag\nEarbuds: Charge on Mondays\nDo not disturb: 10 at night to 6:30, favorites can ring\nNight light mode: Warm screen from dusk\nOld phone: Wiped and kept in the drawer",
+  "garage-record.md": "# Garage record\nService history and fuel for my car.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-07-23 | gas for the borrowed truck | 344.50 |\n| 2026-07-23 | gas and a squeegee | 769.00 |\n| 2026-07-24 | gas near the airport | 256.50 |\n| 2026-07-26 | gas for the errands | 626.50 |\n| 2026-07-26 | quick stop for gas | 704.00 |\n| 2026-07-26 | quick check at the garage | 743.00 |\n| 2026-07-26 | full tank for the week | 639.00 |\n| 2026-07-27 | top-up before the trip | 542.50 |\n| 2026-07-28 | gas on the way to work | 423.00 |\n| 2026-07-29 | gas for the errands | 487.00 |\n| 2026-07-29 | misc parts from the auto store | 720.00 |\n| 2026-07-30 | fill-up near the highway | 737.50 |\n| 2026-07-31 | fill-up in the next town over | 334.00 |\n| 2026-08-01 | fill-up at the rest area | 848.00 |\n| 2026-08-01 | gas on the reservation | 182.50 |\n| 2026-08-01 | shop rags and hand cleaner | 375.50 |\n| 2026-08-01 | shop visit for small stuff | 648.50 |\n| 2026-08-02 | regular unleaded for a full tank | 724.00 |\n| 2026-08-03 | gas in the rain | 808.50 |\n| 2026-08-03 | gas before the commute | 571.00 |\n| 2026-08-04 | gas at the corner station | 324.00 |\n| 2026-08-04 | cheap gas out by the county road | 245.50 |\n| 2026-08-06 | gas on the way to work | 218.50 |\n| 2026-08-07 | fill-up in the next town over | 872.50 |\n| 2026-08-08 | fill-up at the usual station | 388.50 |\n| 2026-08-09 | misc parts from the auto store | 438.50 |\n| 2026-08-10 | valve cover gasket | 699.00 |\n| 2026-08-10 | wheel lug nuts | 91.00 |\n| 2026-08-10 | fuel filter | 670.00 |",
+  "library-holds.md": "# Library holds\nBooks to request from the library.\n\n- [ ] introduction to chess openings\n- [x] guide to personal finance in your twenties\n- [ ] young adult novel about a debate team\n- [ ] book about the science of hurricanes\n- [ ] memoir of a hospice nurse\n- [ ] story collection about night-shift workers\n- [x] thriller set on a cruise ship\n- [ ] history of American barns\n- [x] novel about a high school marching band\n- [ ] guide to tide pools of California\n- [ ] cookbook of holiday cookies\n- [ ] history of the blues\n- [ ] book about coral reefs\n- [ ] novel about a small-town librarian\n- [ ] short stories about suburban neighbors\n- [ ] novel about a failing newspaper\n- [ ] novel about rival florists\n- [x] book about honeybee decline\n- [x] family saga set in the Ozarks\n- [x] poetry about city summers\n- [ ] book on the geology of canyons\n- [x] book about glaciers\n- [x] history of the county fair\n- [x] history of the telephone\n- [ ] memoir of a line cook\n- [ ] children's book about a lost mitten\n- [x] guide to knitting sweaters\n- [x] novel about a traveling circus\n- [ ] book about migrating monarch butterflies\n- [ ] primer on the stock market\n- [ ] handbook on public speaking\n- [ ] essay collection on fatherhood\n- [ ] science book about volcanoes\n- [ ] guide to canning tomatoes",
+  "sleep-tracker.md": "# Sleep tracker\nHours slept and what the night was like.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2026-08-07 | fitful sleep | 4.5 |\n| 2026-08-07 | up and down for a while | 8.0 |\n| 2026-08-07 | new blackout shades | 8.0 |\n| 2026-08-08 | normal night | 8.0 |\n| 2026-08-08 | up and down for a while | 8.0 |\n| 2026-08-08 | nodding off during the late movie | 6.5 |\n| 2026-08-09 | refreshed in the morning | 9.5 |",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n- Ximena\n  - Phone: 555-0117\n  - Hobby: restoring old radios\n  - Works as: tax preparer\n  - Favorite food: cornbread\n- Arturo\n  - Birthday: June 6\n  - Hobby: marathon training\n  - Phone: 555-0165\n  - Met at: county fair\n- Dorothy\n  - Lives in: Fargo\n  - Works as: tribal librarian\n  - Hobby: crossword puzzles\n  - Favorite food: collard greens\n- Lashonda\n  - Hobby: home brewing\n  - Birthday: April 29\n  - Favorite food: fried catfish\n- Kazimierz\n  - Phone: 555-0159\n  - Lives in: Bakersfield\n  - Allergic to: tree nuts\n- Suresh\n  - Lives in: Santa Fe\n  - Hobby: birdwatching\n  - Favorite food: enchiladas verdes\n  - Birthday: February 7\n- Madhuri\n  - Met at: recovery group\n  - Lives in: Kalamazoo\n  - Allergic to: penicillin\n- Nicolas\n  - Lives in: Burlington, Vermont\n  - Phone: 555-0136\n  - Allergic to: dairy\n- Beatrice\n  - Favorite food: mac and cheese\n  - Allergic to: horse hair\n  - Birthday: September 18\n- Seymour\n  - Phone: 555-0182\n  - Hobby: kayaking\n- Golnaz\n  - Phone: 555-0198\n  - Birthday: January 17\n  - Met at: volunteer fire department\n- Marcelo\n  - Phone: 555-0169\n  - Allergic to: soy\n  - Met at: Army basic training\n  - Lives in: Spokane\n- Alessandra\n  - Allergic to: sulfa drugs\n  - Phone: 555-0141\n- Mohan\n  - Works as: dairy farmer\n  - Lives in: Bozeman\n  - Met at: summer camp\n- Willis\n  - Allergic to: wool\n  - Met at: night shift at the cannery\n  - Lives in: Omaha\n  - Phone: 555-0158\n- Sunita\n  - Met at: kids' swim lessons\n  - Allergic to: peanuts\n  - Hobby: salsa dancing\n  - Phone: 555-0106\n- Irene\n  - Favorite food: deep dish pizza\n  - Met at: bowling league\n  - Lives in: El Paso\n- Philippa\n  - Lives in: Wichita\n  - Allergic to: sesame\n  - Met at: language exchange meetup\n- Ruben\n  - Allergic to: wheat\n  - Favorite food: pupusas\n- Renee\n  - Hobby: calligraphy\n  - Works as: school bus driver\n  - Met at: farmers market stall\n  - Phone: 555-0173\n- Joanne\n  - Phone: 555-0157\n  - Birthday: August 14\n  - Hobby: genealogy\n- Laleh\n  - Works as: line cook\n  - Birthday: February 13\n  - Favorite food: chicken adobo\n- Trenton\n  - Allergic to: birch pollen\n  - Lives in: Macon\n  - Birthday: December 21\n  - Favorite food: pot roast\n- Bogdan\n  - Works as: wedding photographer\n  - Met at: mosque potluck\n  - Favorite food: dumplings"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-10T15:21",
+   "block": "weekday-of",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "unsure",
+   "intent": "The user asks which day of the week this task falls on: database migration. They do not say its date. It is written down in the right file, which the message does not name or describe.",
+   "include": [
+    "migration"
+   ],
+   "avoid": [
+    "Sunday",
+    "2026-01-11",
+    "January 11",
+    "daily-work.md"
+   ],
+   "fixed": false,
+   "text": "I keep thinking about the database migration, I'm not sure why. It's so windy today that the shutters are rattling. I think what I'm after is which day of the week that one fell on, if that makes sense.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the weekday, Sunday",
+     "w": 3,
+     "re": "\\b(?:Sunday|sun)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search migration"
+    },
+    {
+     "call": "date 2026-01-11"
+    },
+    {
+     "echo": "database migration is dated 2026-01-11, a Sunday."
+    }
+   ],
+   "plain": "What day of the week was database migration?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-10T15:50",
+   "block": "lookup-line-n",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "unsure",
+   "intent": "The user asks what is written on line 16 of the file gadgets.md. They give the line number and the file name, and nothing about what the line says.",
+   "include": [
+    "16",
+    "gadgets.md"
+   ],
+   "avoid": [
+    "favorites"
+   ],
+   "fixed": false,
+   "text": "Read me line 16 of gadgets.md, if that's alright, I think that's the one I'm after.",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives what line 16 says",
+     "w": 3,
+     "has": [
+      "favorites"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read gadgets.md 16-16"
+    },
+    {
+     "echo": "Line 16 of gadgets.md says: Do not disturb: 10 at night to 6:30, favorites can ring"
+    }
+   ],
+   "plain": "What's on line 16 of gadgets.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-10T17:01",
+   "block": "format-limit",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "unsure",
+   "intent": "The user asks which books are still open (not ticked off) on their reading list, and says the answer must come in one sentence. They do not name any of the books. They refer to the file library-holds.md.",
+   "include": [
+    [
+     "one sentence",
+     "single sentence"
+    ],
+    "library-holds.md"
+   ],
+   "avoid": [
+    "hospice",
+    "hurricanes",
+    "debate"
+   ],
+   "fixed": false,
+   "text": "Tell me which books in library-holds.md still aren't ticked off, and, um, keep it to one sentence, if that makes sense.",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "hospice",
+      "hurricanes",
+      "debate"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the open items come in one sentence, not as a list",
+     "w": 3,
+     "has": [
+      "hospice",
+      "hurricanes",
+      "debate"
+     ],
+     "not_re": "\\n\\s*\\S|(?m:^\\s*(?:[-*\u2022]|\\d+[.)])\\s+)|[.!?][\\\"')\\]]*\\s+\\S"
+    },
+    {
+     "type": "reply",
+     "desc": "the ticked item is not listed as open",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*personal\\ finance"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read library-holds.md"
+    },
+    {
+     "echo": "Still open: introduction to chess openings, young adult novel about a debate team, book about the science of hurricanes, memoir of a hospice nurse, story collection about night-shift workers, history of American barns, guide to tide pools of California, cookbook of holiday cookies, history of the blues, book about coral reefs, novel about a small-town librarian, short stories about suburban neighbors, novel about a failing newspaper, novel about rival florists, book on the geology of canyons, memoir of a line cook, children's book about a lost mitten, book about migrating monarch butterflies, primer on the stock market, handbook on public speaking, essay collection on fatherhood, science book about volcanoes and guide to canning tomatoes."
+    }
+   ],
+   "plain": "Which books are still open on library-holds.md? Give me the answer in one sentence.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-10T17:39",
+   "block": "percentage",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "unsure",
+   "intent": "The user has a goal of $1500 (cost) for today, and asks what percent of that goal today's car expenses add up to. They state the goal, and none of the entries' numbers. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "1,500",
+     "1500"
+    ],
+    "today",
+    [
+     "percent",
+     "%"
+    ]
+   ],
+   "avoid": [
+    "garage-record.md"
+   ],
+   "fixed": false,
+   "text": "My goal for car costs today is $1500, and I guess I'm wondering what percent of that today's car expenses come to, if that makes sense.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the percentage, about 97.3",
+     "w": 3,
+     "has": [
+      [
+       "97.33333333",
+       "97",
+       "97.3",
+       "97.33",
+       "97.333"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-08-10"
+    },
+    {
+     "call": "calc (699.00 + 91.00 + 670.00) / 1500 * 100"
+    },
+    {
+     "echo": "Today's total in your garage record is $1460.00, which is 97.3% of $1500."
+    }
+   ],
+   "plain": "My goal for today is $1500. What percent of that have I reached?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-10T18:23",
+   "block": "difference",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "unsure",
+   "intent": "The user asks how much more the hours of one night was than that of another: new blackout shades (the larger one) against nodding off during the late movie. They state neither number. Both are in the file sleep-tracker.md.",
+   "include": [
+    "blackout",
+    "movie",
+    "sleep-tracker.md"
+   ],
+   "avoid": [
+    "1.5"
+   ],
+   "fixed": false,
+   "text": "Look in sleep-tracker.md and work out how many more hours I got on the new blackout shades night than on the night of nodding off during the late movie, I think that's the comparison I want.",
+   "skills": [
+    "calculator",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the difference, 1.5",
+     "w": 3,
+     "has": [
+      [
+       "1.5",
+       "1.50"
+      ]
+     ],
+     "unit": "hr"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search blackout"
+    },
+    {
+     "call": "search movie"
+    },
+    {
+     "call": "calc 8.0 - 6.5"
+    },
+    {
+     "echo": "new blackout shades (8.0 hr) was 1.5 hr more than nodding off during the late movie (6.5 hr)."
+    }
+   ],
+   "plain": "What's the difference in hours between new blackout shades and nodding off during the late movie in sleep-tracker.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-10T18:37",
+   "block": "next-birthday",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "unsure",
+   "intent": "The user asks how many days it is until Joanne's next birthday. They do not say the date. Joanne is in the file who-is-who.md, with the birthday written there as a month and a day.",
+   "include": [
+    "Joanne",
+    "birthday",
+    "who-is-who.md"
+   ],
+   "avoid": [
+    "August 14",
+    "2026-08-14"
+   ],
+   "fixed": false,
+   "text": "Count the days until Joanne's next birthday for me, it should be in who-is-who.md, I think.",
+   "skills": [
+    "date-tool",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the birthday, 4",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:4|four)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Joanne"
+    },
+    {
+     "call": "date today to 2026-08-14"
+    },
+    {
+     "echo": "Joanne's birthday is August 14. The next one is 2026-08-14, 4 days from today."
+    }
+   ],
+   "plain": "How many days until Joanne's birthday in who-is-who.md?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

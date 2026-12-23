@@ -1,0 +1,98 @@
+{
+ "id": "m300-506",
+ "now": "2026-09-17T19:06",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "c_untick"
+  ],
+  "person": "Sami, a sound engineer living in a farm",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "groceries-this-week.md": "# Groceries for This Week\nMy shopping list for dinners at the farm and late nights at the mixing desk.\n\n- [x] Oats for breakfast before feeding the hens\n- [x] Plain yogurt for the last of our blackberries\n- [ ] Red lentils for soup with the garden carrots\n- [ ] Tortillas for wraps to take to Friday’s soundcheck\n- [ ] Apples that can survive a day in my gear bag\n- [ ] Cheddar for toast when I get home from the gig"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-17T19:06",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my grocery list, I still need to buy the stuff I make my AM porridge with. Ticked it by mistake.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [ ] Oats for breakfast before feeding the hens: there",
+     "w": 3.0,
+     "file": "groceries-this-week.md",
+     "re": "^\\s*[-*+]\\s*\\[ \\]\\s*Oats\\ for\\ breakfast\\ before\\ feeding\\ the\\ hens\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "groceries-this-week.md has 6 list and table lines",
+     "w": 2,
+     "file": "groceries-this-week.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "groceries-this-week.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Oats\\ for\\ breakfast\\ before\\ feeding\\ the\\ hens\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Plain\\ yogurt\\ for\\ the\\ last\\ of\\ our\\ blackberries\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Red\\ lentils\\ for\\ soup\\ with\\ the\\ garden\\ carrots\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Tortillas\\ for\\ wraps\\ to\\ take\\ to\\ Friday’s\\ soundcheck\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Apples\\ that\\ can\\ survive\\ a\\ day\\ in\\ my\\ gear\\ bag\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Cheddar\\ for\\ toast\\ when\\ I\\ get\\ home\\ from\\ the\\ gig\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "groceries-this-week.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read groceries-this-week.md"
+    },
+    {
+     "call": "replace groceries-this-week.md 4-4",
+     "body": "- [ ] Oats for breakfast before feeding the hens"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

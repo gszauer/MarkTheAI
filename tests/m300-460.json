@@ -1,0 +1,84 @@
+{
+ "id": "m300-460",
+ "now": "2027-01-09T20:51",
+ "plan": {
+  "edition": 4,
+  "kind": "mixed",
+  "units": {
+   "worth": {
+    "m": 1,
+    "km": 1000
+   },
+   "asked": "metres"
+  },
+  "person": "a signal engineer on the railways",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "duct-checks.md": "# Cable route checks\nThis is my log of the cable route I've checked for the Merewick renewal.\n\n- 2027-01-02: Checked 180 m of duct behind the old signal box.\n- 2027-01-03: Checked 1.2 km of duct along the marsh embankment.\n- 2027-01-04: Left the gate key with Nisha at the depot.\n- 2027-01-05: Checked 340 m of duct by the goods shed.\n- 2027-01-06: Checked 0.8 km of duct on the approach to Fen Lane.\n- 2027-01-07: Sent Nisha the photos of the cracked lid.\n- 2027-01-07: Checked 95 m of duct beside the footbridge.\n- 2027-01-08: Checked 1.05 km of duct past Willow Cutting.",
+  "mums-birthday.md": "# Mum's birthday\nThings to sort out for Mum's birthday lunch at my place.\n\n- Ask Beth to bring the folding chairs.\n- Order a lemon cake from Pippa's bakery.\n- Get the photo of Mum and Aunt June off my old phone.\n- Put the good tablecloth in the wash."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-09T20:51",
+   "block": "units-mixed",
+   "level": 2,
+   "text": "How many metres of duct have I checked so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 3,665 metres",
+     "w": 3,
+     "has": [
+      [
+       "3,665",
+       "3665"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search duct"
+    },
+    {
+     "call": "calc 180 + 1.2 * 1000 + 340 + 0.8 * 1000 + 95 + 1.05 * 1000"
+    },
+    {
+     "echo": "3,665 metres so far."
+    }
+   ]
+  }
+ ]
+}

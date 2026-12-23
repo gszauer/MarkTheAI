@@ -1,0 +1,112 @@
+{
+ "id": "m300-488",
+ "now": "2027-10-17T16:19",
+ "plan": {
+  "edition": 5,
+  "kind": "reformat",
+  "sub": "table-to-list",
+  "person": "a nurse on night shifts in a city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "shift-snacks.md": "# Shift Snacks\nThis is what I packed for my 2027-10-17 night shift on 6 West at Harborview in Seattle.\n\n| Snack | Where I put it |\n| --- | --- |\n| Ginger tea | Side pocket of my tote |\n| Sesame crackers | Top drawer at the nurses’ station |\n| Pear slices | Clear tub in the staff fridge |\n| Lemon yogurt | Blue lunch bag in the staff fridge |",
+  "pottery-pickup.md": "# Pottery Pickup\nThese are my notes for picking up the bowl I made for Aunt Nita.\n\n- Pick it up on 2027-10-20 after 2:00 PM at Rain City Clay.\n- Look on the shelf by the studio sink for the tag that says Maya R.\n- Bring the striped dish towel to wrap it.\n- Check whether the glaze covered the little nick on the rim."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-17T16:19",
+   "block": "markdown-reformat",
+   "level": 2,
+   "text": "can you turn my shift snacks table into a plain bullet list? one bullet per row, with the snack and where I put it",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "Ginger tea: a list line of its own",
+     "w": 2,
+     "file": "shift-snacks.md",
+     "has": [
+      "tea"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "Sesame crackers: a list line of its own",
+     "w": 2,
+     "file": "shift-snacks.md",
+     "has": [
+      "crackers"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "Pear slices: a list line of its own",
+     "w": 2,
+     "file": "shift-snacks.md",
+     "has": [
+      "slices"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "Lemon yogurt: a list line of its own",
+     "w": 2,
+     "file": "shift-snacks.md",
+     "has": [
+      "yogurt"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "no table row is left",
+     "w": 2,
+     "file": "shift-snacks.md",
+     "re": "^\\s*\\|",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "shift-snacks.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read shift-snacks.md"
+    },
+    {
+     "call": "write shift-snacks.md",
+     "body": "# Shift Snacks\nThis is what I packed for my 2027-10-17 night shift on 6 West at Harborview in Seattle.\n\n- Ginger tea, Side pocket of my tote\n- Sesame crackers, Top drawer at the nurses’ station\n- Pear slices, Clear tub in the staff fridge\n- Lemon yogurt, Blue lunch bag in the staff fridge"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

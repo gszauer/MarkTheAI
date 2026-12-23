@@ -1,0 +1,155 @@
+{
+ "id": "m300-059",
+ "seed": 1018953153,
+ "now": "2026-07-23T16:25",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 17,
+  "length": 8,
+  "n_steps": 1,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "expenses",
+   "gift-ideas",
+   "home-repairs",
+   "learning-goals",
+   "people",
+   "pets",
+   "plants",
+   "recipes",
+   "running",
+   "shopping",
+   "sleep",
+   "subscriptions",
+   "symptoms",
+   "tech-setup",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n1. salt and pepper grinders\n2. sunglasses\n3. cheese board\n4. birdhouse\n5. coffee mug\n6. donation to a charity\n7. apron\n8. sticker book\n9. kite",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2026-07-24 2:40 PM: playdate at the park\n- 2026-07-25 3:25 PM: lunch with a friend\n- 2026-07-27 1:35 PM: follow-up visit\n- 2026-07-30 11:00 AM: grocery pickup window\n- 2026-08-02 11:05 AM: friend coming over\n- 2026-08-04 8:25 AM: appointment downtown\n- 2026-08-06 1:40 PM: meeting at work\n- 2026-08-07 5:10 PM: prescription pickup",
+  "device-notes.md": "# Device Notes\nSettings and setup details for my computers, phone and home network.\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Earbuds**\nCharge on Mondays\n\n**Music library**\nStreaming playlists, downloads for flights\n\n**Night light mode**\nWarm screen from dusk\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Memory cards**\nFormatted in the camera each trip\n\n**Thumb drives**\nSmall tin in the desk\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Weather app**\nSevere alerts for the home county\n\n**TV picture mode**\nMovie mode, motion smoothing turned off\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Phone case**\nRugged one with the card slot\n\n**Old phone**\nWiped and kept in the drawer\n\n**Wallpaper**\nPhoto from the lake trip\n\n**Printer default**\nDouble-sided, black and white\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Laptop lid**\nClosing it puts the machine to sleep",
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n## chicken and dumplings\n- Source: mother-in-law's kitchen\n- Pairs with: crusty bread\n- Serves: 2\n- Secret ingredient: soy sauce\n\n## tamale pie\n- Last made: 2025-05-18\n- Occasion: Thanksgiving\n- Cookware: deep pie plate\n- Source: church potluck cookbook\n\n## deviled eggs\n- Batch cost: $46.50\n- Source: farmers market vendor\n- Occasion: camping trips\n\n## sloppy joes\n- Serves: 8\n- Source: coworker's lunch swap\n- Last made: 2026-02-28\n\n## pulled jackfruit sandwiches\n- Source: cousin in San Antonio\n- Serves: 6\n- Batch cost: $54.49\n\n## carrot cake\n- Pairs with: saltine crackers\n- Source: diner where I waited tables\n- Secret ingredient: nutmeg\n\n## coconut curry\n- Source: video from a home cook\n- Secret ingredient: mustard powder\n\n## split pea soup\n- Last made: 2025-02-17\n- Source: my own trial and error\n\n## focaccia\n- Pairs with: hot sauce on the side\n- Batch cost: $78.50\n- Source: library cooking class\n\n## wild rice hotdish\n- Last made: 2025-02-22\n- Source: temple sisterhood collection\n\n## elote salad\n- Last made: 2025-04-28\n- Cookware: waffle iron\n- Source: tribal elders' luncheon\n- Occasion: Mardi Gras\n\n## gingerbread loaf\n- Occasion: Hanukkah\n- Serves: 5\n- Cookware: immersion blender\n\n## falafel wraps\n- Batch cost: $76.99\n- Source: hospital cafeteria chef",
+  "green-things.md": "# Green Things\nA reference for the plants I am trying to keep alive.\n\n## tulip bulbs\n- Last repotted: 2024-09-04\n- Got it from: seed library\n- Watering: every nine days in winter\n- Paid: $106.99\n\n## chocolate mint\n- Watering: light sprinkle each morning\n- Trouble: leans toward the light\n\n## marigolds\n- Location: under the grow light in the basement\n- Next feeding: 2027-08-06\n\n## barrel cactus\n- Next feeding: 2027-05-21\n- Paid: $38.49\n- Got it from: division from my sister\n\n## collard greens row\n- Got it from: previous homeowner left it\n- Location: whiskey barrel by the mailbox\n- Pot: straw bale\n\n## camellia\n- Watering: every two weeks with distilled water\n- Next feeding: 2026-10-23\n\n## dwarf apple tree\n- Last repotted: 2025-03-15\n- Next feeding: 2026-10-03\n- Pot: hanging macrame holder\n\n## crape myrtle\n- Got it from: native plant society\n- Pot: mason jar of water\n- Location: cold frame behind the shed\n- Next feeding: 2026-08-31\n\n## milkweed\n- Location: greenhouse bench\n- Pot: cinder block cavity\n- Paid: $151.00\n- Trouble: crispy edges\n\n## garlic chives\n- Pot: wall-mounted pocket\n- Paid: $11.99\n\n## Japanese maple\n- Watering: hardly ever, maybe quarterly\n- Got it from: grocery store checkout\n\n## prickly pear\n- Location: hallway by the skylight\n- Last repotted: 2026-03-08\n- Watering: sprinkler zone four\n- Paid: $60.00\n\n## azalea\n- Next feeding: 2027-05-28\n- Location: balcony railing planter\n- Last repotted: 2026-06-30",
+  "house-projects.md": "# House projects\nRepair jobs waiting to be done at home.\n\n1. hang new curtain rod in den\n2. replace cracked soap dish\n3. mount fire extinguisher in kitchen\n4. tighten loose bed frame bolts\n5. fill nail holes in bedroom wall\n6. clean ceiling vents\n7. repaint trim in nursery\n8. pressure wash walkway\n9. replace laundry room light cover\n10. sweep out garage\n11. clean bathroom fan grille\n12. repaint rusty handrail\n13. replace porch swing chain\n14. replace cracked flowerpot\n15. sand rough spot on banister\n16. tighten loose curtain bracket\n17. replace broken blind slats\n18. organize tool bench\n19. replace stove burner drip pans\n20. tighten loose chair screws\n21. replace shower curtain rod\n22. fix loose shelf bracket in pantry\n23. rehang fallen pantry shelf\n24. hang coat hooks by entry\n25. tighten loose coat rack",
+  "market-list.md": "# Market list\nWhat to bring home from the supermarket.\n\n1. carrots\n2. lip balm\n3. pork chops\n4. mushrooms\n5. cottage cheese\n6. ramen noodles\n7. bell peppers\n8. lemons\n9. celery\n10. bleach\n11. dental floss\n12. kosher salt\n13. napkins\n14. popcorn kernels\n15. root beer\n16. quinoa\n17. pretzels\n18. honey\n19. lemonade\n20. cotton swabs\n21. almonds\n22. broccoli crowns",
+  "nights.md": "# Nights\nOne line per night about how I slept.\n\n## 2026-07-04\n- yawning all afternoon\n- up too late again\n\n## 2026-07-05\n- late one again\n\n## 2026-07-06\n- normal night\n\n## 2026-07-08\n- hungry on waking\n\n## 2026-07-09\n- hungry on waking\n\n## 2026-07-10\n- hard time getting up\n\n## 2026-07-11\n- rested feeling on waking\n\n## 2026-07-12\n- decent sleep with nothing to note\n- shallow sleep\n\n## 2026-07-14\n- average night\n\n## 2026-07-16\n- average night\n\n## 2026-07-17\n- up too late again\n\n## 2026-07-19\n- warm night\n\n## 2026-07-20\n- thirsty on waking\n\n## 2026-07-21\n- rested feeling on waking\n- tired in the morning\n- usual bedtime\n\n## 2026-07-22\n- fitful sleep\n- bed by the usual time",
+  "people.md": "# People\nFacts about friends, family and other people I know.\n\n- Andrew\n  - Allergic to: birch pollen\n  - Birthday: October 6\n- Tevita\n  - Phone: 555-0197\n  - Met at: farmers market stall\n  - Lives in: Pensacola\n- Harriet\n  - Hobby: marathon training\n  - Favorite food: tamales\n  - Lives in: Kalamazoo\n  - Birthday: November 29\n- Elke\n  - Allergic to: mango\n  - Favorite food: matzo ball soup\n  - Phone: 555-0189\n  - Lives in: Dayton\n- Cameron\n  - Hobby: salsa dancing\n  - Allergic to: ibuprofen\n- Socorro\n  - Birthday: February 9\n  - Lives in: Tallahassee\n- Willis\n  - Lives in: Boise\n  - Works as: long-haul trucker\n  - Met at: roller rink\n  - Phone: 555-0137\n- Rafael\n  - Met at: recovery group\n  - Favorite food: gumbo\n  - Lives in: Flagstaff\n  - Allergic to: wheat\n- Girma\n  - Works as: warehouse supervisor\n  - Phone: 555-0146\n  - Allergic to: bee stings",
+  "pet-sitter-info.md": "# Pet Sitter Info\nEverything a sitter needs to know about each pet.\n\n## Midnight\n- Kind: standard poodle\n- Favorite spot: screened lanai\n\n## Radar\n- Last checkup: 2025-03-28\n- Age: 9\n- Kind: gray tabby cat\n- Sitter: landlord's daughter\n\n## Yeti\n- Food: tropical flakes\n- Sitter: pet hotel by the airport\n\n## Socks\n- Favorite spot: arm of the recliner\n- Last checkup: 2025-09-17\n- Food: hairball control dry mix\n\n## Copper\n- Sitter: boarding kennel on the highway\n- Last checkup: 2025-08-07\n\n## Gumbo\n- Favorite spot: kitchen rug\n- Last checkup: 2025-06-25\n- Food: thawed mice every ten days\n- Kind: Maine coon\n\n## Wasabi\n- Birthday: December 17\n- Age: 10\n\n## Pogo\n- Age: 5\n- Last checkup: 2025-12-31\n\n## Pancake\n- Kind: blue heeler\n- Last checkup: 2025-03-19\n\n## Jellybean\n- Last checkup: 2025-08-15\n- Vet: Granite Falls Animal Care\n- Food: lab blocks and sunflower seeds\n\n## Fennel\n- Favorite spot: driftwood branch\n- Birthday: August 28\n\n## Zucchini\n- Favorite spot: dog bed in the office\n- Last checkup: 2024-08-30\n- Age: 11\n- Kind: parakeet\n\n## Tugboat\n- Birthday: September 13\n- Kind: beagle mix\n\n## Comet\n- Kind: border collie\n- Food: puppy chow soaked in water\n- Favorite spot: behind the couch",
+  "recurring-charges.md": "# Recurring Charges\nRecurring bills and memberships with cost and renewal details.\n\n- snow plowing contract\n  - How to cancel: chat with support\n  - Note: referral credit pending\n  - Plan: punch card, pay per visit\n- campground club\n  - Started: 2025-08-03\n  - Plan: 200 gigabytes\n  - Paid from: backup checking account\n  - How to cancel: HR benefits site\n- telehealth membership\n  - How to cancel: mail back the card cut in half\n  - Note: gift from last Christmas\n  - Shared with: wife\n- professional association dues\n  - Note: only needed during tax season\n  - Shared with: girlfriend\n  - Paid from: cash-back card\n  - Started: 2024-10-12\n- piano lessons\n  - How to cancel: notify the treasurer\n  - Cost: $17.00\n- union dues\n  - Paid from: utility bill add-on\n  - Plan: legacy rate from signup\n  - How to cancel: anytime, no fee",
+  "road-work.md": "# Road work\nRecord of each run and its distance.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-06-30 | foggy morning miles | 5.5 |\n| 2026-06-30 | run with a side stitch | 11.0 |\n| 2026-07-01 | gentle jog after a cold | 3.5 |\n| 2026-07-02 | jog in the drizzle | 12.0 |\n| 2026-07-02 | run and then stretching | 9.0 |\n| 2026-07-03 | run with podcasts | 11.5 |\n| 2026-07-05 | plain old miles | 12.0 |\n| 2026-07-07 | morning jog | 3.5 |\n| 2026-07-09 | run and then stretching | 3.5 |\n| 2026-07-09 | cold morning run | 9.0 |\n| 2026-07-10 | run with podcasts | 12.5 |\n| 2026-07-12 | short run before work | 3.5 |\n| 2026-07-14 | light jog that ended early | 9.0 |\n| 2026-07-15 | morning jog | 12.0 |\n| 2026-07-17 | birthday miles | 11.0 |\n| 2026-07-18 | evening jog in the park | 12.5 |\n| 2026-07-20 | run at an easy effort | 4.0 |\n| 2026-07-21 | run after dinner | 4.0 |\n| 2026-07-22 | jog while the kids napped | 3.5 |",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n- 2026-07-12 8:10 AM: toiletries for the trip\n- 2026-07-13 6:50 AM: drinks with friends\n- 2026-07-13 8:25 AM: snack from the vending machine\n- 2026-07-14 10:20 AM: school supplies\n- 2026-07-15 6:15 PM: birthday dinner for mom\n- 2026-07-16 7:45 PM: cat litter\n- 2026-07-18 8:25 AM: sandwich at the deli\n- 2026-07-19 9:55 AM: donuts for the crew\n- 2026-07-19 8:15 PM: kitchen odds and ends\n- 2026-07-20 7:55 AM: few things at the dollar store\n- 2026-07-20 3:55 PM: shoelaces and insoles\n- 2026-07-21 11:20 AM: lunch out with coworkers\n- 2026-07-22 10:05 AM: kitchen odds and ends\n- 2026-07-22 7:30 PM: bottled water for the game",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n## 2026-07-11\n- came on suddenly\n\n## 2026-07-12\n- flare-up again\n- sluggish all day\n\n## 2026-07-13\n- slightly off all day\n\n## 2026-07-14\n- tired and achy\n\n## 2026-07-16\n- low energy but otherwise okay\n\n## 2026-07-17\n- flare-up again\n- vague unease\n- sluggish all day\n\n## 2026-07-18\n- woke me up once\n- lingering from last week\n\n## 2026-07-19\n- worse in the morning and better later\n\n## 2026-07-20\n- minor aches\n\n## 2026-07-21\n- eased with stretching\n\n## 2026-07-22\n- better after water",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n- [ ] clean bathroom mirror\n- [ ] confirm carpool schedule\n- [ ] take out recycling",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n## 2026-07-21\n- quick stop for gas\n- ice scraper and air freshener\n\n## 2026-07-22\n- fill-up at night",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n## Music\n- [ ] basic self-defense\n\n## Hands-on\n- [x] whistling a tune\n\n## Languages\n- [ ] painting a room"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-23T16:25",
+   "block": "add-event-date",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user has this appointment coming up: tutoring for the math final, on September 4 (that is 2026-09-04, the next September 4 after today) at 9:00 AM. They name the month and the day, not the year, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "tutoring",
+    [
+     "September 4",
+     "Sep 4"
+    ],
+    [
+     "9:00 am",
+     "9:00am",
+     "9:00 a.m.",
+     "9 am",
+     "9am",
+     "9 a.m."
+    ]
+   ],
+   "avoid": [
+    "calendar.md"
+   ],
+   "fixed": false,
+   "text": "The power flickered twice during the thunderstorm last night, and every clock in the house is still blinking. All those flashing numbers got me thinking about dates, and that the tutoring for the math final is on September 4 at 9:00 AM. The lightning was really something, it lit up the whole street. At least the storm cooled everything down.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "calendar.md",
+     "has": [
+      "tutoring"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-09-04",
+     "w": 2,
+     "file": "calendar.md",
+     "has": [
+      "tutoring",
+      "2026-09-04"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 9:00 AM",
+     "w": 1,
+     "file": "calendar.md",
+     "has": [
+      "tutoring",
+      "9:00 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of calendar.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "calendar.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "calendar.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append calendar.md",
+     "body": "- 2026-09-04 9:00 AM: tutoring for the math final"
+    },
+    {
+     "echo": "Saved to your calendar: tutoring for the math final, Friday 2026-09-04 at 9:00 AM."
+    }
+   ],
+   "plain": "I have tutoring for the math final on September 4 at 9:00 AM. Please keep track of it.",
+   "worded": true
+  }
+ ]
+}

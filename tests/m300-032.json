@@ -1,0 +1,996 @@
+{
+ "id": "m300-032",
+ "seed": 1236447256,
+ "now": "2026-02-01T11:37",
+ "plan": {
+  "trap": "no-header-file",
+  "voice": "fragments",
+  "start_files": 13,
+  "length": 30,
+  "n_steps": 11,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-reference",
+   "errands",
+   "exercise",
+   "expenses",
+   "food",
+   "garden",
+   "home-reference",
+   "reading-list",
+   "reading-sessions",
+   "running",
+   "watch-list",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "book-list.md": "# Book list\nBooks people have recommended to me.\n\n## Memoir\n- [ ] story collection about night-shift workers\n- [ ] book on the physics of music\n- [ ] primer on the stock market\n- [ ] book of logic puzzles\n\n## Science\n- [ ] essay collection on fatherhood\n- [ ] introduction to chess openings\n- [ ] novel about a traveling circus\n- [ ] handbook on public speaking\n\n## Fiction\n- [ ] history of the telephone\n- [ ] novel about a failing newspaper\n- [ ] science book about volcanoes\n- [ ] guide to houseplant care\n\n## How-to\n- [ ] short stories about suburban neighbors\n- [ ] book about honeybee decline\n- [ ] thriller set on a cruise ship",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n## 2026-01-28\n- hose repair\n\n## 2026-01-29\n- watering while on the phone\n- bucket of weeds to the bin\n- little bit of everything\n\n## 2026-01-30\n- morning walk-through\n\n## 2026-01-31\n- glove and tool shopping\n- evening watering\n- spot watering in the heat\n- general watering",
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\n**Window tint**\nFactory only\n\n**License plate frame**\nPlain black\n\n**Bike rack**\nHitch mount, 1.25 inch receiver\n\n**Tire gauge**\nGlove compartment\n\n**Charging cable**\nConsole bin\n\n**Vacuum**\nCoin machine at the wash\n\n**Child locks**\nOff since the kids got older\n\n**Heated seats**\nLow setting only\n\n**Garage clearance**\nFits only without the cargo box\n\n**Cup holder insert**\nRemoves for cleaning\n\n**First aid pouch**\nGlove compartment",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\n**Wrapping paper**\nUnder the guest bed\n\n**Luggage**\nAttic, far end\n\n**Card table**\nBehind the couch\n\n**Trash bags**\nUnder the kitchen sink",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n## 2026-01-26\n- slow going in a dense chapter\n\n## 2026-01-27\n- reading on the back steps\n\n## 2026-01-28\n- second look at the ending\n\n## 2026-01-29\n- chapter at the kitchen table\n- reread of a favorite part\n\n## 2026-01-31\n- pages before work",
+  "runs.md": "# Runs\nEvery run, with the distance.\n\n- 2026-01-14 3:15 PM: run on the usual route, 8.0 mi\n- 2026-01-14 8:55 PM: run before the storm, 6.5 mi\n- 2026-01-15 9:20 PM: run with a side stitch, 3.5 mi\n- 2026-01-16 1:25 PM: jog around the block, 8.0 mi\n- 2026-01-16 2:45 PM: easy miles with no watch, 10.0 mi\n- 2026-01-16 6:15 PM: run with a few pickups, 9.5 mi\n- 2026-01-16 8:55 PM: gentle jog after a cold, 10.0 mi\n- 2026-01-18 5:05 PM: foggy morning miles, 6.5 mi\n- 2026-01-18 7:40 PM: usual loop, 12.0 mi\n- 2026-01-18 9:00 PM: early run with deer sightings, 8.0 mi\n- 2026-01-18 9:40 PM: run with a side stitch, 11.5 mi\n- 2026-01-20 4:55 PM: weekend long run, 3.5 mi\n- 2026-01-22 8:45 PM: run before the storm, 12.0 mi\n- 2026-01-24 8:20 AM: run after work, 1.5 mi\n- 2026-01-25 2:20 PM: foggy morning miles, 2.0 mi\n- 2026-01-25 4:55 PM: evening jog in the park, 8.0 mi\n- 2026-01-26 3:20 PM: jog in the drizzle, 8.5 mi\n- 2026-01-27 8:35 PM: run in the dark, 3.0 mi\n- 2026-01-28 6:05 AM: run on icy sidewalks, 4.5 mi\n- 2026-01-29 10:55 PM: steady run and nothing special, 9.5 mi\n- 2026-01-31 10:50 PM: run with a few pickups, 7.5 mi",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2026-02-01 8:11 PM: homecoming parade\n- 2026-02-02 8:05 AM: playdate at the park\n- 2026-02-03 9:15 AM: family dinner at home\n- 2026-02-08 4:35 PM: family dinner at home\n- 2026-02-11 4:55 PM: routine lab work\n- 2026-02-13 8:25 AM: playdate at the park\n- 2026-02-13 11:35 AM: stop at the clinic\n- 2026-02-18 2:40 PM: errand at the hardware store\n- 2026-02-23 9:25 AM: walkthrough with the contractor\n- 2026-02-23 5:30 PM: library book return\n- 2026-02-23 6:55 PM: library book return\n- 2026-02-25 12:55 PM: drinks after work\n- 2026-02-27 1:50 PM: visit to the office downtown\n- 2026-03-02 12:20 PM: video call with the team\n- 2026-03-05 1:35 PM: package pickup at the counter\n- 2026-03-06 9:50 AM: drop-in hours at the office\n- 2026-03-08 5:50 PM: game night at home\n- 2026-03-09 1:25 PM: catch-up call\n- 2026-03-10 9:15 AM: open house at the elementary school\n- 2026-03-10 10:20 AM: coffee with a coworker\n- 2026-03-10 11:05 AM: prescription pickup\n- 2026-03-10 4:05 PM: poker night\n- 2026-03-11 8:45 AM: ride to the airport",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n- 2026-01-25 5:45 PM: bottled water for the game, $58.25\n- 2026-01-26 7:30 AM: ice cream for the kids, $39.50\n- 2026-01-26 2:00 PM: printer paper and ink, $218.50\n- 2026-01-26 9:30 PM: milk and bread run, $22.50\n- 2026-01-27 10:05 AM: picture frame, $107.50\n- 2026-01-29 10:25 AM: odds and ends from the drugstore, $59.25\n- 2026-01-29 6:55 PM: gum and mints, $19.00\n- 2026-01-30 1:50 PM: online order of household things, $156.50\n- 2026-01-31 10:55 AM: cleaning supplies, $138.75\n- 2026-01-31 8:55 PM: prescription sunglasses, $138.75",
+  "stops.md": "- [x] 2026-02-25: buy fresh tortillas\n- [ ] 2026-03-03: get lawn mower gas\n- [ ] 2026-03-09: buy batteries\n- [x] 2026-02-10: buy tape and boxes\n- [ ] 2026-02-19: drop off mail\n- [x] 2026-02-25: pick up a pie\n- [x] 2026-02-27: buy candles\n- [ ] 2026-03-05: grab printer paper\n- [ ] 2026-02-10: buy furnace filter\n- [x] 2026-02-28: get quarters for laundry\n- [x] 2026-02-25: grab coffee beans\n- [ ] 2026-03-03: buy tomato cages\n- [x] 2026-03-07: buy bread\n- [ ] 2026-02-07: pick up screws and nails\n- [ ] 2026-03-07: pick up takeout\n- [ ] 2026-02-09: pick up Sunday donuts\n- [ ] 2026-03-03: buy sunscreen\n- [x] 2026-02-04: get newspaper\n- [ ] 2026-03-03: pick up dog treats\n- [ ] 2026-02-19: stop at the deli\n- [ ] 2026-03-09: buy envelopes\n- [ ] 2026-03-13: get trash stickers\n- [ ] 2026-02-20: get cash from ATM\n- [ ] 2026-02-11: buy charcoal\n- [x] 2026-02-21: buy cough drops\n- [x] 2026-03-07: get duct tape\n- [ ] 2026-02-26: get bike tuned at bike shop\n- [ ] 2026-02-17: pick up cake from bakery\n- [ ] 2026-02-03: get snow tires put on\n- [ ] 2026-02-09: pick up skis from tune-up\n- [ ] 2026-02-11: get document notarized\n- [x] 2026-03-04: buy garden hose\n- [ ] 2026-03-02: buy wrapping paper\n- [ ] 2026-02-19: buy dish soap\n- [ ] 2026-02-19: buy birdseed",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-01-23 | active recovery walk | 105 |\n| 2026-01-23 | hill walk with poles | 75 |\n| 2026-01-24 | back and biceps | 80 |\n| 2026-01-25 | stroll on the beach | 30 |\n| 2026-01-25 | quick stretch after waking up | 115 |\n| 2026-01-25 | walk to the store and back | 35 |\n| 2026-01-25 | playground time with the kids | 110 |\n| 2026-01-26 | family bike ride | 70 |\n| 2026-01-27 | full-body lifting session | 75 |\n| 2026-01-27 | swim with the kids at the pool | 15 |\n| 2026-01-28 | cardio at the gym | 25 |\n| 2026-01-28 | easy walk on the lunch break | 115 |\n| 2026-01-28 | upper body session at the gym | 95 |\n| 2026-01-28 | swim with the kids at the pool | 35 |\n| 2026-01-28 | mowing with the push mower | 110 |\n| 2026-01-29 | arms and abs | 20 |\n| 2026-01-30 | free weights at the rec center | 65 |\n| 2026-01-31 | lower body session at the gym | 30 |\n| 2026-01-31 | swim with the kids at the pool | 90 |",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n1. documentary about hot air balloons\n2. drama about a fishing boat crew\n3. drama about a border town\n4. drama about a lottery winner\n5. film about a county fair\n6. documentary about skateboarding\n7. documentary about street food",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2026-01-29 | steamed rice and vegetables | 870 |\n| 2026-01-29 | grilled chicken thighs with zucchini | 330 |\n| 2026-01-30 | candy bar from the vending machine | 110 |\n| 2026-01-30 | clementine and a cheese stick | 890 |\n| 2026-01-30 | veggie burger with pickles | 100 |\n| 2026-01-30 | handful of cashews | 250 |\n| 2026-01-30 | half a grapefruit | 470 |\n| 2026-01-30 | half a grapefruit | 350 |\n| 2026-01-31 | watermelon wedges | 890 |",
+  "work-reference.md": "# Work Reference\nHow things are done at work and who handles what.\n\nAnniversary awards: Given at the staff meeting\nSoftball team: Sign up with the trainer\nSmoking area: Picnic table past the dock\nBirthday cards: Circulated by the receptionist\nCharity drive: Collection box in the lobby\nHoliday party: Mid-December, families welcome\nJury duty: Give the summons to your supervisor\nBike rack: Beside the north entrance\nAgenda items: To the chair ahead of time\nWhiteboard markers: Supply cabinet, top shelf\nOrg chart: On the intranet home page"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-01T11:37",
+   "block": "multi-instruction",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "fragments",
+   "intent": "In one message the user says two things. They have done or got this errand from their errand list, so it should be marked as done: get document notarized. And they ask what is still open on that list after that. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "notarized"
+   ],
+   "avoid": [
+    "bike shop",
+    "stops.md"
+   ],
+   "fixed": false,
+   "text": "Document notarized, done. Wondering which errands still open.",
+   "skills": [
+    "instructions",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "stops.md",
+     "item": [
+      "notarized"
+     ],
+     "state": true
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names an item that is still open",
+     "w": 3,
+     "has": [
+      "bike shop"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of stops.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "stops.md",
+     "drop": [
+      [
+       "notarized"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "stops.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read stops.md 31-31"
+    },
+    {
+     "call": "replace stops.md 31-31",
+     "body": "- [x] 2026-02-11: get document notarized"
+    },
+    {
+     "call": "read stops.md"
+    },
+    {
+     "echo": "Marked as done in your stops to make: get document notarized. Still open: 2026-03-03: get lawn mower gas, 2026-03-09: buy batteries, 2026-02-19: drop off mail, 2026-03-05: grab printer paper, 2026-02-10: buy furnace filter, 2026-03-03: buy tomato cages, 2026-02-07: pick up screws and nails, 2026-03-07: pick up takeout, 2026-02-09: pick up Sunday donuts, 2026-03-03: buy sunscreen, 2026-03-03: pick up dog treats, 2026-02-19: stop at the deli, 2026-03-09: buy envelopes, 2026-03-13: get trash stickers, 2026-02-20: get cash from ATM, 2026-02-11: buy charcoal, 2026-02-26: get bike tuned at bike shop, 2026-02-17: pick up cake from bakery, 2026-02-03: get snow tires put on, 2026-02-09: pick up skis from tune-up, 2026-03-02: buy wrapping paper, 2026-02-19: buy dish soap and 2026-02-19: buy birdseed."
+    }
+   ],
+   "plain": "Done with this one: get document notarized. And tell me what is still open there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T11:42",
+   "block": "make-table",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "fragments",
+   "intent": "The user wants to start tracking their weigh-ins by date (pounds). They have never written them down before. Today's reading is 233.7 lb. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    [
+     "233.7"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Weigh-in today: 233.7 lb. Never kept these anywhere before. Starting now, date by date.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a line holds today's date and the number",
+     "w": 3,
+     "has": [
+      "2026-02-01",
+      [
+       "233.7"
+      ]
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the reading",
+     "w": 1,
+     "has": [
+      "2026-02-01",
+      [
+       "233.7"
+      ]
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make scale.md",
+     "body": "# Scale\nWhat the scale says each morning.\n\n| Date | Pounds |\n|---|---|\n| 2026-02-01 | 233.7 |"
+    },
+    {
+     "echo": "Started scale.md with today's weigh-in: 2026-02-01, 233.7 lb."
+    }
+   ],
+   "plain": "Today's weigh-in came to 233.7 lb. I have never kept my weigh-ins anywhere, and from now on I will.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T12:51",
+   "block": "correct-date",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "fragments",
+   "intent": "In the right file, which the message does not name or describe, the entry \"poker night\" is dated 2026-03-10 (March 10), and that is the wrong day. The right date is March 9 (that is 2026-03-09). The user names the entry and gives the right date. Nothing else about the entry changes.",
+   "include": [
+    "poker",
+    [
+     "March 9",
+     "Mar 9",
+     "2026-03-09"
+    ]
+   ],
+   "avoid": [
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "Poker night: March 9, not March 10. Had the wrong day.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry is now dated 2026-03-09",
+     "w": 3,
+     "file": "schedule.md",
+     "has": [
+      "poker",
+      "2026-03-09"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 4:05 PM",
+     "w": 2,
+     "file": "schedule.md",
+     "has": [
+      "poker",
+      "4:05 PM",
+      "2026-03-09"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry is no longer dated 2026-03-10",
+     "w": 2,
+     "guard": true,
+     "file": "schedule.md",
+     "has": [
+      "poker",
+      "2026-03-10"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of schedule.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md",
+     "drop": [
+      [
+       "poker",
+       "2026-03-10"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read schedule.md 25-25"
+    },
+    {
+     "call": "replace schedule.md 25-25",
+     "body": "- 2026-03-09 4:05 PM: poker night"
+    },
+    {
+     "echo": "Fixed in your schedule: poker night is now on 2026-03-09."
+    }
+   ],
+   "plain": "The poker night is on the wrong day. It should be March 9, not March 10.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T14:15",
+   "block": "exclusion",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user wants to hear everything that is still open (not ticked off) on their errand list, except for one errand, which they name and want left out of the answer: pick up skis from tune-up. They refer to the file stops.md.",
+   "include": [
+    "skis",
+    "stops.md"
+   ],
+   "avoid": [
+    "bakery",
+    "snow tires"
+   ],
+   "fixed": false,
+   "text": "Open errands in stops.md. All except pick up skis from tune-up, leave that one out.",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply lists the other items",
+     "w": 3,
+     "has": [
+      "bakery",
+      "snow tires"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the excluded item is not listed",
+     "w": 3,
+     "guard": true,
+     "not_re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*skis"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read stops.md"
+    },
+    {
+     "echo": "Apart from that one, still open: 2026-03-03: get lawn mower gas, 2026-03-09: buy batteries, 2026-02-19: drop off mail, 2026-03-05: grab printer paper, 2026-02-10: buy furnace filter, 2026-03-03: buy tomato cages, 2026-02-07: pick up screws and nails, 2026-03-07: pick up takeout, 2026-02-09: pick up Sunday donuts, 2026-03-03: buy sunscreen, 2026-03-03: pick up dog treats, 2026-02-19: stop at the deli, 2026-03-09: buy envelopes, 2026-03-13: get trash stickers, 2026-02-20: get cash from ATM, 2026-02-11: buy charcoal, 2026-02-26: get bike tuned at bike shop, 2026-02-17: pick up cake from bakery, 2026-02-03: get snow tires put on, 2026-03-02: buy wrapping paper, 2026-02-19: buy dish soap and 2026-02-19: buy birdseed."
+    }
+   ],
+   "plain": "Which errands are still open on stops.md, apart from pick up skis from tune-up? Leave that one out of the answer.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T15:49",
+   "block": "log-hours-ago",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "fragments",
+   "intent": "The user had or did this expense 45 minutes ago: textbook rental ($37.75). They say \"45 minutes ago\" and do not give the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "textbook",
+    [
+     "45 minutes ago",
+     "45 min ago",
+     "45 mins ago"
+    ],
+    [
+     "37.75"
+    ]
+   ],
+   "avoid": [
+    "spending-log.md"
+   ],
+   "fixed": false,
+   "text": "Textbook rental, $37.75. Paid 45 minutes ago.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "spending-log.md",
+     "has": [
+      "textbook"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-02-01",
+     "w": 2,
+     "file": "spending-log.md",
+     "has": [
+      "textbook",
+      "2026-02-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 3:04 PM",
+     "w": 1,
+     "file": "spending-log.md",
+     "has": [
+      "textbook",
+      "3:04 PM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 37.75",
+     "w": 2,
+     "file": "spending-log.md",
+     "has": [
+      "textbook",
+      "37.75"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of spending-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "spending-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "spending-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 45 minutes"
+    },
+    {
+     "call": "append spending-log.md",
+     "body": "- 2026-02-01 3:04 PM: textbook rental, $37.75"
+    },
+    {
+     "echo": "Saved to your spending log: textbook rental ($37.75), Sunday 2026-02-01 at 3:04 PM."
+    }
+   ],
+   "plain": "I had this 45 minutes ago, please log it: textbook rental ($37.75).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T17:21",
+   "block": "correct-previous",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "fragments",
+   "intent": "A moment ago the user told the assistant about \"textbook rental\". That was a slip of the tongue: they meant \"lawn mower blade sharpening\". They correct themselves in a few words (\"no wait, I meant ..., not ...\"), and everything else they said about it stands. It concerns the right file, which the message does not name or describe.",
+   "include": [
+    "sharpening",
+    "textbook"
+   ],
+   "avoid": [
+    "spending-log.md"
+   ],
+   "fixed": false,
+   "text": "Slip of the tongue. Meant lawn mower blade sharpening, not textbook rental. Everything else as said.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says what the user meant",
+     "w": 3,
+     "file": "spending-log.md",
+     "has": [
+      "sharpening",
+      "2026-02-01"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 3:04 PM",
+     "w": 2,
+     "file": "spending-log.md",
+     "has": [
+      "sharpening",
+      "3:04 PM",
+      "2026-02-01"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 37.75",
+     "w": 2,
+     "file": "spending-log.md",
+     "has": [
+      "sharpening",
+      "37.75",
+      "2026-02-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the slip is gone",
+     "w": 2,
+     "guard": true,
+     "file": "spending-log.md",
+     "has": [
+      "textbook"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of spending-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "spending-log.md",
+     "drop": [
+      [
+       "textbook",
+       "2026-02-01"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "spending-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read spending-log.md 14-14"
+    },
+    {
+     "call": "replace spending-log.md 14-14",
+     "body": "- 2026-02-01 3:04 PM: lawn mower blade sharpening, $37.75"
+    },
+    {
+     "echo": "Fixed in your spending log: it now says lawn mower blade sharpening, not textbook rental."
+    }
+   ],
+   "plain": "No wait, I meant lawn mower blade sharpening, not textbook rental.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T18:27",
+   "block": "days-until",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "fragments",
+   "intent": "The user asks how many days it is from today until this appointment: open house at the elementary school. They do not say its date. It is written down, with its date, in the right file, which the message does not name or describe.",
+   "include": [
+    "open house"
+   ],
+   "avoid": [
+    "2026-03-10",
+    "March 10",
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "Open house at the elementary school coming up. No idea how many days away from today.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the entry, 37",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:37|thirty\\-seven|thirty\\ seven)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search open house"
+    },
+    {
+     "call": "date today to 2026-03-10"
+    },
+    {
+     "echo": "open house at the elementary school is on 2026-03-10, which is 37 days from today."
+    }
+   ],
+   "plain": "How many days until open house at the elementary school?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T18:50",
+   "block": "sort-list",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user wants the titles on one of their lists put in alphabetical order, A to Z. Nothing is to be added or removed. They refer to the file watchlist.md.",
+   "include": [
+    "alphabetical",
+    "watchlist.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "watchlist.md: titles into alphabetical order, A to Z. Nothing added, nothing dropped.",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "order",
+     "desc": "the items are in alphabetical order",
+     "w": 3,
+     "file": "watchlist.md",
+     "sequence": [
+      "documentary about hot air balloons",
+      "documentary about skateboarding",
+      "documentary about street food",
+      "drama about a border town",
+      "drama about a fishing boat crew",
+      "drama about a lottery winner",
+      "film about a county fair"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the header is kept",
+     "w": 2,
+     "guard": true,
+     "file": "watchlist.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item was lost or written twice",
+     "w": 3,
+     "guard": true,
+     "file": "watchlist.md",
+     "has": [
+      [
+       "documentary about hot air balloons",
+       "documentary about skateboarding",
+       "documentary about street food",
+       "drama about a border town",
+       "drama about a fishing boat crew",
+       "drama about a lottery winner",
+       "film about a county fair"
+      ]
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "watchlist.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "call": "read watchlist.md"
+    },
+    {
+     "call": "replace watchlist.md 4-10",
+     "body": "1. documentary about hot air balloons\n2. documentary about skateboarding\n3. documentary about street food\n4. drama about a border town\n5. drama about a fishing boat crew\n6. drama about a lottery winner\n7. film about a county fair"
+    },
+    {
+     "echo": "Sorted your watchlist alphabetically, from documentary about hot air balloons to film about a county fair."
+    }
+   ],
+   "plain": "Please sort the titles in watchlist.md alphabetically.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T20:07",
+   "block": "shorten",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "fragments",
+   "intent": "The user has written this paragraph for a message to other people and finds it too long. They want a much shorter version that still says the one thing that matters: the bakery order must be picked up before noon. They want nothing saved. The paragraph, word for word: \"Rest assured that we thought about it carefully. I am sorry for any confusion this may cause. As many of you already know, things have been in flux. I was asked to pass along the word that the bakery order must be picked up before noon. We talked it over at length before settling on this. We understand that this is not ideal for everybody.\"",
+   "include": [
+    "Rest assured that we thought about it carefully. I am sorry for any confusion this may cause. As many of you already know, things have been in flux. I was asked to pass along the word that the bakery order must be picked up before noon. We talked it over at length before settling on this. We understand that this is not ideal for everybody."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Paragraph for a group message, far too long. One point matters: the bakery order must be picked up before noon. Rest is fluff: \"Rest assured that we thought about it carefully. I am sorry for any confusion this may cause. As many of you already know, things have been in flux. I was asked to pass along the word that the bakery order must be picked up before noon. We talked it over at length before settling on this. We understand that this is not ideal for everybody.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply keeps the key fact",
+     "w": 3,
+     "has": [
+      "noon"
+     ]
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply has at most two thirds of the words (43 of 65)",
+     "w": 3,
+     "min": 4,
+     "max": 43,
+     "quoted": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Shorter: The bakery order must be picked up before noon."
+    }
+   ],
+   "plain": "This paragraph in my draft is far too long for what it says: \"Rest assured that we thought about it carefully. I am sorry for any confusion this may cause. As many of you already know, things have been in flux. I was asked to pass along the word that the bakery order must be picked up before noon. We talked it over at length before settling on this. We understand that this is not ideal for everybody.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T20:23",
+   "block": "lookup-latest",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user asks what their most recent appointment was: the last one that is not still to come. They do not say what it was or when. The answer is in the file schedule.md.",
+   "include": [
+    [
+     "last",
+     "latest",
+     "most recent"
+    ],
+    "schedule.md"
+   ],
+   "avoid": [
+    "homecoming"
+   ],
+   "fixed": false,
+   "text": "From schedule.md: most recent appointment. Last one already past, not upcoming.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the most recent entry",
+     "w": 3,
+     "has": [
+      "homecoming"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-02-01"
+    },
+    {
+     "echo": "The most recent appointment in your schedule is homecoming parade at 8:11 PM, on 2026-02-01."
+    }
+   ],
+   "plain": "What was my most recent appointment in schedule.md, the last one before now?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-01T20:59",
+   "block": "save-if-present",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "fragments",
+   "intent": "The user gives this expense, which was on January 31 (2026-01-31); they give no clock time: prescription sunglasses ($138.75). They are not sure whether it is already written down, and want it recorded only if it is not. It is there already, in the right file, which the message does not name or describe.",
+   "include": [
+    "sunglasses",
+    [
+     "138.75"
+    ],
+    [
+     "2026-01-31",
+     "January 31",
+     "Jan 31",
+     "Jan. 31",
+     "31 January",
+     "1/31"
+    ]
+   ],
+   "avoid": [
+    "spending-log.md"
+   ],
+   "fixed": false,
+   "text": "Prescription sunglasses, $138.75, paid January 31. Maybe already told you. If so, once is plenty.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "spending-log.md",
+     "has": [
+      "sunglasses"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of spending-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "spending-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "spending-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was added or changed",
+     "w": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search sunglasses"
+    },
+    {
+     "echo": "That's already in your spending log: prescription sunglasses ($138.75)."
+    }
+   ],
+   "plain": "If it's not there yet, record this for January 31: prescription sunglasses ($138.75).",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

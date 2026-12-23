@@ -1,0 +1,87 @@
+{
+ "id": "m300-217",
+ "seed": 812153160,
+ "now": "2027-05-29T17:50",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 6,
+  "length": 8,
+  "n_steps": 1,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "garden",
+   "restaurants",
+   "sleep",
+   "subscriptions",
+   "to-dos",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n## Harvest Moon Vegan Deli\n- Ask for: round table for eight\n- Good for: big family gatherings\n\n## Copper Ladle\n- Cuisine: Thai\n- Usual order: veggie plate and injera\n- Location: strip mall next to the laundromat\n- Good for: book club dinners\n\n## Buttermilk Junction\n- Location: industrial park by the brewery\n- Phone: 555-0114\n- Cuisine: classic diner breakfast\n\n## Sakura Bento Stop\n- Usual order: mutton stew and frybread\n- Cuisine: Cuban",
+  "get-done.md": "# Get it done\nJobs I keep meaning to finish.\n\n1. mow lawn\n2. plan weekly meals\n3. fold laundry\n4. refill soap dispensers",
+  "planting-notes.md": "# Planting notes\nNotes on what I plant and tend.\n\n## 2027-05-24\n- watering after the dry spell\n\n## 2027-05-25\n- fence line cleanup\n- planters rearranged on the porch\n- twine and stakes restocked\n- morning walk-through\n\n## 2027-05-26\n- quick weeding\n- shed tidying\n- sweeping the walkway\n- fence line cleanup\n- hose repair\n- yard waste to the curb\n- short session before dark\n- twine and stakes restocked\n- walk-through to check on everything\n\n## 2027-05-27\n- spot watering in the heat\n- watering the hanging baskets\n- shed tidying\n- hand watering the dry corner\n- few weeds pulled by hand\n\n## 2027-05-28\n- general yard work",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n## martial arts dojo tuition\n- Cost: $144.50\n- Started: 2025-08-20\n- Shared with: aunt in El Paso\n\n## website domain registration\n- Renews: 2027-07-25\n- Paid from: personal debit card\n- Started: 2026-07-08\n- Shared with: brother in Denver\n\n## propane tank refills\n- Started: 2027-03-30\n- Paid from: mom's account\n\n## professional association dues\n- Paid from: online wallet balance\n- Note: bundled discount ends soon\n- Renews: 2028-05-17\n- How to cancel: online under account settings\n\n## bowling league fees\n- Note: billing date moved to the fifteenth\n- Paid from: money order\n- Cost: $98.50\n- How to cancel: ask the organizer to remove me\n\n## diaper delivery\n- How to cancel: early termination fee applies\n- Cost: $93.49\n- Note: device limit is two\n- Plan: ten classes per month\n\n## union dues\n- Cost: $142.50\n- Shared with: sister's family\n\n## campground club\n- How to cancel: phone tree, option six\n- Paid from: credit union savings\n- Started: 2027-01-24\n\n## makerspace membership\n- Paid from: side-gig account\n- Note: consider downgrading\n\n## podcast supporter tier\n- Plan: teacher discount\n- How to cancel: call during business hours",
+  "sleep-log.md": "# Sleep log\nHow I slept each night and for how long.\n\n- 2027-05-23 12:40 PM: bit short on sleep\n- 2027-05-25 9:15 AM: shallow sleep\n- 2027-05-26 9:30 AM: one wake-up\n- 2027-05-27 4:10 PM: so-so night\n- 2027-05-28 2:55 PM: warm night",
+  "work-cheat-sheet.md": "# Work Cheat Sheet\nQuick answers about processes and deadlines at work.\n\n**Microwave**\nTwo in the break room\n\n**Smoking area**\nPicnic table past the dock\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Bike rack**\nBeside the north entrance\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Charity drive**\nCollection box in the lobby\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Agenda items**\nTo the chair ahead of time\n\n**Carpool board**\nNext to the time clock\n\n**Lockers**\nAssigned on the first day\n\n**Holiday party**\nMid-December, families welcome\n\n**Shredding**\nLocked bin in the copy room\n\n**Mother's room**\nAsk the front desk for scheduling"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-29T17:50",
+   "block": "delete-file",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "storyteller",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their renewals: What renews when, what it costs and how to cancel it. They describe it in words, not by file name.",
+   "include": [],
+   "avoid": [
+    "renewals.md"
+   ],
+   "fixed": false,
+   "text": "Having gone through everything I keep with you, I can see the renewals one hasn't been useful in a long time. Could you get rid of that whole renewals file, the one with what renews when, what it costs and how to cancel? I no longer need it.",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "renewals.md is gone",
+     "w": 3,
+     "file": "renewals.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "renewals.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete renewals.md"
+    },
+    {
+     "echo": "Deleted renewals.md."
+    }
+   ],
+   "plain": "Please delete the file for my renewals. I don't need it anymore.",
+   "worded": true
+  }
+ ]
+}

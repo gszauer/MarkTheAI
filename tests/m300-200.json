@@ -1,0 +1,174 @@
+{
+ "id": "m300-200",
+ "seed": 1515843610,
+ "now": "2027-11-10T10:54",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 22,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "chores-done",
+   "exercise",
+   "garden",
+   "gift-ideas",
+   "learning-goals",
+   "meal-ideas",
+   "medication",
+   "party-planning",
+   "people",
+   "pets",
+   "plants",
+   "projects",
+   "reading-list",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "sleep",
+   "symptoms",
+   "watch-list",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n## 2027-10-22\n- gas on the reservation\n- air for the tires\n\n## 2027-10-23\n- gas and a squeegee\n- air for the tires\n\n## 2027-10-24\n- gas\n\n## 2027-10-25\n- gas at the slow pump\n\n## 2027-10-26\n- gas at the warehouse club\n\n## 2027-10-27\n- fill-up near the highway\n\n## 2027-10-28\n- gas with the rewards discount\n\n## 2027-10-30\n- fill-up near the highway\n\n## 2027-11-01\n- gas on the reservation\n\n## 2027-11-02\n- fill-up across the state line\n\n## 2027-11-03\n- top-up before the trip\n\n## 2027-11-04\n- few gallons to get home\n\n## 2027-11-05\n- gas at the slow pump\n\n## 2027-11-07\n- small part ordered online\n- quick stop for gas\n\n## 2027-11-08\n- gas with the rewards discount\n- small part ordered online\n\n## 2027-11-09\n- quick check at the garage\n- shop visit for small stuff",
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n- [ ] 2027-11-19: make guest list\n- [ ] 2027-11-22: slice lemons and limes\n- [ ] 2027-11-15: set out sunscreen\n- [ ] 2027-12-14: set budget\n- [ ] 2027-11-22: choose outfit\n- [ ] 2027-12-17: post photos to family group\n- [ ] 2027-12-19: write card message\n- [x] 2027-12-20: buy ketchup and mustard\n- [ ] 2027-11-29: move cars out of driveway\n- [ ] 2027-12-12: gather board games\n- [ ] 2027-11-27: choose menu\n- [x] 2027-12-03: buy lighter for grill\n- [x] 2027-12-12: make extra ice\n- [x] 2027-12-20: put up directional signs\n- [x] 2027-12-06: set aside vegetarian plates\n- [ ] 2027-11-17: pick up grandparents\n- [ ] 2027-11-23: buy plastic cups\n- [ ] 2027-12-12: write down who brought what\n- [ ] 2027-12-20: tidy guest bathroom\n- [ ] 2027-12-18: chill drinks overnight\n- [x] 2027-12-08: find speaker cable\n- [ ] 2027-11-21: wipe down patio furniture",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n- 2027-11-06 5:35 PM: everything taken on time\n- 2027-11-07 7:40 AM: late dose after forgetting\n- 2027-11-07 8:05 PM: pills with a snack\n- 2027-11-08 6:40 AM: dose when the alarm went off\n- 2027-11-08 6:50 PM: tablet with dinner\n- 2027-11-09 10:25 AM: pills after the shower\n- 2027-11-09 8:30 PM: chewable after lunch",
+  "exercise-log.md": "# Exercise log\nRecord of my exercise sessions by date.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-10-28 | weights with a trainer | 25 |\n| 2027-10-29 | group fitness class | 75 |\n| 2027-10-30 | hike at the state park | 90 |\n| 2027-10-30 | warm-up and cooldown only | 90 |\n| 2027-10-31 | playground time with the kids | 65 |\n| 2027-11-01 | hike at the state park | 100 |\n| 2027-11-02 | warm-up and cooldown only | 10 |\n| 2027-11-02 | active recovery walk | 30 |\n| 2027-11-02 | gentle movement class | 120 |\n| 2027-11-03 | interval workout on the machines | 70 |\n| 2027-11-05 | lower body session at the gym | 50 |\n| 2027-11-05 | short hike to the overlook | 115 |\n| 2027-11-05 | weekend hike with the scouts | 45 |\n| 2027-11-05 | full-body lifting session | 115 |\n| 2027-11-06 | chest and triceps | 50 |\n| 2027-11-08 | morning walk with a neighbor | 45 |\n| 2027-11-08 | stairs all day at work | 100 |\n| 2027-11-08 | group fitness class | 100 |\n| 2027-11-08 | swim with the kids at the pool | 70 |\n| 2027-11-09 | circuit training at the gym | 50 |\n| 2027-11-09 | swim with the kids at the pool | 100 |\n| 2027-11-09 | posture exercises at the desk | 115 |",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n## Yael\n- Phone: 555-0193\n- Met at: commuter ferry\n\n## Augustus\n- Favorite food: kielbasa\n- Birthday: September 6\n- Works as: paralegal\n\n## Aidan\n- Birthday: January 10\n- Phone: 555-0163\n\n## Edwin\n- Allergic to: horse hair\n- Lives in: Chattanooga\n- Works as: tribal librarian\n\n## Ophelia\n- Met at: freshman dorm\n- Birthday: March 19\n\n## Malia\n- Phone: 555-0179\n- Allergic to: adhesive bandages",
+  "garden.md": "# Garden\nWhat got done in the garden.\n\n- 2027-10-30 8:00 PM: watering the new plantings\n- 2027-10-31 10:05 AM: bags of clippings hauled out\n- 2027-10-31 1:35 PM: fence line cleanup\n- 2027-10-31 3:00 PM: garden notes and planning\n- 2027-11-01 11:20 AM: hose untangling and watering\n- 2027-11-01 12:40 PM: quick look for pests\n- 2027-11-02 3:40 PM: light cleanup\n- 2027-11-03 3:15 PM: puttering around the beds\n- 2027-11-04 1:00 PM: bucket of weeds to the bin\n- 2027-11-05 11:20 AM: glove and tool shopping\n- 2027-11-05 11:55 AM: twine and stakes restocked\n- 2027-11-05 8:10 PM: watering while on the phone\n- 2027-11-05 10:50 PM: tidying of the beds\n- 2027-11-06 10:20 AM: small cleanup by the shed\n- 2027-11-06 12:35 PM: tidying of the beds\n- 2027-11-07 6:15 PM: quick look for pests\n- 2027-11-07 10:35 PM: picking what was ripe\n- 2027-11-09 3:55 PM: hose untangling and watering",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n## 2027-11-02\n- tidying the kitchen\n\n## 2027-11-03\n- shoes back by the door\n\n## 2027-11-05\n- weekend cleanup\n- tidy of the bedroom\n\n## 2027-11-07\n- evening reset of the house\n- bit of straightening\n- general pickup\n- tidy before company\n\n## 2027-11-08\n- wiping the table\n\n## 2027-11-09\n- sock matching",
+  "kitchen-notes.md": "# Kitchen Notes\nNotes on the dishes I cook and how I make them.\n\n- dill pickles\n  - Batch cost: $45.00\n  - Occasion: first cold snap of fall\n  - Pairs with: sauteed kale\n  - Secret ingredient: splash of fish sauce\n- chicken and dumplings\n  - Last made: 2027-03-14\n  - Occasion: Hanukkah\n  - Source: PTA bake sale sheet\n  - Cookware: air fryer\n- focaccia\n  - Secret ingredient: toasted cumin seeds\n  - Batch cost: $48.50\n- strawberry rhubarb jam\n  - Source: temple sisterhood collection\n  - Cookware: pizza stone\n  - Pairs with: grilled corn\n  - Occasion: Diwali\n- tamale pie\n  - Source: great-grandmother's tin box\n  - Occasion: family reunion\n  - Last made: 2027-10-17\n  - Serves: 6",
+  "menu-ideas.md": "# Menu ideas\nMeals to try on a night with time to cook.\n\n1. baked cod with lemon\n2. pinto beans with flour tortillas\n3. bean and cheese nachos\n4. tomato basil pasta\n5. polenta with roasted tomatoes\n6. cold cut subs\n7. peanut noodles with chicken\n8. garlic butter shrimp over rice\n9. sausage and kale soup\n10. tofu scramble with peppers\n11. tilapia with mango salsa\n12. sweet potato hash with fried eggs\n13. vegetable soup with barley\n14. broccoli cheddar soup\n15. baked ham sliders\n16. chicken lettuce wraps\n17. potato soup with chives\n18. spinach and feta stuffed chicken\n19. angel hair with clams\n20. pasta salad with salami\n21. roasted vegetable grain bowls\n22. orange chicken with steamed rice\n23. chicken and wild rice soup\n24. bagels with smoked trout\n25. tortellini in broth",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\n**Business cards**\nOrder form on the intranet\n\n**Holiday party**\nMid-December, families welcome\n\n**Bike rack**\nBeside the north entrance\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Org chart**\nOn the intranet home page\n\n**Company picnic**\nLate summer at the county park\n\n**Bus pass**\nDiscount through human resources\n\n**Recycling**\nBlue bins by each printer\n\n**Meeting minutes**\nPosted by the note taker\n\n**Copy paper**\nStorage closet by the copier",
+  "pet-sitter-info.md": "# Pet Sitter Info\nEverything a sitter needs to know about each pet.\n\n- Sesame\n  - Vet: Dr. Haddad at Summit\n  - Sitter: pet hotel by the airport",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n## okra\n- Next feeding: 2028-06-13\n- Location: under the grow light in the basement\n- Last repotted: 2027-02-12\n- Got it from: neighbor who was moving\n\n## sunflowers\n- Watering: keep the tray of pebbles wet\n- Paid: $28.00\n\n## garlic chives\n- Watering: after the moisture meter reads two\n- Next feeding: 2028-11-03\n\n## prickly pear\n- Location: laundry room counter\n- Got it from: landlord's leftover pots\n- Next feeding: 2028-01-25\n- Paid: $39.49\n\n## sweet potato slips\n- Paid: $31.50\n- Pot: blue glazed ceramic\n\n## Japanese maple\n- Pot: copper kettle\n- Location: rock garden slope\n- Next feeding: 2028-02-27\n\n## purple coneflower\n- Trouble: yellowing lower leaves\n- Got it from: school fundraiser\n- Last repotted: 2026-06-09\n\n## milkweed\n- Trouble: slugs\n- Location: south-facing bay window\n- Last repotted: 2027-10-06\n\n## camellia\n- Watering: none from November to March\n- Trouble: frost damage\n- Location: foundation bed out front\n\n## azalea\n- Last repotted: 2027-08-03\n- Pot: bonsai tray\n\n## dwarf apple tree\n- Location: dining table centerpiece\n- Next feeding: 2028-02-19\n- Paid: $159.50\n\n## chocolate mint\n- Last repotted: 2027-07-30\n- Trouble: black spot\n- Next feeding: 2028-03-18",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n## Splurges\n- [ ] salt and pepper grinders\n- [ ] tin of shortbread\n- [x] sticker book\n- [ ] sunglasses\n- [ ] jump rope\n- [x] restaurant gift certificate\n\n## Stocking stuffers\n- [ ] bath bombs\n- [ ] spice rack\n- [ ] throw pillow\n- [x] cozy sweater\n- [x] car wash coupons\n\n## Kids\n- [ ] donation to a charity\n- [x] lip gloss\n- [ ] gloves\n- [ ] bottle of maple syrup\n- [ ] potted orchid\n- [x] knit hat\n\n## Experiences\n- [ ] playing cards\n- [ ] wind chimes\n- [ ] cheese board\n- [x] birdhouse\n- [ ] flower bouquet",
+  "project-tracker.md": "# Project Tracker\nEach project with its next step, helpers and costs.\n\n## greenhouse from old windows\n- Blocked by: no free weekend until next month\n- Tool needed: orbital sander\n- Target date: 2028-01-14\n- Next step: back up the files\n\n## dryer vent cleaning\n- Tool needed: cordless impact driver\n- Materials from: classified ad pickup\n- Blocked by: kids' tournament season\n- Spent so far: $45.50\n\n## water heater flush\n- Helper: college friend visiting in June\n- Started: 2027-10-07\n- Target date: 2028-09-18\n\n## podcast recording corner\n- Helper: neighbor who used to frame houses\n- Next step: sort the hardware into jars\n- Tool needed: flatbed scanner\n- Started: 2026-10-11\n\n## beehive frames\n- Helper: teenage daughter\n- Spent so far: $138.50\n\n## dining table refinish\n- Blocked by: muddy yard\n- Target date: 2028-10-14\n- Tool needed: hammer drill\n\n## kayak rack\n- Blocked by: power must be shut off first\n- Spent so far: $174.00\n\n## household budget spreadsheet\n- Tool needed: caulking tube and applicator\n- Started: 2025-12-11\n- Blocked by: wrong size delivered\n- Helper: electrician from the union hall\n\n## swamp cooler tune-up\n- Materials from: online order shipped to the house\n- Blocked by: store is out of stock\n\n## pond liner\n- Next step: stain and let it cure\n- Tool needed: sewing machine with a walking foot",
+  "reading-journal.md": "# Reading journal\nNotes on what I read each day.\n\n## 2027-10-29\n- weekend reading catch-up\n- reading in the hammock\n- return to the book I set down\n\n## 2027-10-30\n- reading in the bath\n\n## 2027-10-31\n- reading on the back steps\n\n## 2027-11-01\n- catch-up on the library loan\n\n## 2027-11-02\n- reading on the flight\n\n## 2027-11-03\n- half a chapter at the laundromat\n\n## 2027-11-04\n- reading on the flight\n- reading until I dozed off\n\n## 2027-11-06\n- bit of the current novel\n\n## 2027-11-07\n- chapter during the kids' practice\n- late-night pages\n\n## 2027-11-08\n- reading aloud to the family\n\n## 2027-11-09\n- reading aloud to the family",
+  "restaurants.md": "# Restaurants\nPlaces I eat out, with notes on each.\n\n- Wildflower Tea Room\n  - Last visit: 2026-04-03\n  - Good for: team outings\n  - Cuisine: Nigerian\n- Harvest Moon Vegan Deli\n  - Phone: 555-0117\n  - Typical bill: $68.50\n  - Last visit: 2027-08-19\n  - Ask for: table away from the speakers\n- Hacienda Girasol\n  - Good for: catching up with an old friend\n  - Phone: 555-0147\n- Arepa Avenue\n  - Usual order: spaghetti and meatballs\n  - Location: suburban plaza with the big fountain\n  - Last visit: 2026-07-11\n  - Phone: 555-0102\n- Peking Lantern Express\n  - Phone: 555-0131\n  - Typical bill: $161.99\n- Blue Plate on Maine Street\n  - Typical bill: $123.00\n  - Phone: 555-0174\n  - Usual order: number four combo with extra broth",
+  "sleep-diary.md": "# Sleep diary\nDiary of sleep quality and hours.\n\n- 2027-10-20 8:20 PM: slow to fall asleep, 7.0 hr\n- 2027-10-20 10:55 PM: slow start to the day, 5.5 hr\n- 2027-10-22 7:05 PM: fitful sleep, 8.5 hr\n- 2027-10-23 11:20 AM: average night, 6.5 hr\n- 2027-10-23 6:15 PM: up and down for a while, 8.5 hr\n- 2027-10-24 9:45 AM: bit short on sleep, 7.0 hr\n- 2027-10-24 11:05 AM: rough start but fine after, 10.0 hr\n- 2027-10-26 6:25 AM: straight through until morning, 7.5 hr\n- 2027-10-27 8:00 AM: quiet night, 10.0 hr\n- 2027-10-28 9:45 PM: lights out on time, 9.0 hr\n- 2027-10-29 10:25 PM: average night, 4.0 hr\n- 2027-10-31 11:35 AM: dragging all morning, 10.0 hr\n- 2027-11-01 7:05 PM: refreshed in the morning, 6.5 hr\n- 2027-11-02 10:30 AM: usual bedtime, 6.0 hr\n- 2027-11-02 10:50 PM: lights out on time, 8.0 hr\n- 2027-11-02 10:50 PM: up too late again, 4.0 hr\n- 2027-11-04 11:10 AM: some dreams I do not remember, 10.0 hr\n- 2027-11-05 6:30 AM: good night overall, 8.5 hr\n- 2027-11-07 10:50 PM: heavy sleep, 4.0 hr\n- 2027-11-08 4:40 PM: hungry on waking, 5.5 hr\n- 2027-11-08 5:55 PM: fine sleep, 9.5 hr\n- 2027-11-09 9:10 PM: in bed early and up early, 9.5 hr",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n## 2027-10-29\n- nothing major\n\n## 2027-10-30\n- flare-up again\n- general malaise\n- nothing major\n\n## 2027-10-31\n- minor aches\n- noticeable after dinner\n- better after water\n\n## 2027-11-01\n- lingering from last week\n\n## 2027-11-02\n- came on suddenly\n\n## 2027-11-03\n- mild but annoying\n\n## 2027-11-05\n- started before lunch\n\n## 2027-11-06\n- rough morning\n\n## 2027-11-07\n- faded by noon\n\n## 2027-11-08\n- better after water\n- came on suddenly\n\n## 2027-11-09\n- came on suddenly\n- kind of queasy feeling\n- not quite myself",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n1. stargazing with a telescope\n2. using a torque wrench\n3. throwing a curveball\n4. cartwheels\n5. trimming a cat's claws\n6. brewing pour-over coffee\n7. jump-starting a car\n8. cartooning\n9. jump rope tricks\n10. golf putting\n11. painting a room\n12. soap making\n13. tennis serve\n14. splitting firewood\n15. ironing a dress shirt\n16. sketching faces\n17. folding a fitted sheet\n18. cutting kids' hair\n19. whistling a tune\n20. budgeting with envelopes\n21. naming constellations\n22. grilling steaks evenly\n23. remembering names\n24. paddling a canoe",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n- [ ] history of rodeo\n- [ ] book about coral reefs\n- [ ] book on learning to sail\n- [x] novel about a traveling circus\n- [ ] novel about a high school marching band",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n## Series\n- [ ] comedy about a substitute teacher\n\n## Movies\n- [ ] holiday special with carolers\n\n## Comedy\n- [x] show about flea market finds\n\n## Documentaries\n- [ ] comedy about neighbors feuding",
+  "weight-log.md": "# Weight log\nMy weight, logged each time I step on the scale.\n\n| Date | Pounds |\n|---|---|\n| 2027-11-07 | 165.2 |\n| 2027-11-08 | 165.4 |\n| 2027-11-09 | 164.8 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-10T10:54",
+   "block": "remove-subject",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "storyteller",
+   "intent": "The user no longer wants anything kept about Sesame. All of it should go: the heading and every fact under it. Sesame is a pet in their pet sitter info (described in words, not by file name).",
+   "include": [
+    "Sesame"
+   ],
+   "avoid": [
+    "pet-sitter-info.md"
+   ],
+   "fixed": false,
+   "text": "Sesame doesn't live with us anymore, so a sitter will never need any of that. Take everything about Sesame out of my pet sitter info, the heading and every detail under it.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "the heading for Sesame is gone",
+     "w": 3,
+     "file": "pet-sitter-info.md",
+     "heading": [
+      "Sesame"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Vet went with it",
+     "w": 2,
+     "file": "pet-sitter-info.md",
+     "has": [
+      "Vet",
+      "Dr. Haddad at Summit"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Sitter went with it",
+     "w": 2,
+     "file": "pet-sitter-info.md",
+     "has": [
+      "Sitter",
+      "pet hotel by the airport"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of pet-sitter-info.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "pet-sitter-info.md",
+     "drop": [
+      [
+       "- Sesame"
+      ],
+      [
+       "- Vet: Dr. Haddad at Summit"
+      ],
+      [
+       "- Sitter: pet hotel by the airport"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "pet-sitter-info.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read pet-sitter-info.md 4-6"
+    },
+    {
+     "call": "replace pet-sitter-info.md 4-6"
+    },
+    {
+     "echo": "Removed Sesame from your pet sitter info, with everything under it."
+    }
+   ],
+   "plain": "Remove Sesame from my pet sitter info entirely, heading and all.",
+   "worded": true
+  }
+ ]
+}

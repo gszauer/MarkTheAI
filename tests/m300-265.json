@@ -1,0 +1,649 @@
+{
+ "id": "m300-265",
+ "seed": 1980051786,
+ "now": "2026-03-02T18:32",
+ "plan": {
+  "trap": "month-boundary",
+  "voice": "fragments",
+  "start_files": 17,
+  "length": 30,
+  "n_steps": 7,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "exercise",
+   "expenses",
+   "food",
+   "home-reference",
+   "meal-ideas",
+   "medication",
+   "party-planning",
+   "people",
+   "pets",
+   "reading-list",
+   "running",
+   "shopping",
+   "tech-setup",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n## Micah\n- Favorite food: chicken adobo\n- Lives in: Tallahassee\n- Works as: tax preparer\n- Phone: 555-0118\n\n## Jerome\n- Lives in: El Paso\n- Birthday: April 13\n- Hobby: crossword puzzles\n- Favorite food: spam musubi\n\n## Fernanda\n- Birthday: May 7\n- Works as: tribal librarian\n- Phone: 555-0149\n\n## Gretchen\n- Phone: 555-0199\n- Lives in: Scranton\n- Met at: high school marching band\n\n## Malia\n- Birthday: August 18\n- Favorite food: banh mi\n\n## Morgan\n- Allergic to: red food dye\n- Favorite food: split pea soup\n- Birthday: October 14\n- Works as: air traffic controller\n\n## Winifred\n- Hobby: birdwatching\n- Birthday: February 10\n- Favorite food: collard greens\n- Phone: 555-0154",
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2026-03-03 9:25 AM: reminder to confirm the time\n- 2026-03-03 9:40 AM: game night at home\n- 2026-03-03 10:55 AM: paperwork drop-off\n- 2026-03-06 8:20 AM: rescheduled standing meeting\n- 2026-03-11 10:50 AM: weekly check-in call\n- 2026-03-14 6:10 PM: lunch with a friend\n- 2026-03-19 10:20 AM: grocery pickup window\n- 2026-03-22 4:00 PM: dinner out\n- 2026-03-27 4:20 PM: grocery pickup window\n- 2026-03-30 1:30 PM: library book return\n- 2026-04-04 10:35 AM: appointment downtown\n- 2026-04-09 4:50 PM: movie with the kids\n- 2026-04-14 9:55 AM: walkthrough with the contractor\n- 2026-04-16 5:10 PM: meetup at the gym\n- 2026-04-18 12:40 PM: quick checkup\n- 2026-04-21 12:15 PM: walkthrough with the contractor\n- 2026-04-24 4:05 PM: video call with the team\n- 2026-04-27 12:20 PM: friend coming over\n- 2026-04-29 6:55 PM: package pickup at the counter\n- 2026-05-01 9:45 AM: prescription pickup\n- 2026-05-06 10:35 AM: notary for the title papers\n- 2026-05-06 2:10 PM: catch-up call\n- 2026-05-09 6:35 PM: routine lab work",
+  "device-notes.md": "# Device Notes\nSettings and setup details for my computers, phone and home network.\n\n**Thumb drives**\nSmall tin in the desk\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Map app**\nAvoids tolls by default\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Charging station**\nNightstand, three-port brick\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**TV picture mode**\nMovie mode, motion smoothing turned off\n\n**Printer default**\nDouble-sided, black and white\n\n**Music library**\nStreaming playlists, downloads for flights\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Family tech help**\nWeekends after lunch\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Keyboard layout**\nUS English\n\n**Phone case**\nRugged one with the card slot\n\n**Earbuds**\nCharge on Mondays\n\n**Trackpad**\nTap to click enabled\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Old phone**\nWiped and kept in the drawer\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Tripod**\nHall closet floor\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Mouse pad**\nExtended desk mat",
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n- 2026-02-25 9:05 AM: clementine and a cheese stick, 880 cal\n- 2026-02-25 1:45 PM: sesame noodles from the deli, 850 cal\n- 2026-02-27 11:50 AM: slice of banana bread, 940 cal\n- 2026-02-28 2:40 PM: sesame noodles from the deli, 230 cal\n- 2026-03-01 12:00 PM: shepherd's pie, 290 cal\n- 2026-03-01 12:05 PM: leftover lasagna, 350 cal\n- 2026-03-01 7:45 PM: buttered noodles, 620 cal",
+  "home-info.md": "# Home Info\nFacts about the house that I look up again and again.\n\n**Bird seed**\nMetal can in the garage\n\n**Trash bags**\nUnder the kitchen sink\n\n**Wrapping paper**\nUnder the guest bed\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Passports**\nFire safe in the office\n\n**Tax records**\nDesk, right side drawer\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Vacuum bags**\nType C, hall closet\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Potting soil**\nShed floor\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Cooler**\nGarage shelf above the bikes\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Garden tools**\nShed, pegboard on the right\n\n**Grill propane**\nSpare tank beside the shed",
+  "ledger.md": "# Ledger\nPayments and purchases with their amounts.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2026-02-20 | breakfast at the diner | 157.00 |\n| 2026-02-20 | burger and a shake | 3.50 |\n| 2026-02-20 | cat litter | 196.75 |\n| 2026-02-22 | lunch out with coworkers | 181.75 |\n| 2026-02-23 | wool hat and gloves | 174.25 |\n| 2026-02-25 | school supplies | 205.75 |\n| 2026-02-25 | smoothie after the gym | 90.50 |\n| 2026-02-25 | drinks with friends | 210.50 |\n| 2026-02-27 | shampoo and toothpaste | 125.00 |\n| 2026-02-27 | odds and ends from the drugstore | 55.00 |\n| 2026-02-27 | quick stop at the corner store | 243.00 |\n| 2026-02-28 | online order of household things | 134.00 |\n| 2026-03-01 | replacement umbrella | 62.50 |",
+  "meals.md": "# Meals\nMeals we like and want to make again.\n\n1. chicken and wild rice soup\n2. veggie burgers with sweet potato fries\n3. tilapia with mango salsa\n4. baked chicken drumsticks\n5. ravioli with brown butter\n6. roasted vegetable grain bowls\n7. tofu scramble with peppers\n8. vegetable soup with barley\n9. lemon pepper wings\n10. penne with vodka sauce",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] 2026-04-07: set up kids' craft corner\n- [ ] 2026-03-07: test extension cords\n- [ ] 2026-03-19: track RSVPs\n- [ ] 2026-03-03: send thank-you texts after\n- [ ] 2026-03-26: assign someone to greet at door\n- [x] 2026-03-21: post photos to family group\n- [ ] 2026-03-17: choose outfit\n- [x] 2026-03-16: pick party date\n- [ ] 2026-03-17: buy birthday crown\n- [x] 2026-04-10: move cars out of driveway\n- [x] 2026-03-23: slice watermelon\n- [ ] 2026-03-11: write down who brought what\n- [ ] 2026-03-19: make extra ice\n- [ ] 2026-03-26: wipe down patio furniture\n- [x] 2026-03-30: buy lighter for grill\n- [ ] 2026-03-22: borrow warming trays\n- [ ] 2026-03-27: set out coat rack\n- [x] 2026-03-08: deep clean the house\n- [x] 2026-03-23: wrap present\n- [x] 2026-04-03: arrange carpools\n- [ ] 2026-03-19: pick up hamburger buns\n- [ ] 2026-03-25: set out sunscreen\n- [ ] 2026-03-17: gather board games\n- [ ] 2026-03-03: plan arrival time for honoree\n- [ ] 2026-04-07: label food dishes\n- [x] 2026-03-18: buy extra toilet paper\n- [ ] 2026-03-17: find speaker cable\n- [ ] 2026-04-10: set out hand towels\n- [ ] 2026-03-22: plan rain backup\n- [ ] 2026-04-11: buy lemonade mix\n- [x] 2026-03-20: empty dishwasher beforehand\n- [ ] 2026-03-16: plan surprise entrance\n- [x] 2026-04-04: sweep back porch\n- [x] 2026-03-23: unlock side gate",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n## Pancake\n- Food: seed mix with fresh greens\n- Kind: beagle mix\n- Sitter: boarding kennel on the highway\n\n## Pistachio\n- Favorite spot: basking rock\n- Age: 4\n- Kind: corn snake\n\n## Midnight\n- Sitter: grandparents in the country\n- Food: sensitive stomach formula\n- Kind: blue heeler\n\n## Tugboat\n- Sitter: kid from the scout troop\n- Age: 2\n- Food: dusted crickets\n- Birthday: October 21",
+  "pills.md": "# Pills\nWhat I took and when.\n\n- 2026-02-15 12:45 PM: morning meds on schedule\n- 2026-02-15 1:10 PM: morning dose with food\n- 2026-02-15 2:55 PM: usual supplements\n- 2026-02-15 8:05 PM: medicated balm for the cold sore\n- 2026-02-17 7:15 PM: morning meds on schedule\n- 2026-02-19 10:05 PM: dose at the airport\n- 2026-02-21 10:50 PM: pills after the shower\n- 2026-02-23 2:40 PM: morning pills\n- 2026-02-24 11:45 AM: meds before leaving for work\n- 2026-02-24 5:50 PM: dose at the airport\n- 2026-02-24 10:30 PM: meds on the road\n- 2026-02-26 1:25 PM: afternoon dose\n- 2026-02-26 8:10 PM: half dose by mistake\n- 2026-02-27 6:40 AM: pills from the weekly organizer\n- 2026-03-01 5:35 PM: half dose by mistake",
+  "queue.md": "# Queue\nShows and films queued up to watch.\n\n1. thriller about a stolen painting\n2. sci-fi movie about a moon base\n3. movie about a talking parrot\n4. film about a blizzard\n5. romance set in a bookstore\n6. series on ancient ruins\n7. documentary about skateboarding\n8. drama about a college radio station\n9. movie about a magician\n10. comedy about a pet psychic\n11. series about a suburban book club\n12. show about cabin builders\n13. documentary about cheese makers\n14. animated movie about a brave mouse\n15. comedy about neighbors feuding\n16. documentary about glaciers\n17. documentary about street food\n18. film about a county fair\n19. comedy about a bad vacation\n20. drama about twin sisters\n21. series about a vet clinic\n22. show about flea market finds\n23. movie about a kite festival\n24. drama about a border town\n25. nature documentary on the Serengeti\n26. film about a mountain rescue\n27. drama about a lottery winner\n28. series about a newsroom\n29. drama about a jazz pianist\n30. documentary about typewriters",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n1. book of logic puzzles\n2. novel set on a river barge\n3. guide to composting at home\n4. guide to houseplant care\n5. mystery about a missing violin\n6. novel about a failing newspaper\n7. history of the county fair\n8. guide to canning tomatoes\n9. history of the zipper\n10. history of the telephone\n11. poetry about city summers\n12. history of rodeo\n13. book on writing better emails",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n- 2026-02-11 7:05 AM: weekend long run, 4.5 mi\n- 2026-02-12 5:00 PM: solo run after missing the group, 5.0 mi\n- 2026-02-14 6:25 PM: relaxed run with a coworker, 13.0 mi\n- 2026-02-15 4:45 PM: jog around the block, 12.5 mi\n- 2026-02-16 9:15 PM: run in new shoes, 12.0 mi\n- 2026-02-18 6:45 PM: gentle jog after a cold, 5.0 mi\n- 2026-02-19 11:00 AM: hot afternoon jog, 9.0 mi\n- 2026-02-19 3:15 PM: run in the dark, 6.5 mi\n- 2026-02-20 9:40 PM: jog with music, 10.5 mi\n- 2026-02-21 1:25 PM: hot afternoon jog, 12.0 mi\n- 2026-02-21 8:10 PM: plain old miles, 11.0 mi\n- 2026-02-21 8:15 PM: run with a side stitch, 2.0 mi\n- 2026-02-22 10:10 PM: easy miles with no watch, 8.0 mi\n- 2026-02-23 4:30 PM: slow run on tired legs, 1.0 mi\n- 2026-02-24 8:10 PM: light jog that ended early, 6.0 mi\n- 2026-02-25 8:15 AM: birthday miles, 12.0 mi\n- 2026-02-25 4:35 PM: easy run, 11.5 mi\n- 2026-02-26 8:40 AM: birthday miles, 5.0 mi\n- 2026-02-27 12:45 PM: relaxed run with a coworker, 6.5 mi\n- 2026-03-01 3:20 PM: morning jog, 10.0 mi",
+  "to-buy.md": "# To buy\nItems to get the next time someone goes shopping.\n\n1. string cheese\n2. pork chops\n3. red grapes\n4. root beer\n5. cotton swabs\n6. macaroni\n7. bleach\n8. raisins\n9. peaches\n10. dental floss",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-02-19 | bike commute to work | 45 |\n| 2026-02-20 | free weights at the rec center | 85 |\n| 2026-02-21 | moving boxes all afternoon | 100 |\n| 2026-02-22 | bike commute to work | 85 |\n| 2026-02-24 | full-body lifting session | 15 |\n| 2026-02-24 | weekend hike with the scouts | 65 |\n| 2026-02-24 | two walks with the dog | 100 |\n| 2026-02-25 | easy swim with no clock | 70 |\n| 2026-02-26 | weekend hike with the scouts | 50 |\n| 2026-02-27 | back and biceps | 50 |\n| 2026-03-01 | shoulder rehab bands | 15 |",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n- 2026-02-19 7:40 AM: gas paid inside, $849.00\n- 2026-02-21 9:05 AM: minor garage labor, $131.00\n- 2026-02-22 1:55 PM: gas at the corner station, $873.50\n- 2026-02-23 11:25 AM: tank filled at the grocery station, $748.00\n- 2026-02-23 6:15 PM: gas in the rain, $405.00\n- 2026-02-25 6:40 AM: gas for the errands, $476.50\n- 2026-02-26 6:40 AM: gas on payday, $266.50\n- 2026-02-28 2:30 PM: small part ordered online, $467.50\n- 2026-02-28 6:30 PM: regular unleaded for a full tank, $804.00\n- 2026-02-28 7:55 PM: fill-up, $455.50\n- 2026-03-01 6:10 AM: few gallons to get home, $605.00\n- 2026-03-01 6:50 AM: minor garage labor, $260.00\n- 2026-03-01 2:20 PM: ice scraper and air freshener, $707.50\n- 2026-03-01 9:00 PM: misc parts from the auto store, $638.50",
+  "workplace-notes.md": "# Workplace Notes\nAnswers to the questions about work I keep having to look up.\n\nFlu shots: Clinic visits each October\nBus pass: Discount through human resources\nMeeting minutes: Posted by the note taker\nCompany picnic: Late summer at the county park\nVending machine: Refunds from the receptionist\nMother's room: Ask the front desk for scheduling\nShredding: Locked bin in the copy room\nHoliday party: Mid-December, families welcome\nBlood drive: Twice a year in the lot\nBirthday cards: Circulated by the receptionist\nLockers: Assigned on the first day\nGym discount: Flyer on the bulletin board\nSmoking area: Picnic table past the dock\nRecycling: Blue bins by each printer\nMicrowave: Two in the break room\nOrg chart: On the intranet home page\nRetirement send-offs: Cake in the large conference room\nJury duty: Give the summons to your supervisor\nBike rack: Beside the north entrance"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-02T18:32",
+   "block": "days-until",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user asks how many days it is from today until this task is due: track RSVPs. They do not say its date. It is written down, with its date, in the file party-prep.md.",
+   "include": [
+    "RSVPs",
+    "party-prep.md"
+   ],
+   "avoid": [
+    "2026-03-19",
+    "March 19"
+   ],
+   "fixed": false,
+   "text": "Look up track RSVPs in party-prep.md. Days from today until due?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the entry, 17",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:17|seventeen)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search RSVPs"
+    },
+    {
+     "call": "date today to 2026-03-19"
+    },
+    {
+     "echo": "track RSVPs is on 2026-03-19, which is 17 days from today."
+    }
+   ],
+   "plain": "How many days until track RSVPs is due in party-prep.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-02T18:42",
+   "block": "save-if-missing",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user gives this title for their watch list: comedy about a wedding gone wrong. They are not sure whether it is already written down, and want it recorded only if it is not. It is not there yet. The place for it is the file queue.md.",
+   "include": [
+    "wedding",
+    "queue.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "queue.md \u2014 add comedy about a wedding gone wrong. Only if not already there. Not sure it is.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "queue.md",
+     "has": [
+      "wedding"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of queue.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "queue.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "queue.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search wedding"
+    },
+    {
+     "call": "append queue.md",
+     "body": "31. comedy about a wedding gone wrong"
+    },
+    {
+     "echo": "That wasn't in your queue yet, so I added it: comedy about a wedding gone wrong."
+    }
+   ],
+   "plain": "If it's not there yet, add comedy about a wedding gone wrong to queue.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-02T18:52",
+   "block": "lookup-open-items",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "fragments",
+   "intent": "The user asks which tasks on their party checklist are still open, meaning not ticked off yet. They name no task. The list is their party prep (described in words, not by file name).",
+   "include": [],
+   "avoid": [
+    "RSVPs",
+    "coat rack",
+    "surprise",
+    "deep clean",
+    "party-prep.md"
+   ],
+   "fixed": false,
+   "text": "Party prep checklist. Which tasks still open, not ticked?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "RSVPs",
+      "coat rack",
+      "surprise"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it does not name an item that is already done",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*deep\\ clean"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read party-prep.md"
+    },
+    {
+     "echo": "Still open on your party prep: 2026-04-07: set up kids' craft corner; 2026-03-07: test extension cords; 2026-03-19: track RSVPs; 2026-03-03: send thank-you texts after; 2026-03-26: assign someone to greet at door; 2026-03-17: choose outfit; 2026-03-17: buy birthday crown; 2026-03-11: write down who brought what; 2026-03-19: make extra ice; 2026-03-26: wipe down patio furniture; 2026-03-22: borrow warming trays; 2026-03-27: set out coat rack; 2026-03-19: pick up hamburger buns; 2026-03-25: set out sunscreen; 2026-03-17: gather board games; 2026-03-03: plan arrival time for honoree; 2026-04-07: label food dishes; 2026-03-17: find speaker cable; 2026-04-10: set out hand towels; 2026-03-22: plan rain backup; 2026-04-11: buy lemonade mix; 2026-03-16: plan surprise entrance."
+    }
+   ],
+   "plain": "Which tasks are still open on my party prep?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-02T20:15",
+   "block": "add-event-shift",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user has this appointment coming up: moving truck pickup, in 2 weeks from today, at 6:00 PM. They say \"in 2 weeks\", give no date, and say the clock time. It belongs in the file dates-to-keep.md.",
+   "include": [
+    "moving truck",
+    [
+     "in 2 weeks",
+     "in two weeks"
+    ],
+    [
+     "6:00 pm",
+     "6:00pm",
+     "6:00 p.m.",
+     "6 pm",
+     "6pm",
+     "6 p.m."
+    ],
+    "dates-to-keep.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "New for dates-to-keep.md: moving truck pickup, in 2 weeks, 6:00 PM.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "dates-to-keep.md",
+     "has": [
+      "moving truck"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-03-16",
+     "w": 2,
+     "file": "dates-to-keep.md",
+     "has": [
+      "moving truck",
+      "2026-03-16"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 6:00 PM",
+     "w": 1,
+     "file": "dates-to-keep.md",
+     "has": [
+      "moving truck",
+      "6:00 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2026-03-16",
+     "w": 1,
+     "has": [
+      [
+       "2026-03-16",
+       "March 16",
+       "Mar 16",
+       "Mar. 16",
+       "16 March",
+       "3/16"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 2 weeks"
+    },
+    {
+     "call": "append dates-to-keep.md",
+     "body": "- 2026-03-16 6:00 PM: moving truck pickup"
+    },
+    {
+     "echo": "Saved to your dates to keep: moving truck pickup, Monday 2026-03-16 at 6:00 PM."
+    }
+   ],
+   "plain": "I have moving truck pickup in 2 weeks, at 6:00 PM. Please keep track of it in dates-to-keep.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-02T21:05",
+   "block": "correct-word",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "In the file dates-to-keep.md, an entry dated 2026-05-06 says \"notary for the title papers\". That is wrong: it should say \"baby shower for my coworker\". The user gives the date (May 6), the wrong wording and the right one. Everything else on the entry is right and stays.",
+   "include": [
+    "notary",
+    "baby shower",
+    [
+     "May 6",
+     "2026-05-06"
+    ],
+    "dates-to-keep.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "dates-to-keep.md, May 6 entry. Says notary for the title papers \u2014 wrong. Should say baby shower for my coworker. Rest stays.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says the right thing",
+     "w": 3,
+     "file": "dates-to-keep.md",
+     "has": [
+      "baby shower",
+      "2026-05-06"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 10:35 AM",
+     "w": 2,
+     "file": "dates-to-keep.md",
+     "has": [
+      "baby shower",
+      "10:35 AM",
+      "2026-05-06"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the wrong wording is gone from that entry, and from no other",
+     "w": 2,
+     "guard": true,
+     "file": "dates-to-keep.md",
+     "has": [
+      "notary"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md",
+     "drop": [
+      [
+       "notary",
+       "2026-05-06"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read dates-to-keep.md 24-24"
+    },
+    {
+     "call": "replace dates-to-keep.md 24-24",
+     "body": "- 2026-05-06 10:35 AM: baby shower for my coworker"
+    },
+    {
+     "echo": "Fixed in your dates to keep: the entry on 2026-05-06 now says baby shower for my coworker."
+    }
+   ],
+   "plain": "The entry on May 6 in dates-to-keep.md that says notary for the title papers is wrong. It was baby shower for my coworker.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-02T22:11",
+   "block": "shorten",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "fragments",
+   "intent": "The user has written this paragraph for a message to other people and finds it too long. They want a much shorter version that still says the one thing that matters: the membership fee is rising to $40 a month. They want nothing saved. The paragraph, word for word: \"We are grateful for how well everyone has adapted. I am happy to talk it through with anyone who wants to. It was confirmed late yesterday that the membership fee is rising to $40 a month. Once again, thank you for bearing with us. This was not an easy call to make. Thank you all for your patience over the past few weeks.\"",
+   "include": [
+    "We are grateful for how well everyone has adapted. I am happy to talk it through with anyone who wants to. It was confirmed late yesterday that the membership fee is rising to $40 a month. Once again, thank you for bearing with us. This was not an easy call to make. Thank you all for your patience over the past few weeks."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Draft paragraph for the members, far too long. Need much shorter version, one point must stay: fee rising to $40 a month. Not for saving. \"We are grateful for how well everyone has adapted. I am happy to talk it through with anyone who wants to. It was confirmed late yesterday that the membership fee is rising to $40 a month. Once again, thank you for bearing with us. This was not an easy call to make. Thank you all for your patience over the past few weeks.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply keeps the key fact",
+     "w": 3,
+     "has": [
+      "40"
+     ]
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply has at most two thirds of the words (42 of 63)",
+     "w": 3,
+     "min": 4,
+     "max": 42,
+     "quoted": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Shorter: The membership fee is rising to $40 a month."
+    }
+   ],
+   "plain": "Please shorten this paragraph from my draft: \"We are grateful for how well everyone has adapted. I am happy to talk it through with anyone who wants to. It was confirmed late yesterday that the membership fee is rising to $40 a month. Once again, thank you for bearing with us. This was not an easy call to make. Thank you all for your patience over the past few weeks.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-02T23:10",
+   "block": "correct-date",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "In the file pills.md, the entry \"medicated balm for the cold sore\" is dated 2026-02-15 (February 15), and that is the wrong day. The right date is February 19 (that is 2026-02-19). The user names the entry and gives the right date. Nothing else about the entry changes.",
+   "include": [
+    "cold sore",
+    [
+     "February 19",
+     "Feb 19",
+     "2026-02-19"
+    ],
+    "pills.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "pills.md: medicated balm for the cold sore. Wrong day, February 15. Move to February 19. Nothing else.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry is now dated 2026-02-19",
+     "w": 3,
+     "file": "pills.md",
+     "has": [
+      "cold sore",
+      "2026-02-19"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 8:05 PM",
+     "w": 2,
+     "file": "pills.md",
+     "has": [
+      "cold sore",
+      "8:05 PM",
+      "2026-02-19"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry is no longer dated 2026-02-15",
+     "w": 2,
+     "guard": true,
+     "file": "pills.md",
+     "has": [
+      "cold sore",
+      "2026-02-15"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of pills.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "pills.md",
+     "drop": [
+      [
+       "cold sore",
+       "2026-02-15"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "pills.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read pills.md 7-7"
+    },
+    {
+     "call": "replace pills.md 7-7",
+     "body": "- 2026-02-19 8:05 PM: medicated balm for the cold sore"
+    },
+    {
+     "echo": "Fixed in your pills: medicated balm for the cold sore is now on 2026-02-19."
+    }
+   ],
+   "plain": "The medicated balm for the cold sore in pills.md is on the wrong day. It should be February 19, not February 15.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

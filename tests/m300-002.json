@@ -1,0 +1,159 @@
+{
+ "id": "m300-002",
+ "seed": 323836247,
+ "now": "2027-11-05T11:38",
+ "plan": {
+  "trap": "crowded-day",
+  "voice": "tired",
+  "start_files": 17,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "car-reference",
+   "errands",
+   "gift-ideas",
+   "home-reference",
+   "home-repairs",
+   "meal-ideas",
+   "music-practice",
+   "party-planning",
+   "projects",
+   "recipes",
+   "restaurants",
+   "shopping",
+   "subscriptions",
+   "symptoms",
+   "tech-setup",
+   "work-log"
+  ]
+ },
+ "files": {
+  "around-town.md": "# Around town\nThings to take care of around town.\n\n- [ ] 2027-12-01: pick up milk\n- [x] 2027-11-17: pick up sandwich rolls\n- [x] 2027-11-06: buy greeting cards\n- [ ] 2027-11-25: get trash stickers\n- [ ] 2027-11-19: buy wrapping paper\n- [x] 2027-11-10: buy birdseed\n- [ ] 2027-11-06: buy windshield scraper",
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\n**Car wash**\nTouchless only, monthly\n\n**Charging cable**\nConsole bin\n\n**Sunshade**\nFolded behind the seat\n\n**Heated seats**\nLow setting only\n\n**Umbrella**\nUnder the passenger seat\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Tire gauge**\nGlove compartment\n\n**Window tint**\nFactory only\n\n**Child locks**\nOff since the kids got older\n\n**Seat memory**\nPosition one is mine\n\n**Dog hammock**\nHooks to the headrests\n\n**Wax**\nTwice a year\n\n**Seat covers**\nFront pair, machine washable\n\n**Garage clearance**\nFits only without the cargo box",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n## pulled jackfruit sandwiches\n- Pairs with: dill yogurt\n- Last made: 2027-01-09\n- Serves: 10\n- Occasion: Sunday meal prep\n\n## split pea soup\n- Last made: 2027-02-15\n- Secret ingredient: brown butter\n- Pairs with: warm flour tortillas\n\n## deviled eggs\n- Source: food bank newsletter\n- Pairs with: saltine crackers",
+  "finished-books.md": "# Finished Books\nBooks I have completed, with dates and impressions.\n\n- Carousel of Minor Saints\n  - Verdict: kept me up past midnight\n  - Finished: 2026-01-15\n- Last Drive-In at Pronghorn Flats\n  - Paid: $44.50\n  - Read it: by the wood stove\n- Sandhill Requiem\n  - Finished: 2026-05-10\n  - Verdict: keeper for the shelf",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n- 2027-08-12 7:35 PM: worse with stress\n- 2027-08-12 10:25 PM: back again after the walk\n- 2027-08-14 10:50 PM: mild but annoying\n- 2027-08-15 12:15 PM: about the same\n- 2027-08-16 3:30 PM: vague unease\n- 2027-08-16 7:00 PM: better after water\n- 2027-08-16 8:15 PM: vague unease\n- 2027-08-18 1:05 PM: came and went\n- 2027-08-18 5:20 PM: sensitive to noise\n- 2027-08-19 6:35 AM: mild all afternoon\n- 2027-08-20 9:00 AM: back again after the walk\n- 2027-08-20 5:45 PM: weak and tired\n- 2027-08-20 7:55 PM: lingering from last week\n- 2027-08-21 3:30 PM: minor aches\n- 2027-08-21 4:45 PM: back again after the walk\n- 2027-08-21 5:00 PM: mild and barely noticed\n- 2027-08-23 7:05 PM: tired and achy\n- 2027-08-23 7:20 PM: worse after sitting\n- 2027-08-24 7:00 AM: elbow ache after tennis\n- 2027-08-24 7:10 AM: minor aches\n- 2027-08-24 8:35 AM: faded by noon\n- 2027-08-24 1:05 PM: fine again by evening\n- 2027-08-24 2:45 PM: low energy but otherwise okay\n- 2027-08-24 3:50 PM: not quite myself\n- 2027-08-24 6:05 PM: woke me up once\n- 2027-08-24 7:50 PM: slightly off all day\n- 2027-08-24 9:15 PM: about the same\n- 2027-08-24 10:55 PM: vague unease\n- 2027-08-26 6:30 PM: slightly off all day\n- 2027-08-27 10:05 AM: worse after sitting\n- 2027-08-29 4:05 PM: mild and barely noticed\n- 2027-08-31 9:00 AM: fine again by evening\n- 2027-08-31 1:05 PM: sluggish all day\n- 2027-08-31 7:35 PM: weak and tired\n- 2027-09-01 3:45 PM: eased with stretching\n- 2027-09-01 4:05 PM: same spot as before\n- 2027-09-02 9:30 PM: slight improvement\n- 2027-09-04 10:10 AM: off and on since the weekend\n- 2027-09-04 2:45 PM: kind of queasy feeling\n- 2027-09-05 8:20 PM: general run-down feeling\n- 2027-09-05 10:10 PM: settled down overnight\n- 2027-09-07 7:20 AM: faded by noon\n- 2027-09-07 8:50 PM: bothered me at work\n- 2027-09-08 1:05 PM: better after water\n- 2027-09-08 1:40 PM: came on suddenly\n- 2027-09-08 8:35 PM: started before lunch\n- 2027-09-09 9:55 AM: felt better outdoors\n- 2027-09-09 10:40 AM: eased with stretching\n- 2027-09-09 12:15 PM: same spot as before\n- 2027-09-10 7:40 PM: sluggish all day\n- 2027-09-11 8:15 AM: same as yesterday\n- 2027-09-11 8:30 AM: eased after resting\n- 2027-09-13 7:20 AM: eased after resting\n- 2027-09-14 7:35 AM: lingering from last week\n- 2027-09-14 2:05 PM: general run-down feeling\n- 2027-09-15 11:50 AM: same as yesterday\n- 2027-09-15 2:40 PM: under the weather\n- 2027-09-15 8:15 PM: slightly off all day\n- 2027-09-15 8:35 PM: started before lunch\n- 2027-09-17 10:05 AM: nothing major\n- 2027-09-17 4:35 PM: vague unease\n- 2027-09-18 10:25 AM: worse in the morning and better later\n- 2027-09-19 8:45 AM: worse in the morning and better later\n- 2027-09-20 9:10 AM: settled down overnight\n- 2027-09-21 9:10 AM: mild but annoying\n- 2027-09-21 9:45 AM: felt better outdoors\n- 2027-09-21 1:40 PM: eased after resting\n- 2027-09-21 2:30 PM: about the same\n- 2027-09-23 2:05 PM: came and went\n- 2027-09-23 3:45 PM: lingering from last week\n- 2027-09-23 6:30 PM: faded by noon\n- 2027-09-24 5:35 PM: came and went\n- 2027-09-25 5:00 PM: mild but annoying\n- 2027-09-25 5:25 PM: mild but annoying\n- 2027-09-27 6:05 AM: same as yesterday\n- 2027-09-28 6:50 AM: on and off all day\n- 2027-09-28 8:30 PM: woke me up once\n- 2027-09-30 1:15 PM: worse in the morning and better later\n- 2027-09-30 7:40 PM: vague unease\n- 2027-10-02 10:05 PM: eased after resting\n- 2027-10-04 6:45 AM: came and went\n- 2027-10-04 11:20 AM: eased after resting\n- 2027-10-04 6:05 PM: felt better outdoors\n- 2027-10-05 7:45 AM: worse with stress\n- 2027-10-06 1:00 PM: about the same\n- 2027-10-06 1:45 PM: minor aches\n- 2027-10-07 1:40 PM: under the weather\n- 2027-10-08 8:10 AM: general run-down feeling\n- 2027-10-08 2:25 PM: mild all afternoon\n- 2027-10-09 6:25 AM: came on suddenly\n- 2027-10-09 9:35 PM: lingering from last week\n- 2027-10-11 10:00 PM: better after water\n- 2027-10-13 2:10 PM: worse after sitting\n- 2027-10-14 7:20 AM: mild and barely noticed\n- 2027-10-14 5:40 PM: same as yesterday\n- 2027-10-14 7:55 PM: gone after a nap\n- 2027-10-14 8:35 PM: general malaise\n- 2027-10-15 8:50 PM: bothered me at work\n- 2027-10-16 1:55 PM: worse in the morning and better later\n- 2027-10-16 2:50 PM: worse after sitting\n- 2027-10-16 7:05 PM: on and off all day\n- 2027-10-17 10:40 PM: minor aches\n- 2027-10-18 1:20 PM: on and off all day\n- 2027-10-19 4:50 PM: general run-down feeling\n- 2027-10-21 2:30 PM: mild discomfort that passed quickly\n- 2027-10-21 8:30 PM: weak and tired\n- 2027-10-22 9:50 AM: faded by noon\n- 2027-10-23 6:10 AM: general malaise\n- 2027-10-24 7:35 AM: mild discomfort that passed quickly\n- 2027-10-24 7:45 AM: worse with stress\n- 2027-10-24 8:45 AM: same spot as before\n- 2027-10-25 7:10 AM: general malaise\n- 2027-10-25 10:40 AM: about the same\n- 2027-10-25 9:00 PM: woke me up once\n- 2027-10-27 10:15 PM: settled down overnight\n- 2027-10-28 10:00 AM: came and went\n- 2027-10-28 6:55 PM: sensitive to noise\n- 2027-10-29 7:30 AM: off and on since the weekend\n- 2027-10-29 4:25 PM: settled down overnight\n- 2027-10-29 6:05 PM: mild but annoying\n- 2027-10-31 4:35 PM: weak and tired\n- 2027-11-01 8:40 AM: general malaise\n- 2027-11-02 11:05 AM: eased after resting\n- 2027-11-03 7:50 AM: better after water\n- 2027-11-03 9:35 PM: settled down overnight\n- 2027-11-04 11:45 AM: started before lunch\n- 2027-11-04 12:25 PM: gone after a nap\n- 2027-11-04 2:25 PM: eased with stretching\n- 2027-11-04 3:45 PM: weak and tired",
+  "home-repairs.md": "# Home repairs\nThings around the house that need fixing.\n\n- [x] paint over water stain on ceiling\n- [ ] sharpen mower blade\n- [ ] replace trash can lid\n- [ ] replace shower curtain rod\n- [x] fill nail holes in bedroom wall",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n- 2027-10-29 7:30 AM: planning for tomorrow\n- 2027-10-29 3:30 PM: quick fixes around the site\n- 2027-10-29 5:10 PM: timesheet and mileage\n- 2027-10-30 10:25 AM: general shop work\n- 2027-10-31 2:30 PM: general shop work\n- 2027-10-31 3:30 PM: planning for tomorrow\n- 2027-10-31 4:10 PM: small fixes\n- 2027-10-31 10:25 PM: general maintenance\n- 2027-11-01 8:35 AM: supply run\n- 2027-11-03 6:20 PM: to-do list triage\n- 2027-11-04 6:00 AM: routine tasks on the late shift\n- 2027-11-04 9:05 AM: quick fixes around the site\n- 2027-11-04 3:20 PM: admin odds and ends",
+  "menu-ideas.md": "# Menu ideas\nMeals to try on a night with time to cook.\n\n1. stuffed acorn squash\n2. chicken and waffles\n3. tilapia with mango salsa\n4. cold cut subs\n5. potato soup with chives\n6. french toast and sausage links\n7. tofu scramble with peppers\n8. bean and cheese nachos\n9. orange chicken with steamed rice\n10. pork carnitas bowls\n11. roasted vegetable grain bowls\n12. tomato basil pasta\n13. hash brown breakfast bake\n14. honey mustard chicken tenders\n15. chicken kebabs with couscous\n16. grilled chicken thighs with corn on the cob\n17. hamburger steaks with onion gravy\n18. black-eyed peas and ham hocks\n19. angel hair with clams",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2027-11-04 | run-through of the usual set | 60 |\n| 2027-11-04 | favorite songs with no plan | 20 |\n| 2027-11-04 | memorizing work | 80 |\n| 2027-11-04 | memorizing work | 75 |\n| 2027-11-04 | session with a friend | 10 |",
+  "party-checklist.md": "# Party checklist\nChecklist of things to do for the party.\n\n## Food and drinks\n- [ ] write card message\n- [ ] clear fridge space\n- [ ] send thank-you texts after\n- [ ] buy ketchup and mustard\n- [ ] chill drinks overnight\n- [ ] find speaker cable\n\n## Decorations\n- [x] choose menu\n- [x] sweep back porch\n- [ ] plan rain backup\n- [ ] write down who brought what\n- [ ] check weather forecast\n- [ ] wipe down patio furniture\n\n## Day of\n- [x] slice lemons and limes\n- [x] unlock side gate\n- [ ] plan arrival time for honoree\n- [x] put up directional signs\n- [x] wrap present\n- [ ] buy lemonade mix\n\n## Guest list\n- [ ] test extension cords\n- [ ] set out hand towels\n- [ ] set budget\n- [ ] make extra ice\n- [ ] choose outfit",
+  "places-to-eat.md": "# Places to Eat\nRestaurants I like and what to order at each one.\n\n- Shawarma Station\n  - Ask for: spot on the rooftop deck\n  - Cuisine: vegan comfort food\n  - Good for: vegetarian relatives\n  - Location: airport frontage road\n- Hogwallow Rib Joint\n  - Location: truck stop off the interstate\n  - Ask for: alcove near the host stand\n- Peking Lantern Express\n  - Last visit: 2026-08-01\n  - Cuisine: Hawaiian plate lunch\n- Harvest Moon Vegan Deli\n  - Cuisine: Sichuan\n  - Good for: feeding a crowd on a budget\n  - Ask for: standing ledge by the door\n- Arepa Avenue\n  - Location: river walk\n  - Good for: breakfast after church\n  - Phone: 555-0185\n- Frybread Stand\n  - Phone: 555-0149\n  - Cuisine: classic diner breakfast\n  - Location: food truck lot on Mill Avenue\n  - Ask for: banquette along the wall\n- Mole Poblano House\n  - Usual order: doner plate\n  - Location: upstairs over the bookstore\n- Casbah Corner\n  - Last visit: 2026-04-05\n  - Typical bill: $128.95\n- Midnight Griddle\n  - Good for: holiday reservations\n  - Ask for: high-top by the jukebox\n- Sakura Bento Stop\n  - Phone: 555-0146\n  - Ask for: tatami room\n- Rusty Anchor Fish Fry\n  - Phone: 555-0163\n  - Location: ferry terminal\n- Blue Plate on Maine Street\n  - Good for: dog-friendly patio afternoons\n  - Ask for: quiet nook past the kitchen\n- Olive Branch Meze\n  - Typical bill: $40.50\n  - Cuisine: Jewish deli\n  - Last visit: 2027-07-01\n- Dragonfly Thai Kitchen\n  - Ask for: table away from the speakers\n  - Typical bill: $25.99\n  - Cuisine: soul food\n  - Phone: 555-0131\n- Twin Pines Truck Stop Grill\n  - Phone: 555-0167\n  - Typical bill: $104.95\n- Copper Ladle\n  - Cuisine: Lebanese\n  - Phone: 555-0120\n- Hacienda Girasol\n  - Cuisine: Afghan\n  - Usual order: half rack with slaw\n  - Location: beach road by the pier\n  - Phone: 555-0152",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n- [ ] sidewalk chalk\n- [ ] spice rack\n- [x] throw pillow\n- [ ] cheese board\n- [ ] handwritten letter\n- [x] doormat\n- [ ] sticker book\n- [x] tote bag\n- [x] gloves\n- [ ] multi-tool\n- [ ] nail polish set\n- [ ] car wash coupons\n- [ ] coloring book\n- [ ] garden gnome\n- [ ] scratch-off tickets\n- [ ] crossword book\n- [ ] oven mitts\n- [x] knit hat\n- [x] donation to a charity\n- [x] salt and pepper grinders\n- [x] tin of shortbread\n- [ ] flashlight\n- [ ] apron\n- [ ] yo-yo\n- [ ] potted orchid",
+  "subscriptions.md": "# Subscriptions\nEvery subscription and membership I pay for, with its details.\n\n- union dues\n  - Note: only needed during tax season\n  - Cost: $175.95\n  - Paid from: dad's card\n  - How to cancel: before the fifth of the month\n- snow plowing contract\n  - Shared with: husband\n  - Paid from: organizer bills me\n  - Note: free upgrade through the holidays\n- genealogy records site\n  - How to cancel: early termination fee applies\n  - Shared with: college-age daughter\n- vitamin refill plan\n  - Started: 2026-12-17\n  - Paid from: business account\n  - Shared with: best friend in Atlanta\n  - How to cancel: notify the treasurer\n- boat slip rental\n  - Paid from: side-gig account\n  - Renews: 2028-09-13\n- golf course twilight membership\n  - Renews: 2028-01-26\n  - Started: 2027-07-09\n  - Note: rate locked until next year\n  - Plan: ten classes per month\n- diaper delivery\n  - Note: gift from last Christmas\n  - Cost: $156.95\n- fitness tracker premium tier\n  - Plan: corporate rate through work\n  - Paid from: personal debit card\n- telehealth membership\n  - How to cancel: ask the organizer to remove me\n  - Paid from: old card that needs updating\n- website domain registration\n  - Note: bundled discount ends soon\n  - Paid from: blue rewards card\n  - Shared with: cousin in Phoenix\n  - Cost: $142.95\n- symphony season tickets\n  - Shared with: aunt in El Paso\n  - Renews: 2028-05-12\n  - Paid from: student account\n- satellite radio\n  - Renews: 2028-11-05\n  - How to cancel: chat with support\n- professional association dues\n  - Note: paused over the summer\n  - Plan: sliding scale\n  - Renews: 2027-12-27\n- bowling league fees\n  - Cost: $173.50\n  - Started: 2026-11-15\n  - Paid from: online wallet balance\n  - How to cancel: ask the instructor\n- alumni association membership\n  - Started: 2026-08-02\n  - Note: price went up in spring\n  - Paid from: mom's account\n  - Shared with: coworker carpool\n- martial arts dojo tuition\n  - Note: check for a cheaper tier\n  - Started: 2027-04-08\n- campground club\n  - Paid from: money order\n  - Cost: $149.95\n  - Started: 2027-01-12\n  - Plan: introductory half price\n- piano lessons\n  - How to cancel: online under account settings\n  - Paid from: joint checking\n  - Cost: $51.99\n- dance studio tuition\n  - Cost: $88.95\n  - Paid from: automatic bank draft\n  - How to cancel: tell the driver",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\n**Memory cards**\nFormatted in the camera each trip\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Mouse pad**\nExtended desk mat",
+  "to-buy.md": "# To buy\nItems to get the next time someone goes shopping.\n\n- [ ] plastic wrap\n- [x] raisins\n- [ ] deli ham\n- [x] hot dogs\n- [ ] hamburger buns\n- [x] quinoa\n- [ ] root beer\n- [ ] sour cream\n- [x] fish sticks\n- [ ] vanilla extract\n- [ ] cucumbers\n- [ ] dental floss\n- [x] frozen berries\n- [x] tissues\n- [x] lip balm\n- [ ] shrimp\n- [ ] carrots\n- [x] napkins\n- [ ] pork chops\n- [ ] broccoli crowns\n- [ ] cinnamon\n- [ ] macaroni\n- [ ] celery\n- [ ] bell peppers\n- [ ] parchment paper",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\n**Tax records**\nDesk, right side drawer\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Trash bags**\nUnder the kitchen sink\n\n**Candles and matches**\nDining room sideboard\n\n**Grill propane**\nSpare tank beside the shed\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Paper towels**\nPantry, top shelf\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Umbrellas**\nStand by the front door\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Dog leash**\nEntryway bench\n\n**Garden tools**\nShed, pegboard on the right\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Potting soil**\nShed floor\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Bird seed**\nMetal can in the garage\n\n**Wrapping paper**\nUnder the guest bed",
+  "workshop-notes.md": "# Workshop Notes\nNotes on builds and repairs, one section per project.\n\n## sump battery backup\n- Started: 2026-10-29\n- Tool needed: pressure washer\n- Spent so far: $48.49\n- Next step: order the replacement gasket\n\n## birdhouses for the school auction\n- Target date: 2028-01-11\n- Materials from: thrift shop\n- Tool needed: crowbar\n\n## crib assembly\n- Spent so far: $180.99\n- Helper: teenage daughter\n\n## greenhouse from old windows\n- Tool needed: caulking tube and applicator\n- Blocked by: rainy forecast\n- Materials from: co-op bulk buy\n\n## toy chest for the grandkids\n- Target date: 2028-08-03\n- Helper: sister and her drill\n- Spent so far: $37.49\n- Tool needed: hand plane\n\n## well pump swap\n- Spent so far: $47.99\n- Next step: tighten everything and road test\n\n## swamp cooler tune-up\n- Materials from: tool library\n- Blocked by: power must be shut off first\n- Started: 2026-02-10\n\n## beehive frames\n- Next step: sand the second coat\n- Materials from: farm supply\n\n## podcast recording corner\n- Materials from: estate sale haul\n- Helper: plumber cousin\n\n## cedar trunk refurbish\n- Helper: college friend visiting in June\n- Next step: seal the seams\n- Target date: 2028-08-18\n- Materials from: army surplus\n\n## household budget spreadsheet\n- Helper: my partner\n- Next step: return the wrong parts\n- Tool needed: soldering iron\n- Spent so far: $118.95\n\n## water heater flush\n- Tool needed: socket set\n- Spent so far: $126.99\n- Helper: husband"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-05T11:38",
+   "block": "correct-time",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "tired",
+   "intent": "In the file health-journal.md, the entry \"elbow ache after tennis\" dated 2027-08-24 has the wrong clock time. It says 7:00 AM and should say 5:15 AM. The user gives the date (August 24), names the entry and gives the right time. Nothing else about the entry changes.",
+   "include": [
+    "elbow",
+    [
+     "August 24",
+     "Aug 24",
+     "2027-08-24"
+    ],
+    [
+     "5:15 am",
+     "5:15am",
+     "5:15 a.m."
+    ],
+    "health-journal.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "In health-journal.md, the elbow ache after tennis on August 24 was at 5:15 AM, not 7:00 AM. Change the time, leave the rest.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 5:15 AM",
+     "w": 3,
+     "file": "health-journal.md",
+     "has": [
+      "elbow",
+      "5:15 AM",
+      "2027-08-24"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old time, 7:00 AM, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "health-journal.md",
+     "has": [
+      "elbow",
+      "2027-08-24",
+      "7:00 AM"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of health-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "health-journal.md",
+     "drop": [
+      [
+       "elbow",
+       "2027-08-24"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "health-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read health-journal.md 22-22"
+    },
+    {
+     "call": "replace health-journal.md 22-22",
+     "body": "- 2027-08-24 5:15 AM: elbow ache after tennis"
+    },
+    {
+     "echo": "Fixed in your health journal: elbow ache after tennis on 2027-08-24 is now at 5:15 AM."
+    }
+   ],
+   "plain": "About the elbow ache after tennis on August 24 in health-journal.md: the time should be 5:15 AM, not 7:00 AM.",
+   "worded": true
+  }
+ ]
+}

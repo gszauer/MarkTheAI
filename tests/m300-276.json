@@ -1,0 +1,379 @@
+{
+ "id": "m300-276",
+ "seed": 532871049,
+ "now": "2027-03-30T18:42",
+ "plan": {
+  "trap": "none",
+  "voice": "second-language",
+  "start_files": 10,
+  "length": 250,
+  "n_steps": 5,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "doctor-questions",
+   "medication",
+   "music-practice",
+   "plants",
+   "reading-list",
+   "tech-setup",
+   "to-dos",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2027-03-31 3:00 PM: prescription pickup\n- 2027-04-03 1:45 PM: drop-in hours at the office\n- 2027-04-04 5:05 PM: walkthrough with the contractor\n- 2027-04-06 4:05 PM: early school pickup\n- 2027-04-07 11:10 AM: game night at home\n- 2027-04-08 9:50 AM: catch-up call\n- 2027-04-10 9:30 AM: library book return\n- 2027-04-11 8:40 AM: grocery pickup window\n- 2027-04-14 1:50 PM: appointment downtown\n- 2027-04-17 10:10 AM: follow-up visit\n- 2027-04-22 10:15 AM: errands in town\n- 2027-04-22 4:30 PM: early school pickup\n- 2027-04-23 11:40 AM: grocery pickup window\n- 2027-04-26 5:20 PM: walk with a neighbor\n- 2027-04-27 12:05 PM: family dinner at home\n- 2027-04-30 3:25 PM: friend coming over\n- 2027-05-01 8:35 AM: breakfast with the team\n- 2027-05-03 4:20 PM: coffee with a coworker\n- 2027-05-05 2:40 PM: family dinner at home\n- 2027-05-06 8:40 AM: visit with the neighbors\n- 2027-05-06 5:25 PM: drinks after work\n- 2027-05-07 10:00 AM: routine lab work\n- 2027-05-07 11:45 AM: meetup at the gym\n- 2027-05-08 9:05 AM: playdate at the park\n- 2027-05-08 5:20 PM: ride to the airport\n- 2027-05-09 4:10 PM: appointment downtown\n- 2027-05-14 2:30 PM: early pickup for the kids\n- 2027-05-17 8:00 AM: lunch meeting\n- 2027-05-18 8:10 AM: grocery pickup window",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-03-16 | few gallons to get home | 313.50 |\n| 2027-03-18 | gas paid inside | 619.50 |\n| 2027-03-20 | air for the tires | 693.50 |\n| 2027-03-21 | fill-up at night | 191.00 |\n| 2027-03-22 | gas for the borrowed truck | 221.50 |\n| 2027-03-23 | fill-up at the usual station | 103.50 |\n| 2027-03-25 | full tank for the week | 532.00 |\n| 2027-03-25 | gas near the airport | 187.00 |\n| 2027-03-26 | shop rags and hand cleaner | 692.50 |\n| 2027-03-28 | fill-up before the holiday | 150.50 |\n| 2027-03-28 | fill-up across the state line | 327.50 |\n| 2027-03-28 | regular unleaded for a full tank | 789.00 |\n| 2027-03-29 | quick stop for gas | 742.00 |",
+  "checkup-list.md": "# Checkup list\nConcerns to mention at the annual checkup.\n\n- [ ] sunscreen for sensitive skin\n- [ ] chapped lips all winter\n- [ ] ingrown hair bump\n- [ ] motion sickness patches\n- [ ] bruising easily\n- [ ] annual lab work\n- [ ] sore gums\n- [x] jet lag tips\n- [ ] cracked heels\n- [ ] dandruff shampoo recommendation\n- [ ] step count goal\n- [ ] sore calf after flights\n- [ ] hiccups that last hours\n- [ ] metallic taste in mouth\n- [x] blood donor eligibility\n- [ ] next appointment date\n- [ ] probiotic recommendation\n- [ ] constant thirst\n- [ ] twitching eyelid\n- [ ] standing desk advice\n- [x] salt intake\n- [ ] bug repellent safe for kids\n- [ ] advance directive paperwork\n- [ ] loss of appetite",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nOld phone: Wiped and kept in the drawer\nLaptop lid: Closing it puts the machine to sleep\nKeyboard layout: US English\nWeather app: Severe alerts for the home county\nFont size: One step larger than default\nTripod: Hall closet floor\nPhone case: Rugged one with the card slot\nMap app: Avoids tolls by default\nTrackpad: Tap to click enabled\nMusic library: Streaming playlists, downloads for flights\nSpare cables: Shoebox on the office shelf\nCharging station: Nightstand, three-port brick\nLaptop sleeve: Gray felt, in the backpack\nScreen protector: Tempered glass, replaced in spring\nPrinter default: Double-sided, black and white\nLabel maker: Top desk drawer, uses half-inch tape\nAlarm clock: Phone on the dresser, 6:15 weekdays\nRemote batteries: AAA, kitchen drawer",
+  "movie-night.md": "# Movie night\nPicks for upcoming movie nights.\n\n## Documentaries\n- [ ] movie about a magician\n\n## Comedy\n- [ ] documentary about the postal service\n\n## Family\n- [ ] drama about a jazz pianist\n\n## Movies\n- [ ] sci-fi movie about a moon base",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n- 2026-10-03 11:50 AM: practice before the lesson, 20 min\n- 2026-10-03 7:20 PM: run-through of the usual set, 40 min\n- 2026-10-04 2:50 PM: favorite songs with no plan, 5 min\n- 2026-10-06 6:55 AM: morning practice, 50 min\n- 2026-10-06 2:55 PM: playing for the cat, 60 min\n- 2026-10-07 8:25 AM: posture and hand position, 25 min\n- 2026-10-07 9:20 AM: first try at a new song, 65 min\n- 2026-10-07 11:20 AM: quick warm-up, 60 min\n- 2026-10-07 2:55 PM: practice during nap time, 90 min\n- 2026-10-07 4:15 PM: quick warm-up, 50 min\n- 2026-10-08 9:00 AM: evening practice, 75 min\n- 2026-10-08 6:35 PM: evening practice, 40 min\n- 2026-10-10 6:40 PM: practice before dinner, 15 min\n- 2026-10-11 10:10 AM: counting out loud, 45 min\n- 2026-10-13 5:50 PM: easy pieces only, 85 min\n- 2026-10-15 7:25 AM: late practice kept quiet, 60 min\n- 2026-10-15 5:25 PM: noodling around, 60 min\n- 2026-10-16 2:00 PM: repertoire review, 75 min\n- 2026-10-16 2:20 PM: posture and hand position, 5 min\n- 2026-10-17 10:05 AM: old pieces from memory, 50 min\n- 2026-10-18 6:25 AM: practice in the garage, 80 min\n- 2026-10-18 1:35 PM: quick warm-up, 85 min\n- 2026-10-19 5:15 PM: counting out loud, 20 min\n- 2026-10-20 10:45 AM: morning practice, 10 min\n- 2026-10-20 12:30 PM: timing work, 90 min\n- 2026-10-21 1:50 PM: memorizing work, 65 min\n- 2026-10-22 8:00 PM: practice with headphones on, 50 min\n- 2026-10-23 4:20 PM: late practice kept quiet, 15 min\n- 2026-10-23 4:55 PM: practice with headphones on, 90 min\n- 2026-10-24 1:30 PM: listening back to my own playing, 20 min\n- 2026-10-24 6:55 PM: practice before the lesson, 55 min\n- 2026-10-25 1:35 PM: memorizing work, 45 min\n- 2026-10-25 7:25 PM: practice before dinner, 85 min\n- 2026-10-25 9:25 PM: playing for fun, 5 min\n- 2026-10-26 6:05 PM: old pieces from memory, 75 min\n- 2026-10-26 9:45 PM: short session with tired hands, 85 min\n- 2026-10-27 9:00 PM: slow practice with clean notes, 35 min\n- 2026-10-28 6:25 AM: favorite songs with no plan, 10 min\n- 2026-10-29 4:55 PM: morning practice, 80 min\n- 2026-10-30 10:05 PM: repertoire review, 40 min\n- 2026-11-01 12:20 PM: lazy practice, 70 min\n- 2026-11-02 1:35 PM: practice before the lesson, 70 min\n- 2026-11-02 5:50 PM: late practice kept quiet, 85 min\n- 2026-11-02 8:55 PM: noodling around, 20 min\n- 2026-11-02 10:10 PM: noodling around, 65 min\n- 2026-11-03 11:00 AM: timing work, 45 min\n- 2026-11-05 9:10 AM: session with a friend, 75 min\n- 2026-11-05 1:55 PM: rhythm clapping, 10 min\n- 2026-11-05 5:50 PM: play-along with recordings, 90 min\n- 2026-11-06 2:05 PM: run-through of the usual set, 15 min\n- 2026-11-07 1:25 PM: evening practice, 35 min\n- 2026-11-08 11:25 AM: counting out loud, 55 min\n- 2026-11-09 7:45 AM: old pieces from memory, 65 min\n- 2026-11-09 12:10 PM: playing for the cat, 45 min\n- 2026-11-09 10:50 PM: slow pick through a new piece, 65 min\n- 2026-11-10 4:05 PM: listening back to my own playing, 35 min\n- 2026-11-11 4:00 PM: listening back to my own playing, 75 min\n- 2026-11-12 6:30 AM: noodling around, 65 min\n- 2026-11-12 10:40 AM: intonation work, 55 min\n- 2026-11-13 7:00 PM: intonation work, 75 min\n- 2026-11-13 8:30 PM: cleanup of the ending, 75 min\n- 2026-11-14 7:45 AM: repertoire review, 35 min\n- 2026-11-15 2:55 PM: posture and hand position, 80 min\n- 2026-11-15 3:35 PM: practice after work, 80 min\n- 2026-11-15 10:30 PM: playing for fun, 40 min\n- 2026-11-16 1:00 PM: run-through of the usual set, 40 min\n- 2026-11-16 6:10 PM: finger warm-ups, 85 min\n- 2026-11-17 1:45 PM: slow pick through a new piece, 20 min\n- 2026-11-17 2:55 PM: slow pick through a new piece, 25 min\n- 2026-11-17 3:50 PM: practice before dinner, 10 min\n- 2026-11-17 9:05 PM: practice with headphones on, 85 min\n- 2026-11-18 4:10 PM: rhythm clapping, 25 min\n- 2026-11-19 8:30 AM: practice before the lesson, 80 min\n- 2026-11-20 6:20 AM: repertoire review, 25 min\n- 2026-11-20 6:30 AM: timing work, 65 min\n- 2026-11-20 6:55 AM: play-along with recordings, 10 min\n- 2026-11-20 8:05 AM: short session with tired hands, 15 min\n- 2026-11-20 5:05 PM: focus on dynamics, 50 min\n- 2026-11-21 6:45 AM: easy pieces only, 30 min\n- 2026-11-23 11:10 AM: longer weekend practice, 35 min\n- 2026-11-23 10:55 PM: practice with headphones on, 80 min\n- 2026-11-24 12:55 PM: cleanup of the ending, 25 min\n- 2026-11-25 4:35 PM: lazy practice, 55 min\n- 2026-11-26 8:45 AM: playing for fun, 80 min\n- 2026-11-26 3:25 PM: finger warm-ups, 20 min\n- 2026-11-28 1:45 PM: old pieces from memory, 90 min\n- 2026-11-29 9:00 PM: slow practice with clean notes, 80 min\n- 2026-11-29 10:45 PM: practice before the lesson, 50 min\n- 2026-11-30 6:25 AM: next page of the technique book, 10 min\n- 2026-11-30 1:55 PM: memorizing work, 35 min\n- 2026-11-30 4:00 PM: memorizing work, 55 min\n- 2026-11-30 7:50 PM: easy pieces only, 80 min\n- 2026-12-01 6:40 PM: easy pieces only, 80 min\n- 2026-12-02 6:15 AM: noodling around, 25 min\n- 2026-12-03 5:25 PM: next page of the technique book, 70 min\n- 2026-12-04 1:20 PM: memorizing work, 30 min\n- 2026-12-05 8:50 AM: rhythm clapping, 45 min\n- 2026-12-05 2:20 PM: focus on dynamics, 10 min\n- 2026-12-06 11:20 AM: tuning and a few songs, 80 min\n- 2026-12-06 5:40 PM: lesson homework, 65 min\n- 2026-12-08 9:20 AM: late practice kept quiet, 90 min\n- 2026-12-08 9:30 AM: practice before dinner, 50 min\n- 2026-12-08 11:05 AM: practice before the lesson, 75 min\n- 2026-12-08 11:45 AM: hard part again, 35 min\n- 2026-12-09 3:00 PM: repertoire review, 80 min\n- 2026-12-09 3:45 PM: easy pieces only, 55 min\n- 2026-12-10 9:15 AM: focus on dynamics, 65 min\n- 2026-12-10 11:35 AM: run-through with mistakes, 30 min\n- 2026-12-11 8:40 AM: morning practice, 40 min\n- 2026-12-12 8:15 AM: late practice kept quiet, 65 min\n- 2026-12-12 12:25 PM: finger warm-ups, 85 min\n- 2026-12-12 1:05 PM: memorizing work, 20 min\n- 2026-12-12 6:45 PM: repertoire review, 55 min\n- 2026-12-13 10:20 AM: easy pieces only, 10 min\n- 2026-12-13 1:50 PM: practice during nap time, 40 min\n- 2026-12-13 2:20 PM: practice in the garage, 75 min\n- 2026-12-14 12:00 PM: review of last week's lesson material, 40 min\n- 2026-12-15 6:25 AM: session with a friend, 55 min\n- 2026-12-15 11:20 AM: short session with tired hands, 15 min\n- 2026-12-15 5:25 PM: bridge section again, 35 min\n- 2026-12-17 5:35 PM: rhythm clapping, 60 min\n- 2026-12-18 6:45 PM: longer weekend practice, 45 min\n- 2026-12-19 8:10 AM: easy pieces only, 55 min\n- 2026-12-20 7:25 AM: posture and hand position, 5 min\n- 2026-12-20 8:45 AM: half session with interruptions, 20 min\n- 2026-12-20 1:05 PM: practice after work, 75 min\n- 2026-12-21 6:55 AM: practice before the lesson, 20 min\n- 2026-12-22 12:00 PM: intonation work, 65 min\n- 2026-12-24 6:55 AM: longer weekend practice, 30 min\n- 2026-12-24 10:55 AM: late practice kept quiet, 75 min\n- 2026-12-26 9:15 AM: practice in the garage, 5 min\n- 2026-12-26 12:30 PM: practice during nap time, 60 min\n- 2026-12-27 8:10 AM: practice before dinner, 35 min\n- 2026-12-27 11:50 AM: timing work, 65 min\n- 2026-12-29 5:15 PM: run-through with mistakes, 85 min\n- 2026-12-31 6:35 PM: repertoire review, 40 min\n- 2027-01-01 8:25 AM: hard part again, 20 min\n- 2027-01-03 10:20 AM: play-along with recordings, 30 min\n- 2027-01-03 7:05 PM: timing work, 85 min\n- 2027-01-05 9:05 AM: lazy practice, 75 min\n- 2027-01-05 3:00 PM: slow pick through a new piece, 75 min\n- 2027-01-06 3:55 PM: play-along with recordings, 40 min\n- 2027-01-06 7:20 PM: posture and hand position, 35 min\n- 2027-01-08 3:45 PM: quick warm-up, 15 min\n- 2027-01-09 8:30 AM: slow practice with clean notes, 60 min\n- 2027-01-09 9:05 PM: quick warm-up, 75 min\n- 2027-01-11 8:35 AM: run-through of the usual set, 45 min\n- 2027-01-11 5:45 PM: quick warm-up, 60 min\n- 2027-01-12 6:45 AM: next page of the technique book, 75 min\n- 2027-01-14 6:05 PM: first try at a new song, 85 min\n- 2027-01-16 10:55 PM: noodling around, 60 min\n- 2027-01-17 3:10 PM: slow practice with clean notes, 45 min\n- 2027-01-18 2:35 PM: evening practice, 80 min\n- 2027-01-18 5:10 PM: run-through with mistakes, 15 min\n- 2027-01-19 9:55 PM: practice with headphones on, 50 min\n- 2027-01-19 10:20 PM: easy pieces only, 15 min\n- 2027-01-21 7:15 AM: focus on dynamics, 65 min\n- 2027-01-21 4:00 PM: lesson homework, 50 min\n- 2027-01-21 6:00 PM: easy pieces only, 50 min\n- 2027-01-21 6:50 PM: first try at a new song, 90 min\n- 2027-01-21 9:45 PM: quiet practice on the porch, 75 min\n- 2027-01-22 2:40 PM: lazy practice, 25 min\n- 2027-01-24 1:20 PM: practice with headphones on, 50 min\n- 2027-01-25 11:05 AM: tuning and a few songs, 85 min\n- 2027-01-25 2:45 PM: beginner book exercises, 45 min\n- 2027-01-26 11:10 AM: short session with tired hands, 70 min\n- 2027-01-26 12:55 PM: run-through with mistakes, 80 min\n- 2027-01-26 4:00 PM: favorite songs with no plan, 15 min\n- 2027-01-28 6:10 AM: quiet practice on the porch, 65 min\n- 2027-01-29 7:45 AM: playing for the cat, 50 min\n- 2027-01-29 2:30 PM: first try at a new song, 35 min\n- 2027-01-31 5:35 PM: bridge section again, 85 min\n- 2027-02-02 6:15 AM: cleanup of the ending, 65 min\n- 2027-02-03 1:40 PM: session with a friend, 60 min\n- 2027-02-03 8:45 PM: lesson homework, 35 min\n- 2027-02-04 9:05 AM: late practice kept quiet, 50 min\n- 2027-02-06 8:10 AM: repertoire review, 65 min\n- 2027-02-07 6:15 PM: half session with interruptions, 35 min\n- 2027-02-08 9:25 AM: old pieces from memory, 85 min\n- 2027-02-08 1:35 PM: lesson homework, 55 min\n- 2027-02-08 3:55 PM: practice before the lesson, 20 min\n- 2027-02-08 4:35 PM: practice after work, 20 min\n- 2027-02-09 9:10 AM: favorite songs with no plan, 10 min\n- 2027-02-10 9:10 AM: quiet practice on the porch, 90 min\n- 2027-02-11 12:20 PM: timing work, 75 min\n- 2027-02-11 8:15 PM: morning practice, 50 min\n- 2027-02-11 9:15 PM: cleanup of the ending, 70 min\n- 2027-02-12 12:20 PM: session with a friend, 40 min\n- 2027-02-13 12:35 PM: hard part again, 75 min\n- 2027-02-14 11:10 AM: practice before the lesson, 25 min\n- 2027-02-14 2:40 PM: practice before the lesson, 10 min\n- 2027-02-15 6:50 AM: beginner book exercises, 80 min\n- 2027-02-15 11:45 AM: run-through with mistakes, 85 min\n- 2027-02-15 11:50 AM: session with a friend, 40 min\n- 2027-02-15 2:10 PM: longer weekend practice, 20 min\n- 2027-02-15 4:20 PM: repertoire review, 90 min\n- 2027-02-15 4:20 PM: run-through of the usual set, 80 min\n- 2027-02-15 4:45 PM: hard part again, 70 min\n- 2027-02-15 6:00 PM: run-through with mistakes, 45 min\n- 2027-02-15 6:15 PM: review of last week's lesson material, 40 min\n- 2027-02-15 6:55 PM: playing for fun, 15 min\n- 2027-02-15 7:00 PM: run-through of the usual set, 60 min\n- 2027-02-16 8:35 AM: repertoire review, 45 min\n- 2027-02-16 6:00 PM: posture and hand position, 75 min\n- 2027-02-17 7:50 AM: evening practice, 85 min\n- 2027-02-17 12:35 PM: short session with tired hands, 20 min\n- 2027-02-18 10:15 AM: hard part again, 50 min\n- 2027-02-20 10:20 AM: lesson homework, 5 min\n- 2027-02-20 1:55 PM: timing work, 90 min\n- 2027-02-20 5:10 PM: rhythm clapping, 60 min\n- 2027-02-20 8:35 PM: timing work, 55 min\n- 2027-02-20 10:55 PM: quick warm-up, 35 min\n- 2027-02-22 8:45 PM: hard part again, 35 min\n- 2027-02-23 2:10 PM: tuning and a few songs, 10 min\n- 2027-02-24 9:55 AM: cleanup of the ending, 50 min\n- 2027-02-24 1:35 PM: practice during nap time, 65 min\n- 2027-02-25 10:20 PM: favorite songs with no plan, 40 min\n- 2027-02-26 7:05 AM: counting out loud, 55 min\n- 2027-02-27 1:55 PM: quick warm-up, 45 min\n- 2027-02-28 7:25 AM: practice before the lesson, 15 min\n- 2027-03-01 5:40 PM: evening practice, 55 min\n- 2027-03-03 8:15 PM: posture and hand position, 15 min\n- 2027-03-04 8:05 AM: focus on dynamics, 75 min\n- 2027-03-06 11:45 AM: noodling around, 20 min\n- 2027-03-07 7:00 PM: cleanup of the ending, 45 min\n- 2027-03-08 6:55 AM: slow pick through a new piece, 15 min\n- 2027-03-10 6:45 AM: slow practice with clean notes, 55 min\n- 2027-03-10 7:00 AM: beginner book exercises, 85 min\n- 2027-03-10 8:30 AM: cleanup of the ending, 85 min\n- 2027-03-10 7:45 PM: practice before dinner, 70 min\n- 2027-03-12 3:00 PM: focus on dynamics, 80 min\n- 2027-03-12 4:25 PM: first try at a new song, 65 min\n- 2027-03-13 11:15 AM: repertoire review, 35 min\n- 2027-03-13 9:15 PM: morning practice, 40 min\n- 2027-03-15 10:25 AM: longer weekend practice, 10 min\n- 2027-03-16 9:30 AM: memorizing work, 65 min\n- 2027-03-18 2:00 PM: session with a friend, 80 min\n- 2027-03-19 4:25 PM: practice in the garage, 25 min\n- 2027-03-20 9:45 AM: morning practice, 65 min\n- 2027-03-21 3:35 PM: memorizing work, 55 min\n- 2027-03-22 6:05 AM: practice during nap time, 45 min\n- 2027-03-22 7:35 PM: counting out loud, 35 min\n- 2027-03-23 8:25 AM: practice before the lesson, 35 min\n- 2027-03-24 1:50 PM: evening practice, 20 min\n- 2027-03-25 3:30 PM: practice before the lesson, 10 min\n- 2027-03-26 8:15 PM: review of last week's lesson material, 60 min\n- 2027-03-27 7:30 PM: quiet practice on the porch, 70 min\n- 2027-03-28 10:50 AM: run-through with mistakes, 30 min\n- 2027-03-29 9:15 AM: run-through of the usual set, 55 min\n- 2027-03-29 7:35 PM: practice before dinner, 15 min\n- 2027-03-30 11:20 AM: harp glissandos, 65 min\n- 2027-03-30 12:45 PM: looping pedal layers, 90 min\n- 2027-03-30 1:57 PM: major scales with the metronome, 30 min\n- 2027-03-30 4:33 PM: piano duet with my daughter, 70 min",
+  "pills.md": "# Pills\nWhat I took and when.\n\n- 2027-03-24 7:25 PM: afternoon dose\n- 2027-03-25 3:25 PM: dose with a full glass of water\n- 2027-03-25 4:40 PM: pills with toast\n- 2027-03-25 7:20 PM: late-night dose\n- 2027-03-26 9:35 AM: dose at the airport\n- 2027-03-27 7:25 AM: vitamins with lunch\n- 2027-03-27 1:35 PM: supplement with a snack\n- 2027-03-27 3:25 PM: meds at the office\n- 2027-03-27 6:55 PM: early dose before the gym\n- 2027-03-27 9:45 PM: tablet with dinner\n- 2027-03-28 10:45 AM: evening pills\n- 2027-03-29 4:30 PM: regular prescription in the morning",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n## crape myrtle\n- Next feeding: 2027-10-07\n- Last repotted: 2025-12-24\n- Location: fire escape\n- Got it from: botanical garden gift shop\n\n## sweet potato slips\n- Last repotted: 2025-07-07\n- Pot: yellow enamel pail\n- Location: balcony railing planter\n\n## Japanese maple\n- Got it from: seed library\n- Last repotted: 2025-07-26\n- Trouble: cat chews it\n- Next feeding: 2028-01-16\n\n## black-eyed Susans\n- Pot: galvanized tub\n- Paid: $54.49\n\n## brown turkey fig\n- Last repotted: 2026-02-22\n- Next feeding: 2028-02-12\n\n## sage\n- Next feeding: 2028-01-04\n- Trouble: wilts by afternoon\n- Watering: none from November to March",
+  "task-list.md": "# Task list\nOpen tasks, checked off as they get done.\n\n- [ ] 2027-04-17: pay electric bill\n- [x] 2027-05-07: feed sourdough starter\n- [ ] 2027-05-07: wash bath towels\n- [ ] 2027-04-28: plan weekly meals\n- [x] 2027-04-23: organize spice rack\n- [ ] 2027-03-30: clean lint from dryer vent\n- [ ] 2027-04-01: send thank-you cards",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n1. novel about a high school marching band\n2. book about coral reefs\n3. book on the geology of canyons\n4. memoir of growing up on a dairy farm\n5. story collection about night-shift workers\n6. book on learning to sail\n7. book on writing better emails\n8. biography of a suffragist\n9. book about honeybee decline\n10. history of American barns\n11. thriller set on a cruise ship\n12. guide to knitting sweaters\n13. guide to tide pools of California\n14. handbook on public speaking\n15. short stories about suburban neighbors\n16. guide to backpacking meals\n17. guide to houseplant care"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-30T18:42",
+   "block": "percentage",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "The user has a goal of 350 min (minutes) for today, and asks what percent of that goal today's practice sessions add up to. They state the goal, and none of the entries' numbers. The entries are in their music practice (described in words, not by file name).",
+   "include": [
+    [
+     "350"
+    ],
+    "today",
+    [
+     "percent",
+     "%"
+    ]
+   ],
+   "avoid": [
+    "music-practice.md"
+   ],
+   "fixed": false,
+   "text": "In my music practice log, the goal for today is 350 min; tell me please how many percent of it the today's sessions make together.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the percentage, about 72.9",
+     "w": 3,
+     "has": [
+      [
+       "72.85714286",
+       "73",
+       "72.9",
+       "72.86",
+       "72.857"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-03-30"
+    },
+    {
+     "call": "calc (65 + 90 + 30 + 70) / 350 * 100"
+    },
+    {
+     "echo": "Today's total in your music practice is 255 min, which is 72.9% of 350 min."
+    }
+   ],
+   "plain": "My goal for today is 350 min. What percent of that have I reached in my music practice?",
+   "worded": true
+  },
+  {
+   "kind": "kick",
+   "when": "2027-03-30T19:40",
+   "block": "morning-check-in",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "The harness, not the user, sends the scheduled morning check-in. In task-list.md, one task is dated today.",
+   "include": [],
+   "avoid": [],
+   "fixed": true,
+   "text": "Morning check-in. Look for anything due today and tell the user.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: clean lint from dryer vent",
+     "w": 3,
+     "has": [
+      "lint"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-03-30"
+    },
+    {
+     "echo": "Good morning. Due today, 2027-03-30: clean lint from dryer vent."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-30T20:32",
+   "block": "lookup-line-n",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "second-language",
+   "intent": "The user asks what is written on line 10 of the file task-list.md. They give the line number and the file name, and nothing about what the line says.",
+   "include": [
+    "10",
+    "task-list.md"
+   ],
+   "avoid": [
+    "thank-you"
+   ],
+   "fixed": false,
+   "text": "Show me please what stands on line 10 of task-list.md.",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives what line 10 says",
+     "w": 3,
+     "has": [
+      "thank-you"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read task-list.md 10-10"
+    },
+    {
+     "echo": "Line 10 of task-list.md says: - [ ] 2027-04-01: send thank-you cards"
+    }
+   ],
+   "plain": "What's on line 10 of task-list.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-30T21:58",
+   "block": "is-saved-yes",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "second-language",
+   "intent": "The user asks whether this practice session is already written down: harp glissandos. They are not sure. It is: it is in the file music-practice.md.",
+   "include": [
+    "glissandos",
+    "music-practice.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Check in music-practice.md if harp glissandos session is already written there, I am not sure about it.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it is there",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|indeed|you did|you do|(?<!not )(?<!n't )(?<!n\u2019t )already|(?:it|that)(?: is|['\u2019]s) (?:there|in|on|down|logged|saved|listed|recorded|written|noted)|(?:is|was) (?:in your|on your|in the|on the|listed|logged|saved|recorded|written down)|(?:is|was) (?:number|item) \\d+ (?:in|on) (?:your|the)|not imagining|you(?:['\u2019]re| are) right|you(?:['\u2019]ve| have) (?:already )?(?:mentioned|told|said)|you (?:mentioned|told me)|found it|i (?:see|found) (?:it|that))\\b",
+     "not_re_first": "^\\W*(?:no|nope|not)\\b(?! (?:problem|worries|doubt|need))|(?:\\bnot|n['\u2019]t) (?:yet )?(?:in|on|there|listed|see|find|found|saved|logged|recorded|written|added|noted|mentioned)\\b|\\bno (?:record|entry|mention|sign|match)|\\b(?:couldn['\u2019]t|can['\u2019]t|cannot|could not|unable to) (?:find|see|locate)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search glissandos"
+    },
+    {
+     "echo": "Yes, that's already in your music practice: harp glissandos (65 min), dated 2027-03-30."
+    }
+   ],
+   "plain": "Did I already write down harp glissandos in music-practice.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-30T23:16",
+   "block": "add-event-tomorrow",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "second-language",
+   "intent": "The user has this appointment tomorrow: physical with the family doctor, at 1:00 PM. They say \"tomorrow\", give no date, and say the clock time. It belongs in the file agenda.md.",
+   "include": [
+    "physical",
+    "tomorrow",
+    [
+     "1:00 pm",
+     "1:00pm",
+     "1:00 p.m.",
+     "1 pm",
+     "1pm",
+     "1 p.m."
+    ],
+    "agenda.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Into agenda.md write this: tomorrow at 1:00 PM I have physical with the family doctor.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "physical"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-03-31",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "physical",
+      "2027-03-31"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 1:00 PM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "physical",
+      "1:00 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 day"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- 2027-03-31 1:00 PM: physical with the family doctor"
+    },
+    {
+     "echo": "Saved to your agenda: physical with the family doctor, Wednesday 2027-03-31 at 1:00 PM."
+    }
+   ],
+   "plain": "I have physical with the family doctor tomorrow at 1:00 PM. Please keep track of it in agenda.md.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

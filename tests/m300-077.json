@@ -1,0 +1,214 @@
+{
+ "id": "m300-077",
+ "seed": 368514529,
+ "now": "2027-07-20T06:32",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 6,
+  "length": 3,
+  "n_steps": 3,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "home-reference",
+   "projects",
+   "reading-list",
+   "reading-sessions",
+   "shopping",
+   "sleep"
+  ]
+ },
+ "files": {
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n- 2027-07-17 8:05 PM: reading under a blanket\n- 2027-07-18 6:55 AM: skim of the next section\n- 2027-07-18 3:15 PM: reading past bedtime\n- 2027-07-19 6:00 AM: late-night pages\n- 2027-07-19 7:30 PM: another chapter down\n- 2027-07-19 9:35 PM: reread of a favorite part",
+  "car-maintenance.md": "# Car maintenance\nEverything done to the car and what it cost.\n\n- 2027-07-11 8:50 AM: regular unleaded for a full tank, $201.00\n- 2027-07-12 11:15 AM: fill-up before the holiday, $685.00\n- 2027-07-13 5:05 PM: quick stop for gas, $11.00\n- 2027-07-13 5:20 PM: fill-up at dawn, $498.00\n- 2027-07-14 7:30 AM: minor garage labor, $550.00\n- 2027-07-14 9:30 PM: gas at the warehouse club, $756.50\n- 2027-07-15 9:35 PM: minor garage labor, $856.00\n- 2027-07-16 8:40 AM: shop visit for small stuff, $708.00\n- 2027-07-18 6:15 PM: gas on payday, $226.50\n- 2027-07-19 6:25 AM: gas for the borrowed truck, $715.50\n- 2027-07-19 6:30 AM: gas and a squeegee, $779.50",
+  "home-projects.md": "# Home Projects\nProjects around the house and where each one stands.\n\n## sump battery backup\n- Started: 2027-04-20\n- Target date: 2027-08-10\n\n## septic tank riser\n- Next step: haul debris to the dump\n- Blocked by: wasp nest in the way\n- Tool needed: flatbed scanner\n- Spent so far: $32.00\n\n## kayak rack\n- Helper: hardware store clerk\n- Materials from: thrift shop\n\n## dining table refinish\n- Materials from: pallets behind the grocery\n- Started: 2025-09-24\n- Spent so far: $132.50\n\n## swamp cooler tune-up\n- Next step: photograph the before state\n- Spent so far: $42.95\n- Started: 2026-04-10\n\n## hallway gallery wall\n- Next step: measure twice and order lumber\n- Spent so far: $96.50\n- Started: 2026-06-07\n- Tool needed: extension ladder\n\n## podcast recording corner\n- Tool needed: router table\n- Spent so far: $116.50\n\n## solar panel for the cabin\n- Spent so far: $19.99\n- Tool needed: pipe threader\n- Target date: 2028-03-26\n\n## household budget spreadsheet\n- Blocked by: can't find the manual\n- Started: 2027-06-24\n\n## pond liner\n- Next step: order the replacement gasket\n- Started: 2026-03-14\n\n## emergency go-bag\n- Materials from: recycling depot\n- Target date: 2028-04-10\n- Tool needed: socket set\n\n## Halloween yard display\n- Materials from: classified ad pickup\n- Target date: 2027-12-07\n- Spent so far: $26.00\n- Tool needed: staple gun",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Passports**\nFire safe in the office\n\n**Fire extinguisher**\nBeneath the sink and next to the deep freezer\n\n**Grill propane**\nSpare tank beside the shed",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n- [x] history of the county fair\n- [x] guide to composting at home\n- [ ] novel about a small-town librarian\n- [ ] book about coral reefs\n- [x] book on training for a triathlon\n- [x] science book about volcanoes\n- [x] book on the geology of canyons\n- [x] history of the blues\n- [ ] book on learning to sail\n- [x] book of logic puzzles\n- [ ] introduction to chess openings\n- [ ] book on writing better emails\n- [ ] guide to backpacking meals",
+  "sleep-log.md": "# Sleep log\nHow I slept each night and for how long.\n\n## 2027-07-15\n- bit short on sleep\n\n## 2027-07-16\n- chilly night with extra socks\n\n## 2027-07-17\n- mostly restful\n- hard time getting up\n\n## 2027-07-19\n- shallow sleep"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-20T06:32",
+   "block": "lookup-line-n",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "terse",
+   "intent": "The user asks what is written on line 11 of the file household-reference.md. They give the line number and the file name, and nothing about what the line says.",
+   "include": [
+    "11",
+    "household-reference.md"
+   ],
+   "avoid": [
+    "deep freezer"
+   ],
+   "fixed": false,
+   "text": "Show line 11 of household-reference.md.",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives what line 11 says",
+     "w": 3,
+     "has": [
+      "deep freezer"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read household-reference.md 11-11"
+    },
+    {
+     "echo": "Line 11 of household-reference.md says: Beneath the sink and next to the deep freezer"
+    }
+   ],
+   "plain": "What's on line 11 of household-reference.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-20T07:44",
+   "block": "delete-file",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "terse",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their home projects: Projects around the house and where each one stands. They name the file: home-projects.md.",
+   "include": [
+    "home-projects.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Delete home-projects.md. Done with it.",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "home-projects.md is gone",
+     "w": 3,
+     "file": "home-projects.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "home-projects.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete home-projects.md"
+    },
+    {
+     "echo": "Deleted home-projects.md."
+    }
+   ],
+   "plain": "Delete home-projects.md. I don't need it anymore.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-20T07:47",
+   "block": "make-unnamed",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "terse",
+   "intent": "The user has no shopping list yet and wants one started, with this item as the first thing on it: cilantro bunch. They do not say what the file should be called.",
+   "include": [
+    "cilantro"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Nothing going for my shopping yet. Starting now: cilantro bunch to buy.",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "has": [
+      "cilantro"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make store-run.md",
+     "body": "# Store run\nRunning list of things we are out of.\n\n- [ ] cilantro bunch"
+    },
+    {
+     "echo": "Started store-run.md and added: cilantro bunch."
+    }
+   ],
+   "plain": "I have no shopping list yet, and the first thing for one would be cilantro bunch.",
+   "worded": true
+  }
+ ]
+}

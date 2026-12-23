@@ -1,0 +1,139 @@
+{
+ "id": "m300-317",
+ "seed": 176847845,
+ "now": "2026-01-25T11:27",
+ "plan": {
+  "trap": "archive-twin",
+  "voice": "chatty",
+  "start_files": 13,
+  "length": 8,
+  "n_steps": 1,
+  "actual_files": 14,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "chores-done",
+   "packing",
+   "reading-list",
+   "reading-sessions",
+   "recipes",
+   "sleep",
+   "to-dos",
+   "watch-list",
+   "weight"
+  ]
+ },
+ "files": {
+  "book-list.md": "# Book list\nBooks people have recommended to me.\n\n## Fiction\n- [ ] book on learning to sail\n- [ ] biography of a frontier doctor\n- [ ] book on the physics of music\n\n## History\n- [x] history of the blues\n- [x] book on writing better emails\n\n## Science\n- [ ] essay collection on fatherhood\n- [x] guide to houseplant care\n- [ ] family saga set in the Ozarks\n\n## How-to\n- [ ] memoir of growing up on a dairy farm\n- [x] novel about rival florists",
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n- Bookbinder's Brother\n  - Started: December 30\n  - Recommended by: barista\n  - Finished: 2025-01-06\n  - Read it: on the bus to work\n- Thirteen Bridges to Abilene\n  - Finished: 2024-12-30\n  - Paid: $84.49\n  - Verdict: gave up halfway\n- Last Drive-In at Pronghorn Flats\n  - Read it: at the campsite\n  - Verdict: wrong book for my mood\n- Budgeting for Wolves\n  - Got it from: book club pick\n  - Read it: while snowed in\n  - Paid: $81.95\n- Honest Guide to Compost and Grief\n  - Verdict: underlined half of it\n  - Got it from: senior center book cart\n- Embers in the Pecan Grove\n  - Got it from: college syllabus\n  - Paid: $145.00\n- Clockmaker's Stubborn Mule\n  - Read it: in the hospital waiting room\n  - Genre: magical realism\n  - Finished: 2025-01-25\n  - Started: August 8\n- Sandhill Requiem\n  - Read it: in the bathtub\n  - Verdict: will try the sequel\n  - Started: May 28\n  - Genre: parenting guide\n- Echoes in the Grain Elevator\n  - Finished: 2025-01-17\n  - Recommended by: my teenager\n- Hail Damage Estimates\n  - Read it: at the laundromat\n  - Paid: $39.95\n  - Got it from: used bookstore downtown\n  - Genre: regional folklore\n- Violinist of Switchback Canyon\n  - Recommended by: veterans' group\n  - Genre: philosophy\n  - Finished: 2025-03-03\n  - Paid: $42.99\n- Glacier's Housekeeper\n  - Got it from: holiday exchange at work\n  - Read it: on the treadmill\n  - Started: July 27\n- Pilgrims of the Laundromat\n  - Recommended by: online review thread\n  - Got it from: thrift store dollar bin\n  - Paid: $80.00\n  - Started: August 26\n- Snowplow Driver's Lament\n  - Read it: on the overnight shift\n  - Genre: literary fiction\n  - Paid: $52.99\n  - Verdict: laughed out loud\n- Dust Jacket Confessions\n  - Finished: 2024-03-16\n  - Verdict: donated it afterward\n  - Recommended by: nurse on the ward\n- Tugboat Philosopher\n  - Read it: at a library carrel\n  - Finished: 2024-05-03\n- Notes Toward a Slower Supper\n  - Paid: $148.95\n  - Got it from: borrowed from a coworker\n  - Verdict: too long by a hundred pages\n  - Started: January 14\n- Trellis and the Thunderhead\n  - Started: November 28\n  - Got it from: laundromat paperback rack\n  - Recommended by: cousin in the Navy\n  - Paid: $47.50\n- Tomorrow's Catfish\n  - Verdict: couldn't put it down\n  - Read it: at soccer practice\n- Catalog of Reluctant Neighbors\n  - Started: February 16\n  - Verdict: skimmed the middle\n- Mapmaker of Moth Hollow\n  - Paid: $13.95\n  - Read it: by the wood stove\n  - Finished: 2024-05-15\n- Midwife's Motorcycle\n  - Got it from: neighbor's porch swap\n  - Started: April 5\n- Small Engines, Large Regrets\n  - Read it: between fares in the cab\n  - Started: December 4\n  - Verdict: solid vacation paperback\n  - Recommended by: union steward",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2026-01-08 8:40 AM: ice scraper and air freshener, $8.50\n- 2026-01-08 9:25 AM: ice scraper and air freshener, $43.50\n- 2026-01-08 1:10 PM: minor garage labor, $323.00\n- 2026-01-08 7:30 PM: gas before the ferry, $583.00\n- 2026-01-09 6:35 AM: fill-up at night, $413.50\n- 2026-01-11 7:15 AM: gas near the airport, $151.00\n- 2026-01-12 4:25 PM: gas on the reservation, $36.00\n- 2026-01-13 7:45 PM: air for the tires, $209.50\n- 2026-01-14 8:20 PM: fill-up on the way back, $232.00\n- 2026-01-15 9:05 PM: gas after the weekend drive, $17.00\n- 2026-01-16 9:40 PM: air for the tires, $700.50\n- 2026-01-18 9:40 PM: top-up before the trip, $375.50\n- 2026-01-19 4:00 PM: quick stop for gas, $133.50\n- 2026-01-20 10:30 AM: gas before the ferry, $377.00\n- 2026-01-21 11:10 AM: fill-up at the rest area, $666.50\n- 2026-01-21 9:15 PM: fill-up across the state line, $735.00\n- 2026-01-21 9:50 PM: small part ordered online, $107.50\n- 2026-01-23 1:35 PM: gas on the reservation, $876.50\n- 2026-01-24 3:05 PM: gas after the weekend drive, $355.50",
+  "cleaning-log.md": "# Cleaning log\nLog of cleaning and other household jobs.\n\n- 2026-01-15 10:40 PM: craft mess cleanup\n- 2026-01-16 10:50 AM: morning dishes\n- 2026-01-16 12:05 PM: load of laundry\n- 2026-01-16 7:25 PM: whites in the wash\n- 2026-01-17 11:20 AM: morning dishes\n- 2026-01-19 12:00 PM: quick sweep\n- 2026-01-19 5:15 PM: darks in the wash\n- 2026-01-20 7:00 AM: straightening up the den\n- 2026-01-20 3:10 PM: light cleaning\n- 2026-01-21 7:10 AM: everyday chores\n- 2026-01-23 10:35 AM: darks in the wash\n- 2026-01-23 6:10 PM: making the beds\n- 2026-01-24 12:10 PM: load of laundry",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n1. spend a week off the grid\n2. pan for gold\n3. learn to two-step\n4. watch a sunset over the desert\n5. walk a labyrinth\n6. send a message in a bottle\n7. stay up for a meteor shower\n8. win a pie contest\n9. go tubing down a river\n10. see a play outdoors\n11. ride a ferris wheel at night\n12. walk across a suspension bridge\n13. learn to drive a stick shift\n14. pet a stingray\n15. learn to juggle\n16. try fried alligator\n17. finish a giant jigsaw puzzle\n18. see a bald eagle in the wild\n19. go ice fishing\n20. go on a silent retreat\n21. visit a ghost town\n22. throw a surprise party",
+  "pages-read.md": "# Pages read\nPages I read, session by session.\n\n- 2026-01-21 9:50 AM: half a chapter at the laundromat, 44 pages\n- 2026-01-22 10:00 AM: second look at the ending, 79 pages\n- 2026-01-24 1:00 PM: reading on the back steps, 98 pages",
+  "recipe-box.md": "# Recipe Box\nDishes I cook at home and the details I need for each.\n\n- falafel wraps\n  - Last made: 2025-08-08\n  - Batch cost: $12.49\n- sweet potato pie\n  - Secret ingredient: sesame oil\n  - Pairs with: green salad with vinaigrette\n- cinnamon rolls\n  - Cookware: mason jars\n  - Pairs with: chili crisp\n- deviled eggs\n  - Pairs with: sliced avocado\n  - Batch cost: $119.95\n  - Occasion: lazy Saturday mornings\n  - Last made: 2024-12-27\n- strawberry rhubarb jam\n  - Batch cost: $176.49\n  - Serves: 2\n- chicken and dumplings\n  - Serves: 6\n  - Occasion: Diwali\n  - Batch cost: $84.99\n- focaccia\n  - Secret ingredient: dried ancho chile\n  - Last made: 2025-12-11\n- oxtail stew\n  - Last made: 2025-05-27\n  - Serves: 5\n- tamale pie\n  - Cookware: bundt pan\n  - Pairs with: buttered egg noodles\n  - Source: scout troop handout\n  - Last made: 2024-07-24\n- granola\n  - Pairs with: tortilla chips\n  - Cookware: toaster oven tray\n- pierogi filling\n  - Pairs with: baked beans\n  - Cookware: deep pie plate\n  - Last made: 2024-08-23\n  - Source: cousin in San Antonio",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2026-01-26 11:40 AM: walkthrough with the contractor\n- 2026-01-26 2:10 PM: meeting at work\n- 2026-01-31 3:55 PM: early dismissal day\n- 2026-02-05 9:55 AM: catch-up call\n- 2026-02-08 6:15 PM: grocery pickup window\n- 2026-02-09 2:00 PM: carpool turn\n- 2026-02-09 5:00 PM: follow-up visit\n- 2026-02-14 3:10 PM: family dinner at home\n- 2026-02-14 4:25 PM: library book return\n- 2026-02-15 9:35 AM: walk with a neighbor\n- 2026-02-15 4:10 PM: drop-in hours at the office\n- 2026-02-18 8:05 AM: ride to the airport\n- 2026-02-23 8:35 AM: early dismissal day\n- 2026-02-24 10:35 AM: short call with the landlord\n- 2026-02-25 9:10 AM: phone call with the school\n- 2026-02-25 10:20 AM: visit with the neighbors\n- 2026-02-26 3:30 PM: library book return\n- 2026-03-01 11:05 AM: follow-up visit",
+  "sleep-log.md": "# Sleep log\nHow I slept each night and for how long.\n\n## 2026-01-12\n- lots of clock checking\n- late one again\n- rested feeling on waking\n\n## 2026-01-13\n- better than the night before\n\n## 2026-01-14\n- good night overall\n\n## 2026-01-15\n- heavy sleep\n\n## 2026-01-16\n- fine night with sore shoulders\n\n## 2026-01-17\n- shallow sleep\n\n## 2026-01-19\n- refreshed in the morning\n\n## 2026-01-20\n- heavy sleep\n\n## 2026-01-21\n- hungry on waking\n- average night\n- slow start to the day\n\n## 2026-01-22\n- some dreams I do not remember\n- in bed early and up early\n\n## 2026-01-23\n- good night overall\n\n## 2026-01-24\n- lots of clock checking\n- bed by the usual time",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n## Work\n- [x] take vitamins\n- [ ] feed sourdough starter\n\n## Finances\n- [ ] pull weeds\n- [ ] set alarm for early flight\n\n## Family\n- [ ] write grocery list\n- [ ] pay electric bill\n\n## Personal\n- [ ] fold laundry",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n1. sweatshirt\n2. hair ties\n3. picnic blanket\n4. safety pins\n5. matches\n6. light scarf\n7. sewing kit",
+  "watch-list-old.md": "# Watch list (old)\nArchived titles from 2025. No longer in use.\n\n1. thriller about a stolen painting\n2. thriller set on a cargo ship\n3. series on ancient ruins\n4. drama about a college radio station\n5. series about a law school class\n6. animated movie about a brave mouse\n7. documentary about the desert at night\n8. comedy about a bad vacation\n9. movie about a magician\n10. drama about a jazz pianist\n11. movie about a snow day",
+  "watch-list.md": "# Watch list\nMovies and shows to watch.\n\n1. drama about a college radio station\n2. movie about a magician\n3. show about flea market finds\n4. film about a piano competition\n5. film about a mountain rescue\n6. documentary about typewriters\n7. comedy about neighbors feuding\n8. drama about a jazz pianist\n9. coming-of-age film set in the eighties",
+  "weight-tracker.md": "# Weight tracker\nTracker for my weight over time.\n\n| Date | Pounds |\n|---|---|\n| 2026-01-21 | 134.7 |\n| 2026-01-22 | 134.3 |\n| 2026-01-23 | 134.3 |\n| 2026-01-24 | 133.9 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-01-25T11:27",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "chatty",
+   "intent": "The user wants line 12 of a file to say something else: \"musical about a small-town talent show\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file watch-list.md.",
+   "include": [
+    "12",
+    "talent show",
+    "watch-list.md"
+   ],
+   "avoid": [
+    "eighties"
+   ],
+   "fixed": false,
+   "text": "Could you change the wording on line 12 of watch-list.md to \u201cmusical about a small-town talent show\u201d? Just swap out the wording and leave any check mark, date, or number on that line as is. Thanks!",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "watch-list.md",
+     "has": [
+      "talent show"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "watch-list.md",
+     "has": [
+      "eighties"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of watch-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "watch-list.md",
+     "drop": [
+      [
+       "eighties"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "watch-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read watch-list.md 12-12"
+    },
+    {
+     "call": "replace watch-list.md 12-12",
+     "body": "9. musical about a small-town talent show"
+    },
+    {
+     "echo": "Line 12 of watch-list.md now says musical about a small-town talent show. It said coming-of-age film set in the eighties."
+    }
+   ],
+   "plain": "Change line 12 of watch-list.md to say musical about a small-town talent show.",
+   "worded": true
+  }
+ ]
+}

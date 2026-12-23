@@ -1,0 +1,1059 @@
+{
+ "id": "m300-033",
+ "seed": 581845598,
+ "now": "2026-03-03T16:07",
+ "plan": {
+  "trap": "odd-bullets",
+  "voice": "rushed",
+  "start_files": 1,
+  "length": 8,
+  "n_steps": 12,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "garden",
+   "home-reference",
+   "home-repairs",
+   "meal-ideas",
+   "music-practice",
+   "people"
+  ]
+ },
+ "files": {
+  "dinner-ideas.md": "# Dinner ideas\nIdeas for what to make for dinner.\n\n## Meatless\n- [x] roasted vegetable grain bowls\n- [ ] red beans and rice\n- [ ] baked cod with lemon\n- [ ] veggie burgers with sweet potato fries\n- [x] tortellini in broth\n\n## Company meals\n- [ ] penne with vodka sauce\n- [ ] pork carnitas bowls\n- [ ] baked ham sliders\n- [x] chicken and waffles\n\n## Weeknight dinners\n- [ ] garlic butter shrimp over rice\n- [ ] stuffed acorn squash\n- [ ] honey mustard chicken tenders\n- [x] sweet potato hash with fried eggs\n\n## Slow cooker\n- [ ] chicken salad on croissants\n- [ ] lemon pepper wings\n- [x] tomato basil pasta",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n## Gonzalo\n* Birthday: April 2\n* Works as: home health aide\n* Phone: 555-0154\n\n## Clyde\n* Allergic to: wool\n* Lives in: Fargo\n\n## Horacio\n* Favorite food: pierogi\n* Works as: court interpreter\n* Allergic to: peanuts\n\n## Amira\n* Works as: crab boat captain\n* Birthday: September 30\n\n## Wendy\n* Allergic to: red food dye\n* Works as: software tester\n\n## Golnaz\n* Allergic to: fragrance\n* Works as: speech therapist\n* Lives in: Kalamazoo\n* Hobby: stand-up comedy\n\n## Alejandro\n* Met at: old apartment building\n* Works as: wedding photographer\n* Birthday: September 14\n\n## Kylie\n* Birthday: December 16\n* Works as: tribal librarian\n\n## Kaylee\n* Works as: wildland firefighter\n* Met at: trivia night\n* Favorite food: shrimp and grits",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n- 2026-02-24 8:45 PM: watering the hanging baskets\n- 2026-02-26 11:35 AM: evening watering\n- 2026-02-26 11:45 AM: hose repair\n- 2026-02-26 12:05 PM: pine straw around the azaleas\n- 2026-02-27 7:25 PM: general yard work\n- 2026-03-01 10:15 PM: tying up loose stems\n- 2026-03-02 9:30 AM: okra picking\n- 2026-03-02 11:05 AM: bed edges tidied\n- 2026-03-02 11:15 AM: glove and tool shopping\n- 2026-03-02 9:25 PM: cleanup of spent plants\n- 2026-03-04 12:09 AM: wildflower seed scattering in the meadow strip\n- 2026-03-04 12:10 AM: seed starting trays under the grow light\n- 2026-03-04 1:06 AM: potato hilling",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Spare light bulbs**\nLaundry cabinet, second shelf\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Luggage**\nAttic, far end\n\n**Wrapping paper**\nUnder the guest bed\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Card table**\nBehind the couch\n\n**Bird seed**\nMetal can in the garage\n\n**Garden tools**\nShed, pegboard on the right\n\n**Cooler**\nGarage shelf above the bikes\n\n**Vacuum bags**\nType C, hall closet\n\n**Umbrellas**\nStand by the front door\n\n**Paper towels**\nPantry, top shelf\n\n**Grill propane**\nSpare tank beside the shed\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Trash bags**\nUnder the kitchen sink\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Passports**\nFire safe in the office\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Iron and board**\nLaundry room behind the door\n\n**Spare keys for the car**\nHook by the fridge\n\n**Tax records**\nDesk, right side drawer\n\n**Pet carrier**\nBasement by the stairs\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Dog leash**\nEntryway bench\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Mower fuel**\nEthanol-free regular with stabilizer",
+  "house-projects.md": "# House projects\nRepair jobs waiting to be done at home.\n\n## Electrical\n- [ ] replace worn doormat\n- [ ] install dimmer switch\n- [ ] fix running toilet\n\n## Exterior\n- [x] clean dryer vent duct\n- [ ] hang coat hooks by entry\n\n## Plumbing\n- [ ] mount fire extinguisher in kitchen\n\n## Interior\n- [ ] wash exterior windows",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2026-02-28 | run-through with mistakes | 55 |\n| 2026-02-28 | piccolo part for the parade | 5 |\n| 2026-03-01 | morning practice | 45 |\n| 2026-03-02 | morning practice | 50 |\n| 2026-03-02 | evening practice | 15 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-03T16:07",
+   "block": "next-birthday",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "rushed",
+   "intent": "The user asks how many days it is until Alejandro's next birthday. They do not say the date. Alejandro is in the right file, which the message does not name or describe, with the birthday written there as a month and a day.",
+   "include": [
+    "Alejandro",
+    "birthday"
+   ],
+   "avoid": [
+    "September 14",
+    "2026-09-14",
+    "friends-and-family.md"
+   ],
+   "fixed": false,
+   "text": "Bus is crawling today, total standstill. Oh and how many days till Alejandro's birthday? Blanking, thx",
+   "skills": [
+    "date-tool",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the birthday, 195",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:195)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Alejandro"
+    },
+    {
+     "call": "date today to 2026-09-14"
+    },
+    {
+     "echo": "Alejandro's birthday is September 14. The next one is 2026-09-14, 195 days from today."
+    }
+   ],
+   "plain": "How many days until Alejandro's birthday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T16:16",
+   "block": "lookup-which-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "The user asks which line this garden task is written on: okra picking. They want the line number. The entry is in the file garden-journal.md.",
+   "include": [
+    "okra",
+    "line",
+    "garden-journal.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "garden-journal.md, okra picking, which line number is that on? thx",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the line number, 10",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:10)(?!(?!(?:st|nd|rd|th)\\b)\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search okra"
+    },
+    {
+     "echo": "okra picking is on line 10 of garden-journal.md."
+    }
+   ],
+   "plain": "Which line of garden-journal.md has okra picking?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T17:00",
+   "block": "reword-item",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "rushed",
+   "intent": "The user wants one repair on their repair list to read differently. Where it says \"install dimmer switch\" it should now say \"unclog bathroom sink drain\". It keeps its place on the list and everything else about it; only the wording changes. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "dimmer",
+    "sink drain"
+   ],
+   "avoid": [
+    "house-projects.md"
+   ],
+   "fixed": false,
+   "text": "Turns out the repair isn't install dimmer switch, it's unclog bathroom sink drain. Same spot, just diff job. thx",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item now has the new wording",
+     "w": 3,
+     "file": "house-projects.md",
+     "has": [
+      "sink drain"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it is still under the heading Electrical",
+     "w": 2,
+     "file": "house-projects.md",
+     "heading": [
+      "Electrical"
+     ],
+     "has": [
+      "sink drain"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "house-projects.md",
+     "item": [
+      "sink drain"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "house-projects.md",
+     "has": [
+      "dimmer"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of house-projects.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "house-projects.md",
+     "drop": [
+      [
+       "dimmer"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "house-projects.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read house-projects.md 6-6"
+    },
+    {
+     "call": "replace house-projects.md 6-6",
+     "body": "- [ ] unclog bathroom sink drain"
+    },
+    {
+     "echo": "Changed in your house projects: install dimmer switch now reads unclog bathroom sink drain."
+    }
+   ],
+   "plain": "One thing should read differently: make install dimmer switch say unclog bathroom sink drain instead.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T17:17",
+   "block": "start-over",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "The user wants their meal ideas list wiped and started over. Afterwards it should hold only these 2 meals: quiche with spinach (under \"Weeknight dinners\"); beef and broccoli (under \"Meatless\"). Everything that was on it before goes, \"red beans and rice\" included. The file and its title stay. They refer to the file dinner-ideas.md.",
+   "include": [
+    "quiche",
+    "Weeknight dinners",
+    "beef and broccoli",
+    "Meatless",
+    "dinner-ideas.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "dinner-ideas.md: wipe it all pls and start over w/ just two - quiche with spinach under \"Weeknight dinners\", beef and broccoli under \"Meatless\". nothing else stays, thx",
+   "skills": [
+    "taking-notes",
+    "files"
+   ],
+   "tools": [
+    "read",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"quiche\"",
+     "w": 3,
+     "file": "dinner-ideas.md",
+     "has": [
+      "quiche"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "quiche sits under the heading Weeknight dinners",
+     "w": 2,
+     "file": "dinner-ideas.md",
+     "heading": [
+      "Weeknight dinners"
+     ],
+     "has": [
+      "quiche"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"beef and broccoli\"",
+     "w": 3,
+     "file": "dinner-ideas.md",
+     "has": [
+      "beef and broccoli"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "beef and broccoli sits under the heading Meatless",
+     "w": 2,
+     "file": "dinner-ideas.md",
+     "heading": [
+      "Meatless"
+     ],
+     "has": [
+      "beef and broccoli"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "line",
+     "desc": "what was on the list before is gone",
+     "w": 3,
+     "file": "dinner-ideas.md",
+     "has": [
+      "red beans"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nothing but the new items is on the list",
+     "w": 2,
+     "guard": true,
+     "file": "dinner-ideas.md",
+     "re": "^\\s*[-*]\\s*\\[[ x]\\]",
+     "min": 2,
+     "max": 2
+    },
+    {
+     "type": "order",
+     "desc": "the title line and the sentence under it are still at the top",
+     "w": 2,
+     "guard": true,
+     "file": "dinner-ideas.md",
+     "sequence": [
+      "# Dinner ideas",
+      "Ideas for what to make for dinner."
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dinner-ideas.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "call": "read dinner-ideas.md 1-3"
+    },
+    {
+     "call": "write dinner-ideas.md",
+     "body": "# Dinner ideas\nIdeas for what to make for dinner.\n\n## Weeknight dinners\n- [ ] quiche with spinach\n\n## Meatless\n- [ ] beef and broccoli"
+    },
+    {
+     "echo": "Started your dinner ideas over. It now holds: quiche with spinach; beef and broccoli."
+    }
+   ],
+   "plain": "Start over with dinner-ideas.md: clear everything on the list and put just these on it: quiche with spinach (under \"Weeknight dinners\"); beef and broccoli (under \"Meatless\").",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T17:59",
+   "block": "remove-reference",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "In the file house-manual.md, the reference note labeled \"Mower fuel\" (it says \"Ethanol-free regular with stabilizer\") no longer applies. The user wants the whole note taken out, label and answer.",
+   "include": [
+    "Mower fuel",
+    "house-manual.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "house-manual.md - the Mower fuel note doesn't apply anymore, take the whole thing out, label and answer. thx",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the answer is gone",
+     "w": 3,
+     "file": "house-manual.md",
+     "has": [
+      "Ethanol-free"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "section_exists",
+     "desc": "its label is gone too",
+     "w": 2,
+     "file": "house-manual.md",
+     "heading": [
+      "**Mower fuel**"
+     ],
+     "style": "bold",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of house-manual.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "house-manual.md",
+     "drop": [
+      [
+       "Ethanol-free"
+      ],
+      [
+       "**Mower fuel**"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "house-manual.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read house-manual.md 88-89"
+    },
+    {
+     "call": "replace house-manual.md 88-89"
+    },
+    {
+     "echo": "Removed from your house manual: Mower fuel."
+    }
+   ],
+   "plain": "The note about Mower fuel in house-manual.md doesn't apply any more. Take it out.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T19:34",
+   "block": "correct-time",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "rushed",
+   "intent": "In the right file, which the message does not name or describe, the entry \"pine straw around the azaleas\" dated 2026-02-26 has the wrong clock time. It says 12:05 PM and should say 1:00 PM. The user gives the date (February 26), names the entry and gives the right time. Nothing else about the entry changes.",
+   "include": [
+    "azaleas",
+    [
+     "February 26",
+     "Feb 26",
+     "2026-02-26"
+    ],
+    [
+     "1:00 pm",
+     "1:00pm",
+     "1:00 p.m.",
+     "1 pm",
+     "1pm",
+     "1 p.m."
+    ]
+   ],
+   "avoid": [
+    "garden-journal.md"
+   ],
+   "fixed": false,
+   "text": "turns out I did the pine straw around the azaleas at 1:00 PM on Feb 26, not 12:05 PM - had the time wrong, sry",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 1:00 PM",
+     "w": 3,
+     "file": "garden-journal.md",
+     "has": [
+      "azaleas",
+      "1:00 PM",
+      "2026-02-26"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old time, 12:05 PM, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "garden-journal.md",
+     "has": [
+      "azaleas",
+      "2026-02-26",
+      "12:05 PM"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of garden-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "garden-journal.md",
+     "drop": [
+      [
+       "azaleas",
+       "2026-02-26"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "garden-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read garden-journal.md 7-7"
+    },
+    {
+     "call": "replace garden-journal.md 7-7",
+     "body": "- 2026-02-26 1:00 PM: pine straw around the azaleas"
+    },
+    {
+     "echo": "Fixed in your garden journal: pine straw around the azaleas on 2026-02-26 is now at 1:00 PM."
+    }
+   ],
+   "plain": "About the pine straw around the azaleas on February 26: the time should be 1:00 PM, not 12:05 PM.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T20:53",
+   "block": "untick-item",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "This repair is marked as done on the user's repair list, but it is not done after all: clean dryer vent duct. It should go back to not done, and stay on the list. They refer to the file house-projects.md.",
+   "include": [
+    "dryer vent",
+    "house-projects.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "house-projects.md: clean dryer vent duct isn't done after all, flip it back to not done pls - it stays on there",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is no longer ticked",
+     "w": 3,
+     "file": "house-projects.md",
+     "item": [
+      "dryer vent"
+     ],
+     "state": false
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of house-projects.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "house-projects.md",
+     "drop": [
+      [
+       "dryer vent"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "house-projects.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read house-projects.md 10-10"
+    },
+    {
+     "call": "replace house-projects.md 10-10",
+     "body": "- [ ] clean dryer vent duct"
+    },
+    {
+     "echo": "Unticked in your house projects: clean dryer vent duct."
+    }
+   ],
+   "plain": "This one isn't done after all on house-projects.md: clean dryer vent duct.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T22:19",
+   "block": "which-file",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "rushed",
+   "intent": "The user asks for the name of the file that holds their meal ideas list (Dinner ideas: Ideas for what to make for dinner.) They do not know the file name. They ask where it is kept, without using the file's title.",
+   "include": [],
+   "avoid": [
+    "dinner-ideas.md"
+   ],
+   "fixed": false,
+   "text": "blanking on where all my meal ideas are kept - no clue what it's even called, wish I knew",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "dinner-ideas.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is dinner-ideas.md."
+    }
+   ],
+   "plain": "Where do you keep my meal ideas list? I mean which file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T23:08",
+   "block": "correct-number",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "rushed",
+   "intent": "In the right file, which the message does not name or describe, the entry \"piccolo part for the parade\" dated 2026-02-28 has the wrong number. It says 5 min and should say 35 min. The user gives the date (February 28), names the entry and gives the right number. Nothing else about the entry changes.",
+   "include": [
+    "piccolo",
+    [
+     "February 28",
+     "Feb 28",
+     "2026-02-28"
+    ],
+    [
+     "35"
+    ]
+   ],
+   "avoid": [
+    "music-practice.md"
+   ],
+   "fixed": false,
+   "text": "that piccolo part for the parade on Feb 28 - practiced 35 min, not 5. slip on my end",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 35",
+     "w": 3,
+     "file": "music-practice.md",
+     "has": [
+      "piccolo",
+      "35",
+      "2026-02-28"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old number, 5, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "music-practice.md",
+     "has": [
+      "piccolo",
+      "2026-02-28"
+     ],
+     "not_re": "(?<![\\d.:/-])5(?![\\d:/-]|\\.\\d)"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of music-practice.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "music-practice.md",
+     "drop": [
+      [
+       "piccolo",
+       "2026-02-28"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "music-practice.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read music-practice.md 7-7"
+    },
+    {
+     "call": "replace music-practice.md 7-7",
+     "body": "| 2026-02-28 | piccolo part for the parade | 35 |"
+    },
+    {
+     "echo": "Fixed in your music practice: piccolo part for the parade on 2026-02-28 is now 35 min."
+    }
+   ],
+   "plain": "The piccolo part for the parade on February 28 should be 35 min, not 5 min.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T23:47",
+   "block": "remove-item",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "This repair no longer belongs on the user's repair list: fix running toilet. It is not done or bought; it is simply not wanted any more, so it should come off the list. They refer to the file house-projects.md.",
+   "include": [
+    "running toilet",
+    "house-projects.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "also house-projects.md - fix running toilet can come off completely. not done, just don't want it anymore, thx",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is no longer on the list",
+     "w": 3,
+     "file": "house-projects.md",
+     "has": [
+      "running toilet"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of house-projects.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "house-projects.md",
+     "drop": [
+      [
+       "running toilet"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "house-projects.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read house-projects.md 7-7"
+    },
+    {
+     "call": "replace house-projects.md 7-7"
+    },
+    {
+     "echo": "Removed from your house projects: fix running toilet."
+    }
+   ],
+   "plain": "Take this off of house-projects.md, I don't need it after all: fix running toilet.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-04T01:08",
+   "block": "lookup-count",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "The user asks how many garden tasks are written down for today. They want a count, and name none of them. The answer is in the file garden-journal.md.",
+   "include": [
+    "today",
+    "garden-journal.md"
+   ],
+   "avoid": [
+    "wildflower",
+    "grow light",
+    "hilling"
+   ],
+   "fixed": false,
+   "text": "garden-journal.md - how many garden tasks are down for today? just the count pls",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the count, 3",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:3|three)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-03-04"
+    },
+    {
+     "echo": "Your garden journal has 3 for today, 2026-03-04: wildflower seed scattering in the meadow strip at 12:09 AM; seed starting trays under the grow light at 12:10 AM; potato hilling at 1:06 AM."
+    }
+   ],
+   "plain": "How many garden tasks do I have down for today in garden-journal.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-04T01:47",
+   "block": "log-time-given",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "rushed",
+   "intent": "Earlier today, at 12:34 AM, the user had or did this garden task: soil test from the extension office. They say the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "soil test",
+    [
+     "12:34 am",
+     "12:34am",
+     "12:34 a.m."
+    ]
+   ],
+   "avoid": [
+    "garden-journal.md"
+   ],
+   "fixed": false,
+   "text": "wind's howling out here, can't hear myself think. got the garden's soil test from the extension office done today tho. clock said 12:34 AM when I did it, gotta run thx",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "garden-journal.md",
+     "has": [
+      "soil test"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-03-04",
+     "w": 2,
+     "file": "garden-journal.md",
+     "has": [
+      "soil test",
+      "2026-03-04"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 12:34 AM",
+     "w": 1,
+     "file": "garden-journal.md",
+     "has": [
+      "soil test",
+      "12:34 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of garden-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "garden-journal.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "garden-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append garden-journal.md",
+     "body": "- 2026-03-04 12:34 AM: soil test from the extension office"
+    },
+    {
+     "echo": "Saved to your garden journal: soil test from the extension office."
+    }
+   ],
+   "plain": "At 12:34 AM today I had this, please log it: soil test from the extension office.",
+   "worded": true
+  }
+ ]
+}

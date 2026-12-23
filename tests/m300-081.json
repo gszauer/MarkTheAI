@@ -1,0 +1,366 @@
+{
+ "id": "m300-081",
+ "seed": 1044722985,
+ "now": "2027-02-01T21:38",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "precise",
+  "start_files": 6,
+  "length": 120,
+  "n_steps": 4,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-reference",
+   "expenses",
+   "medication",
+   "people",
+   "reading-sessions"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n- Fadumo\n  - Met at: quilting guild\n  - Hobby: pickleball\n  - Allergic to: mold\n  - Lives in: Tallahassee\n- Amira\n  - Birthday: October 13\n  - Met at: rodeo grounds\n  - Phone: 555-0185\n  - Hobby: amateur astronomy\n- Fiona\n  - Met at: graduate seminar\n  - Allergic to: ragweed\n  - Works as: warehouse supervisor\n- Harpreet\n  - Lives in: Laredo\n  - Met at: freshman dorm\n  - Favorite food: banh mi\n- Lucas\n  - Lives in: Providence\n  - Phone: 555-0169\n  - Met at: citizenship class\n  - Birthday: October 16\n- Darren\n  - Works as: pharmacy technician\n  - Met at: pottery class\n  - Birthday: October 12\n- Maxine\n  - Favorite food: collard greens\n  - Birthday: October 9\n  - Met at: mosque potluck\n  - Phone: 555-0166\n- Samir\n  - Phone: 555-0193\n  - Allergic to: birch pollen\n  - Works as: barber\n- Ambrose\n  - Allergic to: dairy\n  - Works as: veterinary assistant\n- Padraig\n  - Allergic to: latex\n  - Phone: 555-0187\n  - Favorite food: split pea soup\n  - Lives in: Wichita\n- Patricia\n  - Lives in: Rapid City\n  - Allergic to: red food dye\n- Stanley\n  - Phone: 555-0173\n  - Works as: hospice nurse\n  - Favorite food: bibimbap\n  - Hobby: duck hunting\n- Enrique\n  - Met at: chess club\n  - Lives in: Dayton\n  - Allergic to: nickel\n  - Birthday: November 9\n- Marianne\n  - Hobby: crochet\n  - Favorite food: pierogi\n  - Phone: 555-0170\n  - Met at: PTA meeting\n- Rafael\n  - Birthday: March 22\n  - Lives in: Tucson\n  - Favorite food: chicken adobo\n- Torsten\n  - Phone: 555-0198\n  - Met at: language exchange meetup\n- Jasleen\n  - Met at: jury duty\n  - Phone: 555-0126\n  - Birthday: July 7\n  - Allergic to: feathers\n- Marcia\n  - Works as: wildland firefighter\n  - Hobby: restoring old radios\n  - Phone: 555-0175\n  - Allergic to: shellfish\n- Zeynep\n  - Lives in: Flagstaff\n  - Hobby: marathon training\n  - Birthday: March 8\n  - Phone: 555-0192",
+  "car-reference.md": "# Car Reference\nSpecs, locations and service facts for the car.\n\nSeat covers: Front pair, machine washable\nCup holder insert: Removes for cleaning\nFlashlight: Console bin\nSeat memory: Position one is mine\nTrailer wiring: Four-pin flat connector\nAir freshener: None, gives me a headache\nDome light: Middle position\nHeadlights: Leave on auto\nReusable bags: Cargo area, left side\nHeated seats: Low setting only\nRadio presets: Public station on one, classic country on two\nRattle: Heat shield, harmless\nCruise control: Stalk on the right\nCargo cover: Stored in the basement\nBumper sticker: Only the park pass decal\nFloor mats: Rubber set from November through April\nRear defrost: Shuts off after fifteen minutes\nDog hammock: Hooks to the headrests\nUmbrella: Under the passenger seat\nChild locks: Off since the kids got older\nVacuum: Coin machine at the wash\nWindow tint: Factory only\nLicense plate frame: Plain black\nPhone mount: Vent clip, right of the wheel\nTire gauge: Glove compartment",
+  "med-tracker.md": "# Med tracker\nTracker for doses, one line each.",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n- 2027-01-30 8:50 PM: lunch out with coworkers\n- 2027-01-31 10:40 AM: drinks with friends\n- 2027-01-31 12:45 PM: soup and salad lunch",
+  "one-day.md": "# One day\nThings I keep saying I will do one day.\n\n1. ride a ferris wheel at night\n2. see a drive-in movie\n3. finish a giant jigsaw puzzle\n4. see a geyser erupt\n5. go on a silent retreat\n6. watch a sunset over the desert\n7. catch a foul ball\n8. see a covered bridge\n9. pick apples at an orchard\n10. win a pie contest\n11. try a polar plunge\n12. send a message in a bottle\n13. go to a hockey game\n14. learn to drive a stick shift\n15. visit a ghost town\n16. make maple syrup from scratch\n17. ride in a helicopter\n18. walk across a suspension bridge\n19. go ice fishing\n20. visit a lavender farm\n21. stay up for a meteor shower\n22. go to a film festival\n23. pet a stingray\n24. walk a labyrinth\n25. ride a tandem bicycle\n26. ring in the new year in Times Square\n27. learn to two-step",
+  "reading-journal.md": "# Reading journal\nNotes on what I read each day.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2027-01-20 | dent in the paperback | 29 |\n| 2027-01-21 | chapter during the kids' practice | 100 |\n| 2027-01-22 | slow going in a dense chapter | 46 |\n| 2027-01-22 | reading in the bath | 43 |\n| 2027-01-22 | reread of a favorite part | 69 |\n| 2027-01-23 | chapter on the couch | 7 |\n| 2027-01-24 | pages in the waiting area | 58 |\n| 2027-01-25 | reading in the bath | 120 |\n| 2027-01-25 | catch-up on the library loan | 95 |\n| 2027-01-25 | dent in the paperback | 87 |\n| 2027-01-25 | science magazine piece on volcanoes | 28 |\n| 2027-01-26 | reading on the flight | 114 |\n| 2027-01-26 | reread of a favorite part | 73 |\n| 2027-01-26 | spy novel during the lunch break | 117 |\n| 2027-01-27 | second look at the ending | 116 |\n| 2027-01-27 | board book before nap time | 39 |\n| 2027-01-29 | quick read before the meeting | 48 |\n| 2027-01-29 | anthology of ghost stories | 95 |\n| 2027-01-31 | pages before work | 51 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-01T21:38",
+   "block": "log-explicit-date",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "precise",
+   "intent": "On January 28 (that is 2027-01-28, within the past six weeks) the user had or did this dose: diabetes pill with supper. They name the month and the day, not the year, and give no clock time. They want it kept in the file med-tracker.md.",
+   "include": [
+    "diabetes",
+    [
+     "January 28",
+     "Jan 28"
+    ],
+    "med-tracker.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "In med-tracker.md, enter one dose I took on January 28: diabetes pill with supper. I do not have a clock time for it.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"diabetes\"",
+     "w": 3,
+     "file": "med-tracker.md",
+     "has": [
+      "diabetes"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "diabetes sits under the heading 2027-01-28",
+     "w": 2,
+     "file": "med-tracker.md",
+     "has": [
+      "diabetes"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of med-tracker.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "med-tracker.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "med-tracker.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append med-tracker.md",
+     "body": "\n## 2027-01-28\n- diabetes pill with supper"
+    },
+    {
+     "echo": "Saved to your med tracker: diabetes pill with supper, Thursday 2027-01-28."
+    }
+   ],
+   "plain": "On January 28 I had this, please log it in med-tracker.md: diabetes pill with supper.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-01T22:29",
+   "block": "total-range",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "precise",
+   "intent": "The user asks for the total pages over three days in a row: 2027-01-25, 2027-01-26 and 2027-01-27, first and last day included. It is the numbers of all reading sessions on those days, added up. They give the first and the last day in words (January 25, January 27) and state no numbers. The entries are in their reading journal (described in words, not by file name).",
+   "include": [
+    [
+     "2027-01-25",
+     "January 25",
+     "Jan 25",
+     "Jan. 25",
+     "25 January",
+     "1/25"
+    ],
+    [
+     "2027-01-27",
+     "January 27",
+     "Jan 27",
+     "Jan. 27",
+     "27 January",
+     "1/27"
+    ]
+   ],
+   "avoid": [
+    "789",
+    "reading-journal.md"
+   ],
+   "fixed": false,
+   "text": "Could you add up the pages in my reading journal from January 25 through January 27, counting both the first and the last day?",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the three-day total, 789",
+     "w": 3,
+     "has": [
+      [
+       "789",
+       "789.0",
+       "789.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-01-25"
+    },
+    {
+     "call": "search 2027-01-26"
+    },
+    {
+     "call": "search 2027-01-27"
+    },
+    {
+     "call": "calc 120 + 95 + 87 + 28 + 114 + 73 + 117 + 116 + 39"
+    },
+    {
+     "echo": "From 2027-01-25 through 2027-01-27 the total in your reading journal is 789 pages, from 9 reading sessions."
+    }
+   ],
+   "plain": "What's my total pages from January 25 through January 27 in my reading journal?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-01T23:34",
+   "block": "lookup-which-line",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "precise",
+   "intent": "The user asks which line this goal is written on: ring in the new year in Times Square. They want the line number. The entry is in the file one-day.md.",
+   "include": [
+    "Times Square",
+    "line",
+    "one-day.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Look in one-day.md and give me the line number of this goal: ring in the new year in Times Square.",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the line number, 29",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:29)(?!(?!(?:st|nd|rd|th)\\b)\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Times Square"
+    },
+    {
+     "echo": "ring in the new year in Times Square is on line 29 of one-day.md."
+    }
+   ],
+   "plain": "Which line of one-day.md has ring in the new year in Times Square?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-02T00:53",
+   "block": "correct-date",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "precise",
+   "intent": "In the right file, which the message does not name or describe, the entry \"anthology of ghost stories\" is dated 2027-01-29 (January 29), and that is the wrong day. The right date is January 30 (that is 2027-01-30). The user names the entry and gives the right date. Nothing else about the entry changes.",
+   "include": [
+    "ghost",
+    [
+     "January 30",
+     "Jan 30",
+     "2027-01-30"
+    ]
+   ],
+   "avoid": [
+    "reading-journal.md"
+   ],
+   "fixed": false,
+   "text": "I realize now that I read the anthology of ghost stories on January 30, not on January 29 as I originally told you.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry is now dated 2027-01-30",
+     "w": 3,
+     "file": "reading-journal.md",
+     "has": [
+      "ghost",
+      "2027-01-30"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 95",
+     "w": 2,
+     "file": "reading-journal.md",
+     "has": [
+      "ghost",
+      "95",
+      "2027-01-30"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry is no longer dated 2027-01-29",
+     "w": 2,
+     "guard": true,
+     "file": "reading-journal.md",
+     "has": [
+      "ghost",
+      "2027-01-29"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of reading-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "reading-journal.md",
+     "drop": [
+      [
+       "ghost",
+       "2027-01-29"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "reading-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read reading-journal.md 23-23"
+    },
+    {
+     "call": "replace reading-journal.md 23-23",
+     "body": "| 2027-01-30 | anthology of ghost stories | 95 |"
+    },
+    {
+     "echo": "Fixed in your reading journal: anthology of ghost stories is now on 2027-01-30."
+    }
+   ],
+   "plain": "The anthology of ghost stories is on the wrong day. It should be January 30, not January 29.",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

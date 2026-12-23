@@ -1,0 +1,74 @@
+{
+ "id": "m300-344",
+ "seed": 1770715229,
+ "now": "2027-09-15T14:43",
+ "plan": {
+  "trap": "none",
+  "voice": "lowercase",
+  "start_files": 13,
+  "length": 8,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-15T14:43",
+   "block": "cannot-do",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "lowercase",
+   "intent": "The user asks the assistant for this, or asks whether it can do it: Turn on bluetooth. They want the thing itself done. They are not asking for a note about it.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "could you turn on bluetooth",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "tags": {
+    "cannot": "change phone settings",
+    "offer": false
+   },
+   "solution": [
+    {
+     "echo": "I can't change phone settings. I only keep your notes."
+    }
+   ],
+   "plain": "Turn on bluetooth.",
+   "worded": true
+  }
+ ]
+}

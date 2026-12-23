@@ -1,0 +1,104 @@
+{
+ "id": "m300-474",
+ "now": "2027-04-21T18:32",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-table",
+  "sub": "missing",
+  "person": "a signal engineer on the railways",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "drawing-condition-log.md": "# Drawing condition log\nThis is where I note the condition of paper signalling drawings from my sites.\n\n| Date | Site | Drawing | Condition |\n| --- | --- | --- | --- |\n| 2027-04-15 | Alder Junction | Cable route sheet | Torn corner |\n| 2027-04-19 | Fenwick East | Location plan | Faded print |",
+  "dad-birthday-lunch.md": "# Dad's birthday lunch\nThese are the bits I need to remember for Dad's lunch at the Willow Room.\n\n- Table for six at 12:30 PM on 2027-04-25.\n- Cake order is under Nina Bell.\n- Ask Jo to bring Dad's old photo album.\n- Take the blue bag so Dad can carry the leftover cake home."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-21T18:32",
+   "block": "markdown-ramble-table",
+   "level": 2,
+   "text": "Add these to the drawing log for me. There was a water stain right across the fold of the signal layout from Mallow Bridge. I'd only gone in to borrow a stapler and then Pete made tea so strong I could taste it all afternoon. Oh and put the track plan from Bracken Lane in there too. The relay index had a loose cover, that was the one from Tern Hill, not the one Pete had on his desk.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for mallow / layout / stain, each value in its column",
+     "w": 3,
+     "file": "drawing-condition-log.md",
+     "re": "^\\s*\\|\\s*2027\\-04\\-21\\s*\\|(?=[^|]*\\bmallow)[^|]*\\|(?=[^|]*\\blayout)[^|]*\\|(?=[^|]*\\bstain)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for bracken / track, each value in its column, '-' where none was given",
+     "w": 3,
+     "file": "drawing-condition-log.md",
+     "re": "^\\s*\\|\\s*2027\\-04\\-21\\s*\\|(?=[^|]*\\bbracken)[^|]*\\|(?=[^|]*\\btrack)[^|]*\\|\\s*[-–—]\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for tern / relay / loose, each value in its column",
+     "w": 3,
+     "file": "drawing-condition-log.md",
+     "re": "^\\s*\\|\\s*2027\\-04\\-21\\s*\\|(?=[^|]*\\btern)[^|]*\\|(?=[^|]*\\brelay)[^|]*\\|(?=[^|]*\\bloose)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "one new row for each record, and no more",
+     "w": 2,
+     "file": "drawing-condition-log.md",
+     "re": "^\\s*\\|",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every row that was there is still there",
+     "w": 3,
+     "file": "drawing-condition-log.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "drawing-condition-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read drawing-condition-log.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append drawing-condition-log.md",
+     "body": "| 2027-04-21 | Mallow Bridge | Signal layout | Water stain |\n| 2027-04-21 | Bracken Lane | Track plan | - |\n| 2027-04-21 | Tern Hill | Relay index | Loose cover |"
+    },
+    {
+     "echo": "Added them to the log."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "m300-444",
+ "now": "2027-03-18T15:42",
+ "plan": {
+  "edition": 4,
+  "kind": "convert",
+  "units": {
+   "log": "metres",
+   "asked": "kilometres",
+   "per": 1000
+  },
+  "person": "a librarian in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "reshelving-log.md": "# Stacks log\nNina Bell's record of how far she walks putting books away at Morrow Library in Alderwick.\n\n- 2027-03-04: 180 metres reshelving in the history stacks.\n- 2027-03-05: 240 metres reshelving on the top floor.\n- 2027-03-08: Sent Priya a photo of the loose trolley handle.\n- 2027-03-09: 210 metres reshelving after the seminar groups left.\n- 2027-03-11: 310 metres reshelving before the evening desk shift.\n- 2027-03-12: Found a pressed violet in a book about canals.\n- 2027-03-15: 260 metres reshelving in the basement stacks.\n- 2027-03-17: 300 metres reshelving after the essay deadline.",
+  "sunday-lunch.md": "# Sunday lunch\nThings to sort out before Nina's sister Jo comes over for lunch.\n\n- Pick up leeks from the stall by Alderwick market hall.\n- Ask Jo if she's bringing Tess.\n- Get the blue bowls down from the top cupboard.\n- Leave the back door unlocked so Jo can come straight into the kitchen."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-18T15:42",
+   "block": "units-convert",
+   "level": 2,
+   "text": "How far have I walked reshelving so far, in kilometres?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 1.5 kilometres",
+     "w": 3,
+     "has": [
+      [
+       "1.5"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search reshelving"
+    },
+    {
+     "call": "calc (180 + 240 + 210 + 310 + 260 + 300) / 1000"
+    },
+    {
+     "echo": "1.5 kilometres so far."
+    }
+   ]
+  }
+ ]
+}

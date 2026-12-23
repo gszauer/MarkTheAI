@@ -1,0 +1,314 @@
+{
+ "id": "m300-219",
+ "seed": 902415679,
+ "now": "2027-10-29T21:17",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 22,
+  "length": 60,
+  "n_steps": 3,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "chores-done",
+   "doctor-questions",
+   "errands",
+   "exercise",
+   "food",
+   "garden",
+   "medication",
+   "party-planning",
+   "people",
+   "reading-list",
+   "recipes",
+   "restaurants",
+   "running",
+   "shopping",
+   "sleep",
+   "symptoms",
+   "trips",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n## Budgeting for Wolves\n- Read it: on a cross-country flight\n- Recommended by: online review thread\n- Got it from: audiobook app\n\n## Mapmaker of Moth Hollow\n- Read it: at soccer practice\n- Started: February 9\n- Genre: sports journalism\n\n## Echoes in the Grain Elevator\n- Verdict: will try the sequel\n- Recommended by: union steward\n- Started: June 3\n\n## Tugboat Philosopher\n- Paid: $128.99\n- Started: December 17\n\n## Glacier's Housekeeper\n- Got it from: union hall table\n- Finished: 2027-04-16\n- Paid: $33.95\n\n## Snowplow Driver's Lament\n- Verdict: underlined half of it\n- Read it: in the school pickup line\n- Paid: $171.00\n\n## Honest Guide to Compost and Grief\n- Got it from: public library hold shelf\n- Paid: $106.99\n- Read it: on the porch after supper\n- Recommended by: barista\n\n## Sandhill Requiem\n- Started: July 16\n- Read it: during jury duty\n\n## Thirteen Bridges to Abilene\n- Genre: western\n- Read it: between fares in the cab\n\n## Midwife's Motorcycle\n- Genre: popular science\n- Got it from: campground lending cabinet\n- Verdict: changed how I cook\n- Read it: at the laundromat\n\n## Carousel of Minor Saints\n- Genre: regional folklore\n- Recommended by: nurse on the ward\n- Finished: 2027-04-20\n\n## Pilgrims of the Laundromat\n- Finished: 2027-10-09\n- Recommended by: aunt in Milwaukee\n- Verdict: better than the reviews said\n\n## Tomorrow's Catfish\n- Read it: in the hammock\n- Verdict: kept me up past midnight",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2027-10-30 5:05 PM: lunch with a friend\n- 2027-10-30 5:30 PM: stop by the bank\n- 2027-10-31 11:35 AM: drinks after work\n- 2027-11-01 4:40 PM: paperwork drop-off\n- 2027-11-02 4:40 PM: movie with the kids\n- 2027-11-03 2:35 PM: game night at home\n- 2027-11-04 9:25 AM: library book return\n- 2027-11-04 3:55 PM: carpool turn\n- 2027-11-06 8:30 AM: early pickup for the kids\n- 2027-11-06 6:30 PM: early school pickup\n- 2027-11-07 9:45 AM: staff lunch\n- 2027-11-10 4:40 PM: family dinner at home",
+  "calories.md": "# Calories\nMeals and snacks with their calorie counts.\n\n- 2027-10-27 10:25 AM: vegetable lo mein, 110 cal\n- 2027-10-28 6:25 AM: pork fried rice takeout, 440 cal\n- 2027-10-28 6:00 PM: sloppy joes, 650 cal",
+  "car-maintenance.md": "# Car maintenance\nEverything done to the car and what it cost.\n\n- 2027-10-25 7:35 PM: gas on the way to work\n- 2027-10-26 8:40 AM: top-up before the trip\n- 2027-10-26 10:25 PM: gas and a squeegee\n- 2027-10-28 7:10 AM: gas on the way to work\n- 2027-10-28 7:50 AM: gas after the weekend drive\n- 2027-10-28 10:30 PM: shop rags and hand cleaner",
+  "chores.md": "# Chores\nHousework I finished, with the date.\n\n## 2027-10-16\n- clutter cleared off the table\n\n## 2027-10-17\n- bit of straightening\n\n## 2027-10-18\n- picking up after the kids\n\n## 2027-10-19\n- making the beds\n\n## 2027-10-21\n- making the beds\n- evening reset of the house\n\n## 2027-10-23\n- tidying the kitchen\n\n## 2027-10-24\n- sock matching\n- tidying the kitchen\n- putting things back where they go\n- kitchen bag out to the bin\n- making the beds\n\n## 2027-10-26\n- laundry moved to the dryer\n- everyday chores\n\n## 2027-10-28\n- darks in the wash",
+  "doctor-questions.md": "# Questions for the doctor\nThings to bring up at the next appointment.\n\n1. caffeine limits\n2. stretching routine\n3. cracked heels\n4. loss of appetite\n5. jet lag tips\n6. dandruff shampoo recommendation\n7. safe exercise after sixty\n8. constant thirst\n9. daily water goal\n10. brittle nails\n11. compression socks for long flights\n12. diet for high triglycerides\n13. standing desk advice\n14. next appointment date\n15. sore calf after flights\n16. blood donor eligibility\n17. motion sickness patches\n18. new pharmacy address\n19. shaky hands in the morning\n20. calcium chews\n21. fish oil supplements",
+  "dreams.md": "# Dreams\nTrips and adventures I hope to get to.\n\n## Adventure\n- [ ] tour a state capitol\n- [ ] go to a film festival\n- [x] pick apples at an orchard\n- [ ] go on a silent retreat\n- [x] see a covered bridge\n- [x] try stand-up paddleboarding\n\n## Family\n- [ ] make maple syrup from scratch\n- [x] spend a week off the grid\n- [x] spend a night on a houseboat\n- [ ] walk a labyrinth\n- [ ] learn to two-step\n- [ ] pet a stingray\n\n## Travel\n- [ ] visit a lavender farm\n- [ ] go to a renaissance fair\n- [x] finish a giant jigsaw puzzle\n- [x] learn to whistle with two fingers\n- [ ] stay up for a meteor shower\n- [ ] learn to juggle\n\n## Skills\n- [ ] go to a hockey game\n- [ ] ride a tandem bicycle\n- [x] win a trivia night\n- [x] see a bald eagle in the wild\n- [x] try fried alligator",
+  "errands.md": "# Errands\nErrands to run around town.\n\n## Pick up\n- [ ] get shoelaces\n- [ ] buy fresh tortillas\n- [x] buy plant food\n- [ ] buy greeting cards\n- [ ] buy windshield scraper\n- [ ] buy dish soap\n\n## Drop off\n- [x] stop at the deli\n- [ ] buy garden hose\n- [ ] grab coffee beans\n- [ ] buy charcoal\n- [ ] get lawn mower gas\n- [ ] buy batteries\n\n## Car\n- [x] pick up screws and nails\n- [ ] buy light bulbs\n- [ ] buy candles\n- [ ] buy bread\n- [x] buy tape and boxes\n- [ ] get cash from ATM\n\n## Appointments\n- [ ] buy wrapping paper\n- [x] drop off mail\n- [x] buy tomato cages\n- [x] pick up bagels\n- [x] buy cough drops",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n- deviled eggs\n  - Occasion: anniversary dinner\n  - Source: back of the cornmeal bag\n- pierogi filling\n  - Occasion: funeral luncheon\n  - Secret ingredient: fresh ginger\n  - Cookware: charcoal grill\n- chicken and dumplings\n  - Pairs with: sauteed kale\n  - Occasion: lazy Saturday mornings\n- dill pickles\n  - Last made: 2026-05-25\n  - Occasion: Passover\n  - Serves: 9\n  - Secret ingredient: brown butter\n- falafel wraps\n  - Serves: 4\n  - Cookware: bundt pan\n- gingerbread loaf\n  - Cookware: rice cooker\n  - Source: diner where I waited tables\n  - Pairs with: steamed jasmine rice\n  - Occasion: potlucks\n- elote salad\n  - Secret ingredient: orange zest\n  - Batch cost: $130.50\n  - Source: great-grandmother's tin box\n  - Last made: 2027-02-02\n- huevos rancheros\n  - Occasion: birthday breakfasts\n  - Source: temple sisterhood collection\n- wild rice hotdish\n  - Source: scout troop handout\n  - Secret ingredient: white miso\n  - Occasion: Hanukkah\n- granola\n  - Cookware: roasting pan with a rack\n  - Last made: 2027-09-24\n  - Occasion: first cold snap of fall\n  - Serves: 6\n- clam linguine\n  - Serves: 11\n  - Batch cost: $145.99\n- strawberry rhubarb jam\n  - Cookware: air fryer\n  - Last made: 2026-08-23\n- coconut curry\n  - Occasion: harvest supper\n  - Serves: 2\n  - Cookware: ceramic tagine\n  - Secret ingredient: pickle brine\n- oxtail stew\n  - Serves: 7\n  - Occasion: Juneteenth\n- carrot cake\n  - Batch cost: $83.00\n  - Serves: 3\n  - Last made: 2026-02-06\n  - Secret ingredient: lard\n- focaccia\n  - Occasion: hunting season opener\n  - Pairs with: chili crisp\n- sweet potato pie\n  - Occasion: game night\n  - Cookware: stockpot\n- frybread\n  - Source: uncle's food truck\n  - Pairs with: sharp cheddar\n- pulled jackfruit sandwiches\n  - Occasion: Mardi Gras\n  - Batch cost: $75.50\n- minestrone\n  - Batch cost: $16.00\n  - Source: video from a home cook\n  - Serves: 12\n- tamale pie\n  - Occasion: tailgates\n  - Pairs with: coleslaw\n- split pea soup\n  - Source: Navy galley days\n  - Batch cost: $112.50",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n- Harvey\n  - Lives in: Kalamazoo\n  - Birthday: April 24\n- Cameron\n  - Allergic to: bee stings\n  - Works as: pharmacy technician\n  - Phone: 555-0156\n- Layla\n  - Works as: paralegal\n  - Lives in: Macon\n  - Met at: volunteer fire department\n- Jamal\n  - Birthday: December 15\n  - Met at: chess club\n  - Hobby: square dancing\n  - Favorite food: pupusas\n- Ziva\n  - Favorite food: kielbasa\n  - Allergic to: penicillin\n- Jyoti\n  - Allergic to: codeine\n  - Met at: jury duty\n  - Birthday: November 15\n  - Favorite food: pad thai\n- Adelaide\n  - Lives in: Asheville\n  - Met at: commuter ferry\n- Marlon\n  - Phone: 555-0151\n  - Lives in: Boise\n- Christine\n  - Allergic to: eggs\n  - Met at: dog park\n  - Favorite food: cornbread\n- Farhana\n  - Lives in: Dayton\n  - Works as: retired postal carrier\n- Yasmin\n  - Hobby: fly fishing\n  - Works as: home health aide\n  - Favorite food: frybread\n  - Allergic to: mango\n- Asif\n  - Lives in: Santa Fe\n  - Met at: community garden plot\n  - Favorite food: pot roast\n  - Birthday: April 20\n- Trinh\n  - Works as: dental hygienist\n  - Hobby: embroidery\n  - Phone: 555-0166\n- Pilar\n  - Lives in: Wichita\n  - Birthday: July 25\n  - Favorite food: enchiladas verdes\n- Paulette\n  - Met at: farmers market stall\n  - Birthday: April 12\n  - Hobby: watercolor painting\n- Yiannis\n  - Allergic to: feathers\n  - Hobby: bass guitar\n  - Met at: language exchange meetup\n  - Lives in: Burlington, Vermont\n- Sarah\n  - Hobby: snowshoeing\n  - Met at: pottery class",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n- 2027-09-18 10:25 AM: spot watering in the heat\n- 2027-09-19 5:10 PM: watering the pots\n- 2027-09-19 10:30 PM: debris pickup after the storm\n- 2027-09-20 7:55 AM: hose repair\n- 2027-09-20 12:25 PM: little bit of everything\n- 2027-09-20 2:40 PM: puttering around the beds\n- 2027-09-21 12:00 PM: filling the watering cans\n- 2027-09-23 8:50 AM: plant labels rewritten\n- 2027-09-23 5:15 PM: hose untangling and watering\n- 2027-09-23 9:30 PM: pots moved into the shade\n- 2027-09-24 7:45 PM: bags of clippings hauled out\n- 2027-09-25 7:15 AM: quick weeding\n- 2027-09-25 8:20 AM: spot watering in the heat\n- 2027-09-26 7:10 AM: puttering around the beds\n- 2027-09-26 2:40 PM: quick weeding\n- 2027-09-26 8:55 PM: hose untangling and watering\n- 2027-09-27 7:45 AM: deadwood pickup after the wind\n- 2027-09-27 7:40 PM: twine and stakes restocked\n- 2027-09-29 2:20 PM: light cleanup\n- 2027-09-29 5:15 PM: watering the pots\n- 2027-09-30 6:45 AM: watering the pots\n- 2027-10-02 3:40 PM: light cleanup\n- 2027-10-02 7:40 PM: puttering around the beds\n- 2027-10-03 6:00 AM: hose untangling and watering\n- 2027-10-05 12:25 PM: quick weeding\n- 2027-10-06 7:40 AM: shed tidying\n- 2027-10-07 5:45 PM: small cleanup by the shed\n- 2027-10-08 8:00 AM: short session before dark\n- 2027-10-08 8:10 AM: watering the new plantings\n- 2027-10-09 7:35 AM: sweeping the walkway\n- 2027-10-09 4:35 PM: plant labels rewritten\n- 2027-10-09 6:50 PM: bags of clippings hauled out\n- 2027-10-10 4:55 PM: plant labels rewritten\n- 2027-10-10 5:05 PM: hose repair\n- 2027-10-11 9:10 AM: spot watering in the heat\n- 2027-10-11 11:00 AM: hand watering the dry corner\n- 2027-10-12 3:35 PM: watering the pots\n- 2027-10-14 10:10 AM: twine and stakes restocked\n- 2027-10-15 8:25 PM: short session before dark\n- 2027-10-16 9:10 AM: hose repair\n- 2027-10-17 6:40 PM: twine and stakes restocked\n- 2027-10-17 9:25 PM: planters rearranged on the porch\n- 2027-10-18 5:30 PM: morning walk-through\n- 2027-10-19 8:25 AM: cleanup of spent plants\n- 2027-10-19 3:00 PM: deadwood pickup after the wind\n- 2027-10-20 7:00 AM: cleanup of spent plants\n- 2027-10-20 2:10 PM: hand watering the dry corner\n- 2027-10-22 1:05 PM: filling the watering cans\n- 2027-10-22 8:30 PM: watering after the dry spell\n- 2027-10-23 1:30 PM: watering the pots\n- 2027-10-23 4:15 PM: quick look for pests\n- 2027-10-23 4:25 PM: tool cleanup\n- 2027-10-24 8:05 AM: shed tidying\n- 2027-10-24 10:00 AM: general yard work\n- 2027-10-25 8:00 PM: fence line cleanup\n- 2027-10-27 6:40 AM: harvest basket filled\n- 2027-10-27 8:25 AM: morning walk-through\n- 2027-10-27 9:10 AM: tying up loose stems\n- 2027-10-28 8:25 AM: cleanup of spent plants\n- 2027-10-28 6:50 PM: watering the hanging baskets",
+  "get-together.md": "# Get-together\nPlanning tasks for the get-together.\n\n## Food and drinks\n- [ ] label food dishes\n\n## Guest list\n- [ ] find cake stand\n\n## Day of\n- [ ] clear fridge space",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n- June music festival in the Tennessee hills\n  - Lodging phone: 555-0176\n  - Staying at: historic boarding house by the depot\n  - Traveling with: partner\n  - Leaves: January 3\n- Veterans Day trip to the memorials\n  - Leaves: May 9\n  - Don't forget: hiking poles\n  - Must do: antique mall on the main drag\n- Lunar New Year visit to San Francisco\n  - Getting there: snowmobile for the last mile\n  - Traveling with: daughter\n  - Leaves: August 26\n- January ice fishing weekend in Wisconsin\n  - Lodging phone: 555-0173\n  - Staying at: lakeside lodge\n  - Traveling with: scout troop\n  - Getting there: water taxi\n- autumn antiquing drive through Pennsylvania\n  - Don't forget: thermos\n  - Lodging phone: 555-0142\n  - Must do: tide pools at low tide\n- spring quilting retreat in Kentucky\n  - Leaves: February 20\n  - Must do: scenic chairlift\n- Kwanzaa week in Baltimore\n  - Must do: drive the covered bridge loop\n  - Getting there: hybrid sedan\n  - Traveling with: both sets of grandparents\n- Eid visit to Dearborn\n  - Leaves: April 2\n  - Traveling with: cousins from Fresno\n  - Staying at: cabin with the green roof\n- February snowbird stay in Yuma\n  - Lodging phone: 555-0107\n  - Nights: 10\n  - Getting there: carpool with cousins\n- August state fair trip to Des Moines\n  - Don't forget: binoculars\n  - Staying at: bed and breakfast on the square\n- Diwali visit to cousins in Edison\n  - Don't forget: rain shell\n  - Traveling with: my mother\n  - Must do: see the bats fly out at dusk\n- late spring river rafting in West Virginia\n  - Don't forget: life jackets\n  - Nights: 7\n- Passover week with family in Brooklyn\n  - Getting there: convoy of three cars\n  - Must do: dance at the reception\n  - Traveling with: bowling team\n- Halloween weekend in Salem\n  - Getting there: rideshare from the airport\n  - Traveling with: new boyfriend\n- winter solstice at the Grand Canyon\n  - Lodging phone: 555-0137\n  - Leaves: May 11\n- October chili cook-off trip to Terlingua\n  - Traveling with: my brother and his twins\n  - Nights: 12\n  - Staying at: ski condo\n- summer houseboat week on Lake Powell\n  - Nights: 4\n  - Leaves: June 10\n  - Getting there: toll road straight through\n  - Don't forget: beach umbrella\n- summer mission trip to the border\n  - Lodging phone: 555-0116\n  - Staying at: campsite by the creek\n  - Leaves: December 28\n  - Don't forget: bandages and antiseptic\n- winter work trip to Seattle\n  - Must do: museum of local history\n  - Traveling with: best friend since third grade\n  - Leaves: October 27\n  - Getting there: standby tickets\n- fall elk-viewing drive in Montana\n  - Staying at: treehouse\n  - Leaves: July 3\n  - Lodging phone: 555-0138\n- Father's Day float trip on the Buffalo River\n  - Lodging phone: 555-0192\n  - Getting there: float plane\n  - Nights: 9\n  - Staying at: casino resort\n- September class reunion in Tulsa\n  - Lodging phone: 555-0166\n  - Traveling with: my teenager and her classmate\n  - Getting there: park-and-ride then light rail\n- summer lighthouse tour of Maine\n  - Must do: kayak the inlet\n  - Lodging phone: 555-0131\n  - Staying at: grandparents' farmhouse\n- April cherry blossom trip to Washington\n  - Nights: 8\n  - Traveling with: aunt\n  - Getting there: charter coach with the team\n  - Must do: bonfire on the beach",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\n**Water cooler**\nJugs swapped by facilities\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Bike rack**\nBeside the north entrance\n\n**Org chart**\nOn the intranet home page\n\n**Meeting minutes**\nPosted by the note taker\n\n**Carpool board**\nNext to the time clock\n\n**Anniversary awards**\nGiven at the staff meeting\n\n**Letterhead**\nTemplate on the shared drive\n\n**Softball team**\nSign up with the trainer\n\n**Lost and found**\nFront desk drawer\n\n**Copy paper**\nStorage closet by the copier\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Shredding**\nLocked bin in the copy room\n\n**Holiday party**\nMid-December, families welcome\n\n**Lockers**\nAssigned on the first day\n\n**Name tags**\nOrdered through the supply clerk\n\n**Microwave**\nTwo in the break room\n\n**Suggestion box**\nOutside human resources\n\n**Business cards**\nOrder form on the intranet\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Bus pass**\nDiscount through human resources\n\n**Smoking area**\nPicnic table past the dock\n\n**Flu shots**\nClinic visits each October",
+  "medicine.md": "# Medicine\nLog of medicines and supplements I take.\n\n## 2027-10-13\n- late-night dose\n\n## 2027-10-14\n- pills at the kitchen counter\n- dose when the alarm went off\n- afternoon dose\n\n## 2027-10-15\n- dose before the appointment\n\n## 2027-10-17\n- regular prescription in the morning\n\n## 2027-10-18\n- usual dose and nothing new\n- dose taken with milk\n- daily capsule\n\n## 2027-10-19\n- vitamins with lunch\n\n## 2027-10-20\n- usual meds with dinner\n\n## 2027-10-22\n- supplement with a snack\n\n## 2027-10-23\n- usual supplements\n\n## 2027-10-24\n- morning meds on schedule\n\n## 2027-10-25\n- dose taken with milk\n\n## 2027-10-27\n- pills from the weekly organizer\n- evening meds an hour late\n- usual meds with dinner\n\n## 2027-10-28\n- late-night dose",
+  "places-to-eat.md": "# Places to Eat\nRestaurants I like and what to order at each one.\n\n## Copper Ladle\n- Location: university district\n- Ask for: garden courtyard\n- Cuisine: vegan comfort food\n\n## Rusty Anchor Fish Fry\n- Usual order: bibimbap in the stone bowl\n- Ask for: two-top beside the aquarium\n- Good for: first dates\n- Typical bill: $49.49\n\n## Borscht and Blini\n- Phone: 555-0146\n- Usual order: spaghetti and meatballs\n- Good for: dessert only",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n1. novel about a high school marching band\n2. guide to houseplant care\n3. introduction to chess openings\n4. story collection about night-shift workers",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n- 2027-10-15 9:15 PM: short run before work\n- 2027-10-16 6:40 AM: jog while the kids napped\n- 2027-10-16 10:50 AM: run and then stretching\n- 2027-10-16 12:55 PM: short run before work\n- 2027-10-16 4:05 PM: run by feel\n- 2027-10-16 4:55 PM: morning jog\n- 2027-10-16 8:05 PM: jog in the drizzle\n- 2027-10-17 6:25 AM: rest-day whim run\n- 2027-10-17 9:20 AM: solo run after missing the group\n- 2027-10-17 10:10 AM: short jog on sore calves\n- 2027-10-17 11:35 AM: gentle jog after a cold\n- 2027-10-17 2:20 PM: quick run in the rain\n- 2027-10-18 3:20 PM: steady run and nothing special\n- 2027-10-19 6:30 AM: gentle jog after a cold\n- 2027-10-20 8:40 AM: run before the storm\n- 2027-10-20 11:10 AM: solo run after missing the group\n- 2027-10-20 10:40 PM: run on icy sidewalks\n- 2027-10-21 11:25 AM: windy run\n- 2027-10-22 9:00 AM: run before the storm\n- 2027-10-24 9:05 AM: slow run on tired legs\n- 2027-10-25 2:55 PM: run with podcasts\n- 2027-10-25 6:55 PM: run with a side stitch\n- 2027-10-26 6:55 AM: foggy morning miles\n- 2027-10-26 10:35 AM: run after work\n- 2027-10-28 9:30 PM: run with a side stitch",
+  "sleep-tracker.md": "# Sleep tracker\nHours slept and what the night was like.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2027-10-27 | quiet night | 9.0 |\n| 2027-10-27 | lots of clock checking | 4.0 |\n| 2027-10-27 | hungry on waking | 9.0 |\n| 2027-10-27 | some dreams I do not remember | 4.5 |\n| 2027-10-28 | so-so night | 10.0 |",
+  "store-run.md": "# Store run\nRunning list of things we are out of.\n\n1. lentils\n2. bleach\n3. pork chops\n4. fish sticks\n5. fabric softener\n6. bell peppers\n7. lip balm\n8. romaine hearts\n9. almonds\n10. plastic wrap\n11. kosher salt\n12. peaches\n13. frozen berries\n14. broccoli crowns\n15. pretzels\n16. sour cream\n17. carrots\n18. cucumbers\n19. parchment paper\n20. vanilla extract\n21. deli ham\n22. celery\n23. popcorn kernels",
+  "symptoms.md": "# Symptoms\nHealth symptoms I notice, by date.\n\n## 2027-10-25\n- mild all afternoon\n\n## 2027-10-26\n- mild but annoying\n- tired and achy\n- kind of queasy feeling\n\n## 2027-10-27\n- better after water\n\n## 2027-10-28\n- slight improvement\n- started before lunch",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n- 2027-10-19 9:35 AM: moving boxes all afternoon, 15 min\n- 2027-10-20 7:00 AM: swim with the kids at the pool, 55 min\n- 2027-10-20 3:30 PM: easy walk on the lunch break, 35 min\n- 2027-10-22 8:20 AM: gentle movement class, 50 min\n- 2027-10-23 9:15 AM: weekend hike with the scouts, 40 min\n- 2027-10-23 9:50 AM: group fitness class, 60 min\n- 2027-10-23 6:25 PM: workout video in the living room, 70 min\n- 2027-10-24 10:10 AM: walk to the store and back, 110 min\n- 2027-10-24 9:00 PM: swim with the kids at the pool, 90 min\n- 2027-10-25 7:15 AM: stairs all day at work, 35 min\n- 2027-10-25 9:15 AM: hill walk with poles, 30 min\n- 2027-10-25 2:00 PM: mowing with the push mower, 65 min\n- 2027-10-26 1:45 PM: two walks with the dog, 80 min\n- 2027-10-26 3:00 PM: lower body session at the gym, 90 min\n- 2027-10-27 7:00 PM: bike commute to work, 70 min\n- 2027-10-28 1:00 PM: quick stretch after waking up, 95 min\n- 2027-10-28 10:30 PM: two walks with the dog, 10 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-29T21:17",
+   "block": "log-now",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "storyteller",
+   "intent": "The user just now had or did this garden task: drip irrigation line repair. It is happening or just finished as they write, so they give no time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "irrigation"
+   ],
+   "avoid": [
+    "garden-journal.md"
+   ],
+   "fixed": false,
+   "text": "The wind has been knocking things around out back for hours, it sounds like a drum kit out there. Oh, and I just finished the drip irrigation line repair in the garden.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "garden-journal.md",
+     "has": [
+      "irrigation"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-10-29",
+     "w": 2,
+     "file": "garden-journal.md",
+     "has": [
+      "irrigation",
+      "2027-10-29"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 9:17 PM",
+     "w": 1,
+     "file": "garden-journal.md",
+     "has": [
+      "irrigation",
+      "9:17 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of garden-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "garden-journal.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "garden-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append garden-journal.md",
+     "body": "- 2027-10-29 9:17 PM: drip irrigation line repair"
+    },
+    {
+     "echo": "Saved to your garden journal: drip irrigation line repair."
+    }
+   ],
+   "plain": "Just had this, please log it: drip irrigation line repair.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-29T22:41",
+   "block": "lookup-absent-entry",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "storyteller",
+   "intent": "The user asks whether this garden task is written down: blackberry bramble clearing. It is not, and the user does not know that. They only ask; they do not ask for it to be added. The place to look is the right file, which the message does not name or describe.",
+   "include": [
+    "blackberry"
+   ],
+   "avoid": [
+    "garden-journal.md"
+   ],
+   "fixed": false,
+   "text": "There's a show on about people restoring old farmhouses, and it makes my own place look pretty wild by comparison. Oh, and did I ever tell you about the blackberry bramble clearing in the garden, or am I imagining that?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the entry is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10,
+     "loosened": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search blackberry"
+    },
+    {
+     "echo": "I don't see blackberry bramble clearing in your garden journal."
+    }
+   ],
+   "plain": "Do I have blackberry bramble clearing written down?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-29T23:45",
+   "block": "add-items",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user wants three separate items on their shopping list: limes; dried pinto beans; chicken thighs. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "limes",
+    "pinto",
+    "thighs"
+   ],
+   "avoid": [
+    "store-run.md"
+   ],
+   "fixed": false,
+   "text": "The power flickered a couple of times during that storm, so every clock in the house is blinking at me. I went through the kitchen afterwards and we're completely out of limes, dried pinto beans and chicken thighs. The sky has cleared up nicely since, at least. I might just leave the clocks blinking, honestly.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"limes\"",
+     "w": 3,
+     "file": "store-run.md",
+     "has": [
+      "limes"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"pinto\"",
+     "w": 3,
+     "file": "store-run.md",
+     "has": [
+      "pinto"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"thighs\"",
+     "w": 3,
+     "file": "store-run.md",
+     "has": [
+      "thighs"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "store-run.md",
+     "has": [
+      [
+       "limes",
+       "pinto",
+       "thighs"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of store-run.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "store-run.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "store-run.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append store-run.md",
+     "body": "24. limes\n25. dried pinto beans\n26. chicken thighs"
+    },
+    {
+     "echo": "Added to your store run: limes; dried pinto beans; chicken thighs."
+    }
+   ],
+   "plain": "Add these three: limes; dried pinto beans; chicken thighs.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

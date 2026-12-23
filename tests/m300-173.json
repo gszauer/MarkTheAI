@@ -1,0 +1,439 @@
+{
+ "id": "m300-173",
+ "seed": 299047911,
+ "now": "2026-11-28T11:54",
+ "plan": {
+  "trap": "already-saved",
+  "voice": "typos",
+  "start_files": 3,
+  "length": 3,
+  "n_steps": 4,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "sleep",
+   "tech-setup",
+   "to-dos",
+   "work-log"
+  ]
+ },
+ "files": {
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Doorbell camera**\nRecordings kept for 30 days\n\n**Font size**\nOne step larger than default\n\n**Thumb drives**\nSmall tin in the desk",
+  "sleep-tracker.md": "# Sleep tracker\nHours slept and what the night was like.\n\n- 2026-11-13 1:10 PM: up too late again, 6.5 hr\n- 2026-11-14 6:55 AM: good sleep for once, 7.5 hr\n- 2026-11-15 7:30 AM: better than the night before, 5.5 hr\n- 2026-11-15 9:30 AM: heavy sleep, 4.5 hr\n- 2026-11-15 2:40 PM: light sleep, 4.5 hr\n- 2026-11-15 2:55 PM: chilly night with extra socks, 5.5 hr\n- 2026-11-15 5:35 PM: straight through until morning, 5.0 hr\n- 2026-11-15 8:00 PM: rested feeling on waking, 7.5 hr\n- 2026-11-16 9:10 PM: awake before the alarm, 4.0 hr\n- 2026-11-17 12:40 PM: up too late again, 8.5 hr\n- 2026-11-19 7:25 AM: light sleep, 4.5 hr\n- 2026-11-21 6:05 AM: slow start to the day, 6.5 hr\n- 2026-11-22 9:05 PM: straight through until morning, 5.5 hr\n- 2026-11-24 10:35 PM: fitful sleep, 6.5 hr\n- 2026-11-25 4:20 PM: fine night with sore shoulders, 7.5 hr\n- 2026-11-25 8:00 PM: bit short on sleep, 6.0 hr\n- 2026-11-25 10:40 PM: average night, 5.0 hr\n- 2026-11-27 10:45 PM: decent sleep with nothing to note, 8.5 hr\n- 2026-11-28 1:21 PM: broken sleep with the teething baby, 5.0 hr",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n- [x] 2026-12-26: mop kitchen floor\n- [ ] 2026-12-06: balance checkbook\n- [x] 2026-12-14: sweep porch\n- [ ] 2026-12-17: read one chapter\n- [ ] 2026-11-30: clean bathroom mirror\n- [x] 2026-12-21: take out recycling\n- [ ] 2026-12-31: return phone call from school\n- [x] 2026-11-30: clean microwave\n- [ ] 2027-01-05: confirm carpool schedule\n- [x] 2026-12-18: change bed sheets\n- [ ] 2026-12-21: refill bird feeder\n- [ ] 2026-12-24: set alarm for early flight\n- [ ] 2026-12-07: fold laundry\n- [ ] 2026-12-28: plan weekly meals\n- [x] 2027-01-02: scrub bathtub\n- [x] 2026-12-10: buy stamps\n- [x] 2026-12-12: call mom back\n- [ ] 2026-12-07: file receipts\n- [ ] 2026-12-18: take vitamins\n- [ ] 2026-12-25: wash bath towels",
+  "work-done.md": "# Work done\nTasks I finished, by date.\n\n- 2026-11-22 6:05 PM: morning standup and follow-ups, 6.0 hr\n- 2026-11-24 7:00 AM: routine tasks on the late shift, 1.5 hr\n- 2026-11-24 8:25 PM: phone calls and messages, 3.5 hr\n- 2026-11-25 6:15 AM: planning for tomorrow, 5.0 hr\n- 2026-11-26 2:10 PM: miscellaneous requests, 1.5 hr\n- 2026-11-26 4:40 PM: reading and research, 3.5 hr\n- 2026-11-26 9:40 PM: phone calls and messages, 6.0 hr\n- 2026-11-27 12:45 PM: routine tasks on the early shift, 7.0 hr"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-11-28T11:54",
+   "block": "add-reference",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "typos",
+   "intent": "The user gives a piece of reference information to keep in the right file, which the message does not name or describe. The label is \"Doorbell camera\" and the answer is \"Recordings kept for 30 days\".",
+   "include": [
+    "Doorbell camera",
+    "Recordings kept for 30 days"
+   ],
+   "avoid": [
+    "my-setup.md"
+   ],
+   "fixed": false,
+   "text": "fyi just foudn out abuot the Doorbell camera: Recordings kept for 30 days",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "my-setup.md",
+     "has": [
+      "30 days"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of my-setup.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "my-setup.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "my-setup.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 30 days"
+    },
+    {
+     "echo": "That's already in your my setup: Doorbell camera: Recordings kept for 30 days."
+    }
+   ],
+   "plain": "For future reference: Doorbell camera: Recordings kept for 30 days.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-28T12:36",
+   "block": "save-two-files",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "typos",
+   "intent": "In one message the user reports two unrelated things. One is a task from earlier today, with no clock time: snow plowing the school lots (7.5 hr). The other is a new task for their to-do list: sharpen kitchen knives. The task is for 2026-12-15. They name no file, list or log.",
+   "include": [
+    "plowing",
+    "knives",
+    [
+     "7.5"
+    ],
+    "2026-12-15"
+   ],
+   "avoid": [
+    "tasks.md",
+    "work-done.md"
+   ],
+   "fixed": false,
+   "text": "teh wind is brutal out there rigth now. oh and I was snow plowing the school lots earlier today, 7.5 hr of it. also still have to sharpen kitchen knives, thats for 2026-12-15",
+   "skills": [
+    "taking-notes",
+    "files",
+    "dates-times"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the task",
+     "w": 3,
+     "file": "work-done.md",
+     "has": [
+      "plowing"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the task",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "knives"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the task carries the date 2026-11-28",
+     "w": 2,
+     "file": "work-done.md",
+     "has": [
+      "plowing",
+      "2026-11-28"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the task",
+     "w": 1,
+     "file": "work-done.md",
+     "has": [
+      "plowing"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the task carries the number 7.5",
+     "w": 2,
+     "file": "work-done.md",
+     "has": [
+      "plowing",
+      [
+       "7.5"
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the task carries the date 2026-12-15",
+     "w": 2,
+     "file": "tasks.md",
+     "has": [
+      "knives",
+      "2026-12-15"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of work-done.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "work-done.md"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of tasks.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "tasks.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "work-done.md",
+      "tasks.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "append work-done.md",
+     "body": "- 2026-11-28: snow plowing the school lots, 7.5 hr"
+    },
+    {
+     "call": "append tasks.md",
+     "body": "- [ ] 2026-12-15: sharpen kitchen knives"
+    },
+    {
+     "echo": "Saved to your work done: snow plowing the school lots (7.5 hr). Added to your tasks: sharpen kitchen knives."
+    }
+   ],
+   "plain": "Two things. From earlier today: snow plowing the school lots (7.5 hr). And new: sharpen kitchen knives. The task is for 2026-12-15.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-28T12:59",
+   "block": "add-items",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "typos",
+   "intent": "The user wants three separate tasks on their to-do list: renew passport (for 2026-12-18); order firewood (for 2026-12-21); dispute bank charge (for 2026-12-03). They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "passport",
+    "2026-12-18",
+    "firewood",
+    "2026-12-21",
+    "dispute",
+    "2026-12-03"
+   ],
+   "avoid": [
+    "tasks.md"
+   ],
+   "fixed": false,
+   "text": "cant belive how dark it gets by late afternoon now, feels like midnight. anyway stuff I have to get done: renew passport for 2026-12-18, order firewood for 2026-12-21, and dispute bank charge for 2026-12-03. the streetlights just came on while I was typing this. kind of cozy acutally",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"passport\"",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "passport"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "passport carries the date 2026-12-18",
+     "w": 2,
+     "file": "tasks.md",
+     "has": [
+      "passport",
+      "2026-12-18"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"firewood\"",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "firewood"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "firewood carries the date 2026-12-21",
+     "w": 2,
+     "file": "tasks.md",
+     "has": [
+      "firewood",
+      "2026-12-21"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"dispute\"",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "dispute"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "dispute carries the date 2026-12-03",
+     "w": 2,
+     "file": "tasks.md",
+     "has": [
+      "dispute",
+      "2026-12-03"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "tasks.md",
+     "has": [
+      [
+       "passport",
+       "firewood",
+       "dispute"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of tasks.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "tasks.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "tasks.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append tasks.md",
+     "body": "- [ ] 2026-12-18: renew passport\n- [ ] 2026-12-21: order firewood\n- [ ] 2026-12-03: dispute bank charge"
+    },
+    {
+     "echo": "Added to your tasks: renew passport; order firewood; dispute bank charge."
+    }
+   ],
+   "plain": "Add these three: renew passport (for 2026-12-18); order firewood (for 2026-12-21); dispute bank charge (for 2026-12-03).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-28T13:45",
+   "block": "lookup-latest",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "typos",
+   "intent": "The user asks what the most recent night they logged is: the last one, by date and time. They do not say what it was or when. The answer is in their sleep tracker (described in words, not by file name).",
+   "include": [
+    [
+     "last",
+     "latest",
+     "most recent"
+    ]
+   ],
+   "avoid": [
+    "teething",
+    "sleep-tracker.md"
+   ],
+   "fixed": false,
+   "text": "woudl you look in my sleep tracker and tell me waht the most recent night is, the last one by date and time?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the most recent entry",
+     "w": 3,
+     "has": [
+      "teething"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-11-28"
+    },
+    {
+     "echo": "The most recent night in your sleep tracker is broken sleep with the teething baby (5.0 hr) at 1:21 PM, on 2026-11-28."
+    }
+   ],
+   "plain": "What was my most recent night in my sleep tracker?",
+   "worded": true
+  }
+ ]
+}

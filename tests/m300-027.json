@@ -1,0 +1,306 @@
+{
+ "id": "m300-027",
+ "seed": 1439318884,
+ "now": "2026-09-25T12:02",
+ "plan": {
+  "trap": "none",
+  "voice": "typos",
+  "start_files": 13,
+  "length": 60,
+  "n_steps": 3,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-reference",
+   "exercise",
+   "garden",
+   "gift-ideas",
+   "home-reference",
+   "music-practice",
+   "party-planning",
+   "plants",
+   "shopping",
+   "tech-setup",
+   "weight",
+   "work-log"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-09-26 1:05 PM: ride to the airport\n- 2026-09-27 12:40 PM: meeting at work\n- 2026-09-27 4:30 PM: playdate at the park\n- 2026-09-29 12:05 PM: short call with the landlord\n- 2026-10-01 1:35 PM: prescription pickup\n- 2026-10-02 3:45 PM: friend coming over\n- 2026-10-02 5:30 PM: phone call with the school\n- 2026-10-03 2:50 PM: walk with a neighbor\n- 2026-10-08 2:40 PM: early pickup for the kids\n- 2026-10-11 5:55 PM: appointment downtown\n- 2026-10-13 6:35 PM: carpool turn\n- 2026-10-14 9:05 AM: call to the insurance company\n- 2026-10-15 1:20 PM: game night at home\n- 2026-10-16 10:30 AM: lunch with a friend\n- 2026-10-16 3:10 PM: weekly check-in call\n- 2026-10-17 12:45 PM: meeting at work\n- 2026-10-17 5:10 PM: prescription pickup\n- 2026-10-18 12:55 PM: grocery pickup window\n- 2026-10-23 9:45 AM: video call with the team\n- 2026-10-28 11:50 AM: meeting at work\n- 2026-10-29 8:25 AM: quick checkup\n- 2026-11-03 5:40 PM: errand at the hardware store\n- 2026-11-08 10:35 AM: ride to the airport\n- 2026-11-10 10:25 AM: rescheduled standing meeting\n- 2026-11-11 12:55 PM: appointment downtown\n- 2026-11-12 8:15 AM: drinks after work\n- 2026-11-12 8:35 AM: dinner out",
+  "car-facts.md": "# Car Facts\nQuick answers about the car and its maintenance.\n\n**Bumper sticker**\nOnly the park pass decal\n\n**First aid pouch**\nGlove compartment\n\n**Vacuum**\nCoin machine at the wash\n\n**Umbrella**\nUnder the passenger seat\n\n**Bike rack**\nHitch mount, 1.25 inch receiver\n\n**Charging cable**\nConsole bin\n\n**Radio presets**\nPublic station on one, classic country on two",
+  "exercise-log.md": "# Exercise log\nRecord of my exercise sessions by date.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-09-12 | two walks with the dog | 80 |\n| 2026-09-13 | game of catch in the yard | 45 |\n| 2026-09-13 | leaf raking for exercise | 50 |\n| 2026-09-14 | warm-up and cooldown only | 15 |\n| 2026-09-14 | family bike ride | 110 |\n| 2026-09-15 | balance exercises | 50 |\n| 2026-09-17 | low-impact cardio video | 80 |\n| 2026-09-19 | light weights at home | 80 |\n| 2026-09-19 | morning walk with a neighbor | 45 |\n| 2026-09-20 | open gym with friends | 80 |\n| 2026-09-21 | family bike ride | 90 |\n| 2026-09-22 | light weights at home | 95 |\n| 2026-09-23 | evening walk around the block | 70 |\n| 2026-09-23 | easy walk on the lunch break | 85 |\n| 2026-09-23 | weekend hike with the scouts | 40 |\n| 2026-09-24 | swim with the kids at the pool | 65 |",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n- 2026-09-08 1:55 PM: few weeds pulled by hand\n- 2026-09-09 12:30 PM: plant labels rewritten\n- 2026-09-09 10:30 PM: puttering around the beds\n- 2026-09-10 7:55 AM: plant labels rewritten\n- 2026-09-12 6:20 PM: morning walk-through\n- 2026-09-13 7:30 AM: light cleanup\n- 2026-09-13 12:10 PM: morning walk-through\n- 2026-09-14 11:40 AM: tool cleanup\n- 2026-09-15 1:40 PM: pots moved into the shade\n- 2026-09-17 6:55 AM: watering before work\n- 2026-09-17 4:55 PM: tying up loose stems\n- 2026-09-18 1:50 PM: puttering around the beds\n- 2026-09-19 2:55 PM: short session before dark\n- 2026-09-19 8:40 PM: shed tidying\n- 2026-09-20 12:10 PM: quick weeding\n- 2026-09-20 5:55 PM: quick pass with the hoe\n- 2026-09-21 8:25 PM: fence line cleanup\n- 2026-09-22 5:30 PM: watering the pots\n- 2026-09-24 1:05 PM: watering while on the phone\n- 2026-09-24 10:40 PM: watering the new plantings",
+  "gift-list.md": "# Gift list\nRunning list of gift ideas for upcoming occasions.\n\n## Splurges\n- [x] flower bouquet\n\n## Experiences\n- [x] donation to a charity\n\n## Kids\n- [x] spice rack\n\n## Handmade\n- [ ] wind chimes",
+  "home-network.md": "# Home Network\nNotes on the network, printers and connected devices at home.\n\n**Tripod**\nHall closet floor\n\n**Family tech help**\nWeekends after lunch\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Thumb drives**\nSmall tin in the desk\n\n**Memory cards**\nFormatted in the camera each trip\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Printer default**\nDouble-sided, black and white\n\n**Trackpad**\nTap to click enabled\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**TV sleep timer**\nTwo hours\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Font size**\nOne step larger than default",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\nTrash bags: Under the kitchen sink\nSpare light bulbs: Laundry cabinet, second shelf\nBatteries: Kitchen drawer left of the stove\nCandles and matches: Dining room sideboard\nLuggage: Attic, far end\nCard table: Behind the couch\nCleaning supplies: Under the bathroom sink\nPassports: Fire safe in the office\nCamping gear: Basement shelves, clear totes\nCooler: Garage shelf above the bikes\nBird seed: Metal can in the garage\nBoard games: Living room cabinet\nTax records: Desk, right side drawer\nPaper towels: Pantry, top shelf\nGrill propane: Spare tank beside the shed",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] buy forks and spoons\n- [ ] buy plastic cups\n- [x] put up directional signs\n- [ ] pick up grandparents\n- [x] empty dishwasher beforehand\n- [ ] unlock side gate\n- [ ] clear fridge space\n- [ ] set aside vegetarian plates\n- [ ] buy extra toilet paper",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n- desert willow\n  - Paid: $99.95\n  - Watering: soaker hose Tuesday and Thursday\n  - Pot: speckled green jardiniere\n- crape myrtle\n  - Location: living room mantel\n  - Next feeding: 2027-03-18\n  - Watering: once a month, sparingly\n- garlic chives\n  - Got it from: tribal seed bank\n  - Last repotted: 2025-07-11\n  - Location: rock garden slope\n- camellia\n  - Trouble: powdery mildew\n  - Next feeding: 2027-01-18\n  - Last repotted: 2025-10-23\n  - Watering: evening can of water at the roots\n- sunflowers\n  - Got it from: tent sale in the mall parking lot\n  - Watering: sprinkler zone four\n  - Trouble: rabbits\n- barrel cactus\n  - Watering: deep soak every Friday\n  - Trouble: root rot scare\n  - Next feeding: 2027-10-17\n- creeping thyme\n  - Last repotted: 2025-02-10\n  - Pot: peat starter cells\n  - Next feeding: 2027-08-16\n- purple coneflower\n  - Next feeding: 2027-08-17\n  - Trouble: leggy stems\n  - Last repotted: 2025-02-11\n  - Got it from: propagated from the original\n- brown turkey fig\n  - Last repotted: 2026-08-21\n  - Next feeding: 2027-05-11\n  - Pot: bonsai tray\n- milkweed\n  - Got it from: grandmother's yard\n  - Paid: $73.99\n- collard greens row\n  - Paid: $120.00\n  - Last repotted: 2025-03-13\n  - Got it from: birthday present from Dad\n- prickly pear\n  - Paid: $40.95\n  - Next feeding: 2027-06-23\n- black-eyed Susans\n  - Paid: $46.99\n  - Watering: biweekly shower in the tub\n- Japanese maple\n  - Location: patio table\n  - Last repotted: 2024-12-23\n  - Next feeding: 2027-10-03\n- zinnias\n  - Pot: blue glazed ceramic\n  - Got it from: hardware store clearance rack\n  - Paid: $162.49\n  - Last repotted: 2024-12-21\n- sage\n  - Location: stair landing\n  - Trouble: squirrels digging\n- okra\n  - Pot: galvanized tub\n  - Next feeding: 2027-03-15\n  - Last repotted: 2024-11-29",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2026-08-17 | review of last week's lesson material | 90 |\n| 2026-08-17 | practice after work | 40 |\n| 2026-08-19 | noodling around | 15 |\n| 2026-08-20 | easy pieces only | 80 |\n| 2026-08-20 | short session with tired hands | 75 |\n| 2026-08-21 | play-along with recordings | 35 |\n| 2026-08-21 | tuning and a few songs | 80 |\n| 2026-08-21 | practice during nap time | 80 |\n| 2026-08-23 | hard part again | 50 |\n| 2026-08-24 | listening back to my own playing | 80 |\n| 2026-08-24 | session with a friend | 40 |\n| 2026-08-25 | lazy practice | 70 |\n| 2026-08-25 | run-through of the usual set | 10 |\n| 2026-08-25 | run-through of the usual set | 50 |\n| 2026-08-25 | play-along with recordings | 55 |\n| 2026-08-26 | half session with interruptions | 60 |\n| 2026-08-27 | evening practice | 15 |\n| 2026-08-28 | finger warm-ups | 30 |\n| 2026-08-28 | practice before the lesson | 60 |\n| 2026-08-30 | bridge section again | 85 |\n| 2026-08-31 | listening back to my own playing | 85 |\n| 2026-09-01 | bridge section again | 30 |\n| 2026-09-01 | lesson homework | 15 |\n| 2026-09-02 | easy pieces only | 75 |\n| 2026-09-04 | counting out loud | 45 |\n| 2026-09-04 | intonation work | 75 |\n| 2026-09-05 | morning practice | 85 |\n| 2026-09-06 | practice during nap time | 30 |\n| 2026-09-06 | finger warm-ups | 80 |\n| 2026-09-06 | easy pieces only | 40 |\n| 2026-09-08 | focus on dynamics | 90 |\n| 2026-09-08 | quiet practice on the porch | 70 |\n| 2026-09-10 | run-through with mistakes | 40 |\n| 2026-09-11 | morning practice | 25 |\n| 2026-09-11 | cleanup of the ending | 30 |\n| 2026-09-13 | old pieces from memory | 65 |\n| 2026-09-13 | posture and hand position | 40 |\n| 2026-09-14 | lazy practice | 55 |\n| 2026-09-15 | old pieces from memory | 30 |\n| 2026-09-15 | session with a friend | 75 |\n| 2026-09-15 | beginner book exercises | 35 |\n| 2026-09-15 | run-through with mistakes | 20 |\n| 2026-09-16 | practice during nap time | 25 |\n| 2026-09-16 | lazy practice | 90 |\n| 2026-09-17 | playing for fun | 25 |\n| 2026-09-17 | run-through of the usual set | 60 |\n| 2026-09-18 | cleanup of the ending | 20 |\n| 2026-09-19 | morning practice | 20 |\n| 2026-09-19 | practice in the garage | 20 |\n| 2026-09-19 | practice after work | 15 |\n| 2026-09-19 | noodling around | 40 |\n| 2026-09-19 | cleanup of the ending | 85 |\n| 2026-09-19 | longer weekend practice | 70 |\n| 2026-09-20 | play-along with recordings | 10 |\n| 2026-09-20 | quiet practice on the porch | 30 |\n| 2026-09-21 | run-through of the usual set | 40 |\n| 2026-09-22 | old pieces from memory | 30 |\n| 2026-09-22 | playing for the cat | 65 |\n| 2026-09-22 | morning practice | 30 |\n| 2026-09-24 | evening practice | 75 |\n| 2026-09-24 | flute breathing exercises | 65 |",
+  "scale.md": "# Scale\nWhat the scale says each morning.\n\n| Date | Pounds |\n|---|---|\n| 2026-09-17 | 162.7 |\n| 2026-09-18 | 163.5 |\n| 2026-09-19 | 162.9 |\n| 2026-09-21 | 162.5 |\n| 2026-09-23 | 162.7 |\n| 2026-09-24 | 162.9 |",
+  "timesheet.md": "# Timesheet\nHours I put into each piece of work.\n\n## 2026-09-22\n- phone calls and messages\n- to-do list triage\n\n## 2026-09-23\n- small jobs while waiting on parts\n\n## 2026-09-24\n- catch-up after time off\n- reading and research\n- tidying the desk and files\n- brainstorming session\n- notes from the weekly sync\n- prep for the week\n- travel to the job site\n- small fixes",
+  "to-buy.md": "# To buy\nItems to get the next time someone goes shopping.\n\n- [ ] celery\n- [ ] bell peppers\n- [x] carrots\n- [ ] coffee filters\n- [ ] parchment paper\n- [ ] raisins\n- [ ] black peppercorns\n- [ ] lemons\n- [ ] cottage cheese\n- [x] macaroni\n- [ ] ramen noodles\n- [x] plastic wrap\n- [ ] vanilla extract\n- [ ] bagels\n- [ ] hamburger buns\n- [ ] shrimp"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-25T12:02",
+   "block": "remove-entry",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "typos",
+   "intent": "In the file practice-log.md, the entry \"flute breathing exercises\" dated 2026-09-24 should not be there. It was written down by mistake and never happened. The user gives the date (September 24) and names the entry, and wants it gone.",
+   "include": [
+    "flute",
+    [
+     "September 24",
+     "Sep 24",
+     "2026-09-24"
+    ],
+    "practice-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "take the flute breathing exercises entry on September 24 out of practice-log.md, it never happned, i loged it by mistake",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is gone from 2026-09-24",
+     "w": 3,
+     "file": "practice-log.md",
+     "has": [
+      "flute",
+      "2026-09-24"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of practice-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "practice-log.md",
+     "drop": [
+      [
+       "flute",
+       "2026-09-24"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "practice-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read practice-log.md 66-66"
+    },
+    {
+     "call": "replace practice-log.md 66-66"
+    },
+    {
+     "echo": "Removed from your practice log: flute breathing exercises on 2026-09-24."
+    }
+   ],
+   "plain": "Take out the flute breathing exercises entry on September 24 from practice-log.md. It shouldn't be there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-25T12:36",
+   "block": "log-metric",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "typos",
+   "intent": "The user's weigh-in today came to 163.7 lb. They want today's reading recorded with the earlier ones, in a table of dates and numbers. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "163.7"
+    ]
+   ],
+   "avoid": [
+    "scale.md"
+   ],
+   "fixed": false,
+   "text": "the wind is nuts today, nealry took teh umbrella right out of my hand. oh and i weighed in at 163.7 lb today btw",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "scale.md",
+     "has": [
+      "2026-09-25",
+      "163.7"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of scale.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "scale.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "scale.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append scale.md",
+     "body": "| 2026-09-25 | 163.7 |"
+    },
+    {
+     "echo": "Saved to your scale: 163.7 lb."
+    }
+   ],
+   "plain": "Today's weigh-in: 163.7 lb.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-25T13:04",
+   "block": "add-event-tomorrow",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "typos",
+   "intent": "The user has this appointment tomorrow: vet checkup for the dog, at 8:00 AM. They say \"tomorrow\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "vet checkup",
+    "tomorrow",
+    [
+     "8:00 am",
+     "8:00am",
+     "8:00 a.m.",
+     "8 am",
+     "8am",
+     "8 a.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "some old detective show is on and i cant stop wacthing it lol. oh and the vet checkup for the dog is tomorrow at 8:00 AM, almsot slipped my mind",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "vet checkup"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-09-26",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "vet checkup",
+      "2026-09-26"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:00 AM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "vet checkup",
+      "8:00 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 day"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- 2026-09-26 8:00 AM: vet checkup for the dog"
+    },
+    {
+     "echo": "Saved to your agenda: vet checkup for the dog, Saturday 2026-09-26 at 8:00 AM."
+    }
+   ],
+   "plain": "I have vet checkup for the dog tomorrow at 8:00 AM. Please keep track of it.",
+   "worded": true
+  }
+ ]
+}

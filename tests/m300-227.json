@@ -1,0 +1,123 @@
+{
+ "id": "m300-227",
+ "seed": 1689584938,
+ "now": "2027-06-21T07:29",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 13,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "exercise",
+   "expenses",
+   "garden",
+   "packing",
+   "people",
+   "projects",
+   "shopping",
+   "subscriptions",
+   "symptoms",
+   "trips"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n## 2027-06-09\n- morning walk with a neighbor\n\n## 2027-06-10\n- gentle movement class\n- evening walk around the block\n\n## 2027-06-11\n- easy swim with no clock\n\n## 2027-06-13\n- posture exercises at the desk\n- hill walk with poles\n- neighborhood walk after dinner\n\n## 2027-06-15\n- shoulder rehab bands\n- posture exercises at the desk\n- light weights at home\n- morning walk with a neighbor\n- active recovery walk\n- evening walk around the block\n\n## 2027-06-17\n- active recovery walk\n\n## 2027-06-18\n- stairs all day at work\n\n## 2027-06-19\n- weights with a trainer\n- easy walk on the lunch break\n- neighborhood walk after dinner\n- open gym with friends\n- hill walk with poles\n\n## 2027-06-20\n- morning walk with a neighbor\n- easy swim with no clock",
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n## Hail Damage Estimates\n- Recommended by: radio interview\n- Finished: 2025-10-15\n- Got it from: bookmobile\n- Verdict: made me call my dad\n\n## Notes Toward a Slower Supper\n- Finished: 2027-02-19\n- Paid: $101.95\n\n## Sandhill Requiem\n- Started: September 12\n- Finished: 2025-11-23\n- Got it from: school book fair\n- Genre: dystopian\n\n## Carousel of Minor Saints\n- Read it: on deployment\n- Started: July 16\n- Verdict: gave up halfway\n- Finished: 2025-11-20\n\n## Thirteen Bridges to Abilene\n- Got it from: hospital gift cart\n- Finished: 2025-08-03\n\n## Last Drive-In at Pronghorn Flats\n- Read it: at soccer practice\n- Genre: regional folklore\n- Recommended by: newspaper column\n- Paid: $66.50\n\n## Midwife's Motorcycle\n- Finished: 2026-04-06\n- Genre: biography\n\n## Dust Jacket Confessions\n- Paid: $28.49\n- Genre: nature essays\n\n## Tugboat Philosopher\n- Read it: at the laundromat\n- Recommended by: veterans' group\n\n## Embers in the Pecan Grove\n- Read it: on the treadmill\n- Genre: poetry collection\n- Finished: 2026-05-29\n\n## Honest Guide to Compost and Grief\n- Recommended by: pastor\n- Verdict: couldn't put it down\n\n## Budgeting for Wolves\n- Recommended by: bartender\n- Read it: by the wood stove\n- Got it from: friend's moving purge\n\n## Catalog of Reluctant Neighbors\n- Recommended by: coworker in accounting\n- Genre: epic fantasy\n- Read it: at the lake cabin",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2027-06-16 7:40 AM: regular unleaded for a full tank\n- 2027-06-17 7:40 AM: gas after the weekend drive\n- 2027-06-17 8:30 AM: coin vacuum at the station\n- 2027-06-17 7:45 PM: gas at the slow pump\n- 2027-06-19 9:40 AM: fill-up on the way back\n- 2027-06-20 8:50 AM: fuses and odds and ends\n- 2027-06-20 6:50 PM: fuses and odds and ends\n- 2027-06-20 9:20 PM: minor garage labor",
+  "expenses.md": "# Expenses\nWhat I spend, one line per purchase.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-06-15 | soup and salad lunch | 124.00 |\n| 2027-06-15 | milk and bread run | 196.50 |\n| 2027-06-16 | drinks with friends | 116.75 |\n| 2027-06-17 | magazine at the checkout | 228.50 |\n| 2027-06-18 | gum and mints | 156.50 |\n| 2027-06-19 | hand soap refills | 52.25 |\n| 2027-06-19 | gum and mints | 153.50 |\n| 2027-06-20 | replacement umbrella | 189.00 |\n| 2027-06-20 | quick stop at the corner store | 201.00 |",
+  "garden-diary.md": "# Garden diary\nDay-by-day diary of garden work.\n\n## 2027-06-18\n- morning walk-through\n- puttering around the beds\n- garden notes and planning\n\n## 2027-06-19\n- light cleanup\n- bucket of weeds to the bin\n\n## 2027-06-20\n- fence line cleanup",
+  "groceries.md": "# Groceries\nWhat we need from the store.\n\n- [ ] cotton swabs\n- [ ] kosher salt\n- [x] tissues\n- [ ] cottage cheese\n- [ ] mushrooms\n- [ ] deli ham\n- [x] cream cheese",
+  "one-day.md": "# One day\nThings I keep saying I will do one day.\n\n1. kayak the Boundary Waters",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n- union dues\n  - Renews: 2027-10-09\n  - Plan: family tier, six seats\n  - How to cancel: reply to the reminder message\n  - Shared with: nobody\n- vitamin refill plan\n  - How to cancel: tell the driver\n  - Shared with: grandpa\n  - Paid from: money order\n  - Renews: 2028-05-02\n- symphony season tickets\n  - Plan: individual\n  - How to cancel: visit the county office\n- golf course twilight membership\n  - Plan: winter season only\n  - Started: 2026-03-14\n  - Shared with: wife\n  - How to cancel: close through the bank's bill pay",
+  "symptom-diary.md": "# Symptom diary\nDiary of aches, pains and other symptoms.\n\n## 2027-06-19\n- tired and achy\n- sensitive to noise\n- off and on since the weekend\n- on and off all day\n\n## 2027-06-20\n- weak and tired",
+  "travel-checklist.md": "# Travel checklist\nChecklist of things to pack for travel.\n\n1. tarp\n2. cotton swabs\n3. matches\n4. leggings\n5. slippers\n6. lantern\n7. picnic blanket\n8. toothpaste\n9. antacids\n10. wet wipes\n11. travel mug\n12. guidebook\n13. snacks for the drive\n14. t-shirts\n15. spare car key\n16. e-reader",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n- spring quilting retreat in Kentucky\n  - Must do: pick apples at the orchard\n  - Nights: 12\n- January ice fishing weekend in Wisconsin\n  - Traveling with: new boyfriend\n  - Staying at: roadside inn with the neon sign\n  - Don't forget: beach umbrella\n  - Leaves: December 16\n- summer houseboat week on Lake Powell\n  - Traveling with: cousins from Fresno\n  - Staying at: converted barn",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n## Claudia\n- Met at: mosque potluck\n- Favorite food: pad thai\n\n## Onawa\n- Hobby: rock climbing\n- Phone: 555-0167\n- Allergic to: fragrance\n- Works as: HVAC installer\n\n## Enrique\n- Works as: speech therapist\n- Lives in: Queens\n- Birthday: January 3\n- Allergic to: shellfish\n\n## Tobias\n- Works as: home health aide\n- Allergic to: cat dander\n- Favorite food: mac and cheese\n- Lives in: Chattanooga\n\n## Daisuke\n- Birthday: January 1\n- Allergic to: peanuts\n- Works as: tax preparer\n- Hobby: snowshoeing\n\n## Kaylee\n- Favorite food: dumplings\n- Birthday: December 30\n- Hobby: watercolor painting\n\n## Britta\n- Met at: bowling league\n- Favorite food: spam musubi\n- Hobby: square dancing\n\n## Sinead\n- Met at: summer camp\n- Works as: youth pastor\n- Phone: 555-0168\n\n## Tuan\n- Favorite food: chicken adobo\n- Phone: 555-0189\n\n## Hyejin\n- Allergic to: grass pollen\n- Works as: crab boat captain\n\n## Thanh\n- Favorite food: deep dish pizza\n- Hobby: fly fishing\n\n## Mabel\n- Met at: community garden plot\n- Allergic to: strawberries\n\n## Kimberly\n- Favorite food: enchiladas verdes\n- Hobby: restoring old radios\n- Works as: pharmacy technician\n- Lives in: Macon\n\n## Antoine\n- Favorite food: jollof rice\n- Works as: veterinary assistant\n- Birthday: September 14\n\n## Broderick\n- Met at: carpool to the plant\n- Allergic to: mustard\n\n## Gaston\n- Allergic to: mold\n- Birthday: June 17\n\n## Andrew\n- Favorite food: injera with lentils\n- Phone: 555-0138\n- Lives in: Baton Rouge\n\n## Seamus\n- Met at: volunteer fire department\n- Phone: 555-0113\n- Allergic to: ibuprofen\n- Favorite food: pierogi\n\n## Mordechai\n- Birthday: June 12\n- Allergic to: codeine\n\n## Ivana\n- Favorite food: falafel\n- Met at: quilting guild",
+  "workshop-notes.md": "# Workshop Notes\nNotes on builds and repairs, one section per project.\n\n## cedar trunk refurbish\n- Materials from: tile outlet\n- Spent so far: $152.50\n- Tool needed: torque wrench\n\n## Christmas lights timer\n- Next step: measure twice and order lumber\n- Blocked by: muddy yard\n\n## birdhouses for the school auction\n- Started: 2026-05-19\n- Tool needed: cordless impact driver\n- Helper: aunt who sews\n- Target date: 2027-12-07\n\n## greenhouse from old windows\n- Target date: 2028-02-02\n- Materials from: estate sale haul\n- Helper: landlord's maintenance guy\n- Next step: grout the last row\n\n## podcast recording corner\n- Spent so far: $143.95\n- Blocked by: wasp nest in the way\n- Next step: drain the old fluid\n\n## dryer vent cleaning\n- Blocked by: backordered part\n- Next step: sort the hardware into jars\n\n## Halloween yard display\n- Spent so far: $52.95\n- Tool needed: router table\n- Materials from: craft store coupon run\n- Target date: 2028-05-17\n\n## well pump swap\n- Tool needed: pipe threader\n- Materials from: co-op bulk buy\n\n## septic tank riser\n- Spent so far: $9.99\n- Next step: watch the tutorial again\n- Target date: 2027-10-20\n\n## solar panel for the cabin\n- Next step: test for leaks\n- Materials from: fabric shop on Main\n\n## pond liner\n- Blocked by: overtime at work\n- Target date: 2028-01-01\n- Helper: scout troop service day\n\n## dining table refinish\n- Tool needed: post hole digger\n- Next step: call for a quote\n\n## sump battery backup\n- Next step: photograph the before state\n- Materials from: paint store mis-tint shelf\n- Helper: buddy from the motorcycle club"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-21T07:29",
+   "block": "save-if-present",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "The user gives this goal for their bucket list: kayak the Boundary Waters. They are not sure whether it is already written down, and want it recorded only if it is not. It is there already, in the right file, which the message does not name or describe.",
+   "include": [
+    "Boundary Waters"
+   ],
+   "avoid": [
+    "one-day.md"
+   ],
+   "fixed": false,
+   "text": "Big dream: kayak the Boundary Waters. Might've told you already.",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "one-day.md",
+     "has": [
+      "Boundary Waters"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of one-day.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "one-day.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "one-day.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was added or changed",
+     "w": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Boundary Waters"
+    },
+    {
+     "echo": "That's already in your one day: kayak the Boundary Waters."
+    }
+   ],
+   "plain": "If it's not there yet, add kayak the Boundary Waters.",
+   "worded": true
+  }
+ ]
+}

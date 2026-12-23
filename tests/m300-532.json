@@ -1,0 +1,108 @@
+{
+ "id": "m300-532",
+ "now": "2030-08-21T07:52",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_fixtable"
+  ],
+  "person": "Nico, a fisherman living in a mountain town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "idas-first-bottle.md": "# Ida’s first bottle\nI jot down Ida’s first bottle so Mara knows what she had before I head up to fish at Slate Lake.\n\n| Date | First bottle | How it went |\n|---|---|---|\n| 2030-08-16 | At 5:40 AM | Drank most of it on my lap by the stove |\n| 2030-08-17 | At 6:15 AM | Took the rest after a burp |\n| 2030-08-18 | At 5:55 AM | Left a little and fell asleep on my shoulder |\n| 2030-08-19 | At 6:25 AM | Mara gave it while I packed the bait |\n| 2030-08-20 | At 5:50 AM |",
+  "shed-door.md": "# Shed door\nThings I need to do about the shed door before the next storm.\n\n- Ask Len if he still has the spare hinge.\n- Bring the short screws down from the loft.\n- Sand the corner that catches on the step.\n- Hang the spare key on the hook by the stove."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2030-08-21T07:52",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Hey Mark, the table on Ida’s first bottle page looks broken. Can you fix it?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| 2030-08-20 | At 5:50 AM | - |: there",
+     "w": 3,
+     "file": "idas-first-bottle.md",
+     "re": "^\\s*\\|\\s*2030\\-08\\-20\\s*\\|\\s*At\\ 5:50\\ AM\\s*\\|\\s*[-–—]\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2030-08-20 | At 5:50 AM |: no longer there",
+     "w": 3,
+     "file": "idas-first-bottle.md",
+     "re": "^\\s*\\|\\s*2030\\-08\\-20\\s*\\|\\s*At\\ 5:50\\ AM\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "idas-first-bottle.md has 7 list and table lines",
+     "w": 2,
+     "file": "idas-first-bottle.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 7,
+     "max": 7,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "idas-first-bottle.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*First\\ bottle\\s*\\|\\s*How\\ it\\ went\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2030\\-08\\-16\\s*\\|\\s*At\\ 5:40\\ AM\\s*\\|\\s*Drank\\ most\\ of\\ it\\ on\\ my\\ lap\\ by\\ the\\ stove\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2030\\-08\\-17\\s*\\|\\s*At\\ 6:15\\ AM\\s*\\|\\s*Took\\ the\\ rest\\ after\\ a\\ burp\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2030\\-08\\-18\\s*\\|\\s*At\\ 5:55\\ AM\\s*\\|\\s*Left\\ a\\ little\\ and\\ fell\\ asleep\\ on\\ my\\ shoulder\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2030\\-08\\-19\\s*\\|\\s*At\\ 6:25\\ AM\\s*\\|\\s*Mara\\ gave\\ it\\ while\\ I\\ packed\\ the\\ bait\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2030\\-08\\-20\\s*\\|\\s*At\\ 5:50\\ AM\\s*\\|\\s*[-–—]\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "idas-first-bottle.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read idas-first-bottle.md"
+    },
+    {
+     "call": "replace idas-first-bottle.md 10-10",
+     "body": "| 2030-08-20 | At 5:50 AM | - |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

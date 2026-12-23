@@ -1,0 +1,104 @@
+{
+ "id": "m300-471",
+ "now": "2027-06-03T14:53",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-table",
+  "sub": "full",
+  "person": "a signal engineer on the railways",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "signalling-checks.md": "# Signalling Checks\nNotes from my equipment checks along the West Mere line.\n\n| Date | Site | Item | Finding |\n| --- | --- | --- | --- |\n| 2027-05-28 | Willow Junction | Location cabinet | Vent clear |\n| 2027-06-01 | Fenwick Crossing | Signal head | Lens dusty |",
+  "pottery-class.md": "# Pottery Class\nThings to remember for my Tuesday pottery class at Mill Yard Studios.\n\n- Bring an old tea towel for the wheel.\n- Ask Priya if the blue glaze is back in stock.\n- Make the handle wider on Dad's next mug so he can get two fingers through it.\n- Put my initials on the base before the clay dries."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-03T14:53",
+   "block": "markdown-ramble-table",
+   "level": 2,
+   "text": "Can you put today's bits in my signalling log? The label's peeling on the location cabinet at Alder Crossing. I ate my lunch there and got mustard on my sleeve, which I only noticed when I got home. The signal head had a clean lens at Mere Sidings. Oh, and at Kestrel Junction it was a stiff hinge on the relay cupboard. Think that's everything.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for alder / cabinet / peeling, each value in its column",
+     "w": 3,
+     "file": "signalling-checks.md",
+     "re": "^\\s*\\|\\s*2027\\-06\\-03\\s*\\|(?=[^|]*\\balder)[^|]*\\|(?=[^|]*\\bcabinet)[^|]*\\|(?=[^|]*\\bpeeling)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for mere / head / clean, each value in its column",
+     "w": 3,
+     "file": "signalling-checks.md",
+     "re": "^\\s*\\|\\s*2027\\-06\\-03\\s*\\|(?=[^|]*\\bmere)[^|]*\\|(?=[^|]*\\bhead)[^|]*\\|(?=[^|]*\\bclean)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for kestrel / cupboard / stiff, each value in its column",
+     "w": 3,
+     "file": "signalling-checks.md",
+     "re": "^\\s*\\|\\s*2027\\-06\\-03\\s*\\|(?=[^|]*\\bkestrel)[^|]*\\|(?=[^|]*\\bcupboard)[^|]*\\|(?=[^|]*\\bstiff)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "one new row for each record, and no more",
+     "w": 2,
+     "file": "signalling-checks.md",
+     "re": "^\\s*\\|",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every row that was there is still there",
+     "w": 3,
+     "file": "signalling-checks.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "signalling-checks.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read signalling-checks.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append signalling-checks.md",
+     "body": "| 2027-06-03 | Alder Crossing | Location cabinet | Label peeling |\n| 2027-06-03 | Mere Sidings | Signal head | Lens clean |\n| 2027-06-03 | Kestrel Junction | Relay cupboard | Hinge stiff |"
+    },
+    {
+     "echo": "Added them to the log."
+    }
+   ]
+  }
+ ]
+}

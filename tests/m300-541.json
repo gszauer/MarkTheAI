@@ -1,0 +1,129 @@
+{
+ "id": "m300-541",
+ "now": "2031-09-11T15:41",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "x_move"
+  ],
+  "person": "Yusuf, a bike mechanic living in a seaside town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "gull-point-pack.md": "# Gull Point day pack\nThis is what I put in my blue day pack for the walk from Bracken Quay to Gull Point.\n\n- Yellow rain shell\n- Water bottle with the dent in the lid\n- Cheese and pickle roll from Mina’s\n- Paper map in the clear sleeve\n- Blister plasters in the front pocket\n- Wool hat for the headland\n- Old tea towel to sit on",
+  "gull-point-pack-later.md": "# Day pack jobs for later\nThese are the jobs and little upgrades I’m leaving until after the Gull Point walk.\n\n- Sew the loose corner of the mesh pocket\n- Replace the zip pull with spare cord from the shop\n- Wash the salt out of the shoulder straps\n- Look for a small dry bag at Harbour Outfitters\n- Try the pack with my thicker fleece on\n- Move the spare whistle onto the chest strap\n- Cut a foam seat pad from the old camping mat",
+  "shop-friday.md": "# Friday at the bike shop\nA few things to remember at the workshop on 2031-09-12.\n\n- Open up at 8:30 AM.\n- Fit the new brake pads on Jo’s green commuter.\n- Ring Ed when the orange cargo bike is ready.\n- Bring the good floor pump back from home.",
+  "mum-birthday.md": "# Mum’s birthday tea\nA few reminders for Mum’s birthday tea at my place on 2031-09-14.\n\n- Ask Samira to bring the big teapot.\n- Pick up a lemon cake from Rose Street Bakery.\n- Put the blue plates out before 3:00 PM.\n- Find the photo of Mum and Auntie Nura on the pier."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2031-09-11T15:41",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Move the bottle from my Gull Point day pack to the list of pack jobs for after the walk.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- Water bottle with the dent in the lid: no longer there",
+     "w": 3,
+     "file": "gull-point-pack.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Water\\ bottle\\ with\\ the\\ dent\\ in\\ the\\ lid\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "gull-point-pack.md has 6 list and table lines",
+     "w": 2,
+     "file": "gull-point-pack.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "- Water bottle with the dent in the lid: there",
+     "w": 3,
+     "file": "gull-point-pack-later.md",
+     "re": "^\\s*[-*+]\\s+Water\\ bottle\\ with\\ the\\ dent\\ in\\ the\\ lid\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "gull-point-pack-later.md has 8 list and table lines",
+     "w": 2,
+     "file": "gull-point-pack-later.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "gull-point-pack-later.md",
+     "patterns": [
+      "^\\s*[-*+]\\s+Sew\\ the\\ loose\\ corner\\ of\\ the\\ mesh\\ pocket\\s*$",
+      "^\\s*[-*+]\\s+Replace\\ the\\ zip\\ pull\\ with\\ spare\\ cord\\ from\\ the\\ shop\\s*$",
+      "^\\s*[-*+]\\s+Wash\\ the\\ salt\\ out\\ of\\ the\\ shoulder\\ straps\\s*$",
+      "^\\s*[-*+]\\s+Look\\ for\\ a\\ small\\ dry\\ bag\\ at\\ Harbour\\ Outfitters\\s*$",
+      "^\\s*[-*+]\\s+Try\\ the\\ pack\\ with\\ my\\ thicker\\ fleece\\ on\\s*$",
+      "^\\s*[-*+]\\s+Move\\ the\\ spare\\ whistle\\ onto\\ the\\ chest\\ strap\\s*$",
+      "^\\s*[-*+]\\s+Cut\\ a\\ foam\\ seat\\ pad\\ from\\ the\\ old\\ camping\\ mat\\s*$",
+      "^\\s*[-*+]\\s+Water\\ bottle\\ with\\ the\\ dent\\ in\\ the\\ lid\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "gull-point-pack.md",
+      "gull-point-pack-later.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read gull-point-pack.md"
+    },
+    {
+     "call": "read gull-point-pack-later.md"
+    },
+    {
+     "call": "append gull-point-pack-later.md",
+     "body": "- Water bottle with the dent in the lid"
+    },
+    {
+     "call": "replace gull-point-pack.md 5-5"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

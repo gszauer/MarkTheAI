@@ -1,0 +1,307 @@
+{
+ "id": "m300-094",
+ "seed": 623821756,
+ "now": "2027-02-01T15:01",
+ "plan": {
+  "trap": "none",
+  "voice": "typos",
+  "start_files": 13,
+  "length": 8,
+  "n_steps": 3,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "exercise",
+   "home-repairs",
+   "medication",
+   "music-practice",
+   "packing",
+   "recipes",
+   "restaurants",
+   "symptoms",
+   "watch-list",
+   "weight",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n- 2027-01-20 7:05 AM: quick stretch after waking up, 20 min\n- 2027-01-22 6:55 AM: posture exercises at the desk, 110 min\n- 2027-01-22 9:05 AM: free weights at the rec center, 10 min\n- 2027-01-23 9:25 AM: hike at the state park, 70 min\n- 2027-01-24 8:05 PM: open gym with friends, 10 min\n- 2027-01-25 8:25 PM: gentle movement class, 85 min\n- 2027-01-27 4:30 PM: arms and abs, 55 min\n- 2027-01-28 5:35 PM: full-body lifting session, 50 min\n- 2027-01-29 9:10 PM: weights with a trainer, 30 min\n- 2027-01-30 4:20 PM: circuit training at the gym, 100 min\n- 2027-01-31 8:10 AM: leaf raking for exercise, 120 min\n- 2027-01-31 12:25 PM: neighborhood walk after dinner, 105 min",
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\n**Garage clearance**\nFits only without the cargo box\n\n**Floor mats**\nRubber set from November through April\n\n**Window tint**\nFactory only\n\n**Dome light**\nMiddle position\n\n**Rear defrost**\nShuts off after fifteen minutes\n\n**Seat memory**\nPosition one is mine\n\n**Umbrella**\nUnder the passenger seat\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Charging cable**\nConsole bin\n\n**Vacuum**\nCoin machine at the wash\n\n**Heated seats**\nLow setting only\n\n**Child locks**\nOff since the kids got older\n\n**Seat covers**\nFront pair, machine washable\n\n**Cup holder insert**\nRemoves for cleaning",
+  "doses.md": "# Doses\nRecord of doses taken.\n\n## 2027-01-28\n- weekend dose after sleeping in\n\n## 2027-01-29\n- morning meds on schedule\n\n## 2027-01-30\n- dose at the airport\n\n## 2027-01-31\n- pill with yogurt\n- dose when the alarm went off",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n- clam linguine\n  - Last made: 2025-06-09\n  - Occasion: Juneteenth\n  - Serves: 7\n- oxtail stew\n  - Last made: 2025-08-02\n  - Occasion: graduation open house\n  - Batch cost: $161.49\n  - Source: tribal elders' luncheon\n- granola\n  - Secret ingredient: dried mushrooms\n  - Batch cost: $53.95\n  - Occasion: hunting season opener\n- huevos rancheros\n  - Last made: 2026-12-23\n  - Cookware: springform pan\n  - Pairs with: lime wedges\n  - Occasion: playoff watch party\n- pierogi filling\n  - Serves: 8\n  - Source: recipe exchange at the laundromat\n  - Batch cost: $18.49\n- elote salad\n  - Last made: 2025-07-21\n  - Occasion: family reunion\n- dill pickles\n  - Batch cost: $10.49\n  - Occasion: back-to-school lunches\n  - Secret ingredient: white miso\n  - Last made: 2026-06-19\n- cinnamon rolls\n  - Batch cost: $16.50\n  - Serves: 10\n  - Last made: 2025-11-14\n  - Source: scout troop handout\n- coconut curry\n  - Cookware: bundt pan\n  - Occasion: tailgates\n- chicken and dumplings\n  - Cookware: saucepan with a lid\n  - Batch cost: $163.95\n- deviled eggs\n  - Source: college roommate\n  - Batch cost: $133.00\n  - Occasion: Fourth of July cookout",
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n- [ ] 2027-02-25: replace hallway night-light\n- [x] 2027-02-23: replace trash can lid\n- [x] 2027-02-04: rehang sagging gutter\n- [ ] 2027-03-10: replace laundry room light cover\n- [ ] 2027-02-25: restock spare fuses\n- [ ] 2027-02-06: rehang fallen pantry shelf\n- [ ] 2027-02-18: anchor bookshelf to wall\n- [ ] 2027-03-11: repaint trim in nursery\n- [ ] 2027-02-20: replace showerhead\n- [ ] 2027-02-05: paint over water stain on ceiling\n- [ ] 2027-02-10: caulk around kitchen backsplash",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n## Copper Ladle\n- Good for: happy hour snacks\n- Last visit: 2025-05-21\n\n## Lemongrass Porch\n- Cuisine: Peruvian\n- Good for: quiet reading over coffee\n\n## Casbah Corner\n- Last visit: 2026-11-20\n- Cuisine: Turkish\n- Ask for: banquette along the wall\n- Typical bill: $93.95\n\n## Stuffed Pepper\n- Last visit: 2025-08-06\n- Usual order: number four combo with extra broth\n- Phone: 555-0148\n- Typical bill: $167.00\n\n## Hacienda Girasol\n- Usual order: lumpia and pancit\n- Phone: 555-0173\n- Good for: post-hike refuel\n\n## Dragonfly Thai Kitchen\n- Good for: graduation parties\n- Usual order: kalua pork with macaroni salad\n- Ask for: two-top beside the aquarium\n\n## Arepa Avenue\n- Phone: 555-0147\n- Typical bill: $122.00\n\n## Hogwallow Rib Joint\n- Location: corner of Ninth and Alder\n- Usual order: potato and cheese pierogi\n\n## Harvest Moon Vegan Deli\n- Good for: team outings\n- Cuisine: Japanese izakaya\n- Typical bill: $41.95\n- Ask for: stage-side seats\n\n## Mole Poblano House\n- Phone: 555-0169\n- Location: beach road by the pier\n- Ask for: table under the mural\n\n## Peking Lantern Express\n- Phone: 555-0158\n- Ask for: seat at the chef's counter\n- Last visit: 2025-09-13\n\n## Sakura Bento Stop\n- Typical bill: $40.50\n- Ask for: sidewalk cafe chairs\n\n## Olive Branch Meze\n- Last visit: 2026-09-14\n- Cuisine: Sichuan\n- Typical bill: $173.49\n- Phone: 555-0160\n\n## Midnight Griddle\n- Good for: business meetings\n- Cuisine: classic diner breakfast\n- Typical bill: $159.00\n\n## Baklava and Bean\n- Usual order: lomo saltado\n- Good for: catching up with an old friend\n- Typical bill: $30.99\n\n## Blue Plate on Maine Street\n- Last visit: 2026-02-10\n- Cuisine: Thai\n- Usual order: carne asada burrito\n- Typical bill: $138.00\n\n## Sweetgrass Supper Club\n- Location: neighborhood of bungalows off Park Street\n- Cuisine: Vietnamese\n- Ask for: table near the fireplace\n\n## Rusty Anchor Fish Fry\n- Last visit: 2025-07-19\n- Good for: live music nights\n- Ask for: bench outside while waiting\n\n## Wildflower Tea Room\n- Phone: 555-0116\n- Ask for: back room for groups\n- Good for: dessert only\n\n## Frybread Stand\n- Cuisine: Navajo\n- Ask for: patio table under the heater\n- Usual order: jollof with goat\n- Good for: hangover cure\n\n## Borscht and Blini\n- Typical bill: $168.99\n- Ask for: garden courtyard\n- Location: next to the hardware store\n\n## Twin Pines Truck Stop Grill\n- Phone: 555-0164\n- Typical bill: $150.49\n\n## Buttermilk Junction\n- Usual order: lentil loaf with gravy\n- Last visit: 2025-03-22\n\n## Shawarma Station\n- Phone: 555-0102\n- Good for: big family gatherings\n- Usual order: soup of the day and a grilled cheese\n- Last visit: 2025-04-21",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n## 2027-01-17\n- worse in the morning and better later\n\n## 2027-01-18\n- gone after a nap\n\n## 2027-01-19\n- general malaise\n- not quite myself\n- slight improvement\n\n## 2027-01-20\n- gone after a nap\n\n## 2027-01-21\n- fine again by evening\n\n## 2027-01-22\n- came on suddenly\n\n## 2027-01-23\n- sluggish all day\n\n## 2027-01-25\n- mild discomfort that passed quickly\n\n## 2027-01-27\n- nothing major\n- under the weather\n\n## 2027-01-29\n- slightly worse than usual\n- vague unease\n\n## 2027-01-30\n- off and on since the weekend\n\n## 2027-01-31\n- vague unease",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n1. series about island veterinarians\n2. comedy about a substitute teacher\n3. movie about a kite festival\n4. film about a blizzard\n5. comedy about summer lifeguards\n6. documentary about the desert at night",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nQuiet room: End of the east hallway\nLockers: Assigned on the first day\nWhiteboard markers: Supply cabinet, top shelf\nMother's room: Ask the front desk for scheduling\nGym discount: Flyer on the bulletin board\nName tags: Ordered through the supply clerk\nCharity drive: Collection box in the lobby\nBus pass: Discount through human resources\nCopy paper: Storage closet by the copier\nLost and found: Front desk drawer\nBike rack: Beside the north entrance\nSmoking area: Picnic table past the dock\nBlood drive: Twice a year in the lot\nRecycling: Blue bins by each printer\nRetirement send-offs: Cake in the large conference room\nCarpool board: Next to the time clock\nSoftball team: Sign up with the trainer\nJury duty: Give the summons to your supervisor\nMicrowave: Two in the break room\nHoliday party: Mid-December, families welcome\nBusiness cards: Order form on the intranet\nAgenda items: To the chair ahead of time\nSuggestion box: Outside human resources",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n## 2027-01-28\n- evening practice\n\n## 2027-01-30\n- posture and hand position\n\n## 2027-01-31\n- posture and hand position",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n1. clothesline\n2. itinerary\n3. safety pins\n4. pocket knife\n5. tablet\n6. light scarf\n7. sweatshirt\n8. flying disc\n9. chewing gum\n10. wide-brim sun hat\n11. wet wipes",
+  "weight-log.md": "# Weight log\nMy weight, logged each time I step on the scale.\n\n| Date | Pounds |\n|---|---|\n| 2027-01-29 | 185.3 |\n| 2027-01-30 | 184.7 |\n| 2027-01-31 | 184.9 |",
+  "work-done.md": "# Work done\nTasks I finished, by date.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2027-01-24 | team meeting | 3.5 |\n| 2027-01-26 | prep for the week | 5.5 |\n| 2027-01-28 | filing and paperwork | 2.0 |\n| 2027-01-28 | team meeting | 6.5 |\n| 2027-01-28 | errands for the office | 4.0 |\n| 2027-01-28 | questions from the crew | 1.0 |\n| 2027-01-28 | brainstorming session | 6.0 |\n| 2027-01-28 | quick fixes around the site | 7.5 |\n| 2027-01-29 | prep for the week | 2.0 |\n| 2027-01-31 | phone calls and messages | 5.0 |\n| 2027-01-31 | odds and ends at the shop | 5.0 |\n| 2027-01-31 | odds and ends at the shop | 8.0 |\n| 2027-01-31 | cleanup after the rush | 6.5 |\n| 2027-01-31 | routine rounds | 2.5 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-01T15:01",
+   "block": "lookup-open-items",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "typos",
+   "intent": "The user asks which repairs on their repair list are still open, meaning not ticked off yet. They name no repair. The list is the file fix-it.md.",
+   "include": [
+    "fix-it.md"
+   ],
+   "avoid": [
+    "showerhead",
+    "backsplash",
+    "gutter"
+   ],
+   "fixed": false,
+   "text": "quick one, look in fix-it.md and tell me whcih repairs are still open, meanign the ones not ticked off yet",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "showerhead",
+      "backsplash"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it does not name an item that is already done",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*gutter"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read fix-it.md"
+    },
+    {
+     "echo": "Still open on your fix-it list: 2027-02-25: replace hallway night-light; 2027-03-10: replace laundry room light cover; 2027-02-25: restock spare fuses; 2027-02-06: rehang fallen pantry shelf; 2027-02-18: anchor bookshelf to wall; 2027-03-11: repaint trim in nursery; 2027-02-20: replace showerhead; 2027-02-05: paint over water stain on ceiling; 2027-02-10: caulk around kitchen backsplash."
+    }
+   ],
+   "plain": "Which repairs are still open on fix-it.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-01T15:52",
+   "block": "reword-item",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "typos",
+   "intent": "The user wants one item on their packing list to read differently. Where it says \"wide-brim sun hat\" it should now say \"toothbrush\". It keeps its place on the list and everything else about it; only the wording changes. They refer to the file trip-gear.md.",
+   "include": [
+    "sun hat",
+    "toothbrush",
+    "trip-gear.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "trip-gear.md: the item that says wide-brim sun hat shoudl say toothbrush instead, same spot on the list, nothign else touched",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item now has the new wording",
+     "w": 3,
+     "file": "trip-gear.md",
+     "has": [
+      "toothbrush"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "trip-gear.md",
+     "has": [
+      "sun hat"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of trip-gear.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "trip-gear.md",
+     "drop": [
+      [
+       "sun hat"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "trip-gear.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read trip-gear.md 13-13"
+    },
+    {
+     "call": "replace trip-gear.md 13-13",
+     "body": "10. toothbrush"
+    },
+    {
+     "echo": "Changed in your trip gear: wide-brim sun hat now reads toothbrush."
+    }
+   ],
+   "plain": "One thing on trip-gear.md should read differently: make wide-brim sun hat say toothbrush instead.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-01T17:21",
+   "block": "ramble-to-items",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "typos",
+   "intent": "The user rambles: one long, wandering message about their day. Scattered through it are three separate titles that belong on their watch list: teen drama about a surf town; haunted house horror movie; documentary about monarch butterfly migration. They never ask for a list to be changed. Nothing else in the message is worth keeping.",
+   "include": [
+    "surf town",
+    "haunted house",
+    "butterfly"
+   ],
+   "avoid": [
+    "movies-and-shows.md"
+   ],
+   "fixed": false,
+   "text": "ugh today has been nonstop, barely sat down. somewhere around midday I decided I really want to watch that teen drama about a surf town. then the sky went all dark and stormy and I thought, the haunted house horror movie is one I want to see too. and the documentary about monarch butterfly migration, definately want to catch that one as well. anyway the afternoon dissapeared on me and now its almost dark out",
+   "skills": [
+    "structure",
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"surf town\"",
+     "w": 3,
+     "file": "movies-and-shows.md",
+     "has": [
+      "surf town"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"haunted house\"",
+     "w": 3,
+     "file": "movies-and-shows.md",
+     "has": [
+      "haunted house"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"butterfly\"",
+     "w": 3,
+     "file": "movies-and-shows.md",
+     "has": [
+      "butterfly"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "movies-and-shows.md",
+     "has": [
+      [
+       "surf town",
+       "haunted house",
+       "butterfly"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of movies-and-shows.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "movies-and-shows.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "movies-and-shows.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append movies-and-shows.md",
+     "body": "7. teen drama about a surf town\n8. haunted house horror movie\n9. documentary about monarch butterfly migration"
+    },
+    {
+     "echo": "Added to your movies and shows: teen drama about a surf town; haunted house horror movie; documentary about monarch butterfly migration."
+    }
+   ],
+   "plain": "What a day, I keep losing my train of thought. One thing hit me this morning: teen drama about a surf town. Then, while I was staring out the window, another: haunted house horror movie. And before it slips my mind again: documentary about monarch butterfly migration. Anyway, the afternoon just flew by.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

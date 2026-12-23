@@ -1,0 +1,296 @@
+{
+ "id": "m300-289",
+ "seed": 1502179310,
+ "now": "2026-10-09T07:10",
+ "plan": {
+  "trap": "none",
+  "voice": "typos",
+  "start_files": 3,
+  "length": 250,
+  "n_steps": 3,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "reading-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "timesheet.md": "# Timesheet\nHours I put into each piece of work.\n\n- 2026-04-21 6:40 AM: supply run, 6.0 hr\n- 2026-04-21 11:20 AM: reading and research, 1.0 hr\n- 2026-04-22 6:05 PM: project check-in, 5.5 hr\n- 2026-04-23 9:15 AM: calendar cleanup, 6.0 hr\n- 2026-04-25 4:45 PM: lunch meeting with a client, 1.0 hr\n- 2026-04-25 6:05 PM: filing and paperwork, 7.5 hr\n- 2026-04-25 7:55 PM: general shop work, 0.5 hr\n- 2026-04-26 5:10 PM: cleanup after the rush, 0.5 hr\n- 2026-04-27 9:35 AM: general maintenance, 6.0 hr\n- 2026-04-27 10:30 AM: quick fixes around the site, 3.5 hr\n- 2026-04-27 8:25 PM: admin odds and ends, 6.0 hr\n- 2026-04-28 10:05 AM: to-do list triage, 8.0 hr\n- 2026-04-29 7:30 AM: reading and research, 8.0 hr\n- 2026-04-29 11:00 AM: admin odds and ends, 5.5 hr\n- 2026-04-29 11:50 AM: general maintenance, 6.0 hr\n- 2026-04-29 7:30 PM: routine tasks on the early shift, 4.5 hr\n- 2026-04-30 6:30 AM: brainstorming session, 3.5 hr\n- 2026-04-30 4:10 PM: general maintenance, 4.5 hr\n- 2026-05-01 6:30 PM: one-on-one with my boss, 0.5 hr\n- 2026-05-03 11:30 AM: catch-up after time off, 7.0 hr\n- 2026-05-04 6:20 AM: cleanup of the work area, 7.0 hr\n- 2026-05-04 7:00 AM: planning for tomorrow, 6.0 hr\n- 2026-05-04 7:20 AM: loading and unloading, 1.0 hr\n- 2026-05-04 10:50 AM: general shop work, 7.5 hr\n- 2026-05-04 12:55 PM: loading and unloading, 2.0 hr\n- 2026-05-04 7:35 PM: routine tasks on the early shift, 4.0 hr\n- 2026-05-04 10:25 PM: errands for the office, 6.0 hr\n- 2026-05-05 12:50 PM: cleanup after the rush, 1.5 hr\n- 2026-05-06 3:55 PM: catch-up after time off, 4.0 hr\n- 2026-05-07 6:30 AM: quick fixes around the site, 6.0 hr\n- 2026-05-07 9:10 AM: supply run, 5.5 hr\n- 2026-05-07 10:30 AM: planning for tomorrow, 8.0 hr\n- 2026-05-08 8:45 AM: to-do list triage, 7.5 hr\n- 2026-05-09 3:35 PM: training a new coworker, 4.5 hr\n- 2026-05-10 12:05 PM: prep for the week, 5.5 hr\n- 2026-05-11 6:40 AM: phone calls and messages, 5.0 hr\n- 2026-05-11 6:45 AM: cleanup after the rush, 0.5 hr\n- 2026-05-11 9:00 AM: wrap-up and notes for the next shift, 2.5 hr\n- 2026-05-11 9:30 AM: reading and research, 1.5 hr\n- 2026-05-11 10:35 AM: loading and unloading, 2.5 hr\n- 2026-05-11 7:25 PM: admin odds and ends, 5.5 hr\n- 2026-05-12 12:05 PM: routine rounds, 6.5 hr\n- 2026-05-13 8:55 AM: filing and paperwork, 0.5 hr\n- 2026-05-14 6:50 AM: general shop work, 2.0 hr\n- 2026-05-14 6:05 PM: voicemail and callbacks, 4.5 hr\n- 2026-05-14 7:50 PM: planning for tomorrow, 8.0 hr\n- 2026-05-15 10:15 AM: project check-in, 1.0 hr\n- 2026-05-16 3:25 PM: email catch-up, 3.5 hr\n- 2026-05-17 5:35 PM: team meeting, 6.0 hr\n- 2026-05-18 7:35 AM: to-do list triage, 4.0 hr\n- 2026-05-18 8:20 AM: lunch meeting with a client, 1.5 hr\n- 2026-05-18 2:45 PM: catch-up after time off, 4.5 hr\n- 2026-05-18 8:45 PM: routine tasks on the late shift, 3.0 hr\n- 2026-05-20 9:30 AM: wrap-up and notes for the next shift, 4.0 hr\n- 2026-05-20 5:00 PM: catch-up after time off, 5.0 hr\n- 2026-05-21 6:40 AM: small fixes, 1.5 hr\n- 2026-05-23 8:15 AM: cleanup of the work area, 5.0 hr\n- 2026-05-23 5:00 PM: prep for the week, 4.0 hr\n- 2026-05-24 10:50 PM: errands between jobs, 3.0 hr\n- 2026-05-26 7:55 PM: wrap-up and notes for the next shift, 3.0 hr\n- 2026-05-27 7:05 AM: routine tasks on the early shift, 6.5 hr\n- 2026-05-27 11:25 AM: questions from the crew, 7.0 hr\n- 2026-05-28 9:10 AM: small fixes, 3.0 hr\n- 2026-05-29 12:00 PM: small jobs while waiting on parts, 3.5 hr\n- 2026-05-31 4:45 PM: general shop work, 7.5 hr\n- 2026-06-02 9:55 AM: brainstorming session, 7.0 hr\n- 2026-06-03 5:00 PM: errands for the office, 4.0 hr\n- 2026-06-04 5:00 PM: calendar cleanup, 0.5 hr\n- 2026-06-05 12:15 PM: filing and paperwork, 4.5 hr\n- 2026-06-05 12:20 PM: loading and unloading, 3.0 hr\n- 2026-06-05 4:05 PM: quick fixes around the site, 0.5 hr\n- 2026-06-05 8:25 PM: questions from the crew, 2.5 hr\n- 2026-06-05 10:25 PM: notes from the weekly sync, 8.0 hr\n- 2026-06-06 11:15 AM: miscellaneous requests, 7.5 hr\n- 2026-06-06 9:35 PM: meetings most of the afternoon, 4.5 hr\n- 2026-06-07 4:35 PM: help for a coworker, 8.0 hr\n- 2026-06-09 12:35 PM: status update to the team, 7.5 hr\n- 2026-06-10 6:30 PM: miscellaneous requests, 2.5 hr\n- 2026-06-10 10:25 PM: routine tasks on the late shift, 1.5 hr\n- 2026-06-11 7:45 AM: planning for tomorrow, 2.5 hr\n- 2026-06-12 9:10 AM: voicemail and callbacks, 1.5 hr\n- 2026-06-13 6:30 AM: quick fixes around the site, 8.0 hr\n- 2026-06-13 9:15 AM: morning standup and follow-ups, 7.0 hr\n- 2026-06-13 10:50 AM: help for a coworker, 6.5 hr\n- 2026-06-13 3:20 PM: calendar cleanup, 4.0 hr\n- 2026-06-15 6:55 AM: errands between jobs, 4.0 hr\n- 2026-06-15 7:55 AM: routine rounds, 7.5 hr\n- 2026-06-15 9:25 PM: routine tasks on the early shift, 0.5 hr\n- 2026-06-16 11:35 AM: general shop work, 6.5 hr\n- 2026-06-16 2:15 PM: routine tasks on the late shift, 1.5 hr\n- 2026-06-16 7:40 PM: project check-in, 5.0 hr\n- 2026-06-17 1:10 PM: status update to the team, 5.0 hr\n- 2026-06-18 12:15 PM: team meeting, 3.0 hr\n- 2026-06-18 9:50 PM: voicemail and callbacks, 7.0 hr\n- 2026-06-20 10:50 AM: cleanup of the work area, 4.5 hr\n- 2026-06-20 6:30 PM: help for a coworker, 8.0 hr\n- 2026-06-20 7:45 PM: catch-up after time off, 7.0 hr\n- 2026-06-20 10:10 PM: loading and unloading, 7.5 hr\n- 2026-06-21 6:00 PM: project check-in, 7.5 hr\n- 2026-06-22 12:05 PM: small jobs while waiting on parts, 5.0 hr\n- 2026-06-22 12:45 PM: notes from the weekly sync, 2.5 hr\n- 2026-06-23 1:10 PM: brainstorming session, 0.5 hr\n- 2026-06-23 1:50 PM: phone calls and messages, 2.5 hr\n- 2026-06-25 8:40 AM: email catch-up, 0.5 hr\n- 2026-06-25 1:45 PM: routine rounds, 5.5 hr\n- 2026-06-25 3:45 PM: phone calls and messages, 3.0 hr\n- 2026-06-26 10:20 AM: cleanup of the work area, 1.5 hr\n- 2026-06-26 5:00 PM: tool cleanup and put-away, 1.0 hr\n- 2026-06-27 4:10 PM: lunch meeting with a client, 3.0 hr\n- 2026-06-27 6:20 PM: tidying the desk and files, 0.5 hr\n- 2026-06-28 8:50 AM: miscellaneous requests, 2.0 hr\n- 2026-06-30 6:45 AM: to-do list triage, 6.0 hr\n- 2026-07-02 1:15 PM: general maintenance, 7.5 hr\n- 2026-07-03 6:35 AM: help for a coworker, 3.0 hr\n- 2026-07-03 9:25 AM: cleanup after the rush, 4.0 hr\n- 2026-07-03 9:40 AM: prep for the week, 5.0 hr\n- 2026-07-03 2:35 PM: tidying the desk and files, 2.0 hr\n- 2026-07-04 4:25 PM: tidying the desk and files, 6.0 hr\n- 2026-07-06 4:55 PM: brainstorming session, 7.5 hr\n- 2026-07-07 6:25 PM: to-do list triage, 4.0 hr\n- 2026-07-09 9:40 PM: questions from the crew, 2.0 hr\n- 2026-07-10 1:00 PM: routine tasks on the early shift, 4.0 hr\n- 2026-07-11 4:30 PM: tidying the desk and files, 5.0 hr\n- 2026-07-11 5:35 PM: general shop work, 0.5 hr\n- 2026-07-11 7:35 PM: one-on-one with my boss, 2.0 hr\n- 2026-07-12 8:10 AM: prep for the week, 1.5 hr\n- 2026-07-12 9:50 AM: training a new coworker, 1.0 hr\n- 2026-07-12 10:15 AM: sorting the mail, 6.0 hr\n- 2026-07-12 10:30 AM: brainstorming session, 5.0 hr\n- 2026-07-13 9:55 PM: project check-in, 7.5 hr\n- 2026-07-14 6:20 PM: quick fixes around the site, 6.5 hr\n- 2026-07-14 7:05 PM: travel to the job site, 6.0 hr\n- 2026-07-15 12:55 PM: catch-up after time off, 5.0 hr\n- 2026-07-16 11:45 AM: voicemail and callbacks, 2.5 hr\n- 2026-07-17 12:00 PM: phone calls and messages, 1.0 hr\n- 2026-07-18 9:50 AM: training a new coworker, 3.0 hr\n- 2026-07-18 1:55 PM: admin odds and ends, 4.0 hr\n- 2026-07-19 12:35 PM: help for a coworker, 3.0 hr\n- 2026-07-20 7:35 PM: reading and research, 5.0 hr\n- 2026-07-21 6:55 AM: status update to the team, 8.0 hr\n- 2026-07-22 10:20 PM: cleanup after the rush, 3.5 hr\n- 2026-07-23 12:55 PM: tool cleanup and put-away, 0.5 hr\n- 2026-07-25 4:00 PM: team meeting, 3.5 hr\n- 2026-07-25 10:10 PM: small fixes, 2.5 hr\n- 2026-07-26 11:00 AM: project check-in, 7.5 hr\n- 2026-07-26 2:10 PM: general maintenance, 3.0 hr\n- 2026-07-26 4:05 PM: to-do list triage, 5.5 hr\n- 2026-07-27 4:25 PM: routine tasks on the late shift, 6.0 hr\n- 2026-07-29 8:25 PM: calendar cleanup, 6.0 hr\n- 2026-07-30 11:00 AM: general shop work, 5.0 hr\n- 2026-07-30 2:10 PM: lunch meeting with a client, 0.5 hr\n- 2026-07-30 8:35 PM: one-on-one with my boss, 5.5 hr\n- 2026-08-01 12:20 PM: project check-in, 4.0 hr\n- 2026-08-03 9:50 AM: meetings most of the afternoon, 6.5 hr\n- 2026-08-03 10:50 AM: cleanup after the rush, 7.5 hr\n- 2026-08-03 1:00 PM: help for a coworker, 4.5 hr\n- 2026-08-03 10:20 PM: routine tasks on the early shift, 5.0 hr\n- 2026-08-04 7:15 AM: small fixes, 4.0 hr\n- 2026-08-05 9:45 PM: notes from the weekly sync, 6.5 hr\n- 2026-08-06 9:00 AM: notes from the weekly sync, 5.5 hr\n- 2026-08-07 7:50 AM: cleanup of the work area, 7.0 hr\n- 2026-08-07 1:05 PM: small fixes, 8.0 hr\n- 2026-08-07 5:15 PM: tool cleanup and put-away, 4.0 hr\n- 2026-08-08 11:00 AM: planning for tomorrow, 8.0 hr\n- 2026-08-08 6:25 PM: team meeting, 1.5 hr\n- 2026-08-08 8:10 PM: cleanup after the rush, 7.0 hr\n- 2026-08-09 9:30 AM: questions from the crew, 4.5 hr\n- 2026-08-11 2:25 PM: to-do list triage, 4.5 hr\n- 2026-08-11 3:35 PM: admin odds and ends, 5.0 hr\n- 2026-08-11 4:10 PM: miscellaneous requests, 1.5 hr\n- 2026-08-13 2:50 PM: cleanup of the work area, 3.5 hr\n- 2026-08-13 6:05 PM: routine rounds, 1.0 hr\n- 2026-08-15 6:40 AM: lunch meeting with a client, 4.0 hr\n- 2026-08-15 5:20 PM: travel to the job site, 5.5 hr\n- 2026-08-16 2:10 PM: errands for the office, 4.5 hr\n- 2026-08-16 10:30 PM: wrap-up and notes for the next shift, 6.5 hr\n- 2026-08-17 4:55 PM: notes from the weekly sync, 3.0 hr\n- 2026-08-18 4:20 PM: help for a coworker, 1.0 hr\n- 2026-08-18 8:45 PM: small jobs while waiting on parts, 2.5 hr\n- 2026-08-19 6:05 PM: routine tasks on the late shift, 7.0 hr\n- 2026-08-19 10:35 PM: timesheet and mileage, 5.5 hr\n- 2026-08-20 4:45 PM: quick fixes around the site, 7.0 hr\n- 2026-08-20 8:35 PM: calendar cleanup, 1.0 hr\n- 2026-08-20 9:05 PM: errands for the office, 1.5 hr\n- 2026-08-21 9:10 PM: calendar cleanup, 5.5 hr\n- 2026-08-21 9:20 PM: meetings most of the afternoon, 7.5 hr\n- 2026-08-22 1:40 PM: tool cleanup and put-away, 1.0 hr\n- 2026-08-22 8:35 PM: phone calls and messages, 0.5 hr\n- 2026-08-22 9:35 PM: small jobs while waiting on parts, 3.0 hr\n- 2026-08-24 8:05 PM: phone calls and messages, 8.0 hr\n- 2026-08-26 6:05 AM: filing and paperwork, 0.5 hr\n- 2026-08-28 7:00 AM: tool cleanup and put-away, 7.5 hr\n- 2026-08-28 12:45 PM: prep for the week, 5.5 hr\n- 2026-08-28 4:15 PM: filing and paperwork, 5.5 hr\n- 2026-08-28 8:05 PM: questions from the crew, 6.5 hr\n- 2026-08-30 5:10 PM: errands for the office, 4.0 hr\n- 2026-08-30 5:10 PM: miscellaneous requests, 4.0 hr\n- 2026-08-31 7:50 AM: travel to the job site, 8.0 hr\n- 2026-08-31 12:20 PM: quick fixes around the site, 6.5 hr\n- 2026-08-31 8:40 PM: timesheet and mileage, 2.0 hr\n- 2026-08-31 9:25 PM: brainstorming session, 1.0 hr\n- 2026-09-02 9:30 AM: tool cleanup and put-away, 4.0 hr\n- 2026-09-02 9:55 AM: cleanup after the rush, 0.5 hr\n- 2026-09-03 9:50 AM: admin odds and ends, 4.5 hr\n- 2026-09-04 7:35 PM: cleanup of the work area, 0.5 hr\n- 2026-09-06 9:25 AM: reading and research, 2.0 hr\n- 2026-09-07 12:45 PM: cleanup after the rush, 2.0 hr\n- 2026-09-08 6:20 PM: questions from the crew, 6.5 hr\n- 2026-09-09 11:55 AM: errands between jobs, 3.5 hr\n- 2026-09-10 10:45 PM: tool cleanup and put-away, 4.5 hr\n- 2026-09-10 10:55 PM: team meeting, 5.0 hr\n- 2026-09-11 9:25 AM: status update to the team, 4.0 hr\n- 2026-09-12 4:20 PM: supply run, 5.0 hr\n- 2026-09-12 6:50 PM: routine rounds, 3.0 hr\n- 2026-09-12 8:30 PM: general shop work, 2.0 hr\n- 2026-09-12 10:30 PM: status update to the team, 2.0 hr\n- 2026-09-13 9:55 AM: morning standup and follow-ups, 0.5 hr\n- 2026-09-13 7:50 PM: catch-up after time off, 7.5 hr\n- 2026-09-14 1:30 PM: sorting the mail, 7.0 hr\n- 2026-09-16 6:30 AM: planning for tomorrow, 6.0 hr\n- 2026-09-16 11:25 AM: team meeting, 4.0 hr\n- 2026-09-17 10:45 AM: catch-up after time off, 2.0 hr\n- 2026-09-18 9:10 PM: general maintenance, 6.0 hr\n- 2026-09-20 3:40 PM: status update to the team, 4.0 hr\n- 2026-09-21 1:40 PM: loading and unloading, 2.5 hr\n- 2026-09-21 6:25 PM: help for a coworker, 2.0 hr\n- 2026-09-23 5:35 PM: odds and ends at the shop, 3.0 hr\n- 2026-09-23 6:20 PM: quick fixes around the site, 1.5 hr\n- 2026-09-25 5:05 PM: project check-in, 3.5 hr\n- 2026-09-26 7:50 PM: timesheet and mileage, 7.5 hr\n- 2026-09-27 6:50 PM: project check-in, 1.0 hr\n- 2026-09-29 6:20 AM: miscellaneous requests, 2.0 hr\n- 2026-09-30 10:55 AM: lunch meeting with a client, 6.0 hr\n- 2026-09-30 6:40 PM: brainstorming session, 5.0 hr\n- 2026-10-02 10:00 AM: to-do list triage, 3.5 hr\n- 2026-10-02 4:50 PM: odds and ends at the shop, 2.5 hr\n- 2026-10-03 7:50 AM: cleanup after the rush, 5.0 hr\n- 2026-10-03 6:40 PM: planning for tomorrow, 8.0 hr\n- 2026-10-03 9:30 PM: tool cleanup and put-away, 2.5 hr\n- 2026-10-03 9:40 PM: catch-up after time off, 0.5 hr\n- 2026-10-04 10:10 PM: help for a coworker, 0.5 hr\n- 2026-10-05 9:05 PM: tool cleanup and put-away, 5.5 hr\n- 2026-10-05 10:05 PM: routine tasks on the early shift, 5.0 hr\n- 2026-10-06 4:25 PM: odds and ends at the shop, 3.5 hr\n- 2026-10-07 6:30 AM: meetings most of the afternoon, 6.0 hr\n- 2026-10-08 1:40 PM: loading and unloading, 3.0 hr\n- 2026-10-08 3:00 PM: prep for the week, 2.5 hr\n- 2026-10-08 6:00 PM: brainstorming session, 4.0 hr\n- 2026-10-08 7:25 PM: questions from the crew, 2.0 hr\n- 2026-10-08 9:05 PM: admin odds and ends, 2.5 hr",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n1. history of rodeo\n2. novel about a traveling circus\n3. biography of a frontier doctor\n4. book on training for a triathlon\n5. history of the blues\n6. book on writing better emails\n7. novel about a small-town librarian\n8. guide to composting at home\n9. guide to home budgeting\n10. memoir of growing up on a dairy farm\n11. guide to knitting sweaters\n12. guide to backpacking meals\n13. mystery about a missing violin\n14. book about migrating monarch butterflies\n15. thriller set on a cruise ship\n16. family saga set in the Ozarks\n17. science book about volcanoes\n18. book about coral reefs",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\n**First aid pouch**\nGlove compartment\n\n**Mirror tilt**\nDips in reverse\n\n**Paper towels**\nCargo area\n\n**Heated seats**\nLow setting only\n\n**Cruise control**\nStalk on the right\n\n**Second fuse box**\nNext to the left strut tower"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-09T07:10",
+   "block": "log-explicit-date",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "typos",
+   "intent": "On September 28 (that is 2026-09-28, within the past six weeks) the user had or did this task: voice-over recording (2.5 hr). They name the month and the day, not the year, and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "voice-over",
+    [
+     "September 28",
+     "Sep 28"
+    ],
+    [
+     "2.5"
+    ]
+   ],
+   "avoid": [
+    "timesheet.md"
+   ],
+   "fixed": false,
+   "text": "so foggy this mornign I could barely see the end of the street. oh and on September 28 I did 2.5 hr of voice-over work, jsut so you know",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "timesheet.md",
+     "has": [
+      "voice-over"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-09-28",
+     "w": 2,
+     "file": "timesheet.md",
+     "has": [
+      "voice-over",
+      "2026-09-28"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "timesheet.md",
+     "has": [
+      "voice-over"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 2.5",
+     "w": 2,
+     "file": "timesheet.md",
+     "has": [
+      "voice-over",
+      "2.5"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of timesheet.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "timesheet.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "timesheet.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append timesheet.md",
+     "body": "- 2026-09-28: voice-over recording, 2.5 hr"
+    },
+    {
+     "echo": "Saved to your timesheet: voice-over recording (2.5 hr), Monday 2026-09-28."
+    }
+   ],
+   "plain": "On September 28 I had this, please log it: voice-over recording (2.5 hr).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-09T07:46",
+   "block": "calc-no-files",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "typos",
+   "intent": "The user imagines 6 boxes at 15.4 pounds each, and asks what that would come to altogether. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "6",
+     "six"
+    ],
+    [
+     "15.4"
+    ]
+   ],
+   "avoid": [
+    "92.4"
+   ],
+   "fixed": false,
+   "text": "Mind working out somthing for me? Say I were to ship 6 boxes at 15.4 pounds each, waht would the total weight be?",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 92.4",
+     "w": 3,
+     "has": [
+      [
+       "92.4",
+       "92.40"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 6 * 15.4"
+    },
+    {
+     "echo": "That comes to 92.4."
+    }
+   ],
+   "plain": "Suppose I shipped 6 boxes weighing 15.4 pounds each. What would the total weight be?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-09T07:52",
+   "block": "update-fact",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "typos",
+   "intent": "A piece of reference information has changed. In the file vehicle-info.md, the note labeled \"Second fuse box\" says \"Next to the left strut tower\". It should now say \"Next to the right strut tower\" (\"left\" became \"right\"). The old answer is out of date and should be replaced, not kept.",
+   "include": [
+    "Second fuse box",
+    "right",
+    "vehicle-info.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Chnage the Second fuse box line in vehicle-info.md, it shoudl now read Next to the right strut tower, the left one is out of date",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "Second fuse box now shows the new value",
+     "w": 3,
+     "file": "vehicle-info.md",
+     "heading": [
+      "Second fuse box"
+     ],
+     "has": [
+      "right"
+     ],
+     "style": "bold"
+    },
+    {
+     "type": "in_section",
+     "desc": "the old value is gone, not kept beside the new one",
+     "w": 2,
+     "guard": true,
+     "file": "vehicle-info.md",
+     "heading": [
+      "Second fuse box"
+     ],
+     "has": [
+      "left"
+     ],
+     "style": "bold",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of vehicle-info.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "vehicle-info.md",
+     "drop": [
+      [
+       "Next to the left strut tower"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "vehicle-info.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read vehicle-info.md 20-20"
+    },
+    {
+     "call": "replace vehicle-info.md 20-20",
+     "body": "Next to the right strut tower"
+    },
+    {
+     "echo": "Updated in your vehicle info: Second fuse box is now Next to the right strut tower."
+    }
+   ],
+   "plain": "Second fuse box has changed in vehicle-info.md. It is now: Next to the right strut tower.",
+   "worded": true
+  }
+ ]
+}

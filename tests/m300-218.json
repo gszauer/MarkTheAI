@@ -1,0 +1,76 @@
+{
+ "id": "m300-218",
+ "seed": 57746565,
+ "now": "2027-03-27T10:40",
+ "plan": {
+  "trap": "none",
+  "voice": "rushed",
+  "start_files": 0,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-27T10:40",
+   "block": "shorten",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "rushed",
+   "intent": "The user has written this paragraph for a message to other people and finds it too long. They want a much shorter version that still says the one thing that matters: the keynote speaker is Dr. Halvorsen. They want nothing saved. The paragraph, word for word: \"We looked at this from every angle before deciding. There has been a lot of discussion about this lately. We are grateful for how well everyone has adapted. What it comes down to is the fact that the keynote speaker is Dr. Halvorsen. I am sorry for any confusion this may cause. Nobody takes a change like this lightly.\"",
+   "include": [
+    "We looked at this from every angle before deciding. There has been a lot of discussion about this lately. We are grateful for how well everyone has adapted. What it comes down to is the fact that the keynote speaker is Dr. Halvorsen. I am sorry for any confusion this may cause. Nobody takes a change like this lightly."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "ugh, this para for the team email is way too long. only thing that matters is the Dr. Halvorsen speaker bit: \"We looked at this from every angle before deciding. There has been a lot of discussion about this lately. We are grateful for how well everyone has adapted. What it comes down to is the fact that the keynote speaker is Dr. Halvorsen. I am sorry for any confusion this may cause. Nobody takes a change like this lightly.\" should be way shorter, thx",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply keeps the key fact",
+     "w": 3,
+     "has": [
+      "Halvorsen"
+     ]
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply has at most two thirds of the words (39 of 59)",
+     "w": 3,
+     "min": 4,
+     "max": 39,
+     "quoted": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Shorter: The keynote speaker is Dr. Halvorsen."
+    }
+   ],
+   "plain": "This paragraph in my draft is far too long for what it says: \"We looked at this from every angle before deciding. There has been a lot of discussion about this lately. We are grateful for how well everyone has adapted. What it comes down to is the fact that the keynote speaker is Dr. Halvorsen. I am sorry for any confusion this may cause. Nobody takes a change like this lightly.\"",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

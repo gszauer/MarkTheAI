@@ -1,0 +1,78 @@
+{
+ "id": "m300-428",
+ "now": "2027-02-23T19:18",
+ "plan": {
+  "edition": 3,
+  "kind": "exact",
+  "person": "a choir director in a village",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "lent-rehearsals.md": "# Lent rehearsals\nMy notes for the Little Barrow village choir's evening rehearsals.\n\n- 2027-02-25, 7:15 PM: Start with the alto entry in Ubi Caritas.\n- Ask Jo Bell to bring the spare music stands from the vestry.\n- Lantern rehearsal moved to the school hall for 2027-03-04.\n- Give Derek a large-print copy of the psalm.",
+  "choir-tea.md": "# Choir tea\nTea duties for the Little Barrow choir after Thursday practice.\n\n- 2027-02-25: Nina is bringing lemon cake.\n- Keep the oat milk on the table beside the kettle.\n- The blue tin is for cake money.\n- Leave two cups out for the bell ringers."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-23T19:18",
+   "block": "find-exact",
+   "level": 2,
+   "text": "Where did I move the lantern rehearsal to?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives school hall",
+     "w": 3,
+     "has": [
+      "school hall"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "no meaning search when the word is there",
+     "w": 2,
+     "tool": "find",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search lantern"
+    },
+    {
+     "echo": "Lantern rehearsal moved to the school hall for 2027-03-04."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "exact",
+  "answer_line": "- Lantern rehearsal moved to the school hall for 2027-03-04.",
+  "question_word": null,
+  "search_word": "lantern",
+  "note_word": null,
+  "phrase": null
+ }
+}

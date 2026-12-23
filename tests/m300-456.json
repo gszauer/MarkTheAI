@@ -1,0 +1,84 @@
+{
+ "id": "m300-456",
+ "now": "2027-08-06T15:17",
+ "plan": {
+  "edition": 4,
+  "kind": "mixed",
+  "units": {
+   "worth": {
+    "ml": 1,
+    "l": 1000
+   },
+   "asked": "millilitres"
+  },
+  "person": "a student in a houseshare",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "chai-log.md": "# Fridge jug log\nI jot down how much I make for the fridge at our place on Larch Street.\n\n- 2027-07-22: Made 750 ml of chai for after my library shift.\n- 2027-07-23: Priya cleared a shelf in the fridge for my jugs.\n- 2027-07-25: Made 1.2 l of chai for our kitchen quiz night.\n- 2027-07-27: Made 500 ml of chai before my ceramics class.\n- 2027-07-29: Made 1 l of chai while Priya made toasties.\n- 2027-07-30: Found the missing jug lid behind the toaster.\n- 2027-08-01: Made 850 ml of chai to share with our neighbours.\n- 2027-08-04: Made 1.5 l of chai for the group project at ours.",
+  "ceramics-notes.md": "# Ceramics class\nThings to remember for my Tuesday class with Imogen at Westbank College.\n\n- My mug is on the shelf by the sink.\n- Ask Imogen if the blue glaze is back in stock.\n- Bring the old striped tea towel from home.\n- Priya wants to see the wonky bowl when it's done."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-06T15:17",
+   "block": "units-mixed",
+   "level": 2,
+   "text": "How much chai have I made so far, in millilitres?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 5,800 millilitres",
+     "w": 3,
+     "has": [
+      [
+       "5,800",
+       "5800"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search chai"
+    },
+    {
+     "call": "calc 750 + 1.2 * 1000 + 500 + 1 * 1000 + 850 + 1.5 * 1000"
+    },
+    {
+     "echo": "5,800 millilitres so far."
+    }
+   ]
+  }
+ ]
+}

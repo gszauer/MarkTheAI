@@ -1,0 +1,81 @@
+{
+ "id": "m300-443",
+ "now": "2027-03-30T11:38",
+ "plan": {
+  "edition": 4,
+  "kind": "convert",
+  "units": {
+   "log": "minutes",
+   "asked": "hours",
+   "per": 60
+  },
+  "person": "a florist above her shop",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "window-sketchbook.md": "# Window sketchbook\nI keep track here of the time I spend drawing new window displays for Foxglove on Bell Street.\n\n- 2027-03-15: 15 minutes sketching tulips in the blue jug.\n- 2027-03-17: 25 minutes sketching a window full of paper clouds.\n- 2027-03-18: Mina from the bakery dropped off some brown paper for the window.\n- 2027-03-20: 20 minutes sketching the daffodil display over breakfast upstairs.\n- 2027-03-22: 35 minutes sketching branches for the spring window.\n- 2027-03-24: The blue jug has a crack by the handle, so I brought it upstairs.\n- 2027-03-26: 10 minutes sketching the pink pots from the back shelf.\n- 2027-03-29: 15 minutes sketching a window with sweet peas in jam jars.",
+  "sunday-lunch.md": "# Sunday lunch with Dad\nA few things to get ready before Dad comes over to eat upstairs.\n\n- Get a loaf from Mina on Saturday.\n- Make leek and potato soup.\n- Put the mustard on the table for Dad.\n- Find his crossword book behind the sofa cushions."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-30T11:38",
+   "block": "units-convert",
+   "level": 2,
+   "text": "how many hours of sketching have I logged so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 2 hours",
+     "w": 3,
+     "has": [
+      [
+       "2"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search sketching"
+    },
+    {
+     "call": "calc (15 + 25 + 20 + 35 + 10 + 15) / 60"
+    },
+    {
+     "echo": "2 hours so far."
+    }
+   ]
+  }
+ ]
+}

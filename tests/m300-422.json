@@ -1,0 +1,92 @@
+{
+ "id": "m300-422",
+ "now": "2027-01-05T17:36",
+ "plan": {
+  "edition": 3,
+  "kind": "total",
+  "person": "a dentist's receptionist in a new-build estate",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "mums-scarf.md": "# Mum's scarf\nNotes on the mustard scarf I'm making for Mum and a few things from the week.\n\n- 2026-12-27: I knitted 8 rows after Mum left.\n- 2026-12-28: I knitted 12 rows while watching a quiz.\n- 2026-12-29: Priya at the dental practice left a mince pie by my keyboard.\n- 2026-12-30: I knitted 6 rows before my shift at reception.\n- 2026-12-31: I knitted 14 rows while the fireworks went off over Ashcombe Reach.\n- 2027-01-01: The builder dropped off the key for the side gate.\n- 2027-01-02: I knitted 10 rows with my tea.\n- 2027-01-04: I knitted 7 rows before bed.\n- 2027-01-05: I knitted 9 rows while the soup warmed up.",
+  "reception-notes.md": "# Reception notes\nLittle reminders for my desk at Willowbank Dental.\n\n- Ask Priya where she put the spare label roll.\n- Leave the lab pouch on the shelf by the bell.\n- Move the umbrella stand away from the door mat.\n- Put a fresh stack of appointment cards by the phone."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-05T17:36",
+   "block": "find-total",
+   "level": 2,
+   "text": "how many rows have I worked on Mum's scarf so far?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 66",
+     "w": 3,
+     "has": [
+      "66"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 1,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched with the log's own word to get every line",
+     "w": 2,
+     "tool": "search",
+     "min": 2
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search worked"
+    },
+    {
+     "call": "find rows knitted on Mum's scarf"
+    },
+    {
+     "call": "search knitted"
+    },
+    {
+     "call": "calc 8 + 12 + 6 + 14 + 10 + 7 + 9"
+    },
+    {
+     "echo": "66 rows so far."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "total",
+  "answer_line": null,
+  "question_word": "worked",
+  "search_word": null,
+  "note_word": "knitted",
+  "phrase": "rows knitted on Mum's scarf"
+ }
+}

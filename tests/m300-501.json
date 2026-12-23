@@ -1,0 +1,108 @@
+{
+ "id": "m300-501",
+ "now": "2029-06-09T07:16",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_dedupe"
+  ],
+  "person": "Bram, a florist living in a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "nell-and-jo-wedding.md": "# Nell and Jo’s wedding flowers\nBram’s flower jobs for Nell and Jo’s wedding at the old sail loft on 2029-06-16.\n\n1. Ask Nell if she still wants a sprig of rosemary from Gran’s garden in her bouquet.\n2. Pick up the apricot sweet peas from Iona at the market on 2029-06-15.\n3. Tie Jo’s buttonhole with blue thread from the boat sewing tin.\n4. Make one spare buttonhole for whoever forgets theirs on the kitchen table.\n5. Fill the jam jars at the boat before carrying them over to the sail loft.\n6. Meet Ada at the side door at 9:15 AM so she can show me which tables are staying.\n7. Make one spare buttonhole for whoever forgets theirs on the kitchen table.\n8. Keep the bouquets in the cool pantry until Nell’s sister comes for them.\n9. Take the empty buckets back to the boat before sitting down for pie.",
+  "boat-radio.md": "# Boat radio\nNotes on the little kitchen radio Bram bought at the towpath sale.\n\n- The battery cover slips off if I pick it up by the back.\n- Try the spare batteries in the biscuit tin first.\n- Reception is best on the shelf by the stove when the hatch is open.\n- Ask Mo if she still has the old aerial from hers."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-06-09T07:16",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On Nell and Jo’s wedding flowers page, I’ve got the spare buttonhole job down twice. Can you take out the duplicate?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "7. Keep the bouquets in the cool pantry until Nell’s sister comes for : there",
+     "w": 1.5,
+     "file": "nell-and-jo-wedding.md",
+     "re": "^\\s*7[.)]\\s*Keep\\ the\\ bouquets\\ in\\ the\\ cool\\ pantry\\ until\\ Nell’s\\ sister\\ comes\\ for\\ them\\.\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "8. Take the empty buckets back to the boat before sitting down for pie: there",
+     "w": 1.5,
+     "file": "nell-and-jo-wedding.md",
+     "re": "^\\s*8[.)]\\s*Take\\ the\\ empty\\ buckets\\ back\\ to\\ the\\ boat\\ before\\ sitting\\ down\\ for\\ pie\\.\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "nell-and-jo-wedding.md has 8 list and table lines",
+     "w": 2,
+     "file": "nell-and-jo-wedding.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "nell-and-jo-wedding.md",
+     "patterns": [
+      "^\\s*1[.)]\\s*Ask\\ Nell\\ if\\ she\\ still\\ wants\\ a\\ sprig\\ of\\ rosemary\\ from\\ Gran’s\\ garden\\ in\\ her\\ bouquet\\.\\s*$",
+      "^\\s*2[.)]\\s*Pick\\ up\\ the\\ apricot\\ sweet\\ peas\\ from\\ Iona\\ at\\ the\\ market\\ on\\ 2029\\-06\\-15\\.\\s*$",
+      "^\\s*3[.)]\\s*Tie\\ Jo’s\\ buttonhole\\ with\\ blue\\ thread\\ from\\ the\\ boat\\ sewing\\ tin\\.\\s*$",
+      "^\\s*4[.)]\\s*Make\\ one\\ spare\\ buttonhole\\ for\\ whoever\\ forgets\\ theirs\\ on\\ the\\ kitchen\\ table\\.\\s*$",
+      "^\\s*5[.)]\\s*Fill\\ the\\ jam\\ jars\\ at\\ the\\ boat\\ before\\ carrying\\ them\\ over\\ to\\ the\\ sail\\ loft\\.\\s*$",
+      "^\\s*6[.)]\\s*Meet\\ Ada\\ at\\ the\\ side\\ door\\ at\\ 9:15\\ AM\\ so\\ she\\ can\\ show\\ me\\ which\\ tables\\ are\\ staying\\.\\s*$",
+      "^\\s*7[.)]\\s*Keep\\ the\\ bouquets\\ in\\ the\\ cool\\ pantry\\ until\\ Nell’s\\ sister\\ comes\\ for\\ them\\.\\s*$",
+      "^\\s*8[.)]\\s*Take\\ the\\ empty\\ buckets\\ back\\ to\\ the\\ boat\\ before\\ sitting\\ down\\ for\\ pie\\.\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "nell-and-jo-wedding.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read nell-and-jo-wedding.md"
+    },
+    {
+     "call": "replace nell-and-jo-wedding.md 10-12",
+     "body": "7. Keep the bouquets in the cool pantry until Nell’s sister comes for them.\n8. Take the empty buckets back to the boat before sitting down for pie."
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

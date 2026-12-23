@@ -1,0 +1,141 @@
+{
+ "id": "m300-234",
+ "seed": 1064732112,
+ "now": "2026-11-01T12:44",
+ "plan": {
+  "trap": "messy-whitespace",
+  "voice": "lowercase",
+  "start_files": 22,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "doctor-questions",
+   "errands",
+   "food",
+   "garden",
+   "gift-ideas",
+   "meal-ideas",
+   "medication",
+   "mood",
+   "packing",
+   "projects",
+   "reading-list",
+   "reading-sessions",
+   "recipes",
+   "sleep",
+   "subscriptions",
+   "tech-setup",
+   "trips",
+   "work-log"
+  ]
+ },
+ "files": {
+  "around-town.md": "# Around town\nThings to take care of around town.\n\n- [ ] 2026-12-10: buy batteries  \n- [ ] 2026-11-27: pick up milk\n- [x] 2026-11-25: get lawn mower gas\n- [ ] 2026-12-07: pick up takeout\n- [ ] 2026-11-29: stop by the bank\n- [x] 2026-11-02: buy sunscreen\n- [ ] 2026-11-04: buy greeting cards\n- [ ] 2026-12-07: get trash stickers\n- [ ] 2026-11-12: buy paper plates\n- [ ] 2026-11-16: buy birdseed\n- [ ] 2026-11-11: buy tomato cages\n- [ ] 2026-11-06: pick up screws and nails\n- [ ] 2026-11-27: buy cat litter\n- [x] 2026-11-20: buy charcoal\n\n- [ ] 2026-12-11: get cash from ATM\n- [ ] 2026-11-08: get propane tank refilled\n- [ ] 2026-11-13: buy ballet slippers at dance shop\n- [x] 2026-11-13: stop at farmers market for peaches",
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.\n\n1. ride in a helicopter\n2. walk across a suspension bridge\n3. ride a tandem bicycle\n4. learn to drive a stick shift\n5. send a message in a bottle\n6. see a bald eagle in the wild\n7. spend a week off the grid\n8. spend a night on a houseboat\n9. visit a lavender farm\n10. pan for gold\n11. milk a cow\n12. go on a silent retreat\n13. learn to make tamales",
+  "book-list.md": "# Book list\nBooks people have recommended to me.\n\n## History\n- [x] history of American barns\n- [ ] history of rodeo\n- [x] history of the telephone\n- [ ] introduction to chess openings\n\n## Science\n- [ ] guide to houseplant care\n- [ ] biography of a suffragist\n- [x] poetry about city summers\n- [ ] book on the physics of music\n\n## How-to\n- [ ] thriller set on a cruise ship\n- [ ] guide to backpacking meals\n- [x] short stories about suburban neighbors\n- [x] novel about rival florists\n\n## Memoir\n- [x] guide to canning tomatoes\n- [ ] book about coral reefs\n- [ ] story collection about night-shift workers",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2026-11-02 11:45 AM: lunch with a friend\n- 2026-11-04 9:00 AM: grocery pickup window\n- 2026-11-04 10:25 AM: weekly check-in call\n- 2026-11-04 2:40 PM: catch-up call\n- 2026-11-05 6:15 PM: phone call with the school\n- 2026-11-06 3:15 PM: phone call with the school\n- 2026-11-07 1:25 PM: short call with the landlord\n- 2026-11-10 8:40 AM: reminder to confirm the time\n- 2026-11-11 12:55 PM: grocery pickup window\n- 2026-11-12 5:15 PM: quick checkup\n- 2026-11-15 1:40 PM: grocery pickup window\n- 2026-11-16 4:10 PM: movie with the kids\n- 2026-11-17 10:35 AM: early dismissal day\n- 2026-11-19 6:00 PM: early dismissal day\n- 2026-11-24 9:30 AM: movie with the kids\n- 2026-11-25 5:50 PM: visit with the neighbors",
+  "calories.md": "# Calories\nMeals and snacks with their calorie counts.\n\n- 2026-10-30 7:45 AM: bean and cheese nachos, 790 cal\n- 2026-10-30 5:20 PM: leftover lasagna, 480 cal\n- 2026-10-30 6:25 PM: peach crisp with cream, 480 cal\n- 2026-10-31 6:00 AM: baked potato with chives, 80 cal",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n## 2026-10-26\n- fill-up at the rest area\n- ice scraper and air freshener\n- fill-up at night\n\n## 2026-10-27\n- gas\n\n## 2026-10-29\n- regular unleaded for a full tank\n- gas on payday\n- fill-up at the usual station\n- tank filled at the grocery station\n\n## 2026-10-30\n- full tank for the week\n\n## 2026-10-31\n- gas and a squeegee",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n## 2026-10-22\n- small jobs while waiting on parts\n\n## 2026-10-23\n- odds and ends at the shop\n\n## 2026-10-24\n- errands for the office\n\n## 2026-10-25\n- errands between jobs\n\n## 2026-10-26\n- to-do list triage\n\n## 2026-10-27\n- voicemail and callbacks\n\n## 2026-10-29\n- planning for tomorrow\n\n## 2026-10-30\n- project check-in\n- follow-up emails\n\n## 2026-10-31\n- tool cleanup and put-away\n- status update to the team",
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n- cinnamon rolls\n  - Last made: 2026-05-10\n  - Serves: 12\n  - Batch cost: $97.00\n  - Pairs with: baked beans\n- dill pickles\n  - Secret ingredient: roasted garlic\n  - Occasion: Hanukkah\n- wild rice hotdish\n  - Batch cost: $12.49\n  - Pairs with: kimchi\n- pulled jackfruit sandwiches\n  - Serves: 6\n  - Occasion: funeral luncheon\n- deviled eggs\n  - Cookware: cast iron skillet\n  - Batch cost: $120.49\n  - Serves: 9\n- tamale pie\n  - Secret ingredient: toasted cumin seeds\n  - Serves: 4\n  - Batch cost: $97.49\n- minestrone\n  - Pairs with: apple cider\n  - Secret ingredient: parmesan rind\n  - Cookware: pellet smoker",
+  "fix-it-list.md": "# Fix-It List\nRepairs and builds in progress and what each needs.\n\n## birdhouses for the school auction\n- Started: 2025-01-31\n- Target date: 2027-01-28\n- Helper: my partner\n\n## water heater flush\n- Next step: cut the remaining boards\n- Spent so far: $172.95\n- Target date: 2027-10-24\n- Blocked by: waiting on the permit\n\n## Christmas lights timer\n- Started: 2024-12-21\n- Target date: 2027-08-12\n- Materials from: nursery by the highway\n\n## dining table refinish\n- Started: 2026-02-08\n- Blocked by: baby's nap routine\n- Next step: clear out the work area\n\n## beehive frames\n- Tool needed: staple gun\n- Blocked by: tool rental booked up\n\n## kayak rack\n- Next step: pick a paint color\n- Helper: brother-in-law with the truck\n\n## toy chest for the grandkids\n- Blocked by: HOA approval\n- Materials from: farm supply\n\n## stair tread carpet\n- Target date: 2027-08-17\n- Tool needed: crowbar\n- Started: 2025-07-12\n- Materials from: auto parts counter\n\n## Halloween yard display\n- Next step: mark the stud locations\n- Target date: 2027-06-08\n\n## pond liner\n- Helper: retired uncle\n- Materials from: pallets behind the grocery\n- Started: 2025-01-27\n- Target date: 2027-07-15\n\n## greenhouse from old windows\n- Target date: 2027-11-18\n- Next step: watch the tutorial again\n- Blocked by: missing the right drill bit\n\n## swamp cooler tune-up\n- Blocked by: property line dispute\n- Materials from: school district auction\n- Helper: nobody, doing it alone\n\n## sump battery backup\n- Spent so far: $20.00\n- Tool needed: heat gun\n- Helper: wife\n\n## crib assembly\n- Blocked by: wasp nest in the way\n- Helper: buddy from the motorcycle club\n- Started: 2025-04-15\n\n## hallway gallery wall\n- Tool needed: hammer drill\n- Materials from: classified ad pickup\n- Started: 2026-06-30\n\n## solar panel for the cabin\n- Helper: twins holding the ladder\n- Started: 2026-05-06\n\n## podcast recording corner\n- Materials from: recycling depot\n- Started: 2025-03-26\n- Spent so far: $59.50\n- Tool needed: orbital sander\n\n## septic tank riser\n- Materials from: plumbing wholesaler\n- Blocked by: dust allergy\n\n## dryer vent cleaning\n- Next step: price out the cheaper option\n- Helper: teenage daughter\n\n## cedar trunk refurbish\n- Spent so far: $128.50\n- Next step: rent the trailer\n- Tool needed: hand plane\n- Blocked by: need a second pair of hands\n\n## well pump swap\n- Materials from: army surplus\n- Target date: 2027-01-25\n- Spent so far: $113.49\n\n## emergency go-bag\n- Blocked by: glue still curing\n- Spent so far: $35.99\n\n## mower blade sharpening\n- Spent so far: $105.95\n- Helper: welding student nephew\n- Materials from: brickyard\n- Next step: order the replacement gasket\n\n## household budget spreadsheet\n- Helper: stepfather\n- Blocked by: tight budget until payday\n- Next step: back up the files\n- Materials from: stone mason's seconds",
+  "garden.md": "# Garden\nWhat got done in the garden.\n\n## 2026-10-30\n- hand watering the dry corner\n- light cleanup\n\n## 2026-10-31\n- watering after the dry spell",
+  "health-questions.md": "# Health questions\nHealth concerns to ask the doctor about.\n\n## Medications\n- [ ] step count goal\n\n## Symptoms\n- [ ] compression socks for long flights\n\n## Tests\n- [ ] brittle nails\n\n## Prevention\n- [ ] bug repellent safe for kids",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nMap app: Avoids tolls by default\nKeyboard layout: US English\nTV picture mode: Movie mode, motion smoothing turned off\nRemote batteries: AAA, kitchen drawer\nNight light mode: Warm screen from dusk\nEarbuds: Charge on Mondays\nMouse pad: Extended desk mat\nPodcast app: Skips silence, speed one and a quarter\nVideo calls: Tablet on its stand in the kitchen\nWallpaper: Photo from the lake trip\nLaptop lid: Closing it puts the machine to sleep\nMusic library: Streaming playlists, downloads for flights\nThumb drives: Small tin in the desk",
+  "mood-log.md": "# Mood log\nHow I feel, checked in through the day.\n\n- 2026-10-23 9:05 PM: slightly off\n- 2026-10-24 12:30 PM: feeling okay\n- 2026-10-26 6:20 AM: average\n- 2026-10-28 8:40 AM: on the quiet side\n- 2026-10-28 1:20 PM: low energy\n- 2026-10-29 9:00 AM: pretty good\n- 2026-10-29 9:30 AM: so-so\n- 2026-10-29 5:05 PM: okay overall\n- 2026-10-30 2:25 PM: average\n- 2026-10-31 4:20 PM: in a decent place",
+  "pills.md": "# Pills\nWhat I took and when.\n\n- 2026-10-17 6:45 AM: half dose by mistake\n- 2026-10-18 10:25 AM: tablet with dinner\n- 2026-10-18 9:40 PM: late-night dose\n- 2026-10-19 10:25 PM: usual dose and nothing new\n- 2026-10-20 6:05 PM: second dose of the day\n- 2026-10-21 8:00 AM: first dose from the new bottle\n- 2026-10-21 9:50 AM: dose after brushing teeth\n- 2026-10-22 2:30 PM: dose taken with milk\n- 2026-10-23 9:40 PM: regular prescription in the evening\n- 2026-10-24 8:15 AM: half dose by mistake\n- 2026-10-24 4:40 PM: dose when the alarm went off\n- 2026-10-24 10:50 PM: dose before bed\n- 2026-10-25 9:45 PM: dose at the airport\n- 2026-10-26 5:35 PM: bedtime dose\n- 2026-10-26 9:55 PM: half dose by mistake\n- 2026-10-27 8:25 PM: regular prescription in the morning\n- 2026-10-29 6:25 AM: pill with yogurt\n- 2026-10-30 5:45 PM: dose after brushing teeth\n- 2026-10-31 11:10 AM: pills with a snack\n- 2026-10-31 12:05 PM: second dose of the day",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n1. knit hat\n2. multi-tool\n3. bookmark\n4. crossword book\n5. kite\n6. spice rack\n7. picture frame\n8. donation to a charity\n9. cheese board\n10. hand cream\n11. jar of local honey\n12. popcorn tin\n13. handwritten letter",
+  "reading-notes.md": "# Reading Notes\nNotes on books I have read and who recommended them.\n\n## Carousel of Minor Saints\n- Paid: $50.00\n- Verdict: gave up halfway\n- Got it from: campground lending cabinet\n- Genre: young adult\n\n## Violinist of Switchback Canyon\n- Recommended by: book club leader\n- Finished: 2025-07-09\n- Paid: $111.50\n- Started: March 4\n\n## Small Engines, Large Regrets\n- Started: February 2\n- Genre: political history\n- Read it: while the baby napped\n\n## Trellis and the Thunderhead\n- Got it from: college syllabus\n- Paid: $8.95\n\n## Hail Damage Estimates\n- Finished: 2025-05-18\n- Read it: aloud to my partner\n\n## Honest Guide to Compost and Grief\n- Got it from: used bookstore downtown\n- Read it: on the bus to work\n\n## Pilgrims of the Laundromat\n- Verdict: dense but rewarding\n- Read it: while snowed in\n\n## Glacier's Housekeeper\n- Genre: horror\n- Verdict: underlined half of it\n- Recommended by: college professor\n\n## Notes Toward a Slower Supper\n- Started: March 14\n- Finished: 2024-12-17\n- Paid: $28.99\n\n## Bookbinder's Brother\n- Got it from: little free library on the corner\n- Started: June 26\n- Genre: self-help\n\n## Echoes in the Grain Elevator\n- Finished: 2025-09-11\n- Recommended by: aunt in Milwaukee\n\n## Tomorrow's Catfish\n- Paid: $114.50\n- Genre: magical realism\n\n## Catalog of Reluctant Neighbors\n- Read it: on audio while driving the route\n- Genre: espionage thriller\n- Got it from: truck stop spinner\n- Recommended by: online review thread\n\n## Budgeting for Wolves\n- Read it: at the laundromat\n- Started: August 21\n\n## Mapmaker of Moth Hollow\n- Genre: legal thriller\n- Recommended by: bartender\n- Verdict: made me homesick\n\n## Thirteen Bridges to Abilene\n- Read it: at soccer practice\n- Verdict: donated it afterward\n\n## Midwife's Motorcycle\n- Genre: craft how-to\n- Got it from: sister's hand-me-down box\n- Paid: $129.00\n- Started: January 15\n\n## Last Drive-In at Pronghorn Flats\n- Paid: $62.49\n- Verdict: skimmed the middle\n- Read it: on a long layover\n- Recommended by: union steward\n\n## Dust Jacket Confessions\n- Genre: memoir\n- Got it from: friend's moving purge\n- Verdict: three stars\n\n## Sandhill Requiem\n- Read it: in the staff lounge\n- Verdict: preachy\n\n## Tugboat Philosopher\n- Finished: 2026-05-22\n- Recommended by: mom's best friend\n- Got it from: book club pick\n\n## Clockmaker's Stubborn Mule\n- Paid: $134.00\n- Got it from: holiday exchange at work",
+  "reading.md": "# Reading\nRecord of my reading sessions.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-10-11 | reading under a blanket | 71 |\n| 2026-10-11 | reading on the bus | 32 |\n| 2026-10-13 | morning reading with coffee | 88 |\n| 2026-10-14 | reading until I dozed off | 66 |\n| 2026-10-15 | rainy afternoon reading | 112 |\n| 2026-10-16 | reading in the bath | 54 |\n| 2026-10-18 | lunch-hour pages | 76 |\n| 2026-10-18 | late-night pages | 48 |\n| 2026-10-19 | return to the book I set down | 25 |\n| 2026-10-20 | lunch-hour pages | 89 |\n| 2026-10-20 | chapter during the kids' practice | 28 |\n| 2026-10-21 | reading in the park | 8 |\n| 2026-10-22 | reread of a favorite part | 26 |\n| 2026-10-23 | reading aloud to the family | 56 |\n| 2026-10-24 | reading at lunch | 117 |\n| 2026-10-25 | another chapter down | 7 |\n| 2026-10-25 | reading aloud to the family | 34 |\n| 2026-10-26 | bit of the current novel | 90 |\n| 2026-10-27 | late-night pages | 73 |\n| 2026-10-29 | return to the book I set down | 105 |\n| 2026-10-29 | reading while dinner cooked | 42 |\n| 2026-10-30 | rest of the chapter I started | 85 |\n| 2026-10-30 | rest of the chapter I started | 87 |\n| 2026-10-31 | morning reading with coffee | 74 |",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n- professional association dues\n  - Cost: $77.49\n  - Started: 2026-06-26\n- telehealth membership\n  - Plan: premium, four screens\n  - Cost: $16.50\n  - How to cancel: HR benefits site\n- campground club\n  - Paid from: credit union savings\n  - Started: 2026-01-17\n  - How to cancel: form at the customer service counter\n  - Plan: punch card, pay per visit\n- golf course twilight membership\n  - How to cancel: send a note to the owner\n  - Started: 2025-04-02\n  - Cost: $47.49\n- propane tank refills\n  - Plan: student discount\n  - Shared with: babysitter\n  - How to cancel: chat with support\n  - Started: 2026-09-01\n- dance studio tuition\n  - Cost: $99.99\n  - Started: 2025-03-09\n- kids' science kit box\n  - Started: 2026-10-12\n  - Paid from: joint checking\n  - Note: quality has slipped\n  - Renews: 2027-10-30\n- symphony season tickets\n  - Note: promo expires after twelve months\n  - Started: 2025-02-03\n  - Paid from: split through a payment app\n- satellite radio\n  - Plan: duo plan\n  - Note: kids would revolt if it went away\n  - How to cancel: two weeks before the next shipment\n  - Shared with: whole household\n- snow plowing contract\n  - Plan: legacy rate from signup\n  - Cost: $37.99\n- piano lessons\n  - Cost: $48.50\n  - Plan: senior rate\n  - Started: 2026-06-16\n  - Renews: 2026-12-31\n- podcast supporter tier\n  - Shared with: old Army buddy\n  - Plan: introductory half price\n- union dues\n  - Paid from: mom's account\n  - Renews: 2027-02-27\n- boat slip rental\n  - Paid from: personal debit card\n  - Plan: corporate rate through work\n  - Renews: 2027-10-07\n- makerspace membership\n  - Cost: $166.50\n  - How to cancel: by the end of the season\n  - Shared with: both parents\n- vitamin refill plan\n  - Cost: $112.00\n  - Paid from: side-gig account\n- martial arts dojo tuition\n  - Shared with: bandmates\n  - Note: check for a cheaper tier\n  - How to cancel: online under account settings",
+  "sleep-tracker.md": "# Sleep tracker\nHours slept and what the night was like.\n\n- 2026-10-29 7:45 AM: warm night, 8.5 hr\n- 2026-10-30 1:10 PM: awake before the alarm, 5.0 hr\n- 2026-10-31 1:00 PM: refreshed in the morning, 9.5 hr\n- 2026-10-31 6:55 PM: good sleep for once, 6.5 hr\n- 2026-10-31 10:55 PM: heavy sleep, 6.5 hr",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n1. ravioli with brown butter\n2. broccoli cheddar soup\n3. tofu scramble with peppers\n4. hash brown breakfast bake",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n- January ice fishing weekend in Wisconsin\n  - Don't forget: guitar\n  - Leaves: January 27\n  - Nights: 7\n- April cherry blossom trip to Washington\n  - Lodging phone: 555-0124\n  - Staying at: houseboat\n  - Don't forget: cooler with the casserole\n- Father's Day float trip on the Buffalo River\n  - Nights: 3\n  - Traveling with: wife\n  - Don't forget: dog's vaccination papers\n  - Must do: dance at the reception\n- Lunar New Year visit to San Francisco\n  - Nights: 10\n  - Getting there: bikes on the commuter rail\n  - Must do: pick apples at the orchard\n- winter work trip to Seattle\n  - Traveling with: my mother\n  - Must do: museum of local history",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n## Gear\n- [ ] tarp\n- [ ] sewing kit\n- [ ] moisturizer\n- [x] hair ties\n- [ ] sweatshirt\n\n## Electronics\n- [ ] face wash\n- [ ] house key\n- [x] windbreaker\n- [ ] leggings\n- [x] slippers\n\n## Clothes\n- [ ] tablet\n- [x] pocket knife\n- [ ] travel mug\n- [ ] e-reader\n- [x] pain reliever\n\n## Documents\n- [ ] kite\n- [ ] duct tape\n- [ ] whistle\n- [ ] chewing gum\n- [ ] folding chairs"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-11-01T12:44",
+   "block": "format-limit",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "lowercase",
+   "intent": "The user asks which errands are still open (not ticked off) on their errand list, and says the answer must come as a numbered list. They do not name any of the errands. They refer to their around town (described in words, not by file name).",
+   "include": [
+    [
+     "numbered list",
+     "numbered"
+    ]
+   ],
+   "avoid": [
+    "propane",
+    "ballet",
+    "around-town.md"
+   ],
+   "fixed": false,
+   "text": "from my around town list tell me every errand thats still not ticked off and do it as a numbered list",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "propane",
+      "ballet"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "each open item is on a numbered line",
+     "w": 3,
+     "re": "(?ims)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*propane)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*ballet)"
+    },
+    {
+     "type": "reply",
+     "desc": "the ticked item is not listed as open",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*peaches"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read around-town.md"
+    },
+    {
+     "echo": "Still open:\n1. 2026-12-10: buy batteries\n2. 2026-11-27: pick up milk\n3. 2026-12-07: pick up takeout\n4. 2026-11-29: stop by the bank\n5. 2026-11-04: buy greeting cards\n6. 2026-12-07: get trash stickers\n7. 2026-11-12: buy paper plates\n8. 2026-11-16: buy birdseed\n9. 2026-11-11: buy tomato cages\n10. 2026-11-06: pick up screws and nails\n11. 2026-11-27: buy cat litter\n12. 2026-12-11: get cash from ATM\n13. 2026-11-08: get propane tank refilled\n14. 2026-11-13: buy ballet slippers at dance shop"
+    }
+   ],
+   "plain": "Which errands are still open on my around town? Give me the answer as a numbered list.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

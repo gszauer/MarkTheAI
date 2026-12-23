@@ -1,0 +1,168 @@
+{
+ "id": "m300-187",
+ "seed": 1876322058,
+ "now": "2027-10-01T12:02",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 22,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "exercise",
+   "expenses",
+   "gift-ideas",
+   "meal-ideas",
+   "music-practice",
+   "packing",
+   "party-planning",
+   "people",
+   "pets",
+   "plants",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "running",
+   "sleep",
+   "symptoms",
+   "tech-setup",
+   "watch-list",
+   "weight",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "exercise-log.md": "# Exercise log\nRecord of my exercise sessions by date.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-09-18 | swim with the kids at the pool | 45 |\n| 2027-09-18 | evening walk around the block | 65 |\n| 2027-09-18 | light weights at home | 120 |\n| 2027-09-19 | short hike to the overlook | 40 |\n| 2027-09-21 | weekend hike with the scouts | 30 |\n| 2027-09-21 | stroll on the beach | 85 |\n| 2027-09-22 | weights with a trainer | 80 |\n| 2027-09-22 | upper body session at the gym | 25 |\n| 2027-09-23 | bike commute to work | 70 |\n| 2027-09-24 | moving boxes all afternoon | 110 |\n| 2027-09-26 | open gym with friends | 80 |\n| 2027-09-27 | low-impact cardio video | 85 |\n| 2027-09-27 | deep stretch before bed | 95 |\n| 2027-09-27 | stairs all day at work | 55 |\n| 2027-09-27 | easy walk on the lunch break | 75 |\n| 2027-09-27 | circuit training at the gym | 80 |\n| 2027-09-27 | light weights at home | 45 |\n| 2027-09-28 | upper body session at the gym | 70 |\n| 2027-09-28 | arms and abs | 95 |\n| 2027-09-30 | weekend hike with the scouts | 100 |",
+  "finished-books.md": "# Finished Books\nBooks I have completed, with dates and impressions.\n\n## Dust Jacket Confessions\n- Got it from: book club pick\n- Verdict: wanted more of the side characters\n\n## Sandhill Requiem\n- Recommended by: stranger on the subway\n- Paid: $16.00\n- Verdict: cried at the end\n\n## Thirteen Bridges to Abilene\n- Verdict: great narrator\n- Recommended by: barista\n- Finished: 2027-02-27\n- Got it from: holiday exchange at work\n\n## Embers in the Pecan Grove\n- Read it: over lunch breaks\n- Got it from: borrowed from a coworker",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n## 2027-09-18\n- general run-down feeling\n\n## 2027-09-19\n- eased with stretching\n\n## 2027-09-20\n- minor aches\n\n## 2027-09-21\n- eased with stretching\n- kind of queasy feeling\n- mild and barely noticed\n\n## 2027-09-23\n- bothered me at work\n\n## 2027-09-24\n- not quite myself\n- settled down overnight\n\n## 2027-09-26\n- flare-up again\n- vague unease\n- slight improvement\n\n## 2027-09-27\n- vague unease\n\n## 2027-09-28\n- not quite myself\n\n## 2027-09-29\n- faded by noon\n- not quite myself\n\n## 2027-09-30\n- noticeable after dinner",
+  "holiday-gifts.md": "# Holiday gifts\nGift ideas for the holidays.\n\n1. oven mitts\n2. magnet set\n3. piggy bank\n4. potted orchid\n5. flashlight\n6. jump rope\n7. coffee mug\n8. cutting board\n9. donation to a charity\n10. knit hat\n11. apron\n12. handwritten letter",
+  "hours.md": "# Hours\nRecord of work hours and what they went to.\n\n## 2027-09-13\n- voicemail and callbacks\n- wrap-up and notes for the next shift\n\n## 2027-09-14\n- small fixes\n- reading and research\n- admin odds and ends\n\n## 2027-09-15\n- general shop work\n\n## 2027-09-16\n- lunch meeting with a client\n- status update to the team\n\n## 2027-09-17\n- calendar cleanup\n\n## 2027-09-19\n- odds and ends at the shop\n\n## 2027-09-20\n- one-on-one with my boss\n\n## 2027-09-21\n- routine tasks on the late shift\n\n## 2027-09-22\n- routine tasks on the early shift\n\n## 2027-09-23\n- calendar cleanup\n- admin odds and ends\n\n## 2027-09-24\n- voicemail and callbacks\n\n## 2027-09-25\n- supply run\n\n## 2027-09-27\n- wrap-up and notes for the next shift\n\n## 2027-09-28\n- email catch-up\n\n## 2027-09-30\n- to-do list triage",
+  "kitchen-notes.md": "# Kitchen Notes\nNotes on the dishes I cook and how I make them.\n\n## gingerbread loaf\n- Serves: 5\n- Batch cost: $67.49\n\n## split pea soup\n- Last made: 2026-11-19\n- Cookware: deep pie plate\n\n## sloppy joes\n- Source: mother-in-law's kitchen\n- Batch cost: $117.49\n- Secret ingredient: parmesan rind\n- Pairs with: sparkling water with lemon\n\n## elote salad\n- Batch cost: $18.95\n- Serves: 9\n- Last made: 2025-12-19\n- Pairs with: steamed jasmine rice\n\n## granola\n- Last made: 2026-04-15\n- Secret ingredient: anchovy paste\n- Cookware: saucepan with a lid\n- Batch cost: $90.95\n\n## tamale pie\n- Last made: 2025-12-05\n- Occasion: snow days\n- Pairs with: dill yogurt\n- Cookware: glass casserole dish\n\n## coconut curry\n- Batch cost: $19.00\n- Last made: 2027-06-29\n- Secret ingredient: maple syrup\n\n## falafel wraps\n- Occasion: birthday breakfasts\n- Serves: 2\n- Batch cost: $61.00\n- Pairs with: hot sauce on the side\n\n## pierogi filling\n- Occasion: funeral luncheon\n- Serves: 11\n- Source: old magazine clipping\n\n## strawberry rhubarb jam\n- Cookware: springform pan\n- Batch cost: $66.00\n\n## cinnamon rolls\n- Cookware: canning kettle\n- Serves: 8\n- Secret ingredient: nutmeg\n- Pairs with: whipped honey butter\n\n## pulled jackfruit sandwiches\n- Pairs with: baked beans\n- Occasion: Christmas Eve\n- Serves: 4\n\n## wild rice hotdish\n- Source: great-grandmother's tin box\n- Cookware: rice cooker\n- Pairs with: braised cabbage\n- Batch cost: $60.49\n\n## frybread\n- Cookware: bundt pan\n- Occasion: tailgates\n\n## chicken and dumplings\n- Secret ingredient: preserved lemon\n- Source: slow cooker manual\n\n## clam linguine\n- Cookware: slow cooker\n- Source: aunt's handwritten index card\n- Last made: 2027-04-01\n- Secret ingredient: orange zest\n\n## focaccia\n- Source: babysitter from childhood\n- Secret ingredient: cocoa nibs\n- Occasion: harvest supper\n\n## huevos rancheros\n- Serves: 12\n- Secret ingredient: brown butter\n- Source: hospital cafeteria chef\n- Occasion: Easter brunch\n\n## sweet potato pie\n- Last made: 2026-08-06\n- Secret ingredient: lard\n- Serves: 10\n\n## carrot cake\n- Cookware: pellet smoker\n- Pairs with: pickled red onions\n- Batch cost: $50.50\n- Serves: 6\n\n## minestrone\n- Last made: 2025-12-28\n- Serves: 3\n- Secret ingredient: sesame oil\n- Pairs with: green salad with vinaigrette\n\n## oxtail stew\n- Last made: 2026-02-22\n- Cookware: muffin tin\n- Serves: 7\n\n## dill pickles\n- Batch cost: $63.00\n- Cookware: immersion blender\n- Last made: 2026-08-16\n- Serves: 4\n\n## deviled eggs\n- Cookware: pressure cooker\n- Source: tribal elders' luncheon",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n- 2027-09-21 6:40 PM: foggy morning miles, 3.0 mi\n- 2027-09-22 8:55 PM: evening jog in the park, 1.5 mi\n- 2027-09-23 6:40 AM: run by feel, 10.0 mi\n- 2027-09-24 7:10 PM: foggy morning miles, 7.0 mi\n- 2027-09-26 12:55 PM: jog in the drizzle, 3.5 mi\n- 2027-09-27 10:20 AM: run in the dark, 7.5 mi\n- 2027-09-28 8:50 AM: slow run on tired legs, 11.5 mi\n- 2027-09-28 11:40 AM: birthday miles, 2.5 mi\n- 2027-09-30 2:20 PM: run by feel, 6.5 mi",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n- 2027-09-20 8:00 AM: kitchen odds and ends\n- 2027-09-20 11:10 AM: milk and bread run\n- 2027-09-21 2:30 PM: kitchen odds and ends\n- 2027-09-21 8:35 PM: replacement umbrella\n- 2027-09-22 7:20 AM: extra key cut at the kiosk\n- 2027-09-23 9:25 PM: lunch out with coworkers\n- 2027-09-24 12:45 PM: soup and salad lunch\n- 2027-09-24 8:15 PM: gift wrap and tape\n- 2027-09-25 4:40 PM: paper towels and trash bags\n- 2027-09-25 7:05 PM: cash for the weekend\n- 2027-09-26 6:50 AM: shampoo and toothpaste\n- 2027-09-26 8:05 AM: shoelaces and insoles\n- 2027-09-26 6:20 PM: toiletries for the trip\n- 2027-09-26 10:25 PM: hand soap refills\n- 2027-09-28 3:25 PM: school supplies\n- 2027-09-28 9:40 PM: paper towels and trash bags\n- 2027-09-29 6:45 AM: iced tea on the drive\n- 2027-09-29 3:30 PM: garage sale finds\n- 2027-09-29 10:45 PM: toiletries for the trip\n- 2027-09-30 6:20 PM: donuts for the crew",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n1. series about a suburban book club\n2. drama about a lottery winner\n3. holiday special with carolers\n4. documentary about hot air balloons\n5. series about a small-town sheriff\n6. drama about a jazz pianist\n7. movie about a talking parrot\n8. comedy about neighbors feuding\n9. kids' movie about a treehouse\n10. nature documentary on the Serengeti\n11. animated movie about a brave mouse\n12. film about a county fair\n13. film about a blizzard\n14. film about a mountain rescue\n15. documentary about skateboarding\n16. movie about a magician\n17. comedy about a bad vacation\n18. show about cabin builders",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Keyboard layout**\nUS English\n\n**Old phone**\nWiped and kept in the drawer\n\n**Weather app**\nSevere alerts for the home county",
+  "party.md": "# Party\nWhat needs doing before the party.\n\n- [ ] 2027-10-11: borrow extra chairs\n- [x] 2027-10-25: make guest list\n- [ ] 2027-10-18: set aside vegetarian plates\n- [ ] 2027-10-28: choose outfit\n- [ ] 2027-10-05: plan arrival time for honoree\n- [x] 2027-11-06: wrap present\n- [ ] 2027-10-25: slice watermelon\n- [ ] 2027-11-03: pick up hamburger buns\n- [x] 2027-10-11: gather board games\n- [ ] 2027-10-11: borrow extra chairs\n- [ ] 2027-10-12: put up directional signs\n- [x] 2027-10-11: assign someone to greet at door\n- [x] 2027-10-28: buy lighter for grill\n- [ ] 2027-11-09: clear fridge space\n- [ ] 2027-10-17: carve pumpkins for decorations\n- [ ] 2027-10-17: carve pumpkins for decorations",
+  "people-i-know.md": "# People I Know\nOne section per person with the facts I want to remember.\n\n- Mauricio\n  - Favorite food: dumplings\n  - Met at: trivia night\n  - Allergic to: latex\n- Kwabena\n  - Met at: county fair\n  - Lives in: Macon\n- Morgan\n  - Birthday: October 25\n  - Allergic to: birch pollen\n- Fergus\n  - Phone: 555-0117\n  - Birthday: June 19\n  - Met at: bowling league\n- Gonzalo\n  - Met at: mosque potluck\n  - Hobby: woodturning\n  - Favorite food: barbecue ribs\n- Ruben\n  - Favorite food: smoked brisket\n  - Allergic to: mold\n  - Works as: pharmacy technician\n- Bashir\n  - Lives in: El Paso\n  - Phone: 555-0109\n- Mehmet\n  - Allergic to: aspirin\n  - Birthday: September 19\n  - Met at: dog park\n  - Hobby: crossword puzzles\n- Mekdes\n  - Works as: wedding photographer\n  - Favorite food: matzo ball soup\n  - Allergic to: fragrance\n- Tanisha\n  - Lives in: Duluth\n  - Phone: 555-0118\n  - Works as: air traffic controller\n  - Birthday: May 27\n- Harish\n  - Hobby: tabletop role-playing games\n  - Birthday: January 22\n  - Works as: HVAC installer\n  - Allergic to: strawberries\n- Floyd\n  - Met at: Army basic training\n  - Allergic to: red food dye\n- Bogdan\n  - Allergic to: kiwi\n  - Met at: community garden plot\n  - Hobby: birdwatching\n  - Favorite food: fried catfish\n- Irving\n  - Birthday: October 31\n  - Lives in: Tallahassee\n- Chayton\n  - Allergic to: sesame\n  - Met at: pottery class\n- Kazimierz\n  - Hobby: karaoke\n  - Favorite food: spam musubi\n  - Allergic to: ibuprofen\n- Tamara\n  - Favorite food: pupusas\n  - Allergic to: sulfa drugs\n  - Birthday: June 21\n  - Hobby: home brewing",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n## Radar\n- Food: grain-free salmon kibble\n- Sitter: upstairs tenant\n- Vet: Cedar Ridge Large and Small Animal\n- Last checkup: 2026-09-14\n\n## Smokey\n- Birthday: December 16\n- Kind: pygmy goat\n\n## Yeti\n- Kind: chihuahua\n- Birthday: July 16\n- Age: 12\n\n## Zucchini\n- Birthday: June 4\n- Favorite spot: dog bed in the office\n- Sitter: sister who lives nearby\n- Food: romaine and carrot tops\n\n## Wasabi\n- Last checkup: 2027-01-10\n- Food: turkey stew topper\n- Vet: Dr. Petrov at Northgate",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n- black-eyed Susans\n  - Trouble: refuses to bloom\n  - Watering: when the pot feels light\n  - Location: rooftop container garden\n  - Got it from: grocery store checkout\n- okra\n  - Trouble: rust spots\n  - Last repotted: 2026-08-21\n  - Got it from: school fundraiser\n- desert willow\n  - Next feeding: 2028-04-10\n  - Trouble: Japanese beetles\n  - Last repotted: 2027-04-01\n  - Watering: deep soak every Friday\n- milkweed\n  - Trouble: leans toward the light\n  - Got it from: rescued from the curb\n  - Pot: cinder block cavity\n- prickly pear\n  - Watering: half a cup every five days\n  - Trouble: sunscald\n  - Paid: $15.49\n- dwarf apple tree\n  - Got it from: seed packet from the food co-op\n  - Next feeding: 2028-01-29\n  - Trouble: blossom end rot\n  - Watering: sprinkler zone four\n- sage\n  - Pot: fabric grow bag\n  - Trouble: bolting early\n- sunflowers\n  - Pot: mounted on cork bark\n  - Trouble: leggy stems\n- camellia\n  - Last repotted: 2027-07-14\n  - Location: office desk\n  - Watering: when the top inch is dry\n  - Next feeding: 2028-10-10\n- brown turkey fig\n  - Paid: $130.49\n  - Watering: none from November to March\n- zinnias\n  - Trouble: mealybugs\n  - Location: kitchen windowsill\n- Japanese maple\n  - Location: living room mantel\n  - Got it from: grandmother's yard\n  - Watering: overhead spray before breakfast\n- crape myrtle\n  - Paid: $7.50\n  - Next feeding: 2028-02-25\n- marigolds\n  - Location: trellis on the garage wall\n  - Got it from: friend's wedding favor\n  - Next feeding: 2028-05-23\n  - Paid: $31.50\n- garlic chives\n  - Watering: evening can of water at the roots\n  - Trouble: slugs\n  - Next feeding: 2028-02-18\n  - Got it from: neighbor who was moving",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2027-09-16 | reading under a blanket | 17 |\n| 2027-09-18 | reread of a favorite part | 55 |\n| 2027-09-19 | reading under a blanket | 81 |\n| 2027-09-19 | reading on my break | 13 |\n| 2027-09-19 | dent in the paperback | 75 |\n| 2027-09-19 | reading under a blanket | 49 |\n| 2027-09-19 | reading on the bus | 47 |\n| 2027-09-20 | introduction and preface | 93 |\n| 2027-09-20 | prologue and first chapter | 32 |\n| 2027-09-22 | catch-up on the library loan | 100 |\n| 2027-09-23 | bit of the current novel | 106 |\n| 2027-09-24 | morning reading with coffee | 23 |\n| 2027-09-26 | bit of the current novel | 112 |\n| 2027-09-27 | reading under a blanket | 45 |\n| 2027-09-29 | rainy afternoon reading | 43 |\n| 2027-09-29 | another chapter down | 21 |\n| 2027-09-30 | reading under a blanket | 73 |",
+  "restaurants.md": "# Restaurants\nPlaces I eat out, with notes on each.\n\n- Buttermilk Junction\n  - Cuisine: Filipino\n  - Ask for: window seat facing the river\n  - Good for: out-of-town guests\n  - Usual order: prime rib on Saturday\n- Arepa Avenue\n  - Phone: 555-0136\n  - Usual order: lumpia and pancit\n  - Cuisine: Nigerian\n  - Location: reservation trading post\n- Harvest Moon Vegan Deli\n  - Usual order: mutton stew and frybread\n  - Good for: graduation parties\n  - Typical bill: $164.00\n- Lemongrass Porch\n  - Last visit: 2027-08-18\n  - Location: corner of Ninth and Alder\n  - Cuisine: Cantonese\n- Frybread Stand\n  - Typical bill: $57.49\n  - Good for: team outings\n- Casbah Corner\n  - Typical bill: $64.99\n  - Cuisine: Texas barbecue\n  - Phone: 555-0114\n- Copper Ladle\n  - Usual order: bibimbap in the stone bowl\n  - Ask for: standing ledge by the door\n  - Location: historic square downtown\n  - Cuisine: Venezuelan",
+  "sleep-log.md": "# Sleep log\nHow I slept each night and for how long.\n\n- 2027-09-27 1:45 PM: up too late again, 6.5 hr\n- 2027-09-27 6:50 PM: usual bedtime, 8.5 hr\n- 2027-09-28 12:15 PM: fine sleep, 8.0 hr\n- 2027-09-30 12:50 PM: tired in the morning, 6.0 hr\n- 2027-09-30 8:00 PM: tired in the morning, 8.5 hr",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n- [ ] cotton swabs\n- [x] chewing gum\n- [x] lantern\n- [x] sewing kit\n- [ ] flying disc\n- [x] matches\n- [ ] leggings",
+  "weight-log.md": "# Weight log\nMy weight, logged each time I step on the scale.\n\n| Date | Pounds |\n|---|---|\n| 2027-09-11 | 172.1 |\n| 2027-09-13 | 172.9 |\n| 2027-09-14 | 173.3 |\n| 2027-09-16 | 174.1 |\n| 2027-09-17 | 173.9 |\n| 2027-09-18 | 173.5 |\n| 2027-09-19 | 173.9 |\n| 2027-09-20 | 173.9 |\n| 2027-09-21 | 173.9 |\n| 2027-09-23 | 173.9 |\n| 2027-09-24 | 173.9 |\n| 2027-09-25 | 174.3 |\n| 2027-09-27 | 173.7 |\n| 2027-09-29 | 174.1 |\n| 2027-09-30 | 174.9 |",
+  "what-to-cook.md": "# What to cook\nDishes to choose from when planning the week.\n\n- [ ] peanut noodles with chicken\n- [ ] chicken and waffles\n- [x] scrambled eggs and toast\n- [ ] black-eyed peas and ham hocks\n- [ ] tomato basil pasta\n- [ ] sesame noodles with cucumber\n- [ ] pork carnitas bowls\n- [x] tortellini in broth\n- [ ] baked cod with lemon\n- [x] orange chicken with steamed rice\n- [x] roasted vegetable grain bowls\n- [ ] honey mustard chicken tenders\n- [ ] ravioli with brown butter\n- [ ] lemon pepper wings\n- [ ] potato soup with chives\n- [x] penne with vodka sauce\n- [x] baked chicken drumsticks\n- [ ] stuffed acorn squash",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2027-09-25 | noodling around | 75 |\n| 2027-09-25 | bridge section again | 60 |\n| 2027-09-25 | play-along with recordings | 15 |\n| 2027-09-27 | evening practice | 5 |\n| 2027-09-29 | longer weekend practice | 15 |\n| 2027-09-30 | cleanup of the ending | 15 |",
+  "workplace-info.md": "# Workplace Info\nWho approves what, when things are due and where to go.\n\n**Name tags**\nOrdered through the supply clerk\n\n**Company picnic**\nLate summer at the county park\n\n**Softball team**\nSign up with the trainer"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-01T12:02",
+   "block": "dedupe-list",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "dictated",
+   "intent": "The user has noticed that some of their tasks are written down more than once and wants each kept only once. They do not say which ones. They refer to their party (described in words, not by file name).",
+   "include": [
+    [
+     "twice",
+     "duplicate",
+     "double",
+     "more than once"
+    ]
+   ],
+   "avoid": [
+    "party.md"
+   ],
+   "fixed": false,
+   "text": "um so could you go through my party planning list because I'm pretty sure some of the tasks are on there twice and I just want each one on there once you know",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the list holds this only once: borrow extra chairs",
+     "w": 3,
+     "file": "party.md",
+     "has": [
+      "chairs"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "the list holds this only once: carve pumpkins for decorations",
+     "w": 3,
+     "file": "party.md",
+     "has": [
+      "pumpkins"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party.md",
+     "drop": [
+      [
+       "chairs"
+      ],
+      [
+       "pumpkins"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "read party.md"
+    },
+    {
+     "call": "replace party.md 19-19"
+    },
+    {
+     "call": "replace party.md 13-13"
+    },
+    {
+     "echo": "Removed the duplicates from your party: 2027-10-11: borrow extra chairs, 2027-10-17: carve pumpkins for decorations. Each is there once now."
+    }
+   ],
+   "plain": "Some of my tasks are written down twice in my party. Each should be there only once.",
+   "worded": true
+  }
+ ]
+}

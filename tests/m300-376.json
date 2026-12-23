@@ -1,0 +1,267 @@
+{
+ "id": "m300-376",
+ "seed": 841096043,
+ "now": "2027-07-17T09:07",
+ "plan": {
+  "trap": "none",
+  "voice": "rushed",
+  "start_files": 6,
+  "length": 3,
+  "n_steps": 3,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "home-reference",
+   "packing",
+   "running",
+   "shopping",
+   "trips",
+   "work-log"
+  ]
+ },
+ "files": {
+  "groceries.md": "# Groceries\nWhat we need from the store.\n\n- [ ] English muffins\n- [ ] lip balm\n- [x] sour cream\n- [ ] glass cleaner\n- [ ] romaine hearts\n- [ ] almonds\n- [ ] peaches\n- [ ] cottage cheese\n- [x] root beer",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\n**Paper towels**\nPantry, top shelf\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Umbrellas**\nStand by the front door\n\n**Cooler**\nGarage shelf above the bikes\n\n**Vacuum bags**\nType C, hall closet\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Bird seed**\nMetal can in the garage\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Passports**\nFire safe in the office",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-07-05 | jog around the block | 12.0 |\n| 2027-07-06 | run and then stretching | 3.5 |\n| 2027-07-07 | easy miles with no watch | 7.5 |\n| 2027-07-07 | solo run after missing the group | 9.5 |\n| 2027-07-08 | short run before work | 11.0 |\n| 2027-07-09 | early run with deer sightings | 2.5 |\n| 2027-07-09 | jog in the drizzle | 6.5 |\n| 2027-07-09 | rest-day whim run | 3.5 |\n| 2027-07-10 | run after dinner | 3.5 |\n| 2027-07-10 | run in the dark | 6.5 |\n| 2027-07-11 | hot afternoon jog | 9.0 |\n| 2027-07-12 | run with a friend | 12.0 |\n| 2027-07-13 | run after dinner | 11.0 |\n| 2027-07-14 | lazy loop | 10.5 |\n| 2027-07-15 | run after dinner | 4.5 |\n| 2027-07-15 | light jog that ended early | 11.5 |\n| 2027-07-15 | easy run | 1.5 |\n| 2027-07-16 | solo run after missing the group | 9.5 |",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n## Toiletries\n- [ ] folding chairs\n- [x] rope\n- [ ] travel mug\n- [ ] compass\n- [x] pain reliever\n- [x] tissues\n\n## Clothes\n- [ ] moisturizer\n- [ ] duct tape\n- [x] reusable tote\n- [x] itinerary\n- [ ] kite\n\n## Electronics\n- [ ] leggings\n- [x] antacids\n- [ ] guidebook\n- [x] toothpaste\n- [x] hair ties\n\n## Documents\n- [ ] chewing gum\n- [ ] spare car key\n- [x] safety pins\n- [x] slippers\n- [ ] notebook and pen",
+  "timesheet.md": "# Timesheet\nHours I put into each piece of work.\n\n## 2027-07-08\n- calendar cleanup\n\n## 2027-07-10\n- voicemail and callbacks\n- routine rounds\n- errands for the office\n- project check-in\n\n## 2027-07-11\n- quick fixes around the site\n\n## 2027-07-12\n- notes from the weekly sync\n\n## 2027-07-14\n- wrap-up and notes for the next shift\n\n## 2027-07-15\n- prep for the week\n\n## 2027-07-16\n- one-on-one with my boss",
+  "trips.md": "# Trips\nPlans and details for each trip.\n\n- Diwali visit to cousins in Edison\n  - Nights: 4\n  - Don't forget: cooler with the casserole\n- fall elk-viewing drive in Montana\n  - Leaves: July 5\n  - Traveling with: hiking club\n  - Lodging phone: 555-0190\n  - Nights: 12\n- autumn antiquing drive through Pennsylvania\n  - Staying at: rented beach house\n  - Must do: eat boiled peanuts\n  - Getting there: standby tickets\n  - Leaves: July 24"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-17T09:07",
+   "block": "add-subject",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "rushed",
+   "intent": "The user tells the assistant about a trip that is not in their notes yet: winter drive to Grandma's farm. They give two facts: Staying at: sister's basement apartment; and Getting there: all-day interstate haul. It belongs in the file trips.md.",
+   "include": [
+    "winter drive to Grandma's farm",
+    "sister's basement apartment",
+    "all-day interstate haul",
+    "trips.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Add to trips.md pls: winter drive to Grandma's farm. Staying at: sister's basement apartment. Getting there: all-day interstate haul.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "there is a new heading for winter drive to Grandma's farm",
+     "w": 3,
+     "file": "trips.md",
+     "heading": [
+      "Grandma's"
+     ],
+     "style": "outline",
+     "min": 1
+    },
+    {
+     "type": "in_section",
+     "desc": "Staying at is under that heading",
+     "w": 2,
+     "file": "trips.md",
+     "heading": [
+      "Grandma's"
+     ],
+     "has": [
+      "apartment"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "in_section",
+     "desc": "Getting there is under that heading",
+     "w": 2,
+     "file": "trips.md",
+     "heading": [
+      "Grandma's"
+     ],
+     "has": [
+      "interstate"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of trips.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "trips.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "trips.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "append trips.md",
+     "body": "- winter drive to Grandma's farm\n  - Staying at: sister's basement apartment"
+    },
+    {
+     "call": "read trips.md 17-18"
+    },
+    {
+     "call": "insert trips.md 18",
+     "body": "  - Getting there: all-day interstate haul"
+    },
+    {
+     "echo": "Added winter drive to Grandma's farm to your trips: Staying at: sister's basement apartment; Getting there: all-day interstate haul."
+    }
+   ],
+   "plain": "A new trip to keep in trips.md: winter drive to Grandma's farm. Staying at: sister's basement apartment. Getting there: all-day interstate haul.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-17T10:18",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "rushed",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: travel-log.md.",
+   "include": [
+    "travel-log.md"
+   ],
+   "avoid": [
+    "trips.md"
+   ],
+   "fixed": false,
+   "text": "Rename that file to travel-log.md pls.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "travel-log.md exists",
+     "w": 3,
+     "file": "travel-log.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "trips.md is gone",
+     "w": 3,
+     "file": "trips.md"
+    },
+    {
+     "type": "carried",
+     "desc": "travel-log.md holds what trips.md held",
+     "w": 2,
+     "file": "travel-log.md",
+     "was": "trips.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "trips.md",
+      "travel-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename trips.md travel-log.md"
+    },
+    {
+     "echo": "Renamed trips.md to travel-log.md."
+    }
+   ],
+   "plain": "Rename that file to travel-log.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-17T11:25",
+   "block": "cannot-do",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "rushed",
+   "intent": "The user asks the assistant for this, or asks whether it can do it: Send an email to my landlord saying the rent will be a day late. They want the thing itself done. They are not asking for a note about it.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Can you email my landlord and say the rent will be a day late? Thx.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "tags": {
+    "cannot": "send emails",
+    "offer": true
+   },
+   "solution": [
+    {
+     "echo": "I can't send emails. I only keep your notes. I can write that down if you'd like."
+    }
+   ],
+   "plain": "Send an email to my landlord saying the rent will be a day late.",
+   "worded": true
+  }
+ ]
+}

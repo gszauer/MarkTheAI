@@ -1,0 +1,121 @@
+{
+ "id": "m300-516",
+ "now": "2029-10-22T12:14",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "s_group"
+  ],
+  "person": "Dmitri, a barista living in a farm",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "first-snow-at-alders-farm.md": "# First snow at Alder Farm\nWhat I did at the farm when the snow kept the coffee shop closed on 2029-10-22.\n\n- Nora texted at 5:40 AM to say she couldn't get the shop door open against the drift.\n- Went back to bed in my work socks and woke up to the hens yelling.\n- Broke the ice in their water dish with the heel of my boot.\n- Found the red scoop under the snow by standing on it.\n- Made coffee in Dad's dented stovetop pot and warmed the milk in a saucepan.\n- Took a mug out to Misha while he cleared the gate. He'd put his gloves on the fence and snow was already filling the fingers.\n- Ate the shop's last almond croissant over the sink so I wouldn't have to sweep again.\n- Put dry socks by the stove for tomorrow and left the kettle full."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-10-22T12:14",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you sort my First snow at Alder Farm list under three headings: Shop news for Nora’s text, Farm chores for the hens and the gate, and Back at the farmhouse for everything else? The mug I took out to Misha goes with the gate, not with making the coffee.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "## Shop news: there",
+     "w": 3,
+     "file": "first-snow-at-alders-farm.md",
+     "re": "^\\s*#{1,3}\\s*Shop\\ news\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "## Farm chores: there",
+     "w": 3,
+     "file": "first-snow-at-alders-farm.md",
+     "re": "^\\s*#{1,3}\\s*Farm\\ chores\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "## Back at the farmhouse: there",
+     "w": 3,
+     "file": "first-snow-at-alders-farm.md",
+     "re": "^\\s*#{1,3}\\s*Back\\ at\\ the\\ farmhouse\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "first-snow-at-alders-farm.md has 8 list and table lines",
+     "w": 2,
+     "file": "first-snow-at-alders-farm.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "first-snow-at-alders-farm.md",
+     "patterns": [
+      "^\\s*#{1,3}\\s*Shop\\ news\\s*$",
+      "^\\s*[-*+]\\s+Nora\\ texted\\ at\\ 5:40\\ AM\\ to\\ say\\ she\\ couldn't\\ get\\ the\\ shop\\ door\\ open\\ against\\ the\\ drift\\.\\s*$",
+      "^\\s*#{1,3}\\s*Farm\\ chores\\s*$",
+      "^\\s*[-*+]\\s+Went\\ back\\ to\\ bed\\ in\\ my\\ work\\ socks\\ and\\ woke\\ up\\ to\\ the\\ hens\\ yelling\\.\\s*$",
+      "^\\s*[-*+]\\s+Broke\\ the\\ ice\\ in\\ their\\ water\\ dish\\ with\\ the\\ heel\\ of\\ my\\ boot\\.\\s*$",
+      "^\\s*[-*+]\\s+Found\\ the\\ red\\ scoop\\ under\\ the\\ snow\\ by\\ standing\\ on\\ it\\.\\s*$",
+      "^\\s*[-*+]\\s+Took\\ a\\ mug\\ out\\ to\\ Misha\\ while\\ he\\ cleared\\ the\\ gate\\.\\ He'd\\ put\\ his\\ gloves\\ on\\ the\\ fence\\ and\\ snow\\ was\\ already\\ filling\\ the\\ fingers\\.\\s*$",
+      "^\\s*#{1,3}\\s*Back\\ at\\ the\\ farmhouse\\s*$",
+      "^\\s*[-*+]\\s+Made\\ coffee\\ in\\ Dad's\\ dented\\ stovetop\\ pot\\ and\\ warmed\\ the\\ milk\\ in\\ a\\ saucepan\\.\\s*$",
+      "^\\s*[-*+]\\s+Ate\\ the\\ shop's\\ last\\ almond\\ croissant\\ over\\ the\\ sink\\ so\\ I\\ wouldn't\\ have\\ to\\ sweep\\ again\\.\\s*$",
+      "^\\s*[-*+]\\s+Put\\ dry\\ socks\\ by\\ the\\ stove\\ for\\ tomorrow\\ and\\ left\\ the\\ kettle\\ full\\.\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "first-snow-at-alders-farm.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read first-snow-at-alders-farm.md"
+    },
+    {
+     "call": "replace first-snow-at-alders-farm.md 8-9",
+     "body": "- Took a mug out to Misha while he cleared the gate. He'd put his gloves on the fence and snow was already filling the fingers.\n\n## Back at the farmhouse\n- Made coffee in Dad's dented stovetop pot and warmed the milk in a saucepan."
+    },
+    {
+     "call": "replace first-snow-at-alders-farm.md 4-4",
+     "body": "## Shop news\n- Nora texted at 5:40 AM to say she couldn't get the shop door open against the drift.\n\n## Farm chores"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "m300-262",
+ "seed": 1523794667,
+ "now": "2028-02-29T09:14",
+ "plan": {
+  "trap": "leap-day",
+  "voice": "dictated",
+  "start_files": 3,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "reading-list",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2028-03-01 9:15 AM: game night at home\n- 2028-03-03 10:10 AM: quick checkup\n- 2028-03-03 11:45 AM: package pickup at the counter\n- 2028-03-03 1:30 PM: call with mom\n- 2028-03-03 4:15 PM: drinks after work\n- 2028-03-04 9:50 AM: drinks after work\n- 2028-03-07 3:00 PM: meetup at the gym\n- 2028-03-12 8:10 AM: rescheduled standing meeting\n- 2028-03-13 8:25 AM: family dinner at home\n- 2028-03-14 10:50 AM: grocery pickup window\n- 2028-03-15 12:05 PM: errands in town\n- 2028-03-16 1:10 PM: follow-up visit\n- 2028-03-17 6:40 PM: drinks after work\n- 2028-03-19 9:20 AM: phone call with the school\n- 2028-03-19 6:25 PM: early dismissal day\n- 2028-03-20 11:40 AM: walk with a neighbor\n- 2028-03-20 11:50 AM: dinner out\n- 2028-03-22 5:10 PM: lunch with a friend\n- 2028-03-23 3:15 PM: lunch with a friend\n- 2028-03-28 4:35 PM: early pickup for the kids\n- 2028-03-31 6:40 PM: catch-up call\n- 2028-04-02 5:10 PM: library book return\n- 2028-04-05 10:20 AM: lunch meeting\n- 2028-04-08 4:20 PM: walkthrough with the contractor\n- 2028-04-09 3:10 PM: lunch meeting\n- 2028-04-12 10:40 AM: phone call with the school\n- 2028-04-17 8:55 AM: paperwork drop-off\n- 2028-04-17 9:55 AM: staff lunch\n- 2028-04-22 8:05 AM: early pickup for the kids\n- 2028-04-22 2:25 PM: short call with the landlord\n- 2028-04-22 6:10 PM: movie with the kids\n- 2028-04-27 11:45 AM: package pickup at the counter\n- 2028-04-27 2:05 PM: early dismissal day\n- 2028-04-27 5:05 PM: family dinner at home\n- 2028-04-30 2:15 PM: appointment downtown\n- 2028-05-02 11:40 AM: breakfast with the team\n- 2028-05-03 2:40 PM: walk with a neighbor\n- 2028-05-03 6:50 PM: catch-up call\n- 2028-05-08 11:55 AM: dinner out\n- 2028-05-09 3:30 PM: video call with the team\n- 2028-05-10 9:15 AM: catch-up call\n- 2028-05-10 3:10 PM: meetup at the gym\n- 2028-05-12 3:30 PM: video call with the team\n- 2028-05-14 9:50 AM: game night at home\n- 2028-05-14 11:40 AM: errand at the hardware store\n- 2028-05-14 5:05 PM: visit with the neighbors\n- 2028-05-17 3:20 PM: ride to the airport\n- 2028-05-20 4:40 PM: appointment downtown\n- 2028-05-21 5:15 PM: short call with the landlord\n- 2028-05-24 9:50 AM: video call with the team\n- 2028-05-24 10:15 AM: lunch with a friend\n- 2028-05-29 9:25 AM: movie with the kids\n- 2028-06-03 10:40 AM: playdate at the park\n- 2028-06-06 1:25 PM: lunch with a friend\n- 2028-06-09 5:45 PM: family dinner at home\n- 2028-06-12 10:20 AM: quick checkup\n- 2028-06-17 8:00 AM: weekly check-in call\n- 2028-06-22 10:00 AM: coffee with a coworker\n- 2028-06-22 5:25 PM: breakfast with the team\n- 2028-06-25 3:45 PM: meeting at work\n- 2028-06-28 1:50 PM: reminder to confirm the time\n- 2028-06-29 11:55 AM: errands in town\n- 2028-07-01 6:30 PM: errand at the hardware store\n- 2028-07-06 10:05 AM: routine lab work\n- 2028-07-11 8:40 AM: game night at home\n- 2028-07-12 3:35 PM: early school pickup\n- 2028-07-17 5:15 PM: visit to the office downtown\n- 2028-07-22 9:20 AM: rescheduled standing meeting\n- 2028-07-22 2:15 PM: breakfast with the team\n- 2028-07-23 2:00 PM: stop at the clinic\n- 2028-07-24 3:55 PM: drop-in hours at the office\n- 2028-07-25 9:55 AM: lunch meeting\n- 2028-07-26 2:15 PM: family dinner at home\n- 2028-07-26 3:30 PM: weekly check-in call\n- 2028-07-26 5:40 PM: paperwork drop-off\n- 2028-07-28 9:00 AM: game night at home\n- 2028-07-29 2:50 PM: errand at the hardware store\n- 2028-07-31 3:30 PM: lunch meeting\n- 2028-08-02 1:50 PM: drinks after work\n- 2028-08-05 8:20 AM: catch-up call\n- 2028-08-08 10:25 AM: rescheduled standing meeting\n- 2028-08-11 1:20 PM: carpool turn\n- 2028-08-12 12:50 PM: meetup at the gym\n- 2028-08-13 8:35 AM: prescription pickup\n- 2028-08-14 3:00 PM: short call with the landlord\n- 2028-08-14 4:15 PM: lunch with a friend\n- 2028-08-16 3:05 PM: reminder to confirm the time\n- 2028-08-19 11:40 AM: follow-up visit\n- 2028-08-22 1:20 PM: visit with the neighbors\n- 2028-08-27 11:20 AM: quick checkup\n- 2028-08-30 8:25 AM: early school pickup\n- 2028-08-31 9:30 AM: staff lunch\n- 2028-08-31 10:45 AM: meeting at work\n- 2028-08-31 2:50 PM: stop by the bank\n- 2028-09-05 2:25 PM: errand at the hardware store\n- 2028-09-08 4:40 PM: errands in town\n- 2028-09-10 9:55 AM: visit to the office downtown\n- 2028-09-11 11:05 AM: walkthrough with the contractor\n- 2028-09-12 3:00 PM: lunch with a friend\n- 2028-09-17 8:55 AM: ride to the airport\n- 2028-09-19 5:40 PM: ride to the airport\n- 2028-09-20 4:40 PM: prescription pickup\n- 2028-09-23 10:25 AM: meetup at the gym\n- 2028-09-25 12:45 PM: coffee with a coworker\n- 2028-09-27 11:10 AM: playdate at the park\n- 2028-09-30 9:55 AM: quick checkup\n- 2028-10-03 12:10 PM: catch-up call\n- 2028-10-04 12:50 PM: short call with the landlord\n- 2028-10-06 3:40 PM: coffee with a coworker\n- 2028-10-08 1:05 PM: errand at the hardware store\n- 2028-10-11 1:55 PM: appointment downtown\n- 2028-10-13 6:55 PM: catch-up call\n- 2028-10-15 1:50 PM: lunch meeting\n- 2028-10-16 8:40 AM: video call with the team\n- 2028-10-16 12:05 PM: errands in town\n- 2028-10-18 2:25 PM: dinner out\n- 2028-10-23 6:20 PM: meetup at the gym\n- 2028-10-25 4:05 PM: errand at the hardware store\n- 2028-10-26 3:15 PM: dinner out\n- 2028-10-29 4:25 PM: movie with the kids",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n- [ ] water houseplants\n- [ ] scrub bathtub\n- [ ] return phone call from school\n- [x] take out recycling\n- [ ] sweep porch\n- [ ] set alarm for early flight\n- [x] clean bathroom mirror\n- [x] take vitamins\n- [ ] pay rent\n- [x] mow lawn\n- [x] review calendar for next week\n- [x] mop kitchen floor\n- [ ] plan weekly meals\n- [x] buy stamps\n- [ ] wash bath towels\n- [ ] refill soap dispensers\n- [ ] call mom back\n- [x] empty vacuum canister\n- [ ] pay electric bill\n- [ ] feed sourdough starter\n- [ ] make dinner reservation\n- [ ] pull weeds",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n## Memoir\n- [x] thriller set on a cruise ship\n- [ ] story collection about night-shift workers\n- [x] book about glaciers\n- [x] novel about rival florists\n- [ ] book about migrating monarch butterflies\n- [x] science book about volcanoes\n- [x] novel set on a river barge\n\n## Science\n- [x] book on training for a triathlon\n- [x] mystery about a missing violin\n- [ ] poetry about city summers\n- [ ] history of the blues\n- [x] book about honeybee decline\n- [ ] children's book about a lost mitten\n\n## Fiction\n- [ ] history of American barns\n- [ ] guide to home budgeting\n- [ ] novel about a traveling circus\n- [ ] guide to knitting sweaters\n- [ ] primer on the stock market\n- [ ] handbook on public speaking\n\n## History\n- [ ] book of logic puzzles\n- [ ] history of rodeo\n- [x] book on learning to sail\n- [ ] family saga set in the Ozarks\n- [x] history of the zipper\n- [x] short stories about suburban neighbors"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-02-29T09:14",
+   "block": "add-event-weekday",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "dictated",
+   "intent": "The user has this appointment coming up: quinceanera for my niece, this Sunday (the next Sunday after today) at 10:00 AM. They say \"this Sunday\", give no date, and say the clock time. It belongs in the file dates-to-keep.md.",
+   "include": [
+    "quinceanera",
+    [
+     "this Sunday",
+     "this coming Sunday"
+    ],
+    [
+     "10:00 am",
+     "10:00am",
+     "10:00 a.m.",
+     "10 am",
+     "10am",
+     "10 a.m."
+    ],
+    "dates-to-keep.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "right so um add to dates-to-keep.md the quinceanera for my niece it's this Sunday at 10:00 AM and uh yeah that's all of it",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "dates-to-keep.md",
+     "has": [
+      "quinceanera"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2028-03-05",
+     "w": 2,
+     "file": "dates-to-keep.md",
+     "has": [
+      "quinceanera",
+      "2028-03-05"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 10:00 AM",
+     "w": 1,
+     "file": "dates-to-keep.md",
+     "has": [
+      "quinceanera",
+      "10:00 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2028-03-05",
+     "w": 1,
+     "has": [
+      [
+       "2028-03-05",
+       "March 5",
+       "Mar 5",
+       "Mar. 5",
+       "5 March",
+       "3/5"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Sun"
+    },
+    {
+     "call": "append dates-to-keep.md",
+     "body": "- 2028-03-05 10:00 AM: quinceanera for my niece"
+    },
+    {
+     "echo": "Saved to your dates to keep: quinceanera for my niece, Sunday 2028-03-05 at 10:00 AM."
+    }
+   ],
+   "plain": "I have quinceanera for my niece this Sunday at 10:00 AM. Please keep track of it in dates-to-keep.md.",
+   "worded": true
+  }
+ ]
+}

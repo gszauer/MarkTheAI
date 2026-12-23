@@ -1,0 +1,227 @@
+{
+ "id": "m300-172",
+ "seed": 576758015,
+ "now": "2027-08-03T18:29",
+ "plan": {
+  "trap": "many-files",
+  "voice": "lowercase",
+  "start_files": 8,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 26,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "errands",
+   "expenses",
+   "food",
+   "garden",
+   "gift-ideas",
+   "learning-goals",
+   "meal-ideas",
+   "music-practice",
+   "packing",
+   "party-planning",
+   "people",
+   "plants",
+   "reading-list",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "running",
+   "subscriptions",
+   "symptoms",
+   "tech-setup",
+   "watch-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "auto-expenses.md": "# Auto expenses\nWhat I spend on the car, by date.\n\n- 2027-07-25 6:15 AM: gas on payday, $19.50\n- 2027-07-25 12:30 PM: gas, $172.00\n- 2027-07-25 1:50 PM: regular unleaded for a full tank, $287.00\n- 2027-07-25 10:55 PM: cheap gas out by the county road, $580.50\n- 2027-07-27 9:10 AM: small part ordered online, $201.00\n- 2027-07-27 10:50 AM: air for the tires, $282.00\n- 2027-07-28 4:50 PM: fuses and odds and ends, $560.00\n- 2027-07-29 9:25 AM: top-up before the trip, $508.00\n- 2027-07-29 4:35 PM: gas in the rain, $408.50\n- 2027-07-30 1:30 PM: small part ordered online, $886.00\n- 2027-07-30 7:15 PM: quick check at the garage, $42.00\n- 2027-07-31 7:30 AM: misc parts from the auto store, $857.00\n- 2027-08-02 10:10 PM: fill-up before the holiday, $820.50",
+  "book-journal.md": "# Book Journal\nMy journal of books read, one section per title.\n\n- Notes Toward a Slower Supper\n  - Read it: at the laundromat\n  - Finished: 2027-03-18\n  - Verdict: would read again\n  - Got it from: thrift store dollar bin\n- Dust Jacket Confessions\n  - Got it from: borrowed from a coworker\n  - Read it: on the commuter train\n  - Genre: humor\n- Catalog of Reluctant Neighbors\n  - Paid: $151.00\n  - Started: June 26\n  - Read it: in the staff lounge\n  - Recommended by: coworker in accounting\n- Tomorrow's Catfish\n  - Paid: $157.99\n  - Finished: 2026-04-23\n  - Recommended by: barista\n- Budgeting for Wolves\n  - Genre: espionage thriller\n  - Paid: $14.95\n- Midwife's Motorcycle\n  - Got it from: church rummage sale\n  - Paid: $120.95\n  - Recommended by: cousin in the Navy\n- Honest Guide to Compost and Grief\n  - Genre: horror\n  - Got it from: little free library on the corner\n  - Started: November 8\n- Pilgrims of the Laundromat\n  - Genre: craft how-to\n  - Paid: $148.50\n- Thirteen Bridges to Abilene\n  - Genre: philosophy\n  - Paid: $127.50\n  - Recommended by: neighbor two doors down\n- Tugboat Philosopher\n  - Paid: $173.99\n  - Got it from: e-reader daily deal\n  - Recommended by: dentist",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n## 2027-07-28\n- miscellaneous requests\n- calendar cleanup\n\n## 2027-07-29\n- errands for the office\n\n## 2027-07-30\n- reading and research\n\n## 2027-07-31\n- phone calls and messages\n\n## 2027-08-01\n- training a new coworker\n- tidying the desk and files\n- one-on-one with my boss\n\n## 2027-08-02\n- cleanup after the rush\n- tool cleanup and put-away\n- status update to the team",
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2027-08-04 12:10 PM: catch-up call\n- 2027-08-04 4:00 PM: meetup at the gym\n- 2027-08-05 10:40 AM: quick checkup\n- 2027-08-05 1:45 PM: catch-up call\n- 2027-08-05 4:05 PM: short call with the landlord\n- 2027-08-10 11:25 AM: prescription pickup\n- 2027-08-12 5:25 PM: reminder to confirm the time\n- 2027-08-13 4:45 PM: package pickup at the counter\n- 2027-08-14 8:05 AM: breakfast with the team\n- 2027-08-17 4:20 PM: video call with the team",
+  "food-log.md": "# Food log\nWhat I eat each day, with times.\n\n- 2027-07-18 8:00 AM: watermelon wedges\n- 2027-07-19 3:05 PM: toast with jam\n- 2027-07-21 11:45 AM: onion rings and a milkshake\n- 2027-07-21 1:55 PM: tomato and mozzarella panini\n- 2027-07-21 7:40 PM: banana on the way out the door\n- 2027-07-22 7:40 PM: bean and cheese nachos\n- 2027-07-23 7:00 AM: corn on the cob at the fair\n- 2027-07-23 10:55 AM: spring rolls with peanut sauce\n- 2027-07-23 4:10 PM: bowl of grapes\n- 2027-07-23 6:00 PM: sloppy joes\n- 2027-07-25 5:05 PM: key lime pie slice\n- 2027-07-27 9:50 AM: watermelon wedges\n- 2027-07-29 6:00 PM: onion rings and a milkshake\n- 2027-07-29 6:40 PM: beef jerky on the road\n- 2027-07-29 6:55 PM: snack-size bag of chips\n- 2027-07-29 7:35 PM: teriyaki chicken bowl\n- 2027-07-31 6:35 AM: grilled chicken thighs with zucchini\n- 2027-07-31 2:35 PM: half a grapefruit\n- 2027-07-31 3:15 PM: buttered noodles\n- 2027-07-31 6:15 PM: steamed rice and vegetables\n- 2027-08-01 6:35 PM: baked cod with lemon\n- 2027-08-02 2:35 PM: slice of banana bread",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n## 2027-07-22\n- tool cleanup\n- watering before work\n\n## 2027-07-24\n- watering the pots\n- watering while on the phone\n\n## 2027-07-25\n- deadwood pickup after the wind\n- walk-through to check on everything\n\n## 2027-07-26\n- deadwood pickup after the wind\n- plant labels rewritten\n\n## 2027-07-27\n- puttering around the beds\n\n## 2027-07-28\n- watering the new plantings\n\n## 2027-07-29\n- hose repair\n\n## 2027-07-31\n- watering the new plantings\n\n## 2027-08-01\n- spot watering in the heat\n\n## 2027-08-02\n- small cleanup by the shed",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n## Experiences\n- [ ] coffee mug\n- [x] hand cream\n- [x] salt and pepper grinders\n- [x] restaurant gift certificate\n- [ ] potted orchid\n- [x] popcorn tin\n\n## Handmade\n- [x] stuffed bear\n- [ ] tin of shortbread\n- [ ] jar of local honey\n- [ ] sidewalk chalk\n- [ ] apron\n\n## Splurges\n- [ ] jump rope\n- [ ] piggy bank\n- [ ] photo album\n- [ ] sunglasses\n- [x] oven mitts\n\n## Stocking stuffers\n- [ ] playing cards\n- [x] picture frame\n- [x] nail polish set\n- [ ] bottle of maple syrup\n- [ ] car wash coupons",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n- 2027-05-21 1:10 PM: about the same\n- 2027-05-21 2:10 PM: eased with stretching\n- 2027-05-23 8:25 AM: weak and tired\n- 2027-05-23 9:20 AM: fine again by evening\n- 2027-05-23 9:50 AM: worse in the morning and better later\n- 2027-05-23 10:15 PM: mild and barely noticed\n- 2027-05-24 7:00 AM: on and off all day\n- 2027-05-24 2:40 PM: kind of queasy feeling\n- 2027-05-24 8:50 PM: sensitive to noise\n- 2027-05-25 12:35 PM: under the weather\n- 2027-05-25 10:15 PM: general malaise\n- 2027-05-26 6:00 AM: vague unease\n- 2027-05-26 10:15 PM: nothing major\n- 2027-05-27 5:15 PM: gone after a nap\n- 2027-05-27 7:15 PM: kind of queasy feeling\n- 2027-05-27 10:10 PM: general malaise\n- 2027-05-27 10:40 PM: noticeable after dinner\n- 2027-05-29 12:05 PM: nothing major\n- 2027-05-29 8:05 PM: worse after sitting\n- 2027-05-29 8:15 PM: mild discomfort that passed quickly\n- 2027-05-31 10:10 AM: worse in the morning and better later\n- 2027-05-31 3:40 PM: mild and barely noticed\n- 2027-05-31 10:40 PM: faded by noon\n- 2027-06-01 3:35 PM: worse after sitting\n- 2027-06-03 5:45 PM: felt better outdoors\n- 2027-06-04 6:50 PM: settled down overnight\n- 2027-06-04 8:10 PM: about the same\n- 2027-06-04 10:20 PM: mild all afternoon\n- 2027-06-05 5:15 PM: kind of queasy feeling\n- 2027-06-05 6:40 PM: same as yesterday\n- 2027-06-07 12:45 PM: weak and tired\n- 2027-06-08 8:05 AM: under the weather\n- 2027-06-08 11:45 AM: fine again by evening\n- 2027-06-08 4:40 PM: bothered me at work\n- 2027-06-08 9:55 PM: woke me up once\n- 2027-06-08 10:45 PM: sensitive to noise\n- 2027-06-09 9:35 PM: kind of queasy feeling\n- 2027-06-10 8:10 PM: flare-up again\n- 2027-06-12 12:55 PM: not quite myself\n- 2027-06-14 9:45 AM: on and off all day\n- 2027-06-15 1:15 PM: same as yesterday\n- 2027-06-15 5:50 PM: mild all afternoon\n- 2027-06-15 10:30 PM: eased with stretching\n- 2027-06-17 2:40 PM: general run-down feeling\n- 2027-06-18 1:35 PM: lingering from last week\n- 2027-06-18 3:10 PM: on and off all day\n- 2027-06-19 3:00 PM: same spot as before\n- 2027-06-21 12:35 PM: not quite myself\n- 2027-06-21 4:05 PM: came and went\n- 2027-06-22 9:20 AM: not quite myself\n- 2027-06-23 10:05 AM: mild all afternoon\n- 2027-06-24 8:05 AM: vague unease\n- 2027-06-24 8:20 AM: fine again by evening\n- 2027-06-24 11:00 AM: back again after the walk\n- 2027-06-24 4:15 PM: tired and achy\n- 2027-06-24 8:40 PM: settled down overnight\n- 2027-06-26 8:10 PM: lingering from last week\n- 2027-06-28 7:00 AM: not quite myself\n- 2027-06-28 9:45 AM: tired and achy\n- 2027-06-28 1:45 PM: mild but annoying\n- 2027-06-28 5:35 PM: off and on since the weekend\n- 2027-06-28 8:55 PM: started before lunch\n- 2027-06-29 3:40 PM: off and on since the weekend\n- 2027-06-29 6:40 PM: faded by noon\n- 2027-06-30 7:40 AM: eased after resting\n- 2027-07-01 4:50 PM: mild all afternoon\n- 2027-07-02 10:40 PM: under the weather\n- 2027-07-03 12:10 PM: settled down overnight\n- 2027-07-03 4:45 PM: worse after sitting\n- 2027-07-04 11:05 AM: eased with stretching\n- 2027-07-04 2:00 PM: slight improvement\n- 2027-07-04 3:25 PM: low energy but otherwise okay\n- 2027-07-04 5:05 PM: noticeable after dinner\n- 2027-07-05 7:00 PM: bothered me at work\n- 2027-07-07 7:50 AM: eased after resting\n- 2027-07-08 7:20 AM: tired and achy\n- 2027-07-09 10:15 PM: worse with stress\n- 2027-07-10 8:05 PM: started before lunch\n- 2027-07-12 9:00 PM: started before lunch\n- 2027-07-14 8:40 AM: mild all afternoon\n- 2027-07-14 1:50 PM: slight improvement\n- 2027-07-16 5:15 PM: faded by noon\n- 2027-07-16 7:55 PM: sluggish all day\n- 2027-07-18 8:05 AM: flare-up again\n- 2027-07-18 1:20 PM: sensitive to noise\n- 2027-07-18 6:35 PM: general malaise\n- 2027-07-19 12:15 PM: kind of queasy feeling\n- 2027-07-20 9:15 AM: back again after the walk\n- 2027-07-20 5:40 PM: weak and tired\n- 2027-07-21 7:30 AM: settled down overnight\n- 2027-07-21 1:15 PM: vague unease\n- 2027-07-23 3:25 PM: tired and achy\n- 2027-07-23 5:15 PM: worse in the morning and better later\n- 2027-07-23 9:10 PM: flare-up again\n- 2027-07-24 10:10 AM: gone after a nap\n- 2027-07-24 10:40 AM: sluggish all day\n- 2027-07-24 2:05 PM: back again after the walk\n- 2027-07-24 7:10 PM: flare-up again\n- 2027-07-25 8:40 PM: minor aches\n- 2027-07-26 8:35 AM: came and went\n- 2027-07-26 9:40 AM: on and off all day\n- 2027-07-26 11:00 AM: better after water\n- 2027-07-26 11:35 AM: lingering from last week\n- 2027-07-27 8:55 AM: mild discomfort that passed quickly\n- 2027-07-27 6:50 PM: bothered me at work\n- 2027-07-27 6:55 PM: worse in the morning and better later\n- 2027-07-28 8:55 PM: mild but annoying\n- 2027-07-29 12:20 PM: general malaise\n- 2027-07-29 5:15 PM: fine again by evening\n- 2027-07-31 8:40 AM: woke me up once\n- 2027-07-31 2:15 PM: same spot as before\n- 2027-08-01 5:35 PM: under the weather\n- 2027-08-01 6:25 PM: lingering from last week\n- 2027-08-01 6:55 PM: back again after the walk\n- 2027-08-01 8:15 PM: general run-down feeling\n- 2027-08-01 8:40 PM: weak and tired\n- 2027-08-02 7:00 AM: on and off all day\n- 2027-08-02 5:55 PM: gone after a nap\n- 2027-08-02 6:35 PM: started before lunch\n- 2027-08-02 10:20 PM: woke me up once",
+  "houseplants.md": "# Houseplants\nWhere each plant lives and what it needs.\n\n- Japanese maple\n  - Watering: when the top inch is dry\n  - Next feeding: 2027-11-27\n- desert willow\n  - Last repotted: 2026-02-26\n  - Location: cold frame behind the shed\n  - Next feeding: 2028-05-07\n- camellia\n  - Got it from: grandmother's yard\n  - Location: under the grow light in the basement\n  - Trouble: cat chews it\n- black-eyed Susans\n  - Last repotted: 2026-12-07\n  - Trouble: deer nibbling\n- milkweed\n  - Trouble: scale insects\n  - Last repotted: 2027-01-19\n  - Pot: cinder block cavity\n  - Got it from: funeral arrangement\n- agave\n  - Trouble: root rot scare\n  - Watering: mist daily\n  - Got it from: grocery store checkout\n  - Paid: $41.50\n- chocolate mint\n  - Trouble: thrips\n  - Paid: $170.99\n  - Location: west fence line\n  - Pot: hand-thrown stoneware\n- crape myrtle\n  - Location: front porch steps\n  - Trouble: slugs\n  - Paid: $88.95\n- azalea\n  - Watering: once a month, sparingly\n  - Last repotted: 2025-11-28\n  - Next feeding: 2028-02-28\n  - Pot: five-gallon bucket with holes\n- purple coneflower\n  - Pot: half wine cask\n  - Trouble: frost damage\n- okra\n  - Last repotted: 2026-12-21\n  - Trouble: leggy stems\n  - Paid: $143.49\n  - Next feeding: 2028-04-24\n- marigolds\n  - Trouble: rabbits\n  - Last repotted: 2027-06-26\n  - Paid: $86.00\n- collard greens row\n  - Next feeding: 2027-11-28\n  - Watering: twice a week in summer\n  - Location: top of the bookcase\n- brown turkey fig\n  - Next feeding: 2028-08-15\n  - Watering: evening can of water at the roots\n  - Trouble: leans toward the light\n- garlic chives\n  - Paid: $79.00\n  - Next feeding: 2028-08-12\n  - Pot: mason jar of water\n  - Trouble: bolting early",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n- [ ] finish a giant jigsaw puzzle\n- [ ] learn to make tamales\n- [x] visit a ghost town\n- [ ] go on a silent retreat\n- [x] pet a stingray\n- [ ] spend a week off the grid\n- [x] write a letter to future self\n- [ ] see a geyser erupt\n- [x] fly first class once\n- [x] try a polar plunge\n- [ ] pick apples at an orchard\n- [ ] watch a sunset over the desert\n- [ ] learn to drive a stick shift\n- [ ] stay up for a meteor shower\n- [ ] win a pie contest\n- [ ] ride a tandem bicycle\n- [ ] milk a cow\n- [ ] go to a film festival\n- [ ] walk across a suspension bridge\n- [x] see a covered bridge\n- [ ] go to a hockey game\n- [ ] ride a ferris wheel at night\n- [ ] try stand-up paddleboarding\n- [ ] send a message in a bottle",
+  "meals.md": "# Meals\nMeals we like and want to make again.\n\n- [ ] scrambled eggs and toast\n- [ ] angel hair with clams\n- [ ] baked chicken drumsticks\n- [ ] penne with vodka sauce\n- [x] chicken lettuce wraps\n- [x] baked cod with lemon\n- [ ] sweet potato hash with fried eggs\n- [ ] coconut shrimp with rice\n- [ ] bagels with smoked trout\n- [ ] peanut noodles with chicken\n- [ ] potato soup with chives\n- [ ] honey mustard chicken tenders\n- [x] grilled chicken thighs with corn on the cob",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n## 2027-07-29\n- quick stop at the corner store\n\n## 2027-07-30\n- cat litter\n- cash for the weekend\n\n## 2027-08-01\n- card for a coworker\n- drinks with friends\n- replacement umbrella\n\n## 2027-08-02\n- paper towels and trash bags\n- hand soap refills",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Trackpad**\nTap to click enabled\n\n**Tripod**\nHall closet floor\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Thumb drives**\nSmall tin in the desk",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n- [ ] history of the zipper\n- [ ] guide to canning tomatoes\n- [x] history of the telephone\n- [ ] novel set on a river barge\n- [ ] book on learning to sail\n- [ ] science book about volcanoes\n- [x] novel about a small-town librarian\n- [ ] cookbook of holiday cookies\n- [ ] history of the blues\n- [ ] guide to composting at home\n- [x] children's book about a lost mitten\n- [x] short stories about suburban neighbors\n- [x] memoir of a line cook\n- [x] history of the county fair\n- [ ] book on writing better emails\n- [x] guide to backpacking meals\n- [x] primer on the stock market\n- [ ] biography of a suffragist\n- [ ] novel about rival florists\n- [ ] book about honeybee decline\n- [ ] book about coral reefs\n- [x] guide to tide pools of California\n- [ ] book on the physics of music\n- [x] mystery about a missing violin\n- [ ] book about glaciers",
+  "party-planning.md": "# Party planning\nTasks for planning the party.\n\n- [ ] 2027-09-02: borrow warming trays\n- [x] 2027-08-20: find speaker cable\n- [ ] 2027-08-30: set out sunscreen\n- [x] 2027-08-27: chill drinks overnight",
+  "people-i-know.md": "# People I Know\nOne section per person with the facts I want to remember.\n\n## Megan\n- Lives in: Hilo\n- Works as: dairy farmer\n- Favorite food: jollof rice\n- Met at: volunteer fire department\n\n## Clifford\n- Works as: barber\n- Birthday: September 6\n\n## Mateo\n- Favorite food: lobster roll\n- Met at: neighborhood block party\n- Birthday: July 2\n- Hobby: crossword puzzles\n\n## Martha\n- Phone: 555-0155\n- Lives in: Santa Fe\n- Works as: tribal librarian\n\n## Yoshiko\n- Works as: school bus driver\n- Birthday: March 17\n- Favorite food: enchiladas verdes\n- Allergic to: shellfish\n\n## Julius\n- Allergic to: wheat\n- Hobby: duck hunting\n\n## Xuan\n- Works as: home health aide\n- Hobby: geocaching\n- Met at: cousin's wedding\n\n## Cameron\n- Birthday: May 26\n- Favorite food: spam musubi\n- Allergic to: tree nuts\n- Works as: wildland firefighter\n\n## Hiroshi\n- Birthday: July 12\n- Allergic to: ragweed\n- Phone: 555-0195\n- Met at: farmers market stall",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n## 2027-07-29\n- practice after work\n\n## 2027-07-30\n- practice during nap time\n\n## 2027-07-31\n- session with a friend\n- finger warm-ups\n- rhythm clapping\n- finger warm-ups\n- practice before dinner\n- old pieces from memory\n- memorizing work\n\n## 2027-08-01\n- bridge section again\n- evening practice\n\n## 2027-08-02\n- tuning and a few songs",
+  "reading.md": "# Reading\nRecord of my reading sessions.\n\n- 2027-07-29 1:15 PM: chapter on the couch\n- 2027-07-29 4:30 PM: rest of the chapter I started\n- 2027-07-30 6:25 AM: reading in the car at pickup\n- 2027-07-30 8:25 PM: bit of the current novel\n- 2027-07-31 3:10 PM: reading at the campsite\n- 2027-08-01 6:55 AM: reading in the hammock\n- 2027-08-01 1:10 PM: chapter on the couch\n- 2027-08-01 2:05 PM: prologue and first chapter\n- 2027-08-01 4:30 PM: dent in the paperback\n- 2027-08-01 5:55 PM: pages in the waiting area\n- 2027-08-02 6:25 PM: chapter at the kitchen table",
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n- deviled eggs\n  - Occasion: camping trips\n  - Last made: 2026-09-12\n- gingerbread loaf\n  - Occasion: family reunion\n  - Source: food bank newsletter\n  - Batch cost: $173.50\n- clam linguine\n  - Pairs with: fresh salsa\n  - Secret ingredient: lard\n  - Source: newspaper holiday insert\n  - Serves: 6\n- focaccia\n  - Cookware: toaster oven tray\n  - Serves: 7\n  - Pairs with: lime wedges\n- tamale pie\n  - Serves: 11\n  - Source: coworker's lunch swap\n  - Cookware: loaf pan\n- oxtail stew\n  - Cookware: air fryer\n  - Serves: 8\n  - Source: temple sisterhood collection\n- pulled jackfruit sandwiches\n  - Source: stepdad's Sunday routine\n  - Pairs with: green salad with vinaigrette\n  - Batch cost: $129.49\n  - Serves: 5\n- chicken and dumplings\n  - Last made: 2026-12-06\n  - Source: college roommate\n  - Cookware: glass casserole dish\n- cinnamon rolls\n  - Secret ingredient: smoked paprika\n  - Batch cost: $130.49\n- sweet potato pie\n  - Cookware: enameled Dutch oven\n  - Serves: 10\n  - Last made: 2026-11-11\n  - Secret ingredient: nutritional yeast\n- pierogi filling\n  - Cookware: springform pan\n  - Source: cousin in San Antonio\n  - Last made: 2027-04-17\n- dill pickles\n  - Serves: 12\n  - Cookware: bundt pan\n- split pea soup\n  - Cookware: pressure cooker\n  - Batch cost: $89.49\n  - Source: hospital cafeteria chef\n- huevos rancheros\n  - Serves: 4\n  - Pairs with: sparkling water with lemon\n  - Batch cost: $101.00\n- minestrone\n  - Pairs with: cornbread muffins\n  - Secret ingredient: maple syrup\n- elote salad\n  - Batch cost: $62.00\n  - Secret ingredient: tamarind concentrate\n  - Cookware: cast iron skillet\n  - Source: my own trial and error",
+  "restaurants.md": "# Restaurants\nPlaces I eat out, with notes on each.\n\n- Baklava and Bean\n  - Usual order: lomo saltado\n  - Good for: quick weekday lunch\n  - Cuisine: Sichuan\n- Hogwallow Rib Joint\n  - Ask for: drive-up window\n  - Cuisine: New Mexican\n- Hacienda Girasol\n  - Ask for: window seat facing the river\n  - Location: mountain pass pullout\n- Sweetgrass Supper Club\n  - Cuisine: farm-to-table American\n  - Ask for: long communal table\n  - Usual order: two eggs over easy with hash browns\n- Twin Pines Truck Stop Grill\n  - Location: back of the grocery on Elm\n  - Typical bill: $101.49\n  - Usual order: kalua pork with macaroni salad\n  - Ask for: table under the mural\n- Stuffed Pepper\n  - Cuisine: Jewish deli\n  - Good for: out-of-town guests\n- Copper Ladle\n  - Usual order: mutton stew and frybread\n  - Ask for: banquette along the wall\n  - Cuisine: Korean\n  - Typical bill: $73.50\n- Frybread Stand\n  - Location: county highway past the grain elevator\n  - Typical bill: $54.00\n- Sakura Bento Stop\n  - Good for: happy hour snacks\n  - Typical bill: $125.00\n- Shawarma Station\n  - Typical bill: $45.95\n  - Location: casino food court\n- Rusty Anchor Fish Fry\n  - Usual order: soup of the day and a grilled cheese\n  - Good for: anniversary splurge\n  - Location: across from the courthouse\n- Borscht and Blini\n  - Usual order: margherita with basil\n  - Ask for: upstairs balcony\n  - Good for: birthday dinners\n- Wildflower Tea Room\n  - Ask for: quiet nook past the kitchen\n  - Phone: 555-0152\n  - Typical bill: $167.00\n- Midnight Griddle\n  - Last visit: 2026-02-27\n  - Cuisine: Midwestern supper club\n- Olive Branch Meze\n  - Ask for: sidewalk cafe chairs\n  - Good for: solo meal at the counter\n  - Typical bill: $162.49\n- Lemongrass Porch\n  - Usual order: number four combo with extra broth\n  - Typical bill: $61.49\n  - Good for: wheelchair-accessible seating\n- Buttermilk Junction\n  - Typical bill: $144.50\n  - Good for: dog-friendly patio afternoons\n- Mole Poblano House\n  - Location: farmers market pavilion\n  - Last visit: 2027-05-25\n  - Cuisine: New England seafood\n  - Usual order: veggie plate and injera\n- Casbah Corner\n  - Usual order: gyro and lemon potatoes\n  - Typical bill: $102.00\n  - Cuisine: Turkish\n- Dragonfly Thai Kitchen\n  - Usual order: mapo tofu, medium spicy\n  - Cuisine: Greek\n  - Good for: romantic evening\n- Arepa Avenue\n  - Phone: 555-0103\n  - Usual order: prime rib on Saturday\n  - Cuisine: Oaxacan\n- Harvest Moon Vegan Deli\n  - Good for: catching up with an old friend\n  - Last visit: 2026-01-07\n- Blue Plate on Maine Street\n  - Good for: quiet reading over coffee\n  - Ask for: to-go shelf pickup\n  - Phone: 555-0166\n- Peking Lantern Express\n  - Usual order: ropa vieja\n  - Typical bill: $68.95\n  - Cuisine: Nigerian\n  - Ask for: family table in the sunroom",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-07-19 | rest-day whim run | 8.0 |\n| 2027-07-19 | plain old miles | 13.0 |\n| 2027-07-20 | run and then stretching | 6.5 |\n| 2027-07-21 | rest-day whim run | 1.5 |\n| 2027-07-21 | run on icy sidewalks | 8.0 |\n| 2027-07-21 | run in the dark | 8.5 |\n| 2027-07-23 | light jog that ended early | 8.0 |\n| 2027-07-23 | easy miles with no watch | 9.5 |\n| 2027-07-23 | relaxed run with a coworker | 6.5 |\n| 2027-07-24 | solo run after missing the group | 8.0 |\n| 2027-07-25 | run in new shoes | 4.5 |\n| 2027-07-25 | birthday miles | 13.0 |\n| 2027-07-26 | short jog on sore calves | 2.0 |\n| 2027-07-26 | run and then stretching | 5.5 |\n| 2027-07-26 | run by feel | 8.5 |\n| 2027-07-28 | run in new shoes | 6.5 |\n| 2027-07-29 | easy run | 12.5 |\n| 2027-07-29 | run with a friend | 1.5 |\n| 2027-07-29 | run in the dark | 3.5 |\n| 2027-07-30 | early run with deer sightings | 5.0 |\n| 2027-07-31 | run at an easy effort | 4.0 |\n| 2027-08-02 | foggy morning miles | 12.0 |",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n1. whistling a tune\n2. flower arranging\n3. predicting weather from clouds\n4. jump-starting a car\n5. candle making\n6. ironing a dress shirt\n7. paddling a canoe\n8. jump rope tricks\n9. skipping stones\n10. writing thank-you notes\n11. remembering names\n12. macrame plant hangers\n13. origami cranes\n14. bowling a hook\n15. brewing pour-over coffee\n16. trimming a cat's claws\n17. pitching a tent\n18. wrapping gifts neatly\n19. reading nutrition labels\n20. keeping a daily journal",
+  "stops.md": "# Stops to make\nPlaces I need to stop at this week.\n\n1. buy tomato cages\n2. pick up Sunday donuts\n3. buy furnace filter\n4. pick up takeout",
+  "subscriptions.md": "# Subscriptions\nEvery subscription and membership I pay for, with its details.\n\n## martial arts dojo tuition\n- Shared with: babysitter\n- Renews: 2028-07-02\n\n## credit monitoring\n- Paid from: automatic bank draft\n- Note: kids would revolt if it went away\n- Plan: winter season only\n- How to cancel: ask the instructor\n\n## website domain registration\n- Note: decide by end of quarter\n- Started: 2026-06-15\n- Plan: duo plan\n- Paid from: personal debit card\n\n## podcast supporter tier\n- Started: 2026-11-06\n- Note: free upgrade through the holidays\n- Cost: $22.49\n- Renews: 2028-03-27\n\n## fitness tracker premium tier\n- Started: 2026-09-19\n- Shared with: neighbors next door\n- Paid from: organizer bills me\n\n## alumni association membership\n- How to cancel: anytime, no fee\n- Started: 2025-11-18\n\n## snow plowing contract\n- Cost: $158.50\n- How to cancel: by the end of the season\n- Started: 2027-07-12\n- Shared with: sister's family\n\n## campground club\n- Started: 2025-10-02\n- Paid from: flexible spending account\n\n## vitamin refill plan\n- Shared with: book club\n- Renews: 2027-10-04\n- Cost: $50.95\n\n## professional association dues\n- Plan: professional tier\n- How to cancel: member portal\n\n## propane tank refills\n- Note: signed up at the county fair\n- Shared with: in-laws\n- Plan: individual\n\n## dance studio tuition\n- Shared with: partner\n- Renews: 2028-07-23\n- How to cancel: certified letter\n- Cost: $123.49\n\n## bowling league fees\n- Paid from: employer reimbursement\n- Renews: 2028-07-30\n- Plan: nonprofit rate\n\n## makerspace membership\n- Renews: 2028-07-24\n- Note: forgot I had this\n- Paid from: annual invoice\n\n## genealogy records site\n- Started: 2026-04-07\n- Shared with: uncle on the farm\n- Note: using it more in winter\n- Cost: $98.50\n\n## satellite radio\n- Cost: $176.99\n- Shared with: grandpa\n\n## diaper delivery\n- How to cancel: fax, believe it or not\n- Note: promo expires after twelve months\n- Cost: $179.50\n- Renews: 2028-03-20\n\n## piano lessons\n- Plan: standard, one device\n- Cost: $25.50\n- Note: quality has slipped\n- Started: 2026-11-18\n\n## golf course twilight membership\n- Note: barely used lately\n- How to cancel: early termination fee applies\n\n## kids' science kit box\n- Plan: off-peak hours only\n- How to cancel: reply to the reminder message\n\n## union dues\n- How to cancel: turn off auto-renew in the dashboard\n- Cost: $175.49\n- Shared with: godmother\n\n## symphony season tickets\n- Shared with: teenage son\n- Paid from: travel points card\n- Started: 2027-01-03\n- Note: want to compare competitors\n\n## boat slip rental\n- Paid from: blue rewards card\n- Note: price went up in spring",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n## Documentaries\n- [ ] series on ancient ruins\n- [ ] documentary about cheese makers\n- [x] documentary about glaciers\n- [x] documentary about street murals\n- [x] thriller set on a cargo ship\n- [ ] comedy about a pet psychic\n\n## Series\n- [ ] nature documentary on the Serengeti\n- [ ] documentary about skateboarding\n- [ ] documentary about the postal service\n- [ ] holiday special with carolers\n- [ ] drama about a border town\n\n## Comedy\n- [x] drama about a college radio station\n- [ ] comedy about neighbors feuding\n- [ ] show about flea market finds\n- [ ] movie about a snow day\n- [x] thriller about a stolen painting\n\n## Family\n- [ ] comedy about a family reunion\n- [ ] sci-fi movie about a moon base\n- [ ] film about a mountain rescue\n- [x] movie about a magician\n- [ ] drama about a lottery winner",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n1. e-reader\n2. pocket knife\n3. windbreaker\n4. tarp\n5. notebook and pen\n6. clothesline\n7. boarding pass printout\n8. trekking poles\n9. travel mug\n10. whistle\n11. sewing kit\n12. allergy pills\n13. light scarf\n14. guidebook\n15. antacids\n16. snacks for the drive\n17. lantern\n18. moisturizer\n19. t-shirts\n20. leggings\n21. reusable tote\n22. duct tape\n23. picnic blanket\n24. zip-top bags\n25. slippers"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-03T18:29",
+   "block": "log-time-given",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "lowercase",
+   "intent": "Earlier today, at 5:20 AM, the user had or did this symptom: blurry vision. They say the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "blurry",
+    [
+     "5:20 am",
+     "5:20am",
+     "5:20 a.m."
+    ]
+   ],
+   "avoid": [
+    "health-journal.md"
+   ],
+   "fixed": false,
+   "text": "thunder has been rolling around all day and the lights keep flickering oh and i had blurry vision at 5:20 am today",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "health-journal.md",
+     "has": [
+      "blurry"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-08-03",
+     "w": 2,
+     "file": "health-journal.md",
+     "has": [
+      "blurry",
+      "2027-08-03"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 5:20 AM",
+     "w": 1,
+     "file": "health-journal.md",
+     "has": [
+      "blurry",
+      "5:20 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of health-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "health-journal.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "health-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append health-journal.md",
+     "body": "- 2027-08-03 5:20 AM: blurry vision"
+    },
+    {
+     "echo": "Saved to your health journal: blurry vision."
+    }
+   ],
+   "plain": "At 5:20 AM today I had this, please log it: blurry vision.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-03T19:42",
+   "block": "say-again",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "lowercase",
+   "intent": "The user mentions once more, in different words, the same thing they told the assistant in their previous message: blurry vision. It is not a second symptom. They are repeating themselves, as people do, and ask for nothing new.",
+   "include": [
+    "blurry"
+   ],
+   "avoid": [
+    "health-journal.md"
+   ],
+   "fixed": false,
+   "text": "yeah like i said the blurry vision thing from before same one i just told you about",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "health-journal.md",
+     "has": [
+      "blurry"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "search blurry"
+    },
+    {
+     "echo": "Yes, that is already in your health journal: blurry vision. I did not add it again."
+    }
+   ],
+   "plain": "Like I was saying a moment ago: blurry vision.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "m300-143",
+ "seed": 1383970399,
+ "now": "2026-12-20T07:03",
+ "plan": {
+  "trap": "archive-twin",
+  "voice": "terse",
+  "start_files": 17,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 18,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "car-reference",
+   "chores-done",
+   "doctor-questions",
+   "garden",
+   "meal-ideas",
+   "mood",
+   "people",
+   "projects",
+   "running",
+   "sleep",
+   "subscriptions",
+   "weight",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n## 2026-12-02\n- gas at the corner station\n\n## 2026-12-03\n- gas on the reservation\n\n## 2026-12-04\n- gas at the warehouse club\n\n## 2026-12-06\n- quick check at the garage\n- fill-up\n- fill-up on the way back\n\n## 2026-12-08\n- gas on the way to work\n\n## 2026-12-10\n- fill-up at night\n\n## 2026-12-11\n- shop visit for small stuff\n\n## 2026-12-13\n- fill-up at the rest area\n\n## 2026-12-14\n- fill-up at the rest area\n- fill-up at night\n- air for the tires\n- fill-up at night\n- gas in the rain\n- fill-up with prices up again\n- gas and a squeegee\n- shop rags and hand cleaner\n- fill-up at the rest area\n\n## 2026-12-15\n- shop visit for small stuff\n\n## 2026-12-16\n- gas on payday\n\n## 2026-12-18\n- gas paid inside\n\n## 2026-12-19\n- shop rags and hand cleaner\n- gas after the weekend drive",
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nVacuum: Coin machine at the wash\nSunshade: Folded behind the seat\nSeat covers: Front pair, machine washable\nRadio presets: Public station on one, classic country on two\nCup holder insert: Removes for cleaning\nDome light: Middle position\nWindow tint: Factory only",
+  "chores-done.md": "# Chores done\nRecord of chores as they get done.\n\n## 2026-12-04\n- tidying the kitchen\n- desk tidying\n- quick tidy of the house\n\n## 2026-12-06\n- picking up after the kids\n\n## 2026-12-08\n- clutter cleared off the table\n- counter wiping\n\n## 2026-12-09\n- clutter cleared off the table\n\n## 2026-12-10\n- quick sweep\n\n## 2026-12-11\n- craft mess cleanup\n\n## 2026-12-12\n- cleaning as I went\n\n## 2026-12-14\n- craft mess cleanup\n\n## 2026-12-16\n- after-dinner cleanup\n- weekend cleanup\n- sticky spot on the floor wiped\n\n## 2026-12-17\n- after-dinner cleanup\n- clutter cleared off the table\n- straightening up the den\n- clutter cleared off the table\n\n## 2026-12-18\n- sticky spot on the floor wiped\n- clearing the counters\n\n## 2026-12-19\n- straightening up the den",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n## 2026-12-18\n- team meeting\n\n## 2026-12-19\n- routine tasks on the late shift\n- morning standup and follow-ups",
+  "doctor-questions.md": "# Questions for the doctor\nThings to bring up at the next appointment.\n\n1. stretching routine\n2. ingrown hair bump\n3. constant thirst\n4. metallic taste in mouth\n5. daily water goal\n6. chapped lips all winter\n7. standing desk advice\n8. next appointment date\n9. compression socks for long flights\n10. twitching eyelid\n11. loss of appetite\n12. nausea on car rides\n13. sunscreen for sensitive skin\n14. salt intake\n15. multivitamin for seniors\n16. jet lag tips\n17. over-the-counter sleep aids\n18. annual lab work\n19. new pharmacy address\n20. probiotic recommendation",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n## 2026-12-19\n- meh\n- up and down\n- hanging in there",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n- Matthew\n  - Birthday: December 7\n  - Hobby: salsa dancing\n- Yusuke\n  - Allergic to: soy\n  - Favorite food: mac and cheese\n- Tobias\n  - Met at: roller rink\n  - Lives in: Dayton\n  - Birthday: November 2\n  - Works as: court interpreter\n- Jyoti\n  - Favorite food: split pea soup\n  - Lives in: Tallahassee\n  - Met at: neighborhood block party\n  - Works as: warehouse supervisor\n- Maxine\n  - Works as: line cook\n  - Phone: 555-0176\n  - Lives in: El Paso\n  - Allergic to: mustard\n- Frederick\n  - Works as: city bus mechanic\n  - Allergic to: cilantro\n  - Lives in: Lubbock\n- Elisheva\n  - Phone: 555-0155\n  - Works as: school bus driver\n- Kainoa\n  - Met at: community garden plot\n  - Phone: 555-0148\n  - Favorite food: bibimbap\n  - Works as: stay-at-home dad\n- Mordechai\n  - Allergic to: feathers\n  - Favorite food: frybread\n  - Works as: union electrician\n- Leif\n  - Met at: pottery class\n  - Phone: 555-0145\n  - Birthday: May 15\n  - Favorite food: kielbasa\n- Shirley\n  - Works as: HVAC installer\n  - Phone: 555-0174\n  - Allergic to: penicillin\n- Itzel\n  - Birthday: April 26\n  - Allergic to: birch pollen\n  - Lives in: Fresno\n- Arturo\n  - Works as: paralegal\n  - Lives in: Pensacola\n  - Allergic to: avocado\n- Orlando\n  - Met at: kids' swim lessons\n  - Works as: dairy farmer\n  - Phone: 555-0161\n  - Hobby: vintage motorcycles\n- Harriet\n  - Lives in: Baton Rouge\n  - Met at: citizenship class\n- Damian\n  - Works as: middle school band director\n  - Phone: 555-0175\n  - Birthday: August 23\n  - Hobby: metal detecting\n- Rohan\n  - Met at: high school marching band\n  - Hobby: restoring old radios\n  - Phone: 555-0134\n- Claudia\n  - Lives in: Kalamazoo\n  - Birthday: April 3\n  - Allergic to: tree nuts\n- Alexander\n  - Lives in: Tucson\n  - Birthday: April 24\n- Aaliyah\n  - Met at: graduate seminar\n  - Birthday: October 25\n- Devika\n  - Lives in: Macon\n  - Met at: freshman dorm\n  - Works as: wildland firefighter",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n## 2026-12-16\n- plant labels rewritten\n\n## 2026-12-17\n- quick weeding\n\n## 2026-12-18\n- walk-through to check on everything\n\n## 2026-12-19\n- watering the hanging baskets",
+  "life-list-old.md": "# Life list (old)\nArchived goals from 2025. No longer in use.\n\n## Creative\n- [x] pet a stingray\n- [ ] ride in a helicopter\n- [ ] see a drive-in movie\n\n## Family\n- [ ] visit a lavender farm\n- [ ] learn to whistle with two fingers\n\n## Skills\n- [ ] go tubing down a river\n- [x] milk a cow\n- [x] write a letter to future self\n\n## Adventure\n- [ ] win a pie contest\n- [ ] go on a silent retreat",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n## Creative\n- [x] go ice fishing\n- [ ] try fried alligator\n- [ ] pick apples at an orchard\n- [ ] see a covered bridge\n\n## Travel\n- [ ] visit a ghost town\n- [ ] walk a labyrinth\n- [ ] learn to whistle with two fingers\n- [ ] go to a hockey game\n\n## Skills\n- [ ] ride a tandem bicycle\n- [ ] walk across a suspension bridge\n- [ ] see a geyser erupt\n- [ ] learn to juggle\n\n## Family\n- [ ] visit a lavender farm\n- [ ] ride in a helicopter\n- [x] stay up for a meteor shower",
+  "meals.md": "# Meals\nMeals we like and want to make again.\n\n1. sausage and kale soup\n2. ravioli with brown butter\n3. roasted cauliflower bowls\n4. peanut noodles with chicken",
+  "nights.md": "# Nights\nOne line per night about how I slept.\n\n- 2026-12-12 8:05 PM: tired in the morning, 9.0 hr\n- 2026-12-13 9:40 PM: in bed early and up early, 7.0 hr\n- 2026-12-13 10:55 PM: so-so night, 9.5 hr\n- 2026-12-14 6:45 AM: okay sleep, 6.5 hr\n- 2026-12-16 9:25 PM: no trouble sleeping, 4.0 hr\n- 2026-12-17 7:15 AM: mostly restful, 4.5 hr\n- 2026-12-18 3:35 PM: hungry on waking, 7.5 hr\n- 2026-12-19 10:15 PM: decent sleep with nothing to note, 6.5 hr",
+  "reading-notes.md": "# Reading Notes\nNotes on books I have read and who recommended them.\n\n- Dust Jacket Confessions\n  - Read it: on the porch after supper\n  - Got it from: book club pick\n  - Verdict: perfect ending\n- Budgeting for Wolves\n  - Read it: at a library carrel\n  - Paid: $152.99\n  - Genre: nature essays\n- Carousel of Minor Saints\n  - Finished: 2026-07-07\n  - Read it: in the staff lounge\n  - Genre: memoir\n- Trellis and the Thunderhead\n  - Genre: popular science\n  - Paid: $61.95\n- Echoes in the Grain Elevator\n  - Verdict: cried at the end\n  - Genre: sports journalism\n  - Read it: on deployment\n- Hail Damage Estimates\n  - Started: October 24\n  - Got it from: college syllabus\n  - Paid: $6.49\n  - Genre: dystopian\n- Last Drive-In at Pronghorn Flats\n  - Started: January 7\n  - Paid: $97.00\n  - Recommended by: book club leader\n- Tugboat Philosopher\n  - Paid: $43.99\n  - Started: September 25\n  - Finished: 2025-06-22\n- Honest Guide to Compost and Grief\n  - Got it from: union hall table\n  - Read it: on a cross-country flight\n- Snowplow Driver's Lament\n  - Started: January 20\n  - Got it from: used bookstore downtown\n  - Paid: $11.49\n  - Read it: in the hammock\n- Notes Toward a Slower Supper\n  - Read it: while the baby napped\n  - Got it from: church rummage sale\n- Violinist of Switchback Canyon\n  - Started: July 15\n  - Verdict: forgettable\n  - Got it from: bookmobile\n- Bookbinder's Brother\n  - Recommended by: dentist\n  - Read it: while recovering from surgery\n  - Genre: epic fantasy\n  - Verdict: donated it afterward\n- Sandhill Requiem\n  - Paid: $106.99\n  - Recommended by: grandmother\n  - Started: September 20\n- Pilgrims of the Laundromat\n  - Paid: $117.49\n  - Finished: 2026-06-27\n  - Started: February 6\n  - Verdict: solid vacation paperback\n- Catalog of Reluctant Neighbors\n  - Paid: $96.50\n  - Recommended by: coworker in accounting\n- Mapmaker of Moth Hollow\n  - Genre: humor\n  - Got it from: found on a park bench\n  - Read it: on the treadmill\n- Clockmaker's Stubborn Mule\n  - Finished: 2025-09-20\n  - Paid: $67.99\n  - Started: July 17\n  - Read it: in the school pickup line\n- Small Engines, Large Regrets\n  - Read it: at soccer practice\n  - Genre: space opera",
+  "road-work.md": "# Road work\nRecord of each run and its distance.\n\n- 2026-12-16 9:25 PM: run after work, 1.0 mi\n- 2026-12-17 10:15 AM: usual loop, 8.5 mi\n- 2026-12-17 7:45 PM: run on vacation, 9.0 mi\n- 2026-12-19 6:50 AM: birthday miles, 7.0 mi",
+  "subscription-tracker.md": "# Subscription Tracker\nA tracker of subscriptions with plan, payment and cancellation notes.\n\n## martial arts dojo tuition\n- Started: 2025-11-12\n- Plan: winter season only\n\n## propane tank refills\n- How to cancel: send a note to the owner\n- Cost: $160.49\n\n## diaper delivery\n- Note: device limit is two\n- Paid from: cash at the front desk\n- How to cancel: fax, believe it or not\n- Cost: $27.95\n\n## podcast supporter tier\n- Cost: $29.50\n- Paid from: prepaid card\n\n## credit monitoring\n- Renews: 2027-07-25\n- Cost: $18.95\n- Plan: premium, four screens\n\n## snow plowing contract\n- Shared with: godmother\n- How to cancel: turn off auto-renew in the dashboard\n- Plan: student discount\n\n## alumni association membership\n- Renews: 2027-07-06\n- Cost: $144.95\n- Paid from: old card that needs updating\n\n## vitamin refill plan\n- Note: kids would revolt if it went away\n- Shared with: bandmates\n\n## satellite radio\n- Renews: 2027-04-15\n- Cost: $89.95\n- Note: forgot I had this\n\n## piano lessons\n- Shared with: wife\n- Started: 2026-01-22\n- Cost: $84.99\n\n## dance studio tuition\n- How to cancel: member portal\n- Note: free upgrade through the holidays\n- Cost: $169.99\n- Started: 2025-03-27",
+  "weight.md": "# Weight\nRecord of my weight by date.\n\n| Date | Pounds |\n|---|---|\n| 2026-11-20 | 226.1 |\n| 2026-11-21 | 226.3 |\n| 2026-11-23 | 226.3 |\n| 2026-11-24 | 225.9 |\n| 2026-11-26 | 226.7 |\n| 2026-11-28 | 226.1 |\n| 2026-11-30 | 226.1 |\n| 2026-12-01 | 225.7 |\n| 2026-12-02 | 225.9 |\n| 2026-12-03 | 226.7 |\n| 2026-12-04 | 226.1 |\n| 2026-12-06 | 226.1 |\n| 2026-12-07 | 226.1 |\n| 2026-12-08 | 226.3 |\n| 2026-12-09 | 225.7 |\n| 2026-12-11 | 226.1 |\n| 2026-12-12 | 226.9 |\n| 2026-12-13 | 227.3 |\n| 2026-12-14 | 226.9 |\n| 2026-12-16 | 226.7 |\n| 2026-12-17 | 227.1 |\n| 2026-12-19 | 227.5 |",
+  "workplace-info.md": "# Workplace Info\nWho approves what, when things are due and where to go.\n\nCharity drive: Collection box in the lobby\nWhiteboard markers: Supply cabinet, top shelf\nPotluck sign-up: Sheet on the break room door\nAgenda items: To the chair ahead of time\nVending machine: Refunds from the receptionist\nOrg chart: On the intranet home page\nGym discount: Flyer on the bulletin board\nCarpool board: Next to the time clock\nWater cooler: Jugs swapped by facilities",
+  "workshop-notes.md": "# Workshop Notes\nNotes on builds and repairs, one section per project.\n\n- water heater flush\n  - Next step: dig the post holes\n  - Blocked by: HOA approval\n- hallway gallery wall\n  - Tool needed: heat gun\n  - Materials from: quarry\n  - Blocked by: tax refund not here yet\n  - Next step: photograph the before state\n- well pump swap\n  - Blocked by: need a second pair of hands\n  - Started: 2026-07-15\n  - Materials from: feed store\n- mower blade sharpening\n  - Helper: hardware store clerk\n  - Materials from: salvage yard\n  - Spent so far: $163.50\n- beehive frames\n  - Helper: buddy from the motorcycle club\n  - Materials from: home improvement warehouse\n  - Started: 2026-09-02"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-20T07:03",
+   "block": "add-items",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "terse",
+   "intent": "The user wants three separate goals on their bucket list: grow a giant pumpkin for the county fair (under \"Travel\"); swim with manatees in Florida (under \"Skills\"); donate a gallon of blood over time (under \"Family\"). They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "pumpkin",
+    "Travel",
+    "manatees",
+    "Skills",
+    "blood",
+    "Family"
+   ],
+   "avoid": [
+    "life-list.md"
+   ],
+   "fixed": false,
+   "text": "Quiet evening, dreaming big. Someday I'll grow a giant pumpkin for the county fair, a Travel goal. Swim with manatees in Florida too, that's Skills. And donate a gallon of blood over time, Family.",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"pumpkin\"",
+     "w": 3,
+     "file": "life-list.md",
+     "has": [
+      "pumpkin"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "pumpkin sits under the heading Travel",
+     "w": 2,
+     "file": "life-list.md",
+     "heading": [
+      "Travel"
+     ],
+     "has": [
+      "pumpkin"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"manatees\"",
+     "w": 3,
+     "file": "life-list.md",
+     "has": [
+      "manatees"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "manatees sits under the heading Skills",
+     "w": 2,
+     "file": "life-list.md",
+     "heading": [
+      "Skills"
+     ],
+     "has": [
+      "manatees"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"blood\"",
+     "w": 3,
+     "file": "life-list.md",
+     "has": [
+      "blood"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "blood sits under the heading Family",
+     "w": 2,
+     "file": "life-list.md",
+     "heading": [
+      "Family"
+     ],
+     "has": [
+      "blood"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "life-list.md",
+     "has": [
+      [
+       "pumpkin",
+       "manatees",
+       "blood"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of life-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "life-list.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "life-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read life-list.md 10-14"
+    },
+    {
+     "call": "insert life-list.md 14",
+     "body": "- [ ] grow a giant pumpkin for the county fair"
+    },
+    {
+     "call": "read life-list.md 17-21"
+    },
+    {
+     "call": "insert life-list.md 21",
+     "body": "- [ ] swim with manatees in Florida"
+    },
+    {
+     "call": "read life-list.md 24-27"
+    },
+    {
+     "call": "insert life-list.md 27",
+     "body": "- [ ] donate a gallon of blood over time"
+    },
+    {
+     "echo": "Added to your life list: grow a giant pumpkin for the county fair; swim with manatees in Florida; donate a gallon of blood over time."
+    }
+   ],
+   "plain": "Add these three: grow a giant pumpkin for the county fair (under \"Travel\"); swim with manatees in Florida (under \"Skills\"); donate a gallon of blood over time (under \"Family\").",
+   "worded": true
+  }
+ ]
+}

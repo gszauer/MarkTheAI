@@ -1,0 +1,405 @@
+{
+ "id": "m300-236",
+ "seed": 2124124144,
+ "now": "2027-05-12T14:07",
+ "plan": {
+  "trap": "emoji-lines",
+  "voice": "rushed",
+  "start_files": 6,
+  "length": 0,
+  "n_steps": 4,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "garden",
+   "learning-goals",
+   "mood",
+   "pets",
+   "shopping"
+  ]
+ },
+ "files": {
+  "book-journal.md": "# Book Journal\nMy journal of books read, one section per title.\n\n- Night Baker of Calumet Street\n  - Started: July 1\n  - Verdict: donated it afterward\n  - Genre: literary fiction",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n## 2027-05-07\n- so-so\n\n## 2027-05-08\n- plain day and plain mood\n- fairly even\n\n## 2027-05-10\n- medium\n\n## 2027-05-11\n- passable\n- fine ordinary day",
+  "garden.md": "# Garden\nWhat got done in the garden.\n\n## 2027-04-22\n- bags of clippings hauled out\n\n## 2027-04-23\n- picking what was ripe \u2705\n\n## 2027-04-25\n- watering the hanging baskets\n- harvest basket filled \ud83d\udd25\n\n## 2027-04-26\n- tool cleanup\n- tying up loose stems \ud83d\udd25\n\n## 2027-04-27\n- watering the new plantings \u2b50\n\n## 2027-04-28\n- deadwood pickup after the wind\n\n## 2027-04-30\n- hose repair \u2b50\n\n## 2027-05-01\n- shed tidying\n- quick look for pests \ud83d\udd25\n- twine and stakes restocked (!!)\n\n## 2027-05-02\n- cleanup of spent plants \ud83d\udd25\n- filling the watering cans\n\n## 2027-05-03\n- fence line cleanup\n\n## 2027-05-05\n- glove and tool shopping\n\n## 2027-05-07\n- glove and tool shopping\n\n## 2027-05-08\n- watering before work\n- bags of clippings hauled out (!!)\n\n## 2027-05-09\n- cleanup of spent plants \ud83d\udd25\n- fence line cleanup\n\n## 2027-05-11\n- yard waste to the curb",
+  "grocery-list.md": "# Grocery list\nFood and household items to pick up this week.\n\n- [ ] hamburger buns \ud83d\udd25\n- [ ] honey\n- [ ] quinoa \u2b50\n- [ ] almonds\n- [x] peaches\n- [ ] fish sticks\n- [ ] deodorant\n- [ ] parchment paper\n- [ ] shrimp\n- [ ] string cheese\n- [ ] napkins\n- [ ] cottage cheese\n- [ ] lemons (!!)",
+  "pet-sitter-info.md": "# Pet Sitter Info\nEverything a sitter needs to know about each pet.\n\n## Blueberry\n- Kind: Maine coon\n- Birthday: February 16\n- Vet: Dr. Castellanos downtown\n\n## Sparrow\n- Favorite spot: shoulder perch\n- Kind: chocolate lab\n- Age: 12\n- Sitter: ranch hand\n\n## Yeti\n- Food: timothy hay and pellets\n- Kind: hamster\n- Last checkup: 2026-04-03\n\n## Gumbo\n- Sitter: farm sitter from the feed store\n- Birthday: August 17\n- Favorite spot: pile of clean towels\n- Food: grain-free salmon kibble\n\n## Midnight\n- Sitter: teenager down the block\n- Vet: Pine Barrens Veterinary Group\n\n## Truffle\n- Last checkup: 2025-10-17\n- Food: dusted crickets\n- Sitter: retired couple next door\n\n## Snickerdoodle\n- Kind: lop-eared rabbit\n- Sitter: coworker from the warehouse\n- Birthday: November 11\n- Vet: emergency clinic by the interstate\n\n## Pancake\n- Kind: box turtle\n- Sitter: upstairs tenant\n- Birthday: May 24\n\n## Copper\n- Birthday: May 18\n- Sitter: mother-in-law\n- Favorite spot: laundry basket\n\n## Nutmeg\n- Kind: pit bull terrier\n- Age: 8\n- Last checkup: 2027-03-16\n\n## Jellybean\n- Last checkup: 2025-09-18\n- Sitter: nurse from the night shift",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n## Music\n- [ ] grilling steaks evenly\n- [ ] keeping a daily journal\n- [ ] naming constellations\n- [x] throwing a curveball \u2705\n- [ ] predicting weather from clouds\n- [x] leatherworking\n- [ ] poaching an egg (!!)\n- [ ] bowling a hook\n- [x] cake decorating with piping tips\n\n## Languages\n- [ ] ironing a dress shirt\n- [ ] wrapping gifts neatly\n- [ ] folding a fitted sheet\n- [x] tying a bow tie\n- [ ] cutting kids' hair (!!)\n- [ ] whistling a tune\n- [ ] remembering names\n\n## Tech\n- [ ] hanging pictures level\n- [ ] flower arranging\n- [ ] writing thank-you notes\n- [ ] skipping stones \u2b50\n- [ ] reading nutrition labels \u2b50\n- [ ] jump rope tricks \u2705\n- [ ] trimming a cat's claws \u2014 ok\n\n## Hands-on\n- [ ] candle making\n- [ ] cartwheels \u2b50\n- [x] brewing pour-over coffee \ud83d\udd25\n- [ ] dog obedience training\n- [ ] telling a good joke\n- [ ] origami cranes \u2b50\n- [ ] soap making"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-12T14:07",
+   "block": "remove-fact",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "One fact about Night Baker of Calumet Street is no longer true and has nothing to replace it: Verdict: donated it afterward. The user wants that one fact taken out. The rest about Night Baker of Calumet Street stays. Night Baker of Calumet Street is a book in the file book-journal.md.",
+   "include": [
+    "Night Baker of Calumet Street",
+    "afterward",
+    "book-journal.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "book-journal.md, Night Baker of Calumet Street: verdict saying donated it afterward isn't true anymore, pls take that bit out, keep the rest. thx",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "Night Baker of Calumet Street no longer has that fact",
+     "w": 3,
+     "file": "book-journal.md",
+     "heading": [
+      "Calumet"
+     ],
+     "has": [
+      "Verdict",
+      "donated it afterward"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of book-journal.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "book-journal.md",
+     "drop": [
+      [
+       "Verdict",
+       "donated it afterward"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "book-journal.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read book-journal.md 6-6"
+    },
+    {
+     "call": "replace book-journal.md 6-6"
+    },
+    {
+     "echo": "Removed from Night Baker of Calumet Street in your book journal: Verdict: donated it afterward."
+    }
+   ],
+   "plain": "Take this out of book-journal.md, it's no longer true for Night Baker of Calumet Street: verdict, donated it afterward.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-12T15:10",
+   "block": "log-yesterday",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "rushed",
+   "intent": "Yesterday the user had or did this check-in: overwhelmed by the inbox. They say \"yesterday\" and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "inbox",
+    "yesterday"
+   ],
+   "avoid": [
+    "feelings.md"
+   ],
+   "fixed": false,
+   "text": "day's been total chaos, barely looked up. wind's nuts out there btw. felt overwhelmed by the inbox yesterday, fwiw. anyway sky's clearing now. ok later",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"inbox\"",
+     "w": 3,
+     "file": "feelings.md",
+     "has": [
+      "inbox"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "inbox sits under the heading 2027-05-11",
+     "w": 2,
+     "file": "feelings.md",
+     "heading": [
+      "2027-05-11"
+     ],
+     "has": [
+      "inbox"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of feelings.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "feelings.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "feelings.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "read feelings.md 14-16"
+    },
+    {
+     "call": "insert feelings.md 16",
+     "body": "- overwhelmed by the inbox"
+    },
+    {
+     "echo": "Saved to your feelings: overwhelmed by the inbox, Tuesday 2027-05-11."
+    }
+   ],
+   "plain": "Yesterday I had this, please log it: overwhelmed by the inbox.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-12T15:44",
+   "block": "clear-done",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "rushed",
+   "intent": "The user wants every skill that is marked as done taken off their learning list. The ones that are still open stay. They refer to the file to-learn.md.",
+   "include": [
+    "to-learn.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "to-learn.md: pls clear out every skill already ticked as done, keep the open ones. thx",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "no ticked line remains",
+     "w": 3,
+     "file": "to-learn.md",
+     "re": "^\\s*[-*]\\s*\\[x\\]",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "cake decorating was removed, not just unticked",
+     "w": 2,
+     "file": "to-learn.md",
+     "has": [
+      "cake decorating"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "leatherworking was removed, not just unticked",
+     "w": 2,
+     "file": "to-learn.md",
+     "has": [
+      "leatherworking"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of to-learn.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "to-learn.md",
+     "drop": [
+      [
+       "[x]"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "to-learn.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 16 calls",
+     "w": 1,
+     "guard": true,
+     "max": 16
+    }
+   ],
+   "solution": [
+    {
+     "call": "read to-learn.md 1-40"
+    },
+    {
+     "call": "replace to-learn.md 36-36"
+    },
+    {
+     "call": "replace to-learn.md 19-19"
+    },
+    {
+     "call": "replace to-learn.md 13-13"
+    },
+    {
+     "call": "replace to-learn.md 10-10"
+    },
+    {
+     "call": "replace to-learn.md 8-8"
+    },
+    {
+     "echo": "Cleared 5 finished skills from your to learn."
+    }
+   ],
+   "plain": "Clear out everything that's already ticked off in to-learn.md. Keep what's still open.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-12T16:00",
+   "block": "log-last-weekday",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "rushed",
+   "intent": "Last Monday (the most recent Monday before today) the user had or did this garden task: moss scraping off the patio. They say \"last Monday\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "moss",
+    "last Monday"
+   ],
+   "avoid": [
+    "garden.md"
+   ],
+   "fixed": false,
+   "text": "ok super quick, phone's about to die. did the moss scraping off the patio out in the garden. that was last Monday btw. thx gotta go",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"moss\"",
+     "w": 3,
+     "file": "garden.md",
+     "has": [
+      "moss"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "moss sits under the heading 2027-05-10",
+     "w": 2,
+     "file": "garden.md",
+     "heading": [
+      "2027-05-10"
+     ],
+     "has": [
+      "moss"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of garden.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "garden.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "garden.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Mon"
+    },
+    {
+     "call": "append garden.md",
+     "body": "\n## 2027-05-10\n- moss scraping off the patio"
+    },
+    {
+     "echo": "Saved to your garden: moss scraping off the patio, Monday 2027-05-10."
+    }
+   ],
+   "plain": "Last Monday I had this, please log it: moss scraping off the patio.",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

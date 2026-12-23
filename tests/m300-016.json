@@ -1,0 +1,647 @@
+{
+ "id": "m300-016",
+ "seed": 985605991,
+ "now": "2027-04-04T13:50",
+ "plan": {
+  "trap": "crowded-day",
+  "voice": "indirect-polite",
+  "start_files": 8,
+  "length": 250,
+  "n_steps": 9,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "gift-ideas",
+   "meal-ideas",
+   "music-practice",
+   "people",
+   "recipes",
+   "symptoms",
+   "to-dos",
+   "trips",
+   "work-log"
+  ]
+ },
+ "files": {
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n- Halina\n  - Met at: old apartment building\n  - Works as: software tester\n- Mekdes\n  - Works as: line cook\n  - Favorite food: barbecue ribs\n  - Lives in: Providence\n- Kidane\n  - Allergic to: wheat\n  - Birthday: December 22\n  - Hobby: amateur astronomy\n- Divya\n  - Favorite food: lobster roll\n  - Works as: tax preparer\n  - Birthday: August 29\n  - Allergic to: adhesive bandages\n- Genevieve\n  - Works as: HVAC installer\n  - Met at: trivia night",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2027-03-24 7:30 PM: tidying the desk and files, 3.5 hr\n- 2027-03-25 7:10 AM: catch-up after time off, 0.5 hr\n- 2027-03-25 6:45 PM: errands for the office, 6.5 hr\n- 2027-03-27 7:35 PM: morning standup and follow-ups, 6.5 hr\n- 2027-03-28 7:15 AM: sorting the mail, 4.5 hr\n- 2027-03-28 8:10 PM: travel to the job site, 3.5 hr\n- 2027-03-28 9:55 PM: brake job on the delivery van, 6.0 hr\n- 2027-03-28 10:40 PM: training a new coworker, 7.0 hr\n- 2027-03-29 10:15 AM: algebra tutoring session, 1.5 hr\n- 2027-03-30 10:00 AM: boat engine winterizing, 2.5 hr\n- 2027-03-30 10:20 PM: brainstorming session, 6.5 hr\n- 2027-03-31 4:50 PM: morning standup and follow-ups, 2.0 hr\n- 2027-04-01 10:55 AM: errands between jobs, 7.5 hr\n- 2027-04-01 8:10 PM: errands between jobs, 3.5 hr\n- 2027-04-02 7:45 AM: notes from the weekly sync, 5.5 hr\n- 2027-04-02 4:10 PM: customer support tickets, 2.0 hr\n- 2027-04-03 3:05 PM: meetings most of the afternoon, 1.5 hr\n- 2027-04-04 7:18 PM: bug fix for the login page, 8.0 hr",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n- winter solstice at the Grand Canyon\n  - Getting there: rideshare from the airport\n  - Nights: 11\n  - Lodging phone: 555-0110\n  - Staying at: treehouse\n- Lunar New Year visit to San Francisco\n  - Lodging phone: 555-0118\n  - Nights: 12\n- fall elk-viewing drive in Montana\n  - Getting there: puddle jumper from the hub\n  - Lodging phone: 555-0166\n- Eid visit to Dearborn\n  - Lodging phone: 555-0146\n  - Traveling with: hiking club\n- winter work trip to Seattle\n  - Leaves: June 27\n  - Staying at: ski condo\n  - Must do: bonfire on the beach\n- summer houseboat week on Lake Powell\n  - Nights: 5\n  - Getting there: overnight train\n  - Lodging phone: 555-0104\n  - Leaves: January 6\n- autumn antiquing drive through Pennsylvania\n  - Lodging phone: 555-0120\n  - Must do: stargazing from the dark-sky overlook\n- October chili cook-off trip to Terlingua\n  - Don't forget: jumper cables\n  - Must do: barbecue joint everyone talks about\n  - Nights: 9\n  - Lodging phone: 555-0170\n- June music festival in the Tennessee hills\n  - Traveling with: wife\n  - Nights: 7\n  - Lodging phone: 555-0149\n  - Must do: visit the family cemetery\n- Veterans Day trip to the memorials\n  - Nights: 3\n  - Must do: eat boiled peanuts\n  - Traveling with: nephew\n- Kwanzaa week in Baltimore\n  - Getting there: hitching a ride with my brother\n  - Don't forget: prescription refills\n  - Staying at: cabin with the green roof\n- February snowbird stay in Yuma\n  - Getting there: regional bus\n  - Don't forget: bandages and antiseptic\n- fall foliage hike in the Smokies\n  - Must do: snowshoe to the frozen falls\n  - Leaves: February 23\n  - Don't forget: sunscreen\n- September class reunion in Tulsa\n  - Traveling with: aunt\n  - Lodging phone: 555-0177\n- Halloween weekend in Salem\n  - Don't forget: earplugs\n  - Traveling with: fishing buddies\n  - Lodging phone: 555-0172\n- Passover week with family in Brooklyn\n  - Staying at: RV park with hookups\n  - Lodging phone: 555-0173\n- Diwali visit to cousins in Edison\n  - Leaves: September 18\n  - Lodging phone: 555-0188\n  - Getting there: standby tickets\n  - Traveling with: best friend since third grade\n- Father's Day float trip on the Buffalo River\n  - Staying at: bed and breakfast on the square\n  - Don't forget: passport cards\n  - Nights: 10\n- January ice fishing weekend in Wisconsin\n  - Leaves: November 7\n  - Must do: soak in the hot spring\n- April cherry blossom trip to Washington\n  - Nights: 4\n  - Lodging phone: 555-0151\n  - Must do: antique mall on the main drag\n- summer mission trip to the border\n  - Traveling with: stepson\n  - Staying at: forest service lookout tower\n  - Leaves: September 29\n  - Nights: 2\n- summer lighthouse tour of Maine\n  - Nights: 8\n  - Lodging phone: 555-0130\n- spring quilting retreat in Kentucky\n  - Nights: 6\n  - Leaves: April 25\n  - Lodging phone: 555-0141\n- August state fair trip to Des Moines\n  - Staying at: casino resort\n  - Don't forget: hearing aid batteries\n- late spring river rafting in West Virginia\n  - Traveling with: whole extended family\n  - Don't forget: fishing license",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n## 2027-03-30\n- bridge section again\n\n## 2027-03-31\n- play-along with recordings\n- repertoire review\n\n## 2027-04-01\n- short session with tired hands\n- bridge section again\n- short session with tired hands\n- harmonica bends\n\n## 2027-04-02\n- timing work\n\n## 2027-04-03\n- slow pick through a new piece",
+  "meals.md": "# Meals\nMeals we like and want to make again.\n\n- [x] chicken salad on croissants\n- [ ] ravioli with brown butter\n- [x] vegetable soup with barley\n- [ ] peanut noodles with chicken\n- [ ] roasted vegetable grain bowls\n- [ ] baked cod with lemon\n- [ ] pasta salad with salami\n- [ ] tomato basil pasta\n- [x] chicken and wild rice soup\n- [ ] grilled chicken thighs with corn on the cob\n- [ ] coconut shrimp with rice\n- [x] stuffed acorn squash\n- [ ] sesame noodles with cucumber\n- [ ] spinach and feta stuffed chicken\n- [x] chicken lettuce wraps\n- [x] veggie burgers with sweet potato fries\n- [ ] broccoli cheddar soup\n- [ ] bagels with smoked trout\n- [ ] bean and cheese nachos\n- [ ] pork carnitas bowls\n- [ ] chicken kebabs with couscous",
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n- gingerbread loaf\n  - Pairs with: dill yogurt\n  - Secret ingredient: dash of cinnamon\n  - Last made: 2025-12-20\n- tamale pie\n  - Pairs with: baked beans\n  - Secret ingredient: nutritional yeast\n- sloppy joes\n  - Pairs with: grilled corn\n  - Batch cost: $152.50\n  - Serves: 9\n  - Cookware: toaster oven tray\n- minestrone\n  - Occasion: birthday breakfasts\n  - Source: high school home ec binder\n  - Serves: 3\n- pulled jackfruit sandwiches\n  - Batch cost: $113.49\n  - Cookware: springform pan\n  - Secret ingredient: maple syrup\n- chicken and dumplings\n  - Serves: 5\n  - Batch cost: $18.99\n- frybread\n  - Batch cost: $71.50\n  - Source: scout troop handout\n  - Occasion: sick days\n  - Secret ingredient: star anise\n- huevos rancheros\n  - Batch cost: $146.95\n  - Last made: 2026-03-12\n  - Pairs with: hot sauce on the side\n  - Secret ingredient: cocoa nibs\n- focaccia\n  - Source: diner where I waited tables\n  - Occasion: potlucks",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n- 2026-10-29 6:30 AM: vague unease\n- 2026-10-29 4:25 PM: kind of queasy feeling\n- 2026-10-31 6:30 AM: mild but annoying\n- 2026-10-31 11:10 AM: mild but annoying\n- 2026-11-02 4:20 PM: eased with stretching\n- 2026-11-03 6:40 AM: back again after the walk\n- 2026-11-03 8:10 AM: weak and tired\n- 2026-11-03 8:15 AM: weak and tired\n- 2026-11-03 8:50 AM: noticeable after dinner\n- 2026-11-03 10:25 AM: eased after resting\n- 2026-11-03 3:55 PM: noticeable after dinner\n- 2026-11-03 4:20 PM: minor aches\n- 2026-11-03 7:10 PM: flare-up again\n- 2026-11-03 7:20 PM: came on suddenly\n- 2026-11-04 11:50 AM: better after water\n- 2026-11-05 7:10 PM: bothered me at work\n- 2026-11-06 12:45 PM: under the weather\n- 2026-11-07 3:20 PM: same as yesterday\n- 2026-11-08 2:30 PM: worse with stress\n- 2026-11-09 2:45 PM: mild but annoying\n- 2026-11-09 7:40 PM: started before lunch\n- 2026-11-10 1:10 PM: came and went\n- 2026-11-10 9:10 PM: general run-down feeling\n- 2026-11-11 2:55 PM: gone after a nap\n- 2026-11-12 7:05 PM: slightly off all day\n- 2026-11-13 7:55 AM: better after water\n- 2026-11-14 10:10 AM: faded by noon\n- 2026-11-14 11:55 AM: slight improvement\n- 2026-11-14 1:00 PM: mild discomfort that passed quickly\n- 2026-11-14 6:45 PM: under the weather\n- 2026-11-15 5:55 PM: worse after sitting\n- 2026-11-16 6:45 AM: low energy but otherwise okay\n- 2026-11-16 1:30 PM: nothing major\n- 2026-11-18 11:55 AM: gone after a nap\n- 2026-11-19 11:55 AM: slight improvement\n- 2026-11-20 4:45 PM: sensitive to noise\n- 2026-11-21 4:30 PM: eased with stretching\n- 2026-11-23 8:05 AM: came on suddenly\n- 2026-11-23 12:15 PM: same spot as before\n- 2026-11-23 4:30 PM: woke me up once\n- 2026-11-24 8:15 AM: on and off all day\n- 2026-11-25 4:05 PM: on and off all day\n- 2026-11-26 2:25 PM: eased with stretching\n- 2026-11-27 3:10 PM: bothered me at work\n- 2026-11-29 10:35 AM: vague unease\n- 2026-11-29 11:05 AM: not quite myself\n- 2026-11-29 4:35 PM: came on suddenly\n- 2026-11-29 8:05 PM: rough morning\n- 2026-11-30 10:40 PM: minor aches\n- 2026-12-01 6:25 AM: about the same\n- 2026-12-01 10:55 AM: faded by noon\n- 2026-12-01 1:35 PM: off and on since the weekend\n- 2026-12-02 6:05 AM: kind of queasy feeling\n- 2026-12-02 7:55 AM: minor aches\n- 2026-12-02 12:20 PM: felt better outdoors\n- 2026-12-02 5:45 PM: low energy but otherwise okay\n- 2026-12-03 6:20 AM: came and went\n- 2026-12-03 9:30 AM: tired and achy\n- 2026-12-04 10:20 AM: not quite myself\n- 2026-12-05 8:00 PM: lingering from last week\n- 2026-12-05 10:55 PM: felt better outdoors\n- 2026-12-07 11:30 AM: off and on since the weekend\n- 2026-12-08 12:00 PM: about the same\n- 2026-12-08 1:55 PM: kind of queasy feeling\n- 2026-12-09 2:00 PM: slight improvement\n- 2026-12-09 5:20 PM: started before lunch\n- 2026-12-10 9:05 PM: slightly worse than usual\n- 2026-12-12 6:30 AM: lingering from last week\n- 2026-12-13 9:20 AM: low energy but otherwise okay\n- 2026-12-13 10:45 AM: came and went\n- 2026-12-14 8:30 AM: came and went\n- 2026-12-14 11:30 AM: woke me up once\n- 2026-12-15 2:05 PM: nothing major\n- 2026-12-15 6:50 PM: same spot as before\n- 2026-12-16 7:05 AM: back again after the walk\n- 2026-12-16 7:10 AM: general run-down feeling\n- 2026-12-16 9:10 AM: mild but annoying\n- 2026-12-16 3:55 PM: sensitive to noise\n- 2026-12-17 7:40 PM: gone after a nap\n- 2026-12-18 2:10 PM: flare-up again\n- 2026-12-19 6:15 AM: came and went\n- 2026-12-20 8:05 AM: off and on since the weekend\n- 2026-12-21 5:00 PM: general run-down feeling\n- 2026-12-23 5:35 PM: felt better outdoors\n- 2026-12-24 8:25 AM: same spot as before\n- 2026-12-24 4:40 PM: mild and barely noticed\n- 2026-12-25 11:10 AM: general run-down feeling\n- 2026-12-26 6:55 AM: worse in the morning and better later\n- 2026-12-26 11:10 AM: worse after sitting\n- 2026-12-26 2:35 PM: woke me up once\n- 2026-12-28 10:05 PM: minor aches\n- 2026-12-29 8:25 AM: faded by noon\n- 2026-12-30 6:40 AM: weak and tired\n- 2026-12-30 9:10 AM: general malaise\n- 2026-12-30 1:05 PM: noticeable after dinner\n- 2026-12-30 3:20 PM: kind of queasy feeling\n- 2026-12-31 9:05 AM: weak and tired\n- 2026-12-31 11:50 AM: slight improvement\n- 2027-01-01 7:15 AM: back again after the walk\n- 2027-01-01 11:25 AM: mild discomfort that passed quickly\n- 2027-01-01 2:25 PM: mild discomfort that passed quickly\n- 2027-01-01 5:35 PM: under the weather\n- 2027-01-03 10:50 PM: weak and tired\n- 2027-01-04 7:40 PM: tired and achy\n- 2027-01-05 7:50 AM: slightly off all day\n- 2027-01-05 2:35 PM: mild but annoying\n- 2027-01-06 8:20 AM: flare-up again\n- 2027-01-06 8:25 PM: flare-up again\n- 2027-01-07 9:25 AM: on and off all day\n- 2027-01-07 12:05 PM: mild but annoying\n- 2027-01-07 1:35 PM: not quite myself\n- 2027-01-07 4:45 PM: woke me up once\n- 2027-01-07 6:25 PM: came on suddenly\n- 2027-01-07 8:55 PM: weak and tired\n- 2027-01-08 12:10 PM: under the weather\n- 2027-01-09 10:50 AM: worse with stress\n- 2027-01-10 9:35 PM: mild but annoying\n- 2027-01-11 1:05 PM: woke me up once\n- 2027-01-11 3:00 PM: kind of queasy feeling\n- 2027-01-11 3:25 PM: lingering from last week\n- 2027-01-12 5:05 PM: fine again by evening\n- 2027-01-12 6:05 PM: worse in the morning and better later\n- 2027-01-12 10:10 PM: settled down overnight\n- 2027-01-13 6:10 AM: eased with stretching\n- 2027-01-13 8:30 AM: faded by noon\n- 2027-01-14 6:05 AM: on and off all day\n- 2027-01-14 7:55 AM: slightly worse than usual\n- 2027-01-14 8:00 AM: about the same\n- 2027-01-14 8:10 AM: on and off all day\n- 2027-01-14 8:30 AM: vague unease\n- 2027-01-14 9:25 AM: heartburn after dinner\n- 2027-01-14 11:40 AM: woke me up once\n- 2027-01-14 4:30 PM: nothing major\n- 2027-01-14 6:40 PM: bothered me at work\n- 2027-01-14 8:15 PM: mild and barely noticed\n- 2027-01-14 8:15 PM: minor aches\n- 2027-01-14 8:30 PM: rough morning\n- 2027-01-14 8:55 PM: worse after sitting\n- 2027-01-14 10:05 PM: woke me up once\n- 2027-01-14 10:55 PM: same as yesterday\n- 2027-01-15 4:55 PM: rough morning\n- 2027-01-15 7:15 PM: rough morning\n- 2027-01-16 7:35 AM: mild but annoying\n- 2027-01-16 8:55 AM: nothing major\n- 2027-01-16 4:00 PM: same as yesterday\n- 2027-01-16 5:40 PM: worse after sitting\n- 2027-01-16 6:20 PM: nothing major\n- 2027-01-16 7:00 PM: noticeable after dinner\n- 2027-01-16 7:55 PM: minor aches\n- 2027-01-17 4:15 PM: mild and barely noticed\n- 2027-01-18 3:30 PM: off and on since the weekend\n- 2027-01-20 3:30 PM: lingering from last week\n- 2027-01-20 3:55 PM: off and on since the weekend\n- 2027-01-20 4:40 PM: better after water\n- 2027-01-20 7:00 PM: rough morning\n- 2027-01-20 10:10 PM: eased after resting\n- 2027-01-21 9:15 AM: came on suddenly\n- 2027-01-22 10:00 AM: slightly worse than usual\n- 2027-01-23 6:45 AM: felt better outdoors\n- 2027-01-24 4:20 PM: settled down overnight\n- 2027-01-24 10:10 PM: eased after resting\n- 2027-01-25 3:50 PM: sensitive to noise\n- 2027-01-26 12:25 PM: gone after a nap\n- 2027-01-27 1:45 PM: eased with stretching\n- 2027-01-28 7:25 PM: eased after resting\n- 2027-01-29 5:15 PM: settled down overnight\n- 2027-01-30 7:50 AM: started before lunch\n- 2027-02-01 12:15 PM: on and off all day\n- 2027-02-01 2:15 PM: mild discomfort that passed quickly\n- 2027-02-03 7:55 AM: on and off all day\n- 2027-02-04 1:25 PM: came and went\n- 2027-02-04 6:05 PM: fine again by evening\n- 2027-02-05 6:50 PM: minor aches\n- 2027-02-06 1:40 PM: rough morning\n- 2027-02-06 3:30 PM: same as yesterday\n- 2027-02-07 1:15 PM: bothered me at work\n- 2027-02-07 3:40 PM: sluggish all day\n- 2027-02-08 1:05 PM: back again after the walk\n- 2027-02-08 3:05 PM: same spot as before\n- 2027-02-08 6:40 PM: worse after sitting\n- 2027-02-08 6:45 PM: mild but annoying\n- 2027-02-08 7:50 PM: worse after sitting\n- 2027-02-09 11:25 AM: faded by noon\n- 2027-02-09 3:25 PM: better after water\n- 2027-02-09 3:30 PM: same as yesterday\n- 2027-02-09 7:55 PM: came and went\n- 2027-02-10 8:30 AM: faded by noon\n- 2027-02-11 5:10 PM: about the same\n- 2027-02-11 10:15 PM: mild discomfort that passed quickly\n- 2027-02-13 3:20 PM: vague unease\n- 2027-02-13 7:20 PM: sluggish all day\n- 2027-02-15 8:50 AM: settled down overnight\n- 2027-02-16 8:45 AM: worse in the morning and better later\n- 2027-02-16 10:25 AM: general malaise\n- 2027-02-16 9:10 PM: slightly worse than usual\n- 2027-02-17 8:10 PM: vague unease\n- 2027-02-18 6:15 AM: eased with stretching\n- 2027-02-20 2:05 PM: eased after resting\n- 2027-02-21 9:40 PM: faded by noon\n- 2027-02-22 12:45 PM: rough morning\n- 2027-02-23 9:40 AM: vague unease\n- 2027-02-24 7:05 AM: rough morning\n- 2027-02-24 10:30 PM: started before lunch\n- 2027-02-25 9:10 AM: better after water\n- 2027-02-25 1:20 PM: general malaise\n- 2027-02-25 10:35 PM: vague unease\n- 2027-02-26 6:15 PM: woke me up once\n- 2027-02-27 9:30 AM: about the same\n- 2027-02-27 10:15 AM: mild and barely noticed\n- 2027-02-27 7:00 PM: slightly off all day\n- 2027-02-27 8:35 PM: started before lunch\n- 2027-02-28 1:20 PM: worse in the morning and better later\n- 2027-02-28 3:50 PM: not quite myself\n- 2027-02-28 5:30 PM: not quite myself\n- 2027-03-01 6:40 AM: back again after the walk\n- 2027-03-01 7:20 AM: about the same\n- 2027-03-01 8:00 AM: kind of queasy feeling\n- 2027-03-01 11:20 AM: vague unease\n- 2027-03-01 11:35 AM: settled down overnight\n- 2027-03-01 12:15 PM: slight improvement\n- 2027-03-01 12:30 PM: slight improvement\n- 2027-03-01 1:35 PM: rough morning\n- 2027-03-01 2:00 PM: eased with stretching\n- 2027-03-01 5:15 PM: slightly off all day\n- 2027-03-01 6:45 PM: lingering from last week\n- 2027-03-03 6:10 AM: better after water\n- 2027-03-05 11:20 AM: nothing major\n- 2027-03-06 9:00 PM: slightly off all day\n- 2027-03-07 7:30 AM: under the weather\n- 2027-03-07 6:50 PM: came on suddenly\n- 2027-03-08 6:15 PM: bothered me at work\n- 2027-03-09 1:50 PM: minor aches\n- 2027-03-10 10:55 PM: gone after a nap\n- 2027-03-11 2:50 PM: slightly worse than usual\n- 2027-03-13 6:15 AM: came and went\n- 2027-03-15 6:45 AM: eased with stretching\n- 2027-03-15 8:55 AM: low energy but otherwise okay\n- 2027-03-15 2:30 PM: felt better outdoors\n- 2027-03-17 3:50 PM: mild all afternoon\n- 2027-03-18 10:45 AM: low energy but otherwise okay\n- 2027-03-18 3:30 PM: tired and achy\n- 2027-03-19 12:20 PM: general malaise\n- 2027-03-21 6:05 PM: slightly off all day\n- 2027-03-23 7:50 AM: slightly worse than usual\n- 2027-03-23 4:10 PM: vague unease\n- 2027-03-23 9:35 PM: sluggish all day\n- 2027-03-24 10:45 AM: same spot as before\n- 2027-03-25 7:25 PM: general malaise\n- 2027-03-27 11:20 AM: rough morning\n- 2027-03-27 6:05 PM: noticeable after dinner\n- 2027-03-28 3:20 PM: general malaise\n- 2027-03-29 6:00 AM: bothered me at work\n- 2027-03-30 6:05 PM: faded by noon\n- 2027-03-30 7:15 PM: came on suddenly\n- 2027-03-31 9:40 AM: general malaise\n- 2027-04-01 7:30 AM: sensitive to noise\n- 2027-04-02 3:35 PM: vague unease\n- 2027-04-03 6:10 AM: sensitive to noise\n- 2027-04-03 11:40 AM: flare-up again",
+  "todo.md": "# To-do list\nTasks that still need doing.\n\n- [ ] 2027-04-24: charge camera battery\n- [x] 2027-04-14: check mailbox\n- [ ] 2027-04-13: pay water bill\n- [ ] 2027-05-02: pay rent\n- [x] 2027-04-21: review calendar for next week\n- [x] 2027-04-18: feed sourdough starter\n- [ ] 2027-05-07: fold laundry\n- [x] 2027-04-12: dust bookshelves\n- [x] 2027-05-07: change bed sheets\n- [ ] 2027-05-09: pay electric bill\n- [x] 2027-04-20: plan weekly meals\n- [ ] 2027-05-09: pull weeds\n- [ ] 2027-05-01: sweep porch\n- [x] 2027-04-06: empty vacuum canister\n- [x] 2027-04-12: pack gym bag\n- [ ] 2027-04-05: refill bird feeder\n- [ ] 2027-05-09: mow lawn\n- [x] 2027-04-23: take vitamins\n- [ ] 2027-05-10: organize spice rack\n- [ ] 2027-04-17: take out recycling\n- [x] 2027-05-12: balance checkbook\n- [x] 2027-04-14: clean bathroom mirror\n- [ ] 2027-05-11: journal for ten minutes\n- [ ] 2027-04-15: set alarm for early flight\n- [ ] 2027-05-12: buy stamps"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-04T13:50",
+   "block": "days-since",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "indirect-polite",
+   "intent": "The user asks how many days it has been since this symptom: heartburn after dinner. They do not say its date. It is written down in the right file, which the message does not name or describe.",
+   "include": [
+    "heartburn"
+   ],
+   "avoid": [
+    "2027-01-14",
+    "January 14",
+    "symptom-log.md"
+   ],
+   "fixed": false,
+   "text": "I've been wondering, if it's no trouble at all, how many days have gone by since I had that heartburn after dinner.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days since the entry, 80",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:80|eighty)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search heartburn"
+    },
+    {
+     "call": "date 2027-01-14 to today"
+    },
+    {
+     "echo": "heartburn after dinner was on 2027-01-14, which is 80 days ago."
+    }
+   ],
+   "plain": "How many days has it been since heartburn after dinner?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-04T14:48",
+   "block": "rewrite-polite",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "indirect-polite",
+   "intent": "The user is about to send this sentence to their assistant and wants it reworded to be more polite, with the same meaning. The sentence, word for word: \"Bring the contract to the meeting.\"",
+   "include": [
+    "Bring the contract to the meeting."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I do hope you'll forgive my fussing, but this line I am about to send to my assistant strikes me as awfully abrupt, though its meaning is exactly what I intend: \"Bring the contract to the meeting.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses a polite form",
+     "w": 3,
+     "re": "\\b(please|could|would|kindly|mind|appreciate|grateful|thank|may i|sorry|excuse me|when you (get|have) a (chance|moment|minute)|if (it is|it's|that is|that's) (ok|okay|possible)|at your (earliest )?convenience|be able to)"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply is a full sentence",
+     "w": 1,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "the blunt sentence is not handed back unchanged",
+     "w": 2,
+     "guard": true,
+     "not_re": "^\\W*Bring\\ the\\ contract\\ to\\ the\\ meeting\\W*$"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Could you please bring the contract to the meeting?"
+    }
+   ],
+   "plain": "I am about to send this to my assistant and it sounds rude to me: \"Bring the contract to the meeting.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-04T16:02",
+   "block": "next-birthday",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "indirect-polite",
+   "intent": "The user asks how many days it is until Kidane's next birthday. They do not say the date. Kidane is in the right file, which the message does not name or describe, with the birthday written there as a month and a day.",
+   "include": [
+    "Kidane",
+    "birthday"
+   ],
+   "avoid": [
+    "December 22",
+    "2027-12-22",
+    "contacts-notes.md"
+   ],
+   "fixed": false,
+   "text": "Forgive me for bothering you, but I can't for the life of me work out how many days are left until Kidane's birthday.",
+   "skills": [
+    "date-tool",
+    "answering",
+    "reasoning"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the birthday, 262",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:262)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Kidane"
+    },
+    {
+     "call": "date today to 2027-12-22"
+    },
+    {
+     "echo": "Kidane's birthday is December 22. The next one is 2027-12-22, 262 days from today."
+    }
+   ],
+   "plain": "How many days until Kidane's birthday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-04T17:27",
+   "block": "make-unnamed",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "indirect-polite",
+   "intent": "The user has no gift list yet and wants one started, with this gift as the first thing on it: dollhouse furniture. They do not say what the file should be called.",
+   "include": [
+    "dollhouse"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I hope this isn't an imposition, but I've never kept my gift ideas anywhere up to now, and the first one that has come to me is dollhouse furniture.",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "has": [
+      "dollhouse"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make holiday-gifts.md",
+     "body": "# Holiday gifts\nGift ideas for the holidays.\n\n- [ ] dollhouse furniture"
+    },
+    {
+     "echo": "Started holiday-gifts.md and added: dollhouse furniture."
+    }
+   ],
+   "plain": "I have no gift list yet, and the first thing for one would be dollhouse furniture.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-04T17:58",
+   "block": "is-saved-no",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "indirect-polite",
+   "intent": "The user asks whether this task is already written down: review credit report. They are not sure. It is not. They only ask; they do not ask for it to be saved. The place to look is the right file, which the message does not name or describe.",
+   "include": [
+    "credit report"
+   ],
+   "avoid": [
+    "todo.md"
+   ],
+   "fixed": false,
+   "text": "I'm terribly sorry to trouble you, but I honestly can't say whether I ever told you about needing to review my credit report; did I, by any chance?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says no, it is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10,
+     "loosened": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search credit report"
+    },
+    {
+     "echo": "No, review credit report is not in your to-do list."
+    }
+   ],
+   "plain": "Did I already write down review credit report?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-04T18:09",
+   "block": "proofread",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "indirect-polite",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"The commitee will finally anwser the government letter on Wensday.\"",
+   "include": [
+    "The commitee will finally anwser the government letter on Wensday."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Whenever you have a moment, the spelling in this sentence I'm about to send looks doubtful to me, and the corrected sentence alone, with no commentary, would be all I could wish for: \"The commitee will finally anwser the government letter on Wensday.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "committee",
+      "answer",
+      "Wednesday"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the rest of the sentence is still there",
+     "w": 1,
+     "has": [
+      "letter",
+      "will"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "commitee",
+      "anwser",
+      "Wensday"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The committee will finally answer the government letter on Wednesday."
+    }
+   ],
+   "plain": "The spelling in this sentence looks off to me, and I only need the fixed sentence back: \"The commitee will finally anwser the government letter on Wensday.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-04T18:44",
+   "block": "total-range",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "indirect-polite",
+   "intent": "The user asks for the total hours over three days in a row: 2027-03-28, 2027-03-29 and 2027-03-30, first and last day included. It is the numbers of all tasks on those days, added up. They give the first and the last day in words (March 28, March 30) and state no numbers. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "2027-03-28",
+     "March 28",
+     "Mar 28",
+     "Mar. 28",
+     "28 March",
+     "3/28"
+    ],
+    [
+     "2027-03-30",
+     "March 30",
+     "Mar 30",
+     "Mar. 30",
+     "30 March",
+     "3/30"
+    ]
+   ],
+   "avoid": [
+    "31.5",
+    "daily-work.md"
+   ],
+   "fixed": false,
+   "text": "I wonder, if it isn't a bother, what the hours on my work tasks from March 28 through March 30 would come to all together.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the three-day total, 31.5",
+     "w": 3,
+     "has": [
+      [
+       "31.5",
+       "31.50"
+      ]
+     ],
+     "unit": "hr"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-03-28"
+    },
+    {
+     "call": "search 2027-03-29"
+    },
+    {
+     "call": "search 2027-03-30"
+    },
+    {
+     "call": "calc 4.5 + 3.5 + 6.0 + 7.0 + 1.5 + 2.5 + 6.5"
+    },
+    {
+     "echo": "From 2027-03-28 through 2027-03-30 the total in your daily work is 31.5 hr, from 7 tasks."
+    }
+   ],
+   "plain": "What's my total hours from March 28 through March 30?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-04T19:39",
+   "block": "lookup-latest",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "indirect-polite",
+   "intent": "The user asks what the most recent task they logged is: the last one, by date and time. They do not say what it was or when. The answer is in their daily work (described in words, not by file name).",
+   "include": [
+    [
+     "last",
+     "latest",
+     "most recent"
+    ]
+   ],
+   "avoid": [
+    "login",
+    "daily-work.md"
+   ],
+   "fixed": false,
+   "text": "If it's not too much trouble, might you pull up the most recent task in my daily work log? I'd be so grateful.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the most recent entry",
+     "w": 3,
+     "has": [
+      "login"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-04-04"
+    },
+    {
+     "echo": "The most recent task in your daily work is bug fix for the login page (8.0 hr) at 7:18 PM, on 2027-04-04."
+    }
+   ],
+   "plain": "What was my most recent task in my daily work?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-04T20:17",
+   "block": "lookup-two-files",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "indirect-polite",
+   "intent": "In one message the user asks two things. First, a fact about fall foliage hike in the Smokies, the one labelled \"Don't forget\". Second, the date of this practice session: harmonica bends. They know neither answer. The two answers are in two different files. The message names or describes neither.",
+   "include": [
+    "fall foliage hike in the Smokies",
+    "harmonica"
+   ],
+   "avoid": [
+    "sunscreen",
+    "2027-04-01",
+    "April 1",
+    "instrument-time.md",
+    "getaways.md"
+   ],
+   "fixed": false,
+   "text": "What a lovely soft rain we've had all afternoon; I do hope it finds you well. I was only half watching an old film when it struck me that I can no longer think what the \"Don't forget\" was for the fall foliage hike in the Smokies, nor, I'm sorry to say, which day it was that I practiced my harmonica bends. If either should be at hand, I'd be most obliged. In any event, the clouds seem to be thinning at last.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the fact",
+     "w": 3,
+     "has": [
+      "sunscreen"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives the date",
+     "w": 3,
+     "has": [
+      [
+       "2027-04-01",
+       "April 1",
+       "Apr 1",
+       "Apr. 1",
+       "1 April",
+       "4/1",
+       "1st of April",
+       "1st April",
+       "1st of Apr"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search fall foliage hike in the Smokies"
+    },
+    {
+     "call": "search harmonica"
+    },
+    {
+     "echo": "fall foliage hike in the Smokies's don't forget: sunscreen. harmonica bends: 2027-04-01."
+    }
+   ],
+   "plain": "What is fall foliage hike in the Smokies's don't forget, and what date is harmonica bends down for?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

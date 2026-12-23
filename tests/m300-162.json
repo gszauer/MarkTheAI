@@ -1,0 +1,113 @@
+{
+ "id": "m300-162",
+ "seed": 1652217626,
+ "now": "2026-12-07T09:29",
+ "plan": {
+  "trap": "no-header-file",
+  "voice": "dictated",
+  "start_files": 13,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "bucket-list",
+   "car-reference",
+   "doctor-questions",
+   "errands",
+   "meal-ideas",
+   "people",
+   "pets",
+   "running",
+   "subscriptions",
+   "symptoms",
+   "trips",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n- Snowplow Driver's Lament\n  - Genre: craft how-to\n  - Got it from: sister's hand-me-down box\n  - Finished: 2026-10-06\n- Trellis and the Thunderhead\n  - Got it from: school book fair\n  - Verdict: cried at the end\n  - Finished: 2025-12-26\n- Clockmaker's Stubborn Mule\n  - Started: February 21\n  - Paid: $136.99\n- Mapmaker of Moth Hollow\n  - Got it from: interlibrary loan\n  - Genre: historical romance\n  - Recommended by: nurse on the ward\n- Carousel of Minor Saints\n  - Paid: $98.50\n  - Verdict: will try the sequel\n  - Recommended by: stranger on the subway\n- Budgeting for Wolves\n  - Got it from: little free library on the corner\n  - Started: December 22\n  - Recommended by: gardening podcast\n  - Paid: $177.49\n- Dust Jacket Confessions\n  - Read it: at a library carrel\n  - Got it from: friend's moving purge\n  - Genre: true crime\n  - Paid: $157.50",
+  "car-facts.md": "# Car Facts\nQuick answers about the car and its maintenance.\n\nFlashlight: Console bin\nBike rack: Hitch mount, 1.25 inch receiver\nTire gauge: Glove compartment\nLicense plate frame: Plain black\nPhone mount: Vent clip, right of the wheel\nBumper sticker: Only the park pass decal\nSeat covers: Front pair, machine washable\nWindow tint: Factory only\nDog hammock: Hooks to the headrests\nHeadlights: Leave on auto\nVacuum: Coin machine at the wash\nRattle: Heat shield, harmless\nUmbrella: Under the passenger seat\nDome light: Middle position",
+  "doctor-questions.md": "# Questions for the doctor\nThings to bring up at the next appointment.\n\n- [x] constant thirst\n- [x] stretching routine\n- [ ] advance directive paperwork\n- [x] caffeine limits\n- [x] diet for high triglycerides\n- [ ] new pharmacy address\n- [ ] motion sickness patches\n- [ ] sore calf after flights\n- [x] itchy scalp\n- [ ] dry eyes from screens\n- [ ] fish oil supplements\n- [ ] blood donor eligibility\n- [ ] trouble swallowing pills\n- [ ] chapped lips all winter\n- [x] probiotic recommendation\n- [x] nausea on car rides\n- [ ] brittle nails\n- [ ] metallic taste in mouth\n- [ ] dandruff shampoo recommendation\n- [x] sore gums\n- [x] safe exercise after sixty\n- [x] over-the-counter sleep aids\n- [ ] annual lab work",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n## 2026-11-27\n- fine again by evening\n\n## 2026-11-28\n- mild but annoying\n\n## 2026-11-29\n- general run-down feeling\n\n## 2026-11-30\n- settled down overnight\n\n## 2026-12-01\n- noticeable after dinner\n- flare-up again\n- gone after a nap\n\n## 2026-12-02\n- same as yesterday\n- rough morning\n\n## 2026-12-03\n- nothing major\n- sluggish all day\n\n## 2026-12-05\n- general run-down feeling\n- rough morning\n- started before lunch\n\n## 2026-12-06\n- mild discomfort that passed quickly",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n- [x] see a drive-in movie\n- [ ] learn to whistle with two fingers\n- [ ] milk a cow\n- [ ] finish a giant jigsaw puzzle\n- [x] learn to make tamales\n- [ ] go tubing down a river\n- [x] walk across a suspension bridge",
+  "meals.md": "1. grilled salmon with asparagus\n2. chicken alfredo\n3. walleye fish fry",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n- 2026-12-05 9:50 AM: run and then stretching, 10.0 mi\n- 2026-12-05 4:05 PM: solo run after missing the group, 3.0 mi\n- 2026-12-05 4:25 PM: birthday miles, 10.0 mi\n- 2026-12-05 8:25 PM: run in new shoes, 3.5 mi\n- 2026-12-06 4:25 PM: light jog that ended early, 3.5 mi",
+  "out-and-about.md": "# Out and about\nPick-ups, drop-offs and other stops.\n\n## Car\n- [ ] pick up ice cream\n- [ ] pick up milk\n- [ ] buy batteries\n\n## Appointments\n- [ ] pick up screws and nails\n- [ ] pick up dog treats\n\n## Bank and mail\n- [x] buy greeting cards\n- [ ] get lawn mower gas\n- [ ] buy cat litter\n\n## Drop off\n- [ ] buy fresh tortillas\n- [ ] pick up takeout",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n## Blueberry\n- Food: lab blocks and sunflower seeds\n- Kind: bearded dragon\n- Last checkup: 2026-05-16\n- Favorite spot: under the porch\n\n## Pistachio\n- Favorite spot: screened lanai\n- Birthday: November 29\n\n## Fennel\n- Birthday: November 27\n- Last checkup: 2025-02-15\n- Age: 7\n- Kind: fancy rat\n\n## Snickerdoodle\n- Last checkup: 2026-09-05\n- Favorite spot: tunnel under the blanket\n\n## Pancake\n- Kind: Maine coon\n- Age: 8\n- Last checkup: 2026-04-20\n- Favorite spot: empty bathtub\n\n## Zucchini\n- Kind: calico kitten\n- Age: 12\n- Last checkup: 2026-01-09\n- Vet: Dr. Lindqvist at Lakeshore\n\n## Whiskers\n- Vet: shelter wellness program\n- Kind: beagle mix\n- Birthday: February 12\n- Food: sensitive stomach formula\n\n## Radar\n- Age: 3\n- Favorite spot: kitchen rug\n- Sitter: best friend from high school\n- Vet: Mesa Verde Vet Care\n\n## Gumbo\n- Favorite spot: closet shelf\n- Kind: backyard hen\n\n## Tugboat\n- Food: grain-free salmon kibble\n- Vet: university teaching hospital\n\n## Nutmeg\n- Food: timothy hay and pellets\n- Last checkup: 2026-05-26\n- Age: 11\n\n## Copper\n- Birthday: June 8\n- Food: sweet potato and venison\n- Sitter: bird club volunteer\n\n## Jellybean\n- Last checkup: 2025-01-20\n- Age: 6\n- Kind: chihuahua\n\n## Sparrow\n- Birthday: February 19\n- Last checkup: 2025-12-09\n- Age: 2\n\n## Smokey\n- Age: 9\n- Kind: retired racing greyhound\n- Sitter: church friend with the minivan\n\n## Comet\n- Food: senior formula dry food\n- Favorite spot: sunny windowsill\n\n## Mango\n- Favorite spot: heating vent in the hallway\n- Age: 4\n\n## Midnight\n- Kind: hedgehog\n- Last checkup: 2026-01-11\n\n## Wasabi\n- Last checkup: 2025-10-24\n- Sitter: upstairs tenant\n- Age: 5\n\n## Pogo\n- Last checkup: 2026-06-27\n- Birthday: October 25\n- Favorite spot: stair landing\n\n## Bagel\n- Birthday: March 20\n- Age: 10\n- Favorite spot: laundry basket\n\n## Socks\n- Birthday: August 12\n- Kind: chocolate lab\n\n## Yeti\n- Last checkup: 2026-10-13\n- Birthday: February 18\n\n## Truffle\n- Food: limited ingredient duck recipe\n- Favorite spot: shoulder perch",
+  "subscription-tracker.md": "# Subscription Tracker\nA tracker of subscriptions with plan, payment and cancellation notes.\n\n- makerspace membership\n  - Paid from: mailed check each month\n  - Renews: 2027-04-28\n  - Plan: corporate rate through work\n  - Cost: $10.95\n- kids' science kit box\n  - Plan: introductory half price\n  - Started: 2025-01-21\n- fitness tracker premium tier\n  - Cost: $64.99\n  - Renews: 2027-03-26\n  - Paid from: gift card balance\n- symphony season tickets\n  - Paid from: roommate fund jar\n  - Shared with: ex, still on the plan\n  - Plan: household of two\n- credit monitoring\n  - Cost: $108.95\n  - Started: 2025-06-02\n  - Shared with: small group from church\n  - Note: device limit is two\n- bowling league fees\n  - Paid from: credit union savings\n  - How to cancel: two weeks before the next shipment\n  - Cost: $155.50\n- golf course twilight membership\n  - Cost: $103.50\n  - Renews: 2027-07-15\n  - Started: 2025-12-22\n  - Shared with: coworker carpool\n- website domain registration\n  - Note: late fee waived once\n  - Started: 2025-03-16\n  - Plan: small box, alternating weeks\n  - Shared with: husband\n- martial arts dojo tuition\n  - Plan: basic with ads\n  - Paid from: dad's card\n- dance studio tuition\n  - How to cancel: retention line, ask for a supervisor\n  - Cost: $6.00\n- propane tank refills\n  - Paid from: airline miles card\n  - Cost: $44.95\n  - Started: 2026-10-14\n  - Renews: 2027-05-11\n- boat slip rental\n  - Note: need to update the card\n  - Cost: $112.95\n- vitamin refill plan\n  - Renews: 2027-01-07\n  - Shared with: in-laws\n  - Cost: $110.00\n- genealogy records site\n  - Note: want to compare competitors\n  - Paid from: flexible spending account\n  - Cost: $117.95\n- alumni association membership\n  - Renews: 2027-04-16\n  - Started: 2026-03-05\n  - Plan: professional tier\n- snow plowing contract\n  - Note: gift from last Christmas\n  - Plan: individual\n- diaper delivery\n  - How to cancel: send a note to the owner\n  - Renews: 2027-05-19\n- union dues\n  - Shared with: nephew at trade school\n  - Plan: standard, one device\n- satellite radio\n  - Cost: $49.49\n  - Note: free upgrade through the holidays\n  - Started: 2026-07-09\n- telehealth membership\n  - Renews: 2027-09-05\n  - Started: 2025-04-25\n  - Shared with: stepmom",
+  "trips.md": "# Trips\nPlans and details for each trip.\n\n- summer mission trip to the border\n  - Staying at: college dorm guest suite\n  - Traveling with: stepson\n  - Leaves: October 26\n- June music festival in the Tennessee hills\n  - Getting there: company car\n  - Leaves: August 1\n- Diwali visit to cousins in Edison\n  - Lodging phone: 555-0105\n  - Getting there: standby tickets\n  - Must do: stargazing from the dark-sky overlook\n  - Leaves: September 29\n- summer lighthouse tour of Maine\n  - Traveling with: wife\n  - Leaves: September 17\n  - Don't forget: spare tire check\n- Halloween weekend in Salem\n  - Leaves: March 14\n  - Nights: 9\n  - Traveling with: church youth group\n- autumn antiquing drive through Pennsylvania\n  - Traveling with: daughter\n  - Leaves: August 10\n- spring quilting retreat in Kentucky\n  - Don't forget: cash for tolls\n  - Must do: catch a minor league game\n  - Nights: 12\n- September class reunion in Tulsa\n  - Nights: 6\n  - Lodging phone: 555-0178\n- Lunar New Year visit to San Francisco\n  - Nights: 5\n  - Lodging phone: 555-0172\n  - Traveling with: kids and the dog\n- February snowbird stay in Yuma\n  - Traveling with: wedding party\n  - Must do: soak in the hot spring\n  - Staying at: houseboat\n  - Don't forget: dog's vaccination papers\n- Veterans Day trip to the memorials\n  - Lodging phone: 555-0109\n  - Nights: 10\n- late spring river rafting in West Virginia\n  - Getting there: red-eye flight with one layover\n  - Must do: antique mall on the main drag\n  - Don't forget: swimsuits\n- August state fair trip to Des Moines\n  - Staying at: in-laws' spare bedroom\n  - Lodging phone: 555-0138\n  - Traveling with: veterans' chapter\n- April cherry blossom trip to Washington\n  - Staying at: cruise ship stateroom\n  - Traveling with: best friend since third grade\n- summer houseboat week on Lake Powell\n  - Traveling with: neighbors\n  - Lodging phone: 555-0162\n  - Leaves: January 15\n- October chili cook-off trip to Terlingua\n  - Lodging phone: 555-0140\n  - Staying at: vacation rental above the bakery\n  - Getting there: regional bus\n- Father's Day float trip on the Buffalo River\n  - Nights: 3\n  - Lodging phone: 555-0136\n  - Getting there: scenic byway route\n- Eid visit to Dearborn\n  - Lodging phone: 555-0153\n  - Nights: 2\n  - Don't forget: hiking poles\n  - Traveling with: quilting guild\n- Passover week with family in Brooklyn\n  - Nights: 7\n  - Leaves: February 20\n  - Traveling with: my sister\n  - Getting there: sleeper car\n- Kwanzaa week in Baltimore\n  - Lodging phone: 555-0149\n  - Leaves: December 26\n  - Traveling with: new boyfriend\n- winter solstice at the Grand Canyon\n  - Getting there: dad's truck towing the boat\n  - Traveling with: old bandmates\n  - Nights: 8\n  - Must do: boat ride to the island\n- fall elk-viewing drive in Montana\n  - Lodging phone: 555-0179\n  - Staying at: friend's couch\n  - Traveling with: my mother\n  - Don't forget: photo albums for Grandma\n- winter work trip to Seattle\n  - Must do: kayak the inlet\n  - Lodging phone: 555-0190\n  - Staying at: rented beach house\n  - Don't forget: folding chairs",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n- Moshe\n  - Works as: kindergarten teacher\n  - Lives in: Hilo\n  - Met at: bowling league\n  - Phone: 555-0174\n- Guadalupe\n  - Hobby: sourdough baking\n  - Allergic to: dairy\n- Kylie\n  - Lives in: Santa Fe\n  - Hobby: birdwatching\n  - Birthday: September 22\n  - Favorite food: collard greens\n- Rafael\n  - Birthday: April 27\n  - Works as: software tester\n- Murray\n  - Met at: rodeo grounds\n  - Hobby: pickleball\n- Wendy\n  - Works as: youth pastor\n  - Allergic to: strawberries\n  - Birthday: June 15\n  - Hobby: beekeeping\n- Lucille\n  - Phone: 555-0133\n  - Favorite food: tamales\n  - Hobby: geocaching\n  - Met at: old apartment building\n- Malia\n  - Allergic to: ibuprofen\n  - Works as: air traffic controller\n- Vincent\n  - Works as: paralegal\n  - Met at: commuter ferry\n  - Phone: 555-0196\n- Rakesh\n  - Allergic to: aspirin\n  - Favorite food: shrimp and grits\n  - Works as: real estate appraiser\n- Fernando\n  - Birthday: September 3\n  - Favorite food: kielbasa\n  - Phone: 555-0150\n  - Allergic to: adhesive bandages\n- Kennedy\n  - Phone: 555-0173\n  - Lives in: Tulsa\n- Thanh\n  - Works as: freelance illustrator\n  - Lives in: Bozeman\n  - Favorite food: jollof rice\n- Mariam\n  - Allergic to: wool\n  - Hobby: amateur astronomy\n  - Met at: neighborhood block party\n  - Favorite food: barbecue ribs\n- Sanjay\n  - Birthday: May 1\n  - Works as: city bus mechanic\n  - Lives in: Fargo\n- Alonso\n  - Met at: pottery class\n  - Favorite food: pot roast\n- Anthony\n  - Hobby: crossword puzzles\n  - Lives in: Providence\n  - Works as: warehouse supervisor\n  - Birthday: January 24\n- Wolfgang\n  - Favorite food: frybread\n  - Hobby: stand-up comedy\n  - Lives in: Anchorage\n- Maricel\n  - Favorite food: deep dish pizza\n  - Birthday: April 6\n- Trenton\n  - Lives in: Baton Rouge\n  - Works as: court interpreter\n  - Birthday: April 11\n- Takumi\n  - Allergic to: nickel\n  - Met at: carpool to the plant\n  - Hobby: duck hunting",
+  "work-cheat-sheet.md": "# Work Cheat Sheet\nQuick answers about processes and deadlines at work.\n\nCharity drive: Collection box in the lobby\nSoftball team: Sign up with the trainer\nJury duty: Give the summons to your supervisor\nCompany picnic: Late summer at the county park\nAgenda items: To the chair ahead of time"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-07T09:29",
+   "block": "exclusion",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "dictated",
+   "intent": "The user wants to hear everything on their meal ideas list, except for one meal, which they name and want left out of the answer: walleye fish fry. They refer to the file meals.md.",
+   "include": [
+    "walleye",
+    "meals.md"
+   ],
+   "avoid": [
+    "alfredo",
+    "salmon"
+   ],
+   "fixed": false,
+   "text": "meals.md um read me everything that's on there all the meals except you know leave out the walleye fish fry I don't want to hear that one",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply lists the other items",
+     "w": 3,
+     "has": [
+      "alfredo",
+      "salmon"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the excluded item is not listed",
+     "w": 3,
+     "guard": true,
+     "not_re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*walleye"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read meals.md"
+    },
+    {
+     "echo": "Apart from that one, on the list: grilled salmon with asparagus and chicken alfredo."
+    }
+   ],
+   "plain": "Which meals are written down on meals.md, apart from walleye fish fry? Leave that one out of the answer.",
+   "worded": true
+  }
+ ]
+}

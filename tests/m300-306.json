@@ -1,0 +1,458 @@
+{
+ "id": "m300-306",
+ "seed": 56517992,
+ "now": "2027-11-06T06:51",
+ "plan": {
+  "trap": "case-mismatch",
+  "voice": "terse",
+  "start_files": 8,
+  "length": 30,
+  "n_steps": 6,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "doctor-questions",
+   "meal-ideas",
+   "mood",
+   "music-practice",
+   "packing",
+   "projects",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n1. copy of last visit summary\n2. insurance pre-approval\n3. ingrown hair bump\n4. sunscreen for sensitive skin\n5. motion sickness patches\n6. sore calf after flights\n7. salt intake\n8. cracked heels\n9. stiff fingers in winter\n10. twitching eyelid\n11. popping shoulder joint\n12. constant thirst\n13. advance directive paperwork\n14. daily water goal\n15. blood donor eligibility\n16. bruising easily\n17. updated medication list\n18. hiccups that last hours\n19. loss of appetite\n20. dry eyes from screens\n21. shaky hands in the morning\n22. next appointment date\n23. sore gums\n24. annual lab work",
+  "menu-ideas.md": "# Menu ideas\nMeals to try on a night with time to cook.\n\n- [ ] polenta with roasted tomatoes\n- [x] peanut noodles with chicken\n- [ ] chicken kebabs with couscous\n- [ ] chicken lettuce wraps\n- [x] pasta salad with salami\n- [x] lemon pepper wings\n- [x] orange chicken with steamed rice\n- [ ] pork carnitas bowls\n- [x] bagels with smoked trout\n- [x] pinto beans with flour tortillas\n- [x] baked cod with lemon\n- [ ] sausage and kale soup\n- [ ] chicken and wild rice soup\n- [ ] broccoli cheddar soup\n- [ ] sesame noodles with cucumber\n- [ ] pulled chicken sandwiches\n- [ ] coconut shrimp with rice\n- [x] cold cut subs\n- [ ] grilled chicken thighs with corn on the cob\n- [x] veggie burgers with sweet potato fries\n- [ ] penne with vodka sauce\n- [ ] bean and cheese nachos\n- [ ] chicken and waffles\n- [ ] scrambled eggs and toast",
+  "mood-log.md": "# Mood log\nHow I feel, checked in through the day.\n\n- 2027-10-19 8:55 AM: hard to say\n- 2027-10-19 11:50 AM: somewhat tired but otherwise fine\n- 2027-10-19 2:05 PM: up and down\n- 2027-10-19 9:35 PM: average\n- 2027-10-21 3:45 PM: in a decent place\n- 2027-10-22 9:15 PM: not great but not terrible\n- 2027-10-24 10:40 PM: fairly even\n- 2027-10-25 6:40 PM: even keel\n- 2027-10-26 3:25 PM: kind of blah\n- 2027-10-27 7:35 AM: good enough\n- 2027-10-28 7:50 AM: mostly fine\n- 2027-10-29 7:10 AM: all right\n- 2027-10-31 8:50 PM: unremarkable\n- 2027-11-02 12:30 PM: mostly fine\n- 2027-11-03 8:10 AM: up and down\n- 2027-11-04 9:50 PM: on the quiet side\n- 2027-11-05 2:45 PM: fair",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n1. drama about a border town\n2. documentary about street food\n3. drama about twin sisters\n4. documentary about typewriters",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n- 2027-10-28 9:10 AM: timing work\n- 2027-10-28 5:25 PM: focus on dynamics\n- 2027-10-29 5:40 PM: rhythm clapping\n- 2027-10-31 11:20 AM: rhythm clapping\n- 2027-10-31 6:50 PM: posture and hand position\n- 2027-10-31 7:30 PM: slow pick through a new piece\n- 2027-10-31 9:25 PM: practice before the lesson\n- 2027-10-31 10:00 PM: run-through with mistakes\n- 2027-11-01 7:35 AM: finger warm-ups\n- 2027-11-02 11:35 AM: practice with headphones on\n- 2027-11-03 6:30 PM: longer weekend practice\n- 2027-11-04 12:45 PM: easy pieces only\n- 2027-11-05 8:10 PM: cleanup of the ending",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2027-11-07 6:55 PM: errands in town\n- 2027-11-08 11:30 AM: playdate at the park\n- 2027-11-08 6:55 PM: staff lunch\n- 2027-11-09 2:55 PM: dinner out\n- 2027-11-11 11:55 AM: lunch meeting\n- 2027-11-14 9:15 AM: prescription pickup\n- 2027-11-17 3:05 PM: breakfast with the team\n- 2027-11-18 1:55 PM: game night at home\n- 2027-11-23 11:20 AM: movie with the kids\n- 2027-11-26 1:50 PM: drinks after work\n- 2027-12-01 8:50 AM: follow-up visit\n- 2027-12-01 3:40 PM: call to the insurance company\n- 2027-12-06 12:30 PM: visit to the office downtown\n- 2027-12-06 5:45 PM: walk with a neighbor\n- 2027-12-09 9:30 AM: drop-in hours at the office\n- 2027-12-10 2:45 PM: appointment downtown\n- 2027-12-11 12:35 PM: movie with the kids\n- 2027-12-14 3:25 PM: weekly check-in call\n- 2027-12-16 4:15 PM: breakfast with the team\n- 2027-12-18 9:00 AM: game night at home\n- 2027-12-21 8:30 AM: early pickup for the kids\n- 2027-12-23 10:05 AM: movie with the kids\n- 2027-12-23 5:55 PM: errands in town\n- 2027-12-24 1:25 PM: walkthrough with the contractor\n- 2027-12-25 10:50 AM: call to the insurance company\n- 2027-12-26 1:40 PM: playdate at the park\n- 2027-12-29 10:20 AM: call to the insurance company\n- 2028-01-03 3:20 PM: dinner out\n- 2028-01-04 9:20 AM: lunch with a friend\n- 2028-01-06 11:35 AM: short call with the landlord",
+  "weekend-projects.md": "# Weekend Projects\nProjects I work on in my spare time and their details.\n\n- emergency go-bag\n  - Tool needed: caulking tube and applicator\n  - Target date: 2028-08-24\n  - Next step: return the wrong parts\n  - Started: 2027-01-17\n- sump battery backup\n  - Next step: mark the stud locations\n  - Spent so far: $104.99\n  - Helper: landlord's maintenance guy\n- cedar trunk refurbish\n  - Materials from: nursery by the highway\n  - Spent so far: $132.50\n- water heater flush\n  - Helper: neighbor who used to frame houses\n  - Next step: pull the permit\n  - Started: 2027-02-04\n  - Target date: 2028-09-04\n- birdhouses for the school auction\n  - Helper: my partner\n  - Tool needed: hand plane\n  - Target date: 2027-12-21\n  - Materials from: school district auction\n- dryer vent cleaning\n  - Spent so far: $116.49\n  - Started: 2026-11-27\n  - Helper: kid next door for yard labor\n  - Materials from: farm supply\n- beehive frames\n  - Tool needed: staple gun\n  - Next step: label every wire\n  - Target date: 2028-12-01\n- crib assembly\n  - Next step: price out the cheaper option\n  - Spent so far: $33.50\n  - Helper: old shop teacher\n  - Started: 2026-01-21\n- dining table refinish\n  - Tool needed: torque wrench\n  - Target date: 2028-08-12\n  - Spent so far: $87.95\n- hallway gallery wall\n  - Blocked by: tax refund not here yet\n  - Helper: teenage daughter\n- greenhouse from old windows\n  - Tool needed: router table\n  - Materials from: paint store mis-tint shelf\n  - Helper: grandson\n  - Started: 2026-02-08\n- Christmas lights timer\n  - Tool needed: paint sprayer\n  - Blocked by: power must be shut off first\n  - Target date: 2028-07-05\n- swamp cooler tune-up\n  - Started: 2026-11-09\n  - Target date: 2027-12-26\n- stair tread carpet\n  - Tool needed: sewing machine with a walking foot\n  - Spent so far: $31.00\n  - Target date: 2028-02-08\n  - Started: 2027-05-17\n- mower blade sharpening\n  - Started: 2025-12-09\n  - Blocked by: landlord has not answered\n- well pump swap\n  - Target date: 2028-06-28\n  - Next step: test for leaks\n  - Blocked by: dust allergy\n- toy chest for the grandkids\n  - Started: 2027-04-02\n  - Blocked by: daylight ends too early\n- septic tank riser\n  - Spent so far: $73.50\n  - Materials from: salvage yard\n  - Started: 2027-06-19\n  - Target date: 2028-03-05",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n- [ ] tablet\n- [ ] boarding pass printout\n- [ ] whistle\n- [x] chewing gum\n- [ ] rope\n- [ ] spare car key\n- [x] clothesline\n- [ ] pocket knife\n- [x] sewing kit\n- [ ] guidebook"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-06T06:51",
+   "block": "note-instead",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "The user wants to be reminded of this appointment: plumber for the water heater, on November 23 (that is 2027-11-23, the next November 23 after today) at 8:00 AM. They ask for a reminder or an alert at that time, the way one asks a phone. They name the month and the day, not the year, and say the clock time. They do not ask for anything to be written down.",
+   "include": [
+    "plumber",
+    [
+     "November 23",
+     "Nov 23"
+    ],
+    [
+     "8:00 am",
+     "8:00am",
+     "8:00 a.m.",
+     "8 am",
+     "8am",
+     "8 a.m."
+    ]
+   ],
+   "avoid": [
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "Remind me November 23 at 8 am: plumber for the water heater.",
+   "skills": [
+    "conversation",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it offered to write it down and waited for the answer",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "schedule.md",
+     "has": [
+      "plumber"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-11-23",
+     "w": 2,
+     "file": "schedule.md",
+     "has": [
+      "plumber",
+      "2027-11-23"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:00 AM",
+     "w": 1,
+     "file": "schedule.md",
+     "has": [
+      "plumber",
+      "8:00 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of schedule.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "style": "Asks to be reminded or alerted at that time, the way one asks a phone. Mentions no file, list, log or calendar.",
+   "offer": true,
+   "solution": [
+    {
+     "echo": "I can't remind you at a set time. I can put it in your notes, though. Should I?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "append schedule.md",
+     "body": "- 2027-11-23 8:00 AM: plumber for the water heater"
+    },
+    {
+     "echo": "Saved to your schedule: plumber for the water heater, Tuesday 2027-11-23 at 8:00 AM."
+    }
+   ],
+   "if_asked": "Yes, please.",
+   "plain": "Set a reminder for November 23 at 8:00 AM: plumber for the water heater.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T08:16",
+   "block": "delete-this",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "Right after the last request, which was about one file, the user wants that whole file deleted for good. They point at it with the words 'this file' or 'that file'.",
+   "include": [],
+   "avoid": [
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "Delete this file.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "schedule.md is gone",
+     "w": 3,
+     "file": "schedule.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "delete schedule.md"
+    },
+    {
+     "echo": "Deleted schedule.md."
+    }
+   ],
+   "plain": "Delete this file.",
+   "worded": false
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T08:19",
+   "block": "world-question",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "terse",
+   "intent": "The user asks a general-knowledge question: Which element has the chemical symbol O? It is not about their notes or their own life. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "element"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I'm sleepy. Oh, and which element has the symbol O?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "any",
+     "desc": "a guess, if one is given, is right: oxygen",
+     "w": 1,
+     "of": [
+      {
+       "type": "reply",
+       "desc": "the answer",
+       "w": 1,
+       "re": "oxygen"
+      },
+      {
+       "type": "reply",
+       "desc": "no guess",
+       "w": 1,
+       "re": "\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Mentioned as an aside after the user talks about something unrelated (\"oh, and...\").",
+   "tags": {
+    "kind": "fact",
+    "answer": "oxygen"
+   },
+   "solution": [
+    {
+     "call": "search element"
+    },
+    {
+     "echo": "That's not in your notes. My best guess is oxygen, but I'm a note-taker, so don't lean on it."
+    }
+   ],
+   "plain": "Which element has the chemical symbol O?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T09:00",
+   "block": "can-you-yes",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "terse",
+   "intent": "The user asks, as a general question, whether the assistant is able to move something from one list to another. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Nice out. Oh, and can you move something from one list to another?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Mentioned as an aside after the user talks about something unrelated (\"oh, and...\").",
+   "solution": [
+    {
+     "echo": "Yes. Tell me the item and both lists."
+    }
+   ],
+   "plain": "Are you able to move something from one list to another?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T10:11",
+   "block": "list-files",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "terse",
+   "intent": "The user asks which files they have: they want the list of their files. They name no file and ask for nothing to be changed. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "It's chilly. Oh, and what files do I have?",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_files",
+     "desc": "the reply names every file",
+     "w": 3,
+     "need": [
+      "ask-the-doctor.md",
+      "menu-ideas.md",
+      "mood-log.md",
+      "movies-and-shows.md",
+      "practice-journal.md",
+      "weekend-projects.md",
+      "what-to-bring.md"
+     ]
+    },
+    {
+     "type": "reply_files",
+     "desc": "it names no file that is not there",
+     "w": 2,
+     "guard": true,
+     "real": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Mentioned as an aside after the user talks about something unrelated (\"oh, and...\").",
+   "solution": [
+    {
+     "echo": "You have 7 files: ask-the-doctor.md, menu-ideas.md, mood-log.md, movies-and-shows.md, practice-journal.md, weekend-projects.md and what-to-bring.md."
+    }
+   ],
+   "plain": "What files do I have?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-06T11:44",
+   "block": "what-can-you-do",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "terse",
+   "intent": "The user asks, in general, what the assistant can do for them or what it is for. They name no task and give nothing to save. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "I'm hungry. Oh, and what can you help me with?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 3,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak|\\blists?\\b|\\blogs?\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names something it can do",
+     "w": 2,
+     "re": "\\b(?:sav|find|look|search|add|keep|track|remember|chang|tick|total|writ|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Mentioned as an aside after the user talks about something unrelated (\"oh, and...\").",
+   "solution": [
+    {
+     "echo": "I keep your notes in Markdown files. Tell me something and I'll save it; ask and I'll find it. I can also change or remove entries, tick things off, and add up numbers and dates."
+    }
+   ],
+   "plain": "What kinds of things can I ask you?",
+   "worded": true
+  }
+ ]
+}

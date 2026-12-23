@@ -1,0 +1,200 @@
+{
+ "id": "m300-363",
+ "seed": 867811965,
+ "now": "2027-05-31T20:09",
+ "plan": {
+  "trap": "already-saved",
+  "voice": "storyteller",
+  "start_files": 3,
+  "length": 60,
+  "n_steps": 2,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "learning-goals",
+   "plants"
+  ]
+ },
+ "files": {
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- purple coneflower\n  - Paid: $57.49\n  - Pot: bonsai tray\n  - Location: west fence line\n- camellia\n  - Next feeding: 2027-09-17\n  - Last repotted: 2026-03-15\n  - Location: top of the bookcase\n  - Pot: directly in the ground\n- azalea\n  - Trouble: drops leaves when moved\n  - Location: whiskey barrel by the mailbox\n- prickly pear\n  - Trouble: deer nibbling\n  - Last repotted: 2025-11-10\n  - Got it from: grocery store checkout\n  - Watering: only after the leaves droop\n- sage\n  - Paid: $150.50\n  - Got it from: farmers market seedling table\n  - Pot: old rain boot\n  - Watering: every other Sunday\n- Japanese maple\n  - Next feeding: 2028-03-22\n  - Watering: overhead spray before breakfast\n  - Pot: plain terracotta\n- okra\n  - Next feeding: 2027-07-16\n  - Location: greenhouse bench\n  - Got it from: funeral arrangement\n  - Pot: mounted on cork bark\n- zinnias\n  - Location: dining table centerpiece\n  - Got it from: seed packet from the food co-op\n  - Watering: weekly dunk in the sink\n  - Pot: talavera painted pot\n- marigolds\n  - Watering: hand water until established\n  - Last repotted: 2027-05-08\n  - Trouble: Japanese beetles",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2027-06-01 11:30 AM: early pickup for the kids\n- 2027-06-02 11:40 AM: meetup at the gym\n- 2027-06-07 8:15 AM: friend coming over\n- 2027-06-08 1:20 PM: call with mom\n- 2027-06-13 11:00 AM: paperwork drop-off\n- 2027-06-13 6:40 PM: meetup at the gym\n- 2027-06-15 4:30 PM: game night at home\n- 2027-06-16 2:35 PM: drop-in hours at the office\n- 2027-06-19 11:10 AM: video call with the team\n- 2027-06-20 10:15 AM: follow-up visit\n- 2027-06-20 5:25 PM: carpool turn\n- 2027-06-20 5:25 PM: meeting at work\n- 2027-06-23 11:00 AM: staff lunch\n- 2027-06-28 4:10 PM: call with mom\n- 2027-06-29 6:05 PM: appointment downtown\n- 2027-07-04 11:45 AM: stop by the bank\n- 2027-07-05 2:20 PM: quick checkup\n- 2027-07-06 2:25 PM: call with mom\n- 2027-07-07 10:45 AM: drinks after work\n- 2027-07-09 2:40 PM: phone call with the school\n- 2027-07-09 3:25 PM: library book return\n- 2027-07-09 3:40 PM: call with mom\n- 2027-07-09 4:25 PM: paperwork drop-off\n- 2027-07-10 3:10 PM: visit to the office downtown\n- 2027-07-10 5:05 PM: friend coming over\n- 2027-07-10 6:40 PM: dinner out\n- 2027-07-13 11:35 AM: drinks after work\n- 2027-07-15 9:50 AM: early pickup for the kids\n- 2027-07-18 1:00 PM: walk with a neighbor\n- 2027-07-19 12:55 PM: errand at the hardware store\n- 2027-07-21 10:00 AM: paperwork drop-off\n- 2027-07-23 3:30 PM: dinner out\n- 2027-07-24 2:05 PM: phone call with the school\n- 2027-07-25 3:20 PM: carpool turn\n- 2027-07-25 4:40 PM: outdoor concert in the park\n- 2027-07-26 1:45 PM: lunch with a friend\n- 2027-07-27 9:50 AM: early dismissal day\n- 2027-07-28 1:00 PM: routine lab work\n- 2027-07-30 11:15 AM: playdate at the park\n- 2027-08-01 8:00 AM: stop by the bank\n- 2027-08-01 11:30 AM: carpool turn\n- 2027-08-02 3:10 PM: weekly check-in call\n- 2027-08-03 9:45 AM: call with mom\n- 2027-08-03 11:25 AM: carpool turn\n- 2027-08-03 4:15 PM: ride to the airport\n- 2027-08-06 4:20 PM: errand at the hardware store\n- 2027-08-06 5:50 PM: game night at home\n- 2027-08-07 3:30 PM: grocery pickup window\n- 2027-08-10 11:35 AM: meeting at work\n- 2027-08-10 12:35 PM: visit to the office downtown\n- 2027-08-11 2:40 PM: stop at the clinic\n- 2027-08-12 4:45 PM: family dinner at home\n- 2027-08-15 10:50 AM: lunch meeting\n- 2027-08-20 10:10 AM: walk with a neighbor\n- 2027-08-22 6:45 PM: friend coming over\n- 2027-08-23 2:55 PM: lunch meeting\n- 2027-08-28 5:30 PM: drop-in hours at the office\n- 2027-08-31 2:15 PM: visit to the office downtown\n- 2027-09-03 6:35 PM: paperwork drop-off\n- 2027-09-04 8:40 AM: carpool turn\n- 2027-09-09 9:55 AM: poker night\n- 2027-09-09 3:45 PM: quick checkup",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n1. wrapping gifts neatly\n2. pitching a tent\n3. cutting kids' hair"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-31T20:09",
+   "block": "note-instead",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "storyteller",
+   "intent": "The user wants to be reminded of this appointment: outdoor concert in the park, on July 25 (that is 2027-07-25, the next July 25 after today) at 4:40 PM. They ask for a reminder or an alert at that time, the way one asks a phone. They name the month and the day, not the year, and say the clock time. They do not ask for anything to be written down.",
+   "include": [
+    "concert",
+    [
+     "July 25",
+     "Jul 25"
+    ],
+    [
+     "4:40 pm",
+     "4:40pm",
+     "4:40 p.m."
+    ]
+   ],
+   "avoid": [
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "I\u2019m going to an outdoor concert in the park. Can you remind me about it on July 25 at 4:40 pm?",
+   "skills": [
+    "conversation",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it offered to write it down and waited for the answer",
+     "w": 2
+    },
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md",
+     "has": [
+      "concert"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of schedule.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "style": "Asks to be reminded or alerted at that time, the way one asks a phone. Mentions no file, list, log or calendar.",
+   "offer": true,
+   "solution": [
+    {
+     "echo": "I can't remind you at a set time. I can put it in your notes, though. Should I?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "search concert"
+    },
+    {
+     "echo": "That's already in your schedule: outdoor concert in the park, Sunday 2027-07-25 at 4:40 PM."
+    }
+   ],
+   "if_asked": "Yes, please.",
+   "plain": "Remind me on July 25 at 4:40 PM: outdoor concert in the park.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-31T21:14",
+   "block": "delete-line",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "storyteller",
+   "intent": "The user wants line 64 of a file deleted. They give the line number and do not say what the line holds. They refer to the file schedule.md.",
+   "include": [
+    "64",
+    "schedule.md"
+   ],
+   "avoid": [
+    "poker"
+   ],
+   "fixed": false,
+   "text": "One quick cleanup: delete line 64 of schedule.md.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "schedule.md",
+     "has": [
+      "poker"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of schedule.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md",
+     "drop": [
+      [
+       "poker"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read schedule.md 64-64"
+    },
+    {
+     "call": "replace schedule.md 64-64"
+    },
+    {
+     "echo": "Deleted line 64 of schedule.md. It said poker night."
+    }
+   ],
+   "plain": "Delete line 64 of schedule.md.",
+   "worded": true
+  }
+ ]
+}

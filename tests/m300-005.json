@@ -1,0 +1,96 @@
+{
+ "id": "m300-005",
+ "seed": 1805491555,
+ "now": "2026-01-11T07:13",
+ "plan": {
+  "trap": "typo-in-request",
+  "voice": "storyteller",
+  "start_files": 5,
+  "length": 3,
+  "n_steps": 1,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "errands",
+   "gift-ideas",
+   "packing",
+   "reading-sessions"
+  ]
+ },
+ "files": {
+  "garage-record.md": "# Garage record\nService history and fuel for my car.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-01-09 | gas at the warehouse club | 655.50 |\n| 2026-01-10 | gas | 46.50 |\n| 2026-01-10 | fill-up before the holiday | 520.00 |\n| 2026-01-11 | key fob battery | 331.00 |\n| 2026-01-11 | alternator | 262.00 |\n| 2026-01-11 | registration renewal | 214.00 |",
+  "out-and-about.md": "# Out and about\nPick-ups, drop-offs and other stops.\n\n## Pick up\n- [ ] get cash from ATM\n- [ ] buy windshield scraper\n- [ ] grab coffee beans\n- [ ] stop by the bank\n- [ ] get lawn mower gas\n- [ ] buy charcoal\n\n## Appointments\n- [x] buy garden hose\n- [ ] buy cat litter\n- [ ] buy tomato cages\n- [x] pick up takeout\n- [ ] buy bread\n- [x] buy sunscreen\n\n## Drop off\n- [ ] buy paper plates\n- [ ] get duct tape\n- [ ] pick up a pie\n- [x] pick up sandwich rolls\n- [x] pick up kids' snacks\n- [x] buy tape and boxes\n\n## Car\n- [ ] get trash stickers\n- [ ] buy envelopes\n- [ ] buy wrapping paper\n- [ ] buy cough drops\n- [x] drop off mail\n- [ ] buy candles",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n- [ ] throw pillow\n- [ ] cutting board\n- [x] wind chimes\n- [x] cozy sweater\n- [ ] keychain\n- [ ] bottle of maple syrup\n- [ ] piggy bank\n- [x] doormat\n- [ ] spice rack\n- [ ] coffee mug\n- [ ] garden gnome\n- [ ] handwritten letter\n- [ ] potted orchid\n- [ ] bookmark",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-01-08 | catch-up on the library loan | 36 |\n| 2026-01-08 | reading under a blanket | 10 |\n| 2026-01-08 | rainy afternoon reading | 45 |\n| 2026-01-09 | catch-up on the library loan | 90 |\n| 2026-01-09 | reading by the window | 17 |\n| 2026-01-10 | chapter at the kitchen table | 52 |",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n- [ ] windbreaker\n- [ ] folding chairs\n- [x] moisturizer\n- [ ] clothesline\n- [ ] tissues\n- [ ] wristwatch\n- [ ] flying disc\n- [ ] spare car key\n- [ ] tank tops"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-01-11T07:13",
+   "block": "total-day",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "storyteller",
+   "intent": "The user asks for today's total cost: the numbers of all of today's car expenses, added up. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "807",
+    "garage-record.md"
+   ],
+   "fixed": false,
+   "text": "The highway was backed up for miles this afternoon, some lane closure, and I just sat there watching the wipers go in the drizzle. Oh, and since the car's on my mind: how much did everything I spent on it today come to altogether?",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's total, 807.00",
+     "w": 3,
+     "has": [
+      [
+       "807.00",
+       "807",
+       "807.0"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-01-11"
+    },
+    {
+     "call": "calc 331.00 + 262.00 + 214.00"
+    },
+    {
+     "echo": "Today's total in your garage record is $807.00, from 3 car expenses."
+    }
+   ],
+   "plain": "What's my total cost for today?",
+   "worded": true
+  }
+ ]
+}

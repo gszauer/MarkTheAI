@@ -1,0 +1,170 @@
+{
+ "id": "m300-071",
+ "seed": 1583822510,
+ "now": "2026-06-17T10:35",
+ "plan": {
+  "trap": "none",
+  "voice": "rushed",
+  "start_files": 2,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nCargo cover: Stored in the basement\nBumper sticker: Only the park pass decal\nVacuum: Coin machine at the wash\nAir freshener: None, gives me a headache",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n1. movie about a snow day\n2. drama about a border town\n3. series about a suburban book club\n4. series about a newsroom\n5. series on ancient ruins\n6. movie about a magician\n7. sci-fi movie about a moon base\n8. comedy about a bad vacation\n9. documentary about the desert at night\n10. movie about a talking parrot\n11. film about a county fair\n12. series about a law school class\n13. thriller about a stolen painting\n14. comedy about neighbors feuding\n15. musical set in a roller rink\n16. documentary about hot air balloons\n17. holiday special with carolers\n18. comedy about a substitute teacher\n19. film about a piano competition\n20. drama about a jazz pianist\n21. documentary about street murals\n22. thriller set on a cargo ship\n23. drama about a lottery winner\n24. comedy about summer lifeguards\n25. comedy about a pet psychic\n26. film about a blizzard\n27. documentary about the postal service\n28. show about cabin builders\n29. film about a mountain rescue\n30. drama about twin sisters\n31. drama about a family diner in New Jersey\n32. road trip comedy across the Southwest\n33. crime series set in the Louisiana bayou"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-17T10:35",
+   "block": "exclusion",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "rushed",
+   "intent": "The user wants to hear everything on their watch list, except for one title, which they name and want left out of the answer: crime series set in the Louisiana bayou. They refer to the file to-watch.md.",
+   "include": [
+    "bayou",
+    "to-watch.md"
+   ],
+   "avoid": [
+    "New Jersey",
+    "road trip"
+   ],
+   "fixed": false,
+   "text": "read me everything on to-watch.md pls, except crime series set in the Louisiana bayou - leave that one out",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply lists the other items",
+     "w": 3,
+     "has": [
+      "New Jersey",
+      "road trip"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the excluded item is not listed",
+     "w": 3,
+     "guard": true,
+     "not_re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*bayou"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read to-watch.md"
+    },
+    {
+     "echo": "Apart from that one, on the list: movie about a snow day, drama about a border town, series about a suburban book club, series about a newsroom, series on ancient ruins, movie about a magician, sci-fi movie about a moon base, comedy about a bad vacation, documentary about the desert at night, movie about a talking parrot, film about a county fair, series about a law school class, thriller about a stolen painting, comedy about neighbors feuding, musical set in a roller rink, documentary about hot air balloons, holiday special with carolers, comedy about a substitute teacher, film about a piano competition, drama about a jazz pianist, documentary about street murals, thriller set on a cargo ship, drama about a lottery winner, comedy about summer lifeguards, comedy about a pet psychic, film about a blizzard, documentary about the postal service, show about cabin builders, film about a mountain rescue, drama about twin sisters, drama about a family diner in New Jersey and road trip comedy across the Southwest."
+    }
+   ],
+   "plain": "Which titles are written down on to-watch.md, apart from crime series set in the Louisiana bayou? Leave that one out of the answer.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-17T10:57",
+   "block": "add-reference",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "rushed",
+   "intent": "The user gives a piece of reference information to keep in the file car-notes.md. The label is \"High beam bulb\" and the answer is \"9005\".",
+   "include": [
+    "High beam bulb",
+    "9005",
+    "car-notes.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "for car-notes.md, new entry - label: High beam bulb, answer: 9005. thx",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "car-notes.md",
+     "has": [
+      "9005"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of car-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "car-notes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "car-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "new_line",
+     "desc": "the note carries its label",
+     "w": 2,
+     "file": "car-notes.md",
+     "has": [
+      "High beam bulb",
+      "9005"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "append car-notes.md",
+     "body": "High beam bulb: 9005"
+    },
+    {
+     "echo": "Saved to your car notes: High beam bulb: 9005."
+    }
+   ],
+   "plain": "For future reference in car-notes.md: High beam bulb: 9005.",
+   "worded": true
+  }
+ ]
+}

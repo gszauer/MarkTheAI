@@ -1,0 +1,97 @@
+{
+ "id": "m300-472",
+ "now": "2027-06-16T09:52",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-table",
+  "sub": "full",
+  "person": "a ferry deckhand on an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "deck-log.md": "# Deck log\nI keep track of little jobs I do on the Gull Isle ferries.\n\n| Date | Boat | Spot | Job |\n| --- | --- | --- | --- |\n| 2027-06-12 | Petrel | Bow locker | Coiled spare lines |\n| 2027-06-14 | Tern | Passenger cabin | Wiped window ledges |",
+  "sewing-for-elsie.md": "# Sewing for Elsie\nThis is what I still need to do for Elsie's birthday cushion.\n\n- Use the blue cloth from the hall cupboard.\n- Ask Mum if she still has the tin of wooden buttons.\n- Cut the back a little wider so it overlaps.\n- Hide it behind the towels if Elsie comes over."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-16T09:52",
+   "block": "markdown-ramble-table",
+   "level": 2,
+   "text": "Can you stick a couple of things in my deck log? I swept up the grit by the loading gate on the Tern. Wind blew half of it right back at me and I still had some in my hair when I got to the shop. Oh and in the wheelhouse on the Petrel I topped up the hand soap. Mo had left a whole bottle under the sink and I'd been looking for it all week.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for tern / gate / grit, each value in its column",
+     "w": 3,
+     "file": "deck-log.md",
+     "re": "^\\s*\\|\\s*2027\\-06\\-16\\s*\\|(?=[^|]*\\btern)[^|]*\\|(?=[^|]*\\bgate)[^|]*\\|(?=[^|]*\\bgrit)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for petrel / wheelhouse / soap, each value in its column",
+     "w": 3,
+     "file": "deck-log.md",
+     "re": "^\\s*\\|\\s*2027\\-06\\-16\\s*\\|(?=[^|]*\\bpetrel)[^|]*\\|(?=[^|]*\\bwheelhouse)[^|]*\\|(?=[^|]*\\bsoap)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "one new row for each record, and no more",
+     "w": 2,
+     "file": "deck-log.md",
+     "re": "^\\s*\\|",
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every row that was there is still there",
+     "w": 3,
+     "file": "deck-log.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "deck-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read deck-log.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append deck-log.md",
+     "body": "| 2027-06-16 | Tern | Loading gate | Swept grit |\n| 2027-06-16 | Petrel | Wheelhouse | Topped up hand soap |"
+    },
+    {
+     "echo": "Added them to the log."
+    }
+   ]
+  }
+ ]
+}

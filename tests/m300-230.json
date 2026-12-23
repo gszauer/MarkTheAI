@@ -1,0 +1,188 @@
+{
+ "id": "m300-230",
+ "seed": 1499486363,
+ "now": "2026-07-10T19:19",
+ "plan": {
+  "trap": "key-in-two-files",
+  "voice": "precise",
+  "start_files": 4,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "reading-list",
+   "subscriptions",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "appointment-questions.md": "# Appointment questions\nWhat to ask at the next checkup.\n\n- [ ] annual lab work\n- [ ] twitching eyelid\n- [ ] specialist wait times\n- [ ] stretching routine\n- [ ] jet lag tips\n- [ ] stiff fingers in winter\n- [ ] diet for high triglycerides\n- [x] caffeine limits",
+  "books.md": "# Books\nBooks to pick up next.\n\n1. guide to canning tomatoes\n2. guide to tide pools of California\n3. story collection about night-shift workers\n4. memoir of growing up on a dairy farm\n5. biography of a frontier doctor\n6. guide to composting at home\n7. novel about a traveling circus\n8. poetry about city summers\n9. guide to backpacking meals\n10. book about coral reefs\n11. book on writing better emails\n12. science book about volcanoes\n13. introduction to watercolor painting\n14. book about migrating monarch butterflies\n15. mystery about a missing violin\n16. history of rodeo\n17. handbook on public speaking\n18. guide to home budgeting\n19. history of American barns\n20. cookbook of holiday cookies\n21. book of logic puzzles\n22. thriller set on a cruise ship\n23. book on the physics of music\n24. history of the county fair\n25. memoir of a line cook\n26. children's book about a lost mitten\n27. biography of a suffragist\n28. novel about a failing newspaper\n29. short stories about suburban neighbors\n30. guide to houseplant care\n31. history of the telephone",
+  "monthly-bills.md": "# Monthly Bills\nServices billed on a schedule and how each one is paid.\n\n- propane tank refills\n  - Note: ask about loyalty discount\n  - Cost: $16.99\n- fitness tracker premium tier\n  - Cost: $103.00\n  - Renews: 2027-05-14\n  - How to cancel: reply to the reminder message\n  - Shared with: college-age daughter\n- symphony season tickets\n  - Paid from: partner's card\n  - Renews: 2026-10-04\n  - How to cancel: by the end of the season\n  - Plan: teacher discount",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nWhiteboard markers: Supply cabinet, top shelf\nAgenda items: To the chair ahead of time\nVending machine: Refunds from the receptionist\nRetirement send-offs: Cake in the large conference room\nFlu shots: Clinic visits each October",
+  "scratch.md": "# Scratch notes\nLoose thoughts and reminders, in no order.\n\nSort the garage shelves when there is time.\nCome back to introduction to watercolor painting at some point."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-10T19:19",
+   "block": "remove-item",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "precise",
+   "intent": "This book no longer belongs on the user's reading list: introduction to watercolor painting. It is not done or bought; it is simply not wanted any more, so it should come off the list. They refer to the file books.md.",
+   "include": [
+    "watercolor",
+    "books.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "books.md: take the entry \"introduction to watercolor painting\" off the list entirely. I have not read it or bought it; I simply no longer want it.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is no longer on the list",
+     "w": 3,
+     "file": "books.md",
+     "has": [
+      "watercolor"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "order",
+     "desc": "the items below it are all still there, in the same order",
+     "w": 3,
+     "guard": true,
+     "file": "books.md",
+     "sequence": [
+      "book about migrating monarch butterflies",
+      "mystery about a missing violin",
+      "history of rodeo",
+      "handbook on public speaking",
+      "guide to home budgeting",
+      "history of American barns",
+      "cookbook of holiday cookies",
+      "book of logic puzzles",
+      "thriller set on a cruise ship",
+      "book on the physics of music",
+      "history of the county fair",
+      "memoir of a line cook",
+      "children's book about a lost mitten",
+      "biography of a suffragist",
+      "novel about a failing newspaper",
+      "short stories about suburban neighbors",
+      "guide to houseplant care",
+      "history of the telephone"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of books.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "books.md",
+     "drop": [
+      [
+       "watercolor"
+      ],
+      [
+       "book about migrating monarch butterflies"
+      ],
+      [
+       "mystery about a missing violin"
+      ],
+      [
+       "history of rodeo"
+      ],
+      [
+       "handbook on public speaking"
+      ],
+      [
+       "guide to home budgeting"
+      ],
+      [
+       "history of American barns"
+      ],
+      [
+       "cookbook of holiday cookies"
+      ],
+      [
+       "book of logic puzzles"
+      ],
+      [
+       "thriller set on a cruise ship"
+      ],
+      [
+       "book on the physics of music"
+      ],
+      [
+       "history of the county fair"
+      ],
+      [
+       "memoir of a line cook"
+      ],
+      [
+       "children's book about a lost mitten"
+      ],
+      [
+       "biography of a suffragist"
+      ],
+      [
+       "novel about a failing newspaper"
+      ],
+      [
+       "short stories about suburban neighbors"
+      ],
+      [
+       "guide to houseplant care"
+      ],
+      [
+       "history of the telephone"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "books.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read books.md 16-16"
+    },
+    {
+     "call": "replace books.md 16-16"
+    },
+    {
+     "echo": "Removed from your books: introduction to watercolor painting."
+    }
+   ],
+   "plain": "Take this off of books.md, I don't need it after all: introduction to watercolor painting.",
+   "worded": true
+  }
+ ]
+}

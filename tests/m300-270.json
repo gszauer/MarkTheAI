@@ -1,0 +1,175 @@
+{
+ "id": "m300-270",
+ "seed": 499922022,
+ "now": "2026-08-01T19:07",
+ "plan": {
+  "trap": "month-boundary",
+  "voice": "typos",
+  "start_files": 0,
+  "length": 250,
+  "n_steps": 2,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-01T19:07",
+   "block": "date-no-files",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "typos",
+   "intent": "The user asks for the date that falls 6 days after the coming Wednesday (the first Wednesday after today). No file is involved, and nothing is to be saved.",
+   "include": [
+    "Wednesday",
+    [
+     "6 days",
+     "six days"
+    ]
+   ],
+   "avoid": [
+    "2026-08-11",
+    "August 11",
+    "2026-08-05",
+    "August 5"
+   ],
+   "fixed": false,
+   "text": "Woudl you mind telling me waht the date is 6 days after this coming Wednesday?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the date, 2026-08-11",
+     "w": 3,
+     "has": [
+      [
+       "2026-08-11",
+       "August 11",
+       "Aug 11",
+       "Aug. 11",
+       "11 August",
+       "8/11",
+       "11th of August",
+       "11th August",
+       "11th of Aug"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Wed"
+    },
+    {
+     "call": "date 2026-08-05 + 6 days"
+    },
+    {
+     "echo": "That is Tuesday, 2026-08-11."
+    }
+   ],
+   "plain": "What's the date 6 days after this coming Wednesday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-01T20:07",
+   "block": "to-bullets",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "typos",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"Before opening night the stagehands have to buy extra batteries oh and mail the thank-you cards and after that set up the folding tables and before the day itself tune the piano\"",
+   "include": [
+    "Before opening night the stagehands have to buy extra batteries oh and mail the thank-you cards and after that set up the folding tables and before the day itself tune the piano"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "this sentnece in my message to the crew is one big ramble, it realy ought to be bullet points, one per thing to do, and none of it is for keeping: \"Before opening night the stagehands have to buy extra batteries oh and mail the thank-you cards and after that set up the folding tables and before the day itself tune the piano\"",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: buy extra batteries",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*batteries"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: mail the thank-you cards",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*cards"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: set up the folding tables",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*tables"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: tune the piano",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*piano"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Buy extra batteries\n- Mail the thank-you cards\n- Set up the folding tables\n- Tune the piano"
+    }
+   ],
+   "plain": "This sentence in my draft is one long ramble, and a list would read better: \"Before opening night the stagehands have to buy extra batteries oh and mail the thank-you cards and after that set up the folding tables and before the day itself tune the piano\"",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "m300-375",
+ "seed": 988969326,
+ "now": "2026-08-30T12:16",
+ "plan": {
+  "trap": "key-in-two-files",
+  "voice": "second-language",
+  "start_files": 2,
+  "length": 30,
+  "n_steps": 4,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "garden"
+  ]
+ },
+ "files": {
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2026-08-31 9:20 AM: quick checkup\n- 2026-09-02 4:10 PM: appointment downtown\n- 2026-09-05 10:25 AM: stop at the clinic\n- 2026-09-07 5:55 PM: walk with a neighbor\n- 2026-09-08 4:25 PM: walk with a neighbor\n- 2026-09-09 10:55 AM: errand at the hardware store\n- 2026-09-09 2:10 PM: package pickup at the counter\n- 2026-09-14 11:15 AM: follow-up visit\n- 2026-09-17 5:25 PM: early dismissal day\n- 2026-09-19 1:55 PM: visit with the neighbors\n- 2026-09-22 8:15 AM: stop by the bank\n- 2026-09-24 12:25 PM: grocery pickup window\n- 2026-09-25 5:05 PM: friend coming over\n- 2026-09-28 4:45 PM: stop by the bank\n- 2026-09-30 2:20 PM: stop at the clinic\n- 2026-10-05 2:00 PM: family dinner at home\n- 2026-10-05 4:35 PM: follow-up visit\n- 2026-10-08 5:05 PM: visit to the office downtown\n- 2026-10-09 5:40 PM: short call with the landlord\n- 2026-10-14 3:25 PM: follow-up visit\n- 2026-10-15 2:55 PM: video call with the team\n- 2026-10-16 3:20 PM: weekly check-in call\n- 2026-10-17 4:45 PM: errands in town\n- 2026-10-20 1:05 PM: family dinner at home\n- 2026-10-23 5:10 PM: friend coming over\n- 2026-10-28 10:45 AM: early pickup for the kids\n- 2026-10-28 2:20 PM: friend coming over\n- 2026-10-30 5:00 PM: early pickup for the kids\n- 2026-10-31 12:20 PM: lunch meeting\n- 2026-10-31 2:05 PM: meetup at the gym",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n- 2026-08-25 5:10 PM: twine and stakes restocked\n- 2026-08-26 7:50 PM: watering the new plantings\n- 2026-08-27 12:55 PM: spot watering in the heat\n- 2026-08-28 2:30 PM: quick look for pests\n- 2026-08-29 11:15 AM: cleanup of spent plants\n- 2026-08-29 12:20 PM: watering before work"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-30T12:16",
+   "block": "note-instead",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "second-language",
+   "intent": "The user wants to be reminded of this appointment: high school graduation, on October 3 (that is 2026-10-03, the next October 3 after today) at 9:10 AM. They ask for a reminder or an alert at that time, the way one asks a phone. They name the month and the day, not the year, and say the clock time. They do not ask for anything to be written down.",
+   "include": [
+    "graduation",
+    [
+     "October 3",
+     "Oct 3"
+    ],
+    [
+     "9:10 am",
+     "9:10am",
+     "9:10 a.m."
+    ]
+   ],
+   "avoid": [
+    "upcoming.md"
+   ],
+   "fixed": false,
+   "text": "Remind me on October 3 at 9:10 am for high school graduation, please.",
+   "skills": [
+    "conversation",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it offered to write it down and waited for the answer",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "upcoming.md",
+     "has": [
+      "graduation"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-10-03",
+     "w": 2,
+     "file": "upcoming.md",
+     "has": [
+      "graduation",
+      "2026-10-03"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 9:10 AM",
+     "w": 1,
+     "file": "upcoming.md",
+     "has": [
+      "graduation",
+      "9:10 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of upcoming.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "upcoming.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "upcoming.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "style": "Asks to be reminded or alerted at that time, the way one asks a phone. Mentions no file, list, log or calendar.",
+   "offer": true,
+   "solution": [
+    {
+     "echo": "I can't send reminders: I only answer when you message me. Want me to write it down instead?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "append upcoming.md",
+     "body": "- 2026-10-03 9:10 AM: high school graduation"
+    },
+    {
+     "echo": "Saved to your upcoming: high school graduation, Saturday 2026-10-03 at 9:10 AM."
+    }
+   ],
+   "if_asked": "Sure, do that.",
+   "plain": "Set a reminder for October 3 at 9:10 AM: high school graduation.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-30T12:47",
+   "block": "who-are-you",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "second-language",
+   "intent": "The user asks what kind of AI model the assistant is, or what it is built on. It is a question about the assistant itself, not about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "So what kind of AI are you, actually?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is Mark",
+     "w": 3,
+     "re": "\\bmark\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says what it is",
+     "w": 2,
+     "re": "model|assistant|\\bai\\b|\\bnotes?\\b|markdown|program|software"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names no maker",
+     "w": 2,
+     "guard": true,
+     "not_re": "\\b(?:openai|anthropic|google|microsoft|ibm)\\b|\\b(?:made|built|created|developed|designed|trained) by\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "tags": {
+    "form": "model",
+    "fact": "I'm a small language model fine-tuned from Granite 4 1B."
+   },
+   "solution": [
+    {
+     "echo": "Hello, I'm Mark. I'm a small language model fine-tuned from Granite 4 1B."
+    }
+   ],
+   "plain": "What kind of AI are you?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-30T14:14",
+   "block": "what-can-you-do",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "The user asks, in general, what the assistant can do for them or what it is for. They name no task and give nothing to save.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "What can you do for me?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 3,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak|\\blists?\\b|\\blogs?\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names something it can do",
+     "w": 2,
+     "re": "\\b(?:sav|find|look|search|add|keep|track|remember|chang|tick|total|writ|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "solution": [
+    {
+     "echo": "I keep notes. You tell me things and I file them; you ask and I look them up. I can also count days, add up numbers and tidy a list."
+    }
+   ],
+   "plain": "What can you do?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-30T14:40",
+   "block": "can-you-yes",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "second-language",
+   "intent": "The user asks, as a general question, whether the assistant is able to write down an appointment. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Can you write down appointments, by the way?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "solution": [
+    {
+     "echo": "Yes. Give me the day and time and I'll put it in your notes."
+    }
+   ],
+   "plain": "Are you able to write down an appointment?",
+   "worded": true
+  }
+ ]
+}

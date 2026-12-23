@@ -1,0 +1,112 @@
+{
+ "id": "m300-490",
+ "now": "2027-03-10T15:10",
+ "plan": {
+  "edition": 5,
+  "kind": "reformat",
+  "sub": "table-to-list",
+  "person": "a dentist's receptionist in a new-build estate",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "desk-jobs.md": "# Desk jobs before opening\nThis is my front desk list for Wednesday at Cedar Reach Dental, by the new estate's show home.\n\n| Job | Detail |\n| --- | --- |\n| Check voicemail | Call back anyone who left a message overnight. |\n| Wipe the counter | Use the wipes in the drawer by the card reader. |\n| Print the diary | Leave a copy in Priya's room. |\n| Move the pavement sign | Put it by the path from Juniper Close. |",
+  "curtain-notes.md": "# Curtains for the spare room\nThese are my measurements and ideas for the spare room at 14 Juniper Close.\n\n- Window recess is 118 cm wide.\n- From the top of the recess to the sill is 104 cm.\n- Take the pale green paint sample to the shop on Saturday.\n- Ask Mum if she still has the brass curtain rings."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-10T15:10",
+   "block": "markdown-reformat",
+   "level": 2,
+   "text": "Can you turn the table in Desk jobs before opening into a plain bullet list? One bullet per row, with the job and its detail on the same line.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "Check voicemail: a list line of its own",
+     "w": 2,
+     "file": "desk-jobs.md",
+     "has": [
+      "voicemail"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "Wipe the counter: a list line of its own",
+     "w": 2,
+     "file": "desk-jobs.md",
+     "has": [
+      "counter"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "Print the diary: a list line of its own",
+     "w": 2,
+     "file": "desk-jobs.md",
+     "has": [
+      "diary"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "Move the pavement sign: a list line of its own",
+     "w": 2,
+     "file": "desk-jobs.md",
+     "has": [
+      "pavement"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "no table row is left",
+     "w": 2,
+     "file": "desk-jobs.md",
+     "re": "^\\s*\\|",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "desk-jobs.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read desk-jobs.md"
+    },
+    {
+     "call": "write desk-jobs.md",
+     "body": "# Desk jobs before opening\nThis is my front desk list for Wednesday at Cedar Reach Dental, by the new estate's show home.\n\n- Check voicemail, Call back anyone who left a message overnight.\n- Wipe the counter, Use the wipes in the drawer by the card reader.\n- Print the diary, Leave a copy in Priya's room.\n- Move the pavement sign, Put it by the path from Juniper Close."
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "m300-237",
+ "seed": 557639362,
+ "now": "2027-04-20T15:47",
+ "plan": {
+  "trap": "emoji-lines",
+  "voice": "dictated",
+  "start_files": 10,
+  "length": 0,
+  "n_steps": 1,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "exercise",
+   "gift-ideas",
+   "home-reference",
+   "meal-ideas",
+   "music-practice",
+   "packing",
+   "plants",
+   "reading-list",
+   "shopping",
+   "trips"
+  ]
+ },
+ "files": {
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n1. wind chimes \u2b50\n2. multi-tool\n3. photo album\n4. kite\n5. sunglasses\n6. jar of local honey \u2b50",
+  "groceries.md": "# Groceries\nWhat we need from the store.\n\n1. macaroni\n2. carrots \ud83d\udd25\n3. deli ham \ud83d\udd25\n4. almonds\n5. celery\n6. raisins\n7. red grapes\n8. vanilla extract \u2b50",
+  "home-info.md": "# Home Info\nFacts about the house that I look up again and again.",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n- 2027-04-11 7:30 AM: hard part again\n- 2027-04-12 3:45 PM: hard part again\n- 2027-04-13 4:05 PM: old pieces from memory (!!)\n- 2027-04-15 6:45 AM: practice with headphones on \ud83d\udd25\n- 2027-04-15 9:05 AM: practice with headphones on \ud83d\udd25\n- 2027-04-15 3:40 PM: slow practice with clean notes\n- 2027-04-15 9:50 PM: bridge section again\n- 2027-04-16 7:35 AM: posture and hand position\n- 2027-04-16 1:40 PM: practice after work\n- 2027-04-17 6:40 AM: listening back to my own playing\n- 2027-04-17 7:25 AM: hard part again \ud83d\udd25\n- 2027-04-17 4:35 PM: review of last week's lesson material\n- 2027-04-19 6:55 AM: first try at a new song",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- sunflowers\n  - Got it from: grocery store checkout\n  - Next feeding: 2028-05-10\n  - Watering: three ice cubes each Wednesday\n  - Pot: five-gallon bucket with holes\n- zinnias\n  - Pot: brass bowl\n  - Location: living room mantel\n  - Watering: every two weeks with distilled water\n  - Paid: $31.99\n- garlic chives\n  - Trouble: Japanese beetles\n  - Last repotted: 2027-01-27\n  - Paid: $57.95\n- milkweed\n  - Watering: half a cup every five days\n  - Last repotted: 2026-10-19\n- crape myrtle\n  - Got it from: division from my sister\n  - Location: along the driveway\n  - Pot: peat starter cells\n- sweet potato slips\n  - Location: entryway plant stand\n  - Last repotted: 2026-08-29\n- okra\n  - Got it from: cutting from a coworker\n  - Watering: light sprinkle each morning\n- agave\n  - Watering: rain barrel when it has not rained\n  - Next feeding: 2027-08-28\n- marigolds\n  - Paid: $60.95\n  - Next feeding: 2028-04-16\n- prickly pear\n  - Paid: $42.99\n  - Last repotted: 2026-01-25\n  - Location: side yard near the spigot\n- chocolate mint\n  - Paid: $125.00\n  - Last repotted: 2026-10-26\n  - Location: top of the bookcase\n  - Got it from: landlord's leftover pots\n- purple coneflower\n  - Paid: $97.99\n  - Watering: self-watering reservoir refill on Mondays\n  - Trouble: yellowing lower leaves\n  - Got it from: tent sale in the mall parking lot",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n## Fiction\n- [ ] short stories about suburban neighbors\n- [ ] guide to backpacking meals\n- [ ] novel about rival florists\n- [ ] book on writing better emails\n- [ ] introduction to chess openings\n- [ ] essay collection on fatherhood\n\n## Science\n- [ ] novel set on a river barge\n- [ ] book on learning to sail\n- [x] novel about a high school marching band\n- [ ] book on the geology of canyons \ud83d\udd25\n- [ ] handbook on public speaking\n\n## How-to\n- [x] history of the telephone\n- [ ] novel about a traveling circus\n- [x] cookbook of holiday cookies\n- [x] novel about a failing newspaper\n- [x] history of rodeo \ud83d\udd25\n\n## Memoir\n- [ ] novel about a small-town librarian\n- [x] book about glaciers\n- [x] guide to home budgeting \ud83d\udd25\n- [x] book of logic puzzles\n- [x] primer on the stock market \u2b50",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n1. reusable tote\n2. leggings\n3. picnic blanket (!!)\n4. slippers\n5. sweatshirt\n6. rope\n7. itinerary\n8. windbreaker\n9. allergy pills \u2014 ok\n10. pocket knife\n11. antacids \u2705\n12. sewing kit\n13. wristwatch \u2705\n14. compass\n15. hair ties\n16. phrasebook",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n- 2027-04-07 8:45 AM: leaf raking for exercise, 40 min\n- 2027-04-09 11:45 AM: interval workout on the machines, 85 min\n- 2027-04-09 8:55 PM: arms and abs, 10 min\n- 2027-04-09 9:30 PM: morning walk with a neighbor, 90 min\n- 2027-04-09 10:05 PM: walk to the store and back \u2705, 40 min\n- 2027-04-11 2:00 PM: weights with a trainer \u2b50, 35 min\n- 2027-04-11 4:30 PM: gentle movement class (!!), 75 min\n- 2027-04-12 11:40 AM: stairs all day at work, 55 min\n- 2027-04-14 3:05 PM: moving boxes all afternoon \u2014 ok, 90 min\n- 2027-04-16 8:55 AM: stairs all day at work, 95 min\n- 2027-04-17 12:50 PM: open gym with friends, 35 min\n- 2027-04-17 3:45 PM: chest and triceps, 115 min\n- 2027-04-18 8:10 AM: posture exercises at the desk, 75 min\n- 2027-04-18 3:35 PM: easy swim with no clock \u2705, 75 min\n- 2027-04-19 7:50 PM: full-body lifting session \u2b50, 70 min",
+  "trips.md": "# Trips\nPlans and details for each trip.\n\n## Diwali visit to cousins in Edison\n- Leaves: May 30\n- Must do: antique mall on the main drag\n- Staying at: treehouse\n\n## summer mission trip to the border\n- Don't forget: guitar\n- Nights: 12\n\n## April cherry blossom trip to Washington\n- Staying at: hostel bunk room\n- Nights: 2\n\n## Eid visit to Dearborn\n- Nights: 11\n- Traveling with: in-laws\n\n## winter solstice at the Grand Canyon\n- Leaves: January 30\n- Getting there: dad's truck towing the boat\n- Staying at: houseboat\n\n## February snowbird stay in Yuma\n- Nights: 4\n- Staying at: church retreat center\n- Must do: ride the old carousel\n- Traveling with: church youth group\n\n## fall elk-viewing drive in Montana\n- Lodging phone: 555-0125\n- Leaves: March 8\n\n## January ice fishing weekend in Wisconsin\n- Getting there: sleeper car\n- Nights: 5\n- Lodging phone: 555-0162\n\n## Father's Day float trip on the Buffalo River\n- Nights: 9\n- Leaves: August 14\n- Getting there: float plane\n- Traveling with: cousins from Fresno\n\n## Veterans Day trip to the memorials\n- Don't forget: swimsuits\n- Lodging phone: 555-0186\n- Traveling with: solo\n\n## Lunar New Year visit to San Francisco\n- Getting there: toll road straight through\n- Lodging phone: 555-0183\n\n## Passover week with family in Brooklyn\n- Getting there: bikes on the commuter rail\n- Don't forget: hiking poles\n- Nights: 6\n\n## August state fair trip to Des Moines\n- Must do: soak in the hot spring\n- Leaves: February 25\n- Traveling with: nephew\n- Nights: 7\n\n## October chili cook-off trip to Terlingua\n- Traveling with: my sister\n- Nights: 8\n- Leaves: June 16\n- Getting there: rideshare from the airport\n\n## winter work trip to Seattle\n- Traveling with: my mother\n- Lodging phone: 555-0161\n- Must do: kayak the inlet\n- Getting there: puddle jumper from the hub",
+  "what-to-cook.md": "# What to cook\nDishes to choose from when planning the week.\n\n## Weeknight dinners\n- [x] spinach and feta stuffed chicken\n- [ ] broccoli cheddar soup\n- [ ] roasted cauliflower bowls \u2b50\n- [ ] baked cod with lemon \u2705\n\n## Company meals\n- [ ] veggie burgers with sweet potato fries \ud83d\udd25\n- [ ] ravioli with brown butter\n- [ ] garlic butter shrimp over rice\n\n## Slow cooker\n- [ ] scrambled eggs and toast\n- [ ] baked ham sliders \u2b50\n- [ ] tortellini in broth\n- [ ] peanut noodles with chicken\n\n## Meatless\n- [ ] french toast and sausage links\n- [ ] polenta with roasted tomatoes \u2705\n- [ ] roasted vegetable grain bowls"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-20T15:47",
+   "block": "which-file",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "dictated",
+   "intent": "The user asks for the name of the file that holds their home reference notes (Home Info: Facts about the house that I look up again and again.) They do not know the file name. They ask where it is kept, without using the file's title.",
+   "include": [],
+   "avoid": [
+    "home-info.md"
+   ],
+   "fixed": false,
+   "text": "so um I have no idea where you keep all those facts about the house that I look up again and again like I don't even know what that place is called",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "home-info.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is home-info.md."
+    }
+   ],
+   "plain": "Where do you keep my home reference notes? I mean which file.",
+   "worded": true
+  }
+ ]
+}

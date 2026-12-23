@@ -1,0 +1,106 @@
+{
+ "id": "m300-502",
+ "now": "2030-01-27T18:06",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_strike"
+  ],
+  "person": "Uri, a sound engineer living in a houseshare",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "kitchen-restock.md": "# Kitchen restock\nWhat I need to pick up for our kitchen on Cedar Road.\n\n- Oat milk for tea when I get back from late mixes\n- Dish soap for the shared sink\n- Basmati rice for my shelf above Mina’s\n- Smoked paprika to replace the last of Dev’s",
+  "dad-birthday.md": "# Dad’s birthday\nA few things to sort before Dad’s birthday in February.\n\n- Ask Liat for the photo of Dad with the wonky kite\n- Get a print made at the shop by the station\n- Look for a blue frame, not silver\n- Post it by 2030-02-05"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2030-01-27T18:06",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you cross out the paprika on my kitchen restock list but leave it there?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- ~~Smoked paprika to replace the last of Dev’s~~: there",
+     "w": 3,
+     "file": "kitchen-restock.md",
+     "re": "^\\s*[-*+]\\s+\\~\\~Smoked\\ paprika\\ to\\ replace\\ the\\ last\\ of\\ Dev’s\\~\\~\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "- Smoked paprika to replace the last of Dev’s: no longer there",
+     "w": 3,
+     "file": "kitchen-restock.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Smoked\\ paprika\\ to\\ replace\\ the\\ last\\ of\\ Dev’s\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "kitchen-restock.md has 4 list and table lines",
+     "w": 2,
+     "file": "kitchen-restock.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "kitchen-restock.md",
+     "patterns": [
+      "^\\s*[-*+]\\s+Oat\\ milk\\ for\\ tea\\ when\\ I\\ get\\ back\\ from\\ late\\ mixes\\s*$",
+      "^\\s*[-*+]\\s+Dish\\ soap\\ for\\ the\\ shared\\ sink\\s*$",
+      "^\\s*[-*+]\\s+Basmati\\ rice\\ for\\ my\\ shelf\\ above\\ Mina’s\\s*$",
+      "^\\s*[-*+]\\s+\\~\\~Smoked\\ paprika\\ to\\ replace\\ the\\ last\\ of\\ Dev’s\\~\\~\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "kitchen-restock.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read kitchen-restock.md"
+    },
+    {
+     "call": "replace kitchen-restock.md 7-7",
+     "body": "- ~~Smoked paprika to replace the last of Dev’s~~"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

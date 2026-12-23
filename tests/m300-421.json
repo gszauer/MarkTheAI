@@ -1,0 +1,92 @@
+{
+ "id": "m300-421",
+ "now": "2027-06-17T17:42",
+ "plan": {
+  "edition": 3,
+  "kind": "total",
+  "person": "a bus mechanic in a suburb",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "mums-quilt.md": "# Mum's quilt\nI keep track of the blue binding on Mum's quilt here, along with little things from the week.\n\n- 2027-06-03: I stitched 32 cm of binding along the bottom edge.\n- 2027-06-05: I stitched 28 cm of binding while Mum was on the phone.\n- 2027-06-06: Picked up a lemon slice for Mum from the bakery on Sydney Road.\n- 2027-06-07: I stitched 41 cm of binding and made it around the first corner.\n- 2027-06-09: I stitched 35 cm of binding at the kitchen table.\n- 2027-06-11: Swapped the early shift at Coburg bus depot with Priya.\n- 2027-06-12: I stitched 46 cm of binding after tea.\n- 2027-06-15: I stitched 24 cm of binding and stopped at the next corner.\n- 2027-06-17: I stitched 38 cm of binding before work.",
+  "depot-locker.md": "# Depot locker\nThis is where I keep the details for my locker at Coburg bus depot.\n\n- Locker 18, beside the boot rack.\n- Spare socks are in the old biscuit tin.\n- Priya has my small torch until Friday.\n- Take the greasy overalls home on Saturday."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-17T17:42",
+   "block": "find-total",
+   "level": 2,
+   "text": "how many cm of binding have I sewn onto Mum's quilt so far?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 244",
+     "w": 3,
+     "has": [
+      "244"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 1,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched with the log's own word to get every line",
+     "w": 2,
+     "tool": "search",
+     "min": 2
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search sewn"
+    },
+    {
+     "call": "find stitched binding onto Mum's quilt"
+    },
+    {
+     "call": "search stitched"
+    },
+    {
+     "call": "calc 32 + 28 + 41 + 35 + 46 + 24 + 38"
+    },
+    {
+     "echo": "244 cm so far."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "total",
+  "answer_line": null,
+  "question_word": "sewn",
+  "search_word": null,
+  "note_word": "stitched",
+  "phrase": "stitched binding onto Mum's quilt"
+ }
+}

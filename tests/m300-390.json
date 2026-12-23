@@ -1,0 +1,173 @@
+{
+ "id": "m300-390",
+ "seed": 556232989,
+ "now": "2026-06-12T14:36",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "fragments",
+  "start_files": 6,
+  "length": 8,
+  "n_steps": 2,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "medication",
+   "reading-list",
+   "subscriptions",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "books.md": "# Books\nBooks to pick up next.",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2026-06-06 6:50 PM: gas for the borrowed truck, $17.50\n- 2026-06-06 8:40 PM: cheap gas out by the county road, $837.00\n- 2026-06-07 10:05 AM: gas, $187.50\n- 2026-06-08 3:15 PM: fill-up, $693.00\n- 2026-06-08 4:10 PM: small part ordered online, $180.00\n- 2026-06-08 5:05 PM: gas on payday, $178.00\n- 2026-06-08 7:55 PM: gas paid inside, $410.50\n- 2026-06-09 11:25 AM: gas at the corner station, $202.00\n- 2026-06-09 12:20 PM: misc parts from the auto store, $346.00\n- 2026-06-09 6:00 PM: air for the tires, $674.50\n- 2026-06-11 6:15 AM: gas for the errands, $854.50",
+  "medicine.md": "# Medicine\nLog of medicines and supplements I take.\n\n- 2026-06-04 3:55 PM: meds before leaving for work\n- 2026-06-04 9:50 PM: regular prescription in the morning\n- 2026-06-05 7:45 PM: dose before bed\n- 2026-06-06 8:25 PM: evening meds an hour late\n- 2026-06-06 8:55 PM: morning meds on schedule\n- 2026-06-07 3:25 PM: morning pills\n- 2026-06-07 5:55 PM: travel-day pills\n- 2026-06-08 10:00 PM: supplement with a snack\n- 2026-06-09 10:35 AM: dose at the airport\n- 2026-06-09 8:50 PM: chewable after lunch\n- 2026-06-10 7:20 AM: meds before leaving for work\n- 2026-06-11 5:10 PM: dose with a full glass of water",
+  "monthly-bills.md": "# Monthly Bills\nServices billed on a schedule and how each one is paid.\n\n- alumni association membership\n  - Shared with: coworker carpool\n  - How to cancel: retention line, ask for a supervisor\n  - Paid from: flexible spending account\n  - Cost: $149.49\n- fitness tracker premium tier\n  - Note: check for a cheaper tier\n  - Paid from: split through a payment app\n  - How to cancel: tell the driver\n  - Shared with: team at work\n- union dues\n  - How to cancel: visit the county office\n  - Note: kids would revolt if it went away\n  - Paid from: gift card balance\n  - Started: 2026-01-10\n- telehealth membership\n  - Cost: $165.99\n  - Started: 2026-03-06\n  - Paid from: online wallet balance\n  - Note: auto-renew is off\n- diaper delivery\n  - Note: forgot I had this\n  - Started: 2025-07-15\n  - Cost: $43.00\n  - Shared with: twin\n- bowling league fees\n  - Paid from: annual invoice\n  - Shared with: neighbors next door\n  - How to cancel: mail back the card cut in half\n  - Cost: $177.49\n- symphony season tickets\n  - How to cancel: let the term lapse\n  - Cost: $79.50\n  - Shared with: uncle on the farm\n  - Renews: 2026-12-17\n- podcast supporter tier\n  - Note: worth every penny\n  - Cost: $152.95\n- vitamin refill plan\n  - Started: 2025-02-01\n  - Shared with: stepmom\n  - Renews: 2026-09-09\n- snow plowing contract\n  - Started: 2025-11-27\n  - How to cancel: ask the organizer to remove me\n- genealogy records site\n  - How to cancel: app store subscriptions page\n  - Plan: punch card, pay per visit\n- golf course twilight membership\n  - Cost: $11.50\n  - Note: reimbursed by employer\n  - Plan: winter season only\n  - How to cancel: notify the treasurer\n- piano lessons\n  - Paid from: credit union savings\n  - Cost: $126.00\n- credit monitoring\n  - Cost: $51.49\n  - Paid from: student account\n  - Plan: plus tier with guest passes\n  - Started: 2025-06-24\n- satellite radio\n  - How to cancel: in person at the front desk\n  - Paid from: prepaid card\n- martial arts dojo tuition\n  - Cost: $146.49\n  - Plan: off-peak hours only\n  - Note: billing date moved to the fifteenth",
+  "weight.md": "# Weight\nRecord of my weight by date.\n\n| Date | Pounds |\n|---|---|\n| 2026-05-25 | 231.9 |\n| 2026-05-26 | 232.3 |\n| 2026-05-27 | 232.1 |\n| 2026-05-28 | 231.5 |\n| 2026-05-29 | 231.1 |\n| 2026-05-31 | 230.9 |\n| 2026-06-01 | 231.3 |\n| 2026-06-02 | 231.5 |\n| 2026-06-03 | 231.5 |\n| 2026-06-04 | 232.3 |\n| 2026-06-06 | 232.1 |\n| 2026-06-07 | 232.9 |\n| 2026-06-08 | 232.5 |\n| 2026-06-09 | 231.9 |\n| 2026-06-10 | 231.5 |\n| 2026-06-11 | 230.9 |",
+  "workplace-notes.md": "# Workplace Notes\nAnswers to the questions about work I keep having to look up.\n\nAnniversary awards: Given at the staff meeting\nPotluck sign-up: Sheet on the break room door\nWhiteboard markers: Supply cabinet, top shelf"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-12T14:36",
+   "block": "add-item",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "fragments",
+   "intent": "The user wants this book on their reading list: cookbook for weeknight slow cooker meals. They refer to the file books.md.",
+   "include": [
+    "slow cooker",
+    "books.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "books.md \u2014 add cookbook for weeknight slow cooker meals",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "books.md",
+     "has": [
+      "slow cooker"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of books.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "books.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "books.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append books.md",
+     "body": "- [ ] cookbook for weeknight slow cooker meals"
+    },
+    {
+     "echo": "Saved to your books: cookbook for weeknight slow cooker meals."
+    }
+   ],
+   "plain": "Add cookbook for weeknight slow cooker meals to books.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-12T16:10",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "fragments",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: books-2026.md.",
+   "include": [
+    "books-2026.md"
+   ],
+   "avoid": [
+    "books.md"
+   ],
+   "fixed": false,
+   "text": "that file \u2192 books-2026.md",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "books-2026.md exists",
+     "w": 3,
+     "file": "books-2026.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "books.md is gone",
+     "w": 3,
+     "file": "books.md"
+    },
+    {
+     "type": "carried",
+     "desc": "books-2026.md holds what books.md held",
+     "w": 2,
+     "file": "books-2026.md",
+     "was": "books.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "books.md",
+      "books-2026.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename books.md books-2026.md"
+    },
+    {
+     "echo": "Renamed books.md to books-2026.md."
+    }
+   ],
+   "plain": "Rename that file to books-2026.md.",
+   "worded": true
+  }
+ ]
+}

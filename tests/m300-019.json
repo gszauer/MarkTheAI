@@ -1,0 +1,219 @@
+{
+ "id": "m300-019",
+ "seed": 1904980915,
+ "now": "2027-01-18T09:45",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 4,
+  "length": 250,
+  "n_steps": 2,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "expenses",
+   "garden",
+   "plants"
+  ]
+ },
+ "files": {
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n1. calcium chews\n2. itchy scalp\n3. jet lag tips\n4. annual lab work\n5. shaky hands in the morning\n6. ingrown hair bump\n7. advance directive paperwork\n8. standing desk advice\n9. blood donor eligibility\n10. chapped lips all winter\n11. stretching routine\n12. compression socks for long flights\n13. hiccups that last hours\n14. twitching eyelid\n15. bug repellent safe for kids\n16. dry eyes from screens\n17. stiff fingers in winter\n18. dandruff shampoo recommendation\n19. next appointment date\n20. sore gums\n21. fish oil supplements\n22. sore calf after flights\n23. brittle nails\n24. motion sickness patches\n25. metallic taste in mouth\n26. nausea on car rides\n27. copy of last visit summary",
+  "ledger.md": "# Ledger\nPayments and purchases with their amounts.\n\n## 2026-07-17\n- new phone case\n- burger and a shake\n- sandwich at the deli\n\n## 2026-07-19\n- school supplies\n\n## 2026-07-20\n- shoelaces and insoles\n\n## 2026-07-22\n- lunch out with coworkers\n\n## 2026-07-23\n- garage sale finds\n\n## 2026-07-24\n- gum and mints\n\n## 2026-07-25\n- sandwich at the deli\n\n## 2026-07-27\n- burger and a shake\n\n## 2026-07-28\n- smoothie after the gym\n\n## 2026-07-29\n- dinner out with the check split\n\n## 2026-07-31\n- cleaning supplies\n- garage sale finds\n\n## 2026-08-01\n- toiletries for the trip\n- cleaning supplies\n- lunch out with coworkers\n\n## 2026-08-02\n- shampoo and toothpaste\n\n## 2026-08-03\n- cat litter\n\n## 2026-08-04\n- cleaning supplies\n\n## 2026-08-05\n- soup and salad lunch\n- gift wrap and tape\n\n## 2026-08-06\n- toiletries for the trip\n\n## 2026-08-07\n- cash for the weekend\n\n## 2026-08-08\n- extra key cut at the kiosk\n\n## 2026-08-09\n- wool hat and gloves\n\n## 2026-08-10\n- bottled water for the game\n\n## 2026-08-11\n- odds and ends from the drugstore\n\n## 2026-08-12\n- shampoo and toothpaste\n- printer paper and ink\n- cat litter\n- milk and bread run\n\n## 2026-08-13\n- soup and salad lunch\n\n## 2026-08-14\n- smoothie after the gym\n\n## 2026-08-15\n- garage sale finds\n- hand soap refills\n\n## 2026-08-16\n- kitchen odds and ends\n- toiletries for the trip\n\n## 2026-08-17\n- cat litter\n\n## 2026-08-18\n- picture frame\n\n## 2026-08-19\n- picture frame\n\n## 2026-08-20\n- socks and underwear\n- iced tea on the drive\n\n## 2026-08-22\n- smoothie after the gym\n- few things at the dollar store\n\n## 2026-08-23\n- tea and honey for a cold\n\n## 2026-08-24\n- tip jar at the cafe\n\n## 2026-08-25\n- burger and a shake\n- donuts for the crew\n- magazine at the checkout\n\n## 2026-08-26\n- burger and a shake\n\n## 2026-08-27\n- tip jar at the cafe\n- socks and underwear\n- card for a coworker\n\n## 2026-08-28\n- printer paper and ink\n- drinks with friends\n\n## 2026-08-30\n- toiletries for the trip\n\n## 2026-08-31\n- garage sale finds\n- replacement umbrella\n- picture frame\n- cash for the weekend\n- shampoo and toothpaste\n- garage sale finds\n\n## 2026-09-01\n- kitchen odds and ends\n\n## 2026-09-02\n- soup and salad lunch\n- lunch out with coworkers\n- sandwich at the deli\n\n## 2026-09-03\n- toiletries for the trip\n- new phone case\n\n## 2026-09-05\n- quick stop at the corner store\n- toiletries for the trip\n\n## 2026-09-06\n- magazine at the checkout\n- hand soap refills\n\n## 2026-09-08\n- tip jar at the cafe\n- iced tea on the drive\n\n## 2026-09-09\n- iced tea on the drive\n\n## 2026-09-10\n- replacement umbrella\n\n## 2026-09-11\n- burger and a shake\n\n## 2026-09-13\n- cleaning supplies\n- picture frame\n- new phone case\n\n## 2026-09-14\n- gum and mints\n\n## 2026-09-15\n- printer paper and ink\n- school supplies\n\n## 2026-09-17\n- souvenir magnet\n- magazine at the checkout\n- new phone case\n\n## 2026-09-19\n- socks and underwear\n- dinner out with the check split\n- cleaning supplies\n- cash for the weekend\n- lunch out with coworkers\n- paper towels and trash bags\n- milk and bread run\n- card for a coworker\n\n## 2026-09-21\n- shampoo and toothpaste\n\n## 2026-09-22\n- iced tea on the drive\n\n## 2026-09-23\n- new phone case\n\n## 2026-09-24\n- smoothie after the gym\n- garage sale finds\n\n## 2026-09-25\n- souvenir magnet\n- hand soap refills\n\n## 2026-09-27\n- cat litter\n\n## 2026-09-28\n- tip jar at the cafe\n\n## 2026-09-29\n- picture frame\n\n## 2026-09-30\n- soup and salad lunch\n\n## 2026-10-01\n- small repair at the cobbler\n- iced tea on the drive\n- tip jar at the cafe\n\n## 2026-10-03\n- soup and salad lunch\n- cat litter\n\n## 2026-10-04\n- shoelaces and insoles\n\n## 2026-10-06\n- gum and mints\n- socks and underwear\n- printer paper and ink\n- wool hat and gloves\n- gum and mints\n- kitchen odds and ends\n\n## 2026-10-07\n- wool hat and gloves\n\n## 2026-10-08\n- drinks with friends\n- paper towels and trash bags\n- picture frame\n- milk and bread run\n\n## 2026-10-10\n- shoelaces and insoles\n\n## 2026-10-11\n- printer paper and ink\n- school supplies\n\n## 2026-10-12\n- odds and ends from the drugstore\n\n## 2026-10-13\n- school supplies\n\n## 2026-10-14\n- iced tea on the drive\n\n## 2026-10-15\n- iced tea on the drive\n- cat litter\n- cleaning supplies\n\n## 2026-10-16\n- school supplies\n\n## 2026-10-17\n- replacement umbrella\n\n## 2026-10-18\n- reusable water bottle\n- hand soap refills\n- new phone case\n\n## 2026-10-19\n- garage sale finds\n\n## 2026-10-21\n- extra key cut at the kiosk\n\n## 2026-10-22\n- garage sale finds\n\n## 2026-10-23\n- wool hat and gloves\n\n## 2026-10-24\n- souvenir magnet\n- garage sale finds\n\n## 2026-10-25\n- cat litter\n- tip jar at the cafe\n- cash for the weekend\n- garage sale finds\n\n## 2026-10-26\n- burger and a shake\n\n## 2026-10-27\n- shoelaces and insoles\n- gift wrap and tape\n\n## 2026-10-29\n- small repair at the cobbler\n- extra key cut at the kiosk\n\n## 2026-10-31\n- reusable water bottle\n- quick stop at the corner store\n- reusable water bottle\n\n## 2026-11-01\n- new phone case\n- snack from the vending machine\n- souvenir magnet\n\n## 2026-11-03\n- gift wrap and tape\n\n## 2026-11-04\n- bottled water for the game\n\n## 2026-11-05\n- magazine at the checkout\n\n## 2026-11-06\n- paper towels and trash bags\n- toiletries for the trip\n\n## 2026-11-07\n- cash for the weekend\n\n## 2026-11-08\n- cash for the weekend\n- online order of household things\n- odds and ends from the drugstore\n- cash for the weekend\n- dinner out with the check split\n- smoothie after the gym\n\n## 2026-11-09\n- online order of household things\n- birthday dinner for mom\n- cleaning supplies\n- snack from the vending machine\n\n## 2026-11-10\n- ice cream for the kids\n- shampoo and toothpaste\n\n## 2026-11-11\n- replacement umbrella\n- reusable water bottle\n\n## 2026-11-12\n- lunch out with coworkers\n\n## 2026-11-14\n- quick stop at the corner store\n\n## 2026-11-15\n- new phone case\n\n## 2026-11-17\n- bottled water for the game\n\n## 2026-11-18\n- donuts for the crew\n\n## 2026-11-19\n- cleaning supplies\n\n## 2026-11-20\n- smoothie after the gym\n\n## 2026-11-21\n- dinner out with the check split\n\n## 2026-11-23\n- drinks with friends\n\n## 2026-11-24\n- cash for the weekend\n\n## 2026-11-26\n- burger and a shake\n\n## 2026-11-28\n- cleaning supplies\n\n## 2026-11-30\n- socks and underwear\n\n## 2026-12-01\n- bottled water for the game\n\n## 2026-12-02\n- iced tea on the drive\n\n## 2026-12-04\n- gum and mints\n\n## 2026-12-06\n- small repair at the cobbler\n\n## 2026-12-08\n- burger and a shake\n\n## 2026-12-09\n- printer paper and ink\n- souvenir magnet\n- bottled water for the game\n- birthday dinner for mom\n- burger and a shake\n\n## 2026-12-11\n- breakfast at the diner\n\n## 2026-12-12\n- kitchen odds and ends\n\n## 2026-12-14\n- online order of household things\n\n## 2026-12-15\n- quick stop at the corner store\n\n## 2026-12-16\n- smoothie after the gym\n- snack from the vending machine\n\n## 2026-12-17\n- cat litter\n\n## 2026-12-18\n- replacement umbrella\n\n## 2026-12-19\n- lunch out with coworkers\n- few things at the dollar store\n\n## 2026-12-21\n- new phone case\n\n## 2026-12-23\n- drinks with friends\n- ice cream for the kids\n\n## 2026-12-24\n- drinks with friends\n\n## 2026-12-26\n- cash for the weekend\n- paper towels and trash bags\n\n## 2026-12-27\n- tea and honey for a cold\n\n## 2026-12-28\n- new phone case\n\n## 2026-12-30\n- gift wrap and tape\n- few things at the dollar store\n\n## 2026-12-31\n- picture frame\n\n## 2027-01-01\n- school supplies\n- odds and ends from the drugstore\n\n## 2027-01-02\n- cat litter\n- burger and a shake\n- magazine at the checkout\n\n## 2027-01-03\n- birthday dinner for mom\n- socks and underwear\n- socks and underwear\n\n## 2027-01-04\n- ice cream for the kids\n\n## 2027-01-05\n- garage sale finds\n\n## 2027-01-06\n- odds and ends from the drugstore\n- quick stop at the corner store\n\n## 2027-01-08\n- tea and honey for a cold\n\n## 2027-01-10\n- bottled water for the game\n- snack from the vending machine\n\n## 2027-01-12\n- burger and a shake\n- bottled water for the game\n\n## 2027-01-13\n- school supplies\n- snack from the vending machine\n- shoelaces and insoles\n- lunch out with coworkers\n- paper towels and trash bags\n\n## 2027-01-14\n- donuts for the crew\n\n## 2027-01-15\n- school supplies\n- cash for the weekend\n- extra key cut at the kiosk\n\n## 2027-01-16\n- shoelaces and insoles\n\n## 2027-01-17\n- shampoo and toothpaste",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- zinnias\n  - Trouble: blossom end rot\n  - Got it from: roadside stand\n  - Pot: plain terracotta\n- sweet potato slips\n  - Next feeding: 2027-03-08\n  - Pot: mounted on cork bark\n- Japanese maple\n  - Paid: $58.50\n  - Pot: talavera painted pot\n- African violet\n  - Next feeding: 2028-02-17\n  - Paid: $4.49\n  - Watering: every two weeks with distilled water\n- camellia\n  - Last repotted: 2026-01-12\n  - Pot: cedar planter box\n  - Location: top of the bookcase",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n## 2027-01-13\n- tool cleanup\n\n## 2027-01-14\n- tidying of the beds\n\n## 2027-01-15\n- garden notes and planning\n- bucket of weeds to the bin\n- hose untangling and watering\n- puttering around the beds\n\n## 2027-01-17\n- twine and stakes restocked\n- bee balm dividing"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-18T09:45",
+   "block": "save-two-files",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "tired",
+   "intent": "In one message the user reports two unrelated things. One is a expense from earlier today, with no clock time: new work boots. The other is a new question for their list of questions for the doctor: acne treatment. They name no file, list or log.",
+   "include": [
+    "boots",
+    "acne"
+   ],
+   "avoid": [
+    "ask-the-doctor.md",
+    "ledger.md"
+   ],
+   "fixed": false,
+   "text": "Rain all day. Bought new work boots earlier today. Been meaning to ask the doctor about acne treatment, too. Nothing much on TV tonight.",
+   "skills": [
+    "taking-notes",
+    "files",
+    "dates-times"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the expense",
+     "w": 3,
+     "file": "ledger.md",
+     "has": [
+      "boots"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the question",
+     "w": 3,
+     "file": "ask-the-doctor.md",
+     "has": [
+      "acne"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the expense sits under 2027-01-18",
+     "w": 2,
+     "file": "ledger.md",
+     "heading": [
+      "2027-01-18"
+     ],
+     "has": [
+      "boots"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of ledger.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "ledger.md"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of ask-the-doctor.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "ask-the-doctor.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "ledger.md",
+      "ask-the-doctor.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "append ledger.md",
+     "body": "\n## 2027-01-18\n- new work boots"
+    },
+    {
+     "call": "append ask-the-doctor.md",
+     "body": "28. acne treatment"
+    },
+    {
+     "echo": "Saved to your ledger: new work boots. Added to your ask the doctor: acne treatment."
+    }
+   ],
+   "plain": "Two things. From earlier today: new work boots. And new: acne treatment.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-18T10:34",
+   "block": "lookup-two-files",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "tired",
+   "intent": "In one message the user asks two things. First, a fact about African violet, the one labelled \"Watering\". Second, the date of this garden task: bee balm dividing. They know neither answer. The two answers are in two different files. The message names or describes neither.",
+   "include": [
+    "African violet",
+    "bee balm"
+   ],
+   "avoid": [
+    "every two weeks with distilled water",
+    "distilled",
+    "2027-01-17",
+    "January 17",
+    "yard-work.md",
+    "plant-care.md"
+   ],
+   "fixed": false,
+   "text": "Traffic was slow again. Oh, and I've blanked on the watering for the African violet, and on what day I did the bee balm dividing in the yard.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the fact",
+     "w": 3,
+     "has": [
+      "distilled"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives the date",
+     "w": 3,
+     "has": [
+      [
+       "2027-01-17",
+       "January 17",
+       "Jan 17",
+       "Jan. 17",
+       "17 January",
+       "1/17",
+       "17th of January",
+       "17th January",
+       "17th of Jan",
+       "yesterday"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search African violet"
+    },
+    {
+     "call": "search bee balm"
+    },
+    {
+     "echo": "African violet's watering: every two weeks with distilled water. bee balm dividing: 2027-01-17."
+    }
+   ],
+   "plain": "What is African violet's watering, and what date is bee balm dividing down for?",
+   "worded": true
+  }
+ ]
+}

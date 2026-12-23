@@ -1,0 +1,95 @@
+{
+ "id": "m300-123",
+ "seed": 1366161781,
+ "now": "2026-11-29T15:27",
+ "plan": {
+  "trap": "same-first-name",
+  "voice": "fragments",
+  "start_files": 6,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "doctor-questions",
+   "medication",
+   "people",
+   "projects",
+   "running"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n- Antoine\n  - Phone: 555-0122\n  - Met at: summer camp\n  - Favorite food: clam chowder\n- Priscilla\n  - Works as: home health aide\n  - Allergic to: sulfa drugs\n- Zelda\n  - Phone: 555-0162\n  - Met at: roller rink\n- Mariam\n  - Works as: hospice nurse\n  - Birthday: June 5\n- Bernardo\n  - Met at: high school marching band\n  - Works as: tugboat deckhand\n  - Birthday: January 6\n- Karen\n  - Works as: stay-at-home dad\n  - Allergic to: kiwi\n  - Birthday: October 27\n  - Met at: rodeo grounds\n- Emmett\n  - Met at: county fair\n  - Favorite food: gumbo\n- Sokha\n  - Phone: 555-0119\n  - Met at: night shift at the cannery\n- Jamal\n  - Works as: dental hygienist\n  - Allergic to: mold\n  - Lives in: Dayton\n- Mabel\n  - Works as: grant writer\n  - Favorite food: fish tacos\n- Hadley\n  - Met at: community garden plot\n  - Birthday: October 4\n- Kainoa\n  - Birthday: May 2\n  - Allergic to: wheat\n  - Favorite food: kielbasa\n  - Lives in: Asheville\n- Shirley\n  - Hobby: fly fishing\n  - Phone: 555-0139\n  - Met at: quilting guild\n- Hilary\n  - Hobby: vintage motorcycles\n  - Favorite food: injera with lentils\n- Rakesh\n  - Met at: mosque potluck\n  - Hobby: genealogy\n  - Birthday: December 28\n  - Works as: welding instructor\n- Conrad\n  - Allergic to: wool\n  - Met at: cousin's wedding\n  - Favorite food: matzo ball soup\n- Adelaide\n  - Works as: tribal librarian\n  - Lives in: Bozeman\n  - Birthday: May 30\n- Kiyoshi\n  - Allergic to: sesame\n  - Phone: 555-0190\n  - Lives in: Santa Fe\n- Guadalupe\n  - Met at: chess club\n  - Allergic to: strawberries\n  - Works as: middle school band director\n- Rodolfo\n  - Met at: citizenship class\n  - Works as: union electrician\n  - Phone: 555-0131\n  - Hobby: sourdough baking\n- Natalie\n  - Favorite food: green chile stew\n  - Phone: 555-0112\n  - Lives in: Tucson\n- Tesfaye\n  - Met at: pottery class\n  - Hobby: marathon training\n- Colette\n  - Birthday: January 8\n  - Met at: recovery group\n  - Favorite food: tamales\n  - Works as: freelance illustrator\n- Graciela Trivedi\n  - Birthday: December 24\n  - Hobby: model trains\n  - Favorite food: falafel\n- Graciela Manalo\n  - Met at: freshman dorm\n  - Lives in: Pensacola\n  - Hobby: embroidery\n- Trinh\n  - Met at: trivia night\n  - Works as: city bus mechanic",
+  "health-questions.md": "# Health questions\nHealth concerns to ask the doctor about.\n\n1. blood donor eligibility\n2. compression socks for long flights\n3. telehealth follow-up option\n4. constant thirst",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n- [ ] send a message in a bottle\n- [ ] try stand-up paddleboarding\n- [ ] learn to whistle with two fingers\n- [ ] spend a week off the grid\n- [x] see a play outdoors\n- [x] pet a stingray\n- [ ] ride in a helicopter\n- [ ] try fried alligator\n- [ ] win a trivia night\n- [x] go on a silent retreat\n- [x] stay up for a meteor shower\n- [x] fly first class once\n- [ ] throw a surprise party\n- [ ] write a letter to future self\n- [ ] spend a night on a houseboat\n- [ ] go tubing down a river\n- [x] see a drive-in movie\n- [x] see a covered bridge\n- [ ] see a geyser erupt\n- [ ] walk across a suspension bridge\n- [ ] ride a tandem bicycle\n- [x] go to a film festival\n- [ ] try a polar plunge",
+  "medicine.md": "# Medicine\nLog of medicines and supplements I take.\n\n- 2026-11-22 2:25 PM: first dose from the new bottle\n- 2026-11-23 10:40 AM: noon dose\n- 2026-11-24 12:55 PM: dose after brushing teeth\n- 2026-11-25 9:50 AM: bedtime dose\n- 2026-11-25 2:50 PM: meds on the road\n- 2026-11-25 4:50 PM: dose at the airport\n- 2026-11-25 9:20 PM: early dose before the gym\n- 2026-11-26 12:30 PM: supplement with a snack\n- 2026-11-28 11:50 AM: weekend dose after sleeping in",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n## 2026-11-22\n- run at an easy effort\n\n## 2026-11-24\n- lazy loop\n\n## 2026-11-25\n- run and then stretching\n\n## 2026-11-26\n- run with podcasts\n- run with podcasts\n\n## 2026-11-27\n- run after dinner\n\n## 2026-11-28\n- run by feel\n- run with a side stitch",
+  "projects.md": "# Projects\nPersonal and home projects with status details for each.\n\n- well pump swap\n  - Materials from: local sawmill\n  - Spent so far: $100.00\n- beehive frames\n  - Helper: husband\n  - Tool needed: floor jack\n  - Blocked by: lumber prices\n  - Next step: price out the cheaper option\n- dining table refinish\n  - Next step: label every wire\n  - Spent so far: $66.95\n- swamp cooler tune-up\n  - Next step: ask the landlord for approval\n  - Blocked by: truck is in the shop\n  - Target date: 2027-07-11\n  - Spent so far: $92.00\n- birdhouses for the school auction\n  - Next step: mark the stud locations\n  - Tool needed: miter box\n- toy chest for the grandkids\n  - Started: 2026-01-05\n  - Target date: 2027-06-11\n  - Spent so far: $160.99\n- Halloween yard display\n  - Started: 2025-09-22\n  - Tool needed: chalk line\n- podcast recording corner\n  - Target date: 2027-08-07\n  - Helper: mom's steady hands\n  - Materials from: thrift shop\n  - Next step: sand the second coat\n- greenhouse from old windows\n  - Blocked by: contractor quote too high\n  - Tool needed: torque wrench\n  - Materials from: curb finds\n- solar panel for the cabin\n  - Started: 2025-05-15\n  - Target date: 2027-03-18\n  - Tool needed: wheelbarrow\n- dryer vent cleaning\n  - Tool needed: heat gun\n  - Helper: nobody, doing it alone\n- hallway gallery wall\n  - Next step: pour the footing\n  - Helper: hardware store clerk\n- stair tread carpet\n  - Next step: sort the hardware into jars\n  - Target date: 2027-04-14\n  - Materials from: brickyard\n  - Blocked by: backordered part\n- sump battery backup\n  - Materials from: home improvement warehouse\n  - Started: 2026-01-17\n  - Spent so far: $32.95\n- Christmas lights timer\n  - Materials from: lumber yard on the county road\n  - Helper: brother-in-law with the truck\n  - Next step: stain and let it cure\n  - Started: 2025-04-21\n- water heater flush\n  - Started: 2025-06-16\n  - Helper: online forum regulars\n  - Target date: 2027-08-13\n- septic tank riser\n  - Spent so far: $63.50\n  - Target date: 2027-04-22\n- cedar trunk refurbish\n  - Spent so far: $151.50\n  - Target date: 2027-02-07\n  - Started: 2026-05-22\n  - Next step: test for leaks\n- crib assembly\n  - Started: 2025-08-04\n  - Helper: my partner\n  - Tool needed: extension ladder\n  - Next step: drain the old fluid\n- pond liner\n  - Materials from: tile outlet\n  - Spent so far: $55.49\n  - Helper: sister and her drill\n- household budget spreadsheet\n  - Started: 2026-10-24\n  - Tool needed: four-foot level\n  - Target date: 2027-09-27\n  - Blocked by: back injury flaring up\n- mower blade sharpening\n  - Spent so far: $159.99\n  - Materials from: nursery by the highway\n  - Helper: old shop teacher\n- kayak rack\n  - Materials from: craft store coupon run\n  - Next step: order the replacement gasket\n- emergency go-bag\n  - Target date: 2027-12-15\n  - Tool needed: cordless impact driver\n  - Helper: buddy from the motorcycle club\n  - Started: 2025-12-27"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-11-29T15:27",
+   "block": "lookup-fact",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "fragments",
+   "intent": "The user asks for one fact that is written in the file address-book.md: Graciela's hobby. They do not know the answer.",
+   "include": [
+    "Graciela",
+    "address-book.md"
+   ],
+   "avoid": [
+    "embroidery"
+   ],
+   "fixed": false,
+   "text": "Look up in address-book.md: Graciela, hobby. Need the answer.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right answer",
+     "w": 3,
+     "has": [
+      "embroidery"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Which Graciela do you mean: Graciela Manalo or Graciela Trivedi?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "search Graciela Manalo"
+    },
+    {
+     "echo": "Graciela's hobby: embroidery."
+    }
+   ],
+   "if_asked": "Graciela Manalo.",
+   "plain": "What is Graciela's hobby according to address-book.md?",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "m300-072",
+ "seed": 1466687972,
+ "now": "2026-10-12T13:37",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 0,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-12T13:37",
+   "block": "to-bullets",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"Before the camping weekend the scouts need to email the sponsors and at some point check the bandage kits and we cannot forget to sweep the loading dock and later hang the string lights\"",
+   "include": [
+    "Before the camping weekend the scouts need to email the sponsors and at some point check the bandage kits and we cannot forget to sweep the loading dock and later hang the string lights"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Draft sentence for the group. Too long. Bullets would be better, one per thing to do: \"Before the camping weekend the scouts need to email the sponsors and at some point check the bandage kits and we cannot forget to sweep the loading dock and later hang the string lights\"",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: email the sponsors",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*sponsors"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: check the bandage kits",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*bandage"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: sweep the loading dock",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*dock"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: hang the string lights",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*lights"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Email the sponsors\n- Check the bandage kits\n- Sweep the loading dock\n- Hang the string lights"
+    }
+   ],
+   "plain": "This sentence in my draft is one long ramble, and a list would read better: \"Before the camping weekend the scouts need to email the sponsors and at some point check the bandage kits and we cannot forget to sweep the loading dock and later hang the string lights\"",
+   "worded": true
+  }
+ ]
+}

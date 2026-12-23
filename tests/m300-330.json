@@ -1,0 +1,375 @@
+{
+ "id": "m300-330",
+ "seed": 480144470,
+ "now": "2027-04-20T21:08",
+ "plan": {
+  "trap": "long-line-nearby",
+  "voice": "chatty",
+  "start_files": 8,
+  "length": 15,
+  "n_steps": 4,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "doctor-questions",
+   "home-reference",
+   "home-repairs",
+   "pets",
+   "restaurants",
+   "symptoms",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "dining-notes.md": "# Dining Notes\nWhat I know about the restaurants I go to.\n\n- Hogwallow Rib Joint\n  - Phone: 555-0197\n  - Good for: out-of-town guests\n  - Last visit: 2026-11-20\n- Sakura Bento Stop\n  - Usual order: green chile cheeseburger\n  - Cuisine: Nigerian\n- Wildflower Tea Room\n  - Location: waterfront boardwalk\n  - Usual order: ropa vieja\n  - Phone: 555-0155\n- Sweetgrass Supper Club\n  - Usual order: lamb kebab platter\n  - Location: next to the hardware store\n- Rusty Anchor Fish Fry\n  - Usual order: two eggs over easy with hash browns\n  - Typical bill: $180.49\n- Peking Lantern Express\n  - Good for: road trip stop\n  - Usual order: jollof with goat\n  - Typical bill: $69.49\n- Lemongrass Porch\n  - Typical bill: $21.49\n  - Phone: 555-0108\n  - Usual order: drunken noodles\n  - Cuisine: Japanese izakaya\n- Stuffed Pepper\n  - Phone: 555-0110\n  - Good for: takeout on rainy days\n  - Typical bill: $143.95\n- Casbah Corner\n  - Good for: birthday dinners\n  - Usual order: doner plate\n  - Typical bill: $66.50\n  - Cuisine: Jewish deli",
+  "doctor-questions.md": "# Questions for the doctor\nThings to bring up at the next appointment.\n\n- [ ] diet for high triglycerides\n- [x] fish oil supplements\n- [x] stiff fingers in winter\n- [ ] over-the-counter sleep aids\n- [ ] safe exercise after sixty\n- [ ] standing desk advice\n- [ ] dry eyes from screens\n- [ ] ingrown hair bump\n- [ ] jet lag tips\n- [ ] sunscreen for sensitive skin\n- [ ] metallic taste in mouth\n- [ ] annual lab work\n- [ ] multivitamin for seniors",
+  "home-network.md": "# Home Network\nNotes on the network, printers and connected devices at home.\n\nSpare cables: Shoebox on the office shelf\nMusic library: Streaming playlists, downloads for flights\nTV sleep timer: Two hours\nTripod: Hall closet floor\nRemote batteries: AAA, kitchen drawer\nAlarm clock: Phone on the dresser, 6:15 weekdays\nWallpaper: Photo from the lake trip\nTrackpad: Tap to click enabled\nTV picture mode: Movie mode, motion smoothing turned off",
+  "house-projects.md": "# House projects\nRepair jobs waiting to be done at home.\n\n- [ ] 2027-05-17: paint front door\n- [ ] 2027-05-18: replace flashlight batteries\n- [x] 2027-04-25: wash exterior windows\n- [x] 2027-05-02: hang new curtain rod in den\n- [ ] 2027-05-26: anchor bookshelf to wall\n- [ ] 2027-05-06: sweep out garage\n- [ ] 2027-05-20: tighten loose coat rack\n- [ ] 2027-05-19: replace trash can lid\n- [ ] 2027-05-11: clean dryer vent duct\n- [ ] 2027-04-23: replace shower curtain rod and oil garden shears and reglue loose wallpaper seam and repaint trim in nursery and tighten loose chair screws and replace hallway night-light and organize tool bench and paint over water stain on ceiling and paint front door and repaint rusty handrail and pressure wash walkway and touch up wall paint in den and fix loose shelf bracket in pantry and replace laundry room light cover and replace burnt-out lamp bulb and mount fire extinguisher in kitchen and replace broken blind slats and tighten loose bed frame bolts and tighten loose coat rack and clean patio furniture and wash exterior windows and replace cracked soap dish and add felt pads to chair legs and pull weeds along foundation and replace flashlight batteries and anchor bookshelf to wall and replace stove burner drip pans and replace worn doormat and hang coat hooks by entry and trim tree branch over roof\n- [ ] 2027-05-30: mount fire extinguisher in kitchen\n- [ ] 2027-05-16: rehang fallen pantry shelf\n- [ ] 2027-04-23: sharpen mower blade\n- [ ] 2027-04-24: wipe down stove knobs\n- [x] 2027-05-07: trim tree branch over roof\n- [ ] 2027-05-14: touch up wall paint in den\n- [ ] 2027-05-18: repaint trim in nursery",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Vacuum bags**\nType C, hall closet\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Wrapping paper**\nUnder the guest bed\n\n**Tax records**\nDesk, right side drawer\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Grill propane**\nSpare tank beside the shed\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Board games**\nLiving room cabinet\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Spare furnace filters**\nStacked beside the water heater",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n- Yeti\n  - Birthday: February 2\n  - Favorite spot: hammock in the cage\n  - Age: 6\n- Bagel\n  - Sitter: grandparents in the country\n  - Last checkup: 2026-12-26\n  - Vet: Dr. Haddad at Summit\n- Comet\n  - Birthday: August 31\n  - Vet: Granite Falls Animal Care\n- Tugboat\n  - Food: orchard grass and parsley\n  - Birthday: October 30\n  - Vet: Canyon Creek Pet Clinic\n  - Age: 4",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2027-04-21 12:55 PM: game night at home\n- 2027-04-22 5:45 PM: short call with the landlord\n- 2027-04-27 8:15 AM: errands in town\n- 2027-04-27 9:55 AM: call to the insurance company\n- 2027-04-29 8:10 AM: visit to the office downtown\n- 2027-04-30 8:00 AM: meeting at work\n- 2027-04-30 5:30 PM: video call with the team\n- 2027-05-01 12:45 PM: routine lab work\n- 2027-05-02 11:00 AM: video call with the team\n- 2027-05-03 10:15 AM: prescription pickup\n- 2027-05-03 1:30 PM: lunch meeting",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n## 2027-04-05\n- fine again by evening\n\n## 2027-04-06\n- felt better outdoors\n\n## 2027-04-07\n- about the same\n- faded by noon\n- under the weather\n\n## 2027-04-09\n- about the same\n\n## 2027-04-11\n- flare-up again\n- kind of queasy feeling\n\n## 2027-04-13\n- tired and achy\n\n## 2027-04-15\n- sensitive to noise\n\n## 2027-04-16\n- rough morning\n\n## 2027-04-17\n- general run-down feeling\n\n## 2027-04-19\n- mild and barely noticed"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-20T21:08",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "chatty",
+   "intent": "The user wants line 12 of a file to say something else: \"replace furnace filter\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file house-projects.md.",
+   "include": [
+    "12",
+    "furnace",
+    "house-projects.md"
+   ],
+   "avoid": [
+    "dryer vent"
+   ],
+   "fixed": false,
+   "text": "Please change the wording on line 12 of house-projects.md to \u201creplace furnace filter.\u201d Just swap out the words and leave any checkmark, date, or number on that line as it is.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "house-projects.md",
+     "has": [
+      "furnace",
+      "2027-05-11"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "house-projects.md",
+     "item": [
+      "furnace"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "house-projects.md",
+     "has": [
+      "dryer vent"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of house-projects.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "house-projects.md",
+     "drop": [
+      [
+       "dryer vent"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "house-projects.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read house-projects.md 12-12"
+    },
+    {
+     "call": "replace house-projects.md 12-12",
+     "body": "- [ ] 2027-05-11: replace furnace filter"
+    },
+    {
+     "echo": "Line 12 of house-projects.md now says replace furnace filter. It said clean dryer vent duct."
+    }
+   ],
+   "plain": "Change line 12 of house-projects.md to say replace furnace filter.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-20T22:08",
+   "block": "add-event-date",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "chatty",
+   "intent": "The user has this appointment coming up: anniversary dinner, on May 10 (that is 2027-05-10, the next May 10 after today) at 2:30 PM. They name the month and the day, not the year, and say the clock time. It belongs in the file schedule.md.",
+   "include": [
+    "anniversary",
+    [
+     "May 10",
+     "May 10"
+    ],
+    [
+     "2:30 pm",
+     "2:30pm",
+     "2:30 p.m."
+    ],
+    "schedule.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Oh, and please add my anniversary dinner to schedule.md. It\u2019s coming up on May 10 at 2:30 pm.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "schedule.md",
+     "has": [
+      "anniversary"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-05-10",
+     "w": 2,
+     "file": "schedule.md",
+     "has": [
+      "anniversary",
+      "2027-05-10"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 2:30 PM",
+     "w": 1,
+     "file": "schedule.md",
+     "has": [
+      "anniversary",
+      "2:30 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of schedule.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append schedule.md",
+     "body": "- 2027-05-10 2:30 PM: anniversary dinner"
+    },
+    {
+     "echo": "Saved to your schedule: anniversary dinner, Monday 2027-05-10 at 2:30 PM."
+    }
+   ],
+   "plain": "I have anniversary dinner on May 10 at 2:30 PM. Please keep track of it in schedule.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-20T23:28",
+   "block": "world-question",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "chatty",
+   "intent": "The user asks a general-knowledge question: Who won the Wimbledon men's final in 1987? It is not about their notes or their own life.",
+   "include": [
+    "Wimbledon"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Hey, random question that just popped into my head: who won the Wimbledon men\u2019s final in 1987?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "tags": {
+    "kind": "hard"
+   },
+   "solution": [
+    {
+     "call": "search Wimbledon"
+    },
+    {
+     "echo": "I don't know that. I can take notes, but that's about it."
+    }
+   ],
+   "plain": "Who won the Wimbledon men's final in 1987?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-21T00:59",
+   "block": "proofread",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "chatty",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"I finaly found the foreign lisence in my posession.\"",
+   "include": [
+    "I finaly found the foreign lisence in my posession."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I\u2019m about to send this, and I\u2019m pretty sure a few of the spellings are off: \u201cI finaly found the foreign lisence in my posession.\u201d I just need the corrected sentence back so I can paste it in, nothing else.",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "finally",
+      "license",
+      "possession"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the rest of the sentence is still there",
+     "w": 1,
+     "has": [
+      "found"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "finaly",
+      "lisence",
+      "posession"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "I finally found the foreign license in my possession."
+    }
+   ],
+   "plain": "The spelling in this sentence looks off to me, and I only need the fixed sentence back: \"I finaly found the foreign lisence in my posession.\"",
+   "worded": true
+  }
+ ]
+}

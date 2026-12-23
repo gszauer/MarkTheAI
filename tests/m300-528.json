@@ -1,0 +1,91 @@
+{
+ "id": "m300-528",
+ "now": "2029-10-01T18:56",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_moverow"
+  ],
+  "person": "Carmen, a retired engineer living in a suburb",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "bakery-orders.md": "# Carmen’s Porch Bakery\nCarmen keeps track of orders for her home bakery in Maplewood.\n\n| Date | Customer | Order |\n|---|---|---|\n| 2029-09-29 | Nina Patel | Lemon loaf |\n| 2029-09-30 | Owen Bell | Oatmeal cookies |\n| 2029-10-01 | Ruth Chen | Apple hand pies |\n| 2029-10-01 | Marta Ruiz | Rosemary focaccia |",
+  "desk-lamp.md": "# Dad’s Desk Lamp\nNotes on fixing the green desk lamp in the spare room.\n\n- Unplugged it and left it on the workbench.\n- Put the tiny brass screws in a teacup.\n- Take the old shade clip to Hal’s Hardware.\n- Move the lamp back by the crossword chair once it’s fixed."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-10-01T18:56",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my porch bakery page, move Owen’s order to the top of the table, please.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "bakery-orders.md has 6 list and table lines",
+     "w": 2,
+     "file": "bakery-orders.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "bakery-orders.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*Customer\\s*\\|\\s*Order\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2029\\-09\\-30\\s*\\|\\s*Owen\\ Bell\\s*\\|\\s*Oatmeal\\ cookies\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2029\\-09\\-29\\s*\\|\\s*Nina\\ Patel\\s*\\|\\s*Lemon\\ loaf\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2029\\-10\\-01\\s*\\|\\s*Ruth\\ Chen\\s*\\|\\s*Apple\\ hand\\ pies\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2029\\-10\\-01\\s*\\|\\s*Marta\\ Ruiz\\s*\\|\\s*Rosemary\\ focaccia\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "bakery-orders.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read bakery-orders.md"
+    },
+    {
+     "call": "replace bakery-orders.md 6-7",
+     "body": "| 2029-09-30 | Owen Bell | Oatmeal cookies |\n| 2029-09-29 | Nina Patel | Lemon loaf |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

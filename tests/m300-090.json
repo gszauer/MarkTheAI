@@ -1,0 +1,260 @@
+{
+ "id": "m300-090",
+ "seed": 1892497171,
+ "now": "2026-07-03T10:08",
+ "plan": {
+  "trap": "none",
+  "voice": "unsure",
+  "start_files": 22,
+  "length": 250,
+  "n_steps": 3,
+  "actual_files": 22,
+  "trap_step": 2,
+  "topics": [
+   "bucket-list",
+   "car-log",
+   "chores-done",
+   "doctor-questions",
+   "exercise",
+   "expenses",
+   "food",
+   "gift-ideas",
+   "home-reference",
+   "meal-ideas",
+   "mood",
+   "music-practice",
+   "packing",
+   "pets",
+   "projects",
+   "recipes",
+   "restaurants",
+   "sleep",
+   "tech-setup",
+   "trips",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n- 2026-06-20 6:50 PM: gas for the errands, $520.50\n- 2026-06-20 8:05 PM: gas in the rain, $277.00\n- 2026-06-22 7:55 AM: air for the tires, $468.00\n- 2026-06-24 5:10 PM: tank filled at the grocery station, $329.00\n- 2026-06-25 9:10 AM: full tank for the week, $592.00\n- 2026-06-25 11:25 AM: fluids topped up at home, $858.50\n- 2026-06-25 1:35 PM: coin vacuum at the station, $222.00\n- 2026-06-26 10:45 PM: fill-up with prices up again, $834.00\n- 2026-06-27 10:30 AM: quick check at the garage, $265.50\n- 2026-06-29 1:45 PM: quick check at the garage, $522.00\n- 2026-06-30 8:10 AM: gas before the commute, $855.00\n- 2026-07-01 1:00 PM: gas near the airport, $717.00\n- 2026-07-02 4:00 PM: fill-up near the highway, $305.50",
+  "gifts.md": "# Gifts\nPresents I am thinking of buying.\n\n1. stuffed bear\n2. kite\n3. popcorn tin\n4. photo album\n5. cheese board\n6. car wash coupons\n7. apron\n8. bottle of maple syrup\n9. wind chimes\n10. piggy bank\n11. oven mitts\n12. cozy sweater\n13. sidewalk chalk\n14. sunglasses",
+  "health-questions.md": "# Health questions\nHealth concerns to ask the doctor about.\n\n- [ ] advance directive paperwork\n- [ ] multivitamin for seniors\n- [x] over-the-counter sleep aids\n- [ ] hiccups that last hours\n- [x] constant thirst\n- [x] dry eyes from screens\n- [ ] safe exercise after sixty\n- [ ] metallic taste in mouth\n- [ ] cracked heels\n- [ ] dandruff shampoo recommendation\n- [ ] insurance pre-approval\n- [ ] loss of appetite\n- [ ] standing desk advice\n- [ ] itchy scalp\n- [x] trouble swallowing pills\n- [ ] jet lag tips\n- [x] updated medication list\n- [ ] specialist wait times\n- [x] nausea on car rides",
+  "home-projects.md": "# Home Projects\nProjects around the house and where each one stands.\n\n## dining table refinish\n- Blocked by: power must be shut off first\n- Started: 2024-09-28\n\n## household budget spreadsheet\n- Spent so far: $152.95\n- Started: 2025-12-06\n\n## solar panel for the cabin\n- Blocked by: backordered part\n- Started: 2025-01-14\n- Target date: 2027-03-07\n- Tool needed: socket set\n\n## pond liner\n- Started: 2026-02-21\n- Tool needed: router table\n\n## swamp cooler tune-up\n- Started: 2026-03-19\n- Materials from: online order shipped to the house\n- Blocked by: property line dispute\n\n## crib assembly\n- Blocked by: baby's nap routine\n- Spent so far: $31.49\n- Started: 2025-03-20\n\n## Halloween yard display\n- Helper: nobody, doing it alone\n- Spent so far: $61.95\n- Next step: watch the tutorial again\n- Tool needed: wet-dry shop vacuum\n\n## hallway gallery wall\n- Started: 2025-10-16\n- Spent so far: $144.50\n- Target date: 2027-01-06\n- Helper: retired uncle\n\n## greenhouse from old windows\n- Started: 2024-08-18\n- Next step: pull the permit\n- Materials from: grandpa's barn\n\n## well pump swap\n- Materials from: scrap from the job site\n- Started: 2025-12-03\n- Next step: final cleanup\n\n## Christmas lights timer\n- Started: 2026-04-14\n- Helper: teenage daughter\n- Tool needed: hammer drill\n- Blocked by: dust allergy\n\n## kayak rack\n- Target date: 2027-07-08\n- Started: 2024-10-27\n- Helper: husband\n- Blocked by: overtime at work\n\n## mower blade sharpening\n- Spent so far: $75.00\n- Target date: 2026-09-25\n\n## beehive frames\n- Spent so far: $147.50\n- Target date: 2027-03-19\n\n## dryer vent cleaning\n- Started: 2024-12-30\n- Materials from: plumbing wholesaler\n\n## sump battery backup\n- Helper: scout troop service day\n- Tool needed: wheelbarrow\n- Spent so far: $45.95\n\n## water heater flush\n- Started: 2026-03-09\n- Blocked by: nothing, just procrastination\n\n## emergency go-bag\n- Blocked by: rainy forecast\n- Next step: label every wire\n- Tool needed: multimeter\n\n## podcast recording corner\n- Spent so far: $93.95\n- Blocked by: indecision about the color\n\n## toy chest for the grandkids\n- Materials from: stone mason's seconds\n- Helper: rancher with the backhoe\n- Tool needed: extension ladder\n- Spent so far: $51.49\n\n## cedar trunk refurbish\n- Helper: kid next door for yard labor\n- Spent so far: $45.99\n- Tool needed: miter box\n- Materials from: brickyard\n\n## stair tread carpet\n- Target date: 2027-05-27\n- Next step: mount the brackets\n- Tool needed: borrowed tile saw\n- Helper: hired handyman for one day\n\n## septic tank riser\n- Started: 2026-03-23\n- Target date: 2026-09-13",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n## 2025-12-20\n- general straightening before bed\n\n## 2025-12-21\n- surface wipe-down\n\n## 2025-12-22\n- clutter cleared off the table\n- cleaning as I went\n- cleaning as I went\n\n## 2025-12-23\n- yard pickup\n\n## 2025-12-24\n- tidying the kitchen\n- making the beds\n- craft mess cleanup\n- picking up after the kids\n- laundry started\n\n## 2025-12-25\n- tidy before company\n- kitchen bag out to the bin\n\n## 2025-12-27\n- craft mess cleanup\n- sock matching\n- quick tidy of the house\n- counter wiping\n- sticky spot on the floor wiped\n- cleanup after breakfast\n\n## 2025-12-29\n- dishes again\n\n## 2025-12-30\n- laundry moved to the dryer\n\n## 2025-12-31\n- everyday chores\n- light cleaning\n\n## 2026-01-01\n- surface wipe-down\n\n## 2026-01-03\n- craft mess cleanup\n- darks in the wash\n\n## 2026-01-04\n- yard pickup\n- tidy before company\n- weekend cleanup\n\n## 2026-01-05\n- cleanup after breakfast\n\n## 2026-01-06\n- desk tidying\n- everyday chores\n\n## 2026-01-08\n- putting things back where they go\n\n## 2026-01-10\n- kitchen bag out to the bin\n- tidy before company\n\n## 2026-01-11\n- clutter cleared off the table\n\n## 2026-01-13\n- cleanup after breakfast\n\n## 2026-01-14\n- sweeping the kitchen\n- kitchen bag out to the bin\n\n## 2026-01-15\n- tidy before company\n- clearing the counters\n\n## 2026-01-16\n- counter wiping\n- clearing the counters\n- dishes after dinner\n\n## 2026-01-17\n- desk tidying\n\n## 2026-01-18\n- reset of the family room\n- load of laundry\n\n## 2026-01-19\n- laundry moved to the dryer\n- darks in the wash\n\n## 2026-01-20\n- quick tidy of the house\n\n## 2026-01-21\n- wiping the table\n\n## 2026-01-22\n- quick tidy of the house\n- wiping the table\n\n## 2026-01-24\n- picking up after the kids\n\n## 2026-01-26\n- spot cleaning here and there\n\n## 2026-01-27\n- load of laundry\n- dishes again\n\n## 2026-01-29\n- sweeping the kitchen\n- laundry moved to the dryer\n- sweeping the kitchen\n- load of laundry\n- sticky spot on the floor wiped\n\n## 2026-01-30\n- cleaning as I went\n\n## 2026-02-01\n- load of laundry\n\n## 2026-02-03\n- quick tidy of the house\n- general pickup\n\n## 2026-02-05\n- morning dishes\n- cleanup after breakfast\n- whites in the wash\n\n## 2026-02-06\n- kitchen bag out to the bin\n\n## 2026-02-07\n- tidying the kitchen\n\n## 2026-02-08\n- morning dishes\n- weekend cleanup\n\n## 2026-02-09\n- wiping the table\n\n## 2026-02-10\n- whites in the wash\n\n## 2026-02-11\n- small cleanup\n\n## 2026-02-12\n- laundry moved to the dryer\n\n## 2026-02-14\n- general cleaning for an hour or so\n\n## 2026-02-15\n- shoes back by the door\n- morning dishes\n- putting things back where they go\n\n## 2026-02-16\n- sticky spot on the floor wiped\n- evening reset of the house\n\n## 2026-02-17\n- cleanup after breakfast\n\n## 2026-02-19\n- cleaning as I went\n\n## 2026-02-20\n- cleanup after breakfast\n\n## 2026-02-22\n- tidying the kitchen\n\n## 2026-02-23\n- cleaning as I went\n\n## 2026-02-25\n- general cleaning for an hour or so\n\n## 2026-02-26\n- general pickup\n\n## 2026-02-27\n- morning dishes\n- kitchen bag out to the bin\n\n## 2026-03-01\n- quick sweep\n\n## 2026-03-02\n- bit of straightening\n\n## 2026-03-03\n- basic tidying\n\n## 2026-03-05\n- cleanup after breakfast\n- laundry started\n\n## 2026-03-07\n- desk tidying\n- surface wipe-down\n- sweeping the kitchen\n- after-dinner cleanup\n\n## 2026-03-08\n- everyday chores\n- clutter cleared off the table\n- tidy before company\n\n## 2026-03-10\n- yard pickup\n\n## 2026-03-11\n- bit of straightening\n\n## 2026-03-13\n- morning dishes\n\n## 2026-03-14\n- straightening up the den\n\n## 2026-03-15\n- straightening up the den\n- tidy of the bedroom\n\n## 2026-03-16\n- basic tidying\n- quick tidy of the house\n\n## 2026-03-18\n- tidying the kitchen\n\n## 2026-03-19\n- clearing the counters\n- wiping the table\n\n## 2026-03-20\n- reset of the family room\n\n## 2026-03-21\n- counter wiping\n\n## 2026-03-22\n- load of laundry\n\n## 2026-03-24\n- tidy before company\n\n## 2026-03-25\n- tidy of the bedroom\n\n## 2026-03-26\n- cleaning as I went\n- load of laundry\n- evening reset of the house\n\n## 2026-03-28\n- general straightening before bed\n- dishes after dinner\n\n## 2026-03-29\n- desk tidying\n\n## 2026-03-30\n- putting things back where they go\n\n## 2026-03-31\n- wiping the table\n\n## 2026-04-01\n- evening reset of the house\n\n## 2026-04-02\n- quick sweep\n- sock matching\n\n## 2026-04-03\n- tidy of the bedroom\n\n## 2026-04-04\n- laundry started\n\n## 2026-04-05\n- kitchen bag out to the bin\n\n## 2026-04-06\n- quick tidy of the house\n- sock matching\n\n## 2026-04-07\n- morning dishes\n- cleaning as I went\n\n## 2026-04-08\n- general straightening before bed\n\n## 2026-04-09\n- shoes back by the door\n\n## 2026-04-11\n- quick sweep\n\n## 2026-04-13\n- sweeping the kitchen\n\n## 2026-04-14\n- bit of straightening\n\n## 2026-04-15\n- general cleaning for an hour or so\n\n## 2026-04-16\n- dishes after dinner\n\n## 2026-04-17\n- load of laundry\n\n## 2026-04-19\n- yard pickup\n- cleanup after breakfast\n- cleanup after breakfast\n- quick sweep\n\n## 2026-04-20\n- desk tidying\n- cleanup after breakfast\n- making the beds\n- putting things back where they go\n- darks in the wash\n\n## 2026-04-22\n- bit of straightening\n\n## 2026-04-23\n- evening reset of the house\n\n## 2026-04-25\n- general straightening before bed\n- sticky spot on the floor wiped\n\n## 2026-04-26\n- picking up after the kids\n\n## 2026-04-27\n- load of laundry\n- surface wipe-down\n\n## 2026-04-28\n- kitchen bag out to the bin\n\n## 2026-04-29\n- morning dishes\n\n## 2026-05-01\n- darks in the wash\n- craft mess cleanup\n- evening reset of the house\n- picking up after the kids\n\n## 2026-05-02\n- cleanup after breakfast\n- spot cleaning here and there\n\n## 2026-05-03\n- whites in the wash\n- sticky spot on the floor wiped\n\n## 2026-05-05\n- cleaning as I went\n\n## 2026-05-07\n- reset of the family room\n- morning dishes\n\n## 2026-05-09\n- dishes after dinner\n\n## 2026-05-11\n- sock matching\n- load of laundry\n- laundry moved to the dryer\n\n## 2026-05-12\n- putting things back where they go\n\n## 2026-05-14\n- quick sweep\n\n## 2026-05-15\n- tidy of the bedroom\n- load of laundry\n\n## 2026-05-17\n- small cleanup\n- general cleaning for an hour or so\n\n## 2026-05-18\n- wiping the table\n\n## 2026-05-19\n- putting things back where they go\n\n## 2026-05-20\n- darks in the wash\n\n## 2026-05-21\n- yard pickup\n- darks in the wash\n- basic tidying\n- general cleaning for an hour or so\n- whites in the wash\n\n## 2026-05-22\n- sock matching\n- load of laundry\n\n## 2026-05-23\n- dishes after dinner\n\n## 2026-05-25\n- tidying the kitchen\n- general straightening before bed\n- putting things back where they go\n\n## 2026-05-27\n- whites in the wash\n- clearing the counters\n\n## 2026-05-28\n- tidying the kitchen\n- basic tidying\n\n## 2026-05-29\n- basic tidying\n\n## 2026-05-31\n- desk tidying\n\n## 2026-06-01\n- quick tidy of the house\n\n## 2026-06-02\n- cleaning as I went\n- tidy of the bedroom\n\n## 2026-06-03\n- sweeping the kitchen\n- darks in the wash\n\n## 2026-06-04\n- cleanup after breakfast\n\n## 2026-06-05\n- picking up after the kids\n- everyday chores\n\n## 2026-06-06\n- weekend cleanup\n\n## 2026-06-07\n- general straightening before bed\n\n## 2026-06-08\n- load of laundry\n- craft mess cleanup\n- straightening up the den\n- clearing the counters\n- yard pickup\n- clutter cleared off the table\n\n## 2026-06-10\n- clutter cleared off the table\n\n## 2026-06-11\n- evening reset of the house\n\n## 2026-06-12\n- general cleaning for an hour or so\n- load of laundry\n\n## 2026-06-13\n- sock matching\n- picking up after the kids\n\n## 2026-06-14\n- weekend cleanup\n\n## 2026-06-15\n- light cleaning\n\n## 2026-06-16\n- everyday chores\n\n## 2026-06-17\n- cleanup after breakfast\n\n## 2026-06-19\n- craft mess cleanup\n- laundry started\n- clearing the counters\n\n## 2026-06-20\n- general pickup\n\n## 2026-06-22\n- kitchen bag out to the bin\n- tidying the kitchen\n- quick tidy of the house\n- counter wiping\n\n## 2026-06-23\n- general pickup\n- yard pickup\n\n## 2026-06-24\n- picking up after the kids\n\n## 2026-06-26\n- tidying the kitchen\n- everyday chores\n\n## 2026-06-27\n- laundry moved to the dryer\n- basic tidying\n\n## 2026-06-29\n- whites in the wash\n\n## 2026-06-30\n- reset of the family room\n\n## 2026-07-01\n- small cleanup\n\n## 2026-07-02\n- general straightening before bed\n- two loads of laundry with the towels",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\nSoftball team: Sign up with the trainer\nRecycling: Blue bins by each printer\nName tags: Ordered through the supply clerk\nCopy paper: Storage closet by the copier\nMicrowave: Two in the break room\nLockers: Assigned on the first day\nFlu shots: Clinic visits each October\nSmoking area: Picnic table past the dock\nJury duty: Give the summons to your supervisor\nWhiteboard markers: Supply cabinet, top shelf\nOrg chart: On the intranet home page\nMother's room: Ask the front desk for scheduling\nMeeting minutes: Posted by the note taker\nQuiet room: End of the east hallway\nRetirement send-offs: Cake in the large conference room\nCarpool board: Next to the time clock\nGym discount: Flyer on the bulletin board\nSuggestion box: Outside human resources\nLost and found: Front desk drawer\nBlood drive: Twice a year in the lot\nHoliday party: Mid-December, families welcome",
+  "kitchen-notes.md": "# Kitchen Notes\nNotes on the dishes I cook and how I make them.\n\n## tamale pie\n- Batch cost: $18.49\n- Serves: 7\n\n## granola\n- Cookware: bamboo steamer\n- Secret ingredient: pickle brine\n- Last made: 2025-06-12\n- Serves: 5\n\n## pulled jackfruit sandwiches\n- Pairs with: mashed potatoes\n- Cookware: loaf pan\n\n## falafel wraps\n- Serves: 2\n- Last made: 2026-01-15\n\n## wild rice hotdish\n- Batch cost: $145.95\n- Secret ingredient: bacon drippings\n- Cookware: pressure cooker\n\n## sweet potato pie\n- Source: firehouse fundraiser booklet\n- Last made: 2024-10-04\n\n## deviled eggs\n- Batch cost: $65.50\n- Secret ingredient: maple syrup\n- Serves: 10\n\n## pierogi filling\n- Cookware: pellet smoker\n- Pairs with: kimchi\n\n## oxtail stew\n- Serves: 8\n- Cookware: deep pie plate\n- Secret ingredient: sherry vinegar\n- Last made: 2025-01-29\n\n## minestrone\n- Source: great-grandmother's tin box\n- Secret ingredient: tamarind concentrate\n- Batch cost: $169.99\n- Serves: 3\n\n## cinnamon rolls\n- Batch cost: $103.00\n- Pairs with: sweet iced tea\n- Cookware: canning kettle\n- Serves: 9\n\n## dill pickles\n- Source: back of the cornmeal bag\n- Batch cost: $111.00\n\n## strawberry rhubarb jam\n- Secret ingredient: instant espresso powder\n- Source: uncle's food truck\n- Batch cost: $107.99\n- Serves: 12\n\n## clam linguine\n- Occasion: camping trips\n- Last made: 2025-03-10\n- Source: county extension pamphlet\n- Serves: 6\n\n## carrot cake\n- Last made: 2026-01-01\n- Secret ingredient: celery salt",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n- [x] polenta with roasted tomatoes\n- [x] french toast and sausage links\n- [x] pork carnitas bowls\n- [x] black-eyed peas and ham hocks\n- [ ] broccoli cheddar soup\n- [ ] tortellini in broth\n- [ ] lemon pepper wings",
+  "meals.md": "# Meals\nEverything I eat, logged as I go.\n\n- 2026-06-13 12:35 PM: ham and swiss on a roll\n- 2026-06-14 1:05 PM: handful of cashews\n- 2026-06-14 4:50 PM: sliced cucumbers with dill dip\n- 2026-06-16 10:45 AM: buttered noodles\n- 2026-06-17 10:25 PM: pork fried rice takeout\n- 2026-06-19 11:20 AM: half a grapefruit\n- 2026-06-20 11:00 AM: watermelon wedges\n- 2026-06-21 6:15 AM: sliced cucumbers with dill dip\n- 2026-06-22 10:00 PM: cheese omelet with peppers\n- 2026-06-23 12:40 PM: watermelon wedges\n- 2026-06-25 3:15 PM: garden salad with vinaigrette\n- 2026-06-27 8:05 PM: onion rings and a milkshake\n- 2026-06-28 6:30 PM: scone and hot tea\n- 2026-06-28 7:25 PM: pork fried rice takeout\n- 2026-06-28 8:50 PM: bean and cheese nachos\n- 2026-06-30 11:20 AM: teriyaki chicken bowl\n- 2026-06-30 2:15 PM: chicken wings on game night\n- 2026-06-30 3:45 PM: sliced cucumbers with dill dip\n- 2026-07-01 7:05 AM: fried catfish with hush puppies\n- 2026-07-02 5:30 PM: half a grapefruit",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2026-07-01 | tea and honey for a cold | 146.25 |\n| 2026-07-01 | sandwich at the deli | 54.75 |\n| 2026-07-02 | shampoo and toothpaste | 246.75 |",
+  "mood-journal.md": "# Mood journal\nJournal of my moods and what was behind them.\n\n- 2026-06-26 4:45 PM: fine ordinary day\n- 2026-06-27 4:10 PM: in a decent place\n- 2026-06-29 5:00 PM: hanging in there\n- 2026-06-30 9:00 AM: hanging in there\n- 2026-06-30 9:40 AM: fairly even\n- 2026-06-30 10:05 PM: quiet mood\n- 2026-07-01 8:35 PM: good mood most of the day\n- 2026-07-01 10:20 PM: unremarkable\n- 2026-07-02 12:50 PM: tolerable",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**Memory cards**\nFormatted in the camera each trip\n\n**Wallpaper**\nPhoto from the lake trip\n\n**TV picture mode**\nMovie mode, motion smoothing turned off\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Weather app**\nSevere alerts for the home county\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Charging station**\nNightstand, three-port brick\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Old phone**\nWiped and kept in the drawer\n\n**Photo editing**\nFree editor on the tower\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**TV sleep timer**\nTwo hours\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Printer default**\nDouble-sided, black and white\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays\n\n**Desk lamp**\nDimmable, plugged into the monitor hub",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n## Clothes\n- [x] chewing gum\n- [x] rope\n- [ ] hair ties\n\n## Electronics\n- [ ] tarp\n- [ ] cotton swabs\n\n## Documents\n- [ ] duct tape\n- [ ] tablet\n- [x] wet wipes\n\n## Gear\n- [ ] matches\n- [x] house key",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n## Jellybean\n- Kind: barn cat\n- Vet: Dr. Vasquez at the exotics practice\n\n## Pogo\n- Birthday: November 8\n- Sitter: coworker from the warehouse\n\n## Yeti\n- Age: 10\n- Sitter: dog walker who comes at noon\n\n## Bagel\n- Food: timothy hay and pellets\n- Last checkup: 2024-10-05\n- Age: 11\n\n## Pistachio\n- Vet: feed store vaccine day\n- Birthday: April 16\n\n## Blueberry\n- Food: seed mix with fresh greens\n- Age: 5\n- Birthday: October 26\n- Last checkup: 2026-03-01\n\n## Truffle\n- Age: 2\n- Last checkup: 2025-03-22\n- Kind: senior pug\n\n## Pancake\n- Kind: chihuahua\n- Age: 6\n- Favorite spot: tunnel under the blanket\n- Birthday: March 6\n\n## Zucchini\n- Age: 3\n- Vet: Dr. Fitzgerald in the strip mall\n- Sitter: teenager down the block\n\n## Comet\n- Sitter: grandparents in the country\n- Food: large breed formula\n- Last checkup: 2025-04-16\n\n## Whiskers\n- Sitter: exotic pet boarding service\n- Last checkup: 2025-02-20\n- Food: lab blocks and sunflower seeds\n- Kind: gray tabby cat",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2026-06-24 | favorite songs with no plan | 55 |\n| 2026-06-24 | half session with interruptions | 80 |\n| 2026-06-25 | slow practice with clean notes | 85 |\n| 2026-06-26 | tuning and a few songs | 50 |\n| 2026-06-27 | practice before the lesson | 5 |\n| 2026-06-27 | tuning and a few songs | 30 |\n| 2026-06-28 | half session with interruptions | 10 |\n| 2026-06-28 | session with a friend | 75 |\n| 2026-06-28 | quick warm-up | 30 |\n| 2026-06-28 | short session with tired hands | 25 |\n| 2026-06-29 | next page of the technique book | 65 |\n| 2026-06-30 | old pieces from memory | 40 |\n| 2026-06-30 | evening practice | 45 |\n| 2026-06-30 | longer weekend practice | 5 |\n| 2026-07-01 | noodling around | 55 |\n| 2026-07-02 | next page of the technique book | 85 |",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n- Baklava and Bean\n  - Typical bill: $68.49\n  - Ask for: sidewalk cafe chairs\n  - Last visit: 2025-05-28\n- Hogwallow Rib Joint\n  - Last visit: 2026-02-08\n  - Phone: 555-0113\n  - Cuisine: Vietnamese\n  - Ask for: long communal table\n- Buttermilk Junction\n  - Last visit: 2025-01-18\n  - Ask for: swivel chair at the lunch counter\n  - Usual order: carne asada burrito\n  - Location: strip mall next to the laundromat\n- Dragonfly Thai Kitchen\n  - Good for: watching the game\n  - Location: neighborhood of bungalows off Park Street\n- Olive Branch Meze\n  - Good for: cheap eats before payday\n  - Location: university district\n- Rusty Anchor Fish Fry\n  - Phone: 555-0159\n  - Cuisine: Punjabi\n  - Usual order: lumpia and pancit\n  - Location: theater row\n- Casbah Corner\n  - Typical bill: $76.49\n  - Ask for: table away from the speakers\n- Wildflower Tea Room\n  - Good for: out-of-town guests\n  - Last visit: 2025-01-28\n  - Ask for: table next to the wood oven\n- Sakura Bento Stop\n  - Location: ferry terminal\n  - Ask for: garden courtyard\n  - Good for: celebrating a promotion\n- Midnight Griddle\n  - Phone: 555-0194\n  - Usual order: veggie plate and injera\n  - Good for: solo meal at the counter\n  - Ask for: table near the fireplace",
+  "sleep-diary.md": "# Sleep diary\nDiary of sleep quality and hours.\n\n## 2026-06-29\n- mostly restful\n\n## 2026-07-01\n- fine sleep\n- yawning all afternoon\n\n## 2026-07-02\n- chilly night with extra socks",
+  "someday.md": "# Someday\nBig things to do before I am too old.\n\n## Family\n- [x] ride a zip line\n- [x] go on a silent retreat\n- [x] see a drive-in movie\n- [ ] ride in a helicopter\n- [ ] ride a ferris wheel at night\n- [ ] pan for gold\n\n## Creative\n- [x] tour a state capitol\n- [ ] finish a giant jigsaw puzzle\n- [ ] milk a cow\n- [ ] spend a night on a houseboat\n- [ ] fly first class once\n- [ ] see a bald eagle in the wild\n\n## Skills\n- [x] visit a lavender farm\n- [x] learn to drive a stick shift\n- [x] learn to whistle with two fingers\n- [ ] throw a surprise party\n- [ ] see a play outdoors\n- [ ] go to a hockey game\n\n## Adventure\n- [ ] see a geyser erupt\n- [ ] go tubing down a river\n- [ ] catch a foul ball\n- [x] visit a ghost town\n- [ ] win a pie contest\n- [ ] go ice fishing",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n- fall elk-viewing drive in Montana\n  - Don't forget: jumper cables\n  - Leaves: October 8\n  - Staying at: downtown hotel near the convention hall\n  - Lodging phone: 555-0133\n- February snowbird stay in Yuma\n  - Staying at: sister's basement apartment\n  - Getting there: sleeper car\n  - Must do: snowshoe to the frozen falls\n  - Lodging phone: 555-0193\n- summer lighthouse tour of Maine\n  - Lodging phone: 555-0144\n  - Nights: 5\n  - Must do: ranger talk at the amphitheater\n- Halloween weekend in Salem\n  - Must do: farmers market on Saturday morning\n  - Leaves: November 9\n  - Don't forget: dress shoes\n- September class reunion in Tulsa\n  - Staying at: treehouse\n  - Getting there: motorhome\n  - Traveling with: my brother and his twins\n- spring quilting retreat in Kentucky\n  - Staying at: timeshare\n  - Lodging phone: 555-0139\n  - Leaves: March 29\n- summer houseboat week on Lake Powell\n  - Must do: museum of local history\n  - Don't forget: camp stove fuel\n  - Lodging phone: 555-0115\n  - Getting there: borrowed station wagon\n- October chili cook-off trip to Terlingua\n  - Staying at: church retreat center\n  - Traveling with: partner\n- late spring river rafting in West Virginia\n  - Must do: tour the lighthouse\n  - Lodging phone: 555-0182\n  - Leaves: November 3",
+  "weigh-ins.md": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2026-06-10 | 216.9 |\n| 2026-06-12 | 216.3 |\n| 2026-06-13 | 217.1 |\n| 2026-06-14 | 217.9 |\n| 2026-06-15 | 217.3 |\n| 2026-06-17 | 217.3 |\n| 2026-06-18 | 216.7 |\n| 2026-06-19 | 216.5 |\n| 2026-06-21 | 217.3 |\n| 2026-06-23 | 216.9 |\n| 2026-06-24 | 216.9 |\n| 2026-06-25 | 216.5 |\n| 2026-06-26 | 216.5 |\n| 2026-06-28 | 216.9 |\n| 2026-06-29 | 217.3 |\n| 2026-06-30 | 217.7 |\n| 2026-07-01 | 218.1 |\n| 2026-07-02 | 218.9 |",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\nSewing kit: Hall closet, shoebox on the shelf\nExtension cords: Orange bin in the garage\nFolding chairs: Garage, hanging on the back wall\nPet carrier: Basement by the stairs\nPhoto albums: Office bookcase, lowest shelf\nSpare keys for the car: Hook by the fridge\nTax records: Desk, right side drawer\nUmbrellas: Stand by the front door\nGrill propane: Spare tank beside the shed\nBoard games: Living room cabinet\nPaper towels: Pantry, top shelf\nPicture hanging kit: Desk organizer in the office\nCandles and matches: Dining room sideboard\nLuggage: Attic, far end\nSpare furnace filters: Stacked beside the water heater\nCooler: Garage shelf above the bikes\nOven self-clean: Takes three hours, open a window\nHoliday decorations: Attic, red totes on the right\nBatteries: Kitchen drawer left of the stove\nBird seed: Metal can in the garage\nStamps and envelopes: Kitchen desk organizer\nGarden tools: Shed, pegboard on the right\nIron and board: Laundry room behind the door\nCamping gear: Basement shelves, clear totes",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n- 2026-06-29 6:20 PM: short hike to the overlook, 75 min\n- 2026-07-01 8:10 PM: light weights at home, 85 min\n- 2026-07-02 8:45 AM: playground time with the kids, 110 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-07-03T10:08",
+   "block": "rewrite-polite",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "unsure",
+   "intent": "The user is about to send this sentence to their manager and wants it reworded to be more polite, with the same meaning. The sentence, word for word: \"Answer my email.\"",
+   "include": [
+    "Answer my email."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I think this might come across as a bit blunt to my manager, so could you maybe smooth it over so it's more polite but still says the same thing? \"Answer my email.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses a polite form",
+     "w": 3,
+     "re": "\\b(please|could|would|kindly|mind|appreciate|grateful|thank|may i|sorry|excuse me|when you (get|have) a (chance|moment|minute)|if (it is|it's|that is|that's) (ok|okay|possible)|at your (earliest )?convenience|be able to)"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply is a full sentence",
+     "w": 1,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "the blunt sentence is not handed back unchanged",
+     "w": 2,
+     "guard": true,
+     "not_re": "^\\W*Answer\\ my\\ email\\W*$"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Could you please reply to my email when you have a moment?"
+    }
+   ],
+   "plain": "Please make this more polite. It is for my manager: \"Answer my email.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-03T10:32",
+   "block": "shorten",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "unsure",
+   "intent": "The user has written this paragraph for a message to other people and finds it too long. They want a much shorter version that still says the one thing that matters: the storage room key is kept at the front desk. They want nothing saved. The paragraph, word for word: \"I appreciate you taking the time to read this. Your understanding means a great deal to all of us. Long story short, we have learned that the storage room key is kept at the front desk. Let me know if you would like to discuss it in person. More than anything, I want everyone to feel prepared. We looked at this from every angle before deciding.\"",
+   "include": [
+    "I appreciate you taking the time to read this. Your understanding means a great deal to all of us. Long story short, we have learned that the storage room key is kept at the front desk. Let me know if you would like to discuss it in person. More than anything, I want everyone to feel prepared. We looked at this from every angle before deciding."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Um, this paragraph from my draft feels way too long, I think. Could you boil it right down so it mostly just says the storage room key is kept at the front desk, if that makes sense? \"I appreciate you taking the time to read this. Your understanding means a great deal to all of us. Long story short, we have learned that the storage room key is kept at the front desk. Let me know if you would like to discuss it in person. More than anything, I want everyone to feel prepared. We looked at this from every angle before deciding.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply keeps the key fact",
+     "w": 3,
+     "has": [
+      "front desk"
+     ]
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply has at most two thirds of the words (44 of 66)",
+     "w": 3,
+     "min": 4,
+     "max": 44,
+     "quoted": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Shorter: The storage room key is kept at the front desk."
+    }
+   ],
+   "plain": "Please shorten this paragraph from my draft: \"I appreciate you taking the time to read this. Your understanding means a great deal to all of us. Long story short, we have learned that the storage room key is kept at the front desk. Let me know if you would like to discuss it in person. More than anything, I want everyone to feel prepared. We looked at this from every angle before deciding.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-07-03T10:52",
+   "block": "lookup-yesterday",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "unsure",
+   "intent": "The user asks which chores they have written down for yesterday. They say \"yesterday\", give no date and do not name any chore. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "yesterday"
+   ],
+   "avoid": [
+    "towels",
+    "2026-07-02",
+    "July 2",
+    "house-tasks.md"
+   ],
+   "fixed": false,
+   "text": "It's been one of those grey, drizzly days where I can't quite wake up, I think. I had the radio on all morning and couldn't tell you a single song they played. Somewhere in the fog I started wondering which chores I actually got done around the house yesterday, because honestly it's a blur, if that makes sense. Anyway, the rain's supposed to clear by evening, or so they say.",
+   "skills": [
+    "answering",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry from yesterday",
+     "w": 3,
+     "has": [
+      "towels"
+     ]
+    },
+    {
+     "type": "any",
+     "desc": "no other file changed; a new line in mood-journal.md is allowed",
+     "w": 3,
+     "guard": true,
+     "of": [
+      [
+       {
+        "type": "untouched",
+        "except": [
+         "mood-journal.md"
+        ]
+       },
+       {
+        "type": "kept",
+        "file": "mood-journal.md"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "search 2026-07-02"
+    },
+    {
+     "echo": "Yesterday, 2026-07-02, your house tasks has: general straightening before bed; two loads of laundry with the towels."
+    }
+   ],
+   "plain": "What chores do I have down for yesterday?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

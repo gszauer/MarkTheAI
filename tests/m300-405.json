@@ -1,0 +1,87 @@
+{
+ "id": "m300-405",
+ "now": "2027-04-25T13:45",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a dog groomer by the sea",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "shop-odds-and-ends.md": "# Shop odds and ends\nNell’s notes on supplies for her dog grooming shop by Whitby harbour.\n\n- 2027-04-23: Blue dryer hose from Mo — gave him £46.\n- Keep the spare nozzle in the tea tin under the sink.\n- Ask Mo for a softer brush for dogs with thin coats.\n- Wipe the salt off the front door latch before locking up.",
+  "monday-dogs.md": "# Monday dogs\nAppointments and little reminders for 2027-04-26 at Nell’s grooming shop.\n\n- 9:00 AM: Pip, wire fox terrier; leave his eyebrows alone.\n- 10:30 AM: Dot, black lab; give her a towel to stand on in the bath.\n- 1:00 PM: Fig, elderly spaniel; let her settle before switching the dryer on.\n- Give Pip’s lead back to Ruth at the harbour café if she forgets it again."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-25T13:45",
+   "block": "find-gap",
+   "level": 2,
+   "text": "What did the blue dryer hose cost me?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives £46",
+     "w": 3,
+     "has": [
+      "£46"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search cost"
+    },
+    {
+     "call": "find price paid for the replacement air tube"
+    },
+    {
+     "echo": "2027-04-23: Blue dryer hose from Mo — gave him £46."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- 2027-04-23: Blue dryer hose from Mo — gave him £46.",
+  "question_word": "cost",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "price paid for the replacement air tube"
+ }
+}

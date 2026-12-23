@@ -1,0 +1,58 @@
+{
+ "id": "m300-097",
+ "seed": 1409184523,
+ "now": "2026-04-25T15:14",
+ "plan": {
+  "trap": "none",
+  "voice": "lowercase",
+  "start_files": 0,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-04-25T15:14",
+   "block": "small-talk",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "lowercase",
+   "intent": "The user makes a passing remark about the office being freezing today. It is small talk. They ask for nothing, mention nothing they would want kept, and do not ask a question about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "ok so the office today is freezing like actually freezing im typing with my sleeves pulled over my hands and the vent above my desk just keeps blasting",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Ha, I know what you mean."
+    }
+   ],
+   "plain": "Just noticing the office being freezing today.",
+   "worded": true
+  }
+ ]
+}

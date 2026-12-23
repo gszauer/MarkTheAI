@@ -1,0 +1,111 @@
+{
+ "id": "m300-539",
+ "now": "2028-06-08T13:04",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "r_new"
+  ],
+  "person": "Nell, a accountant living in a terraced house in a northern city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "back-gate.md": "# Back gate\nA few notes about the sticking latch on my terrace in Heaton.\n\nLatch catches worse after rain.\nSpare screws are in the blue tea tin.\nAsk Mo next door if I can borrow his short screwdriver.\nLeave the spare key with Mo while I’m in Leeds."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-06-08T13:04",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Off to Leeds tomorrow for that accounts handover and I keep thinking of things when I’m in the middle of something else. I need to print the handover sheets, pack my laptop charger and leave the spare back gate key with Mo. Oh, and bring the lemon biscuits I promised Priya. Can you make me a new checklist called Leeds Friday?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "one new file",
+     "w": 2,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "new_line",
+     "desc": "Print the handover sheets: in the new file",
+     "w": 2,
+     "has": [
+      "print",
+      "handover"
+     ],
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s*\\[ \\]"
+    },
+    {
+     "type": "new_line",
+     "desc": "Pack my laptop charger: in the new file",
+     "w": 2,
+     "has": [
+      "pack",
+      "laptop"
+     ],
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s*\\[ \\]"
+    },
+    {
+     "type": "new_line",
+     "desc": "Leave the spare back gate key with Mo: in the new file",
+     "w": 2,
+     "has": [
+      "leave",
+      "spare"
+     ],
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s*\\[ \\]"
+    },
+    {
+     "type": "new_line",
+     "desc": "Bring the lemon biscuits for Priya: in the new file",
+     "w": 2,
+     "has": [
+      "bring",
+      "lemon"
+     ],
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s*\\[ \\]"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "leeds-friday.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make leeds-friday.md",
+     "body": "# Leeds Friday\nThings to do and bring for Friday’s accounts handover in Leeds.\n\n- [ ] Print the handover sheets\n- [ ] Pack my laptop charger\n- [ ] Leave the spare back gate key with Mo\n- [ ] Bring the lemon biscuits for Priya"
+    },
+    {
+     "echo": "Made leeds-friday.md."
+    }
+   ]
+  }
+ ]
+}

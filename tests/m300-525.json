@@ -1,0 +1,111 @@
+{
+ "id": "m300-525",
+ "now": "2029-10-28T21:06",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_renamecol"
+  ],
+  "person": "Dev, a dentist's receptionist living in a market town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "jam-batches.md": "# Dev's jam batches\nI keep track of which market fruit went into each batch and who got the jars.\n\n| Batch | Fruit from | Jars went to |\n|---|---|---|\n| Rhubarb and ginger | Mum's back step | Mum and Nisha |\n| Strawberry | Ellis at the Saturday market | The practice tea cupboard |\n| Gooseberry | June's allotment | June and her sister |\n| Raspberry and lemon | The pick your own at Stoke | Nisha and me |\n| Damson | The tree behind the Quaker hall | The hall coffee morning |\n| Blackberry and apple | Mill Lane hedge and Mum's tree | Mum and the upstairs neighbours |\n| Quince | Ellis at the Saturday market | - |",
+  "monday-desk.md": "# Monday at the desk\nThings to sort when I open the dental practice on Monday.\n\n- Switch the phones over at 8:15 AM\n- Ask Mel which room the engineer needs\n- Put the spare reading glasses back by the forms\n- Check whether the lab envelope came on Friday",
+  "choir-bag.md": "# Choir bag\nWhat I need for Wednesday practice at the Methodist hall.\n\n- Blue folder with the new alto sheets\n- Soft pencil from the kitchen drawer\n- Thermos of mint tea\n- Pam's umbrella from behind the front door"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-10-28T21:06",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my jam batches page, can you rename the ‘Jars went to’ column to ‘Who got a jar’?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| Batch | Fruit from | Who got a jar |: there",
+     "w": 3,
+     "file": "jam-batches.md",
+     "re": "^\\s*\\|\\s*Batch\\s*\\|\\s*Fruit\\ from\\s*\\|\\s*Who\\ got\\ a\\ jar\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Batch | Fruit from | Jars went to |: no longer there",
+     "w": 3,
+     "file": "jam-batches.md",
+     "re": "^\\s*\\|\\s*Batch\\s*\\|\\s*Fruit\\ from\\s*\\|\\s*Jars\\ went\\ to\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "jam-batches.md has 9 list and table lines",
+     "w": 2,
+     "file": "jam-batches.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "jam-batches.md",
+     "patterns": [
+      "^\\s*\\|\\s*Batch\\s*\\|\\s*Fruit\\ from\\s*\\|\\s*Who\\ got\\ a\\ jar\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Rhubarb\\ and\\ ginger\\s*\\|\\s*Mum's\\ back\\ step\\s*\\|\\s*Mum\\ and\\ Nisha\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Strawberry\\s*\\|\\s*Ellis\\ at\\ the\\ Saturday\\ market\\s*\\|\\s*The\\ practice\\ tea\\ cupboard\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Gooseberry\\s*\\|\\s*June's\\ allotment\\s*\\|\\s*June\\ and\\ her\\ sister\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Raspberry\\ and\\ lemon\\s*\\|\\s*The\\ pick\\ your\\ own\\ at\\ Stoke\\s*\\|\\s*Nisha\\ and\\ me\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Damson\\s*\\|\\s*The\\ tree\\ behind\\ the\\ Quaker\\ hall\\s*\\|\\s*The\\ hall\\ coffee\\ morning\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Blackberry\\ and\\ apple\\s*\\|\\s*Mill\\ Lane\\ hedge\\ and\\ Mum's\\ tree\\s*\\|\\s*Mum\\ and\\ the\\ upstairs\\ neighbours\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Quince\\s*\\|\\s*Ellis\\ at\\ the\\ Saturday\\ market\\s*\\|\\s*[-–—]\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "jam-batches.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read jam-batches.md"
+    },
+    {
+     "call": "replace jam-batches.md 4-4",
+     "body": "| Batch | Fruit from | Who got a jar |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

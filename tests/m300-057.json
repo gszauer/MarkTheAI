@@ -1,0 +1,104 @@
+{
+ "id": "m300-057",
+ "seed": 1270007039,
+ "now": "2027-09-02T12:28",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 1,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 1,
+  "trap_step": 0,
+  "topics": [
+   "home-reference"
+  ]
+ },
+ "files": {
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\n**Iron and board**\nLaundry room behind the door\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Board games**\nLiving room cabinet\n\n**Paper towels**\nPantry, top shelf\n\n**Umbrellas**\nStand by the front door\n\n**Grill propane**\nSpare tank beside the shed\n\n**Potting soil**\nShed floor\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Spare light bulbs**\nLaundry cabinet, second shelf\n\n**Extension cords**\nOrange bin in the garage\n\n**Tax records**\nDesk, right side drawer\n\n**Spare keys for the car**\nHook by the fridge\n\n**Garden tools**\nShed, pegboard on the right\n\n**Candles and matches**\nDining room sideboard\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Vacuum bags**\nType C, hall closet\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Cooler**\nGarage shelf above the bikes\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Card table**\nBehind the couch\n\n**Dog leash**\nEntryway bench\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Trash bags**\nUnder the kitchen sink\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Luggage**\nAttic, far end\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Oven self-clean**\nTakes three hours, open a window"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-02T12:28",
+   "block": "add-reference",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "dictated",
+   "intent": "The user gives a piece of reference information to keep in the file household-reference.md. The label is \"Septic pumping\" and the answer is \"Every four years by the county hauler\".",
+   "include": [
+    "Septic pumping",
+    "Every four years by the county hauler",
+    "household-reference.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "okay so um in household-reference.md I want an entry with the label Septic pumping and the answer is Every four years by the county hauler just like that word for word",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "household-reference.md",
+     "has": [
+      "four years"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of household-reference.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "household-reference.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "household-reference.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "in_section",
+     "desc": "the answer sits under its label",
+     "w": 2,
+     "file": "household-reference.md",
+     "heading": [
+      "Septic pumping"
+     ],
+     "has": [
+      "four years"
+     ],
+     "style": "bold"
+    }
+   ],
+   "solution": [
+    {
+     "call": "append household-reference.md",
+     "body": "\n**Septic pumping**\nEvery four years by the county hauler"
+    },
+    {
+     "echo": "Saved to your household reference: Septic pumping: Every four years by the county hauler."
+    }
+   ],
+   "plain": "For future reference in household-reference.md: Septic pumping: Every four years by the county hauler.",
+   "worded": true
+  }
+ ]
+}

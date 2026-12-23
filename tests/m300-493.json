@@ -1,0 +1,102 @@
+{
+ "id": "m300-493",
+ "now": "2029-07-13T15:07",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_add"
+  ],
+  "person": "Quinn, a carpenter living in a high-rise",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "mendocino-weekend.md": "# Mendocino weekend at Lena’s\nThings to pack before I head up to Lena’s to help hang her kitchen shelves.\n\n- Small level from my work bag\n- Stud finder with a fresh battery\n- Brass shelf brackets wrapped in a tea towel\n- Earplugs for the gulls\n- Blue wool sweater for the porch\n- Coffee beans from the shop downstairs\n- Phone charger by the bed\n- Tower fob in the zip pocket for Sunday night",
+  "lobby-book-swap.md": "# Lobby book swap\nBooks I’m putting out or looking for at the table by the elevators.\n\n- Put out the two Ursula Le Guin paperbacks\n- Keep the bread book until I copy the rye recipe\n- Look for a paperback mystery for Dad\n- Ask Noor if the puzzle books can go on the bottom shelf"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-07-13T15:07",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Mark, add the short Phillips screwdriver from my tool chest to my Mendocino packing list.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- Short Phillips screwdriver from my tool chest: there",
+     "w": 3,
+     "file": "mendocino-weekend.md",
+     "re": "^\\s*[-*+]\\s+(?=.*\\bshort)(?=.*\\bphillips).*$"
+    },
+    {
+     "type": "line",
+     "desc": "mendocino-weekend.md has 9 list and table lines",
+     "w": 2,
+     "file": "mendocino-weekend.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "mendocino-weekend.md",
+     "patterns": [
+      "^\\s*[-*+]\\s+Small\\ level\\ from\\ my\\ work\\ bag\\s*$",
+      "^\\s*[-*+]\\s+Stud\\ finder\\ with\\ a\\ fresh\\ battery\\s*$",
+      "^\\s*[-*+]\\s+Brass\\ shelf\\ brackets\\ wrapped\\ in\\ a\\ tea\\ towel\\s*$",
+      "^\\s*[-*+]\\s+Earplugs\\ for\\ the\\ gulls\\s*$",
+      "^\\s*[-*+]\\s+Blue\\ wool\\ sweater\\ for\\ the\\ porch\\s*$",
+      "^\\s*[-*+]\\s+Coffee\\ beans\\ from\\ the\\ shop\\ downstairs\\s*$",
+      "^\\s*[-*+]\\s+Phone\\ charger\\ by\\ the\\ bed\\s*$",
+      "^\\s*[-*+]\\s+Tower\\ fob\\ in\\ the\\ zip\\ pocket\\ for\\ Sunday\\ night\\s*$",
+      "^\\s*[-*+]\\s+(?=.*\\bshort)(?=.*\\bphillips).*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "mendocino-weekend.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read mendocino-weekend.md"
+    },
+    {
+     "call": "append mendocino-weekend.md",
+     "body": "- Short Phillips screwdriver from my tool chest"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

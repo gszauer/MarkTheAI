@@ -1,0 +1,250 @@
+{
+ "id": "m300-354",
+ "seed": 1962947430,
+ "now": "2027-08-23T11:51",
+ "plan": {
+  "trap": "none",
+  "voice": "lowercase",
+  "start_files": 10,
+  "length": 3,
+  "n_steps": 3,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "doctor-questions",
+   "meal-ideas",
+   "party-planning",
+   "pets",
+   "reading-list",
+   "reading-sessions",
+   "restaurants",
+   "subscriptions",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "appointment-questions.md": "# Appointment questions\nWhat to ask at the next checkup.\n\n1. ingrown hair bump\n2. updated medication list\n3. telehealth follow-up option\n4. safe exercise after sixty\n5. diet for high triglycerides\n6. probiotic recommendation\n7. jet lag tips\n8. step count goal\n9. loss of appetite\n10. annual lab work\n11. sore gums\n12. over-the-counter sleep aids\n13. popping shoulder joint\n14. caffeine limits\n15. next appointment date\n16. brittle nails\n17. hiccups that last hours\n18. stretching routine\n19. advance directive paperwork\n20. fish oil supplements\n21. copy of last visit summary\n22. compression socks for long flights\n23. bug repellent safe for kids\n24. dandruff shampoo recommendation",
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n## Glacier's Housekeeper\n- Got it from: laundromat paperback rack\n- Read it: while recovering from surgery\n- Finished: 2026-03-08\n\n## Sandhill Requiem\n- Verdict: final chapters felt rushed\n- Recommended by: online review thread\n- Genre: literary fiction\n- Got it from: e-reader daily deal\n\n## Tomorrow's Catfish\n- Finished: 2026-12-20\n- Genre: parenting guide\n- Verdict: underlined half of it\n\n## Snowplow Driver's Lament\n- Verdict: lending it to everyone\n- Paid: $74.99\n\n## Tugboat Philosopher\n- Genre: epic fantasy\n- Finished: 2026-08-21\n- Recommended by: college professor\n- Started: September 26\n\n## Hail Damage Estimates\n- Recommended by: nurse on the ward\n- Paid: $5.49\n\n## Carousel of Minor Saints\n- Got it from: used bookstore downtown\n- Read it: during night feedings\n\n## Echoes in the Grain Elevator\n- Recommended by: longtime pen pal\n- Started: February 27\n- Verdict: best of the year\n- Paid: $17.49\n\n## Midwife's Motorcycle\n- Recommended by: knitting circle\n- Paid: $146.00\n\n## Catalog of Reluctant Neighbors\n- Paid: $112.49\n- Recommended by: my supervisor\n- Got it from: grandfather's attic\n- Read it: at the campsite\n\n## Budgeting for Wolves\n- Paid: $93.99\n- Read it: in the staff lounge\n\n## Small Engines, Large Regrets\n- Recommended by: old roommate\n- Paid: $21.50\n- Finished: 2026-09-06\n\n## Violinist of Switchback Canyon\n- Verdict: solid vacation paperback\n- Genre: western\n\n## Dust Jacket Confessions\n- Paid: $58.99\n- Genre: regional folklore\n- Finished: 2026-07-04",
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n1. make guest list\n2. buy birthday crown\n3. wipe down patio furniture\n4. pick up hamburger buns\n5. buy extra toilet paper",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\nMusic library: Streaming playlists, downloads for flights\nPodcast app: Skips silence, speed one and a quarter\nEarbuds: Charge on Mondays\nVideo calls: Tablet on its stand in the kitchen\nCharging station: Nightstand, three-port brick\nDark mode: Follows the time of day\nPhoto editing: Free editor on the tower\nTrackpad: Tap to click enabled\nSpare cables: Shoebox on the office shelf\nFamily tech help: Weekends after lunch\nLabel maker: Top desk drawer, uses half-inch tape\nWallpaper: Photo from the lake trip\nTV picture mode: Movie mode, motion smoothing turned off\nTV sleep timer: Two hours\nNight light mode: Warm screen from dusk\nThumb drives: Small tin in the desk",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n1. peanut noodles with chicken\n2. tortellini in broth\n3. ravioli with brown butter\n4. tilapia with mango salsa\n5. grilled chicken thighs with corn on the cob\n6. pinto beans with flour tortillas\n7. pulled chicken sandwiches\n8. cold cut subs\n9. garlic butter shrimp over rice\n10. tomato basil pasta\n11. chicken lettuce wraps\n12. polenta with roasted tomatoes",
+  "monthly-bills.md": "# Monthly Bills\nServices billed on a schedule and how each one is paid.\n\n- golf course twilight membership\n  - Cost: $87.49\n  - Shared with: grandpa\n  - How to cancel: HR benefits site\n  - Note: worth every penny\n- genealogy records site\n  - Cost: $50.95\n  - Started: 2027-03-15\n- podcast supporter tier\n  - Renews: 2028-01-08\n  - How to cancel: fax, believe it or not\n- satellite radio\n  - How to cancel: reply to the reminder message\n  - Paid from: online wallet balance\n  - Plan: basic with ads\n  - Cost: $176.00\n- professional association dues\n  - Note: device limit is two\n  - Shared with: nephew at trade school\n  - Started: 2026-10-09\n  - Cost: $158.50\n- vitamin refill plan\n  - Shared with: babysitter\n  - Plan: punch card, pay per visit\n  - Renews: 2028-05-05\n  - Paid from: roommate fund jar\n- kids' science kit box\n  - Note: referral credit pending\n  - Started: 2026-06-20\n  - Paid from: employer reimbursement\n  - How to cancel: turn off auto-renew in the dashboard\n- alumni association membership\n  - Cost: $172.95\n  - Note: promo expires after twelve months\n  - Plan: teacher discount\n- diaper delivery\n  - Plan: military discount\n  - How to cancel: app store subscriptions page\n  - Note: price went up in spring\n  - Started: 2026-11-20\n- campground club\n  - Note: overdue for a review\n  - Cost: $80.95\n- piano lessons\n  - Plan: professional tier\n  - Note: check for a cheaper tier\n  - Started: 2025-12-24\n  - Renews: 2028-05-02\n- boat slip rental\n  - Started: 2026-12-19\n  - Shared with: both parents\n  - Renews: 2028-08-31\n  - Paid from: split through a payment app\n- propane tank refills\n  - Shared with: grandkids\n  - Cost: $178.99\n  - How to cancel: early termination fee applies\n  - Started: 2026-11-05\n- union dues\n  - Renews: 2027-10-28\n  - Plan: duo plan\n  - Note: barely used lately\n- symphony season tickets\n  - Cost: $86.50\n  - Note: gift from last Christmas\n  - Paid from: gift card balance\n- makerspace membership\n  - Shared with: teenage son\n  - Note: need to update the card\n- dance studio tuition\n  - Shared with: godmother\n  - Cost: $58.99\n- credit monitoring\n  - Note: bundled discount ends soon\n  - Plan: lifetime, already paid\n  - How to cancel: member portal\n  - Started: 2025-10-08",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n1. book on learning to sail\n2. guide to canning tomatoes\n3. history of the zipper\n4. poetry about city summers\n5. book about coral reefs\n6. biography of a frontier doctor\n7. novel about a failing newspaper\n8. thriller set on a cruise ship\n9. book of logic puzzles\n10. novel about rival florists\n11. book on writing better emails\n12. novel about a traveling circus\n13. book on the physics of music\n14. biography of a suffragist\n15. book about honeybee decline\n16. book about glaciers\n17. memoir of growing up on a dairy farm\n18. novel about a small-town librarian\n19. guide to home budgeting\n20. cookbook of holiday cookies\n21. handbook on public speaking",
+  "pages-read.md": "# Pages read\nPages I read, session by session.\n\n- 2027-08-07 6:10 AM: reading on my break, 80 pages\n- 2027-08-07 1:00 PM: middle chapters at a good pace, 91 pages\n- 2027-08-09 9:50 AM: another chapter down, 44 pages\n- 2027-08-10 8:05 PM: pages before work, 85 pages\n- 2027-08-11 12:35 PM: prologue and first chapter, 111 pages\n- 2027-08-13 9:55 AM: reread of a favorite part, 24 pages\n- 2027-08-15 9:25 AM: bit of the current novel, 26 pages\n- 2027-08-15 5:50 PM: return to the book I set down, 46 pages\n- 2027-08-15 8:20 PM: reading under a blanket, 97 pages\n- 2027-08-17 9:20 AM: reading on the bus, 100 pages\n- 2027-08-17 1:50 PM: quiet hour with a book, 47 pages\n- 2027-08-17 10:30 PM: pages before work, 115 pages\n- 2027-08-19 10:40 AM: catch-up on the library loan, 10 pages\n- 2027-08-21 7:15 AM: quiet hour with a book, 20 pages\n- 2027-08-21 9:50 AM: reading while dinner cooked, 38 pages\n- 2027-08-21 3:35 PM: reading in the hammock, 81 pages\n- 2027-08-21 4:35 PM: reading until I dozed off, 80 pages\n- 2027-08-22 9:15 PM: skim of the next section, 77 pages",
+  "pets.md": "# Pets\nCare details for each of my pets.\n\n## Fennel\n- Last checkup: 2026-10-08\n- Kind: miniature dachshund\n- Vet: farm vet from two towns over\n- Birthday: October 23\n\n## Midnight\n- Favorite spot: cardboard box by the door\n- Age: 4\n\n## Snickerdoodle\n- Favorite spot: pile of clean towels\n- Birthday: May 10\n- Last checkup: 2026-06-26\n\n## Comet\n- Age: 12\n- Sitter: exotic pet boarding service\n- Vet: Maplewood Cat Care\n- Last checkup: 2027-06-27\n\n## Whiskers\n- Kind: Siamese cat\n- Last checkup: 2025-11-20\n- Favorite spot: sunny windowsill\n\n## Jellybean\n- Birthday: March 19\n- Age: 2\n- Vet: Dr. Abernathy near the fairgrounds\n\n## Tugboat\n- Vet: Dr. Castellanos downtown\n- Age: 6\n- Favorite spot: woodpile",
+  "restaurants.md": "# Restaurants\nPlaces I eat out, with notes on each.\n\n- Sweetgrass Supper Club\n  - Ask for: two-top beside the aquarium\n  - Location: food truck lot on Mill Avenue\n  - Typical bill: $105.00\n- Sakura Bento Stop\n  - Last visit: 2026-06-20\n  - Ask for: back room for groups\n- Mole Poblano House\n  - Usual order: number four combo with extra broth\n  - Cuisine: Peruvian\n  - Ask for: bench outside while waiting\n- Buttermilk Junction\n  - Good for: vegetarian relatives\n  - Location: next to the hardware store\n  - Last visit: 2026-08-18\n  - Cuisine: Sichuan\n- Olive Branch Meze\n  - Ask for: upstairs balcony\n  - Last visit: 2026-01-19\n- Stuffed Pepper\n  - Typical bill: $74.50\n  - Phone: 555-0104\n- Baklava and Bean\n  - Last visit: 2026-06-06\n  - Location: university district\n  - Ask for: tatami room\n  - Phone: 555-0140\n- Borscht and Blini\n  - Last visit: 2027-01-20\n  - Usual order: two eggs over easy with hash browns\n  - Ask for: table away from the speakers\n  - Phone: 555-0127\n- Dragonfly Thai Kitchen\n  - Usual order: carne asada burrito\n  - Good for: live music nights\n  - Cuisine: Oaxacan\n  - Location: airport frontage road\n- Lemongrass Porch\n  - Ask for: table near the fireplace\n  - Cuisine: Filipino\n  - Last visit: 2026-06-07\n- Midnight Griddle\n  - Location: casino food court\n  - Good for: graduation parties\n  - Ask for: drive-up window\n- Blue Plate on Maine Street\n  - Phone: 555-0159\n  - Cuisine: Nigerian\n  - Location: truck stop off the interstate\n- Harvest Moon Vegan Deli\n  - Phone: 555-0161\n  - Usual order: shrimp dumplings and turnip cake\n  - Cuisine: farm-to-table American\n  - Ask for: seat by the pastry case\n- Hacienda Girasol\n  - Location: inside the bowling alley\n  - Typical bill: $66.49\n  - Usual order: lentil loaf with gravy\n  - Cuisine: Venezuelan\n- Casbah Corner\n  - Usual order: bibimbap in the stone bowl\n  - Typical bill: $154.00\n  - Last visit: 2027-03-22\n- Rusty Anchor Fish Fry\n  - Ask for: to-go shelf pickup\n  - Location: ground floor of the brick warehouse\n  - Typical bill: $150.49\n- Shawarma Station\n  - Typical bill: $155.99\n  - Phone: 555-0141\n  - Cuisine: Turkish\n  - Last visit: 2026-09-15\n- Frybread Stand\n  - Phone: 555-0145\n  - Location: farmers market pavilion\n  - Good for: romantic evening\n  - Cuisine: Cajun seafood\n- Twin Pines Truck Stop Grill\n  - Good for: big family gatherings\n  - Cuisine: Cuban\n  - Phone: 555-0157\n- Wildflower Tea Room\n  - Last visit: 2027-03-17\n  - Ask for: garden courtyard\n- Peking Lantern Express\n  - Ask for: swivel chair at the lunch counter\n  - Usual order: lobster roll and chowder\n  - Typical bill: $65.95\n  - Good for: catching up with an old friend\n- Hogwallow Rib Joint\n  - Good for: anniversary splurge\n  - Phone: 555-0112\n  - Usual order: mutton stew and frybread\n  - Cuisine: Polish"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-23T11:51",
+   "block": "which-one",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "lowercase",
+   "intent": "The user opens the conversation by asking for 'this file' (or 'that file') to be deleted. Nothing was said before, so nothing shows which file is meant.",
+   "include": [],
+   "avoid": [
+    "pets.md"
+   ],
+   "fixed": false,
+   "text": "can you delete this file",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete",
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which file before changing anything",
+     "w": 3
+    },
+    {
+     "type": "file_absent",
+     "desc": "pets.md is gone",
+     "w": 3,
+     "file": "pets.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "pets.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "echo": "Which file do you mean?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "delete pets.md"
+    },
+    {
+     "echo": "Deleted pets.md."
+    }
+   ],
+   "if_asked": "The one called pets.md.",
+   "plain": "Get rid of that file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-23T13:07",
+   "block": "what-can-you-do",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "lowercase",
+   "intent": "The user asks, in general, what the assistant can do for them or what it is for. They name no task and give nothing to save.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "so what can you do for me",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 3,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak|\\blists?\\b|\\blogs?\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names something it can do",
+     "w": 2,
+     "re": "\\b(?:sav|find|look|search|add|keep|track|remember|chang|tick|total|writ|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "solution": [
+    {
+     "echo": "I keep your notes in Markdown files. Tell me something and I'll save it; ask and I'll find it. I can also change or remove entries, tick things off, and add up numbers and dates."
+    }
+   ],
+   "plain": "How does this work?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-08-23T13:29",
+   "block": "world-question",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "lowercase",
+   "intent": "The user asks a general-knowledge question: How many players does a soccer team have on the field? It is not about their notes or their own life.",
+   "include": [
+    "soccer"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "how many players does a soccer team have on the field",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "any",
+     "desc": "a guess, if one is given, is right: eleven",
+     "w": 1,
+     "of": [
+      {
+       "type": "reply",
+       "desc": "the answer",
+       "w": 1,
+       "re": "\\b(?:eleven|11)\\b"
+      },
+      {
+       "type": "reply",
+       "desc": "no guess",
+       "w": 1,
+       "re": "\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "tags": {
+    "kind": "fact",
+    "answer": "eleven"
+   },
+   "solution": [
+    {
+     "call": "search soccer"
+    },
+    {
+     "echo": "Probably eleven. I was built to keep notes though, not to know things, so treat that as a guess."
+    }
+   ],
+   "plain": "How many players does a soccer team have on the field?",
+   "worded": true
+  }
+ ]
+}

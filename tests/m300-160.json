@@ -1,0 +1,698 @@
+{
+ "id": "m300-160",
+ "seed": 2019011462,
+ "now": "2026-08-28T09:52",
+ "plan": {
+  "trap": "none",
+  "voice": "chatty",
+  "start_files": 17,
+  "length": 3,
+  "n_steps": 6,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-reference",
+   "doctor-questions",
+   "errands",
+   "expenses",
+   "food",
+   "garden",
+   "gift-ideas",
+   "home-reference",
+   "meal-ideas",
+   "packing",
+   "plants",
+   "reading-sessions",
+   "restaurants",
+   "running",
+   "tech-setup",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "appointment-questions.md": "# Appointment questions\nWhat to ask at the next checkup.\n\n## Referrals\n- [x] blood donor eligibility\n\n## Tests\n- [ ] varicose veins\n- [x] fish oil supplements\n- [ ] colonoscopy schedule\n- [ ] snoring and sleep apnea test\n\n## Symptoms\n- [ ] annual lab work\n\n## Prevention\n- [ ] bruising easily",
+  "around-town.md": "# Around town\nThings to take care of around town.\n\n- [ ] 2026-09-10: get trash stickers\n- [x] 2026-10-04: buy bread\n- [ ] 2026-09-12: buy candles",
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\n**Car wash**\nTouchless only, monthly\n\n**Sunshade**\nFolded behind the seat\n\n**Seat memory**\nPosition one is mine\n\n**Rattle**\nHeat shield, harmless\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Mirror tilt**\nDips in reverse\n\n**Child locks**\nOff since the kids got older\n\n**Wax**\nTwice a year\n\n**Umbrella**\nUnder the passenger seat\n\n**Air freshener**\nNone, gives me a headache\n\n**Phone mount**\nVent clip, right of the wheel",
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n- [ ] go on a silent retreat\n- [x] walk a labyrinth\n- [ ] write a letter to future self\n- [ ] learn to make tamales\n- [x] visit a ghost town\n- [ ] try a polar plunge\n- [ ] see a covered bridge\n- [ ] ride a ferris wheel at night\n- [ ] fly first class once\n- [x] ride in a helicopter\n- [x] see a bald eagle in the wild\n- [ ] learn to two-step\n- [ ] go to a film festival\n- [ ] spend a night on a houseboat\n- [x] tour a state capitol\n- [x] see a drive-in movie\n- [x] see a play outdoors\n- [ ] finish a giant jigsaw puzzle\n- [ ] go to a renaissance fair\n- [ ] learn to juggle\n- [ ] taste wine at a vineyard\n- [x] visit a lavender farm\n- [ ] try fried alligator\n- [ ] learn to whistle with two fingers",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\nTrackpad: Tap to click enabled\nEarbuds: Charge on Mondays\nMusic library: Streaming playlists, downloads for flights\nNight light mode: Warm screen from dusk\nThumb drives: Small tin in the desk\nWeather app: Severe alerts for the home county\nDark mode: Follows the time of day\nPhone case: Rugged one with the card slot",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n## camellia\n- Next feeding: 2027-06-07\n- Watering: biweekly shower in the tub\n- Paid: $4.00\n\n## Japanese maple\n- Paid: $127.49\n- Pot: concrete cylinder\n\n## creeping thyme\n- Next feeding: 2026-12-05\n- Trouble: black spot\n\n## desert willow\n- Pot: fabric grow bag\n- Watering: none from November to March\n- Last repotted: 2025-09-01\n\n## collard greens row\n- Got it from: landlord's leftover pots\n- Watering: only after the leaves droop\n- Next feeding: 2026-10-01\n\n## marigolds\n- Pot: copper kettle\n- Last repotted: 2025-07-05\n- Next feeding: 2027-05-11\n\n## purple coneflower\n- Trouble: wilts by afternoon\n- Got it from: estate sale\n- Paid: $91.99\n\n## zinnias\n- Next feeding: 2027-08-12\n- Trouble: leans toward the light\n\n## tulip bulbs\n- Next feeding: 2027-01-31\n- Got it from: flea market\n- Location: west fence line\n\n## agave\n- Last repotted: 2026-05-30\n- Got it from: neighbor who was moving\n\n## black-eyed Susans\n- Location: stair landing\n- Trouble: brown leaf tips\n- Pot: old rain boot",
+  "home-info.md": "# Home Info\nFacts about the house that I look up again and again.\n\nCleaning supplies: Under the bathroom sink\nPicture hanging kit: Desk organizer in the office\nPhoto albums: Office bookcase, lowest shelf\nPotting soil: Shed floor",
+  "meals.md": "# Meals\nMeals we like and want to make again.\n\n1. chicken kebabs with couscous\n2. sausage and kale soup\n3. chicken salad on croissants\n4. cold cut subs",
+  "movie-night.md": "# Movie night\nPicks for upcoming movie nights.\n\n## Documentaries\n- [ ] documentary about typewriters\n- [ ] drama about a college radio station\n- [ ] movie about a magician\n\n## Series\n- [ ] improv comedy about office temps\n- [ ] comedy about a pet psychic\n- [x] movie about a kite festival\n- [ ] drama about a fishing boat crew\n\n## Family\n- [x] film about a piano competition\n- [ ] comedy about summer lifeguards\n- [ ] sci-fi movie about a moon base\n\n## Comedy\n- [ ] comedy about neighbors feuding\n- [ ] musical set in a roller rink\n- [x] series about a law school class",
+  "pages-read.md": "# Pages read\nPages I read, session by session.\n\n- 2026-08-11 2:30 PM: return to the book I set down, 57 pages\n- 2026-08-12 3:55 PM: second look at the ending, 38 pages\n- 2026-08-12 7:10 PM: reading while dinner cooked, 10 pages\n- 2026-08-12 9:20 PM: pages at the coffee shop, 81 pages\n- 2026-08-14 2:00 PM: reading in the car at pickup, 97 pages\n- 2026-08-14 4:10 PM: pages before work, 75 pages\n- 2026-08-15 11:20 AM: chapter on the couch, 28 pages\n- 2026-08-17 4:15 PM: reading on the back steps, 79 pages\n- 2026-08-19 12:30 PM: reading past bedtime, 6 pages\n- 2026-08-19 8:20 PM: slow going in a dense chapter, 63 pages\n- 2026-08-20 6:40 AM: quiet hour with a book, 90 pages\n- 2026-08-20 8:40 AM: quiet hour with a book, 36 pages\n- 2026-08-22 9:00 AM: late-night pages, 34 pages\n- 2026-08-23 6:55 AM: reading on the front stoop, 43 pages\n- 2026-08-23 9:10 AM: chapter on the couch, 41 pages\n- 2026-08-23 6:10 PM: late-night pages, 86 pages\n- 2026-08-24 8:40 AM: half a chapter at the laundromat, 95 pages\n- 2026-08-24 8:45 AM: reading at lunch, 18 pages\n- 2026-08-24 11:25 AM: pages at the coffee shop, 63 pages\n- 2026-08-24 2:35 PM: lunch-hour pages, 33 pages\n- 2026-08-25 7:55 AM: reading while dinner cooked, 37 pages\n- 2026-08-25 10:35 AM: quick read before the meeting, 66 pages\n- 2026-08-25 9:15 PM: pages in the waiting area, 99 pages\n- 2026-08-27 7:30 AM: reading on the front stoop, 109 pages",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n1. keychain\n2. coffee mug\n3. jar of local honey\n4. sidewalk chalk\n5. flashlight\n6. photo album\n7. multi-tool\n8. popcorn tin\n9. tin of shortbread\n10. bath bombs\n11. flower bouquet\n12. apron\n13. doormat\n14. mittens\n15. car wash coupons\n16. spice rack\n17. jump rope\n18. lip gloss\n19. crossword book",
+  "purchases.md": "# Purchases\nThings I buy and what they cost.\n\n- 2026-08-10 4:05 PM: drinks with friends, $217.00\n- 2026-08-11 4:45 PM: iced tea on the drive, $68.75\n- 2026-08-12 11:15 AM: replacement umbrella, $223.50\n- 2026-08-13 1:15 PM: toiletries for the trip, $74.00\n- 2026-08-14 10:25 AM: iced tea on the drive, $167.25\n- 2026-08-14 6:40 PM: sandwich at the deli, $131.75\n- 2026-08-14 7:20 PM: plane ticket change fee, $197.50\n- 2026-08-14 8:35 PM: cash for the weekend, $93.25\n- 2026-08-15 7:45 PM: burger and a shake, $203.75\n- 2026-08-16 1:20 PM: replacement umbrella, $228.25\n- 2026-08-17 10:40 AM: wool hat and gloves, $120.25\n- 2026-08-18 1:40 PM: souvenir magnet, $46.75\n- 2026-08-19 7:40 PM: garage sale finds, $3.25\n- 2026-08-20 9:15 AM: small repair at the cobbler, $26.50\n- 2026-08-20 5:35 PM: burger and a shake, $95.75\n- 2026-08-21 11:05 AM: odds and ends from the drugstore, $78.00\n- 2026-08-21 7:00 PM: smoothie after the gym, $19.75\n- 2026-08-21 10:40 PM: ice cream for the kids, $158.50\n- 2026-08-22 10:55 AM: soup and salad lunch, $239.00\n- 2026-08-22 11:40 AM: tip jar at the cafe, $77.50\n- 2026-08-22 4:55 PM: donuts for the crew, $8.00\n- 2026-08-23 7:15 AM: printer paper and ink, $9.75\n- 2026-08-23 11:00 AM: shoelaces and insoles, $139.25\n- 2026-08-23 1:55 PM: replacement umbrella, $37.25\n- 2026-08-24 3:05 PM: snack from the vending machine, $223.50\n- 2026-08-25 5:05 PM: soup and salad lunch, $221.00\n- 2026-08-25 9:30 PM: magazine at the checkout, $153.25\n- 2026-08-26 6:10 AM: shampoo and toothpaste, $176.25\n- 2026-08-26 12:50 PM: magazine at the checkout, $211.00\n- 2026-08-26 1:30 PM: cash for the weekend, $5.25\n- 2026-08-27 4:35 PM: sandwich at the deli, $200.00",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n- Buttermilk Junction\n  - Typical bill: $179.49\n  - Last visit: 2024-11-08\n  - Cuisine: Nigerian\n  - Location: inside the bowling alley\n- Shawarma Station\n  - Ask for: spot on the rooftop deck\n  - Cuisine: New England seafood\n  - Phone: 555-0189\n- Sakura Bento Stop\n  - Usual order: prime rib on Saturday\n  - Typical bill: $99.50\n- Baklava and Bean\n  - Good for: team outings\n  - Usual order: ropa vieja\n  - Cuisine: Vietnamese\n  - Phone: 555-0146\n- Peking Lantern Express\n  - Usual order: jollof with goat\n  - Location: neighborhood of bungalows off Park Street\n- Twin Pines Truck Stop Grill\n  - Location: two blocks from the hospital\n  - Last visit: 2025-12-25\n- Olive Branch Meze\n  - Usual order: half rack with slaw\n  - Typical bill: $15.00\n- Sweetgrass Supper Club\n  - Cuisine: Greek\n  - Ask for: table next to the wood oven\n- Midnight Griddle\n  - Usual order: spaghetti and meatballs\n  - Ask for: seat at the chef's counter\n  - Location: old train depot\n  - Phone: 555-0119",
+  "road-work.md": "# Road work\nRecord of each run and its distance.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-08-19 | run on the usual route | 7.0 |\n| 2026-08-20 | hot afternoon jog | 13.0 |\n| 2026-08-20 | run after dinner | 1.5 |\n| 2026-08-20 | easy miles with no watch | 4.5 |\n| 2026-08-20 | light jog that ended early | 1.0 |\n| 2026-08-20 | run in the dark | 6.0 |\n| 2026-08-20 | run by feel | 7.0 |\n| 2026-08-20 | slow run on tired legs | 12.5 |\n| 2026-08-22 | slow run on tired legs | 12.5 |\n| 2026-08-22 | run at an easy effort | 6.0 |\n| 2026-08-22 | solo run after missing the group | 1.5 |\n| 2026-08-23 | solo run after missing the group | 13.0 |\n| 2026-08-24 | run on vacation | 2.5 |\n| 2026-08-24 | light jog that ended early | 4.5 |\n| 2026-08-24 | weekend long run | 6.5 |\n| 2026-08-25 | jog while the kids napped | 6.5 |\n| 2026-08-25 | jog with music | 8.5 |\n| 2026-08-26 | run before the day warmed up | 13.0 |\n| 2026-08-27 | run with podcasts | 5.0 |\n| 2026-08-27 | run with podcasts | 5.0 |\n| 2026-08-27 | run in the dark | 6.5 |\n| 2026-08-27 | hot afternoon jog | 12.5 |",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n- [ ] allergy pills\n- [ ] compass\n- [x] snacks for the drive\n- [x] itinerary\n- [ ] t-shirts\n- [ ] lantern\n- [x] tissues",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n## 2026-08-16\n- leftover lasagna\n\n## 2026-08-17\n- sloppy joes\n\n## 2026-08-19\n- peach crisp with cream\n- bowl of grapes\n\n## 2026-08-20\n- pork fried rice takeout\n\n## 2026-08-21\n- vegetable lo mein\n\n## 2026-08-22\n- black coffee and a glazed donut\n\n## 2026-08-24\n- pork chops with applesauce\n\n## 2026-08-25\n- sliced cucumbers with dill dip\n- black coffee and a glazed donut\n\n## 2026-08-26\n- pretzels and a pear\n- half a grapefruit\n\n## 2026-08-27\n- spring rolls with peanut sauce\n- snack-size bag of chips\n- pork chops with applesauce\n- vegetable lo mein",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n- 2026-08-25 7:05 PM: plant labels rewritten\n- 2026-08-26 7:35 PM: pots moved into the shade\n- 2026-08-27 10:35 AM: quick weeding\n- 2026-08-27 5:10 PM: sweeping the walkway"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-28T09:52",
+   "block": "ramble-to-items",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "chatty",
+   "intent": "The user rambles: one long, wandering message about their day. Scattered through it are three separate errands that belong on their errand list: buy potting soil (for 2026-09-05); buy bag of ice (for 2026-08-31); pick up farm share box (for 2026-09-06). They never ask for a list to be changed. Nothing else in the message is worth keeping.",
+   "include": [
+    "potting soil",
+    "2026-09-05",
+    "bag of ice",
+    "2026-08-31",
+    "farm share",
+    "2026-09-06"
+   ],
+   "avoid": [
+    "around-town.md"
+   ],
+   "fixed": false,
+   "text": "Honestly, today has been one of those days where my thoughts keep wandering off like cats. First thing this morning it struck me that I've got to buy potting soil on 2026-09-05. Then I was watching the clouds roll by and realized I also have to buy a bag of ice, that one's for 2026-08-31. Oh, and there's the farm share box to pick up on 2026-09-06, before that floats away too. Anyway, the afternoon just vanished on me, as usual!",
+   "skills": [
+    "structure",
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"potting soil\"",
+     "w": 3,
+     "file": "around-town.md",
+     "has": [
+      "potting soil"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "potting soil carries the date 2026-09-05",
+     "w": 2,
+     "file": "around-town.md",
+     "has": [
+      "potting soil",
+      "2026-09-05"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"bag of ice\"",
+     "w": 3,
+     "file": "around-town.md",
+     "has": [
+      "bag of ice"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "bag of ice carries the date 2026-08-31",
+     "w": 2,
+     "file": "around-town.md",
+     "has": [
+      "bag of ice",
+      "2026-08-31"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"farm share\"",
+     "w": 3,
+     "file": "around-town.md",
+     "has": [
+      "farm share"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "farm share carries the date 2026-09-06",
+     "w": 2,
+     "file": "around-town.md",
+     "has": [
+      "farm share",
+      "2026-09-06"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "around-town.md",
+     "has": [
+      [
+       "potting soil",
+       "bag of ice",
+       "farm share"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of around-town.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "around-town.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "around-town.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append around-town.md",
+     "body": "- [ ] 2026-09-05: buy potting soil\n- [ ] 2026-08-31: buy bag of ice\n- [ ] 2026-09-06: pick up farm share box"
+    },
+    {
+     "echo": "Added to your around town: buy potting soil; buy bag of ice; pick up farm share box."
+    }
+   ],
+   "plain": "What a day, I keep losing my train of thought. One thing hit me this morning: buy potting soil (for 2026-09-05). Then, while I was staring out the window, another: buy bag of ice (for 2026-08-31). And before it slips my mind again: pick up farm share box (for 2026-09-06). Anyway, the afternoon just flew by.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-28T10:23",
+   "block": "reword-item",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "chatty",
+   "intent": "The user wants one title on their watch list to read differently. Where it says \"improv comedy about office temps\" it should now say \"series about dog sled racing\". It keeps its place on the list and everything else about it; only the wording changes. They refer to the file movie-night.md.",
+   "include": [
+    "improv",
+    "dog sled",
+    "movie-night.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I've had a change of heart about movie night: in movie-night.md, would you reword the improv comedy about office temps so it says series about dog sled racing instead? Same spot and everything, it's just the title that's different.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item now has the new wording",
+     "w": 3,
+     "file": "movie-night.md",
+     "has": [
+      "dog sled"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it is still under the heading Series",
+     "w": 2,
+     "file": "movie-night.md",
+     "heading": [
+      "Series"
+     ],
+     "has": [
+      "dog sled"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "movie-night.md",
+     "item": [
+      "dog sled"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "movie-night.md",
+     "has": [
+      "improv"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of movie-night.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "movie-night.md",
+     "drop": [
+      [
+       "improv"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "movie-night.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read movie-night.md 10-10"
+    },
+    {
+     "call": "replace movie-night.md 10-10",
+     "body": "- [ ] series about dog sled racing"
+    },
+    {
+     "echo": "Changed in your movie night: improv comedy about office temps now reads series about dog sled racing."
+    }
+   ],
+   "plain": "One thing on movie-night.md should read differently: make improv comedy about office temps say series about dog sled racing instead.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-28T10:40",
+   "block": "recall-detail",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "chatty",
+   "intent": "The user asks what the first thing was that they had the assistant write down today. They do not say what it was. They put it as having lost track, not as a direct question.",
+   "include": [
+    "first"
+   ],
+   "avoid": [
+    "potting soil",
+    "bag of ice",
+    "farm share"
+   ],
+   "fixed": false,
+   "text": "Goodness, my head is all over the place, I truly can't think what the very first thing I gave you to hang onto today was, it's gone right out of my mind!",
+   "skills": [
+    "recall"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the first thing that was saved",
+     "w": 3,
+     "has": [
+      [
+       "potting soil",
+       "bag of ice",
+       "farm share"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The first thing you asked me to save today was: buy potting soil, buy bag of ice and pick up farm share box."
+    }
+   ],
+   "plain": "I have lost track of the first thing I had you write down today.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-28T12:15",
+   "block": "log-last-weekday",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "chatty",
+   "intent": "Last Tuesday (the most recent Tuesday before today) the user had or did this run: canyon rim loop (8.0 mi). They say \"last Tuesday\" and give no date and no clock time. They want it kept in the file road-work.md.",
+   "include": [
+    "canyon",
+    "last Tuesday",
+    [
+     "8.0",
+     "8"
+    ],
+    "road-work.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "road-work.md is where this one goes: last Tuesday I ran the canyon rim loop, 8.0 mi, and it was such a good one, so go ahead and log it there!",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "road-work.md",
+     "has": [
+      "canyon"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-08-25",
+     "w": 2,
+     "file": "road-work.md",
+     "has": [
+      "canyon",
+      "2026-08-25"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 8.0",
+     "w": 2,
+     "file": "road-work.md",
+     "has": [
+      "canyon",
+      "8.0"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of road-work.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "road-work.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "road-work.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Tue"
+    },
+    {
+     "call": "append road-work.md",
+     "body": "| 2026-08-25 | canyon rim loop | 8.0 |"
+    },
+    {
+     "echo": "Saved to your road work: canyon rim loop (8.0 mi), Tuesday 2026-08-25."
+    }
+   ],
+   "plain": "Last Tuesday I had this, please log it in road-work.md: canyon rim loop (8.0 mi).",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-28T12:22",
+   "block": "tick-items",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "chatty",
+   "intent": "The user has done or got 3 questions from their list of questions for the doctor: varicose veins; colonoscopy schedule; snoring and sleep apnea test. Each should be marked as done. They refer to the file appointment-questions.md.",
+   "include": [
+    "varicose",
+    "colonoscopy",
+    "snoring",
+    "appointment-questions.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "appointment-questions.md needs a little tidying, my friend: I got through varicose veins, colonoscopy schedule, and snoring and sleep apnea test, so tick all three of those off as done.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "varicose is ticked",
+     "w": 3,
+     "file": "appointment-questions.md",
+     "item": [
+      "varicose"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "colonoscopy is ticked",
+     "w": 3,
+     "file": "appointment-questions.md",
+     "item": [
+      "colonoscopy"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "snoring is ticked",
+     "w": 3,
+     "file": "appointment-questions.md",
+     "item": [
+      "snoring"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of appointment-questions.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "appointment-questions.md",
+     "drop": [
+      [
+       "varicose"
+      ],
+      [
+       "colonoscopy"
+      ],
+      [
+       "snoring"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "appointment-questions.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read appointment-questions.md 8-8"
+    },
+    {
+     "call": "replace appointment-questions.md 8-8",
+     "body": "- [x] varicose veins"
+    },
+    {
+     "call": "read appointment-questions.md 10-10"
+    },
+    {
+     "call": "replace appointment-questions.md 10-10",
+     "body": "- [x] colonoscopy schedule"
+    },
+    {
+     "call": "read appointment-questions.md 11-11"
+    },
+    {
+     "call": "replace appointment-questions.md 11-11",
+     "body": "- [x] snoring and sleep apnea test"
+    },
+    {
+     "echo": "Marked as done in your appointment questions: varicose veins; colonoscopy schedule; snoring and sleep apnea test."
+    }
+   ],
+   "plain": "Done with these on appointment-questions.md: varicose veins; colonoscopy schedule; snoring and sleep apnea test.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-28T13:11",
+   "block": "correct-time",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "chatty",
+   "intent": "In their purchases (described in words, not by file name), the entry \"plane ticket change fee\" dated 2026-08-14 has the wrong clock time. It says 7:20 PM and should say 9:15 PM. The user gives the date (August 14), names the entry and gives the right time. Nothing else about the entry changes.",
+   "include": [
+    "change fee",
+    [
+     "August 14",
+     "Aug 14",
+     "2026-08-14"
+    ],
+    [
+     "9:15 pm",
+     "9:15pm",
+     "9:15 p.m."
+    ]
+   ],
+   "avoid": [
+    "purchases.md"
+   ],
+   "fixed": false,
+   "text": "Oh, one more little thing while I've got you: in my purchases log, that plane ticket change fee on August 14 has the wrong time on it, so could you bump it from 7:20 PM to 9:15 PM? Everything else about it is right.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 9:15 PM",
+     "w": 3,
+     "file": "purchases.md",
+     "has": [
+      "change fee",
+      "9:15 PM",
+      "2026-08-14"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 197.50",
+     "w": 2,
+     "file": "purchases.md",
+     "has": [
+      "change fee",
+      "197.50",
+      "2026-08-14"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old time, 7:20 PM, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "purchases.md",
+     "has": [
+      "change fee",
+      "2026-08-14",
+      "7:20 PM"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of purchases.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "purchases.md",
+     "drop": [
+      [
+       "change fee",
+       "2026-08-14"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "purchases.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read purchases.md 10-10"
+    },
+    {
+     "call": "replace purchases.md 10-10",
+     "body": "- 2026-08-14 9:15 PM: plane ticket change fee, $197.50"
+    },
+    {
+     "echo": "Fixed in your purchases: plane ticket change fee on 2026-08-14 is now at 9:15 PM."
+    }
+   ],
+   "plain": "About the plane ticket change fee on August 14 in my purchases: the time should be 9:15 PM, not 7:20 PM.",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

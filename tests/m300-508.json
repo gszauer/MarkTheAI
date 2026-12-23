@@ -1,0 +1,117 @@
+{
+ "id": "m300-508",
+ "now": "2026-10-02T09:23",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "c_clear"
+  ],
+  "person": "Mo, a cafe owner living in a terraced house in a northern city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "auntie-nas-visit.md": "# Auntie Nas in Leeds\nMy jobs before Auntie Nas and Sam come up for Sunday dinner on 2026-10-04.\n\n- [ ] Ask Priya to open the cafe on Sunday\n- [x] Save two slices of ginger cake for Auntie Nas\n- [ ] Text Sam the bus stop name\n- [x] Put a clean towel in the back bedroom\n- [ ] Move the spare chairs into the front room\n- [x] Get potatoes from Kirkgate Market\n- [ ] Check whether Sam still takes oat milk\n- [ ] Find Mum's photo album under the stairs\n- [x] Leave the porch light on for them",
+  "bike-shop.md": "# Bike shop\nThe bits I need to tell the mechanic when I take my bike in.\n\n- Back brake squeals in the wet.\n- Bell slips round on the handlebar.\n- Front light cuts out over bumps.\n- Ask for a price before they change anything."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-02T09:23",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you clear the ticked jobs off my Auntie Nas in Leeds list? Leave the ones I still need to do.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [x] Save two slices of ginger cake for Auntie Nas: no longer there",
+     "w": 3,
+     "file": "auntie-nas-visit.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Save\\ two\\ slices\\ of\\ ginger\\ cake\\ for\\ Auntie\\ Nas\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "- [x] Put a clean towel in the back bedroom: no longer there",
+     "w": 3,
+     "file": "auntie-nas-visit.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Put\\ a\\ clean\\ towel\\ in\\ the\\ back\\ bedroom\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "- [x] Get potatoes from Kirkgate Market: no longer there",
+     "w": 3,
+     "file": "auntie-nas-visit.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Get\\ potatoes\\ from\\ Kirkgate\\ Market\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "- [x] Leave the porch light on for them: no longer there",
+     "w": 3,
+     "file": "auntie-nas-visit.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Leave\\ the\\ porch\\ light\\ on\\ for\\ them\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "auntie-nas-visit.md has 5 list and table lines",
+     "w": 2,
+     "file": "auntie-nas-visit.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 5,
+     "max": 5,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "auntie-nas-visit.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read auntie-nas-visit.md"
+    },
+    {
+     "call": "replace auntie-nas-visit.md 12-12"
+    },
+    {
+     "call": "replace auntie-nas-visit.md 5-9",
+     "body": "- [ ] Text Sam the bus stop name\n- [ ] Move the spare chairs into the front room"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

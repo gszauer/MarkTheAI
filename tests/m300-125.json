@@ -1,0 +1,207 @@
+{
+ "id": "m300-125",
+ "seed": 1899750770,
+ "now": "2027-11-02T10:18",
+ "plan": {
+  "trap": "empty-files-present",
+  "voice": "formal",
+  "start_files": 8,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-log",
+   "doctor-questions",
+   "gift-ideas",
+   "home-reference",
+   "to-dos",
+   "trips",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n1. trouble swallowing pills\n2. constant thirst\n3. brittle nails\n4. twitching eyelid\n5. bruising easily\n6. dandruff shampoo recommendation\n7. sore gums\n8. metallic taste in mouth\n9. updated medication list\n10. advance directive paperwork\n11. standing desk advice\n12. shaky hands in the morning\n13. compression socks for long flights\n14. specialist wait times\n15. nausea on car rides\n16. stretching routine\n17. over-the-counter sleep aids\n18. salt intake\n19. organ donor form\n20. cracked heels\n21. telehealth follow-up option\n22. annual lab work\n23. stiff fingers in winter\n24. multivitamin for seniors\n25. insurance pre-approval\n26. calcium chews\n27. safe exercise after sixty\n28. step count goal\n29. new pharmacy address\n30. itchy scalp",
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n- [ ] magnet set\n- [ ] nail polish set\n- [ ] salt and pepper grinders\n- [ ] flashlight\n- [x] handwritten letter\n- [ ] potted orchid\n- [x] popcorn tin\n- [ ] coloring book\n- [ ] bottle of maple syrup\n- [ ] car wash coupons\n- [x] flower bouquet",
+  "draft.md": "",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n- summer houseboat week on Lake Powell\n  - Nights: 6\n  - Must do: eat boiled peanuts\n  - Getting there: carpool with cousins\n- February snowbird stay in Yuma\n  - Traveling with: new boyfriend\n  - Leaves: June 28\n  - Don't forget: life jackets\n- August state fair trip to Des Moines\n  - Getting there: snowmobile for the last mile\n  - Lodging phone: 555-0172\n  - Staying at: sister's basement apartment\n- autumn antiquing drive through Pennsylvania\n  - Nights: 9\n  - Don't forget: cooler with the casserole\n  - Getting there: sleeper car\n  - Leaves: October 28\n- Diwali visit to cousins in Edison\n  - Staying at: motel off the highway\n  - Leaves: February 12\n  - Must do: swim under the waterfall\n  - Lodging phone: 555-0122",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\n**Candles and matches**\nDining room sideboard\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Wrapping paper**\nUnder the guest bed\n\n**Pet carrier**\nBasement by the stairs\n\n**Cooler**\nGarage shelf above the bikes\n\n**Card table**\nBehind the couch\n\n**Passports**\nFire safe in the office\n\n**Trash bags**\nUnder the kitchen sink\n\n**Paper towels**\nPantry, top shelf\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Luggage**\nAttic, far end",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n- [ ] send a message in a bottle\n- [x] spend a night on a houseboat\n- [ ] learn to two-step\n- [ ] finish a giant jigsaw puzzle\n- [x] walk across a suspension bridge\n- [ ] pick apples at an orchard\n- [ ] go to a film festival\n- [ ] win a pie contest\n- [x] try a polar plunge\n- [ ] ride a tandem bicycle\n- [x] learn to make tamales\n- [x] visit a lavender farm\n- [x] throw a surprise party\n- [ ] spend a week off the grid\n- [ ] milk a cow\n- [ ] go to a hockey game\n- [x] win a trivia night",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nWhiteboard markers: Supply cabinet, top shelf\nBike rack: Beside the north entrance\nJury duty: Give the summons to your supervisor",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n- [x] 2027-11-22: file receipts\n- [ ] 2027-11-12: bathe the dog\n- [ ] 2027-11-20: mend torn jacket pocket\n- [ ] 2027-11-17: change bed sheets\n- [ ] 2027-11-19: check tire pressure\n- [ ] 2027-12-06: mop kitchen floor\n- [ ] 2027-12-04: clean microwave\n- [x] 2027-11-29: pack gym bag\n- [x] 2027-11-11: sweep porch\n- [ ] 2027-11-19: charge camera battery\n- [ ] 2027-12-08: wash bath towels\n- [x] 2027-11-21: set alarm for early flight\n- [x] 2027-11-09: wipe kitchen counters\n- [ ] 2027-11-04: refill bird feeder\n- [ ] 2027-11-22: feed sourdough starter\n- [ ] 2027-11-22: clean bathroom mirror\n- [ ] 2027-11-29: take out recycling\n- [x] 2027-11-27: shred old bank statements",
+  "temp.md": "",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-10-13 | top-up before the trip | 593.00 |\n| 2027-10-15 | minor garage labor | 675.00 |\n| 2027-10-16 | gas before the commute | 103.00 |\n| 2027-10-18 | top-up before the trip | 896.00 |\n| 2027-10-19 | gas in the rain | 213.50 |\n| 2027-10-20 | ice scraper and air freshener | 162.50 |\n| 2027-10-20 | gas near the airport | 649.50 |\n| 2027-10-21 | fuses and odds and ends | 35.50 |\n| 2027-10-23 | gas on the way to work | 785.50 |\n| 2027-10-23 | fluids topped up at home | 199.50 |\n| 2027-10-23 | full tank for the week | 595.50 |\n| 2027-10-23 | gas for the borrowed truck | 757.50 |\n| 2027-10-24 | misc parts from the auto store | 716.50 |\n| 2027-10-25 | fill-up in the next town over | 654.00 |\n| 2027-10-26 | ice scraper and air freshener | 501.00 |\n| 2027-10-27 | top-up before the trip | 715.00 |\n| 2027-10-28 | gas at the warehouse club | 823.50 |\n| 2027-10-28 | gas after the weekend drive | 47.00 |\n| 2027-10-30 | gas paid inside | 726.50 |\n| 2027-10-30 | fill-up on the way back | 511.00 |\n| 2027-10-31 | fill-up before the holiday | 355.50 |\n| 2027-11-01 | gas for the errands | 760.50 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-02T10:18",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "formal",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "ask-the-doctor.md"
+   ],
+   "fixed": false,
+   "text": "I believe that one is to be kept together with the rest, thank you.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "Note it down.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-02T11:43",
+   "block": "tick-items",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "formal",
+   "intent": "The user has done or got 3 tasks from their to-do list: check tire pressure; bathe the dog; mend torn jacket pocket. Each should be marked as done. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "tire pressure",
+    "bathe",
+    "jacket"
+   ],
+   "avoid": [
+    "tasks.md"
+   ],
+   "fixed": false,
+   "text": "The morning began with a rather heavy fog, though it had lifted entirely before long. I made good use of the clearer hours and managed to check the tire pressure, bathe the dog and mend the torn jacket pocket, all three of which are now finished. The afternoon turned unexpectedly warm for the season. I spent the remainder of it by the window, watching the clouds move through.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "tire pressure is ticked",
+     "w": 3,
+     "file": "tasks.md",
+     "item": [
+      "tire pressure"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "bathe is ticked",
+     "w": 3,
+     "file": "tasks.md",
+     "item": [
+      "bathe"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "jacket is ticked",
+     "w": 3,
+     "file": "tasks.md",
+     "item": [
+      "jacket"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of tasks.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "tasks.md",
+     "drop": [
+      [
+       "tire pressure"
+      ],
+      [
+       "bathe"
+      ],
+      [
+       "jacket"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "tasks.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read tasks.md 8-8"
+    },
+    {
+     "call": "replace tasks.md 8-8",
+     "body": "- [x] 2027-11-19: check tire pressure"
+    },
+    {
+     "call": "read tasks.md 5-5"
+    },
+    {
+     "call": "replace tasks.md 5-5",
+     "body": "- [x] 2027-11-12: bathe the dog"
+    },
+    {
+     "call": "read tasks.md 6-6"
+    },
+    {
+     "call": "replace tasks.md 6-6",
+     "body": "- [x] 2027-11-20: mend torn jacket pocket"
+    },
+    {
+     "echo": "Marked as done in your tasks: check tire pressure; bathe the dog; mend torn jacket pocket."
+    }
+   ],
+   "plain": "Done with these: check tire pressure; bathe the dog; mend torn jacket pocket.",
+   "worded": true,
+   "if_asked": "Yes, those are the ones I mean. Please go ahead."
+  }
+ ],
+ "revision": 2
+}

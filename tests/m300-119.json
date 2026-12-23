@@ -1,0 +1,508 @@
+{
+ "id": "m300-119",
+ "seed": 2101819778,
+ "now": "2027-11-05T11:43",
+ "plan": {
+  "trap": "long-line-nearby",
+  "voice": "storyteller",
+  "start_files": 13,
+  "length": 60,
+  "n_steps": 4,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "car-reference",
+   "exercise",
+   "food",
+   "gift-ideas",
+   "learning-goals",
+   "party-planning",
+   "pets",
+   "reading-list",
+   "running",
+   "to-dos",
+   "trips",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nHeated seats: Low setting only\nFloor mats: Rubber set from November through April\nSeat memory: Position one is mine\nSeat covers: Front pair, machine washable\nVacuum: Coin machine at the wash\nUmbrella: Under the passenger seat\nCar wash: Touchless only, monthly\nMirror tilt: Dips in reverse\nLicense plate frame: Plain black\nPaper towels: Cargo area\nRattle: Heat shield, harmless",
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n1. make guest list\n2. sweep back porch\n3. choose outfit\n4. choose menu\n5. borrow warming trays\n6. put up directional signs\n7. assign someone to greet at door\n8. tidy guest bathroom\n9. buy extra toilet paper\n10. check weather forecast\n11. send thank-you texts after\n12. find cake stand\n13. plan rain backup\n14. unlock side gate\n15. wrap present\n16. buy lemonade mix",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n- Socks\n  - Food: prescription urinary diet\n  - Last checkup: 2027-05-21\n- Jellybean\n  - Birthday: September 22\n  - Last checkup: 2027-08-10\n  - Favorite spot: arm of the recliner\n  - Kind: backyard hen\n- Fennel\n  - Age: 12\n  - Birthday: August 17\n  - Sitter: best friend from high school\n- Gumbo\n  - Age: 6\n  - Last checkup: 2027-06-29\n- Nutmeg\n  - Food: dusted crickets\n  - Age: 10\n- Zucchini\n  - Sitter: teenager down the block\n  - Vet: Tidewater Bird and Reptile\n  - Food: large breed formula\n- Pistachio\n  - Age: 4\n  - Birthday: July 9\n  - Favorite spot: fleece pouch\n  - Vet: Juniper Hills Mixed Practice\n- Bagel\n  - Kind: barn cat\n  - Favorite spot: basking rock\n  - Sitter: grandparents in the country\n- Whiskers\n  - Kind: gray tabby cat\n  - Age: 7\n  - Last checkup: 2026-01-09\n- Yeti\n  - Food: fresh-cooked beef delivery\n  - Birthday: December 8\n  - Last checkup: 2026-05-15\n  - Sitter: building superintendent\n- Wasabi\n  - Age: 11\n  - Birthday: December 12\n  - Kind: chocolate lab\n  - Last checkup: 2026-11-10\n- Sparrow\n  - Food: seed mix with fresh greens\n  - Favorite spot: stair landing\n  - Sitter: ranch hand\n- Comet\n  - Last checkup: 2026-09-01\n  - Favorite spot: tunnel under the blanket\n  - Sitter: friend from the climbing gym\n  - Food: puppy chow soaked in water\n- Copper\n  - Favorite spot: behind the couch\n  - Last checkup: 2027-02-11\n  - Birthday: July 16\n- Pancake\n  - Kind: blue heeler\n  - Sitter: landlord's daughter\n- Smokey\n  - Birthday: October 23\n  - Last checkup: 2026-08-05\n- Snickerdoodle\n  - Favorite spot: pile of clean towels\n  - Age: 8\n  - Kind: border collie\n- Tugboat\n  - Food: kitten wet food pouches\n  - Kind: ferret\n  - Vet: Sunflower Veterinary Co-op",
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n- 2027-11-02 1:10 PM: teriyaki chicken bowl, 350 cal\n- 2027-11-02 7:20 PM: sesame noodles from the deli, 760 cal\n- 2027-11-04 11:45 AM: clementine and a cheese stick, 650 cal\n- 2027-11-04 5:05 PM: pork fried rice takeout, 670 cal",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n## Stocking stuffers\n- [ ] mittens\n- [ ] salt and pepper grinders\n- [ ] bottle of maple syrup\n\n## Kids\n- [x] tin of shortbread\n- [x] wind chimes\n- [ ] turntable\n\n## Splurges\n- [ ] photo album\n- [ ] flashlight\n- [x] gloves\n\n## Handmade\n- [ ] keychain\n- [ ] crossword book",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-10-24 | usual loop | 2.5 |\n| 2027-10-25 | run before the day warmed up | 8.5 |\n| 2027-10-27 | solo run after missing the group | 5.0 |\n| 2027-10-27 | light jog that ended early | 8.5 |\n| 2027-10-28 | short run before work | 12.5 |\n| 2027-10-28 | jog in the drizzle | 12.0 |\n| 2027-10-29 | relaxed run with a coworker | 10.5 |\n| 2027-10-29 | run after dinner | 5.0 |\n| 2027-10-30 | hot afternoon jog | 2.5 |\n| 2027-10-31 | run with podcasts | 11.0 |\n| 2027-11-02 | weekend long run | 1.5 |\n| 2027-11-03 | jog around the block | 7.0 |\n| 2027-11-03 | run and then stretching | 10.0 |\n| 2027-11-04 | foggy morning miles | 10.0 |",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n- [ ] keeping a daily journal\n- [x] jump rope tricks\n- [x] macrame plant hangers\n- [ ] stargazing with a telescope\n- [ ] writing thank-you notes\n- [ ] poaching an egg",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n- [ ] fold laundry\n- [ ] take out recycling\n- [x] pay water bill\n- [ ] clean out car trunk\n- [ ] tidy desk",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n## How-to\n- [ ] novel about rival florists\n- [ ] novel set on a river barge\n- [ ] children's book about a lost mitten\n- [x] history of rodeo\n\n## History\n- [ ] mystery about a missing violin\n- [x] introduction to chess openings\n- [x] story collection about night-shift workers\n- [ ] book on the geology of canyons\n\n## Fiction\n- [ ] guide to knitting sweaters\n- [ ] cookbook of holiday cookies\n- [ ] short stories about suburban neighbors\n- [x] guide to composting at home\n\n## Science\n- [ ] novel about a small-town librarian\n- [ ] history of the county fair\n- [x] memoir of growing up on a dairy farm\n- [x] book about honeybee decline",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n- 2027-11-03 8:25 AM: deep stretch before bed\n- 2027-11-04 10:55 AM: moving boxes all afternoon\n- 2027-11-04 1:50 PM: light weights at home",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n## June music festival in the Tennessee hills\n- Must do: watch the parade\n- Don't forget: kids' tablets\n- Lodging phone: 555-0112\n- Getting there: regional bus\n\n## fall elk-viewing drive in Montana\n- Nights: 3\n- Staying at: ski condo\n\n## Halloween weekend in Salem\n- Don't forget: rain shell\n- Getting there: convoy of three cars\n- Staying at: cabin with the green roof\n- Lodging phone: 555-0168\n\n## summer mission trip to the border\n- Getting there: motorhome\n- Leaves: March 27\n- Don't forget: hand warmers\n- Lodging phone: 555-0162\n\n## summer lighthouse tour of Maine\n- Getting there: water taxi\n- Staying at: timeshare\n- Leaves: April 19\n\n## Lunar New Year visit to San Francisco\n- Leaves: August 8\n- Must do: dance at the reception\n\n## September class reunion in Tulsa\n- Traveling with: my mother\n- Must do: eat boiled peanuts\n- Nights: 6\n- Getting there: toll road straight through\n\n## August state fair trip to Des Moines\n- Don't forget: dog's vaccination papers\n- Staying at: church retreat center\n- Must do: kayak the inlet\n\n## autumn antiquing drive through Pennsylvania\n- Traveling with: partner\n- Leaves: June 26\n\n## spring quilting retreat in Kentucky\n- Traveling with: niece\n- Don't forget: paper maps\n- Leaves: May 25\n\n## late spring river rafting in West Virginia\n- Traveling with: nephew\n- Lodging phone: 555-0117\n- Staying at: airport layover hotel\n- Leaves: October 20\n\n## Diwali visit to cousins in Edison\n- Leaves: March 30\n- Must do: fry bread at the roadside stand\n- Traveling with: aunt\n- Getting there: borrowed station wagon\n\n## October chili cook-off trip to Terlingua\n- Getting there: park-and-ride then light rail\n- Nights: 5\n\n## summer houseboat week on Lake Powell\n- Don't forget: photo albums for Grandma\n- Traveling with: hiking club\n- Staying at: historic boarding house by the depot\n\n## Passover week with family in Brooklyn\n- Getting there: carpool with cousins\n- Traveling with: college roommates\n- Leaves: September 8\n\n## winter work trip to Seattle\n- Getting there: company car\n- Nights: 7\n- Staying at: houseboat\n- Leaves: May 12\n\n## January ice fishing weekend in Wisconsin\n- Getting there: bikes on the commuter rail\n- Must do: ride the old carousel\n- Nights: 10\n\n## Kwanzaa week in Baltimore\n- Don't forget: wedding gift\n- Getting there: dad's truck towing the boat\n- Traveling with: cousins from Fresno\n- Staying at: RV park with hookups\n\n## Father's Day float trip on the Buffalo River\n- Getting there: float plane\n- Must do: bonfire on the beach\n- Traveling with: my brother and his twins\n- Leaves: May 8\n\n## Veterans Day trip to the memorials\n- Staying at: uncle's trailer\n- Nights: 9\n\n## February snowbird stay in Yuma\n- Getting there: motorcycle\n- Nights: 11\n- Leaves: January 8",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2027-09-27 | gas before the ferry | 782.50 |\n| 2027-09-29 | gas on the way to work | 807.50 |\n| 2027-09-29 | cheap gas out by the county road | 847.00 |\n| 2027-09-29 | quick stop for gas | 753.00 |\n| 2027-09-29 | gas on payday | 369.00 |\n| 2027-10-01 | fill-up at the usual station | 479.50 |\n| 2027-10-02 | small part ordered online | 688.00 |\n| 2027-10-03 | fill-up in the next town over | 813.00 |\n| 2027-10-03 | coin vacuum at the station | 51.50 |\n| 2027-10-04 | air for the tires | 197.50 |\n| 2027-10-04 | full tank for the week | 215.00 |\n| 2027-10-04 | gas can refill for the spare | 10.00 |\n| 2027-10-04 | fill-up before the holiday and gas in the rain and fill-up at night and gas with the rewards discount and fill-up on the way back and gas for the borrowed truck and gas on the way to work and shop rags and hand cleaner and gas and cheap gas out by the county road and coin vacuum at the station and shop visit for small stuff and gas at the corner station and tank filled at the grocery station and gas near the airport and regular unleaded for a full tank and quick stop for gas and gas at the slow pump and fill-up with prices up again and air for the tires and fill-up and fuses and odds and ends and fill-up across the state line and full tank for the week and gas at the warehouse club and fill-up at the rest area and minor garage labor and fluids topped up at home and gas after the weekend drive and gas on the reservation | 672.00 |\n| 2027-10-06 | top-up before the trip | 306.00 |\n| 2027-10-06 | fill-up on the way back | 11.00 |\n| 2027-10-06 | fill-up at night | 74.00 |\n| 2027-10-07 | gas on the reservation | 554.00 |\n| 2027-10-08 | gas before the commute | 610.00 |\n| 2027-10-09 | air for the tires | 125.00 |\n| 2027-10-09 | fill-up with prices up again | 710.00 |\n| 2027-10-09 | gas before the commute | 643.00 |\n| 2027-10-09 | gas on payday | 620.50 |\n| 2027-10-10 | fluids topped up at home | 710.50 |\n| 2027-10-12 | gas after the weekend drive | 879.50 |\n| 2027-10-12 | shop rags and hand cleaner | 161.50 |\n| 2027-10-14 | ice scraper and air freshener | 567.00 |\n| 2027-10-14 | few gallons to get home | 819.00 |\n| 2027-10-14 | fill-up in the next town over | 541.00 |\n| 2027-10-14 | shop visit for small stuff | 184.50 |\n| 2027-10-14 | gas on the reservation | 808.00 |\n| 2027-10-14 | fill-up at the usual station | 93.00 |\n| 2027-10-14 | coin vacuum at the station | 538.50 |\n| 2027-10-16 | gas and a squeegee | 10.00 |\n| 2027-10-17 | gas and a squeegee | 402.50 |\n| 2027-10-17 | quick stop for gas | 68.50 |\n| 2027-10-17 | gas at the corner station | 678.50 |\n| 2027-10-17 | gas before the commute | 791.50 |\n| 2027-10-17 | air for the tires | 55.50 |\n| 2027-10-18 | gas in the rain | 486.00 |\n| 2027-10-18 | gas paid inside | 80.50 |\n| 2027-10-18 | gas at the warehouse club | 895.00 |\n| 2027-10-19 | gas on the way to work | 837.00 |\n| 2027-10-20 | fill-up in the next town over | 101.00 |\n| 2027-10-20 | fluids topped up at home | 870.00 |\n| 2027-10-22 | gas near the airport | 665.50 |\n| 2027-10-23 | minor garage labor | 313.50 |\n| 2027-10-24 | fill-up on the way back | 124.50 |\n| 2027-10-25 | quick stop for gas | 539.00 |\n| 2027-10-26 | fill-up before the holiday | 334.00 |\n| 2027-10-27 | gas on the reservation | 262.50 |\n| 2027-10-28 | few gallons to get home | 593.00 |\n| 2027-10-29 | minor garage labor | 139.00 |\n| 2027-10-29 | top-up before the trip | 736.50 |\n| 2027-10-29 | fill-up near the highway | 837.50 |\n| 2027-10-30 | air for the tires | 422.00 |\n| 2027-10-31 | gas on the way to work | 345.00 |\n| 2027-10-31 | small part ordered online | 868.50 |\n| 2027-10-31 | fluids topped up at home | 768.00 |\n| 2027-11-02 | full tank for the week | 357.00 |\n| 2027-11-03 | cheap gas out by the county road | 166.50 |\n| 2027-11-04 | full tank for the week | 605.00 |\n| 2027-11-04 | gas at the slow pump | 131.00 |",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n1. series about a suburban book club\n2. sci-fi movie about a moon base\n3. musical set in a roller rink\n4. series about a newsroom\n5. documentary about cheese makers\n6. comedy about a bad vacation\n7. film about a mountain rescue\n8. series on ancient ruins\n9. documentary about hot air balloons\n10. documentary about street murals\n11. romance set in a bookstore\n12. thriller set on a cargo ship\n13. drama about a lottery winner\n14. drama about a jazz pianist\n15. nature documentary on the Serengeti"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-05T11:43",
+   "block": "correct-number",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "storyteller",
+   "intent": "In the right file, which the message does not name or describe, the entry \"gas can refill for the spare\" dated 2027-10-04 has the wrong number. It says $10.00 and should say $462.00. The user gives the date (October 4), names the entry and gives the right number. Nothing else about the entry changes.",
+   "include": [
+    "gas can",
+    [
+     "October 4",
+     "Oct 4",
+     "2027-10-04"
+    ],
+    [
+     "462.00",
+     "462"
+    ]
+   ],
+   "avoid": [
+    "vehicle-log.md"
+   ],
+   "fixed": false,
+   "text": "I was going through old receipts from the glovebox and one of them didn't match what I'd told you. The gas can refill for the spare on October 4 was actually $462.00, not $10.00.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 462.00",
+     "w": 3,
+     "file": "vehicle-log.md",
+     "has": [
+      "gas can",
+      "462.00",
+      "2027-10-04"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old number, 10.00, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "vehicle-log.md",
+     "has": [
+      "gas can",
+      "2027-10-04"
+     ],
+     "not_re": "(?<![\\d.:/-])10\\.00(?![\\d:/-]|\\.\\d)"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of vehicle-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "vehicle-log.md",
+     "drop": [
+      [
+       "gas can",
+       "2027-10-04"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "vehicle-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read vehicle-log.md 17-17"
+    },
+    {
+     "call": "replace vehicle-log.md 17-17",
+     "body": "| 2027-10-04 | gas can refill for the spare | 462.00 |"
+    },
+    {
+     "echo": "Fixed in your vehicle log: gas can refill for the spare on 2027-10-04 is now $462.00."
+    }
+   ],
+   "plain": "The gas can refill for the spare on October 4 should be $462.00, not $10.00.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-05T13:08",
+   "block": "move-item",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "storyteller",
+   "intent": "The user wants this gift taken off one list and put on another: turntable. They describe both lists in words, not by file name: from their presents to their to read. In the second list it goes under the heading \"History\".",
+   "include": [
+    "turntable",
+    "History"
+   ],
+   "avoid": [
+    "to-read.md",
+    "presents.md"
+   ],
+   "fixed": false,
+   "text": "I've had a rethink about where this belongs. Pull the turntable off my presents list and stick it on my to read list, under the heading \"History\".",
+   "skills": [
+    "files",
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the item is gone from the first list",
+     "w": 3,
+     "file": "presents.md",
+     "has": [
+      "turntable"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "new_line",
+     "desc": "the item is on the second list",
+     "w": 3,
+     "file": "to-read.md",
+     "has": [
+      "turntable"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it sits under the heading for History",
+     "w": 2,
+     "file": "to-read.md",
+     "heading": [
+      "History"
+     ],
+     "has": [
+      "turntable"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of presents.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "presents.md",
+     "drop": [
+      [
+       "turntable"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of to-read.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "to-read.md",
+     "drop": [
+      [
+       "turntable"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "presents.md",
+      "to-read.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search turntable"
+    },
+    {
+     "call": "read presents.md 12-12"
+    },
+    {
+     "call": "replace presents.md 12-12"
+    },
+    {
+     "call": "read to-read.md 10-14"
+    },
+    {
+     "call": "insert to-read.md 14",
+     "body": "- [ ] turntable"
+    },
+    {
+     "echo": "Moved turntable from your presents to your to read."
+    }
+   ],
+   "plain": "Please move turntable from my presents to my to read. In the second list it goes under the heading \"History\".",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-05T13:32",
+   "block": "sort-list",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "storyteller",
+   "intent": "The user wants the skills on one of their lists put in alphabetical order, A to Z. Nothing is to be added or removed. They refer to the file skill-goals.md.",
+   "include": [
+    "alphabetical",
+    "skill-goals.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "skill-goals.md has gotten jumbled as I kept tacking things on. Sort the skills in it into alphabetical order, A to Z, without adding or dropping any.",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "order",
+     "desc": "the items are in alphabetical order",
+     "w": 3,
+     "file": "skill-goals.md",
+     "sequence": [
+      "jump rope tricks",
+      "keeping a daily journal",
+      "macrame plant hangers",
+      "poaching an egg",
+      "stargazing with a telescope",
+      "writing thank-you notes"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the header is kept",
+     "w": 2,
+     "guard": true,
+     "file": "skill-goals.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item was lost or written twice",
+     "w": 3,
+     "guard": true,
+     "file": "skill-goals.md",
+     "has": [
+      [
+       "jump rope tricks",
+       "keeping a daily journal",
+       "macrame plant hangers",
+       "poaching an egg",
+       "stargazing with a telescope",
+       "writing thank-you notes"
+      ]
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "type": "checked",
+     "desc": "jump rope tricks is still ticked",
+     "w": 1,
+     "guard": true,
+     "file": "skill-goals.md",
+     "item": [
+      "jump rope tricks"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "keeping a daily journal is still not ticked",
+     "w": 1,
+     "guard": true,
+     "file": "skill-goals.md",
+     "item": [
+      "keeping a daily journal"
+     ],
+     "state": false
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "skill-goals.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "call": "read skill-goals.md"
+    },
+    {
+     "call": "replace skill-goals.md 4-9",
+     "body": "- [x] jump rope tricks\n- [ ] keeping a daily journal\n- [x] macrame plant hangers\n- [ ] poaching an egg\n- [ ] stargazing with a telescope\n- [ ] writing thank-you notes"
+    },
+    {
+     "echo": "Sorted your skill goals alphabetically, from jump rope tricks to writing thank-you notes."
+    }
+   ],
+   "plain": "Please sort the skills in skill-goals.md alphabetically.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-05T15:01",
+   "block": "log-hours-ago",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "storyteller",
+   "intent": "The user had or did this meal 2 hours ago: black bean and sweet potato tacos (790 cal). They say \"2 hours ago\" and do not give the clock time. They want it kept in the file eating.md.",
+   "include": [
+    "sweet potato",
+    [
+     "2 hours ago",
+     "two hours ago"
+    ],
+    [
+     "790"
+    ],
+    "eating.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I ate a while back and haven't told you yet. Write this in eating.md: black bean and sweet potato tacos, 790 cal, eaten 2 hours ago.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "eating.md",
+     "has": [
+      "sweet potato"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-11-05",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "sweet potato",
+      "2027-11-05"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 1:01 PM",
+     "w": 1,
+     "file": "eating.md",
+     "has": [
+      "sweet potato",
+      "1:01 PM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 790",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "sweet potato",
+      "790"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of eating.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "eating.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "eating.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 2 hours"
+    },
+    {
+     "call": "append eating.md",
+     "body": "- 2027-11-05 1:01 PM: black bean and sweet potato tacos, 790 cal"
+    },
+    {
+     "echo": "Saved to your eating: black bean and sweet potato tacos (790 cal), Friday 2027-11-05 at 1:01 PM."
+    }
+   ],
+   "plain": "I had this 2 hours ago, please log it in eating.md: black bean and sweet potato tacos (790 cal).",
+   "worded": true
+  }
+ ]
+}

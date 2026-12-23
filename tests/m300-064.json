@@ -1,0 +1,114 @@
+{
+ "id": "m300-064",
+ "seed": 188448535,
+ "now": "2026-08-25T13:58",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 22,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-reference",
+   "doctor-questions",
+   "exercise",
+   "expenses",
+   "food",
+   "garden",
+   "home-repairs",
+   "learning-goals",
+   "mood",
+   "music-practice",
+   "people",
+   "pets",
+   "recipes",
+   "restaurants",
+   "running",
+   "shopping",
+   "subscriptions",
+   "trips",
+   "watch-list",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n- Winona\n  - Favorite food: bibimbap\n  - Birthday: June 10\n  - Phone: 555-0175\n  - Allergic to: wheat\n- Conrad\n  - Hobby: embroidery\n  - Favorite food: dumplings\n- Augustus\n  - Favorite food: deep dish pizza\n  - Works as: youth pastor\n- Tobias\n  - Met at: trivia night\n  - Phone: 555-0133\n  - Favorite food: chicken adobo\n  - Hobby: beekeeping",
+  "animal-notes.md": "# Animal Notes\nWhat I need to remember about each of our animals.\n\n## Whiskers\n- Last checkup: 2024-12-26\n- Kind: barn cat\n\n## Blueberry\n- Last checkup: 2025-02-03\n- Food: canned tuna flavor\n\n## Pistachio\n- Kind: pit bull terrier\n- Vet: university teaching hospital\n- Last checkup: 2025-01-13\n\n## Socks\n- Sitter: groomer who also boards\n- Age: 9\n- Favorite spot: under the porch\n- Vet: Dr. Fitzgerald in the strip mall\n\n## Midnight\n- Birthday: August 10\n- Last checkup: 2025-07-23\n- Kind: calico kitten\n- Favorite spot: behind the couch\n\n## Zucchini\n- Sitter: college student from the co-op\n- Food: raw frozen patties\n\n## Jellybean\n- Sitter: cousin on the east side\n- Kind: senior pug\n- Last checkup: 2024-11-27\n\n## Yeti\n- Last checkup: 2026-02-20\n- Sitter: boarding kennel on the highway\n\n## Copper\n- Food: limited ingredient duck recipe\n- Kind: betta fish\n- Favorite spot: bookcase\n- Sitter: pet hotel by the airport\n\n## Snickerdoodle\n- Age: 5\n- Vet: Tidewater Bird and Reptile\n- Birthday: September 5\n- Food: freeze-dried bloodworms\n\n## Nutmeg\n- Vet: Harbor Street Veterinary\n- Favorite spot: driftwood branch\n- Last checkup: 2024-12-31\n\n## Gumbo\n- Food: turkey stew topper\n- Last checkup: 2025-09-27\n- Age: 8\n- Favorite spot: shady side of the yard\n\n## Tugboat\n- Sitter: sister who lives nearby\n- Favorite spot: screened lanai\n- Kind: bearded dragon\n\n## Pogo\n- Favorite spot: fire escape\n- Sitter: friend from the climbing gym\n- Birthday: December 3\n\n## Truffle\n- Age: 12\n- Kind: tuxedo cat",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2026-08-26 6:55 PM: call with mom\n- 2026-08-27 9:35 AM: phone call with the school\n- 2026-09-01 1:10 PM: dinner out\n- 2026-09-01 6:00 PM: lunch meeting\n- 2026-09-02 2:35 PM: package pickup at the counter\n- 2026-09-07 4:40 PM: stop by the bank\n- 2026-09-08 10:35 AM: call with mom\n- 2026-09-08 2:30 PM: early school pickup\n- 2026-09-11 1:15 PM: family dinner at home\n- 2026-09-12 9:35 AM: breakfast with the team\n- 2026-09-15 9:20 AM: rescheduled standing meeting\n- 2026-09-16 8:30 AM: call to the insurance company\n- 2026-09-16 6:45 PM: visit with the neighbors\n- 2026-09-21 10:15 AM: early dismissal day\n- 2026-09-22 1:25 PM: visit with the neighbors\n- 2026-09-23 5:45 PM: weekly check-in call\n- 2026-09-24 1:30 PM: follow-up visit\n- 2026-09-25 11:20 AM: meeting at work\n- 2026-09-26 1:45 PM: meetup at the gym\n- 2026-09-26 3:50 PM: carpool turn",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n## sweet potato pie\n- Serves: 4\n- Secret ingredient: bay leaf\n- Cookware: tortilla press\n- Last made: 2026-04-02\n\n## split pea soup\n- Pairs with: cornbread muffins\n- Cookware: rice cooker\n\n## oxtail stew\n- Secret ingredient: bacon drippings\n- Cookware: slow cooker\n- Occasion: game night\n- Last made: 2026-03-20\n\n## strawberry rhubarb jam\n- Occasion: Friday fish fry\n- Source: food bank newsletter\n\n## minestrone\n- Cookware: ceramic tagine\n- Serves: 5\n- Batch cost: $61.99\n\n## dill pickles\n- Serves: 8\n- Last made: 2025-02-02\n- Batch cost: $37.00\n\n## focaccia\n- Last made: 2026-01-02\n- Source: high school home ec binder\n- Pairs with: steamed jasmine rice\n\n## gingerbread loaf\n- Pairs with: buttered egg noodles\n- Secret ingredient: nutmeg\n- Last made: 2025-01-27\n- Batch cost: $82.00\n\n## pulled jackfruit sandwiches\n- Last made: 2025-08-29\n- Occasion: Hanukkah\n- Secret ingredient: lard\n\n## sloppy joes\n- Occasion: Thanksgiving\n- Source: tribal elders' luncheon\n\n## huevos rancheros\n- Serves: 6\n- Cookware: comal\n- Last made: 2026-02-03\n- Source: cousin in San Antonio\n\n## falafel wraps\n- Last made: 2025-03-30\n- Pairs with: apple cider\n\n## granola\n- Secret ingredient: anchovy paste\n- Cookware: pellet smoker\n- Serves: 9",
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n## 2026-08-22\n- black coffee and a glazed donut\n\n## 2026-08-23\n- garden salad with vinaigrette\n\n## 2026-08-24\n- latte and a blueberry muffin",
+  "groceries.md": "# Groceries\nWhat we need from the store.\n\n- [x] cucumbers\n- [x] romaine hearts\n- [ ] vanilla extract\n- [ ] fish sticks\n- [ ] frozen berries\n- [ ] cotton swabs\n- [ ] string cheese\n- [ ] mushrooms\n- [x] coffee filters\n- [ ] parchment paper\n- [ ] carrots\n- [ ] napkins\n- [ ] plastic wrap",
+  "health-questions.md": "# Health questions\nHealth concerns to ask the doctor about.\n\n1. organ donor form\n2. sore gums\n3. jet lag tips\n4. standing desk advice\n5. dry eyes from screens\n6. hiccups that last hours\n7. caffeine limits\n8. insurance pre-approval\n9. updated medication list\n10. sunscreen for sensitive skin\n11. over-the-counter sleep aids\n12. dandruff shampoo recommendation\n13. copy of last visit summary\n14. sore calf after flights\n15. step count goal\n16. constant thirst\n17. stiff fingers in winter\n18. stretching routine\n19. new pharmacy address\n20. nausea on car rides\n21. chapped lips all winter\n22. trouble swallowing pills",
+  "how-i-feel.md": "# How I feel\nRunning record of my mood.\n\n- 2026-08-13 7:50 PM: okay overall\n- 2026-08-14 7:15 AM: up and down\n- 2026-08-15 6:45 PM: on the quiet side\n- 2026-08-16 10:15 AM: touch low this afternoon\n- 2026-08-18 9:30 AM: up and down\n- 2026-08-19 4:45 PM: fair\n- 2026-08-20 12:00 PM: fair\n- 2026-08-20 8:55 PM: hanging in there\n- 2026-08-21 6:45 AM: somewhat tired but otherwise fine\n- 2026-08-22 8:55 AM: slightly tired\n- 2026-08-23 12:40 PM: same as usual\n- 2026-08-23 3:55 PM: plain day and plain mood\n- 2026-08-24 6:15 AM: up and down\n- 2026-08-24 9:35 AM: hanging in there\n- 2026-08-24 1:10 PM: good enough\n- 2026-08-24 7:00 PM: better by evening\n- 2026-08-24 7:10 PM: same as usual",
+  "places-to-eat.md": "# Places to Eat\nRestaurants I like and what to order at each one.\n\n## Shawarma Station\n- Usual order: mapo tofu, medium spicy\n- Ask for: back room for groups\n- Typical bill: $18.99\n\n## Rusty Anchor Fish Fry\n- Location: county highway past the grain elevator\n- Phone: 555-0171\n\n## Frybread Stand\n- Phone: 555-0103\n- Location: airport frontage road\n- Good for: dog-friendly patio afternoons\n\n## Dragonfly Thai Kitchen\n- Usual order: jollof with goat\n- Good for: team outings\n- Location: river walk\n- Cuisine: Korean\n\n## Wildflower Tea Room\n- Ask for: window seat facing the river\n- Usual order: mutton stew and frybread\n- Location: beach road by the pier\n- Phone: 555-0169\n\n## Peking Lantern Express\n- Typical bill: $89.49\n- Cuisine: New England seafood\n- Last visit: 2025-05-10\n\n## Twin Pines Truck Stop Grill\n- Usual order: bibimbap in the stone bowl\n- Cuisine: Ethiopian\n- Typical bill: $175.95\n\n## Borscht and Blini\n- Good for: dessert only\n- Usual order: shrimp dumplings and turnip cake\n- Location: inside the bowling alley\n- Typical bill: $40.00\n\n## Midnight Griddle\n- Ask for: two-top beside the aquarium\n- Location: casino food court\n- Last visit: 2025-06-23\n- Typical bill: $146.99\n\n## Blue Plate on Maine Street\n- Good for: wheelchair-accessible seating\n- Usual order: crawfish boil for two\n\n## Copper Ladle\n- Good for: quick weekday lunch\n- Location: east side near the stadium\n- Typical bill: $142.50\n\n## Sweetgrass Supper Club\n- Phone: 555-0155\n- Cuisine: Lebanese\n- Last visit: 2025-08-21\n- Good for: road trip stop\n\n## Mole Poblano House\n- Usual order: drunken noodles\n- Good for: solo meal at the counter\n- Ask for: patio table under the heater\n\n## Stuffed Pepper\n- Good for: out-of-town guests\n- Cuisine: Punjabi\n\n## Buttermilk Junction\n- Usual order: saag paneer and garlic naan\n- Good for: quiet reading over coffee\n- Last visit: 2026-04-17\n- Phone: 555-0137\n\n## Baklava and Bean\n- Phone: 555-0162\n- Cuisine: New Mexican\n\n## Lemongrass Porch\n- Phone: 555-0160\n- Last visit: 2024-12-21\n\n## Sakura Bento Stop\n- Usual order: potato and cheese pierogi\n- Location: truck stop off the interstate\n\n## Arepa Avenue\n- Ask for: drive-up window\n- Cuisine: Turkish\n\n## Hacienda Girasol\n- Phone: 555-0141\n- Cuisine: Japanese izakaya\n- Typical bill: $10.50\n\n## Olive Branch Meze\n- Cuisine: Texas barbecue\n- Location: farmers market pavilion\n- Usual order: lumpia and pancit\n- Typical bill: $32.00",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n## 2026-08-21\n- run-through with mistakes\n- late practice kept quiet\n\n## 2026-08-22\n- session with a friend\n\n## 2026-08-23\n- focus on dynamics\n- timing work\n- cleanup of the ending\n\n## 2026-08-24\n- playing for the cat\n- play-along with recordings",
+  "queue.md": "# Queue\nShows and films queued up to watch.\n\n## Movies\n- [x] comedy about a pet psychic\n- [ ] series about a newsroom\n- [ ] series about a suburban book club\n- [ ] drama about a fishing boat crew\n- [ ] film about a blizzard\n- [ ] documentary about typewriters\n\n## Documentaries\n- [x] animated movie about a brave mouse\n- [x] documentary about the desert at night\n- [ ] documentary about street murals\n- [ ] thriller set on a cargo ship\n- [ ] documentary about glaciers\n\n## Comedy\n- [ ] series on ancient ruins\n- [ ] drama about a jazz pianist\n- [x] musical set in a roller rink\n- [x] movie about a talking parrot\n- [x] movie about a kite festival\n\n## Family\n- [ ] series about a law school class\n- [ ] sci-fi movie about a moon base\n- [ ] comedy about a substitute teacher\n- [ ] documentary about cheese makers\n- [x] kids' movie about a treehouse",
+  "recurring-charges.md": "# Recurring Charges\nRecurring bills and memberships with cost and renewal details.\n\n## martial arts dojo tuition\n- Shared with: husband\n- Plan: military discount\n- Note: worth every penny\n\n## piano lessons\n- Shared with: sister's family\n- Cost: $87.99\n- Renews: 2027-01-07\n\n## propane tank refills\n- How to cancel: turn off auto-renew in the dashboard\n- Plan: senior rate\n- Shared with: uncle on the farm\n\n## credit monitoring\n- Paid from: old card that needs updating\n- Renews: 2027-04-12\n\n## boat slip rental\n- Paid from: cash-back card\n- How to cancel: phone tree, option six\n- Started: 2026-05-10\n\n## fitness tracker premium tier\n- Shared with: cousin in Phoenix\n- Cost: $153.50\n- Started: 2025-11-29\n\n## snow plowing contract\n- Plan: duo plan\n- Renews: 2026-12-29\n- Started: 2026-02-12\n\n## union dues\n- Shared with: roommates\n- Note: gift from last Christmas\n- Paid from: automatic bank draft\n- How to cancel: let the term lapse\n\n## satellite radio\n- Started: 2025-12-31\n- Plan: nonprofit rate\n- Shared with: stepmom\n\n## dance studio tuition\n- Cost: $124.95\n- How to cancel: ask the instructor\n- Started: 2024-11-04\n\n## campground club\n- Note: promo expires after twelve months\n- Cost: $113.99\n- Shared with: team at work\n\n## genealogy records site\n- Plan: founding member rate\n- Note: using it more in winter\n- How to cancel: call during business hours\n\n## website domain registration\n- Plan: free trial converting soon\n- Started: 2024-10-31\n- Note: price went up in spring\n- Paid from: health savings account\n\n## diaper delivery\n- How to cancel: pause instead, up to three months\n- Cost: $171.95\n- Started: 2025-11-01\n- Shared with: landlord\n\n## podcast supporter tier\n- Paid from: cash at the front desk\n- Note: need to update the card\n\n## kids' science kit box\n- Shared with: babysitter\n- How to cancel: visit the county office\n- Started: 2025-06-18\n\n## bowling league fees\n- Cost: $98.95\n- Plan: student discount\n- Paid from: organizer bills me\n- How to cancel: notify the treasurer\n\n## vitamin refill plan\n- Renews: 2027-03-03\n- Cost: $113.00\n- Plan: teacher discount\n\n## alumni association membership\n- Cost: $111.00\n- Shared with: in-laws\n- How to cancel: close through the bank's bill pay\n- Plan: winter season only\n\n## professional association dues\n- Shared with: coworker carpool\n- Paid from: side-gig account\n- Started: 2026-03-25\n- Cost: $162.50\n\n## telehealth membership\n- How to cancel: return the equipment first\n- Note: tax deductible\n- Cost: $127.00\n- Renews: 2027-04-30",
+  "repairs.md": "# Repairs\nRunning list of repairs to make.\n\n- [ ] 2026-09-02: add felt pads to chair legs\n- [ ] 2026-08-28: touch up wall paint in den\n- [ ] 2026-08-25: fix sump pump float\n- [ ] 2026-09-23: replace cracked flowerpot\n- [x] 2026-08-31: hang coat hooks by entry\n- [ ] 2026-09-28: wipe down stove knobs\n- [ ] 2026-08-26: replace porch swing chain\n- [x] 2026-09-15: fill nail holes in bedroom wall\n- [ ] 2026-09-25: replace broken toilet paper holder\n- [ ] 2026-09-15: fix loose shelf bracket in pantry\n- [ ] 2026-10-02: tighten loose curtain bracket\n- [ ] 2026-09-02: sand rough spot on banister\n- [ ] 2026-08-29: repaint trim in nursery\n- [ ] 2026-09-05: replace worn doormat\n- [x] 2026-09-17: sharpen mower blade\n- [ ] 2026-09-06: rehang fallen pantry shelf",
+  "road-work.md": "# Road work\nRecord of each run and its distance.\n\n## 2026-08-16\n- lazy loop\n- relaxed run with a coworker\n\n## 2026-08-17\n- jog while the kids napped\n- birthday miles\n- windy run\n- run with a few pickups\n- light jog that ended early\n- foggy morning miles\n- relaxed run with a coworker\n- evening jog in the park\n\n## 2026-08-18\n- run with podcasts\n\n## 2026-08-19\n- evening jog in the park\n\n## 2026-08-21\n- jog with music\n- cold morning run\n\n## 2026-08-22\n- run before the day warmed up\n- birthday miles\n\n## 2026-08-23\n- run on the usual route\n\n## 2026-08-24\n- run in the dark\n- easy miles with no watch",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2026-08-18 | breakfast at the diner | 15.25 |\n| 2026-08-18 | wool hat and gloves | 181.50 |\n| 2026-08-18 | replacement umbrella | 156.50 |\n| 2026-08-18 | extra key cut at the kiosk | 82.25 |\n| 2026-08-20 | socks and underwear | 231.25 |\n| 2026-08-22 | lunch out with coworkers | 43.50 |\n| 2026-08-22 | smoothie after the gym | 102.75 |\n| 2026-08-23 | smoothie after the gym | 232.75 |\n| 2026-08-24 | burger and a shake | 38.50 |",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n- 2026-08-15 6:35 AM: warm-up and cooldown only, 115 min\n- 2026-08-15 6:55 PM: chest and triceps, 25 min\n- 2026-08-16 9:40 AM: leaf raking for exercise, 40 min\n- 2026-08-18 7:05 AM: gentle movement class, 110 min\n- 2026-08-18 1:00 PM: workout video in the living room, 115 min\n- 2026-08-18 4:45 PM: leaf raking for exercise, 90 min\n- 2026-08-19 7:20 AM: easy walk on the lunch break, 70 min\n- 2026-08-19 5:55 PM: chest and triceps, 105 min\n- 2026-08-20 7:20 PM: walk around the lake, 115 min\n- 2026-08-21 4:40 PM: group fitness class, 110 min\n- 2026-08-21 5:50 PM: warm-up and cooldown only, 85 min\n- 2026-08-22 6:25 AM: evening walk around the block, 75 min\n- 2026-08-22 8:15 AM: family bike ride, 95 min\n- 2026-08-22 9:20 PM: easy walk on the lunch break, 20 min\n- 2026-08-23 6:20 AM: family bike ride, 100 min\n- 2026-08-23 9:10 AM: playground time with the kids, 120 min\n- 2026-08-23 6:45 PM: weekend hike with the scouts, 30 min\n- 2026-08-23 10:05 PM: cardio at the gym, 105 min\n- 2026-08-24 2:55 PM: evening walk around the block, 50 min",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n- Diwali visit to cousins in Edison\n  - Traveling with: best friend since third grade\n  - Lodging phone: 555-0152\n  - Leaves: March 28\n- summer lighthouse tour of Maine\n  - Staying at: friend's couch\n  - Traveling with: my teenager and her classmate\n  - Getting there: electric car with two charging stops\n  - Must do: barbecue joint everyone talks about\n- spring quilting retreat in Kentucky\n  - Staying at: campsite by the creek\n  - Lodging phone: 555-0165\n  - Getting there: sleeper car\n- August state fair trip to Des Moines\n  - Staying at: in-laws' spare bedroom\n  - Nights: 10\n  - Must do: sunrise hike to the fire tower\n  - Leaves: November 1\n- April cherry blossom trip to Washington\n  - Nights: 2\n  - Traveling with: in-laws\n- Eid visit to Dearborn\n  - Lodging phone: 555-0167\n  - Must do: pie at the diner\n  - Staying at: treehouse\n- autumn antiquing drive through Pennsylvania\n  - Getting there: scenic byway route\n  - Don't forget: wedding gift\n  - Staying at: sister's basement apartment\n- summer houseboat week on Lake Powell\n  - Lodging phone: 555-0124\n  - Nights: 7\n  - Getting there: snowmobile for the last mile\n- winter solstice at the Grand Canyon\n  - Getting there: ferry and then a shuttle\n  - Leaves: May 19\n  - Nights: 11\n- Passover week with family in Brooklyn\n  - Traveling with: cousins from Fresno\n  - Leaves: November 10\n- February snowbird stay in Yuma\n  - Getting there: hybrid sedan\n  - Lodging phone: 555-0126\n- late spring river rafting in West Virginia\n  - Don't forget: hiking poles\n  - Getting there: hitching a ride with my brother\n  - Nights: 9\n- June music festival in the Tennessee hills\n  - Don't forget: jumper cables\n  - Must do: dance at the reception\n- January ice fishing weekend in Wisconsin\n  - Leaves: February 22\n  - Lodging phone: 555-0176\n- Halloween weekend in Salem\n  - Getting there: motorhome\n  - Don't forget: fishing license\n  - Nights: 8\n  - Must do: scenic chairlift",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\n**Dome light**\nMiddle position\n\n**Cruise control**\nStalk on the right\n\n**Cup holder insert**\nRemoves for cleaning\n\n**Dog hammock**\nHooks to the headrests\n\n**License plate frame**\nPlain black\n\n**Seat memory**\nPosition one is mine\n\n**Air freshener**\nNone, gives me a headache\n\n**Rear defrost**\nShuts off after fifteen minutes\n\n**Wax**\nTwice a year\n\n**Rattle**\nHeat shield, harmless\n\n**Reusable bags**\nCargo area, left side\n\n**Heated seats**\nLow setting only\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Phone mount**\nVent clip, right of the wheel\n\n**Paper towels**\nCargo area",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n1. making pie crust\n2. paddling a canoe\n3. flower arranging\n4. jump rope tricks\n5. splitting firewood\n6. cutting kids' hair\n7. dog obedience training\n8. basic car detailing\n9. macrame plant hangers\n10. stargazing with a telescope",
+  "weigh-ins.md": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2026-08-03 | 231.3 |\n| 2026-08-04 | 230.9 |\n| 2026-08-05 | 230.7 |\n| 2026-08-06 | 230.9 |\n| 2026-08-07 | 231.1 |\n| 2026-08-08 | 230.7 |\n| 2026-08-09 | 230.7 |\n| 2026-08-10 | 230.7 |\n| 2026-08-12 | 230.5 |\n| 2026-08-13 | 229.9 |\n| 2026-08-14 | 229.3 |\n| 2026-08-15 | 228.7 |\n| 2026-08-17 | 229.5 |\n| 2026-08-18 | 229.9 |\n| 2026-08-19 | 230.7 |\n| 2026-08-20 | 230.1 |\n| 2026-08-21 | 229.7 |\n| 2026-08-22 | 229.1 |\n| 2026-08-24 | 229.5 |",
+  "workplace-info.md": "# Workplace Info\nWho approves what, when things are due and where to go.\n\n**Softball team**\nSign up with the trainer\n\n**Quiet room**\nEnd of the east hallway\n\n**Smoking area**\nPicnic table past the dock\n\n**Blood drive**\nTwice a year in the lot\n\n**Microwave**\nTwo in the break room\n\n**Business cards**\nOrder form on the intranet\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Lockers**\nAssigned on the first day\n\n**Mother's room**\nAsk the front desk for scheduling\n\n**Copy paper**\nStorage closet by the copier\n\n**Water cooler**\nJugs swapped by facilities\n\n**Anniversary awards**\nGiven at the staff meeting\n\n**Agenda items**\nTo the chair ahead of time\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Meeting minutes**\nPosted by the note taker\n\n**Vending machine**\nRefunds from the receptionist\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Flu shots**\nClinic visits each October\n\n**Bus pass**\nDiscount through human resources\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Charity drive**\nCollection box in the lobby\n\n**Recycling**\nBlue bins by each printer\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Holiday party**\nMid-December, families welcome",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n## 2026-08-20\n- spot watering in the heat\n- watering while on the phone\n\n## 2026-08-21\n- tidying of the beds\n- plant labels rewritten\n\n## 2026-08-23\n- tidying of the beds\n\n## 2026-08-24\n- debris pickup after the storm\n- hose repair"
+ },
+ "steps": [
+  {
+   "kind": "kick",
+   "when": "2026-08-25T13:58",
+   "block": "morning-check-in",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "tired",
+   "intent": "The harness, not the user, sends the scheduled morning check-in. In repairs.md, one repair is dated today.",
+   "include": [],
+   "avoid": [],
+   "fixed": true,
+   "text": "Morning check-in. Look for anything due today and tell the user.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: fix sump pump float",
+     "w": 3,
+     "has": [
+      "sump pump"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-08-25"
+    },
+    {
+     "echo": "Good morning. Due today, 2026-08-25: fix sump pump float."
+    }
+   ]
+  }
+ ]
+}

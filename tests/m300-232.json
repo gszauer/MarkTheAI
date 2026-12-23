@@ -1,0 +1,193 @@
+{
+ "id": "m300-232",
+ "seed": 97108079,
+ "now": "2027-02-12T18:43",
+ "plan": {
+  "trap": "none",
+  "voice": "chatty",
+  "start_files": 2,
+  "length": 250,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "mood",
+   "work-log"
+  ]
+ },
+ "files": {
+  "how-i-feel.md": "# How I feel\nRunning record of my mood.\n\n- 2026-09-05 2:15 PM: quiet mood\n- 2026-09-06 6:25 PM: up and down\n- 2026-09-06 7:10 PM: all right\n- 2026-09-08 7:20 AM: neutral\n- 2026-09-09 10:30 AM: good start and slow finish\n- 2026-09-10 8:55 PM: fair\n- 2026-09-12 6:55 AM: even keel\n- 2026-09-12 9:20 AM: low energy\n- 2026-09-12 5:35 PM: all right\n- 2026-09-12 9:45 PM: decent\n- 2026-09-13 8:15 AM: neutral\n- 2026-09-14 10:30 AM: hard to say\n- 2026-09-15 1:10 PM: even keel\n- 2026-09-15 3:45 PM: in a decent place\n- 2026-09-15 4:40 PM: better by evening\n- 2026-09-15 10:30 PM: fair\n- 2026-09-16 9:10 AM: hard to say\n- 2026-09-17 11:25 AM: no complaints\n- 2026-09-17 3:40 PM: okay overall\n- 2026-09-18 3:05 PM: bit better than yesterday\n- 2026-09-20 6:30 AM: unremarkable\n- 2026-09-20 6:55 AM: average\n- 2026-09-20 8:00 AM: even keel\n- 2026-09-21 6:20 AM: normal\n- 2026-09-22 11:55 AM: good afternoon and flat evening\n- 2026-09-23 8:35 AM: in a decent place\n- 2026-09-23 10:05 AM: average\n- 2026-09-25 9:45 AM: even keel\n- 2026-09-25 10:20 AM: mostly fine\n- 2026-09-25 1:30 PM: average\n- 2026-09-26 8:45 AM: plain day and plain mood\n- 2026-09-26 8:55 AM: fine ordinary day\n- 2026-09-26 10:30 AM: fine ordinary day\n- 2026-09-26 11:20 AM: tolerable\n- 2026-09-26 11:50 AM: not great but not terrible\n- 2026-09-26 3:25 PM: decent\n- 2026-09-26 6:35 PM: neutral\n- 2026-09-26 7:10 PM: up and down\n- 2026-09-26 8:20 PM: mostly fine\n- 2026-09-27 9:25 AM: better by evening\n- 2026-09-28 7:35 AM: somewhat tired but otherwise fine\n- 2026-09-28 9:00 PM: mostly fine\n- 2026-09-29 1:10 PM: fair\n- 2026-09-30 7:00 PM: same as usual\n- 2026-10-01 10:20 PM: meh\n- 2026-10-02 10:25 AM: middling\n- 2026-10-03 4:30 PM: passable\n- 2026-10-05 10:50 AM: hard to say\n- 2026-10-05 1:15 PM: unremarkable\n- 2026-10-05 4:20 PM: average\n- 2026-10-06 8:15 PM: in a decent place\n- 2026-10-07 8:30 AM: plain day and plain mood\n- 2026-10-07 4:35 PM: meh\n- 2026-10-08 3:15 PM: good mood most of the day\n- 2026-10-08 8:45 PM: somewhat tired but otherwise fine\n- 2026-10-09 7:35 PM: bit low this morning\n- 2026-10-10 7:50 AM: on the quiet side\n- 2026-10-11 7:40 PM: plain day and plain mood\n- 2026-10-12 8:10 AM: on the quiet side\n- 2026-10-12 9:20 AM: all right\n- 2026-10-12 8:45 PM: bit better than yesterday\n- 2026-10-12 10:50 PM: okay overall\n- 2026-10-13 8:25 AM: kind of blah\n- 2026-10-14 8:35 AM: good mood most of the day\n- 2026-10-15 11:20 AM: slightly better\n- 2026-10-15 9:25 PM: even keel\n- 2026-10-16 7:10 AM: good enough\n- 2026-10-17 12:20 PM: even keel\n- 2026-10-18 2:15 PM: medium\n- 2026-10-19 5:30 PM: good mood most of the day\n- 2026-10-19 8:30 PM: decent\n- 2026-10-19 9:30 PM: average\n- 2026-10-20 10:55 AM: bit low this morning\n- 2026-10-21 1:50 PM: slightly better\n- 2026-10-22 10:10 PM: hanging in there\n- 2026-10-23 1:10 PM: moderately good\n- 2026-10-23 10:25 PM: decent\n- 2026-10-24 10:45 PM: so-so\n- 2026-10-26 1:15 PM: passable\n- 2026-10-26 2:50 PM: hard to say\n- 2026-10-26 9:25 PM: average\n- 2026-10-28 1:00 PM: no complaints\n- 2026-10-28 7:00 PM: bit better than yesterday\n- 2026-10-28 8:35 PM: even keel\n- 2026-10-29 4:40 PM: touch low this afternoon\n- 2026-10-30 4:00 PM: okay overall\n- 2026-10-31 6:20 AM: bit better than yesterday\n- 2026-11-02 3:25 PM: moderately good\n- 2026-11-02 10:15 PM: so-so\n- 2026-11-03 6:25 AM: middling\n- 2026-11-03 12:10 PM: same as usual\n- 2026-11-03 5:40 PM: touch low this afternoon\n- 2026-11-04 10:30 AM: plain day and plain mood\n- 2026-11-05 9:05 PM: somewhat tired but otherwise fine\n- 2026-11-07 9:30 AM: passable\n- 2026-11-08 7:00 AM: plain day and plain mood\n- 2026-11-08 9:40 AM: fine ordinary day\n- 2026-11-08 2:20 PM: meh\n- 2026-11-08 5:50 PM: hard to say\n- 2026-11-08 10:50 PM: somewhat tired but otherwise fine\n- 2026-11-10 6:55 PM: good start and slow finish\n- 2026-11-12 8:15 AM: okay overall\n- 2026-11-12 12:40 PM: mostly fine\n- 2026-11-13 3:10 PM: same as usual\n- 2026-11-13 9:55 PM: decent\n- 2026-11-14 6:20 AM: fair\n- 2026-11-14 8:10 AM: good start and slow finish\n- 2026-11-14 11:45 AM: hanging in there\n- 2026-11-15 4:35 PM: meh\n- 2026-11-16 7:40 AM: slightly better\n- 2026-11-17 7:45 PM: in a decent place\n- 2026-11-19 3:10 PM: no complaints\n- 2026-11-19 4:40 PM: up and down\n- 2026-11-19 5:25 PM: plain day and plain mood\n- 2026-11-21 12:05 PM: good mood most of the day\n- 2026-11-22 8:15 AM: fair\n- 2026-11-22 10:15 AM: even keel\n- 2026-11-22 10:40 AM: medium\n- 2026-11-22 12:45 PM: good start and slow finish\n- 2026-11-22 1:10 PM: passable\n- 2026-11-22 3:00 PM: unremarkable\n- 2026-11-22 8:30 PM: so-so\n- 2026-11-23 7:50 PM: even keel\n- 2026-11-24 4:30 PM: good enough\n- 2026-11-26 1:55 PM: even keel\n- 2026-11-28 10:40 AM: fairly even\n- 2026-11-28 11:15 AM: plain day and plain mood\n- 2026-11-28 5:45 PM: normal\n- 2026-11-29 8:15 AM: good mood most of the day\n- 2026-11-29 5:05 PM: even keel\n- 2026-11-30 4:05 PM: all right\n- 2026-12-01 2:10 PM: good start and slow finish\n- 2026-12-01 6:50 PM: fair\n- 2026-12-03 2:45 PM: mostly fine\n- 2026-12-04 2:30 PM: not great but not terrible\n- 2026-12-04 4:00 PM: on the quiet side\n- 2026-12-04 5:20 PM: good mood most of the day\n- 2026-12-05 5:15 PM: up and down\n- 2026-12-06 5:30 PM: moderately good\n- 2026-12-07 4:45 PM: better by evening\n- 2026-12-08 5:45 PM: kind of blah\n- 2026-12-08 7:00 PM: slightly better\n- 2026-12-09 3:15 PM: even keel\n- 2026-12-09 6:20 PM: hard to say\n- 2026-12-11 12:55 PM: decent\n- 2026-12-12 7:45 AM: in a decent place\n- 2026-12-12 1:35 PM: somewhat tired but otherwise fine\n- 2026-12-13 10:00 AM: quiet mood\n- 2026-12-13 7:55 PM: passable\n- 2026-12-14 11:15 AM: slightly better\n- 2026-12-14 9:30 PM: neutral\n- 2026-12-14 9:50 PM: fair\n- 2026-12-14 10:45 PM: so-so\n- 2026-12-15 8:20 AM: hanging in there\n- 2026-12-15 5:50 PM: touch low this afternoon\n- 2026-12-15 9:45 PM: hanging in there\n- 2026-12-16 10:05 PM: so-so\n- 2026-12-17 7:00 AM: mostly fine\n- 2026-12-17 10:40 AM: bit better than yesterday\n- 2026-12-17 5:20 PM: even keel\n- 2026-12-18 7:50 AM: not great but not terrible\n- 2026-12-18 9:10 PM: good afternoon and flat evening\n- 2026-12-19 10:15 PM: fair\n- 2026-12-20 8:10 PM: unremarkable\n- 2026-12-21 12:15 PM: unremarkable\n- 2026-12-21 1:45 PM: on the quiet side\n- 2026-12-21 5:15 PM: fairly even\n- 2026-12-22 6:25 AM: good start and slow finish\n- 2026-12-22 9:40 PM: unremarkable\n- 2026-12-24 5:15 PM: slightly tired\n- 2026-12-24 7:25 PM: slightly off\n- 2026-12-25 6:10 PM: average\n- 2026-12-26 12:25 PM: on the quiet side\n- 2026-12-26 4:35 PM: same as usual\n- 2026-12-28 1:10 PM: so-so\n- 2026-12-28 6:55 PM: low energy\n- 2026-12-29 12:00 PM: slightly off\n- 2026-12-29 4:05 PM: medium\n- 2026-12-29 4:45 PM: average\n- 2026-12-29 6:50 PM: same as usual\n- 2026-12-31 3:35 PM: medium\n- 2026-12-31 6:35 PM: better by evening\n- 2027-01-01 8:45 AM: in a decent place\n- 2027-01-01 8:55 AM: touch low this afternoon\n- 2027-01-01 11:15 AM: same as usual\n- 2027-01-01 3:55 PM: good afternoon and flat evening\n- 2027-01-01 4:45 PM: low energy\n- 2027-01-01 5:20 PM: medium\n- 2027-01-01 5:40 PM: fairly even\n- 2027-01-01 10:50 PM: even keel\n- 2027-01-02 9:55 AM: kind of blah\n- 2027-01-02 6:35 PM: even keel\n- 2027-01-04 1:50 PM: all right\n- 2027-01-05 10:50 AM: mostly fine\n- 2027-01-05 6:30 PM: so-so\n- 2027-01-05 8:00 PM: medium\n- 2027-01-07 10:20 AM: even keel\n- 2027-01-08 7:35 AM: medium\n- 2027-01-08 10:10 PM: hanging in there\n- 2027-01-09 10:15 PM: good enough\n- 2027-01-10 10:35 PM: hanging in there\n- 2027-01-11 6:05 AM: plain day and plain mood\n- 2027-01-11 7:55 AM: plain day and plain mood\n- 2027-01-13 6:15 PM: fine ordinary day\n- 2027-01-14 9:50 AM: quiet mood\n- 2027-01-14 5:05 PM: all right\n- 2027-01-15 4:50 PM: hard to say\n- 2027-01-16 9:20 AM: up and down\n- 2027-01-16 6:05 PM: slightly tired\n- 2027-01-16 10:45 PM: in a decent place\n- 2027-01-17 9:20 AM: neutral\n- 2027-01-17 12:40 PM: bit better than yesterday\n- 2027-01-18 2:10 PM: up and down\n- 2027-01-19 8:50 PM: better by evening\n- 2027-01-20 7:15 AM: good enough\n- 2027-01-21 2:10 PM: fair\n- 2027-01-21 8:20 PM: low energy\n- 2027-01-22 11:05 AM: average\n- 2027-01-22 6:20 PM: low energy\n- 2027-01-23 5:55 PM: somewhat tired but otherwise fine\n- 2027-01-24 8:15 PM: meh\n- 2027-01-24 8:50 PM: touch low this afternoon\n- 2027-01-25 2:20 PM: passable\n- 2027-01-25 4:45 PM: quiet mood\n- 2027-01-27 12:05 PM: medium\n- 2027-01-27 5:20 PM: slightly off\n- 2027-01-28 6:05 AM: slightly tired\n- 2027-01-28 10:20 AM: quiet mood\n- 2027-01-28 2:50 PM: bit better than yesterday\n- 2027-01-28 3:15 PM: middling\n- 2027-01-28 9:05 PM: unremarkable\n- 2027-01-29 1:10 PM: meh\n- 2027-01-30 1:05 PM: normal\n- 2027-02-01 9:00 AM: unremarkable\n- 2027-02-03 4:45 PM: middling\n- 2027-02-03 5:10 PM: kind of blah\n- 2027-02-05 6:45 AM: kind of blah\n- 2027-02-05 5:05 PM: mostly fine\n- 2027-02-05 8:10 PM: low energy\n- 2027-02-06 7:55 AM: good enough\n- 2027-02-06 12:10 PM: even keel\n- 2027-02-06 1:15 PM: fairly even\n- 2027-02-06 3:25 PM: average\n- 2027-02-06 9:25 PM: pretty good\n- 2027-02-07 10:20 AM: low energy\n- 2027-02-08 7:35 PM: same as usual\n- 2027-02-08 7:55 PM: normal\n- 2027-02-10 8:55 AM: even keel\n- 2027-02-10 6:40 PM: feeling okay\n- 2027-02-11 6:40 PM: unremarkable",
+  "timesheet.md": "# Timesheet\nHours I put into each piece of work.\n\n- 2027-02-09 3:35 PM: morning standup and follow-ups, 0.5 hr\n- 2027-02-09 7:35 PM: travel to the job site, 3.5 hr\n- 2027-02-09 9:45 PM: tool cleanup and put-away, 7.5 hr\n- 2027-02-10 6:10 AM: quick fixes around the site, 2.5 hr\n- 2027-02-10 9:40 AM: errands between jobs, 0.5 hr\n- 2027-02-11 9:00 AM: one-on-one with my boss, 3.5 hr\n- 2027-02-12 11:22 AM: social media calendar, 2.5 hr\n- 2027-02-12 7:20 PM: vendor meeting about packaging, 7.0 hr\n- 2027-02-12 7:29 PM: beehive inspection, 2.0 hr"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-12T18:43",
+   "block": "log-explicit-date",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "chatty",
+   "intent": "On February 1 (that is 2027-02-01, within the past six weeks) the user had or did this check-in: steady through a routine day at the shop. They name the month and the day, not the year, and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "routine",
+    [
+     "February 1",
+     "Feb 1"
+    ]
+   ],
+   "avoid": [
+    "how-i-feel.md"
+   ],
+   "fixed": false,
+   "text": "You know, thinking back on it, I felt steady all through a routine day at the shop on February 1, nothing more dramatic than that, ha.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "how-i-feel.md",
+     "has": [
+      "routine"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-02-01",
+     "w": 2,
+     "file": "how-i-feel.md",
+     "has": [
+      "routine",
+      "2027-02-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "how-i-feel.md",
+     "has": [
+      "routine"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of how-i-feel.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "how-i-feel.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "how-i-feel.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append how-i-feel.md",
+     "body": "- 2027-02-01: steady through a routine day at the shop"
+    },
+    {
+     "echo": "Saved to your how i feel: steady through a routine day at the shop, Monday 2027-02-01."
+    }
+   ],
+   "plain": "On February 1 I had this, please log it: steady through a routine day at the shop.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-12T19:35",
+   "block": "percentage",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "chatty",
+   "intent": "The user has a goal of 9 hr (hours) for today, and asks what percent of that goal today's tasks add up to. They state the goal, and none of the entries' numbers. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "9"
+    ],
+    "today",
+    [
+     "percent",
+     "%"
+    ]
+   ],
+   "avoid": [
+    "timesheet.md"
+   ],
+   "fixed": false,
+   "text": "No clue what percent of my 9 hr goal for today the tasks I've worked on come to, I've totally lost count, it could be half or nowhere close!",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the percentage, about 127.8",
+     "w": 3,
+     "has": [
+      [
+       "127.7777778",
+       "128",
+       "127.8",
+       "127.78",
+       "127.778"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-02-12"
+    },
+    {
+     "call": "calc (2.5 + 7.0 + 2.0) / 9 * 100"
+    },
+    {
+     "echo": "Today's total in your timesheet is 11.5 hr, which is 127.8% of 9 hr."
+    }
+   ],
+   "plain": "My goal for today is 9 hr. What percent of that have I reached?",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

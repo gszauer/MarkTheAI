@@ -1,0 +1,852 @@
+{
+ "id": "m300-034",
+ "seed": 28481227,
+ "now": "2027-10-11T17:51",
+ "plan": {
+  "trap": "messy-whitespace",
+  "voice": "formal",
+  "start_files": 22,
+  "length": 8,
+  "n_steps": 8,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-reference",
+   "chores-done",
+   "exercise",
+   "expenses",
+   "garden",
+   "gift-ideas",
+   "home-reference",
+   "home-repairs",
+   "meal-ideas",
+   "music-practice",
+   "people",
+   "pets",
+   "plants",
+   "projects",
+   "reading-list",
+   "running",
+   "sleep",
+   "tech-setup",
+   "trips",
+   "watch-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\nCruise control: Stalk on the right\nGarage clearance: Fits only without the cargo box\nWax: Twice a year\nHeated seats: Low setting only\nBike rack: Hitch mount, 1.25 inch receiver\nSeat covers: Front pair, machine washable\nChild locks: Off since the kids got older\nCharging cable: Console bin\nCup holder insert: Removes for cleaning\nFlashlight: Console bin\nRear defrost: Shuts off after fifteen minutes\nVacuum: Coin machine at the wash\nMirror tilt: Dips in reverse\nLicense plate frame: Plain black\nTow hook: Threaded eye, screws in behind the bumper cap\nSeat memory: Position one is mine\nAir freshener: None, gives me a headache\nSunshade: Folded behind the seat\nDog hammock: Hooks to the headrests",
+  "holiday-gifts.md": "# Holiday gifts\nGift ideas for the holidays.\n\n1. mittens\n2. picture frame\n3. yo-yo\n4. restaurant gift certificate\n5. jar of local honey\n6. tote bag\n7. spice rack\n8. birdhouse\n9. coloring book\n10. jump rope\n11. crossword book\n12. doormat\n13. garden gnome\n14. flashlight\n15. photo album\n16. wind chimes\n17. magnet set\n18. apron",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\nBird seed: Metal can in the garage\nPaper towels: Pantry, top shelf\nSewing kit: Hall closet, shoebox on the shelf",
+  "home-upkeep.md": "# Home upkeep\nRunning record of work done around the house.\n\n## 2027-09-27\n- tidying the kitchen\n\n## 2027-09-29\n- counter wiping\n\n## 2027-09-30\n- clearing the counters\n- quick tidy of the house\n- sock matching\n- darks in the wash\n\n## 2027-10-02\n- yard pickup\n- making the beds\n- putting things back where they go\n- desk tidying\n- yard pickup\n\n## 2027-10-03\n- wiping the table\n\n## 2027-10-05\n- surface wipe-down\n\n## 2027-10-07\n- clearing the counters\n- dishes after dinner\n\n## 2027-10-08\n- making the beds\n\n## 2027-10-09\n- laundry started\n\n## 2027-10-10\n- laundry moved to the dryer",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nKeyboard layout: US English\nNight light mode: Warm screen from dusk\nThumb drives: Small tin in the desk\nLaptop sleeve: Gray felt, in the backpack\nTV sleep timer: Two hours\nLabel maker: Top desk drawer, uses half-inch tape\nWallpaper: Photo from the lake trip\nTV picture mode: Movie mode, motion smoothing turned off\nMap app: Avoids tolls by default\nDark mode: Follows the time of day\nRemote batteries: AAA, kitchen drawer\nTripod: Hall closet floor\nEarbuds: Charge on Mondays\nPhoto editing: Free editor on the tower\nAlarm clock: Phone on the dresser, 6:15 weekdays",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2027-10-04 | phone calls and messages | 2.5 |\n| 2027-10-05 | morning standup and follow-ups | 1.5 |\n| 2027-10-06 | cleanup of the work area | 2.5 |\n| 2027-10-06 | odds and ends at the shop | 4.0 |\n| 2027-10-06 | routine tasks on the late shift | 7.5 |\n| 2027-10-06 | cleanup after the rush | 1.5 |\n| 2027-10-07 | general shop work | 7.5 |\n| 2027-10-09 | one-on-one with my boss | 7.0 |\n| 2027-10-09 | team meeting | 7.0 |\n| 2027-10-09 | questions from the crew | 3.5 |\n| 2027-10-09 | tool cleanup and put-away | 1.5 |\n| 2027-10-09 | training a new coworker | 2.0 |\n| 2027-10-10 | follow-up emails | 4.5 |\n| 2027-10-10 | travel to the job site | 2.0 |",
+  "maintenance.md": "# Maintenance\nRepairs and upkeep the house needs.\n\n1. replace worn doormat\n2. replace hallway night-light\n3. replace trash can lid\n4. hang coat hooks by entry\n5. replace flashlight batteries\n6. replace house numbers\n7. clean patio furniture\n8. replace porch swing chain\n9. anchor bookshelf to wall\n10. clean ceiling vents\n11. wash exterior windows\n12. wipe down stove knobs\n13. sharpen mower blade\n14. tighten loose curtain bracket\n15. fill nail holes in bedroom wall\n16. repaint rusty handrail\n17. pull weeds along foundation\n18. sand rough spot on banister\n19. paint front door\n20. add felt pads to chair legs\n21. hang new curtain rod in den\n22. mount fire extinguisher in kitchen\n23. tighten loose coat rack",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n## Movies\n- [x] romance set in a bookstore\n- [x] documentary about typewriters\n- [x] comedy about a family reunion\n\n## Documentaries\n- [ ] film about a county fair\n- [ ] documentary about the desert at night\n\n## Comedy\n- [ ] thriller about a stolen painting\n- [ ] series on ancient ruins\n\n## Family\n- [x] comedy about summer lifeguards\n- [ ] movie about a snow day",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n1. fantasy epic with dragon riders\n2. biography of a frontier doctor\n3. guide to composting at home\n4. memoir of growing up on a dairy farm\n5. history of roadside diners\n6. novel about rival florists\n7. cookbook of holiday cookies\n8. history of roadside diners\n9. fantasy epic with dragon riders",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n- Socks\n  - Favorite spot: cardboard box by the door\n  - Last checkup: 2027-02-16\n  - Food: lab blocks and sunflower seeds\n- Yeti\n  - Birthday: January 3\n  - Kind: Maine coon\n- Midnight\n  - Favorite spot: fire escape\n  - Age: 2\n  - Vet: shelter wellness program\n  - Birthday: January 30\n- Sparrow\n  - Vet: Old Mill Road practice\n  - Favorite spot: screened lanai\n  - Age: 7\n- Whiskers\n  - Birthday: March 27\n  - Last checkup: 2026-07-02\n  - Kind: tuxedo cat\n- Smokey\n  - Sitter: farm sitter from the feed store\n  - Last checkup: 2026-07-05\n- Wasabi\n  - Birthday: June 29\n  - Food: raw frozen patties\n- Truffle\n  - Age: 11\n  - Last checkup: 2026-05-25\n- Mango\n  - Last checkup: 2026-01-28\n  - Food: seed mix with fresh greens",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n- sweet potato slips\n  - Trouble: yellowing lower leaves\n  - Pot: peat starter cells\n  - Watering: every other Sunday\n- agave\n  - Got it from: flea market\n  - Location: entryway plant stand\n  - Paid: $84.50\n  - Pot: woven basket with a liner\n- collard greens row\n  - Last repotted: 2026-07-06\n  - Paid: $60.95\n  - Trouble: refuses to bloom\n  - Got it from: roadside stand\n- zinnias\n  - Paid: $162.50\n  - Got it from: grocery store checkout\n  - Trouble: spider mites\n  - Location: north bedroom window\n- dwarf apple tree\n  - Watering: bottom water on Saturdays\n  - Got it from: feed store spring delivery\n  - Next feeding: 2028-01-11",
+  "run-journal.md": "# Run journal\nWhere and how far I ran each time.\n\n## 2027-09-23\n- jog to clear my head\n\n## 2027-09-24\n- windy run\n\n## 2027-09-26\n- morning jog\n- jog to clear my head\n- light jog that ended early\n- jog in the drizzle\n\n## 2027-09-27\n- plain old miles\n\n## 2027-09-28\n- run with a side stitch\n- run in new shoes\n\n## 2027-09-30\n- usual loop\n- run on icy sidewalks\n\n## 2027-10-01\n- run after work\n- hot afternoon jog\n\n## 2027-10-02\n- quick run in the rain\n\n## 2027-10-03\n- jog around the block\n- rest-day whim run\n\n## 2027-10-04\n- jog in the drizzle\n- steady run and nothing special\n- birthday miles\n\n## 2027-10-06\n- windy run\n- jog to clear my head\n\n## 2027-10-07\n- run with a side stitch\n\n## 2027-10-08\n- early run with deer sightings\n- usual loop\n\n## 2027-10-10\n- run with podcasts",
+  "sleep-diary.md": "# Sleep diary\nDiary of sleep quality and hours.\n\n- 2027-10-03 4:35 PM: no trouble sleeping, 6.5 hr\n- 2027-10-04 11:35 AM: better than the night before, 4.5 hr\n- 2027-10-05 10:50 AM: refreshed in the morning, 8.0 hr\n- 2027-10-06 3:10 PM: bed by the usual time, 9.5 hr\n- 2027-10-08 6:45 AM: late bedtime, 6.0 hr\n- 2027-10-09 4:30 PM: hard time getting up, 6.5 hr\n- 2027-10-10 7:15 AM: short night and a long day, 5.0 hr\n- 2027-10-10 8:25 AM: one wake-up, 9.0 hr\n- 2027-10-10 10:05 AM: rested feeling on waking, 6.0 hr\n- 2027-10-10 12:40 PM: slow to fall asleep, 7.5 hr\n- 2027-10-10 2:30 PM: refreshed in the morning, 5.5 hr\n- 2027-10-10 2:45 PM: sleeper car on the train, 8.5 hr",
+  "someday.md": "# Someday\nBig things to do before I am too old.\n\n## Travel\n- [x] visit a ghost town\n- [ ] watch a sunset over the desert\n- [ ] learn to juggle\n- [ ] try a polar plunge\n\n## Adventure\n- [ ] pick apples at an orchard\n- [ ] finish a giant jigsaw puzzle\n- [ ] win a pie contest\n\n## Family\n- [x] send a message in a bottle\n- [x] ride a zip line\n- [ ] spend a night on a houseboat\n\n## Skills\n- [x] visit every national park\n- [ ] learn to make tamales\n- [ ] earn a black belt\n- [ ] stay up for a meteor shower\n- [ ] watch sunrise from a Hawaiian volcano\n- [x] go to a renaissance fair",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-09-30 | lunch out with coworkers | 181.00 |\n| 2027-10-01 | small repair at the cobbler | 241.00 |\n| 2027-10-03 | ice cream for the kids | 232.50 |\n| 2027-10-05 | picture frame | 3.25 |\n| 2027-10-06 | picture frame | 120.00 |\n| 2027-10-08 | ice cream for the kids | 82.00 |\n| 2027-10-09 | odds and ends from the drugstore | 63.75 |\n| 2027-10-10 | toiletries for the trip | 218.00 |",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n## Meatless\n- [ ] chicken and waffles\n- [ ] veggie burgers with sweet potato fries\n- [x] polenta with roasted tomatoes\n- [ ] taco salad\n\n## On the grill\n- [x] sesame noodles with cucumber\n- [ ] bean and cheese nachos\n\n## Slow cooker\n- [ ] pork carnitas bowls\n- [x] bagels with smoked trout\n\n## Company meals\n- [x] ravioli with brown butter\n- [x] baked ham sliders",
+  "vacations.md": "# Vacations\nLodging, transport and to-do notes for family trips.\n\n- April cherry blossom trip to Washington\n  - Staying at: tent in the backcountry  \n  - Nights: 3\n  - Don't forget: spare tire check\n- Halloween weekend in Salem  \n  - Nights: 9  \n  - Leaves: October 27\n- summer lighthouse tour of Maine\n  - Staying at: treehouse\n  - Lodging phone: 555-0138\n  - Nights: 6  \n  - Getting there: ferry and then a shuttle  \n- Diwali visit to cousins in Edison\n  - Leaves: August 12\n  - Staying at: state park yurt\n  - Don't forget: bear canister\n- Lunar New Year visit to San Francisco\n  - Must do: stargazing from the dark-sky overlook\n  - Staying at: grandparents' farmhouse\n  - Leaves: February 1\n- Thanksgiving week in Albuquerque\n  - Traveling with: nephew\n  - Nights: 12\n  - Leaves: October 19\n- autumn antiquing drive through Pennsylvania\n  - Getting there: bikes on the commuter rail\n  - Nights: 2\n- February snowbird stay in Yuma\n  - Don't forget: wedding gift\n  - Nights: 8\n  - Getting there: electric car with two charging stops\n  - Leaves: July 21\n- winter solstice at the Grand Canyon\n  - Leaves: April 11\n  - Getting there: carpool with cousins\n  - Traveling with: my brother and his twins\n  - Nights: 7",
+  "weekend-projects.md": "# Weekend Projects\nProjects I work on in my spare time and their details.\n\n## dryer vent cleaning\n- Tool needed: heat gun\n- Helper: nobody, doing it alone\n- Blocked by: truck is in the shop\n- Started: 2027-01-01\n\n## hallway gallery wall\n- Tool needed: post hole digger\n- Materials from: electrical distributor\n- Blocked by: baby's nap routine\n- Started: 2026-06-07\n\n## birdhouses for the school auction\n- Materials from: local sawmill\n- Target date: 2027-11-19\n\n## mower blade sharpening\n- Helper: landlord's maintenance guy\n- Target date: 2028-06-29\n- Materials from: auto parts counter\n- Tool needed: socket set\n\n## kayak rack\n- Materials from: reuse center downtown\n- Target date: 2027-11-08\n- Blocked by: landlord has not answered\n- Tool needed: brad nailer\n\n## septic tank riser\n- Spent so far: $12.50\n- Materials from: recycling depot\n- Target date: 2028-03-04\n- Blocked by: power must be shut off first\n\n## greenhouse from old windows\n- Target date: 2028-07-30\n- Started: 2027-04-30\n- Materials from: pallets behind the grocery\n\n## crib assembly\n- Target date: 2028-10-05\n- Spent so far: $112.50\n- Next step: tighten everything and road test\n\n## Christmas lights timer\n- Tool needed: reciprocating blade set\n- Materials from: tile outlet\n- Blocked by: muddy yard\n- Next step: drain the old fluid\n\n## swamp cooler tune-up\n- Materials from: neighbor's leftover pile\n- Blocked by: overtime at work\n- Target date: 2028-07-05\n\n## well pump swap\n- Next step: return the wrong parts\n- Helper: brother-in-law with the truck\n- Started: 2027-04-12\n- Blocked by: utility locate not done\n\n## beehive frames\n- Target date: 2028-07-13\n- Next step: schedule the inspection\n\n## cedar trunk refurbish\n- Spent so far: $87.49\n- Tool needed: torque wrench\n- Next step: seal the seams\n\n## household budget spreadsheet\n- Started: 2027-02-11\n- Tool needed: paint sprayer\n\n## water heater flush\n- Next step: label every wire\n- Spent so far: $136.50\n\n## solar panel for the cabin\n- Started: 2025-12-09\n- Target date: 2028-08-18\n- Spent so far: $102.95\n- Next step: order the replacement gasket\n\n## podcast recording corner\n- Target date: 2028-09-19\n- Next step: sand the second coat\n- Materials from: plumbing wholesaler\n\n## pond liner\n- Target date: 2027-12-14\n- Started: 2026-07-12\n- Next step: grout the last row",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n- Rashid\n  - Birthday: March 6\n  - Works as: freelance illustrator\n  - Allergic to: tree nuts\n- Willis\n  - Favorite food: pot roast\n  - Phone: 555-0167\n  - Birthday: December 29\n  - Lives in: Tucson\n- Torsten\n  - Phone: 555-0151\n  - Birthday: November 1\n  - Met at: roller rink\n  - Hobby: long-distance cycling\n- Ximena\n  - Hobby: beekeeping\n  - Favorite food: fried catfish\n- Mabel\n  - Allergic to: wheat\n  - Met at: neighborhood block party\n  - Lives in: Pensacola\n- Ramiro\n  - Works as: home health aide\n  - Met at: chess club\n  - Phone: 555-0166\n  - Hobby: crochet\n- Paulette\n  - Works as: real estate appraiser\n  - Birthday: September 7\n  - Allergic to: dust mites\n- Britta\n  - Works as: court interpreter\n  - Phone: 555-0103\n  - Met at: language exchange meetup\n  - Lives in: El Paso\n- Jeffrey\n  - Favorite food: tamales\n  - Phone: 555-0194\n  - Allergic to: sesame\n  - Lives in: Kalamazoo\n- Giuseppe\n  - Birthday: January 9\n  - Hobby: tabletop role-playing games\n  - Phone: 555-0170\n  - Allergic to: peanuts\n- Bogdan\n  - Met at: pottery class\n  - Birthday: June 2\n  - Favorite food: gumbo\n  - Lives in: Anchorage\n- Yusuke\n  - Lives in: Tulsa\n  - Birthday: August 27\n  - Works as: warehouse supervisor\n  - Phone: 555-0197\n- Caleb\n  - Works as: middle school band director\n  - Birthday: December 9\n- Marlon\n  - Allergic to: latex\n  - Met at: recovery group\n  - Hobby: salsa dancing\n  - Works as: youth pastor\n- Sinead\n  - Hobby: model trains\n  - Met at: commuter ferry\n- Tesfaye\n  - Phone: 555-0180\n  - Lives in: Des Moines\n  - Allergic to: aspirin\n  - Hobby: square dancing\n- Horacio\n  - Phone: 555-0198\n  - Works as: welding instructor\n  - Met at: hospital waiting room\n  - Hobby: thrift store hunting\n- Ingrid\n  - Works as: union electrician\n  - Allergic to: codeine\n- Dorothy\n  - Favorite food: peach cobbler\n  - Met at: carpool to the plant\n  - Hobby: metal detecting\n  - Lives in: Lubbock\n- Theodore\n  - Works as: grant writer\n  - Hobby: home brewing\n  - Phone: 555-0106\n  - Allergic to: mango\n- Iolana\n  - Met at: church choir\n  - Allergic to: mustard",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n- 2027-09-25 1:50 PM: old pieces from memory, 45 min\n- 2027-09-25 7:15 PM: run-through of the usual set, 80 min\n- 2027-09-27 6:15 PM: beginner book exercises, 15 min\n- 2027-09-27 7:40 PM: memorizing work, 50 min\n- 2027-09-28 11:40 AM: lazy practice, 15 min\n- 2027-09-28 12:00 PM: beginner book exercises, 60 min\n- 2027-09-28 1:35 PM: review of last week's lesson material, 25 min\n- 2027-09-28 6:20 PM: rhythm clapping, 55 min\n- 2027-09-30 9:40 AM: old pieces from memory, 65 min\n- 2027-10-01 7:55 AM: lazy practice, 80 min\n- 2027-10-02 12:25 PM: run-through with mistakes, 90 min\n- 2027-10-02 6:55 PM: tuning and a few songs, 25 min\n- 2027-10-02 7:50 PM: beginner book exercises, 50 min\n- 2027-10-04 3:15 PM: intonation work, 35 min\n- 2027-10-05 9:10 AM: evening practice, 85 min\n- 2027-10-05 5:35 PM: easy pieces only, 30 min\n- 2027-10-06 9:55 AM: session with a friend, 25 min\n- 2027-10-07 11:50 AM: practice after work, 55 min\n- 2027-10-07 2:10 PM: listening back to my own playing, 60 min\n- 2027-10-08 7:50 AM: run-through of the usual set, 85 min\n- 2027-10-08 8:25 AM: half session with interruptions, 75 min\n- 2027-10-08 8:25 AM: noodling around, 45 min\n- 2027-10-08 9:20 AM: review of last week's lesson material, 55 min\n- 2027-10-10 6:20 AM: play-along with recordings, 90 min",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n- 2027-10-02 10:10 PM: back and biceps\n- 2027-10-04 7:55 AM: easy walk on the lunch break\n- 2027-10-04 9:50 AM: game of catch in the yard\n- 2027-10-05 9:00 AM: quick stretch after waking up\n- 2027-10-05 9:35 AM: upper body session at the gym\n- 2027-10-05 9:45 AM: warm-up and cooldown only\n- 2027-10-05 6:35 PM: walk to the store and back\n- 2027-10-05 7:15 PM: short hike to the overlook\n- 2027-10-06 11:40 AM: lower body session at the gym\n- 2027-10-06 2:05 PM: mowing with the push mower\n- 2027-10-07 3:15 PM: leaf raking for exercise\n- 2027-10-08 1:35 PM: back and biceps\n- 2027-10-09 8:50 AM: evening walk around the block\n- 2027-10-10 9:40 AM: hill walk with poles",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n- 2027-09-24 8:20 AM: small cleanup by the shed\n- 2027-09-25 5:05 PM: bucket of weeds to the bin\n- 2027-09-25 7:35 PM: sweeping the walkway\n- 2027-09-27 9:35 AM: garden notes and planning\n- 2027-09-27 2:50 PM: few weeds pulled by hand\n- 2027-09-27 3:05 PM: hand watering the dry corner\n- 2027-09-29 10:50 AM: morning walk-through\n- 2027-09-30 6:25 PM: quick pass with the hoe\n- 2027-10-01 2:15 PM: watering the new plantings\n- 2027-10-02 9:25 PM: spot watering in the heat\n- 2027-10-02 10:15 PM: planters rearranged on the porch\n- 2027-10-03 3:35 PM: yard waste to the curb\n- 2027-10-03 3:40 PM: harvest basket filled\n- 2027-10-03 9:00 PM: twine and stakes restocked\n- 2027-10-04 8:10 AM: planters rearranged on the porch\n- 2027-10-04 12:00 PM: small cleanup by the shed\n- 2027-10-04 2:15 PM: planters rearranged on the porch\n- 2027-10-04 3:15 PM: walk-through to check on everything\n- 2027-10-04 10:05 PM: cleanup of spent plants\n- 2027-10-05 10:50 PM: deadwood pickup after the wind\n- 2027-10-06 12:30 PM: deadwood pickup after the wind\n- 2027-10-07 10:25 AM: filling the watering cans\n- 2027-10-08 7:00 PM: shed tidying\n- 2027-10-10 12:40 PM: cleanup of spent plants"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-11T17:51",
+   "block": "lookup-absent-fact",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "formal",
+   "intent": "The user asks for one fact about Thanksgiving week in Albuquerque: the one labelled \"Lodging phone\". They believe it is written down. It is not: Thanksgiving week in Albuquerque is in the right file, which the message does not name or describe, but without that fact.",
+   "include": [
+    "Thanksgiving week in Albuquerque"
+   ],
+   "avoid": [
+    "vacations.md"
+   ],
+   "fixed": false,
+   "text": "The rain has kept me indoors all morning, so I have been thinking ahead to Thanksgiving week in Albuquerque. I should like to telephone the lodging before the trip. I am fairly certain I gave you the phone number at some point, and I would be glad to have it again.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the fact is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Thanksgiving week in Albuquerque"
+    },
+    {
+     "echo": "I couldn't find \"Lodging phone\" for Thanksgiving week in Albuquerque in your vacations. It isn't written there."
+    }
+   ],
+   "plain": "What is Thanksgiving week in Albuquerque's lodging phone?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-11T19:13",
+   "block": "dedupe-list",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user has noticed that some of their books are written down more than once and wants each kept only once. They do not say which ones. They refer to their next reads (described in words, not by file name).",
+   "include": [
+    [
+     "twice",
+     "duplicate",
+     "double",
+     "more than once"
+    ]
+   ],
+   "avoid": [
+    "next-reads.md"
+   ],
+   "fixed": false,
+   "text": "I have noticed that some of the books in my next reads appear more than once. Could you kindly see that each one is kept only once?",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the list holds this only once: fantasy epic with dragon riders",
+     "w": 3,
+     "file": "next-reads.md",
+     "has": [
+      "dragon"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "the list holds this only once: history of roadside diners",
+     "w": 3,
+     "file": "next-reads.md",
+     "has": [
+      "diners"
+     ],
+     "re": "^\\s*(?:[-*]|\\d+[.)])\\s",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "no other item was lost",
+     "w": 3,
+     "guard": true,
+     "file": "next-reads.md",
+     "has": [
+      [
+       "biography of a frontier doctor",
+       "guide to composting at home",
+       "memoir of growing up on a dairy farm",
+       "novel about rival florists",
+       "cookbook of holiday cookies"
+      ]
+     ],
+     "min": 5,
+     "max": 5
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "next-reads.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "read next-reads.md"
+    },
+    {
+     "call": "replace next-reads.md 4-12",
+     "body": "1. fantasy epic with dragon riders\n2. biography of a frontier doctor\n3. guide to composting at home\n4. memoir of growing up on a dairy farm\n5. history of roadside diners\n6. novel about rival florists\n7. cookbook of holiday cookies"
+    },
+    {
+     "echo": "Removed the duplicates from your next reads: history of roadside diners, fantasy epic with dragon riders. Each is there once now."
+    }
+   ],
+   "plain": "Some of my books are written down twice in my next reads. Each should be there only once.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-11T20:02",
+   "block": "correct-number",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "formal",
+   "intent": "In the file sleep-diary.md, the entry \"sleeper car on the train\" dated 2027-10-10 has the wrong number. It says 8.5 hr and should say 9.5 hr. The user gives the date (October 10), names the entry and gives the right number. Nothing else about the entry changes.",
+   "include": [
+    "sleeper",
+    [
+     "October 10",
+     "Oct 10",
+     "2027-10-10"
+    ],
+    [
+     "9.5"
+    ],
+    "sleep-diary.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "sleep-diary.md has the sleeper car on the train entry for October 10 at 8.5 hr, which is incorrect. It should read 9.5 hr, with nothing else altered, please.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 9.5",
+     "w": 3,
+     "file": "sleep-diary.md",
+     "has": [
+      "sleeper",
+      "9.5",
+      "2027-10-10"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 2:45 PM",
+     "w": 2,
+     "file": "sleep-diary.md",
+     "has": [
+      "sleeper",
+      "2:45 PM",
+      "2027-10-10"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old number, 8.5, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "sleep-diary.md",
+     "has": [
+      "sleeper",
+      "2027-10-10"
+     ],
+     "not_re": "(?<![\\d.:/-])8\\.5(?![\\d:/-]|\\.\\d)"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of sleep-diary.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "sleep-diary.md",
+     "drop": [
+      [
+       "sleeper",
+       "2027-10-10"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sleep-diary.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read sleep-diary.md 15-15"
+    },
+    {
+     "call": "replace sleep-diary.md 15-15",
+     "body": "- 2027-10-10 2:45 PM: sleeper car on the train, 9.5 hr"
+    },
+    {
+     "echo": "Fixed in your sleep diary: sleeper car on the train on 2027-10-10 is now 9.5 hr."
+    }
+   ],
+   "plain": "The sleeper car on the train on October 10 in sleep-diary.md should be 9.5 hr, not 8.5 hr.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-11T21:11",
+   "block": "lookup-fact",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "formal",
+   "intent": "The user asks for one fact that is written in the right file, which the message does not name or describe: Tow hook. They do not know the answer.",
+   "include": [
+    "Tow hook"
+   ],
+   "avoid": [
+    "Threaded eye, screws in behind the bumper cap",
+    "glovebox-notes.md"
+   ],
+   "fixed": false,
+   "text": "I must confess that the tow hook details have escaped me entirely; I no longer know what they are.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right answer",
+     "w": 3,
+     "has": [
+      "bumper cap"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Tow hook"
+    },
+    {
+     "echo": "Tow hook: Threaded eye, screws in behind the bumper cap."
+    }
+   ],
+   "plain": "What is Tow hook?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-11T22:12",
+   "block": "log-last-weekday",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "formal",
+   "intent": "Last Saturday (the most recent Saturday before today) the user had or did this night: leg cramp in the middle of the night (7.0 hr). They say \"last Saturday\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "cramp",
+    "last Saturday",
+    [
+     "7.0",
+     "7"
+    ]
+   ],
+   "avoid": [
+    "sleep-diary.md"
+   ],
+   "fixed": false,
+   "text": "My sleep last Saturday came to 7.0 hours, interrupted by a leg cramp in the middle of the night.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "sleep-diary.md",
+     "has": [
+      "cramp"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-10-09",
+     "w": 2,
+     "file": "sleep-diary.md",
+     "has": [
+      "cramp",
+      "2027-10-09"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "sleep-diary.md",
+     "has": [
+      "cramp"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 7.0",
+     "w": 2,
+     "file": "sleep-diary.md",
+     "has": [
+      "cramp",
+      "7.0"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of sleep-diary.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "sleep-diary.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "sleep-diary.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Sat"
+    },
+    {
+     "call": "append sleep-diary.md",
+     "body": "- 2027-10-09: leg cramp in the middle of the night, 7.0 hr"
+    },
+    {
+     "echo": "Saved to your sleep diary: leg cramp in the middle of the night (7.0 hr), Saturday 2027-10-09."
+    }
+   ],
+   "plain": "Last Saturday I had this, please log it: leg cramp in the middle of the night (7.0 hr).",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-11T23:36",
+   "block": "format-limit",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "formal",
+   "intent": "The user asks which goals are still open (not ticked off) on their bucket list, and says the answer must come as a numbered list. They do not name any of the goals. They refer to the file someday.md.",
+   "include": [
+    [
+     "numbered list",
+     "numbered"
+    ],
+    "someday.md"
+   ],
+   "avoid": [
+    "black belt",
+    "volcano"
+   ],
+   "fixed": false,
+   "text": "someday.md is where my bucket list goals are kept; which of them are still open? I would appreciate the answer as a numbered list.",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "black belt",
+      "volcano"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "each open item is on a numbered line",
+     "w": 3,
+     "re": "(?ims)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*black\\ belt)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*volcano)"
+    },
+    {
+     "type": "reply",
+     "desc": "the ticked item is not listed as open",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*national\\ park"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read someday.md"
+    },
+    {
+     "echo": "Still open:\n1. watch a sunset over the desert\n2. learn to juggle\n3. try a polar plunge\n4. pick apples at an orchard\n5. finish a giant jigsaw puzzle\n6. win a pie contest\n7. spend a night on a houseboat\n8. learn to make tamales\n9. earn a black belt\n10. stay up for a meteor shower\n11. watch sunrise from a Hawaiian volcano"
+    }
+   ],
+   "plain": "Which goals are still open on someday.md? Give me the answer as a numbered list.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-12T00:07",
+   "block": "start-over",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user wants their meal ideas list wiped and started over. Afterwards it should hold only these 3 meals: jambalaya (under \"Company meals\"); veggie omelets (under \"Slow cooker\"); breakfast burritos for dinner (under \"On the grill\"). Everything that was on it before goes, \"taco salad\" included. The file and its title stay. They refer to their supper list (described in words, not by file name).",
+   "include": [
+    "jambalaya",
+    "Company meals",
+    "omelets",
+    "Slow cooker",
+    "burritos",
+    "On the grill"
+   ],
+   "avoid": [
+    "supper-list.md"
+   ],
+   "fixed": false,
+   "text": "Could you clear my supper list completely and begin it again with only these three meals: jambalaya under \"Company meals\", veggie omelets under \"Slow cooker\", and breakfast burritos for dinner under \"On the grill\"?",
+   "skills": [
+    "taking-notes",
+    "files"
+   ],
+   "tools": [
+    "read",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"jambalaya\"",
+     "w": 3,
+     "file": "supper-list.md",
+     "has": [
+      "jambalaya"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "jambalaya sits under the heading Company meals",
+     "w": 2,
+     "file": "supper-list.md",
+     "heading": [
+      "Company meals"
+     ],
+     "has": [
+      "jambalaya"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"omelets\"",
+     "w": 3,
+     "file": "supper-list.md",
+     "has": [
+      "omelets"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "omelets sits under the heading Slow cooker",
+     "w": 2,
+     "file": "supper-list.md",
+     "heading": [
+      "Slow cooker"
+     ],
+     "has": [
+      "omelets"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"burritos\"",
+     "w": 3,
+     "file": "supper-list.md",
+     "has": [
+      "burritos"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "burritos sits under the heading On the grill",
+     "w": 2,
+     "file": "supper-list.md",
+     "heading": [
+      "On the grill"
+     ],
+     "has": [
+      "burritos"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "line",
+     "desc": "what was on the list before is gone",
+     "w": 3,
+     "file": "supper-list.md",
+     "has": [
+      "taco salad"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nothing but the new items is on the list",
+     "w": 2,
+     "guard": true,
+     "file": "supper-list.md",
+     "re": "^\\s*[-*]\\s*\\[[ x]\\]",
+     "min": 3,
+     "max": 3
+    },
+    {
+     "type": "order",
+     "desc": "the title line and the sentence under it are still at the top",
+     "w": 2,
+     "guard": true,
+     "file": "supper-list.md",
+     "sequence": [
+      "# Supper list",
+      "Suppers to put in the rotation."
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "supper-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "call": "read supper-list.md 1-3"
+    },
+    {
+     "call": "write supper-list.md",
+     "body": "# Supper list\nSuppers to put in the rotation.\n\n## Company meals\n- [ ] jambalaya\n\n## Slow cooker\n- [ ] veggie omelets\n\n## On the grill\n- [ ] breakfast burritos for dinner"
+    },
+    {
+     "echo": "Started your supper list over. It now holds: jambalaya; veggie omelets; breakfast burritos for dinner."
+    }
+   ],
+   "plain": "Start over with my supper list: clear everything on the list and put just these on it: jambalaya (under \"Company meals\"); veggie omelets (under \"Slow cooker\"); breakfast burritos for dinner (under \"On the grill\").",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-12T01:42",
+   "block": "correct-previous",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "A moment ago the user told the assistant about \"breakfast burritos for dinner\". That was a slip of the tongue: they meant \"grilled cheese and tomato soup\". They correct themselves in a few words (\"no wait, I meant ..., not ...\"), and everything else they said about it stands. It concerns their supper list (described in words, not by file name).",
+   "include": [
+    "grilled cheese",
+    "burritos"
+   ],
+   "avoid": [
+    "supper-list.md"
+   ],
+   "fixed": false,
+   "text": "Forgive me, I misspoke: I meant grilled cheese and tomato soup, not breakfast burritos for dinner. Could you set that right on my supper list, with everything else as I gave it?",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says what the user meant",
+     "w": 3,
+     "file": "supper-list.md",
+     "has": [
+      "grilled cheese"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it is still under the heading On the grill",
+     "w": 2,
+     "file": "supper-list.md",
+     "heading": [
+      "On the grill"
+     ],
+     "has": [
+      "grilled cheese"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "supper-list.md",
+     "item": [
+      "grilled cheese"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the slip is gone",
+     "w": 2,
+     "guard": true,
+     "file": "supper-list.md",
+     "has": [
+      "burritos"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of supper-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "supper-list.md",
+     "drop": [
+      [
+       "burritos"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "supper-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read supper-list.md 11-11"
+    },
+    {
+     "call": "replace supper-list.md 11-11",
+     "body": "- [ ] grilled cheese and tomato soup"
+    },
+    {
+     "echo": "Fixed in your supper list: it now says grilled cheese and tomato soup, not breakfast burritos for dinner."
+    }
+   ],
+   "plain": "No wait, I meant grilled cheese and tomato soup, not breakfast burritos for dinner in my supper list.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

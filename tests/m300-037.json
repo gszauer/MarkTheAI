@@ -1,0 +1,198 @@
+{
+ "id": "m300-037",
+ "seed": 1431998480,
+ "now": "2026-05-29T15:41",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 5,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 5,
+  "trap_step": 1,
+  "topics": [
+   "meal-ideas",
+   "running",
+   "symptoms",
+   "trips",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n## 2026-05-25\n- better after water\n- same spot as before\n- under the weather\n\n## 2026-05-27\n- off and on since the weekend\n\n## 2026-05-28\n- kind of queasy feeling",
+  "meals.md": "# Meals\nMeals we like and want to make again.\n\n## Meatless\n- [ ] potato soup with chives\n- [ ] bagels with smoked trout\n- [ ] chicken and waffles\n- [ ] tomato basil pasta\n- [ ] stuffed acorn squash\n- [ ] broccoli cheddar soup\n\n## On the grill\n- [ ] roasted cauliflower bowls\n- [ ] bean and cheese nachos\n- [ ] chicken lettuce wraps\n- [x] black-eyed peas and ham hocks\n- [ ] pinto beans with flour tortillas\n\n## Weeknight dinners\n- [ ] coconut shrimp with rice\n- [x] spinach and feta stuffed chicken\n- [ ] polenta with roasted tomatoes\n- [ ] garlic butter shrimp over rice\n- [x] french toast and sausage links\n\n## Company meals\n- [ ] hash brown breakfast bake\n- [ ] tilapia with mango salsa\n- [x] pork carnitas bowls\n- [ ] hamburger steaks with onion gravy\n- [ ] chicken salad on croissants",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n1. drama about a lottery winner\n2. documentary about glaciers\n3. documentary about street food\n4. series about a newsroom\n5. drama about a border town\n6. series about a vet clinic",
+  "road-work.md": "# Road work\nRecord of each run and its distance.\n\n- 2026-05-23 3:40 PM: birthday miles, 5.5 mi\n- 2026-05-24 6:30 PM: hot afternoon jog, 10.5 mi\n- 2026-05-25 4:40 PM: run in the dark, 12.0 mi\n- 2026-05-26 6:10 PM: solo run after missing the group, 4.0 mi\n- 2026-05-26 6:25 PM: plain old miles, 12.0 mi\n- 2026-05-27 9:50 PM: run by feel, 4.0 mi\n- 2026-05-28 1:15 PM: run in new shoes, 11.5 mi\n- 2026-05-28 1:20 PM: usual loop, 6.5 mi",
+  "trip-notes.md": "# Trip Notes\nNotes on upcoming and recent trips, one section each.\n\n## Kwanzaa week in Baltimore\n- Don't forget: sunscreen\n- Lodging phone: 555-0194\n- Nights: 2\n- Must do: stargazing from the dark-sky overlook\n\n## August state fair trip to Des Moines\n- Leaves: December 24\n- Traveling with: wife\n- Don't forget: bug spray\n- Staying at: in-laws' spare bedroom\n\n## winter solstice at the Grand Canyon\n- Lodging phone: 555-0158\n- Traveling with: solo\n\n## September class reunion in Tulsa\n- Traveling with: new boyfriend\n- Getting there: sleeper car\n- Nights: 6\n- Lodging phone: 555-0161\n\n## April cherry blossom trip to Washington\n- Nights: 11\n- Getting there: dad's truck towing the boat\n- Must do: grandmother's church service\n\n## summer lighthouse tour of Maine\n- Traveling with: neighbors\n- Nights: 8\n- Lodging phone: 555-0196\n\n## October chili cook-off trip to Terlingua\n- Don't forget: hearing aid batteries\n- Lodging phone: 555-0120\n- Must do: ranger talk at the amphitheater\n- Nights: 5\n\n## Lunar New Year visit to San Francisco\n- Traveling with: nephew\n- Nights: 7\n- Don't forget: phone charger\n- Leaves: March 11\n\n## Veterans Day trip to the memorials\n- Nights: 12\n- Traveling with: my brother and his twins\n- Lodging phone: 555-0114\n\n## Eid visit to Dearborn\n- Traveling with: whole extended family\n- Staying at: vacation rental above the bakery\n- Leaves: October 4"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-29T15:41",
+   "block": "proofread",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "storyteller",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"On a special ocassion we recieve a peice of cake at the library.\"",
+   "include": [
+    "On a special ocassion we recieve a peice of cake at the library."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I'm about to send a short message to someone, and the spelling in one sentence looks off to me. All I'm after is the corrected sentence itself, with no rundown of what was wrong: \"On a special ocassion we recieve a peice of cake at the library.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "receive",
+      "piece",
+      "occasion"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the rest of the sentence is still there",
+     "w": 1,
+     "has": [
+      "special",
+      "cake"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "recieve",
+      "peice",
+      "ocassion"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "On a special occasion we receive a piece of cake at the library."
+    }
+   ],
+   "plain": "The spelling in this sentence looks off to me, and I only need the fixed sentence back: \"On a special ocassion we recieve a peice of cake at the library.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-29T16:01",
+   "block": "sort-list",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "storyteller",
+   "intent": "The user wants the titles on one of their lists put in alphabetical order, A to Z. Nothing is to be added or removed. They refer to the file movies-and-shows.md.",
+   "include": [
+    "alphabetical",
+    "movies-and-shows.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I can never find anything in there, so sort the titles in movies-and-shows.md into alphabetical order, A to Z, and don't add or drop any.",
+   "skills": [
+    "structure",
+    "files",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "order",
+     "desc": "the items are in alphabetical order",
+     "w": 3,
+     "file": "movies-and-shows.md",
+     "sequence": [
+      "documentary about glaciers",
+      "documentary about street food",
+      "drama about a border town",
+      "drama about a lottery winner",
+      "series about a newsroom",
+      "series about a vet clinic"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the header is kept",
+     "w": 2,
+     "guard": true,
+     "file": "movies-and-shows.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item was lost or written twice",
+     "w": 3,
+     "guard": true,
+     "file": "movies-and-shows.md",
+     "has": [
+      [
+       "documentary about glaciers",
+       "documentary about street food",
+       "drama about a border town",
+       "drama about a lottery winner",
+       "series about a newsroom",
+       "series about a vet clinic"
+      ]
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "movies-and-shows.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "call": "read movies-and-shows.md"
+    },
+    {
+     "call": "replace movies-and-shows.md 4-9",
+     "body": "1. documentary about glaciers\n2. documentary about street food\n3. drama about a border town\n4. drama about a lottery winner\n5. series about a newsroom\n6. series about a vet clinic"
+    },
+    {
+     "echo": "Sorted your movies and shows alphabetically, from documentary about glaciers to series about a vet clinic."
+    }
+   ],
+   "plain": "Please sort the titles in movies-and-shows.md alphabetically.",
+   "worded": true
+  }
+ ]
+}

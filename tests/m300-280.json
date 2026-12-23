@@ -1,0 +1,111 @@
+{
+ "id": "m300-280",
+ "seed": 853894319,
+ "now": "2027-08-03T09:01",
+ "plan": {
+  "trap": "case-mismatch",
+  "voice": "indirect-polite",
+  "start_files": 13,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "errands",
+   "home-reference",
+   "medication",
+   "packing",
+   "projects",
+   "reading-list",
+   "recipes",
+   "sleep",
+   "symptoms",
+   "tech-setup",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2027-08-04 6:15 PM: early dismissal day\n- 2027-08-05 4:05 PM: meeting at work\n- 2027-08-06 8:10 AM: stop at the clinic\n- 2027-08-11 1:55 PM: early pickup for the kids\n- 2027-08-14 6:35 PM: walk with a neighbor\n- 2027-08-17 3:45 PM: errands in town\n- 2027-08-17 6:50 PM: follow-up visit\n- 2027-08-18 9:20 AM: staff lunch\n- 2027-08-21 5:55 PM: phone call with the school\n- 2027-08-24 4:55 PM: grocery pickup window\n- 2027-08-29 8:25 AM: playdate at the park\n- 2027-09-01 8:20 AM: friend coming over\n- 2027-09-02 1:55 PM: carpool turn\n- 2027-09-07 8:55 AM: early dismissal day\n- 2027-09-12 11:30 AM: meetup at the gym",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n- 2027-05-21 1:20 PM: minor garage labor, $31.50\n- 2027-05-22 10:30 AM: coin vacuum at the station, $480.50\n- 2027-05-23 9:00 AM: fill-up at night, $12.00\n- 2027-05-24 1:45 PM: gas at the warehouse club, $812.50\n- 2027-05-24 6:45 PM: quick check at the garage, $264.50\n- 2027-05-24 10:25 PM: gas for the borrowed truck, $717.50\n- 2027-05-26 3:40 PM: top-up before the trip, $873.50\n- 2027-05-27 4:05 PM: gas on payday, $380.50\n- 2027-05-28 7:50 AM: quick check at the garage, $255.50\n- 2027-05-28 12:05 PM: gas before the commute, $274.50\n- 2027-05-28 1:20 PM: fill-up near the highway, $293.50\n- 2027-05-29 1:45 PM: gas in the rain, $637.00\n- 2027-05-29 4:00 PM: gas on the way to work, $702.50\n- 2027-05-29 4:50 PM: gas at the corner station, $863.50\n- 2027-05-29 7:10 PM: fuses and odds and ends, $517.50\n- 2027-05-30 11:35 AM: ice scraper and air freshener, $815.00\n- 2027-05-30 12:45 PM: fluids topped up at home, $620.00\n- 2027-05-30 10:20 PM: gas before the ferry, $590.00\n- 2027-05-31 6:50 AM: few gallons to get home, $427.50\n- 2027-05-31 5:30 PM: fill-up in the next town over, $192.00\n- 2027-06-01 4:50 PM: fill-up at night, $34.50\n- 2027-06-02 9:45 AM: gas on the way to work, $439.50\n- 2027-06-03 8:20 AM: fill-up with prices up again, $630.50\n- 2027-06-03 7:05 PM: cheap gas out by the county road, $181.50\n- 2027-06-04 9:15 AM: small part ordered online, $82.50\n- 2027-06-05 2:35 PM: fuses and odds and ends, $685.00\n- 2027-06-06 5:10 PM: minor garage labor, $731.50\n- 2027-06-07 2:10 PM: fill-up at night, $213.00\n- 2027-06-08 6:30 AM: gas, $330.50\n- 2027-06-08 9:15 AM: gas on payday, $830.50\n- 2027-06-08 6:40 PM: gas paid inside, $430.50\n- 2027-06-09 6:25 AM: shop visit for small stuff, $648.00\n- 2027-06-09 6:55 AM: fill-up at the rest area, $822.50\n- 2027-06-09 12:10 PM: gas for the errands, $161.50\n- 2027-06-09 10:10 PM: few gallons to get home, $18.50\n- 2027-06-11 2:50 PM: cheap gas out by the county road, $675.00\n- 2027-06-13 7:45 PM: gas before the commute, $674.00\n- 2027-06-14 9:30 AM: fill-up across the state line, $154.50\n- 2027-06-14 10:50 AM: fill-up on the way back, $693.00\n- 2027-06-14 12:20 PM: few gallons to get home, $659.00\n- 2027-06-14 12:55 PM: gas and a squeegee, $725.00\n- 2027-06-16 8:50 PM: shop visit for small stuff, $780.00\n- 2027-06-17 5:20 PM: fill-up at the usual station, $516.50\n- 2027-06-18 3:40 PM: ice scraper and air freshener, $854.00\n- 2027-06-18 6:35 PM: misc parts from the auto store, $119.00\n- 2027-06-19 7:25 PM: gas on payday, $149.00\n- 2027-06-20 9:35 AM: fill-up on the way back, $70.50\n- 2027-06-20 1:45 PM: gas near the airport, $730.00\n- 2027-06-20 7:45 PM: fuses and odds and ends, $629.50\n- 2027-06-21 7:20 PM: fill-up at the rest area, $593.00\n- 2027-06-22 7:10 AM: gas paid inside, $853.50\n- 2027-06-22 7:45 AM: fill-up at the rest area, $834.50\n- 2027-06-22 1:40 PM: misc parts from the auto store, $481.50\n- 2027-06-23 10:05 PM: fill-up before the holiday, $873.50\n- 2027-06-24 8:20 AM: gas paid inside, $461.00\n- 2027-06-24 12:35 PM: gas, $893.00\n- 2027-06-24 1:05 PM: tank filled at the grocery station, $275.00\n- 2027-06-24 1:30 PM: fill-up before the holiday, $773.50\n- 2027-06-26 6:45 AM: gas on payday, $399.50\n- 2027-06-26 4:30 PM: fill-up before the holiday, $526.50\n- 2027-06-26 4:50 PM: gas before the ferry, $742.50\n- 2027-06-26 7:50 PM: coin vacuum at the station, $337.00\n- 2027-06-26 8:15 PM: gas on payday, $249.00\n- 2027-06-27 2:35 PM: fill-up, $78.50\n- 2027-06-27 6:10 PM: gas before the ferry, $770.00\n- 2027-06-27 7:25 PM: fill-up before the holiday, $486.00\n- 2027-06-28 6:15 AM: gas for the errands, $712.50\n- 2027-06-29 6:10 PM: minor garage labor, $406.50\n- 2027-07-01 7:25 AM: gas for the errands, $759.00\n- 2027-07-01 12:05 PM: fill-up at the usual station, $131.50\n- 2027-07-01 4:50 PM: gas after the weekend drive, $525.00\n- 2027-07-01 8:55 PM: gas at the corner station, $164.50\n- 2027-07-02 1:35 PM: gas at the slow pump, $512.00\n- 2027-07-02 5:05 PM: gas paid inside, $308.50\n- 2027-07-02 5:20 PM: gas paid inside, $245.00\n- 2027-07-03 6:40 AM: fill-up with prices up again, $725.50\n- 2027-07-04 10:25 AM: gas before the commute, $272.00\n- 2027-07-05 8:00 AM: gas near the airport, $385.50\n- 2027-07-06 1:55 PM: gas on the reservation, $658.00\n- 2027-07-06 10:05 PM: fill-up across the state line, $759.00\n- 2027-07-07 10:15 AM: minor garage labor, $435.00\n- 2027-07-07 6:35 PM: fill-up in the next town over, $761.50\n- 2027-07-08 8:55 PM: few gallons to get home, $361.00\n- 2027-07-09 12:05 PM: gas before the ferry, $516.00\n- 2027-07-10 9:05 PM: gas for the errands, $69.00\n- 2027-07-11 8:15 AM: fill-up at night, $784.50\n- 2027-07-11 12:10 PM: full tank for the week, $198.00\n- 2027-07-11 12:20 PM: gas on the way to work, $255.00\n- 2027-07-12 3:30 PM: gas for the borrowed truck, $201.00\n- 2027-07-13 9:05 AM: gas before the commute, $517.50\n- 2027-07-13 9:40 PM: shop rags and hand cleaner, $751.00\n- 2027-07-14 8:35 AM: gas at the corner station, $542.00\n- 2027-07-14 11:10 AM: gas with the rewards discount, $491.00\n- 2027-07-15 12:20 PM: misc parts from the auto store, $346.50\n- 2027-07-15 3:10 PM: gas on the way to work, $297.50\n- 2027-07-16 11:40 AM: few gallons to get home, $209.00\n- 2027-07-16 3:05 PM: gas with the rewards discount, $278.00\n- 2027-07-17 7:20 AM: fill-up at the usual station, $101.00\n- 2027-07-18 10:55 AM: ice scraper and air freshener, $709.50\n- 2027-07-18 1:10 PM: fill-up with prices up again, $403.50\n- 2027-07-19 6:00 AM: tank filled at the grocery station, $823.00\n- 2027-07-19 7:30 AM: small part ordered online, $728.00\n- 2027-07-21 2:20 PM: gas before the commute, $200.00\n- 2027-07-21 4:15 PM: cheap gas out by the county road, $785.50\n- 2027-07-21 7:25 PM: gas at the slow pump, $704.50\n- 2027-07-21 10:10 PM: misc parts from the auto store, $509.50\n- 2027-07-22 3:55 PM: minor garage labor, $503.50\n- 2027-07-23 10:50 AM: gas at the corner station, $246.50\n- 2027-07-23 3:25 PM: fill-up in the next town over, $607.50\n- 2027-07-23 8:25 PM: ice scraper and air freshener, $508.00\n- 2027-07-24 10:55 AM: fill-up at dawn, $486.50\n- 2027-07-24 5:15 PM: coin vacuum at the station, $664.00\n- 2027-07-24 9:40 PM: gas at the corner station, $68.00\n- 2027-07-26 5:05 PM: full tank for the week, $712.50\n- 2027-07-28 6:55 AM: fill-up on the way back, $57.50\n- 2027-07-29 4:50 PM: gas with the rewards discount, $489.50\n- 2027-07-30 8:50 AM: ice scraper and air freshener, $539.50\n- 2027-07-31 1:00 PM: fill-up at night, $171.00\n- 2027-08-01 4:15 PM: fluids topped up at home, $266.00\n- 2027-08-02 9:00 AM: fill-up at dawn, $598.50\n- 2027-08-03 6:03 AM: spark plugs, $761.00\n- 2027-08-03 6:17 AM: horn relay, $838.50\n- 2027-08-03 7:36 AM: cracked mirror glass, $751.00",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n- wild rice hotdish\n  - Batch cost: $19.50\n  - Pairs with: sweet iced tea\n  - Secret ingredient: soy sauce\n  - Occasion: Fourth of July cookout\n- strawberry rhubarb jam\n  - Batch cost: $7.00\n  - Secret ingredient: maple syrup\n- sweet potato pie\n  - Source: neighbor from across the hall\n  - Last made: 2026-01-24\n- falafel wraps\n  - Source: community center workshop\n  - Occasion: Easter brunch\n- coconut curry\n  - Source: newspaper holiday insert\n  - Occasion: Diwali\n  - Batch cost: $74.95\n- clam linguine\n  - Pairs with: apple cider\n  - Secret ingredient: lard\n  - Occasion: harvest supper\n- granola\n  - Cookware: saucepan with a lid\n  - Batch cost: $171.50\n  - Serves: 10\n  - Secret ingredient: smoked paprika\n- minestrone\n  - Batch cost: $66.00\n  - Source: college roommate\n  - Pairs with: sparkling water with lemon\n  - Serves: 12\n- oxtail stew\n  - Source: scout troop handout\n  - Secret ingredient: sesame oil\n  - Occasion: Lunar New Year\n- split pea soup\n  - Serves: 3\n  - Cookware: double boiler\n  - Source: firehouse fundraiser booklet",
+  "home-projects.md": "# Home Projects\nProjects around the house and where each one stands.\n\n## Halloween yard display\n- Materials from: marine dock\n- Started: 2026-03-23\n- Next step: price out the cheaper option\n\n## cedar trunk refurbish\n- Helper: kid next door for yard labor\n- Target date: 2028-05-19\n- Spent so far: $12.50\n- Tool needed: floor jack\n\n## mower blade sharpening\n- Next step: clear out the work area\n- Spent so far: $100.50\n- Tool needed: flatbed scanner",
+  "it-notes.md": "# IT Notes\nWhat I need to remember about my own tech setup.\n\nCharging station: Nightstand, three-port brick\nTripod: Hall closet floor\nSpare cables: Shoebox on the office shelf\nKeyboard layout: US English\nScreen protector: Tempered glass, replaced in spring\nLaptop lid: Closing it puts the machine to sleep\nRingtone: Default chime, vibrate at work\nOld phone: Wiped and kept in the drawer",
+  "library-holds.md": "# Library holds\nBooks to request from the library.\n\n1. book about coral reefs\n2. guide to knitting sweaters\n3. novel about a high school marching band\n4. guide to canning tomatoes\n5. cookbook of holiday cookies",
+  "meds.md": "# Meds\nMedications and supplements as I take them.\n\n- 2027-07-30 4:00 PM: usual dose and nothing new\n- 2027-07-30 5:30 PM: afternoon dose\n- 2027-07-31 6:35 AM: regular prescription in the morning\n- 2027-08-01 9:20 PM: everything taken on time\n- 2027-08-02 6:50 PM: dose after brushing teeth",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend.\n\n- [ ] buy dish soap\n- [ ] pick up Sunday donuts\n- [x] grab coffee beans\n- [ ] pick up ice cream\n- [ ] buy tape and boxes\n- [ ] buy cat litter\n- [ ] buy greeting cards\n- [x] pick up bagels\n- [ ] get duct tape",
+  "sleep-tracker.md": "# Sleep tracker\nHours slept and what the night was like.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2027-07-23 | up too late again | 5.0 |\n| 2027-07-23 | up too late again | 6.0 |\n| 2027-07-25 | lights out on time | 6.0 |\n| 2027-07-27 | slow to fall asleep | 4.5 |\n| 2027-07-27 | lights out on time | 9.5 |\n| 2027-07-27 | some dreams I do not remember | 9.5 |\n| 2027-07-29 | late bedtime | 9.0 |\n| 2027-07-31 | bit short on sleep | 9.5 |\n| 2027-08-01 | usual bedtime | 4.5 |\n| 2027-08-01 | short night and a long day | 5.5 |\n| 2027-08-02 | rough start but fine after | 9.0 |\n| 2027-08-02 | up too late again | 10.0 |\n| 2027-08-02 | usual bedtime | 9.5 |\n| 2027-08-02 | straight through until morning | 5.5 |",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n- 2027-07-25 6:30 AM: general malaise\n- 2027-07-25 3:00 PM: felt better outdoors\n- 2027-07-26 10:20 AM: settled down overnight\n- 2027-07-28 6:05 AM: weak and tired\n- 2027-07-28 7:20 PM: worse after sitting\n- 2027-07-28 9:05 PM: better after water\n- 2027-07-30 7:55 PM: rough morning\n- 2027-07-30 9:45 PM: mild all afternoon\n- 2027-07-30 10:25 PM: mild all afternoon\n- 2027-07-31 6:15 AM: eased after resting\n- 2027-07-31 8:20 AM: nothing major\n- 2027-08-02 10:25 AM: on and off all day\n- 2027-08-02 9:00 PM: vague unease",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n1. sweatshirt\n2. toothpaste\n3. snacks for the drive\n4. antacids\n5. phrasebook\n6. picnic blanket\n7. wristwatch\n8. itinerary\n9. windbreaker\n10. flying disc\n11. wet wipes\n12. tissues",
+  "watch-list.md": "# Watch list\nMovies and shows to watch.\n\n- [ ] thriller about a stolen painting\n- [ ] comedy about summer lifeguards\n- [ ] show about cabin builders\n- [x] movie about a kite festival\n- [ ] comedy about a bad vacation\n- [ ] film about a blizzard\n- [ ] musical set in a roller rink\n- [ ] documentary about hot air balloons\n- [ ] drama about a fishing boat crew\n- [x] comedy about neighbors feuding\n- [x] documentary about skateboarding\n- [ ] animated movie about a brave mouse",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\n**Board games**\nLiving room cabinet\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Iron and board**\nLaundry room behind the door\n\n**Bird seed**\nMetal can in the garage\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Grill propane**\nSpare tank beside the shed\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Wrapping paper**\nUnder the guest bed\n\n**Dog leash**\nEntryway bench\n\n**Vacuum bags**\nType C, hall closet\n\n**Umbrellas**\nStand by the front door\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Paper towels**\nPantry, top shelf\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Garden tools**\nShed, pegboard on the right"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-03T09:01",
+   "block": "total-day",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "indirect-polite",
+   "intent": "The user asks for today's total cost: the numbers of all of today's car expenses, added up. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "2350.5",
+    "car-costs.md"
+   ],
+   "fixed": false,
+   "text": "I must say the sunset this evening was quite something, all pink and gold over the rooftops. Oh, and if it is not too much trouble, I would be so grateful to know what the car has cost me in total today.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's total, 2350.50",
+     "w": 3,
+     "has": [
+      [
+       "2350.50",
+       "2350.5"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-08-03"
+    },
+    {
+     "call": "calc 761.00 + 838.50 + 751.00"
+    },
+    {
+     "echo": "Today's total in your car costs is $2350.50, from 3 car expenses."
+    }
+   ],
+   "plain": "What's my total cost for today?",
+   "worded": true
+  }
+ ]
+}

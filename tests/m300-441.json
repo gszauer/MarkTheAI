@@ -1,0 +1,80 @@
+{
+ "id": "m300-441",
+ "now": "2027-01-24T11:06",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "kcal",
+   "asked": "calories"
+  },
+  "person": "a ferry deckhand on an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "rowing-log.md": "# Rec hall log\nThis is where I keep the calorie numbers from my workouts at the island rec hall.\n\n- 2027-01-05: Rowing before the first ferry, 132 kcal\n- 2027-01-07: Rowing after my shift, 168 kcal\n- 2027-01-09: Left my wool hat in the crew room\n- 2027-01-11: Rowing on my day off, 205 kcal\n- 2027-01-14: Rowing while my soup was on the stove at home, 146 kcal\n- 2027-01-16: Took Mum's library books back\n- 2027-01-19: Rowing after the last ferry tied up, 184 kcal\n- 2027-01-23: Rowing before breakfast, 157 kcal",
+  "birthday-supper.md": "# Mum's birthday supper\nThings to sort out for Mum's supper at my place on Alder Island.\n\n- Ask Elsie if she can bring her apple cake.\n- Pick up smoked haddock from Niall at the harbour shop.\n- Put the blue tablecloth out before Mum gets here.\n- Bring the spare chairs down from the loft."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-24T11:06",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How many calories have I burned rowing so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 992 calories",
+     "w": 3,
+     "has": [
+      [
+       "992"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search rowing"
+    },
+    {
+     "call": "calc 132 + 168 + 205 + 146 + 184 + 157"
+    },
+    {
+     "echo": "992 calories so far."
+    }
+   ]
+  }
+ ]
+}

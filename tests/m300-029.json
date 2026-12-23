@@ -1,0 +1,275 @@
+{
+ "id": "m300-029",
+ "seed": 1800106729,
+ "now": "2027-07-04T09:48",
+ "plan": {
+  "trap": "none",
+  "voice": "upbeat",
+  "start_files": 0,
+  "length": 250,
+  "n_steps": 4,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-04T09:48",
+   "block": "to-bullets",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "upbeat",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"Ahead of the inspection the staff has to tune the piano and on top of that pick up the banners and also schedule the janitors and somewhere in there lock up the tool shed\"",
+   "include": [
+    "Ahead of the inspection the staff has to tune the piano and on top of that pick up the banners and also schedule the janitors and somewhere in there lock up the tool shed"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Wow, this sentence in my message to the staff just runs on forever, and bullet points, one per thing to do, would look so much tidier! \"Ahead of the inspection the staff has to tune the piano and on top of that pick up the banners and also schedule the janitors and somewhere in there lock up the tool shed\"",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: tune the piano",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*piano"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: pick up the banners",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*banners"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: schedule the janitors",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*janitors"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: lock up the tool shed",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*shed"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Tune the piano\n- Pick up the banners\n- Schedule the janitors\n- Lock up the tool shed"
+    }
+   ],
+   "plain": "This sentence in my draft is one long ramble, and a list would read better: \"Ahead of the inspection the staff has to tune the piano and on top of that pick up the banners and also schedule the janitors and somewhere in there lock up the tool shed\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-04T10:58",
+   "block": "rewrite-polite",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "upbeat",
+   "intent": "The user is about to send this sentence to their coworker and wants it reworded to be more polite, with the same meaning. The sentence, word for word: \"You forgot the attachment again.\"",
+   "include": [
+    "You forgot the attachment again."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Yikes, I'm about to send this to my coworker and it comes across way harsher than I mean it! \"You forgot the attachment again.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses a polite form",
+     "w": 3,
+     "re": "\\b(please|could|would|kindly|mind|appreciate|grateful|thank|may i|sorry|excuse me|when you (get|have) a (chance|moment|minute)|if (it is|it's|that is|that's) (ok|okay|possible)|at your (earliest )?convenience|be able to)"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply is a full sentence",
+     "w": 1,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "the blunt sentence is not handed back unchanged",
+     "w": 2,
+     "guard": true,
+     "not_re": "^\\W*You\\ forgot\\ the\\ attachment\\ again\\W*$"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The attachment did not come through. Could you please send it again?"
+    }
+   ],
+   "plain": "I am about to send this to my coworker and it sounds rude to me: \"You forgot the attachment again.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-04T11:14",
+   "block": "small-talk",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "upbeat",
+   "intent": "The user makes a passing remark about a crossword clue they finally got. It is small talk. They ask for nothing, mention nothing they would want kept, and do not ask a question about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "The sun is absolutely pouring through the window this morning! I've been stuck on one crossword clue for ages and it finally clicked, which felt amazing. Now there's a silly old sitcom on and I'm just enjoying the quiet.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Ha, I know what you mean."
+    }
+   ],
+   "plain": "Just noticing a crossword clue they finally got.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-04T12:20",
+   "block": "date-no-files",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "upbeat",
+   "intent": "The user asks for the date that fell 19 days before last Friday (the most recent Friday before today). No file is involved, and nothing is to be saved.",
+   "include": [
+    "Friday",
+    [
+     "19 days",
+     "nineteen days"
+    ]
+   ],
+   "avoid": [
+    "2027-06-13",
+    "June 13",
+    "2027-07-02",
+    "July 2"
+   ],
+   "fixed": false,
+   "text": "Ha, I've completely lost count of what the date was 19 days before last Friday!",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the date, 2027-06-13",
+     "w": 3,
+     "has": [
+      [
+       "2027-06-13",
+       "June 13",
+       "Jun 13",
+       "Jun. 13",
+       "13 June",
+       "6/13",
+       "13th of June",
+       "13th June",
+       "13th of Jun"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Fri"
+    },
+    {
+     "call": "date 2027-07-02 - 19 days"
+    },
+    {
+     "echo": "That is Sunday, 2027-06-13."
+    }
+   ],
+   "plain": "What was the date 19 days before last Friday?",
+   "worded": true
+  }
+ ]
+}

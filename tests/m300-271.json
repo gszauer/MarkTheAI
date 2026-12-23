@@ -1,0 +1,107 @@
+{
+ "id": "m300-271",
+ "seed": 352038727,
+ "now": "2027-06-26T21:00",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "formal",
+  "start_files": 4,
+  "length": 3,
+  "n_steps": 1,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "running",
+   "tech-setup",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2027-06-27 12:45 PM: early school pickup\n- 2027-06-28 12:25 PM: early pickup for the kids\n- 2027-06-28 2:30 PM: friend coming over\n- 2027-07-03 2:45 PM: game night at home\n- 2027-07-08 4:45 PM: meetup at the gym\n- 2027-07-10 8:45 AM: carpool turn\n- 2027-07-10 10:30 AM: reminder to confirm the time\n- 2027-07-11 9:25 AM: walkthrough with the contractor\n- 2027-07-16 9:40 AM: visit with the neighbors\n- 2027-07-18 8:10 AM: walkthrough with the contractor\n- 2027-07-19 12:00 PM: rescheduled standing meeting\n- 2027-07-19 5:15 PM: short call with the landlord\n- 2027-07-20 6:20 PM: playdate at the park\n- 2027-07-23 2:30 PM: prescription pickup\n- 2027-07-26 2:40 PM: call with mom\n- 2027-07-28 11:20 AM: short call with the landlord\n- 2027-07-30 3:00 PM: early pickup for the kids\n- 2027-07-31 6:55 PM: staff lunch\n- 2027-08-03 9:25 AM: early pickup for the kids\n- 2027-08-03 4:20 PM: meeting at work\n- 2027-08-03 6:00 PM: reminder to confirm the time\n- 2027-08-03 6:05 PM: rescheduled standing meeting\n- 2027-08-04 8:15 AM: game night at home",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.",
+  "road-work.md": "# Road work\nRecord of each run and its distance.\n\n- 2027-06-23 1:50 PM: jog in the drizzle, 13.0 mi\n- 2027-06-23 4:50 PM: slow run on tired legs, 5.5 mi\n- 2027-06-23 8:00 PM: rest-day whim run, 11.0 mi\n- 2027-06-24 12:25 PM: evening jog in the park, 8.0 mi\n- 2027-06-24 1:05 PM: early run with deer sightings, 2.5 mi\n- 2027-06-24 1:20 PM: run with a friend, 5.5 mi\n- 2027-06-24 3:15 PM: jog while the kids napped, 11.5 mi\n- 2027-06-25 6:40 PM: cold morning run, 6.5 mi",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n- [x] pull weeds\n- [ ] make dinner reservation\n- [x] mow lawn\n- [ ] balance checkbook\n- [ ] read one chapter\n- [x] pay rent\n- [ ] take vitamins\n- [ ] refill soap dispensers\n- [x] empty vacuum canister\n- [ ] sweep porch\n- [ ] clean out car trunk\n- [ ] plan weekly meals\n- [x] charge camera battery\n- [x] water houseplants\n- [ ] pack gym bag\n- [ ] tidy desk\n- [x] wash bath towels\n- [ ] review calendar for next week\n- [ ] pay water bill"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-26T21:00",
+   "block": "add-reference",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "formal",
+   "intent": "The user gives a piece of reference information to keep in the right file, which the message does not name or describe. The label is \"Bedtime lock\" and the answer is \"9:30 on the children's devices\".",
+   "include": [
+    "Bedtime lock",
+    "9:30 on the children's devices"
+   ],
+   "avoid": [
+    "gadgets.md"
+   ],
+   "fixed": false,
+   "text": "I thought you should know that the Bedtime lock is 9:30 on the children's devices.",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "gadgets.md",
+     "has": [
+      "9:30"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of gadgets.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "gadgets.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gadgets.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "line",
+     "desc": "the answer sits under its label",
+     "w": 2,
+     "file": "gadgets.md",
+     "has": [
+      "9:30"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "append gadgets.md",
+     "body": "\n**Bedtime lock**\n9:30 on the children's devices"
+    },
+    {
+     "echo": "Saved to your gadgets: Bedtime lock: 9:30 on the children's devices."
+    }
+   ],
+   "plain": "For future reference: Bedtime lock: 9:30 on the children's devices.",
+   "worded": true
+  }
+ ]
+}

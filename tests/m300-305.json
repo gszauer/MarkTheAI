@@ -1,0 +1,127 @@
+{
+ "id": "m300-305",
+ "seed": 2116826628,
+ "now": "2026-10-05T15:18",
+ "plan": {
+  "trap": "case-mismatch",
+  "voice": "formal",
+  "start_files": 2,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "home-repairs",
+   "reading-list"
+  ]
+ },
+ "files": {
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n- [x] 2026-11-12: replace worn doormat\n- [ ] 2026-10-24: tighten loose coat rack\n- [x] 2026-11-05: pressure wash walkway\n- [ ] 2026-11-14: repaint trim in nursery\n- [ ] 2026-10-24: replace cracked flowerpot\n- [ ] 2026-10-30: touch up wall paint in den\n- [ ] 2026-11-09: replace shower curtain rod\n- [ ] 2026-10-24: reglue loose wallpaper seam\n- [x] 2026-10-31: organize tool bench\n- [x] 2026-11-13: replace cracked soap dish\n- [ ] 2026-10-28: repaint rusty handrail\n- [ ] 2026-10-07: mount fire extinguisher in kitchen\n- [ ] 2026-10-22: stain picnic table\n- [x] 2026-10-10: pull weeds along foundation\n- [ ] 2026-10-27: sharpen mower blade\n- [ ] 2026-10-24: replace deadbolt on front door",
+  "next-reads.md": "# Next reads\nWhat to read after the current book.\n\n## Fiction\n- [ ] book on learning to sail\n- [ ] story collection about night-shift workers\n- [ ] history of American barns\n\n## How-to\n- [ ] book about honeybee decline\n- [x] book on the geology of canyons\n- [ ] book on training for a triathlon\n\n## Science\n- [ ] essay collection on fatherhood\n- [x] introduction to chess openings\n- [ ] science book about volcanoes\n\n## History\n- [ ] novel about a traveling circus\n- [ ] book about coral reefs\n- [x] book about glaciers"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-05T15:18",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "formal",
+   "intent": "The user wants line 19 of a file to say something else: \"clean and repair downspout\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file fix-it.md.",
+   "include": [
+    "19",
+    "downspout",
+    "fix-it.md"
+   ],
+   "avoid": [
+    "deadbolt"
+   ],
+   "fixed": false,
+   "text": "Please change the wording on line 19 of fix-it.md to \u201cclean and repair downspout\u201d. Leave any check mark, date, or number on that line unchanged.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "fix-it.md",
+     "has": [
+      "downspout",
+      "2026-10-24"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "fix-it.md",
+     "item": [
+      "downspout"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "fix-it.md",
+     "has": [
+      "deadbolt"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of fix-it.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "fix-it.md",
+     "drop": [
+      [
+       "deadbolt"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "fix-it.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read fix-it.md 19-19"
+    },
+    {
+     "call": "replace fix-it.md 19-19",
+     "body": "- [ ] 2026-10-24: clean and repair downspout"
+    },
+    {
+     "echo": "Line 19 of fix-it.md now says clean and repair downspout. It said replace deadbolt on front door."
+    }
+   ],
+   "plain": "Change line 19 of fix-it.md to say clean and repair downspout.",
+   "worded": true
+  }
+ ]
+}

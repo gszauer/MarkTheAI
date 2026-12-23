@@ -1,0 +1,84 @@
+{
+ "id": "m300-417",
+ "now": "2027-03-26T17:51",
+ "plan": {
+  "edition": 3,
+  "kind": "absent",
+  "person": "a florist above her shop",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "above-the-shop.md": "# Above the shop\nThings to sort out in my place above Moss & Marigold.\n\n- The blue door beside the shop window is mine; the bell says Nina Bell.\n- 2027-03-29 at 8:15 AM: Dale is coming to fix the sash cord in my bedroom.\n- Leave the little landing clear so Dale can get his ladder up.\n- The spare key for the blue door is with Jo at the bakery next door.",
+  "shop-diary.md": "# Shop diary\nBookings and jobs for the next few days at Moss & Marigold.\n\n- 2027-03-26 at 4:30 PM: Priya is picking up the yellow tulips for her mum.\n- 2027-03-27 at 7:45 AM: Ellis is coming to look at the flower fridge before we open.\n- 2027-03-30 at 10:00 AM: Meg from the café is coming in to pick bud vases for her tables.\n- Put Ellis's invoice in the green folder under the till."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-26T17:51",
+   "block": "find-absent",
+   "level": 2,
+   "text": "what date is my boiler service booked for? the one upstairs where i live",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|not|none|nothing|never|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b)"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 2,
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|probably|i['’]?d say|usually|typically|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning before giving up",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search boiler"
+    },
+    {
+     "call": "find the date of the upstairs boiler service"
+    },
+    {
+     "echo": "That isn't in your notes."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "absent",
+  "answer_line": null,
+  "question_word": null,
+  "search_word": null,
+  "note_word": null,
+  "phrase": "the date of the upstairs boiler service"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "id": "m300-513",
+ "now": "2030-03-13T19:00",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "s_rename"
+  ],
+  "person": "Gus, a architect living in a terraced house in a northern city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "mabels-birthday.md": "# Mabel’s eighth birthday\nPlans for Mabel’s cardboard city party at our terrace in Sheffield on 2030-03-16.\n\n## Before Saturday\n- Bring home the offcuts from the model cupboard at work\n- Ask Nisha next door if we can borrow her folding table\n\n## Cardboard city\n- Mabel wants a tram stop with a cake shop on top\n- Draw the tram tracks on the back of the old kitchen plans\n- Keep the front step clear for parents at pickup\n\n## Food\n- Put the candles on the lemon cake just before tea\n- Set aside a plate of plain crisps for Eli",
+  "back-door-draught.md": "# Back door draught\nNotes from checking where the cold gets in by the kitchen door.\n\n- Coldest at the bottom corner by the latch\n- Old brush strip has split at one end\n- Take the strip to the ironmonger on Abbeydale Road\n- Leave the little brass hook where it is"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2030-03-13T19:00",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On Mabel’s birthday page, can you rename Food to Cake and crisps?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "## Cake and crisps: there",
+     "w": 3,
+     "file": "mabels-birthday.md",
+     "re": "^\\s*#{1,3}\\s*Cake\\ and\\ crisps\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "## Food: no longer there",
+     "w": 3,
+     "file": "mabels-birthday.md",
+     "re": "^\\s*#{1,3}\\s*Food\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "mabels-birthday.md has 7 list and table lines",
+     "w": 2,
+     "file": "mabels-birthday.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 7,
+     "max": 7,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "mabels-birthday.md",
+     "patterns": [
+      "^\\s*#{1,3}\\s*Before\\ Saturday\\s*$",
+      "^\\s*[-*+]\\s+Bring\\ home\\ the\\ offcuts\\ from\\ the\\ model\\ cupboard\\ at\\ work\\s*$",
+      "^\\s*[-*+]\\s+Ask\\ Nisha\\ next\\ door\\ if\\ we\\ can\\ borrow\\ her\\ folding\\ table\\s*$",
+      "^\\s*#{1,3}\\s*Cardboard\\ city\\s*$",
+      "^\\s*[-*+]\\s+Mabel\\ wants\\ a\\ tram\\ stop\\ with\\ a\\ cake\\ shop\\ on\\ top\\s*$",
+      "^\\s*[-*+]\\s+Draw\\ the\\ tram\\ tracks\\ on\\ the\\ back\\ of\\ the\\ old\\ kitchen\\ plans\\s*$",
+      "^\\s*[-*+]\\s+Keep\\ the\\ front\\ step\\ clear\\ for\\ parents\\ at\\ pickup\\s*$",
+      "^\\s*#{1,3}\\s*Cake\\ and\\ crisps\\s*$",
+      "^\\s*[-*+]\\s+Put\\ the\\ candles\\ on\\ the\\ lemon\\ cake\\ just\\ before\\ tea\\s*$",
+      "^\\s*[-*+]\\s+Set\\ aside\\ a\\ plate\\ of\\ plain\\ crisps\\ for\\ Eli\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "mabels-birthday.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read mabels-birthday.md"
+    },
+    {
+     "call": "replace mabels-birthday.md 13-13",
+     "body": "## Cake and crisps"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

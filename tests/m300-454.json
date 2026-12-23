@@ -1,0 +1,84 @@
+{
+ "id": "m300-454",
+ "now": "2027-04-03T08:47",
+ "plan": {
+  "edition": 4,
+  "kind": "mixed",
+  "units": {
+   "worth": {
+    "m": 1,
+    "km": 1000
+   },
+   "asked": "metres"
+  },
+  "person": "a librarian in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "towpath-walks.md": "# Lunchtime walks\nI jot down how far I walk when I slip out of the Saïd library at lunch.\n\n- 2027-03-18: 850 m on the towpath towards Jericho.\n- 2027-03-19: 1.2 km on the towpath with Nisha from the desk.\n- 2027-03-22: Ate my sandwich in the staff kitchen because of the hail.\n- 2027-03-24: 600 m on the towpath before my desk shift.\n- 2027-03-26: 1.6 km on the towpath, back past the station.\n- 2027-03-29: Took my lunch to the benches by the castle.\n- 2027-03-31: 950 m on the towpath, with a stop to watch the narrowboats.\n- 2027-04-02: 1.4 km on the towpath after the morning library tour.",
+  "supper-for-nisha.md": "# Supper for Nisha\nThings to sort before Nisha comes over for supper on Sunday.\n\n- Get lemons and parsley from the Covered Market.\n- Make the lentil soup before lunch so it has time to sit.\n- Ask Nisha if she still has my copy of Small Things Like These.\n- Put the spare chair by the kitchen window."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-03T08:47",
+   "block": "units-mixed",
+   "level": 2,
+   "text": "How many metres have I walked on the towpath so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 6,600 metres",
+     "w": 3,
+     "has": [
+      [
+       "6,600",
+       "6600"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search towpath"
+    },
+    {
+     "call": "calc 850 + 1.2 * 1000 + 600 + 1.6 * 1000 + 950 + 1.4 * 1000"
+    },
+    {
+     "echo": "6,600 metres so far."
+    }
+   ]
+  }
+ ]
+}

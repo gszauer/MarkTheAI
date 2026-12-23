@@ -1,0 +1,285 @@
+{
+ "id": "m300-341",
+ "seed": 508125577,
+ "now": "2026-09-02T16:28",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 22,
+  "length": 120,
+  "n_steps": 3,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "doctor-questions",
+   "errands",
+   "exercise",
+   "expenses",
+   "home-reference",
+   "home-repairs",
+   "learning-goals",
+   "mood",
+   "music-practice",
+   "packing",
+   "people",
+   "plants",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "running",
+   "sleep",
+   "subscriptions",
+   "to-dos",
+   "trips",
+   "work-log"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n- 2026-08-23 2:15 PM: warm-up and cooldown only, 115 min\n- 2026-08-23 2:25 PM: hill walk with poles, 10 min\n- 2026-08-23 5:50 PM: two walks with the dog, 30 min\n- 2026-08-25 12:40 PM: balance exercises, 35 min\n- 2026-08-25 3:25 PM: hike at the state park, 20 min\n- 2026-08-25 10:15 PM: leaf raking for exercise, 30 min\n- 2026-08-26 11:25 AM: evening walk around the block, 30 min\n- 2026-08-27 8:40 AM: short hike to the overlook, 70 min\n- 2026-08-27 12:15 PM: warm-up and cooldown only, 70 min\n- 2026-08-27 8:15 PM: workout video in the living room, 100 min\n- 2026-08-29 6:55 PM: game of catch in the yard, 105 min\n- 2026-08-31 12:40 PM: low-impact cardio video, 60 min\n- 2026-08-31 8:20 PM: cardio at the gym, 85 min\n- 2026-09-01 8:50 PM: two walks with the dog, 80 min",
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n- Reynaldo\n  - Phone: 555-0104\n  - Met at: old apartment building\n  - Allergic to: wool\n  - Lives in: Mobile, Alabama\n- Rosalia\n  - Favorite food: gumbo\n  - Works as: warehouse supervisor\n- Zelda\n  - Hobby: duck hunting\n  - Met at: recovery group\n- Yvonne\n  - Birthday: June 24\n  - Allergic to: sesame\n- Britta\n  - Met at: graduate seminar\n  - Lives in: Laredo\n- Dalisay\n  - Hobby: sourdough baking\n  - Lives in: Omaha\n  - Phone: 555-0106\n- Keiko\n  - Hobby: tabletop role-playing games\n  - Met at: kids' swim lessons\n- Edmund\n  - Allergic to: codeine\n  - Works as: retired postal carrier\n- Ngoc\n  - Favorite food: jollof rice\n  - Works as: barber\n  - Allergic to: sulfa drugs\n- Quentin\n  - Lives in: Scranton\n  - Birthday: July 15\n  - Phone: 555-0161\n- Rodel\n  - Met at: bowling league\n  - Favorite food: kielbasa\n  - Lives in: Anchorage\n- Mitchell\n  - Allergic to: feathers\n  - Favorite food: collard greens\n  - Works as: middle school band director\n- Jimena\n  - Works as: wildland firefighter\n  - Met at: quilting guild\n  - Hobby: bonsai\n  - Phone: 555-0164\n- Zofia\n  - Met at: neighborhood block party\n  - Allergic to: nickel\n- Theodore\n  - Works as: youth pastor\n  - Favorite food: smoked brisket\n- Zuzana\n  - Hobby: vegetable gardening\n  - Birthday: August 24\n  - Phone: 555-0162\n  - Favorite food: banh mi\n- Stefan\n  - Met at: language exchange meetup\n  - Hobby: thrift store hunting\n- Ananya\n  - Allergic to: eggs\n  - Favorite food: ramen\n- Hiroshi\n  - Favorite food: cornbread\n  - Met at: citizenship class\n- Akira\n  - Allergic to: cilantro\n  - Phone: 555-0146\n  - Favorite food: lamb biryani\n  - Hobby: long-distance cycling",
+  "ask-the-doctor.md": "# Ask the doctor\nQuestions saved up for the doctor.\n\n- [ ] compression socks for long flights\n- [x] new pharmacy address\n- [ ] next appointment date\n- [x] blood donor eligibility\n- [ ] sore calf after flights\n- [x] chapped lips all winter\n- [ ] itchy scalp\n- [ ] twitching eyelid\n- [ ] nausea on car rides\n- [x] ingrown hair bump\n- [x] safe exercise after sixty\n- [ ] sunscreen for sensitive skin\n- [ ] loss of appetite\n- [ ] fish oil supplements\n- [ ] brittle nails\n- [ ] hiccups that last hours",
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-08-20 | reading on my break | 20 |\n| 2026-08-20 | reading on the front stoop | 54 |\n| 2026-08-21 | reading at the campsite | 42 |\n| 2026-08-21 | middle chapters at a good pace | 41 |\n| 2026-08-21 | bit of the current novel | 12 |\n| 2026-08-22 | lunch-hour pages | 82 |\n| 2026-08-24 | reading in the hammock | 56 |\n| 2026-08-26 | introduction and preface | 100 |\n| 2026-08-26 | half a chapter at the laundromat | 74 |\n| 2026-08-26 | dent in the paperback | 84 |\n| 2026-08-26 | return to the book I set down | 103 |\n| 2026-08-26 | rest of the chapter I started | 89 |\n| 2026-08-27 | return to the book I set down | 21 |\n| 2026-08-28 | reread of a favorite part | 6 |\n| 2026-08-28 | few pages before sleep | 61 |\n| 2026-08-29 | reading aloud to the family | 29 |\n| 2026-08-29 | lunch-hour pages | 88 |\n| 2026-08-29 | reading past bedtime | 10 |\n| 2026-08-29 | quick read before the meeting | 27 |\n| 2026-08-30 | return to the book I set down | 41 |\n| 2026-08-30 | late-night pages | 96 |\n| 2026-08-30 | reading under a blanket | 29 |\n| 2026-08-31 | late-night pages | 58 |\n| 2026-09-01 | middle chapters at a good pace | 57 |\n| 2026-09-01 | reading under a blanket | 68 |",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n## falafel wraps\n- Secret ingredient: cocoa nibs\n- Source: slow cooker manual\n\n## dill pickles\n- Last made: 2025-06-16\n- Secret ingredient: dried ancho chile\n\n## elote salad\n- Last made: 2026-04-01\n- Pairs with: braised cabbage\n\n## frybread\n- Pairs with: garlic toast\n- Batch cost: $42.99\n- Last made: 2024-12-07\n\n## split pea soup\n- Cookware: roasting pan with a rack\n- Source: uncle's food truck\n- Serves: 8\n- Occasion: Hanukkah\n\n## wild rice hotdish\n- Occasion: church bake sale\n- Secret ingredient: sherry vinegar\n- Batch cost: $27.49\n\n## carrot cake\n- Batch cost: $144.99\n- Secret ingredient: preserved lemon\n- Source: babysitter from childhood\n- Serves: 9\n\n## pulled jackfruit sandwiches\n- Cookware: stockpot\n- Batch cost: $33.99\n- Last made: 2025-07-18\n\n## deviled eggs\n- Pairs with: pickled red onions\n- Last made: 2026-06-02\n- Cookware: carbon steel wok\n- Occasion: playoff watch party\n\n## minestrone\n- Last made: 2024-10-19\n- Source: friend's wedding shower\n\n## sweet potato pie\n- Pairs with: fresh salsa\n- Serves: 2\n\n## oxtail stew\n- Batch cost: $75.50\n- Occasion: weeknight dinner\n\n## sloppy joes\n- Last made: 2026-06-19\n- Batch cost: $142.00\n- Source: community center workshop\n\n## granola\n- Source: cousin in San Antonio\n- Occasion: Sunday meal prep\n\n## coconut curry\n- Batch cost: $105.00\n- Occasion: sick days\n- Source: county extension pamphlet\n- Pairs with: hot sauce on the side\n\n## chicken and dumplings\n- Serves: 3\n- Last made: 2024-10-04\n- Pairs with: chili crisp\n\n## focaccia\n- Batch cost: $146.95\n- Last made: 2026-06-28\n\n## clam linguine\n- Last made: 2026-01-28\n- Serves: 10\n- Occasion: anniversary dinner\n- Source: farmers market vendor\n\n## tamale pie\n- Last made: 2026-01-02\n- Occasion: late-night cravings\n- Cookware: charcoal grill\n\n## cinnamon rolls\n- Last made: 2025-01-11\n- Occasion: Thanksgiving\n- Source: high school home ec binder\n\n## pierogi filling\n- Secret ingredient: tamarind concentrate\n- Batch cost: $137.49\n\n## huevos rancheros\n- Cookware: glass casserole dish\n- Secret ingredient: star anise\n- Last made: 2026-05-07",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2026-06-13 | filing and paperwork | 7.5 |\n| 2026-06-13 | errands for the office | 0.5 |\n| 2026-06-14 | tool cleanup and put-away | 5.0 |\n| 2026-06-14 | phone calls and messages | 0.5 |\n| 2026-06-15 | prep for the week | 2.5 |\n| 2026-06-15 | filing and paperwork | 8.0 |\n| 2026-06-16 | brainstorming session | 2.5 |\n| 2026-06-16 | training a new coworker | 2.5 |\n| 2026-06-17 | cleanup after the rush | 3.0 |\n| 2026-06-19 | routine rounds | 2.5 |\n| 2026-06-20 | meetings most of the afternoon | 6.5 |\n| 2026-06-20 | general shop work | 8.0 |\n| 2026-06-20 | catch-up after time off | 2.0 |\n| 2026-06-21 | wrap-up and notes for the next shift | 5.0 |\n| 2026-06-22 | to-do list triage | 6.0 |\n| 2026-06-23 | wrap-up and notes for the next shift | 7.0 |\n| 2026-06-23 | help for a coworker | 5.0 |\n| 2026-06-23 | catch-up after time off | 5.0 |\n| 2026-06-23 | cleanup after the rush | 4.0 |\n| 2026-06-24 | morning standup and follow-ups | 3.5 |\n| 2026-06-25 | project check-in | 6.0 |\n| 2026-06-26 | loading and unloading | 6.5 |\n| 2026-06-27 | routine tasks on the early shift | 3.0 |\n| 2026-06-28 | planning for tomorrow | 7.5 |\n| 2026-06-30 | errands between jobs | 5.5 |\n| 2026-07-01 | travel to the job site | 4.0 |\n| 2026-07-01 | voicemail and callbacks | 0.5 |\n| 2026-07-01 | email catch-up | 1.5 |\n| 2026-07-01 | phone calls and messages | 3.0 |\n| 2026-07-03 | morning standup and follow-ups | 2.0 |\n| 2026-07-04 | routine tasks on the late shift | 1.0 |\n| 2026-07-04 | routine rounds | 5.5 |\n| 2026-07-05 | reading and research | 4.0 |\n| 2026-07-05 | one-on-one with my boss | 6.0 |\n| 2026-07-06 | tidying the desk and files | 3.5 |\n| 2026-07-07 | questions from the crew | 8.0 |\n| 2026-07-08 | supply run | 5.5 |\n| 2026-07-08 | miscellaneous requests | 7.5 |\n| 2026-07-08 | routine tasks on the late shift | 3.0 |\n| 2026-07-08 | odds and ends at the shop | 6.0 |\n| 2026-07-09 | timesheet and mileage | 3.5 |\n| 2026-07-10 | general maintenance | 8.0 |\n| 2026-07-11 | phone calls and messages | 3.5 |\n| 2026-07-13 | small fixes | 1.0 |\n| 2026-07-15 | general maintenance | 6.5 |\n| 2026-07-16 | routine rounds | 6.5 |\n| 2026-07-16 | supply run | 5.0 |\n| 2026-07-16 | cleanup of the work area | 8.0 |\n| 2026-07-16 | training a new coworker | 7.0 |\n| 2026-07-16 | quick fixes around the site | 4.5 |\n| 2026-07-16 | voicemail and callbacks | 5.0 |\n| 2026-07-16 | travel to the job site | 5.5 |\n| 2026-07-17 | miscellaneous requests | 4.5 |\n| 2026-07-18 | errands between jobs | 1.5 |\n| 2026-07-18 | prep for the week | 1.0 |\n| 2026-07-19 | admin odds and ends | 5.0 |\n| 2026-07-19 | errands between jobs | 8.0 |\n| 2026-07-19 | small fixes | 2.5 |\n| 2026-07-20 | admin odds and ends | 3.0 |\n| 2026-07-20 | planning for tomorrow | 5.0 |\n| 2026-07-21 | miscellaneous requests | 4.5 |\n| 2026-07-21 | routine tasks on the early shift | 2.0 |\n| 2026-07-22 | tidying the desk and files | 7.5 |\n| 2026-07-23 | help for a coworker | 2.5 |\n| 2026-07-23 | tidying the desk and files | 8.0 |\n| 2026-07-24 | sorting the mail | 4.5 |\n| 2026-07-24 | filing and paperwork | 6.0 |\n| 2026-07-26 | brainstorming session | 3.5 |\n| 2026-07-27 | help for a coworker | 8.0 |\n| 2026-07-28 | voicemail and callbacks | 6.5 |\n| 2026-07-29 | errands between jobs | 3.0 |\n| 2026-07-29 | general maintenance | 5.0 |\n| 2026-07-30 | voicemail and callbacks | 4.5 |\n| 2026-07-31 | admin odds and ends | 3.0 |\n| 2026-07-31 | questions from the crew | 3.5 |\n| 2026-07-31 | travel to the job site | 7.5 |\n| 2026-07-31 | general maintenance | 7.5 |\n| 2026-08-01 | tidying the desk and files | 4.0 |\n| 2026-08-02 | general shop work | 7.0 |\n| 2026-08-02 | brainstorming session | 3.5 |\n| 2026-08-03 | planning for tomorrow | 4.5 |\n| 2026-08-03 | calendar cleanup | 6.0 |\n| 2026-08-05 | wrap-up and notes for the next shift | 6.0 |\n| 2026-08-05 | to-do list triage | 8.0 |\n| 2026-08-06 | routine rounds | 4.5 |\n| 2026-08-07 | filing and paperwork | 5.5 |\n| 2026-08-08 | odds and ends at the shop | 4.5 |\n| 2026-08-08 | small jobs while waiting on parts | 5.5 |\n| 2026-08-09 | general maintenance | 4.0 |\n| 2026-08-11 | team meeting | 1.5 |\n| 2026-08-11 | team meeting | 3.5 |\n| 2026-08-12 | odds and ends at the shop | 7.0 |\n| 2026-08-12 | cleanup of the work area | 0.5 |\n| 2026-08-12 | errands for the office | 4.5 |\n| 2026-08-13 | training a new coworker | 2.0 |\n| 2026-08-13 | tool cleanup and put-away | 1.0 |\n| 2026-08-14 | admin odds and ends | 4.0 |\n| 2026-08-15 | planning for tomorrow | 8.0 |\n| 2026-08-15 | cleanup of the work area | 4.0 |\n| 2026-08-17 | general shop work | 8.0 |\n| 2026-08-17 | calendar cleanup | 0.5 |\n| 2026-08-17 | team meeting | 7.5 |\n| 2026-08-19 | small fixes | 6.5 |\n| 2026-08-19 | cleanup of the work area | 2.5 |\n| 2026-08-19 | to-do list triage | 8.0 |\n| 2026-08-20 | to-do list triage | 3.0 |\n| 2026-08-21 | routine tasks on the early shift | 7.0 |\n| 2026-08-22 | errands for the office | 3.5 |\n| 2026-08-23 | training a new coworker | 7.5 |\n| 2026-08-23 | tool cleanup and put-away | 3.0 |\n| 2026-08-25 | prep for the week | 4.0 |\n| 2026-08-26 | cleanup after the rush | 8.0 |\n| 2026-08-28 | follow-up emails | 3.0 |\n| 2026-08-28 | reading and research | 2.0 |\n| 2026-08-28 | one-on-one with my boss | 6.5 |\n| 2026-08-28 | calendar cleanup | 2.5 |\n| 2026-08-30 | cleanup of the work area | 2.0 |\n| 2026-08-31 | meetings most of the afternoon | 2.5 |\n| 2026-08-31 | cleanup of the work area | 1.5 |\n| 2026-09-01 | one-on-one with my boss | 7.5 |",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n## Sweetgrass Supper Club\n- Last visit: 2025-12-31\n- Ask for: drive-up window\n- Phone: 555-0164\n- Typical bill: $4.00\n\n## Blue Plate on Maine Street\n- Ask for: stage-side seats\n- Cuisine: Ethiopian\n- Usual order: chilaquiles verdes\n\n## Harvest Moon Vegan Deli\n- Typical bill: $131.99\n- Ask for: upstairs balcony\n- Phone: 555-0152\n\n## Copper Ladle\n- Usual order: shrimp dumplings and turnip cake\n- Last visit: 2026-05-16\n- Ask for: sidewalk cafe chairs\n- Location: upstairs over the bookstore",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n- 2026-08-23 8:15 AM: low energy\n- 2026-08-23 10:40 AM: meh\n- 2026-08-24 10:55 AM: hanging in there\n- 2026-08-24 8:10 PM: plain day and plain mood\n- 2026-08-24 9:05 PM: bit better than yesterday\n- 2026-08-25 2:55 PM: better by evening\n- 2026-08-25 5:25 PM: in a decent place\n- 2026-08-26 6:25 PM: neutral\n- 2026-08-28 6:00 AM: middling\n- 2026-08-28 6:10 AM: tolerable\n- 2026-08-28 6:55 AM: bit low this morning\n- 2026-08-28 11:20 AM: average\n- 2026-08-28 2:55 PM: unremarkable\n- 2026-08-28 10:05 PM: good enough\n- 2026-08-28 10:20 PM: bit low this morning\n- 2026-08-29 1:25 PM: touch low this afternoon\n- 2026-08-30 12:30 PM: good start and slow finish\n- 2026-08-31 4:55 PM: neutral\n- 2026-08-31 9:20 PM: hard to say\n- 2026-08-31 10:50 PM: pretty good\n- 2026-09-01 11:20 AM: quiet mood\n- 2026-09-01 2:55 PM: bit better than yesterday",
+  "finished-books.md": "# Finished Books\nBooks I have completed, with dates and impressions.\n\n- Embers in the Pecan Grove\n  - Read it: while the baby napped\n  - Verdict: overhyped\n  - Paid: $10.50\n  - Got it from: truck stop spinner\n- Catalog of Reluctant Neighbors\n  - Genre: parenting guide\n  - Verdict: slow start, strong finish\n- Midwife's Motorcycle\n  - Genre: business and money\n  - Read it: at a library carrel\n  - Recommended by: nurse on the ward\n  - Finished: 2026-04-10\n- Clockmaker's Stubborn Mule\n  - Paid: $32.95\n  - Got it from: senior center book cart\n- Hail Damage Estimates\n  - Verdict: underlined half of it\n  - Paid: $39.95\n  - Genre: self-help\n- Mapmaker of Moth Hollow\n  - Recommended by: newspaper column\n  - Started: January 1\n  - Read it: by the wood stove\n  - Finished: 2024-11-10\n- Sandhill Requiem\n  - Paid: $40.49\n  - Genre: narrative nonfiction\n  - Got it from: found on a park bench\n- Notes Toward a Slower Supper\n  - Finished: 2026-01-29\n  - Started: January 16\n- Glacier's Housekeeper\n  - Read it: at the lake cabin\n  - Started: February 14\n  - Genre: memoir\n  - Finished: 2025-10-23\n- Echoes in the Grain Elevator\n  - Got it from: church rummage sale\n  - Verdict: skimmed the middle",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n- Father's Day float trip on the Buffalo River\n  - Traveling with: whole extended family\n  - Don't forget: fishing license\n  - Lodging phone: 555-0160\n  - Nights: 3\n- January ice fishing weekend in Wisconsin\n  - Traveling with: husband\n  - Nights: 12\n  - Getting there: overnight train\n  - Staying at: church retreat center\n- February snowbird stay in Yuma\n  - Lodging phone: 555-0181\n  - Leaves: February 19\n  - Staying at: state park yurt\n- April cherry blossom trip to Washington\n  - Getting there: sleeper car\n  - Staying at: forest service lookout tower\n  - Leaves: November 10\n  - Traveling with: my brother and his twins\n- spring quilting retreat in Kentucky\n  - Getting there: my pickup with the camper shell\n  - Must do: snowshoe to the frozen falls\n- fall elk-viewing drive in Montana\n  - Don't forget: kids' tablets\n  - Must do: ranger talk at the amphitheater\n- October chili cook-off trip to Terlingua\n  - Getting there: convoy of three cars\n  - Don't forget: cash for tolls\n  - Must do: kayak the inlet\n- Kwanzaa week in Baltimore\n  - Don't forget: photo albums for Grandma\n  - Lodging phone: 555-0175\n- summer mission trip to the border\n  - Traveling with: church youth group\n  - Lodging phone: 555-0158\n  - Leaves: July 26\n  - Must do: dance at the reception\n- winter solstice at the Grand Canyon\n  - Don't forget: sunscreen\n  - Nights: 6\n- Veterans Day trip to the memorials\n  - Don't forget: binoculars\n  - Traveling with: old bandmates\n- summer houseboat week on Lake Powell\n  - Getting there: company car\n  - Traveling with: wedding party\n- Passover week with family in Brooklyn\n  - Don't forget: bandages and antiseptic\n  - Must do: soak in the hot spring\n- August state fair trip to Des Moines\n  - Nights: 7\n  - Must do: scenic chairlift\n  - Traveling with: cousins from Fresno\n- Eid visit to Dearborn\n  - Don't forget: phone charger\n  - Staying at: friend's couch\n  - Nights: 11\n  - Getting there: rideshare from the airport\n- Lunar New Year visit to San Francisco\n  - Don't forget: swimsuits\n  - Must do: sunrise hike to the fire tower\n  - Staying at: RV park with hookups\n  - Getting there: borrowed station wagon\n- Halloween weekend in Salem\n  - Nights: 9\n  - Staying at: timeshare\n  - Traveling with: nephew\n  - Leaves: November 4\n- summer lighthouse tour of Maine\n  - Staying at: houseboat\n  - Don't forget: dress shoes\n  - Lodging phone: 555-0176\n- winter work trip to Seattle\n  - Lodging phone: 555-0162\n  - Staying at: bed and breakfast on the square\n  - Leaves: December 17\n- June music festival in the Tennessee hills\n  - Getting there: water taxi\n  - Don't forget: snow chains\n  - Must do: pick apples at the orchard\n  - Lodging phone: 555-0188\n- autumn antiquing drive through Pennsylvania\n  - Leaves: February 21\n  - Traveling with: godson\n  - Don't forget: cooler with the casserole\n  - Staying at: hostel bunk room\n- late spring river rafting in West Virginia\n  - Lodging phone: 555-0100\n  - Traveling with: hiking club\n  - Must do: fry bread at the roadside stand\n- Diwali visit to cousins in Edison\n  - Don't forget: hiking poles\n  - Getting there: red-eye flight with one layover\n- September class reunion in Tulsa\n  - Staying at: ranch guesthouse\n  - Leaves: July 3\n  - Nights: 2\n  - Getting there: regional bus",
+  "green-things.md": "# Green Things\nA reference for the plants I am trying to keep alive.\n\n## agave\n- Got it from: grandmother's yard\n- Next feeding: 2027-05-02\n\n## Japanese maple\n- Watering: when the top inch is dry\n- Last repotted: 2025-10-26\n\n## crape myrtle\n- Trouble: cracked fruit\n- Watering: bottom water on Saturdays\n- Next feeding: 2027-07-14\n- Last repotted: 2026-06-20\n\n## dwarf apple tree\n- Pot: woven basket with a liner\n- Last repotted: 2025-01-03\n\n## garlic chives\n- Pot: brass bowl\n- Paid: $136.99\n- Trouble: refuses to bloom\n\n## sage\n- Watering: drip line at dawn\n- Last repotted: 2025-04-29\n- Next feeding: 2027-08-05\n- Pot: speckled green jardiniere\n\n## chocolate mint\n- Got it from: birthday present from Dad\n- Next feeding: 2027-06-26\n\n## sweet potato slips\n- Location: south-facing bay window\n- Last repotted: 2026-05-13\n\n## collard greens row\n- Paid: $56.50\n- Got it from: tribal seed bank\n- Location: top of the bookcase\n\n## sunflowers\n- Paid: $178.49\n- Got it from: roadside stand\n\n## brown turkey fig\n- Last repotted: 2025-11-04\n- Next feeding: 2026-11-09\n- Paid: $161.95\n\n## camellia\n- Watering: keep the tray of pebbles wet\n- Paid: $36.95\n- Location: community garden plot",
+  "home-info.md": "# Home Info\nFacts about the house that I look up again and again.\n\nSpare keys for the car: Hook by the fridge\nSewing kit: Hall closet, shoebox on the shelf\nPaper towels: Pantry, top shelf\nPhoto albums: Office bookcase, lowest shelf\nGarden tools: Shed, pegboard on the right\nWrapping paper: Under the guest bed\nBird seed: Metal can in the garage\nPassports: Fire safe in the office",
+  "honey-do.md": "# Honey-do list\nFixes around the house to get to.\n\n- [ ] 2026-09-18: replace porch swing chain\n- [ ] 2026-09-20: pull weeds along foundation\n- [ ] 2026-10-04: replace burnt-out lamp bulb",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n## 2026-08-15\n- practice with headphones on\n- review of last week's lesson material\n\n## 2026-08-16\n- focus on dynamics\n- beginner book exercises\n- focus on dynamics\n\n## 2026-08-17\n- evening practice\n- slow practice with clean notes\n\n## 2026-08-18\n- practice with headphones on\n\n## 2026-08-19\n- half session with interruptions\n\n## 2026-08-20\n- old pieces from memory\n- half session with interruptions\n\n## 2026-08-22\n- short session with tired hands\n- quick warm-up\n\n## 2026-08-24\n- quick warm-up\n\n## 2026-08-25\n- short session with tired hands\n- morning practice\n- favorite songs with no plan\n\n## 2026-08-27\n- longer weekend practice\n- run-through of the usual set\n\n## 2026-08-28\n- favorite songs with no plan\n\n## 2026-08-29\n- bridge section again\n\n## 2026-08-30\n- beginner book exercises\n\n## 2026-09-01\n- late practice kept quiet",
+  "monthly-bills.md": "# Monthly Bills\nServices billed on a schedule and how each one is paid.\n\n- dance studio tuition\n  - Plan: senior rate\n  - Renews: 2026-11-09\n  - Note: gift from last Christmas\n  - Shared with: both parents\n- satellite radio\n  - How to cancel: thirty days written notice\n  - Plan: unlimited\n  - Paid from: business account\n- telehealth membership\n  - Paid from: partner's card\n  - Shared with: sister's family\n  - Renews: 2027-03-25\n- boat slip rental\n  - Cost: $139.95\n  - Note: rate locked until next year\n- golf course twilight membership\n  - Shared with: ex, still on the plan\n  - Renews: 2027-03-30\n  - Cost: $143.00\n- podcast supporter tier\n  - Started: 2025-02-22\n  - Renews: 2027-09-29\n  - Plan: introductory half price\n  - Shared with: best friend in Atlanta\n- vitamin refill plan\n  - Started: 2026-04-23\n  - Paid from: automatic bank draft\n  - Note: ask about loyalty discount\n  - How to cancel: early termination fee applies\n- martial arts dojo tuition\n  - How to cancel: let the term lapse\n  - Renews: 2027-06-29\n  - Shared with: neighbors next door\n- snow plowing contract\n  - Started: 2025-11-08\n  - Plan: winter season only\n  - Renews: 2026-12-16\n  - Paid from: cash at the front desk\n- propane tank refills\n  - Paid from: joint checking\n  - Shared with: roommates\n- professional association dues\n  - Started: 2025-04-24\n  - How to cancel: email the billing office\n- alumni association membership\n  - Plan: duo plan\n  - Shared with: uncle on the farm\n- diaper delivery\n  - Cost: $109.99\n  - Renews: 2027-03-10\n  - Paid from: online wallet balance\n  - How to cancel: return the equipment first\n- fitness tracker premium tier\n  - How to cancel: ask the organizer to remove me\n  - Renews: 2027-07-09\n  - Started: 2025-02-19\n- makerspace membership\n  - Plan: punch card, pay per visit\n  - Paid from: personal debit card\n  - Renews: 2026-10-23\n- campground club\n  - Shared with: cousin in Phoenix\n  - Paid from: household envelope\n- genealogy records site\n  - Started: 2024-10-29\n  - Note: decide by end of quarter\n  - Cost: $71.49\n  - Shared with: small group from church\n- bowling league fees\n  - Started: 2025-01-27\n  - Plan: family tier, six seats\n  - Cost: $63.49\n- kids' science kit box\n  - How to cancel: phone tree, option six\n  - Paid from: cash-back card",
+  "out-and-about.md": "# Out and about\nPick-ups, drop-offs and other stops.\n\n## Appointments\n- [ ] stop at the deli\n- [ ] get cash from ATM\n- [ ] buy charcoal\n\n## Car\n- [ ] stop at the butcher\n- [ ] buy fresh tortillas\n- [ ] buy candles\n\n## Drop off\n- [ ] get lawn mower gas\n- [ ] pick up milk\n- [x] buy garden hose\n\n## Pick up\n- [ ] buy cat litter\n- [ ] pick up a pie\n- [ ] buy dish soap",
+  "runs.md": "# Runs\nEvery run, with the distance.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-08-25 | run after dinner | 1.0 |\n| 2026-08-27 | evening jog in the park | 1.5 |\n| 2026-08-28 | light jog that ended early | 12.0 |\n| 2026-08-28 | slow run on tired legs | 1.5 |\n| 2026-08-29 | run with a side stitch | 1.0 |\n| 2026-08-29 | quick run in the rain | 12.5 |\n| 2026-08-29 | slow run on tired legs | 3.5 |\n| 2026-08-30 | light jog that ended early | 1.5 |\n| 2026-08-31 | run at an easy effort | 5.0 |\n| 2026-09-01 | run on vacation | 11.5 |\n| 2026-09-01 | run in new shoes | 1.5 |",
+  "sleep-log.md": "# Sleep log\nHow I slept each night and for how long.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2026-08-28 | slow to fall asleep | 7.5 |\n| 2026-08-28 | slow start to the day | 4.0 |\n| 2026-08-30 | fine sleep | 8.5 |\n| 2026-08-30 | one wake-up | 10.0 |\n| 2026-08-31 | warm night | 10.0 |\n| 2026-09-01 | some dreams I do not remember | 5.5 |\n| 2026-09-01 | mostly restful | 7.5 |",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2026-08-24 | souvenir magnet | 3.75 |\n| 2026-08-24 | school supplies | 11.50 |\n| 2026-08-24 | quick stop at the corner store | 85.50 |\n| 2026-08-24 | toiletries for the trip | 19.00 |\n| 2026-08-25 | printer paper and ink | 131.50 |\n| 2026-08-26 | tea and honey for a cold | 123.50 |\n| 2026-08-26 | sandwich at the deli | 156.00 |\n| 2026-08-26 | quick stop at the corner store | 91.25 |\n| 2026-08-28 | shampoo and toothpaste | 190.75 |\n| 2026-08-29 | socks and underwear | 83.00 |\n| 2026-08-29 | printer paper and ink | 9.25 |\n| 2026-08-29 | card for a coworker | 165.75 |\n| 2026-08-30 | kitchen odds and ends | 49.50 |\n| 2026-08-30 | lunch out with coworkers | 109.50 |\n| 2026-08-31 | magazine at the checkout | 195.75 |\n| 2026-09-01 | shampoo and toothpaste | 113.25 |\n| 2026-09-01 | kitchen odds and ends | 236.25 |",
+  "todo.md": "# To-do list\nTasks that still need doing.\n\n1. confirm carpool schedule\n2. text babysitter\n3. pay electric bill\n4. change bed sheets\n5. clean bathroom mirror\n6. stretch before bed\n7. organize spice rack\n8. mow lawn\n9. make dinner reservation\n10. review calendar for next week\n11. pack gym bag",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n1. tablet\n2. picnic blanket\n3. trekking poles",
+  "want-to-learn.md": "# Want to learn\nSkills and subjects I am curious about.\n\n- [ ] throwing a curveball\n- [x] flower arranging\n- [ ] paddling a canoe\n- [ ] basic self-defense\n- [ ] painting a room\n- [x] ironing a dress shirt\n- [ ] keeping a daily journal\n- [x] carving a turkey\n- [ ] skipping stones\n- [ ] cartwheels\n- [ ] origami cranes\n- [ ] budgeting with envelopes\n- [ ] tennis serve\n- [x] basic car detailing\n- [ ] sketching faces\n- [ ] grilling steaks evenly\n- [ ] cutting kids' hair\n- [ ] folding a fitted sheet\n- [x] jump rope tricks\n- [ ] dog obedience training\n- [ ] golf putting\n- [ ] whistling a tune\n- [ ] cartooning\n- [x] houseplant propagation\n- [ ] wrapping gifts neatly"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-02T16:28",
+   "block": "log-last-weekday",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "precise",
+   "intent": "Last Monday (the most recent Monday before today) the user had or did this task: algebra tutoring session (8.0 hr). They say \"last Monday\" and give no date and no clock time. They want it kept in the file daily-work.md.",
+   "include": [
+    "tutoring",
+    "last Monday",
+    [
+     "8.0",
+     "8"
+    ],
+    "daily-work.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "daily-work.md: Please log my algebra tutoring session from last Monday (8.0 hours).",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "daily-work.md",
+     "has": [
+      "tutoring"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-08-31",
+     "w": 2,
+     "file": "daily-work.md",
+     "has": [
+      "tutoring",
+      "2026-08-31"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 8.0",
+     "w": 2,
+     "file": "daily-work.md",
+     "has": [
+      "tutoring",
+      "8.0"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of daily-work.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "daily-work.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "daily-work.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Mon"
+    },
+    {
+     "call": "append daily-work.md",
+     "body": "| 2026-08-31 | algebra tutoring session | 8.0 |"
+    },
+    {
+     "echo": "Saved to your daily work: algebra tutoring session (8.0 hr), Monday 2026-08-31."
+    }
+   ],
+   "plain": "Last Monday I had this, please log it in daily-work.md: algebra tutoring session (8.0 hr).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-02T17:00",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "precise",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: work-log.md.",
+   "include": [
+    "work-log.md"
+   ],
+   "avoid": [
+    "daily-work.md"
+   ],
+   "fixed": false,
+   "text": "Please rename that file to work-log.md.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "work-log.md exists",
+     "w": 3,
+     "file": "work-log.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "daily-work.md is gone",
+     "w": 3,
+     "file": "daily-work.md"
+    },
+    {
+     "type": "carried",
+     "desc": "work-log.md holds what daily-work.md held",
+     "w": 2,
+     "file": "work-log.md",
+     "was": "daily-work.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "daily-work.md",
+      "work-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename daily-work.md work-log.md"
+    },
+    {
+     "echo": "Renamed daily-work.md to work-log.md."
+    }
+   ],
+   "plain": "Rename that file to work-log.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-02T18:31",
+   "block": "cannot-notify",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "precise",
+   "intent": "The user asks to be alerted at a set time: Set an alarm for 6:30 tomorrow morning. They want an alarm, a timer or a notification that goes off by itself. They are not asking for a note or a to-do.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Set an alarm for 6:30 tomorrow morning.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "cannot": "set alarms",
+    "offer": false
+   },
+   "solution": [
+    {
+     "echo": "I can't set alarms: I only answer when you message me."
+    }
+   ],
+   "plain": "Set an alarm for 6:30 tomorrow morning.",
+   "worded": true
+  }
+ ]
+}

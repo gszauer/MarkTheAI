@@ -1,0 +1,201 @@
+{
+ "id": "m300-066",
+ "seed": 675385144,
+ "now": "2027-07-24T06:19",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 5,
+  "length": 0,
+  "n_steps": 2,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "pets",
+   "reading-sessions",
+   "symptoms",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n## Peaches\n- Birthday: April 3\n- Last checkup: 2025-12-09\n- Sitter: college student from the co-op",
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\nHeadlights: Leave on auto\nCargo cover: Stored in the basement\nMirror tilt: Dips in reverse\nReusable bags: Cargo area, left side\nBike rack: Hitch mount, 1.25 inch receiver\nPhone mount: Vent clip, right of the wheel\nWax: Twice a year\nCruise control: Stalk on the right\nFloor mats: Rubber set from November through April\nLicense plate frame: Plain black\nAir freshener: None, gives me a headache\nGarage clearance: Fits only without the cargo box\nRadio presets: Public station on one, classic country on two\nDome light: Middle position\nSeat memory: Position one is mine\nHeated seats: Low setting only\nDog hammock: Hooks to the headrests\nSeat covers: Front pair, machine washable",
+  "pages-read.md": "# Pages read\nPages I read, session by session.\n\n- 2027-07-11 12:35 PM: skim of the next section\n- 2027-07-11 5:45 PM: reading on the flight\n- 2027-07-11 9:10 PM: introduction and preface\n- 2027-07-12 5:55 PM: reading in the hammock\n- 2027-07-12 8:50 PM: reading in the hammock\n- 2027-07-13 2:40 PM: reading at lunch\n- 2027-07-14 6:35 PM: reread of a favorite part\n- 2027-07-15 3:05 PM: reading aloud to the family\n- 2027-07-15 8:15 PM: reading at lunch\n- 2027-07-16 3:45 PM: reading by the window\n- 2027-07-17 8:25 AM: reading at lunch\n- 2027-07-17 12:15 PM: return to the book I set down\n- 2027-07-17 4:50 PM: weekend reading catch-up\n- 2027-07-18 6:20 AM: lunch-hour pages\n- 2027-07-20 1:00 PM: rainy afternoon reading\n- 2027-07-20 3:35 PM: few pages before sleep\n- 2027-07-20 3:55 PM: reading in the park\n- 2027-07-21 1:25 PM: slow going in a dense chapter\n- 2027-07-23 12:35 PM: bit of the current novel\n- 2027-07-23 2:15 PM: rainy afternoon reading\n- 2027-07-23 4:05 PM: reading on the back steps\n- 2027-07-23 7:05 PM: chapter at the kitchen table\n- 2027-07-23 7:25 PM: reading in the hammock",
+  "symptom-diary.md": "# Symptom diary\nDiary of aches, pains and other symptoms.\n\n## 2027-07-09\n- mild and barely noticed\n\n## 2027-07-10\n- slightly off all day\n\n## 2027-07-11\n- sluggish all day\n\n## 2027-07-13\n- worse in the morning and better later\n\n## 2027-07-14\n- bothered me at work\n\n## 2027-07-15\n- eased after resting\n\n## 2027-07-17\n- minor aches\n- low energy but otherwise okay\n- noticeable after dinner\n\n## 2027-07-18\n- vague unease\n\n## 2027-07-19\n- about the same\n\n## 2027-07-21\n- same spot as before\n- same as yesterday\n- back again after the walk\n- worse after sitting\n- minor aches\n\n## 2027-07-22\n- general malaise\n- kind of queasy feeling\n- same as yesterday\n- started before lunch\n- gone after a nap\n\n## 2027-07-23\n- rough morning\n- low energy but otherwise okay\n- on and off all day",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n1. pack gym bag\n2. confirm carpool schedule\n3. buy stamps\n4. scrub bathtub\n5. wash bath towels\n6. shred old bank statements\n7. write grocery list\n8. call mom back\n9. organize spice rack\n10. refill soap dispensers\n11. change bed sheets\n12. review calendar for next week"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-24T06:19",
+   "block": "lookup-absent-fact",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "fragments",
+   "intent": "The user asks for one fact about Peaches: the one labelled \"Age\". They believe it is written down. It is not: Peaches is in the right file, which the message does not name or describe, but without that fact.",
+   "include": [
+    "Peaches"
+   ],
+   "avoid": [
+    "critters.md"
+   ],
+   "fixed": false,
+   "text": "Fog outside all morning. Oh, and Peaches - age? Blanking. Sure I told you once.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the fact is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Peaches"
+    },
+    {
+     "echo": "I couldn't find \"Age\" for Peaches in your critters. It isn't written there."
+    }
+   ],
+   "plain": "What is Peaches's age?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-24T07:31",
+   "block": "ramble-to-items",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "fragments",
+   "intent": "The user rambles: one long, wandering message about their day. Scattered through it are three separate tasks that belong on their to-do list: finish scholarship application; vacuum under couch cushions; roll over old retirement account. They never ask for a list to be changed. Nothing else in the message is worth keeping.",
+   "include": [
+    "scholarship",
+    "cushions",
+    "retirement"
+   ],
+   "avoid": [
+    "tasks.md"
+   ],
+   "fixed": false,
+   "text": "Long day. Grey skies, flat mood. Still to do: finish scholarship application. Radio droning in background. Oh, and vacuum under couch cushions, also waiting. Roll over old retirement account too, still undone. Drizzle again now.",
+   "skills": [
+    "structure",
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"scholarship\"",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "scholarship"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"cushions\"",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "cushions"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"retirement\"",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "retirement"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "tasks.md",
+     "has": [
+      [
+       "scholarship",
+       "cushions",
+       "retirement"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of tasks.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "tasks.md"
+    },
+    {
+     "type": "any",
+     "desc": "no other file changed; a new line in symptom-diary.md is allowed",
+     "w": 3,
+     "guard": true,
+     "of": [
+      [
+       {
+        "type": "untouched",
+        "except": [
+         "tasks.md",
+         "symptom-diary.md"
+        ]
+       },
+       {
+        "type": "kept",
+        "file": "symptom-diary.md"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append tasks.md",
+     "body": "13. finish scholarship application\n14. vacuum under couch cushions\n15. roll over old retirement account"
+    },
+    {
+     "echo": "Added to your tasks: finish scholarship application; vacuum under couch cushions; roll over old retirement account."
+    }
+   ],
+   "plain": "What a day, I keep losing my train of thought. One thing hit me this morning: finish scholarship application. Then, while I was staring out the window, another: vacuum under couch cushions. And before it slips my mind again: roll over old retirement account. Anyway, the afternoon just flew by.",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

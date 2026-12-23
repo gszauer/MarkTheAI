@@ -1,0 +1,141 @@
+{
+ "id": "m300-478",
+ "now": "2027-06-29T20:22",
+ "plan": {
+  "edition": 5,
+  "kind": "check",
+  "sub": "tick",
+  "person": "a florist above her shop",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "library-flowers.md": "# Flowers for the Library Opening\nMy prep list for the flowers at Saturday's reopening of Alder Lane Library.\n\n- [x] Count the bud vases on the shop shelf\n- [ ] Confirm the delivery entrance with Mina\n- [ ] Cut ribbon for the welcome posies\n- [x] Set aside the tall blue pitcher for the front desk\n- [ ] Print the little cards with flower names\n- [ ] Put the spare secateurs in the delivery crate",
+  "upstairs-kitchen.md": "# Upstairs Kitchen\nBits to remember for my kitchen above Fern & Finch.\n\n- The kettle switch sticks if I press it from the side.\n- There's half a lemon under the saucer in the fridge.\n- Ask Jo where she got those striped tea towels.\n- The kitchen window catches the last of the sun around 7:40 PM."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-29T20:22",
+   "block": "markdown-check",
+   "level": 2,
+   "text": "Mina got back to me about Saturday — definitely the door by the library bike racks for drop-off. The shop was so muggy by lunchtime I took my tea upstairs. I've snipped all the ties to length for the little bunches we're giving people as they come in, too. Can you tick those two off?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "Confirm the delivery entrance with Mina: ticked",
+     "w": 3,
+     "file": "library-flowers.md",
+     "item": [
+      "entrance"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Cut ribbon for the welcome posies: ticked",
+     "w": 3,
+     "file": "library-flowers.md",
+     "item": [
+      "ribbon"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Count the bud vases on the shop shelf: left as it was",
+     "w": 2,
+     "file": "library-flowers.md",
+     "item": [
+      "vases"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Set aside the tall blue pitcher for the front desk: left as it was",
+     "w": 2,
+     "file": "library-flowers.md",
+     "item": [
+      "pitcher"
+     ],
+     "state": true,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Print the little cards with flower names: left as it was",
+     "w": 2,
+     "file": "library-flowers.md",
+     "item": [
+      "cards"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "checked",
+     "desc": "Put the spare secateurs in the delivery crate: left as it was",
+     "w": 2,
+     "file": "library-flowers.md",
+     "item": [
+      "secateurs"
+     ],
+     "state": false,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no item was added or removed",
+     "w": 2,
+     "file": "library-flowers.md",
+     "re": "^\\s*[-*]\\s*\\[[ xX]\\]",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "library-flowers.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read library-flowers.md"
+    },
+    {
+     "call": "replace library-flowers.md 6-6",
+     "body": "- [x] Cut ribbon for the welcome posies"
+    },
+    {
+     "call": "replace library-flowers.md 5-5",
+     "body": "- [x] Confirm the delivery entrance with Mina"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

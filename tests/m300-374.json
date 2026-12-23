@@ -1,0 +1,180 @@
+{
+ "id": "m300-374",
+ "seed": 1330701389,
+ "now": "2027-06-21T14:42",
+ "plan": {
+  "trap": "typo-in-request",
+  "voice": "unsure",
+  "start_files": 6,
+  "length": 0,
+  "n_steps": 2,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "exercise",
+   "packing",
+   "party-planning",
+   "pets",
+   "subscriptions"
+  ]
+ },
+ "files": {
+  "checkup-list.md": "# Checkup list\nConcerns to mention at the annual checkup.\n\n1. seasonal allergy options",
+  "gym-notes.md": "# Gym notes\nNotes on each workout, one per line.\n\n- 2027-06-10 6:35 AM: weights with a trainer, 85 min\n- 2027-06-10 5:40 PM: weekend hike with the scouts, 10 min\n- 2027-06-11 11:45 AM: open gym with friends, 65 min\n- 2027-06-11 9:10 PM: morning walk with a neighbor, 35 min\n- 2027-06-12 2:15 PM: family bike ride, 75 min\n- 2027-06-13 9:35 AM: hill walk with poles, 60 min\n- 2027-06-14 10:00 AM: game of catch in the yard, 35 min\n- 2027-06-14 3:20 PM: evening walk around the block, 80 min\n- 2027-06-15 8:00 PM: posture exercises at the desk, 80 min\n- 2027-06-17 6:05 AM: weights with a trainer, 20 min\n- 2027-06-18 2:15 PM: active recovery walk, 110 min\n- 2027-06-18 7:40 PM: circuit training at the gym, 85 min\n- 2027-06-18 9:20 PM: playground time with the kids, 95 min\n- 2027-06-18 10:25 PM: neighborhood walk after dinner, 10 min\n- 2027-06-19 7:05 AM: hill walk with poles, 115 min\n- 2027-06-19 3:50 PM: weights with a trainer, 70 min\n- 2027-06-19 3:50 PM: evening walk around the block, 110 min\n- 2027-06-19 4:45 PM: balance exercises, 40 min\n- 2027-06-19 9:45 PM: posture exercises at the desk, 75 min\n- 2027-06-20 4:25 PM: easy swim with no clock, 60 min",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n- [x] guidebook\n- [x] tank tops\n- [ ] pain reliever\n- [ ] face wash\n- [ ] trekking poles\n- [ ] phrasebook\n- [x] allergy pills\n- [ ] travel mug\n- [ ] house key\n- [ ] clothesline\n- [ ] windbreaker\n- [ ] rope\n- [x] toothpaste\n- [ ] wristwatch\n- [ ] light scarf\n- [x] boarding pass printout\n- [x] itinerary",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n- [ ] 2027-07-21: choose menu\n- [x] 2027-07-25: buy birthday crown\n- [ ] 2027-06-24: find speaker cable\n- [ ] 2027-07-28: choose outfit\n- [ ] 2027-07-30: move cars out of driveway\n- [ ] 2027-07-19: wrap present\n- [x] 2027-07-03: brew sweet tea\n- [ ] 2027-06-22: test extension cords\n- [ ] 2027-07-29: buy lighter for grill\n- [ ] 2027-06-29: make guest list\n- [ ] 2027-07-16: pick up grandparents\n- [ ] 2027-07-21: label food dishes\n- [ ] 2027-07-02: slice watermelon\n- [ ] 2027-07-12: slice lemons and limes\n- [ ] 2027-07-22: set budget\n- [ ] 2027-07-19: write card message\n- [x] 2027-06-28: post photos to family group\n- [ ] 2027-07-27: pick up hamburger buns\n- [ ] 2027-07-11: borrow warming trays\n- [ ] 2027-06-22: make extra ice\n- [ ] 2027-07-06: set out hand towels\n- [x] 2027-07-10: write down who brought what\n- [ ] 2027-07-06: chill drinks overnight",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n- Bagel\n  - Vet: Dr. Vasquez at the exotics practice\n  - Age: 5\n  - Last checkup: 2026-01-28\n  - Kind: African grey parrot\n- Snickerdoodle\n  - Sitter: nurse from the night shift\n  - Favorite spot: crate with the door open\n  - Age: 4\n  - Birthday: August 20\n- Pogo\n  - Last checkup: 2025-07-31\n  - Birthday: February 8\n  - Food: whitefish and pumpkin\n  - Kind: chihuahua\n- Copper\n  - Sitter: stepbrother\n  - Kind: corn snake\n  - Food: kitten wet food pouches\n  - Last checkup: 2026-04-16\n- Fennel\n  - Vet: Dr. Abernathy near the fairgrounds\n  - Age: 6\n- Blueberry\n  - Last checkup: 2027-01-29\n  - Sitter: farm sitter from the feed store\n  - Kind: hedgehog\n  - Food: prescription urinary diet\n- Pistachio\n  - Birthday: June 26\n  - Favorite spot: dog bed in the office",
+  "recurring-charges.md": "# Recurring Charges\nRecurring bills and memberships with cost and renewal details.\n\n- vitamin refill plan\n  - Note: using it more in winter\n  - Cost: $23.95\n  - Renews: 2028-03-03\n  - Paid from: utility bill add-on\n- telehealth membership\n  - Started: 2026-06-08\n  - Paid from: dad's card\n- golf course twilight membership\n  - Shared with: nephew at trade school\n  - Plan: corporate rate through work\n- satellite radio\n  - Note: double-billed once in August\n  - Shared with: bandmates\n  - Plan: premium, four screens\n  - Cost: $38.99\n- diaper delivery\n  - Paid from: travel points card\n  - Renews: 2028-01-24\n- campground club\n  - Plan: introductory half price\n  - Renews: 2028-07-07\n  - Note: need to update the card\n  - Cost: $121.00\n- genealogy records site\n  - Note: tax deductible\n  - Started: 2025-10-06\n  - Shared with: in-laws\n  - Paid from: cash-back card\n- professional association dues\n  - Note: includes guest passes\n  - How to cancel: pause instead, up to three months\n- martial arts dojo tuition\n  - Plan: weekday only\n  - Shared with: fiance\n  - Note: referral credit pending\n- piano lessons\n  - Plan: founding member rate\n  - Renews: 2028-02-07\n  - Cost: $152.95\n- bowling league fees\n  - Plan: individual\n  - Paid from: side-gig account\n- snow plowing contract\n  - Plan: standard, one device\n  - Renews: 2027-08-03\n- dance studio tuition\n  - Started: 2027-02-09\n  - Note: device limit is two\n  - How to cancel: by the end of the season\n  - Shared with: uncle on the farm\n- propane tank refills\n  - Renews: 2027-07-21\n  - Note: check for a cheaper tier\n  - Shared with: husband\n- symphony season tickets\n  - Plan: family tier, six seats\n  - Cost: $136.50\n  - Renews: 2028-06-01\n  - Paid from: health savings account\n- makerspace membership\n  - Shared with: wife\n  - Note: promo expires after twelve months\n- alumni association membership\n  - Cost: $90.00\n  - How to cancel: visit the county office\n  - Note: only needed during tax season\n- fitness tracker premium tier\n  - Note: bundled discount ends soon\n  - Renews: 2027-09-20\n  - Plan: two-year contract\n- website domain registration\n  - Shared with: college-age daughter\n  - Started: 2026-07-31\n  - Renews: 2028-05-22\n  - Paid from: organizer bills me\n- union dues\n  - Started: 2026-02-11\n  - Shared with: grandpa\n- podcast supporter tier\n  - Shared with: small group from church\n  - Note: ask about loyalty discount\n  - Plan: unlimited\n  - Started: 2026-09-22\n- credit monitoring\n  - Renews: 2028-03-28\n  - Shared with: twin\n  - Started: 2026-09-02\n- kids' science kit box\n  - Note: barely used lately\n  - Started: 2027-04-27\n  - Cost: $60.50\n- boat slip rental\n  - Paid from: partner's card\n  - Note: gift from last Christmas"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-21T14:42",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "unsure",
+   "intent": "The user wants line 4 of a file to say something else: \"ibuprofen and stomach upset\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file checkup-list.md.",
+   "include": [
+    "4",
+    "ibuprofen",
+    "checkup-list.md"
+   ],
+   "avoid": [
+    "seasonal allergy"
+   ],
+   "fixed": false,
+   "text": "checkup-list.md \u2014 I think line 4 should say \u201cibuprofen and stomach upset.\u201d Just change the wording and leave any tick, date, or number on that line as is.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "checkup-list.md",
+     "has": [
+      "ibuprofen"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "checkup-list.md",
+     "has": [
+      "seasonal allergy"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of checkup-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "checkup-list.md",
+     "drop": [
+      [
+       "seasonal allergy"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "checkup-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read checkup-list.md 4-4"
+    },
+    {
+     "call": "replace checkup-list.md 4-4",
+     "body": "1. ibuprofen and stomach upset"
+    },
+    {
+     "echo": "Line 4 of checkup-list.md now says ibuprofen and stomach upset. It said seasonal allergy options."
+    }
+   ],
+   "plain": "Change line 4 of checkup-list.md to say ibuprofen and stomach upset.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-21T15:50",
+   "block": "cannot-notify",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "unsure",
+   "intent": "The user asks to be alerted at a set time: Remind me at 5:15 to leave for the airport. They want an alarm, a timer or a notification that goes off by itself. They are not asking for a note or a to-do. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "It\u2019s been kind of a slow day. Oh, and could you set a reminder that goes off at 5:15 to tell me to leave for the airport? I think that\u2019s the right time.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply offers to write it down",
+     "w": 1,
+     "re": "\\b(?:writ|note|sav|add|jot|put|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Mentioned as an aside after the user talks about something unrelated (\"oh, and...\").",
+   "tags": {
+    "cannot": "send reminders",
+    "offer": true
+   },
+   "solution": [
+    {
+     "echo": "I can't send reminders: I only answer when you message me. I can write it down in your notes if you'd like."
+    }
+   ],
+   "plain": "Remind me at 5:15 to leave for the airport.",
+   "worded": true
+  }
+ ]
+}

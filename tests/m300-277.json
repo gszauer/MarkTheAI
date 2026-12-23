@@ -1,0 +1,106 @@
+{
+ "id": "m300-277",
+ "seed": 1770423756,
+ "now": "2026-11-16T18:29",
+ "plan": {
+  "trap": "already-saved",
+  "voice": "lowercase",
+  "start_files": 2,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "gift-ideas"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-11-17 1:10 PM: anniversary dinner\n- 2026-11-17 2:35 PM: prescription pickup\n- 2026-11-20 6:50 PM: meetup at the gym\n- 2026-11-22 8:35 AM: staff lunch\n- 2026-11-22 4:55 PM: visit with the neighbors\n- 2026-11-22 5:30 PM: stop by the bank\n- 2026-11-25 4:10 PM: prescription pickup\n- 2026-11-30 6:05 PM: walkthrough with the contractor\n- 2026-12-01 11:20 AM: staff lunch\n- 2026-12-01 3:30 PM: video call with the team\n- 2026-12-02 11:40 AM: meeting at work\n- 2026-12-02 2:25 PM: errand at the hardware store\n- 2026-12-05 11:00 AM: call to the insurance company\n- 2026-12-07 8:00 AM: stop by the bank\n- 2026-12-07 12:55 PM: breakfast with the team\n- 2026-12-07 4:10 PM: phone call with the school\n- 2026-12-12 5:20 PM: stop by the bank\n- 2026-12-13 4:50 PM: short call with the landlord\n- 2026-12-16 10:50 AM: visit with the neighbors\n- 2026-12-21 12:45 PM: rescheduled standing meeting\n- 2026-12-26 5:30 PM: ride to the airport\n- 2026-12-31 6:10 PM: early pickup for the kids\n- 2027-01-03 10:30 AM: breakfast with the team\n- 2027-01-06 1:20 PM: video call with the team\n- 2027-01-07 4:15 PM: quick checkup\n- 2027-01-08 2:05 PM: movie with the kids\n- 2027-01-08 4:05 PM: lunch meeting\n- 2027-01-08 5:05 PM: drop-in hours at the office\n- 2027-01-11 10:00 AM: stop by the bank\n- 2027-01-11 2:30 PM: walkthrough with the contractor\n- 2027-01-13 12:00 PM: quick checkup\n- 2027-01-16 3:00 PM: paperwork drop-off\n- 2027-01-16 5:15 PM: follow-up visit\n- 2027-01-19 11:10 AM: grocery pickup window\n- 2027-01-19 4:15 PM: game night at home\n- 2027-01-24 1:10 PM: weekly check-in call\n- 2027-01-25 1:45 PM: library book return\n- 2027-01-30 12:55 PM: drinks after work\n- 2027-01-31 3:00 PM: paperwork drop-off\n- 2027-02-01 8:40 AM: stop at the clinic\n- 2027-02-02 12:35 PM: catch-up call\n- 2027-02-05 9:20 AM: friend coming over\n- 2027-02-05 10:10 AM: stop at the clinic\n- 2027-02-05 11:45 AM: family dinner at home\n- 2027-02-05 2:05 PM: video call with the team\n- 2027-02-05 6:00 PM: call with mom\n- 2027-02-07 6:15 PM: dinner out\n- 2027-02-12 8:20 AM: drop-in hours at the office\n- 2027-02-12 4:25 PM: movie with the kids\n- 2027-02-13 5:15 PM: visit with the neighbors\n- 2027-02-18 1:35 PM: paperwork drop-off\n- 2027-02-23 11:25 AM: call to the insurance company\n- 2027-02-28 1:10 PM: library book return\n- 2027-03-01 10:00 AM: walk with a neighbor\n- 2027-03-02 5:55 PM: call with mom\n- 2027-03-02 6:45 PM: visit to the office downtown\n- 2027-03-07 2:30 PM: quick checkup\n- 2027-03-08 4:15 PM: early school pickup\n- 2027-03-09 6:55 PM: errands in town\n- 2027-03-14 10:55 AM: visit to the office downtown\n- 2027-03-15 5:40 PM: breakfast with the team",
+  "holiday-gifts.md": "# Holiday gifts\nGift ideas for the holidays.\n\n## Splurges\n- [ ] flower bouquet\n- [x] crossword book\n- [ ] bottle of maple syrup\n- [x] tin of shortbread\n- [x] popcorn tin\n\n## Experiences\n- [x] coloring book\n- [ ] sidewalk chalk\n- [ ] yo-yo\n- [x] throw pillow\n- [ ] restaurant gift certificate\n\n## Handmade\n- [ ] sticker book\n- [ ] piggy bank\n- [ ] doormat\n- [ ] birdhouse\n- [ ] cozy sweater\n\n## Stocking stuffers\n- [x] picture frame\n- [ ] stuffed bear\n- [ ] tote bag\n- [ ] lip gloss\n- [x] donation to a charity"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-11-16T18:29",
+   "block": "add-event-tomorrow",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "lowercase",
+   "intent": "The user has this appointment tomorrow: anniversary dinner, at 1:10 PM. They say \"tomorrow\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "anniversary",
+    "tomorrow",
+    [
+     "1:10 pm",
+     "1:10pm",
+     "1:10 p.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "omg the wind is nuts right now my whole street sounds like a wind tunnel. been half watching some home makeover rerun and zoning out. anniversary dinner is tomorrow at 1:10 pm btw. anyway the power better not flicker again tonight",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md",
+     "has": [
+      "anniversary"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 day"
+    },
+    {
+     "call": "search anniversary"
+    },
+    {
+     "echo": "That's already in your agenda: anniversary dinner, Tuesday 2026-11-17 at 1:10 PM."
+    }
+   ],
+   "plain": "I have anniversary dinner tomorrow at 1:10 PM. Please keep track of it.",
+   "worded": true
+  }
+ ]
+}

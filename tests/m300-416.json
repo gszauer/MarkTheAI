@@ -1,0 +1,84 @@
+{
+ "id": "m300-416",
+ "now": "2027-05-01T16:37",
+ "plan": {
+  "edition": 3,
+  "kind": "absent",
+  "person": "a nurse on night shifts in a city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "may-family-plans.md": "# May family plans\nDates I want to keep clear around my shifts in Bristol.\n\n- 2027-05-04: Mum's eye appointment at 2:20 PM. Meet her outside the clinic on Whiteladies Road.\n- 2027-05-09: Lunch at Dad's at 1:00 PM. Bring the tin with the blue lid back.\n- 2027-05-15: Cousin Leena's graduation lunch at 12:30 PM at the Grain Barge.\n- 2027-05-22: Help Uncle Dev choose a new kettle on Gloucester Road.",
+  "ward-shifts.md": "# Ward shifts\nMy early May nights on the respiratory ward and a few reminders for work.\n\n- 2027-05-01: Start at 7:30 PM. Kay has the spare locker key.\n- 2027-05-03: Start at 7:30 PM. Bring the spare mug for Mo.\n- 2027-05-07: Start at 7:30 PM. Pack something to eat before the canteen shuts.\n- 2027-05-10: Get June leave requests to Jo by 9:00 AM."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-01T16:37",
+   "block": "find-absent",
+   "level": 2,
+   "text": "what date is my sister Nisha's birthday again? need to ask Jo for the night off",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|not|none|nothing|never|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b)"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 2,
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|probably|i['’]?d say|usually|typically|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning before giving up",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Nisha"
+    },
+    {
+     "call": "find the date of Nisha's birthday"
+    },
+    {
+     "echo": "That isn't in your notes."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "absent",
+  "answer_line": null,
+  "question_word": null,
+  "search_word": null,
+  "note_word": null,
+  "phrase": "the date of Nisha's birthday"
+ }
+}

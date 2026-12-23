@@ -1,0 +1,87 @@
+{
+ "id": "m300-534",
+ "now": "2027-12-08T08:44",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_dupe"
+  ],
+  "person": "Rosa, a sound engineer living in a terraced house in a northern city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "wine-notes.md": "# Wine I Tried\nA note of what I drank and what I thought of it.\n\n| Date | Wine | What I thought |\n|---|---|---|\n| 2027-12-03 | Picpoul at Becky's | Lemony and lovely with her fish pie |\n| 2027-12-04 | House Malbec at the Adelphi | Jammy enough that I switched to tea |\n| 2027-12-05 | Beaujolais from Kirkgate Market | Bright cherry and good with cheese on toast |\n| 2027-12-06 | Vinho Verde at Niamh's | Light fizz and sharp green apple |\n| 2027-12-07 | Oloroso at Dad's | Dry and nutty, worth getting a bottle for Christmas |\n| 2027-12-07 | Oloroso at Dad's | Dry and nutty, worth getting a bottle for Christmas |",
+  "varieties-kit.md": "# City Varieties Kit\nWhat I need to sort before Friday's soundcheck at City Varieties.\n\n- Pick up the spare talkback mic from Mo.\n- Put fresh tape on the stage box labels.\n- Check whether the keyboard player is bringing a DI.\n- Leave the big headphones in the desk drawer for Jess.",
+  "back-door.md": "# Draught by the Back Door\nThings to check before I buy a new seal for the back door.\n\n- The cold spot is low down on the hinge side.\n- Try the paper test with the door properly latched.\n- Take a bit of the old seal to the hardware shop on Saturday.\n- Move the cat's blanket away from the gap tonight."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-12-08T08:44",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "I've got Oloroso in Wine I Tried twice. Can you get rid of the duplicate?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| 2027-12-07 | Oloroso at Dad's | Dry and nutty, worth getting a bottl: there once",
+     "w": 3,
+     "file": "wine-notes.md",
+     "re": "^\\s*\\|\\s*2027\\-12\\-07\\s*\\|\\s*Oloroso\\ at\\ Dad's\\s*\\|\\s*Dry\\ and\\ nutty,\\ worth\\ getting\\ a\\ bottle\\ for\\ Christmas\\s*\\|\\s*$",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "line",
+     "desc": "wine-notes.md has 7 list and table lines",
+     "w": 2,
+     "file": "wine-notes.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 7,
+     "max": 7,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "wine-notes.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read wine-notes.md"
+    },
+    {
+     "call": "replace wine-notes.md 11-11"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

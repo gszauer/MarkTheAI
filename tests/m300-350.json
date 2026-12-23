@@ -1,0 +1,117 @@
+{
+ "id": "m300-350",
+ "seed": 470847100,
+ "now": "2026-08-13T14:37",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 6,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "exercise",
+   "expenses",
+   "home-reference",
+   "projects",
+   "shopping",
+   "subscriptions"
+  ]
+ },
+ "files": {
+  "exercise-log.md": "# Exercise log\nRecord of my exercise sessions by date.\n\n- 2026-07-28 12:15 PM: two walks with the dog, 70 min\n- 2026-07-28 6:30 PM: stroll on the beach, 30 min\n- 2026-07-29 9:00 PM: gentle movement class, 60 min\n- 2026-07-30 11:35 AM: shoulder rehab bands, 45 min\n- 2026-07-30 3:30 PM: gentle movement class, 80 min\n- 2026-07-30 9:00 PM: back and biceps, 110 min\n- 2026-07-31 6:40 PM: free weights at the rec center, 105 min\n- 2026-08-01 10:55 AM: game of catch in the yard, 70 min\n- 2026-08-02 9:55 AM: moving boxes all afternoon, 110 min\n- 2026-08-02 10:35 PM: two walks with the dog, 45 min\n- 2026-08-03 3:35 PM: low-impact cardio video, 10 min\n- 2026-08-04 11:00 AM: swim with the kids at the pool, 45 min\n- 2026-08-04 12:35 PM: interval workout on the machines, 35 min\n- 2026-08-04 10:15 PM: free weights at the rec center, 80 min\n- 2026-08-06 9:15 AM: arms and abs, 50 min\n- 2026-08-08 10:50 AM: walk to the store and back, 15 min\n- 2026-08-09 9:25 AM: light weights at home, 100 min\n- 2026-08-09 10:35 AM: stairs all day at work, 110 min\n- 2026-08-11 9:40 PM: full-body lifting session, 70 min\n- 2026-08-12 11:10 AM: short hike to the overlook, 115 min\n- 2026-08-12 5:30 PM: two walks with the dog, 105 min",
+  "groceries.md": "# Groceries\nWhat we need from the store.\n\n- [x] cucumbers\n- [ ] red grapes\n- [ ] cinnamon\n- [x] hot dogs\n- [ ] frozen berries\n- [ ] bell peppers\n- [ ] black peppercorns\n- [x] napkins\n- [ ] vanilla extract\n- [ ] honey\n- [ ] celery\n- [ ] raisins\n- [ ] tissues\n- [ ] popcorn kernels\n- [x] cotton swabs\n- [ ] broccoli crowns",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n- 2026-07-26 9:55 AM: cat litter, $23.00\n- 2026-07-26 7:55 PM: cash for the weekend, $213.75\n- 2026-07-27 7:10 PM: iced tea on the drive, $139.25\n- 2026-07-28 5:10 PM: online order of household things, $55.50\n- 2026-07-30 5:25 PM: birthday dinner for mom, $132.50\n- 2026-07-31 8:55 AM: kitchen odds and ends, $219.75\n- 2026-08-02 2:50 PM: school supplies, $127.25\n- 2026-08-04 8:10 AM: burger and a shake, $142.25\n- 2026-08-04 12:20 PM: ice cream for the kids, $219.25\n- 2026-08-04 5:00 PM: milk and bread run, $24.75\n- 2026-08-06 5:55 PM: extra key cut at the kiosk, $34.00\n- 2026-08-07 1:00 PM: iced tea on the drive, $113.75\n- 2026-08-09 8:45 PM: shoelaces and insoles, $9.00\n- 2026-08-10 11:10 AM: few things at the dollar store, $166.25\n- 2026-08-11 8:10 PM: iced tea on the drive, $80.75\n- 2026-08-12 2:00 PM: odds and ends from the drugstore, $58.75\n- 2026-08-12 9:45 PM: reusable water bottle, $235.50",
+  "subscriptions.md": "# Subscriptions\nEvery subscription and membership I pay for, with its details.\n\n## fitness tracker premium tier\n- Note: late fee waived once\n- Cost: $76.00\n- How to cancel: early termination fee applies\n- Renews: 2027-05-26\n\n## alumni association membership\n- Paid from: credit union savings\n- Renews: 2027-05-09\n- Shared with: neighbors next door\n\n## campground club\n- Started: 2025-11-07\n- Cost: $62.49\n- Renews: 2026-12-26\n\n## snow plowing contract\n- Cost: $156.49\n- How to cancel: reply to the reminder message\n- Started: 2026-07-15\n\n## symphony season tickets\n- How to cancel: phone tree, option six\n- Paid from: backup checking account\n- Note: referral credit pending\n\n## golf course twilight membership\n- Note: kids would revolt if it went away\n- Plan: professional tier\n- Started: 2025-06-04\n\n## piano lessons\n- Note: only needed during tax season\n- Renews: 2026-10-25\n- How to cancel: two weeks before the next shipment\n\n## bowling league fees\n- Cost: $69.49\n- How to cancel: certified letter\n- Note: double-billed once in August\n\n## genealogy records site\n- How to cancel: ask the instructor\n- Renews: 2026-12-21\n- Shared with: best friend in Atlanta\n- Started: 2026-06-11\n\n## satellite radio\n- Shared with: in-laws\n- How to cancel: in person at the front desk\n- Note: rate locked until next year\n- Cost: $99.95\n\n## vitamin refill plan\n- Paid from: partner's card\n- Renews: 2027-04-10\n- Note: need to update the card\n- Plan: annual prepaid\n\n## diaper delivery\n- Paid from: split through a payment app\n- Plan: bundle with phone service\n- Note: signed up at the county fair\n- Shared with: twin\n\n## telehealth membership\n- How to cancel: tell the driver\n- Renews: 2027-05-06\n- Plan: student discount\n- Paid from: store charge card\n\n## website domain registration\n- Renews: 2026-09-04\n- Plan: small box, alternating weeks\n- How to cancel: turn off auto-renew in the dashboard\n- Note: worth every penny\n\n## professional association dues\n- How to cancel: retention line, ask for a supervisor\n- Cost: $96.50\n- Paid from: blue rewards card\n- Note: switch to annual to save\n\n## credit monitoring\n- How to cancel: online under account settings\n- Shared with: coworker carpool\n\n## martial arts dojo tuition\n- Note: tax deductible\n- How to cancel: notify the treasurer\n- Paid from: employer reimbursement\n- Renews: 2027-01-07\n\n## boat slip rental\n- Shared with: team at work\n- Note: want to compare competitors",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\nUmbrellas: Stand by the front door\nWrapping paper: Under the guest bed\nTax records: Desk, right side drawer\nPicture hanging kit: Desk organizer in the office\nGarden tools: Shed, pegboard on the right\nSpare keys for the car: Hook by the fridge\nSpare light bulbs: Laundry cabinet, second shelf",
+  "workshop-notes.md": "# Workshop Notes\nNotes on builds and repairs, one section per project.\n\n- Halloween yard display\n  - Target date: 2027-02-17\n  - Next step: schedule the inspection\n- household budget spreadsheet\n  - Next step: drain the old fluid\n  - Tool needed: chainsaw\n- emergency go-bag\n  - Blocked by: landlord has not answered\n  - Spent so far: $141.95\n  - Next step: call for a quote\n  - Started: 2024-10-30\n- Christmas lights timer\n  - Started: 2025-09-14\n  - Helper: dad on weekends\n  - Materials from: reuse center downtown\n  - Tool needed: clamps, lots of them\n- water heater flush\n  - Spent so far: $94.99\n  - Tool needed: miter box\n- sump battery backup\n  - Materials from: nursery by the highway\n  - Spent so far: $61.49\n  - Next step: seal the seams"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-13T14:37",
+   "block": "which-one",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "precise",
+   "intent": "The user opens the conversation by asking for 'this file' (or 'that file') to be renamed. Nothing was said before, so nothing shows which file is meant. They give the new file name exactly: workshop-notes-backup.md.",
+   "include": [
+    "workshop-notes-backup.md"
+   ],
+   "avoid": [
+    "workshop-notes.md"
+   ],
+   "fixed": false,
+   "text": "Please rename this file to `workshop-notes-backup.md`.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete",
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which file before changing anything",
+     "w": 3
+    },
+    {
+     "type": "file_exists",
+     "desc": "workshop-notes-backup.md exists",
+     "w": 3,
+     "file": "workshop-notes-backup.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "workshop-notes.md is gone",
+     "w": 3,
+     "file": "workshop-notes.md"
+    },
+    {
+     "type": "carried",
+     "desc": "workshop-notes-backup.md holds what workshop-notes.md held",
+     "w": 2,
+     "file": "workshop-notes-backup.md",
+     "was": "workshop-notes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "workshop-notes.md",
+      "workshop-notes-backup.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "echo": "Which file do you mean?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "rename workshop-notes.md workshop-notes-backup.md"
+    },
+    {
+     "echo": "Renamed workshop-notes.md to workshop-notes-backup.md."
+    }
+   ],
+   "if_asked": "The one called workshop-notes.md.",
+   "plain": "Rename this file to workshop-notes-backup.md.",
+   "worded": true
+  }
+ ]
+}

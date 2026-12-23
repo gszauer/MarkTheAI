@@ -1,0 +1,111 @@
+{
+ "id": "m300-543",
+ "now": "2026-01-23T13:27",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "w_typo"
+  ],
+  "person": "Zara, a optometrist living in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "market-stall.md": "# Zara’s Saturday Frame Stall\nMy checklist for the secondhand glasses frame stall at Bellwick University’s winter market.\n\n1. Collect the folding table from Mina at the optometry clinic\n2. Meet Dev by the library arch at 8:15 AM\n3. Put the small frames in the blue tray\n4. Set aside the round green pair for Leila from the campus bookshop\n5. Bring a miror so people can try on frames\n6. Write the prices on the backs of old appointment cards\n7. Make a sign saying that prescription lenses are not included\n8. Keep enough coins to give change for a tenner\n9. Drop the unsold frames at the repair café after lunch",
+  "dad-birthday.md": "# Dad’s Birthday Lunch\nIdeas for Dad’s lunch at my place on 2026-02-08.\n\n- Ask Nisha to bring the old family photo album\n- Make the lemon cake Dad likes\n- Borrow two chairs from Jo upstairs\n- Put the kettle on at 12:30 PM"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-01-23T13:27",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Saturday frame stall checklist, I spelled ‘mirror’ wrong. It should be ‘mirror’, not ‘miror’.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "5. Bring a mirror so people can try on frames: there",
+     "w": 3,
+     "file": "market-stall.md",
+     "re": "^\\s*5[.)]\\s*Bring\\ a\\ mirror\\ so\\ people\\ can\\ try\\ on\\ frames\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "5. Bring a miror so people can try on frames: no longer there",
+     "w": 3,
+     "file": "market-stall.md",
+     "re": "^\\s*(?:[-*+]\\s*(?:\\[[ xX]\\]\\s*)?|\\d+[.)]\\s*)?Bring\\ a\\ miror\\ so\\ people\\ can\\ try\\ on\\ frames\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "market-stall.md has 9 list and table lines",
+     "w": 2,
+     "file": "market-stall.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "market-stall.md",
+     "patterns": [
+      "^\\s*1[.)]\\s*Collect\\ the\\ folding\\ table\\ from\\ Mina\\ at\\ the\\ optometry\\ clinic\\s*$",
+      "^\\s*2[.)]\\s*Meet\\ Dev\\ by\\ the\\ library\\ arch\\ at\\ 8:15\\ AM\\s*$",
+      "^\\s*3[.)]\\s*Put\\ the\\ small\\ frames\\ in\\ the\\ blue\\ tray\\s*$",
+      "^\\s*4[.)]\\s*Set\\ aside\\ the\\ round\\ green\\ pair\\ for\\ Leila\\ from\\ the\\ campus\\ bookshop\\s*$",
+      "^\\s*5[.)]\\s*Bring\\ a\\ mirror\\ so\\ people\\ can\\ try\\ on\\ frames\\s*$",
+      "^\\s*6[.)]\\s*Write\\ the\\ prices\\ on\\ the\\ backs\\ of\\ old\\ appointment\\ cards\\s*$",
+      "^\\s*7[.)]\\s*Make\\ a\\ sign\\ saying\\ that\\ prescription\\ lenses\\ are\\ not\\ included\\s*$",
+      "^\\s*8[.)]\\s*Keep\\ enough\\ coins\\ to\\ give\\ change\\ for\\ a\\ tenner\\s*$",
+      "^\\s*9[.)]\\s*Drop\\ the\\ unsold\\ frames\\ at\\ the\\ repair\\ café\\ after\\ lunch\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "market-stall.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read market-stall.md"
+    },
+    {
+     "call": "replace market-stall.md 8-8",
+     "body": "5. Bring a mirror so people can try on frames"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

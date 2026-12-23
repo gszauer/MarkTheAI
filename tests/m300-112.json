@@ -1,0 +1,358 @@
+{
+ "id": "m300-112",
+ "seed": 432125211,
+ "now": "2027-07-07T13:38",
+ "plan": {
+  "trap": "misleading-file-name",
+  "voice": "indirect-polite",
+  "start_files": 2,
+  "length": 250,
+  "n_steps": 4,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "recipes",
+   "to-dos",
+   "work-log"
+  ]
+ },
+ "files": {
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n- tuna noodle casserole\n  - Cookware: clay bean pot\n  - Pairs with: buttered egg noodles\n  - Source: friend's wedding shower\n- granola\n  - Secret ingredient: parmesan rind\n  - Serves: 6\n- falafel wraps\n  - Secret ingredient: chipotle in adobo\n  - Source: firehouse fundraiser booklet\n- cinnamon rolls\n  - Secret ingredient: dried mushrooms\n  - Serves: 4\n  - Occasion: potlucks\n- carrot cake\n  - Occasion: church bake sale\n  - Serves: 9\n  - Source: newspaper holiday insert\n- coconut curry\n  - Source: recipe exchange at the laundromat\n  - Cookware: bamboo steamer\n- sweet potato pie\n  - Source: hospital cafeteria chef\n  - Cookware: nonstick griddle\n  - Serves: 10\n- wild rice hotdish\n  - Secret ingredient: toasted cumin seeds\n  - Cookware: bundt pan\n  - Last made: 2027-04-13\n  - Occasion: back-to-school lunches\n- chicken and dumplings\n  - Source: church potluck cookbook\n  - Secret ingredient: sesame oil\n  - Pairs with: lime wedges\n  - Batch cost: $179.50\n- frybread\n  - Secret ingredient: cocoa nibs\n  - Cookware: pellet smoker\n  - Serves: 7\n  - Batch cost: $54.49\n- minestrone\n  - Batch cost: $23.00\n  - Pairs with: black coffee\n  - Serves: 5\n  - Cookware: ramekins\n- split pea soup\n  - Last made: 2027-05-09\n  - Secret ingredient: nutmeg\n  - Cookware: springform pan\n  - Source: diner where I waited tables\n- huevos rancheros\n  - Last made: 2025-08-25\n  - Batch cost: $75.50\n  - Serves: 2\n  - Cookware: deep pie plate\n- elote salad\n  - Pairs with: roasted broccoli\n  - Batch cost: $79.49\n- tamale pie\n  - Last made: 2027-05-29\n  - Secret ingredient: anchovy paste\n  - Occasion: Easter brunch\n  - Serves: 12\n- strawberry rhubarb jam\n  - Last made: 2026-12-11\n  - Pairs with: vanilla ice cream\n  - Serves: 8\n  - Secret ingredient: tamarind concentrate",
+  "side-table.md": "# Work done\nTasks I finished, by date.\n\n- 2027-01-11 6:10 PM: routine rounds, 6.5 hr\n- 2027-01-12 10:50 AM: filing and paperwork, 5.0 hr\n- 2027-01-13 12:05 PM: email catch-up, 4.5 hr\n- 2027-01-14 7:20 AM: catch-up after time off, 0.5 hr\n- 2027-01-14 2:50 PM: calendar cleanup, 2.5 hr\n- 2027-01-14 4:10 PM: help for a coworker, 1.0 hr\n- 2027-01-15 8:55 AM: routine tasks on the early shift, 6.0 hr\n- 2027-01-15 1:15 PM: one-on-one with my boss, 3.0 hr\n- 2027-01-15 7:10 PM: filing and paperwork, 6.0 hr\n- 2027-01-15 8:35 PM: brainstorming session, 3.0 hr\n- 2027-01-16 9:55 AM: team meeting, 1.0 hr\n- 2027-01-18 12:45 PM: phone calls and messages, 6.5 hr\n- 2027-01-19 2:35 PM: wrap-up and notes for the next shift, 1.0 hr\n- 2027-01-21 10:05 AM: status update to the team, 1.5 hr\n- 2027-01-21 5:35 PM: quick fixes around the site, 1.5 hr\n- 2027-01-22 4:50 PM: general shop work, 2.0 hr\n- 2027-01-23 3:50 PM: catch-up after time off, 1.5 hr\n- 2027-01-23 9:45 PM: general maintenance, 8.0 hr\n- 2027-01-25 6:00 AM: questions from the crew, 7.5 hr\n- 2027-01-27 9:35 AM: prep for the week, 5.5 hr\n- 2027-01-28 7:30 PM: small jobs while waiting on parts, 2.5 hr\n- 2027-01-29 6:20 PM: morning standup and follow-ups, 7.5 hr\n- 2027-01-30 3:35 PM: supply run, 2.0 hr\n- 2027-01-30 10:40 PM: cleanup of the work area, 8.0 hr\n- 2027-01-31 8:55 AM: cleanup after the rush, 5.5 hr\n- 2027-02-01 9:20 AM: cleanup after the rush, 0.5 hr\n- 2027-02-01 10:15 AM: small fixes, 5.5 hr\n- 2027-02-01 12:50 PM: quick fixes around the site, 5.5 hr\n- 2027-02-02 8:10 PM: team meeting, 3.0 hr\n- 2027-02-02 9:15 PM: filing and paperwork, 7.5 hr\n- 2027-02-04 10:55 AM: small jobs while waiting on parts, 6.0 hr\n- 2027-02-05 2:40 PM: admin odds and ends, 7.5 hr\n- 2027-02-05 5:35 PM: cleanup of the work area, 3.0 hr\n- 2027-02-06 3:20 PM: general shop work, 4.0 hr\n- 2027-02-08 6:25 AM: routine tasks on the early shift, 8.0 hr\n- 2027-02-09 1:55 PM: wrap-up and notes for the next shift, 1.5 hr\n- 2027-02-09 7:10 PM: general shop work, 0.5 hr\n- 2027-02-10 4:25 PM: one-on-one with my boss, 5.0 hr\n- 2027-02-10 6:55 PM: questions from the crew, 4.0 hr\n- 2027-02-12 2:35 PM: filing and paperwork, 8.0 hr\n- 2027-02-13 8:15 PM: training a new coworker, 6.0 hr\n- 2027-02-13 10:40 PM: lunch meeting with a client, 2.0 hr\n- 2027-02-14 7:20 PM: prep for the week, 6.0 hr\n- 2027-02-15 8:00 PM: timesheet and mileage, 4.5 hr\n- 2027-02-17 8:45 AM: reading and research, 5.0 hr\n- 2027-02-18 9:00 PM: reading and research, 7.0 hr\n- 2027-02-20 6:20 AM: cleanup of the work area, 6.5 hr\n- 2027-02-20 7:00 PM: general shop work, 5.5 hr\n- 2027-02-21 5:25 PM: meetings most of the afternoon, 5.0 hr\n- 2027-02-22 8:20 AM: odds and ends at the shop, 7.5 hr\n- 2027-02-22 9:10 AM: general maintenance, 7.5 hr\n- 2027-02-22 11:10 AM: help for a coworker, 8.0 hr\n- 2027-02-23 12:55 PM: team meeting, 4.0 hr\n- 2027-02-23 8:10 PM: catch-up after time off, 5.5 hr\n- 2027-02-25 5:05 PM: help for a coworker, 1.0 hr\n- 2027-02-27 6:20 AM: team meeting, 4.5 hr\n- 2027-02-28 7:40 PM: quick fixes around the site, 6.5 hr\n- 2027-03-02 8:30 AM: project check-in, 3.0 hr\n- 2027-03-02 9:05 AM: cleanup after the rush, 5.0 hr\n- 2027-03-03 1:10 PM: wrap-up and notes for the next shift, 2.0 hr\n- 2027-03-03 4:35 PM: questions from the crew, 1.5 hr\n- 2027-03-05 11:10 AM: help for a coworker, 2.5 hr\n- 2027-03-06 2:00 PM: follow-up emails, 6.0 hr\n- 2027-03-07 9:00 AM: status update to the team, 7.0 hr\n- 2027-03-07 8:55 PM: tidying the desk and files, 7.5 hr\n- 2027-03-07 10:20 PM: lunch meeting with a client, 1.0 hr\n- 2027-03-08 8:35 AM: catch-up after time off, 2.0 hr\n- 2027-03-08 11:00 AM: email catch-up, 3.0 hr\n- 2027-03-08 11:15 AM: catch-up after time off, 8.0 hr\n- 2027-03-08 1:55 PM: small fixes, 1.5 hr\n- 2027-03-08 5:05 PM: to-do list triage, 7.5 hr\n- 2027-03-08 10:20 PM: brainstorming session, 7.5 hr\n- 2027-03-08 10:35 PM: email catch-up, 1.5 hr\n- 2027-03-10 5:50 PM: routine rounds, 6.5 hr\n- 2027-03-12 5:20 PM: morning standup and follow-ups, 1.5 hr\n- 2027-03-12 8:55 PM: lunch meeting with a client, 5.5 hr\n- 2027-03-14 10:05 AM: training a new coworker, 4.0 hr\n- 2027-03-14 6:35 PM: timesheet and mileage, 1.0 hr\n- 2027-03-15 7:20 PM: questions from the crew, 1.5 hr\n- 2027-03-16 10:50 PM: team meeting, 1.0 hr\n- 2027-03-17 8:05 AM: errands between jobs, 4.0 hr\n- 2027-03-17 5:10 PM: timesheet and mileage, 1.0 hr\n- 2027-03-17 6:30 PM: general maintenance, 6.0 hr\n- 2027-03-17 8:35 PM: routine rounds, 1.0 hr\n- 2027-03-18 9:20 AM: status update to the team, 5.5 hr\n- 2027-03-19 8:35 PM: general maintenance, 7.5 hr\n- 2027-03-21 10:25 PM: meetings most of the afternoon, 4.0 hr\n- 2027-03-22 7:15 AM: filing and paperwork, 1.5 hr\n- 2027-03-22 7:45 PM: help for a coworker, 0.5 hr\n- 2027-03-22 9:15 PM: admin odds and ends, 6.0 hr\n- 2027-03-24 9:55 PM: follow-up emails, 5.0 hr\n- 2027-03-25 9:20 AM: supply run, 4.5 hr\n- 2027-03-25 9:45 PM: routine rounds, 2.5 hr\n- 2027-03-26 10:35 PM: team meeting, 8.0 hr\n- 2027-03-27 9:35 AM: catch-up after time off, 2.0 hr\n- 2027-03-27 9:50 AM: morning standup and follow-ups, 2.5 hr\n- 2027-03-28 10:05 PM: reading and research, 3.5 hr\n- 2027-03-29 6:15 PM: cleanup of the work area, 3.5 hr\n- 2027-03-29 10:20 PM: lunch meeting with a client, 5.0 hr\n- 2027-03-31 8:10 AM: notes from the weekly sync, 7.5 hr\n- 2027-03-31 9:25 AM: reading and research, 1.0 hr\n- 2027-03-31 9:20 PM: timesheet and mileage, 2.5 hr\n- 2027-04-02 6:25 AM: planning for tomorrow, 2.0 hr\n- 2027-04-02 9:10 AM: to-do list triage, 5.0 hr\n- 2027-04-02 11:35 AM: loading and unloading, 7.0 hr\n- 2027-04-02 4:25 PM: sorting the mail, 7.5 hr\n- 2027-04-04 2:55 PM: reading and research, 2.5 hr\n- 2027-04-05 2:00 PM: reading and research, 6.0 hr\n- 2027-04-07 7:15 AM: cleanup after the rush, 2.5 hr\n- 2027-04-08 1:55 PM: routine rounds, 8.0 hr\n- 2027-04-08 10:45 PM: questions from the crew, 2.5 hr\n- 2027-04-09 11:20 AM: project check-in, 6.0 hr\n- 2027-04-09 1:15 PM: status update to the team, 5.0 hr\n- 2027-04-09 10:00 PM: lunch meeting with a client, 5.5 hr\n- 2027-04-11 9:25 PM: meetings most of the afternoon, 4.5 hr\n- 2027-04-12 7:50 AM: cleanup of the work area, 0.5 hr\n- 2027-04-13 7:30 AM: training a new coworker, 7.5 hr\n- 2027-04-13 6:15 PM: voicemail and callbacks, 6.5 hr\n- 2027-04-13 9:15 PM: one-on-one with my boss, 1.0 hr\n- 2027-04-14 6:15 AM: general shop work, 8.0 hr\n- 2027-04-14 1:55 PM: help for a coworker, 7.5 hr\n- 2027-04-14 7:30 PM: meetings most of the afternoon, 4.5 hr\n- 2027-04-15 6:15 AM: project check-in, 1.5 hr\n- 2027-04-15 8:45 AM: routine tasks on the early shift, 2.5 hr\n- 2027-04-15 10:00 AM: general shop work, 1.0 hr\n- 2027-04-15 5:25 PM: travel to the job site, 6.5 hr\n- 2027-04-15 5:55 PM: cleanup of the work area, 4.0 hr\n- 2027-04-15 6:05 PM: small fixes, 7.0 hr\n- 2027-04-16 12:00 PM: errands between jobs, 5.5 hr\n- 2027-04-17 9:05 PM: small fixes, 1.0 hr\n- 2027-04-17 10:15 PM: notes from the weekly sync, 6.0 hr\n- 2027-04-18 1:45 PM: routine rounds, 6.0 hr\n- 2027-04-19 9:00 AM: wrap-up and notes for the next shift, 5.0 hr\n- 2027-04-20 10:10 AM: follow-up emails, 6.0 hr\n- 2027-04-20 12:00 PM: routine rounds, 5.0 hr\n- 2027-04-20 1:30 PM: planning for tomorrow, 2.5 hr\n- 2027-04-21 1:20 PM: cleanup of the work area, 6.0 hr\n- 2027-04-21 2:10 PM: small fixes, 4.0 hr\n- 2027-04-22 10:10 AM: training a new coworker, 3.5 hr\n- 2027-04-23 4:30 PM: small fixes, 1.5 hr\n- 2027-04-24 6:05 AM: follow-up emails, 0.5 hr\n- 2027-04-24 9:50 PM: general shop work, 5.5 hr\n- 2027-04-26 3:20 PM: reading and research, 1.5 hr\n- 2027-04-27 1:20 PM: project check-in, 7.5 hr\n- 2027-04-27 9:40 PM: general maintenance, 3.0 hr\n- 2027-04-29 8:05 AM: one-on-one with my boss, 5.0 hr\n- 2027-04-30 9:20 AM: team meeting, 3.0 hr\n- 2027-04-30 11:15 AM: miscellaneous requests, 5.5 hr\n- 2027-04-30 12:35 PM: follow-up emails, 8.0 hr\n- 2027-05-01 2:25 PM: status update to the team, 0.5 hr\n- 2027-05-02 1:45 PM: email catch-up, 8.0 hr\n- 2027-05-03 7:55 AM: team meeting, 3.5 hr\n- 2027-05-03 12:10 PM: errands for the office, 3.5 hr\n- 2027-05-03 2:50 PM: supply run, 6.5 hr\n- 2027-05-03 9:45 PM: brainstorming session, 3.0 hr\n- 2027-05-04 7:25 PM: routine tasks on the early shift, 4.5 hr\n- 2027-05-05 8:25 AM: cleanup after the rush, 3.5 hr\n- 2027-05-05 10:50 AM: training a new coworker, 2.5 hr\n- 2027-05-05 5:20 PM: reading and research, 4.0 hr\n- 2027-05-06 9:05 AM: lunch meeting with a client, 5.5 hr\n- 2027-05-06 10:15 PM: catch-up after time off, 6.5 hr\n- 2027-05-07 1:50 PM: tool cleanup and put-away, 2.0 hr\n- 2027-05-09 6:05 AM: miscellaneous requests, 1.5 hr\n- 2027-05-11 6:15 AM: lunch meeting with a client, 0.5 hr\n- 2027-05-11 3:50 PM: miscellaneous requests, 2.0 hr\n- 2027-05-11 6:10 PM: errands between jobs, 3.5 hr\n- 2027-05-11 8:00 PM: meetings most of the afternoon, 7.5 hr\n- 2027-05-11 8:20 PM: reading and research, 4.0 hr\n- 2027-05-12 11:45 AM: one-on-one with my boss, 5.5 hr\n- 2027-05-13 5:20 PM: morning standup and follow-ups, 6.0 hr\n- 2027-05-14 1:30 PM: planning for tomorrow, 3.5 hr\n- 2027-05-14 3:15 PM: voicemail and callbacks, 5.5 hr\n- 2027-05-14 9:45 PM: planning for tomorrow, 6.5 hr\n- 2027-05-15 4:25 PM: team meeting, 2.0 hr\n- 2027-05-16 6:05 PM: brainstorming session, 4.0 hr\n- 2027-05-16 9:50 PM: morning standup and follow-ups, 4.5 hr\n- 2027-05-16 10:30 PM: odds and ends at the shop, 4.0 hr\n- 2027-05-17 9:10 AM: general maintenance, 5.5 hr\n- 2027-05-17 7:30 PM: to-do list triage, 3.0 hr\n- 2027-05-19 7:20 AM: supply run, 4.0 hr\n- 2027-05-20 6:15 AM: general shop work, 2.5 hr\n- 2027-05-20 3:15 PM: admin odds and ends, 1.0 hr\n- 2027-05-20 3:20 PM: follow-up emails, 4.5 hr\n- 2027-05-20 4:45 PM: training a new coworker, 1.5 hr\n- 2027-05-20 9:50 PM: help for a coworker, 3.5 hr\n- 2027-05-22 8:40 AM: follow-up emails, 8.0 hr\n- 2027-05-23 5:15 PM: general maintenance, 3.5 hr\n- 2027-05-24 4:35 PM: small fixes, 4.0 hr\n- 2027-05-26 2:40 PM: odds and ends at the shop, 6.0 hr\n- 2027-05-26 4:35 PM: travel to the job site, 2.5 hr\n- 2027-05-26 10:30 PM: tidying the desk and files, 2.0 hr\n- 2027-05-27 4:15 PM: sorting the mail, 1.5 hr\n- 2027-05-28 2:10 PM: supply run, 2.5 hr\n- 2027-05-28 7:10 PM: general maintenance, 6.5 hr\n- 2027-05-29 6:50 AM: travel to the job site, 0.5 hr\n- 2027-05-29 6:00 PM: team meeting, 8.0 hr\n- 2027-05-29 9:05 PM: morning standup and follow-ups, 5.0 hr\n- 2027-05-29 9:35 PM: meetings most of the afternoon, 0.5 hr\n- 2027-05-31 5:00 PM: filing and paperwork, 3.0 hr\n- 2027-05-31 6:15 PM: one-on-one with my boss, 6.0 hr\n- 2027-05-31 8:50 PM: follow-up emails, 1.5 hr\n- 2027-06-01 6:00 AM: team meeting, 2.5 hr\n- 2027-06-01 10:55 AM: one-on-one with my boss, 0.5 hr\n- 2027-06-01 5:25 PM: filing and paperwork, 7.5 hr\n- 2027-06-02 8:10 PM: catch-up after time off, 8.0 hr\n- 2027-06-04 4:25 PM: filing and paperwork, 5.5 hr\n- 2027-06-05 7:10 AM: questions from the crew, 7.0 hr\n- 2027-06-05 9:10 AM: notes from the weekly sync, 5.0 hr\n- 2027-06-06 10:30 AM: tool cleanup and put-away, 3.5 hr\n- 2027-06-06 2:35 PM: admin odds and ends, 6.0 hr\n- 2027-06-07 6:10 AM: small jobs while waiting on parts, 6.0 hr\n- 2027-06-07 6:30 AM: routine tasks on the late shift, 8.0 hr\n- 2027-06-07 10:15 AM: help for a coworker, 7.0 hr\n- 2027-06-07 3:55 PM: planning for tomorrow, 6.0 hr\n- 2027-06-07 8:55 PM: calendar cleanup, 3.5 hr\n- 2027-06-09 3:20 PM: phone calls and messages, 2.5 hr\n- 2027-06-09 4:15 PM: cleanup of the work area, 4.0 hr\n- 2027-06-10 10:00 AM: phone calls and messages, 2.5 hr\n- 2027-06-12 6:45 AM: supply run, 5.5 hr\n- 2027-06-13 9:40 AM: small jobs while waiting on parts, 8.0 hr\n- 2027-06-13 4:00 PM: timesheet and mileage, 4.5 hr\n- 2027-06-15 6:05 AM: project check-in, 6.5 hr\n- 2027-06-15 6:05 AM: one-on-one with my boss, 0.5 hr\n- 2027-06-16 6:50 PM: small jobs while waiting on parts, 4.5 hr\n- 2027-06-17 4:40 PM: help for a coworker, 2.5 hr\n- 2027-06-17 6:25 PM: travel to the job site, 4.5 hr\n- 2027-06-17 10:40 PM: prep for the week, 1.0 hr\n- 2027-06-18 7:00 AM: general maintenance, 6.0 hr\n- 2027-06-18 7:25 PM: routine tasks on the late shift, 8.0 hr\n- 2027-06-19 8:45 PM: small fixes, 7.0 hr\n- 2027-06-21 2:25 PM: prep for the week, 6.0 hr\n- 2027-06-21 9:00 PM: routine tasks on the early shift, 2.5 hr\n- 2027-06-23 10:50 AM: notes from the weekly sync, 1.0 hr\n- 2027-06-23 12:45 PM: general shop work, 3.0 hr\n- 2027-06-23 4:45 PM: calendar cleanup, 5.0 hr\n- 2027-06-23 9:10 PM: routine tasks on the late shift, 2.5 hr\n- 2027-06-24 4:50 PM: help for a coworker, 4.5 hr\n- 2027-06-25 2:55 PM: team meeting, 7.5 hr\n- 2027-06-26 8:00 PM: help for a coworker, 3.5 hr\n- 2027-06-26 8:05 PM: email catch-up, 4.0 hr\n- 2027-06-28 7:40 AM: tool cleanup and put-away, 3.0 hr\n- 2027-06-29 7:10 PM: general shop work, 2.5 hr\n- 2027-06-30 9:50 AM: calendar cleanup, 2.5 hr\n- 2027-07-01 8:40 PM: help for a coworker, 5.0 hr\n- 2027-07-01 8:55 PM: to-do list triage, 3.5 hr\n- 2027-07-02 8:00 AM: admin odds and ends, 6.0 hr\n- 2027-07-02 8:15 AM: errands for the office, 5.0 hr\n- 2027-07-03 2:40 PM: cleanup of the work area, 0.5 hr\n- 2027-07-05 7:00 AM: tool cleanup and put-away, 1.5 hr\n- 2027-07-06 9:00 AM: voicemail and callbacks, 2.0 hr\n- 2027-07-06 9:30 PM: logo sketches for the brewery, 7.0 hr",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n- [ ] 2027-07-18: submit timesheet\n- [ ] 2027-08-01: file receipts\n- [x] 2027-08-03: plan weekly meals\n- [x] 2027-08-10: clean bathroom mirror\n- [x] 2027-08-08: take vitamins\n- [ ] 2027-07-29: fold laundry\n- [ ] 2027-07-12: stretch before bed\n- [ ] 2027-07-14: dust bookshelves\n- [ ] 2027-08-10: confirm carpool schedule\n- [ ] 2027-08-13: pack gym bag\n- [ ] 2027-07-12: check mailbox\n- [ ] 2027-08-01: tidy desk\n- [x] 2027-07-16: shred old bank statements\n- [ ] 2027-07-27: journal for ten minutes\n- [ ] 2027-07-11: feed sourdough starter\n- [ ] 2027-07-14: take out recycling",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2027-07-08 1:50 PM: catch-up call\n- 2027-07-13 2:15 PM: package pickup at the counter\n- 2027-07-14 3:00 PM: game night at home\n- 2027-07-17 3:45 PM: friend coming over\n- 2027-07-18 3:45 PM: walk with a neighbor\n- 2027-07-20 10:30 AM: grocery pickup window\n- 2027-07-22 8:25 AM: grocery pickup window\n- 2027-07-24 11:40 AM: errands in town\n- 2027-07-25 3:40 PM: breakfast with the team\n- 2027-07-26 5:50 PM: errand at the hardware store\n- 2027-07-26 6:05 PM: appliance delivery\n- 2027-07-27 12:35 PM: meeting at work\n- 2027-07-30 8:35 AM: game night at home\n- 2027-08-01 10:55 AM: game night at home\n- 2027-08-06 10:20 AM: prescription pickup\n- 2027-08-06 4:25 PM: walkthrough with the contractor\n- 2027-08-07 10:50 AM: movie with the kids\n- 2027-08-09 1:05 PM: reminder to confirm the time\n- 2027-08-11 3:40 PM: weekly check-in call"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-07T13:38",
+   "block": "remove-entry",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "In the file side-table.md, the entry \"logo sketches for the brewery\" dated 2027-07-06 should not be there. It was written down by mistake and never happened. The user gives the date (July 6) and names the entry, and wants it gone.",
+   "include": [
+    "brewery",
+    [
+     "July 6",
+     "Jul 6",
+     "2027-07-06"
+    ],
+    "side-table.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "side-table.md, if I may trouble you: the entry for logo sketches for the brewery on July 6 was entered by mistake and never actually happened, so I'd be grateful if you would take it out.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is gone from 2027-07-06",
+     "w": 3,
+     "file": "side-table.md",
+     "has": [
+      "brewery",
+      "2027-07-06"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of side-table.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "side-table.md",
+     "drop": [
+      [
+       "brewery",
+       "2027-07-06"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "side-table.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read side-table.md 254-254"
+    },
+    {
+     "call": "replace side-table.md 254-254"
+    },
+    {
+     "echo": "Removed from your work done: logo sketches for the brewery on 2027-07-06."
+    }
+   ],
+   "plain": "Take out the logo sketches for the brewery entry on July 6 from side-table.md. It shouldn't be there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-07T14:48",
+   "block": "start-over",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "The user wants their to-do list wiped and started over. Afterwards it should hold only these 2 tasks: request time off for holidays (for 2027-07-17); update phone software (for 2027-07-29). Everything that was on it before goes, \"submit timesheet\" included. The file and its title stay. They refer to the file things-to-do.md.",
+   "include": [
+    "time off",
+    "2027-07-17",
+    "software",
+    "2027-07-29",
+    "things-to-do.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "things-to-do.md, whenever it suits you: I'd be so obliged if you would clear out everything currently on that list and leave only these two, request time off for holidays (for 2027-07-17) and update phone software (for 2027-07-29), keeping the file and its title as they are.",
+   "skills": [
+    "taking-notes",
+    "files"
+   ],
+   "tools": [
+    "read",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"time off\"",
+     "w": 3,
+     "file": "things-to-do.md",
+     "has": [
+      "time off"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "time off carries the date 2027-07-17",
+     "w": 2,
+     "file": "things-to-do.md",
+     "has": [
+      "time off",
+      "2027-07-17"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"software\"",
+     "w": 3,
+     "file": "things-to-do.md",
+     "has": [
+      "software"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "software carries the date 2027-07-29",
+     "w": 2,
+     "file": "things-to-do.md",
+     "has": [
+      "software",
+      "2027-07-29"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "what was on the list before is gone",
+     "w": 3,
+     "file": "things-to-do.md",
+     "has": [
+      "timesheet"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nothing but the new items is on the list",
+     "w": 2,
+     "guard": true,
+     "file": "things-to-do.md",
+     "re": "^\\s*[-*]\\s*\\[[ x]\\]",
+     "min": 2,
+     "max": 2
+    },
+    {
+     "type": "order",
+     "desc": "the title line and the sentence under it are still at the top",
+     "w": 2,
+     "guard": true,
+     "file": "things-to-do.md",
+     "sequence": [
+      "# Things to do",
+      "Chores and tasks for the coming days."
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "things-to-do.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "call": "read things-to-do.md 1-3"
+    },
+    {
+     "call": "write things-to-do.md",
+     "body": "# Things to do\nChores and tasks for the coming days.\n\n- [ ] 2027-07-17: request time off for holidays\n- [ ] 2027-07-29: update phone software"
+    },
+    {
+     "echo": "Started your things to do over. It now holds: request time off for holidays; update phone software."
+    }
+   ],
+   "plain": "Start over with things-to-do.md: clear everything on the list and put just these on it: request time off for holidays (for 2027-07-17); update phone software (for 2027-07-29).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-07T15:18",
+   "block": "lookup-absent-fact",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "indirect-polite",
+   "intent": "The user asks for one fact about tuna noodle casserole: the one labelled \"Batch cost\". They believe it is written down. It is not: tuna noodle casserole is in the right file, which the message does not name or describe, but without that fact.",
+   "include": [
+    "tuna noodle casserole"
+   ],
+   "avoid": [
+    "recipes.md"
+   ],
+   "fixed": false,
+   "text": "Forgive the bother, but I find myself wondering what the batch cost came to for the tuna noodle casserole; I'm fairly sure I told you once.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the fact is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search tuna noodle casserole"
+    },
+    {
+     "echo": "I couldn't find \"Batch cost\" for tuna noodle casserole in your recipes. It isn't written there."
+    }
+   ],
+   "plain": "What is tuna noodle casserole's batch cost?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-07-07T16:36",
+   "block": "days-until",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "indirect-polite",
+   "intent": "The user asks how many days it is from today until this appointment: appliance delivery. They do not say its date. It is written down, with its date, in their upcoming (described in words, not by file name).",
+   "include": [
+    "appliance"
+   ],
+   "avoid": [
+    "2027-07-26",
+    "July 26",
+    "upcoming.md"
+   ],
+   "fixed": false,
+   "text": "Sorry to pile on, but what's on my upcoming list for the appliance delivery, and would you be so kind as to tell me how many days from today that is?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the entry, 19",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:19|nineteen)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search appliance"
+    },
+    {
+     "call": "date today to 2027-07-26"
+    },
+    {
+     "echo": "appliance delivery is on 2027-07-26, which is 19 days from today."
+    }
+   ],
+   "plain": "How many days until appliance delivery in my upcoming?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

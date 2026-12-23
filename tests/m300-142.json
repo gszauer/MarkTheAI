@@ -1,0 +1,378 @@
+{
+ "id": "m300-142",
+ "seed": 1905340344,
+ "now": "2027-10-22T16:51",
+ "plan": {
+  "trap": "archive-twin",
+  "voice": "lowercase",
+  "start_files": 6,
+  "length": 3,
+  "n_steps": 3,
+  "actual_files": 7,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "doctor-questions",
+   "food",
+   "garden",
+   "home-reference",
+   "people",
+   "shopping"
+  ]
+ },
+ "files": {
+  "checkup-list.md": "# Checkup list\nConcerns to mention at the annual checkup.\n\n## Referrals\n- [ ] shaky hands in the morning\n- [ ] trouble swallowing pills\n- [ ] bug repellent safe for kids\n- [ ] bruising easily\n\n## Symptoms\n- [x] sore gums\n- [ ] brittle nails\n- [ ] dandruff shampoo recommendation\n- [x] itchy scalp\n\n## Medications\n- [ ] safe exercise after sixty\n- [x] motion sickness patches\n- [ ] over-the-counter sleep aids\n- [ ] sunscreen for sensitive skin\n\n## Tests\n- [ ] ingrown hair bump\n- [ ] twitching eyelid\n- [ ] sore calf after flights\n- [x] copy of last visit summary",
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n- 2027-10-13 7:20 AM: pork fried rice takeout, 380 cal\n- 2027-10-13 8:55 PM: baked cod with lemon, 80 cal\n- 2027-10-14 6:40 AM: peach crisp with cream, 320 cal\n- 2027-10-14 7:45 AM: key lime pie slice, 790 cal\n- 2027-10-14 5:40 PM: tomato and mozzarella panini, 840 cal\n- 2027-10-14 6:45 PM: toast with jam, 770 cal\n- 2027-10-16 8:35 PM: pork chops with applesauce, 560 cal\n- 2027-10-18 4:30 PM: sliced cucumbers with dill dip, 590 cal\n- 2027-10-18 4:55 PM: black coffee and a glazed donut, 940 cal\n- 2027-10-18 5:25 PM: clementine and a cheese stick, 870 cal\n- 2027-10-19 10:35 PM: bowl of grapes, 830 cal\n- 2027-10-20 5:10 PM: roast beef on a kaiser roll, 510 cal\n- 2027-10-20 9:55 PM: leftover turkey and stuffing, 130 cal\n- 2027-10-21 10:00 PM: vanilla ice cream cone, 920 cal\n- 2027-10-22 1:51 PM: salmon poke bowl, 610 cal\n- 2027-10-22 2:37 PM: frozen yogurt with sprinkles, 570 cal\n- 2027-10-22 6:27 PM: greek yogurt with honey and granola, 870 cal",
+  "garden.md": "# Garden\nWhat got done in the garden.\n\n## 2027-10-15\n- bed edges tidied\n\n## 2027-10-16\n- plant labels rewritten\n\n## 2027-10-17\n- morning walk-through\n- shed tidying\n- hand watering the dry corner\n- puttering around the beds\n\n## 2027-10-18\n- evening watering\n- bed edges tidied\n\n## 2027-10-20\n- hose repair\n- watering while on the phone\n\n## 2027-10-21\n- bucket of weeds to the bin",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\nBatteries: Kitchen drawer left of the stove\nPhoto albums: Office bookcase, lowest shelf\nStamps and envelopes: Kitchen desk organizer\nTrash bags: Under the kitchen sink\nGarden tools: Shed, pegboard on the right\nWrapping paper: Under the guest bed\nPotting soil: Shed floor",
+  "life-list-old.md": "# Life list (old)\nArchived goals from 2026. No longer in use.\n\n## Creative\n- [ ] walk a labyrinth\n- [ ] spend a night on a houseboat\n- [ ] go tubing down a river\n- [ ] go to a hockey game\n\n## Travel\n- [ ] ride a ferris wheel at night\n- [x] watch a sunset over the desert\n- [ ] write a letter to future self\n\n## Skills\n- [ ] pick apples at an orchard\n- [x] milk a cow\n- [x] taste wine at a vineyard\n- [ ] go to a renaissance fair\n\n## Family\n- [x] learn to juggle\n- [ ] go ice fishing\n- [x] send a message in a bottle",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n## Skills\n- [ ] learn to two-step\n\n## Creative\n- [ ] learn to juggle\n- [ ] eat lobster on the Maine coast\n\n## Family\n- [ ] walk across a suspension bridge",
+  "people.md": "# People\nFacts about friends, family and other people I know.\n\n- Vijay\n  - Lives in: Tucson\n  - Allergic to: birch pollen\n- Thelma\n  - Met at: old apartment building\n  - Lives in: Anchorage\n- Seoyeon\n  - Allergic to: nickel\n  - Birthday: January 28\n  - Met at: Army basic training\n- Priscilla\n  - Allergic to: codeine\n  - Works as: tugboat deckhand\n- Leilani\n  - Allergic to: wool\n  - Hobby: calligraphy\n  - Works as: home health aide\n  - Phone: 555-0191"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-22T16:51",
+   "block": "start-over",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "lowercase",
+   "intent": "The user wants their bucket list wiped and started over. Afterwards it should hold only these 3 goals: write a novel (under \"Skills\"); stand under a giant sequoia (under \"Skills\"); go dog sledding in Alaska (under \"Family\"). Everything that was on it before goes, \"eat lobster on the Maine coast\" included. The file and its title stay. They refer to the file life-list.md.",
+   "include": [
+    "novel",
+    "Skills",
+    "sequoia",
+    "Skills",
+    "sledding",
+    "Family",
+    "life-list.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "clear out life-list.md and start it over with only these three write a novel under skills stand under a giant sequoia also under skills and go dog sledding in alaska under family everything old goes file and title stay",
+   "skills": [
+    "taking-notes",
+    "files"
+   ],
+   "tools": [
+    "read",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"novel\"",
+     "w": 3,
+     "file": "life-list.md",
+     "has": [
+      "novel"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "novel sits under the heading Skills",
+     "w": 2,
+     "file": "life-list.md",
+     "heading": [
+      "Skills"
+     ],
+     "has": [
+      "novel"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"sequoia\"",
+     "w": 3,
+     "file": "life-list.md",
+     "has": [
+      "sequoia"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "sequoia sits under the heading Skills",
+     "w": 2,
+     "file": "life-list.md",
+     "heading": [
+      "Skills"
+     ],
+     "has": [
+      "sequoia"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"sledding\"",
+     "w": 3,
+     "file": "life-list.md",
+     "has": [
+      "sledding"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "sledding sits under the heading Family",
+     "w": 2,
+     "file": "life-list.md",
+     "heading": [
+      "Family"
+     ],
+     "has": [
+      "sledding"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "line",
+     "desc": "what was on the list before is gone",
+     "w": 3,
+     "file": "life-list.md",
+     "has": [
+      "lobster"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nothing but the new items is on the list",
+     "w": 2,
+     "guard": true,
+     "file": "life-list.md",
+     "re": "^\\s*[-*]\\s*\\[[ x]\\]",
+     "min": 3,
+     "max": 3
+    },
+    {
+     "type": "order",
+     "desc": "the title line and the sentence under it are still at the top",
+     "w": 2,
+     "guard": true,
+     "file": "life-list.md",
+     "sequence": [
+      "# Life list",
+      "Experiences I want to have in my lifetime."
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "life-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "call": "read life-list.md 1-3"
+    },
+    {
+     "call": "write life-list.md",
+     "body": "# Life list\nExperiences I want to have in my lifetime.\n\n## Skills\n- [ ] write a novel\n- [ ] stand under a giant sequoia\n\n## Family\n- [ ] go dog sledding in Alaska"
+    },
+    {
+     "echo": "Started your life list over. It now holds: write a novel; stand under a giant sequoia; go dog sledding in Alaska."
+    }
+   ],
+   "plain": "Start over with life-list.md: clear everything on the list and put just these on it: write a novel (under \"Skills\"); stand under a giant sequoia (under \"Skills\"); go dog sledding in Alaska (under \"Family\").",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-22T18:14",
+   "block": "make-with-items",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "lowercase",
+   "intent": "The user wants a new file called market-list.md holding their shopping list, with these three items on it: sourdough loaf, yellow mustard and salmon fillets.",
+   "include": [
+    "market-list.md",
+    "sourdough",
+    "mustard",
+    "salmon"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "new file called market-list.md for my shopping list with three items on it sourdough loaf yellow mustard salmon fillets",
+   "skills": [
+    "files",
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "market-list.md exists",
+     "w": 3,
+     "file": "market-list.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "market-list.md"
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "new_line",
+     "desc": "each item has a line of its own",
+     "w": 3,
+     "file": "market-list.md",
+     "has": [
+      [
+       "sourdough",
+       "mustard",
+       "salmon"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: sourdough loaf",
+     "w": 2,
+     "file": "market-list.md",
+     "has": [
+      "sourdough"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: yellow mustard",
+     "w": 2,
+     "file": "market-list.md",
+     "has": [
+      "mustard"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the list holds: salmon fillets",
+     "w": 2,
+     "file": "market-list.md",
+     "has": [
+      "salmon"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make market-list.md",
+     "body": "# Market list\nWhat to bring home from the supermarket.\n\n1. sourdough loaf\n2. yellow mustard\n3. salmon fillets"
+    },
+    {
+     "echo": "Made market-list.md with three items: sourdough loaf, yellow mustard and salmon fillets."
+    }
+   ],
+   "plain": "Create market-list.md as my shopping list and put these on it: sourdough loaf, yellow mustard and salmon fillets.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-22T18:58",
+   "block": "average-day",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "lowercase",
+   "intent": "The user asks for the average calories of today's meals: the numbers of all of today's entries added up and divided by how many there are. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today",
+    [
+     "average",
+     "mean",
+     "avg"
+    ]
+   ],
+   "avoid": [
+    "food-diary.md"
+   ],
+   "fixed": false,
+   "text": "ugh this rain wont quit oh and whats the average calories per meal for what ive eaten today",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's average, about 683.33",
+     "w": 3,
+     "has": [
+      [
+       "683.3333333",
+       "683",
+       "683.3",
+       "683.33",
+       "683.333"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-10-22"
+    },
+    {
+     "call": "calc (610 + 570 + 870) / 3"
+    },
+    {
+     "echo": "Today's average in your food diary is 683.33 cal per meal, over 3 meals."
+    }
+   ],
+   "plain": "What's the average calories per meal today?",
+   "worded": true
+  }
+ ]
+}

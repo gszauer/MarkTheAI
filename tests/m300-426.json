@@ -1,0 +1,79 @@
+{
+ "id": "m300-426",
+ "now": "2027-04-06T13:41",
+ "plan": {
+  "edition": 3,
+  "kind": "exact",
+  "person": "a dog groomer by the sea",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "salt-paws-shop.md": "# Salt Paws shop\nMara's reminders for the grooming shop by the harbour in Staithes.\n\n- Launder the blue towels after the last dog on Tuesdays.\n- Awning crank: on the brass hook behind the till.\n- Keep a jug by the door for rinsing sand off paws.\n- Jo at the chippy takes the empty shampoo pump bottles for her dog wash.",
+  "tuesday-dogs.md": "# Tuesday dogs\nMara's grooming appointments for 2027-04-06.\n\n- 9:15 AM: Pickle, border terrier, nails only.\n- 10:30 AM: Nell, spaniel, leave the ears long as usual.\n- 1:00 PM: Gus, old lab, put the rubber mat down before he comes in.\n- 3:15 PM: Pip, cockapoo, Beth is collecting him after her shift at the bakery."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-06T13:41",
+   "block": "find-exact",
+   "level": 2,
+   "text": "where did I put the awning crank?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives brass hook, behind the till",
+     "w": 3,
+     "has": [
+      "brass hook",
+      "behind the till"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "no meaning search when the word is there",
+     "w": 2,
+     "tool": "find",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search awning"
+    },
+    {
+     "echo": "Awning crank: on the brass hook behind the till."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "exact",
+  "answer_line": "- Awning crank: on the brass hook behind the till.",
+  "question_word": null,
+  "search_word": "awning",
+  "note_word": null,
+  "phrase": null
+ }
+}

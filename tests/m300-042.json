@@ -1,0 +1,239 @@
+{
+ "id": "m300-042",
+ "seed": 75027138,
+ "now": "2027-05-05T18:20",
+ "plan": {
+  "trap": "none",
+  "voice": "upbeat",
+  "start_files": 22,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "bucket-list",
+   "car-log",
+   "car-reference",
+   "errands",
+   "food",
+   "gift-ideas",
+   "home-reference",
+   "learning-goals",
+   "mood",
+   "music-practice",
+   "packing",
+   "people",
+   "pets",
+   "reading-list",
+   "reading-sessions",
+   "recipes",
+   "restaurants",
+   "subscriptions",
+   "trips",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "animal-notes.md": "# Animal Notes\nWhat I need to remember about each of our animals.\n\n- Gumbo\n  - Birthday: July 26\n  - Age: 6\n- Smokey\n  - Food: raw frozen patties\n  - Age: 12\n- Mango\n  - Favorite spot: basking rock\n  - Birthday: May 19\n  - Last checkup: 2026-12-19\n- Socks\n  - Age: 8\n  - Favorite spot: arm of the recliner\n  - Vet: Mesa Verde Vet Care\n  - Food: freeze-dried bloodworms\n- Pogo\n  - Sitter: elderly aunt\n  - Birthday: December 10\n  - Age: 11\n  - Food: hairball control dry mix\n- Truffle\n  - Kind: parakeet\n  - Food: romaine and carrot tops\n  - Last checkup: 2025-10-07\n- Blueberry\n  - Sitter: church friend with the minivan\n  - Kind: Siamese cat\n  - Age: 4\n- Jellybean\n  - Vet: Tidewater Bird and Reptile\n  - Last checkup: 2025-07-26\n  - Kind: pit bull terrier\n  - Favorite spot: hammock in the cage\n- Comet\n  - Vet: Dr. Petrov at Northgate\n  - Kind: African grey parrot\n  - Favorite spot: laundry basket",
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n## Snowplow Driver's Lament\n- Paid: $90.00\n- Genre: espionage thriller\n- Verdict: forgettable\n- Finished: 2026-08-20\n\n## Notes Toward a Slower Supper\n- Recommended by: knitting circle\n- Paid: $21.99\n\n## Hail Damage Estimates\n- Finished: 2026-03-06\n- Started: September 18\n\n## Pilgrims of the Laundromat\n- Finished: 2026-02-22\n- Paid: $118.95\n\n## Mapmaker of Moth Hollow\n- Genre: self-help\n- Started: March 24\n\n## Midwife's Motorcycle\n- Started: March 6\n- Genre: business and money\n- Recommended by: cousin in the Navy\n- Finished: 2026-08-16\n\n## Last Drive-In at Pronghorn Flats\n- Read it: on the overnight shift\n- Finished: 2027-01-08\n\n## Trellis and the Thunderhead\n- Finished: 2025-12-03\n- Read it: in the staff lounge\n- Genre: short stories\n\n## Echoes in the Grain Elevator\n- Finished: 2026-07-31\n- Verdict: couldn't put it down\n- Got it from: laundromat paperback rack\n\n## Dust Jacket Confessions\n- Finished: 2025-09-14\n- Paid: $119.95",
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n- [ ] see a play outdoors\n- [x] send a message in a bottle\n- [x] make maple syrup from scratch\n- [ ] watch a sunset over the desert\n- [x] see a bald eagle in the wild\n- [x] ride in a helicopter\n- [ ] pet a stingray\n- [x] visit a lavender farm",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n## 2027-04-19\n- gas at the slow pump\n- gas for the errands\n\n## 2027-04-20\n- fill-up across the state line\n\n## 2027-04-22\n- fluids topped up at home\n\n## 2027-04-24\n- gas after the weekend drive\n\n## 2027-04-26\n- quick check at the garage\n\n## 2027-04-27\n- ice scraper and air freshener\n- fill-up on the way back\n\n## 2027-04-28\n- fill-up at the rest area\n\n## 2027-04-29\n- shop visit for small stuff\n- gas before the ferry\n\n## 2027-05-01\n- small part ordered online\n\n## 2027-05-02\n- shop rags and hand cleaner\n\n## 2027-05-04\n- ice scraper and air freshener\n- ice scraper and air freshener",
+  "car-facts.md": "# Car Facts\nQuick answers about the car and its maintenance.\n\n**Paper towels**\nCargo area\n\n**Seat covers**\nFront pair, machine washable\n\n**First aid pouch**\nGlove compartment\n\n**Vacuum**\nCoin machine at the wash\n\n**Radio presets**\nPublic station on one, classic country on two\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Car wash**\nTouchless only, monthly\n\n**Flashlight**\nConsole bin\n\n**Floor mats**\nRubber set from November through April\n\n**Cargo cover**\nStored in the basement\n\n**License plate frame**\nPlain black\n\n**Garage clearance**\nFits only without the cargo box\n\n**Dog hammock**\nHooks to the headrests\n\n**Bike rack**\nHitch mount, 1.25 inch receiver\n\n**Cruise control**\nStalk on the right\n\n**Umbrella**\nUnder the passenger seat",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n## Lemongrass Porch\n- Good for: live music nights\n- Cuisine: Texas barbecue\n- Location: two blocks from the hospital\n\n## Rusty Anchor Fish Fry\n- Last visit: 2027-01-31\n- Cuisine: Vietnamese\n- Typical bill: $7.50\n\n## Frybread Stand\n- Good for: out-of-town guests\n- Last visit: 2026-02-10\n- Phone: 555-0133\n\n## Blue Plate on Maine Street\n- Usual order: lomo saltado\n- Good for: graduation parties\n\n## Hacienda Girasol\n- Ask for: stool at the end of the bar\n- Cuisine: Filipino\n\n## Sakura Bento Stop\n- Good for: gluten-free options\n- Usual order: half rack with slaw",
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n- 2027-05-02 4:30 PM: steamed rice and vegetables\n- 2027-05-03 10:15 PM: bean and cheese nachos\n- 2027-05-04 1:05 PM: tomato and mozzarella panini\n- 2027-05-04 4:00 PM: leftover turkey and stuffing",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n- Kylie\n  - Works as: middle school band director\n  - Birthday: June 21\n  - Favorite food: kielbasa\n- Kennedy\n  - Phone: 555-0109\n  - Hobby: embroidery\n- Nadine\n  - Met at: church choir\n  - Allergic to: dust mites\n- Piotr\n  - Birthday: June 9\n  - Phone: 555-0188\n- Jalen\n  - Birthday: April 4\n  - Allergic to: red food dye\n- Ivana\n  - Birthday: November 11\n  - Allergic to: birch pollen\n- Edwin\n  - Phone: 555-0193\n  - Hobby: thrift store hunting\n  - Allergic to: ragweed\n  - Favorite food: shrimp and grits\n- Owen\n  - Favorite food: pad thai\n  - Works as: long-haul trucker\n  - Hobby: amateur astronomy\n- Tanisha\n  - Lives in: Chattanooga\n  - Works as: youth pastor\n  - Hobby: duck hunting\n- Philippa\n  - Met at: graduate seminar\n  - Phone: 555-0117\n- Nkechi\n  - Met at: hospital waiting room\n  - Phone: 555-0194\n  - Hobby: restoring old radios\n  - Allergic to: shellfish\n- Ashok\n  - Favorite food: tamales\n  - Met at: neighborhood block party\n  - Phone: 555-0112\n  - Allergic to: mango\n- Leif\n  - Met at: roller rink\n  - Works as: wedding photographer\n  - Hobby: snowshoeing\n  - Phone: 555-0132\n- Priscilla\n  - Favorite food: dumplings\n  - Hobby: marathon training\n  - Met at: high school marching band",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n1. cheese board\n2. picture frame\n3. bath bombs\n4. garden gnome\n5. scratch-off tickets\n6. mittens\n7. handwritten letter\n8. tin of shortbread\n9. flashlight\n10. piggy bank",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\nBoard games: Living room cabinet\nSpare light bulbs: Laundry cabinet, second shelf\nGarden tools: Shed, pegboard on the right\nBatteries: Kitchen drawer left of the stove\nDog leash: Entryway bench\nFolding chairs: Garage, hanging on the back wall\nOven self-clean: Takes three hours, open a window\nCleaning supplies: Under the bathroom sink\nPassports: Fire safe in the office\nIron and board: Laundry room behind the door\nPet carrier: Basement by the stairs\nGrill propane: Spare tank beside the shed\nHoliday decorations: Attic, red totes on the right\nTax records: Desk, right side drawer\nPicture hanging kit: Desk organizer in the office\nBird seed: Metal can in the garage\nCooler: Garage shelf above the bikes\nVacuum bags: Type C, hall closet\nTrash bags: Under the kitchen sink\nPotting soil: Shed floor\nStamps and envelopes: Kitchen desk organizer",
+  "how-i-feel.md": "# How I feel\nRunning record of my mood.\n\n- 2027-05-02 9:20 AM: good enough\n- 2027-05-02 10:50 AM: passable\n- 2027-05-02 3:20 PM: somewhat tired but otherwise fine\n- 2027-05-02 5:15 PM: good mood most of the day\n- 2027-05-02 7:35 PM: burned out by the end of the quarter\n- 2027-05-02 8:20 PM: pretty good\n- 2027-05-04 10:40 AM: hard to say\n- 2027-05-04 8:35 PM: good afternoon and flat evening\n- 2027-05-04 10:45 PM: slightly off",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\nRetirement send-offs: Cake in the large conference room\nRecycling: Blue bins by each printer\nSmoking area: Picnic table past the dock\nBlood drive: Twice a year in the lot\nShredding: Locked bin in the copy room\nBike rack: Beside the north entrance\nMeeting minutes: Posted by the note taker",
+  "kitchen-notes.md": "# Kitchen Notes\nNotes on the dishes I cook and how I make them.\n\n## strawberry rhubarb jam\n- Secret ingredient: soy sauce\n- Occasion: funeral luncheon\n- Cookware: pizza stone\n\n## oxtail stew\n- Secret ingredient: fresh ginger\n- Pairs with: green salad with vinaigrette\n- Batch cost: $33.50\n- Source: recipe exchange at the laundromat\n\n## pierogi filling\n- Occasion: sick days\n- Serves: 9\n- Secret ingredient: splash of fish sauce\n\n## clam linguine\n- Serves: 8\n- Batch cost: $31.49\n\n## minestrone\n- Last made: 2026-12-15\n- Batch cost: $6.00\n- Secret ingredient: dark molasses\n- Occasion: Thanksgiving\n\n## elote salad\n- Last made: 2025-12-17\n- Serves: 6\n- Source: neighbor from across the hall\n- Pairs with: roasted broccoli\n\n## tamale pie\n- Occasion: tailgates\n- Last made: 2026-09-23\n- Batch cost: $166.95\n\n## cinnamon rolls\n- Occasion: potlucks\n- Last made: 2025-10-26\n- Pairs with: vanilla ice cream\n\n## granola\n- Serves: 7\n- Secret ingredient: smoked paprika\n\n## sloppy joes\n- Occasion: Passover\n- Source: high school home ec binder\n- Batch cost: $90.99\n- Serves: 11\n\n## gingerbread loaf\n- Last made: 2026-12-28\n- Serves: 2\n- Secret ingredient: dash of cinnamon\n\n## dill pickles\n- Pairs with: fresh salsa\n- Source: coworker's lunch swap\n- Occasion: Fourth of July cookout\n\n## pulled jackfruit sandwiches\n- Occasion: harvest supper\n- Secret ingredient: maple syrup\n\n## deviled eggs\n- Occasion: Easter brunch\n- Source: aunt's handwritten index card\n- Cookware: deep pie plate",
+  "memberships.md": "# Memberships\nMemberships and plans I hold and when each renews.\n\n## diaper delivery\n- Shared with: grandkids\n- How to cancel: form at the customer service counter\n\n## martial arts dojo tuition\n- How to cancel: retention line, ask for a supervisor\n- Started: 2025-06-18\n\n## genealogy records site\n- Cost: $142.95\n- Note: check for a cheaper tier\n- Renews: 2027-09-01\n- Shared with: aunt in El Paso\n\n## propane tank refills\n- Shared with: both parents\n- How to cancel: in person at the front desk\n- Plan: two-year contract\n- Paid from: prepaid card\n\n## union dues\n- Paid from: side-gig account\n- Plan: bundle with phone service\n\n## vitamin refill plan\n- Renews: 2028-01-21\n- Note: includes guest passes\n- Paid from: old card that needs updating\n- How to cancel: email the billing office\n\n## professional association dues\n- Renews: 2028-01-19\n- Shared with: girlfriend\n\n## website domain registration\n- Note: free upgrade through the holidays\n- Shared with: twin\n- Cost: $36.99\n\n## podcast supporter tier\n- Plan: introductory half price\n- Shared with: in-laws\n\n## golf course twilight membership\n- Renews: 2027-10-07\n- Plan: founding member rate\n- Started: 2026-09-07\n\n## snow plowing contract\n- How to cancel: online under account settings\n- Renews: 2027-09-23\n\n## kids' science kit box\n- How to cancel: phone tree, option six\n- Note: promo expires after twelve months\n- Shared with: nephew at trade school\n\n## symphony season tickets\n- Paid from: health savings account\n- Started: 2026-01-18\n- How to cancel: return the equipment first\n- Note: overdue for a review\n\n## piano lessons\n- How to cancel: kiosk in the lobby\n- Plan: free trial converting soon\n- Note: forgot I had this\n- Paid from: personal debit card",
+  "practice-journal.md": "# Practice journal\nJournal of what I worked on at my instrument.\n\n## 2027-04-27\n- beginner book exercises\n- lazy practice\n\n## 2027-04-29\n- beginner book exercises\n- finger warm-ups\n- session with a friend\n- practice after work\n\n## 2027-04-30\n- hard part again\n- listening back to my own playing\n- easy pieces only\n\n## 2027-05-01\n- morning practice\n- counting out loud\n\n## 2027-05-02\n- short session with tired hands\n\n## 2027-05-04\n- beginner book exercises",
+  "reading-journal.md": "# Reading journal\nNotes on what I read each day.\n\n## 2027-04-21\n- reading at lunch\n- reading on the back steps\n\n## 2027-04-22\n- reread of a favorite part\n- pages in the waiting area\n\n## 2027-04-24\n- half a chapter at the laundromat\n\n## 2027-04-25\n- skim of the next section\n- late-night pages\n\n## 2027-04-26\n- skim of the next section\n\n## 2027-04-28\n- reading until I dozed off\n- another chapter down\n- reading on the flight\n\n## 2027-04-29\n- rainy afternoon reading\n- return to the book I set down\n- slow going in a dense chapter\n\n## 2027-04-30\n- start of a new book\n\n## 2027-05-01\n- reading on the back steps\n\n## 2027-05-02\n- slow going in a dense chapter\n\n## 2027-05-03\n- reading in the bath\n\n## 2027-05-04\n- skim of the next section",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n- [ ] mystery about a missing violin\n- [ ] children's book about a lost mitten\n- [x] book on the physics of music\n- [ ] novel about rival florists\n- [ ] story collection about night-shift workers\n- [ ] poetry about city summers\n- [ ] book about migrating monarch butterflies\n- [x] biography of a suffragist\n- [ ] introduction to chess openings\n- [x] guide to canning tomatoes\n- [x] history of the telephone\n- [ ] guide to home budgeting\n- [x] book on learning to sail\n- [ ] history of American barns\n- [ ] primer on the stock market",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n## Tech\n- [ ] cartooning\n- [ ] telling a good joke\n- [ ] macrame plant hangers\n- [ ] tennis serve\n\n## Languages\n- [x] budgeting with envelopes\n- [ ] origami cranes\n- [x] wrapping gifts neatly\n- [ ] stargazing with a telescope\n\n## Outdoors\n- [x] skipping stones\n- [x] flower arranging\n- [ ] keeping a daily journal\n- [x] brewing pour-over coffee\n\n## Hands-on\n- [ ] poaching an egg\n- [ ] pitching a tent\n- [ ] tying a bow tie",
+  "stops.md": "# Stops to make\nPlaces I need to stop at this week.\n\n- [ ] 2027-06-12: pick up bagels\n- [ ] 2027-05-28: pick up screws and nails\n- [ ] 2027-05-13: pick up vacuum from repair shop\n- [x] 2027-05-28: stop by the bank\n- [ ] 2027-05-07: buy sunscreen\n- [ ] 2027-05-11: buy batteries\n- [ ] 2027-05-27: buy charcoal\n- [x] 2027-05-12: buy tape and boxes\n- [ ] 2027-05-21: buy candles\n- [ ] 2027-05-11: pick up dry cleaning\n- [ ] 2027-05-23: get newspaper\n- [ ] 2027-06-07: grab printer paper\n- [ ] 2027-06-14: buy tomato cages\n- [ ] 2027-05-31: buy windshield scraper\n- [ ] 2027-05-13: stop at the deli\n- [ ] 2027-05-14: buy garden hose\n- [x] 2027-06-04: buy bread\n- [x] 2027-05-15: return shoes to the mall\n- [ ] 2027-05-08: pick up Sunday donuts\n- [ ] 2027-05-21: pick up milk\n- [x] 2027-05-12: buy envelopes\n- [ ] 2027-05-15: get spare fuse\n- [ ] 2027-06-04: grab coffee beans\n- [ ] 2027-06-11: drop off mail\n- [ ] 2027-05-17: buy birdseed\n- [x] 2027-05-07: buy wrapping paper\n- [ ] 2027-06-08: get shoelaces\n- [x] 2027-05-21: get quarters for laundry\n- [ ] 2027-05-21: buy paper plates\n- [x] 2027-05-07: buy plant food\n- [ ] 2027-06-05: get trash stickers\n- [x] 2027-05-18: pick up takeout\n- [x] 2027-06-05: pick up ice cream",
+  "trips.md": "# Trips\nPlans and details for each trip.\n\n- spring quilting retreat in Kentucky\n  - Staying at: downtown hotel near the convention hall\n  - Lodging phone: 555-0174\n- fall elk-viewing drive in Montana\n  - Leaves: May 8\n  - Lodging phone: 555-0187\n  - Traveling with: cousins from Fresno\n- August state fair trip to Des Moines\n  - Lodging phone: 555-0131\n  - Leaves: April 11\n- late spring river rafting in West Virginia\n  - Traveling with: partner\n  - Lodging phone: 555-0158\n- summer houseboat week on Lake Powell\n  - Traveling with: my brother and his twins\n  - Staying at: church retreat center\n- winter work trip to Seattle\n  - Staying at: sister's basement apartment\n  - Must do: bonfire on the beach\n- Kwanzaa week in Baltimore\n  - Getting there: convoy of three cars\n  - Must do: flea market\n  - Staying at: hostel bunk room\n- winter solstice at the Grand Canyon\n  - Leaves: October 4\n  - Lodging phone: 555-0126\n- October chili cook-off trip to Terlingua\n  - Don't forget: hand warmers\n  - Leaves: June 14\n  - Getting there: charter coach with the team\n  - Staying at: college dorm guest suite\n- June music festival in the Tennessee hills\n  - Don't forget: cash for tolls\n  - Nights: 12\n- Lunar New Year visit to San Francisco\n  - Traveling with: my teenager and her classmate\n  - Getting there: standby tickets\n  - Must do: climb the dunes\n  - Staying at: hunting camp bunkhouse\n- Diwali visit to cousins in Edison\n  - Lodging phone: 555-0191\n  - Nights: 9\n- January ice fishing weekend in Wisconsin\n  - Nights: 6\n  - Leaves: April 13\n  - Don't forget: water jugs\n- summer mission trip to the border\n  - Don't forget: wedding gift\n  - Lodging phone: 555-0165\n  - Leaves: November 29\n  - Getting there: toll road straight through\n- September class reunion in Tulsa\n  - Nights: 11\n  - Staying at: timeshare\n  - Getting there: turboprop out of the county airfield\n  - Traveling with: bowling team\n- summer lighthouse tour of Maine\n  - Traveling with: quilting guild\n  - Nights: 7\n  - Must do: dance at the reception\n- autumn antiquing drive through Pennsylvania\n  - Lodging phone: 555-0149\n  - Nights: 5\n- April cherry blossom trip to Washington\n  - Nights: 3\n  - Don't forget: snow chains\n  - Leaves: February 18\n  - Getting there: sleeper car\n- February snowbird stay in Yuma\n  - Must do: tide pools at low tide\n  - Getting there: snowmobile for the last mile\n- Halloween weekend in Salem\n  - Don't forget: spare tire check\n  - Leaves: February 2\n- Father's Day float trip on the Buffalo River\n  - Nights: 8\n  - Leaves: June 24\n  - Getting there: ferry and then a shuttle\n  - Lodging phone: 555-0147\n- Eid visit to Dearborn\n  - Staying at: bed and breakfast on the square\n  - Must do: scenic chairlift\n  - Getting there: bikes on the commuter rail\n  - Leaves: December 19\n- Passover week with family in Brooklyn\n  - Getting there: scenic byway route\n  - Traveling with: aunt\n  - Lodging phone: 555-0155\n  - Staying at: rented beach house\n- Veterans Day trip to the memorials\n  - Don't forget: swimsuits\n  - Lodging phone: 555-0185\n  - Traveling with: stepson",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2027-05-06 6:50 PM: walkthrough with the contractor\n- 2027-05-09 3:15 PM: meeting at work\n- 2027-05-12 5:30 PM: meetup at the gym\n- 2027-05-15 3:50 PM: package pickup at the counter",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n- [ ] pocket knife\n- [ ] e-reader\n- [ ] snacks for the drive\n- [ ] slippers\n- [x] lantern"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-05T18:20",
+   "block": "lookup-open-items",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "upbeat",
+   "intent": "The user asks which errands on their errand list are still open, meaning not ticked off yet. They name no errand. The list is the file stops.md.",
+   "include": [
+    "stops.md"
+   ],
+   "avoid": [
+    "vacuum",
+    "dry cleaning",
+    "shoes"
+   ],
+   "fixed": false,
+   "text": "Errand time! Open stops.md and tell me every errand that is still open, meaning not ticked off yet!",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "vacuum",
+      "dry cleaning"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "it does not name an item that is already done",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*shoes"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read stops.md"
+    },
+    {
+     "echo": "Still open on your stops to make: 2027-06-12: pick up bagels; 2027-05-28: pick up screws and nails; 2027-05-13: pick up vacuum from repair shop; 2027-05-07: buy sunscreen; 2027-05-11: buy batteries; 2027-05-27: buy charcoal; 2027-05-21: buy candles; 2027-05-11: pick up dry cleaning; 2027-05-23: get newspaper; 2027-06-07: grab printer paper; 2027-06-14: buy tomato cages; 2027-05-31: buy windshield scraper; 2027-05-13: stop at the deli; 2027-05-14: buy garden hose; 2027-05-08: pick up Sunday donuts; 2027-05-21: pick up milk; 2027-05-15: get spare fuse; 2027-06-04: grab coffee beans; 2027-06-11: drop off mail; 2027-05-17: buy birdseed; 2027-06-08: get shoelaces; 2027-05-21: buy paper plates; 2027-06-05: get trash stickers."
+    }
+   ],
+   "plain": "Which errands are still open on stops.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-05T19:22",
+   "block": "correct-word",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "upbeat",
+   "intent": "In the right file, which the message does not name or describe, an entry dated 2027-05-02 says \"burned out by the end of the quarter\". That is wrong: it should say \"homesick after the phone call with mom\". The user gives the date (May 2), the wrong wording and the right one. Everything else on the entry is right and stays.",
+   "include": [
+    "burned out",
+    "homesick",
+    [
+     "May 2",
+     "2027-05-02"
+    ]
+   ],
+   "avoid": [
+    "how-i-feel.md"
+   ],
+   "fixed": false,
+   "text": "Funny thing about May 2! What I told you then, burned out by the end of the quarter, wasn't it at all: I was feeling homesick after the phone call with mom!",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says the right thing",
+     "w": 3,
+     "file": "how-i-feel.md",
+     "has": [
+      "homesick",
+      "2027-05-02"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 7:35 PM",
+     "w": 2,
+     "file": "how-i-feel.md",
+     "has": [
+      "homesick",
+      "7:35 PM",
+      "2027-05-02"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the wrong wording is gone from that entry, and from no other",
+     "w": 2,
+     "guard": true,
+     "file": "how-i-feel.md",
+     "has": [
+      "burned out"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of how-i-feel.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "how-i-feel.md",
+     "drop": [
+      [
+       "burned out",
+       "2027-05-02"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "how-i-feel.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read how-i-feel.md 8-8"
+    },
+    {
+     "call": "replace how-i-feel.md 8-8",
+     "body": "- 2027-05-02 7:35 PM: homesick after the phone call with mom"
+    },
+    {
+     "echo": "Fixed in your how i feel: the entry on 2027-05-02 now says homesick after the phone call with mom."
+    }
+   ],
+   "plain": "The entry on May 2 that says burned out by the end of the quarter is wrong. It was homesick after the phone call with mom.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

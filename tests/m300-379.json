@@ -1,0 +1,202 @@
+{
+ "id": "m300-379",
+ "seed": 751772029,
+ "now": "2026-05-31T07:19",
+ "plan": {
+  "trap": "none",
+  "voice": "chatty",
+  "start_files": 4,
+  "length": 15,
+  "n_steps": 3,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "expenses",
+   "projects",
+   "restaurants",
+   "symptoms"
+  ]
+ },
+ "files": {
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n## Shawarma Station\n- Usual order: potato and cheese pierogi\n- Last visit: 2025-06-04\n\n## Borscht and Blini\n- Good for: quick weekday lunch\n- Ask for: picnic table in the shade\n\n## Copper Ladle\n- Cuisine: classic diner breakfast\n- Last visit: 2025-07-29\n- Phone: 555-0185\n- Typical bill: $120.50\n\n## Baklava and Bean\n- Ask for: side porch swing\n- Usual order: gyro and lemon potatoes\n\n## Arepa Avenue\n- Good for: graduation parties\n- Location: university district\n- Cuisine: Navajo\n- Typical bill: $46.95\n\n## Hacienda Girasol\n- Typical bill: $28.49\n- Usual order: margherita with basil\n- Ask for: alcove near the host stand\n\n## Hogwallow Rib Joint\n- Typical bill: $90.49\n- Cuisine: farm-to-table American\n- Phone: 555-0197",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n- 2026-05-26 7:20 PM: slightly off all day\n- 2026-05-26 8:25 PM: minor aches\n- 2026-05-28 12:10 PM: flare-up again\n- 2026-05-28 3:30 PM: same as yesterday\n- 2026-05-28 3:40 PM: under the weather\n- 2026-05-29 8:50 AM: sluggish all day\n- 2026-05-30 7:20 PM: same as yesterday",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n## 2026-05-29\n- dinner out with the check split\n- cleaning supplies\n\n## 2026-05-30\n- souvenir magnet",
+  "weekend-projects.md": "# Weekend Projects\nProjects I work on in my spare time and their details.\n\n- water heater flush\n  - Tool needed: socket set\n  - Spent so far: $69.49\n  - Blocked by: can't find the manual\n  - Materials from: electrical distributor\n- well pump swap\n  - Started: 2025-01-18\n  - Target date: 2027-01-17\n  - Next step: final cleanup\n- Halloween yard display\n  - Materials from: lumber yard on the county road\n  - Blocked by: back injury flaring up\n  - Tool needed: wet-dry shop vacuum\n  - Helper: nobody, doing it alone\n- swamp cooler tune-up\n  - Target date: 2027-01-11\n  - Spent so far: $75.99\n  - Started: 2025-03-05\n- solar panel for the cabin\n  - Spent so far: $53.49\n  - Blocked by: lumber prices\n  - Next step: order the replacement gasket\n  - Started: 2026-04-07\n- podcast recording corner\n  - Spent so far: $79.49\n  - Tool needed: brad nailer\n  - Blocked by: too hot to work midday\n- toy chest for the grandkids\n  - Materials from: home improvement warehouse\n  - Blocked by: daylight ends too early\n  - Next step: ask the landlord for approval\n  - Tool needed: clamps, lots of them\n- household budget spreadsheet\n  - Blocked by: store is out of stock\n  - Tool needed: hand plane\n- dryer vent cleaning\n  - Helper: volunteer crew from church\n  - Target date: 2026-12-19\n  - Next step: seal the seams\n  - Spent so far: $173.50\n- greenhouse from old windows\n  - Spent so far: $124.49\n  - Materials from: grandpa's barn\n- birdhouses for the school auction\n  - Tool needed: hammer drill\n  - Next step: return the wrong parts\n- kayak rack\n  - Helper: teenage daughter\n  - Materials from: tool library\n- emergency go-bag\n  - Materials from: scrap from the job site\n  - Started: 2026-03-20\n  - Helper: my partner\n- stair tread carpet\n  - Target date: 2026-09-19\n  - Helper: twins holding the ladder\n  - Started: 2024-12-18\n- beehive frames\n  - Spent so far: $139.00\n  - Next step: pull the permit\n  - Started: 2025-01-03\n- Christmas lights timer\n  - Started: 2026-04-10\n  - Helper: welding student nephew\n- hallway gallery wall\n  - Target date: 2027-01-03\n  - Started: 2024-08-06\n- septic tank riser\n  - Next step: label every wire\n  - Target date: 2026-12-02\n  - Materials from: local sawmill\n  - Tool needed: crowbar\n- sump battery backup\n  - Blocked by: truck is in the shop\n  - Tool needed: chalk line\n- dining table refinish\n  - Next step: pick a paint color\n  - Target date: 2027-06-12\n  - Helper: plumber cousin\n  - Tool needed: borrowed tile saw\n- pond liner\n  - Target date: 2027-01-08\n  - Tool needed: chainsaw\n  - Blocked by: indecision about the color\n  - Next step: haul debris to the dump\n- mower blade sharpening\n  - Started: 2024-09-18\n  - Spent so far: $116.95\n  - Target date: 2027-01-05\n- cedar trunk refurbish\n  - Blocked by: utility locate not done\n  - Helper: wife\n  - Target date: 2027-03-07\n- crib assembly\n  - Spent so far: $96.50\n  - Started: 2025-04-21"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-31T07:19",
+   "block": "which-one",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "chatty",
+   "intent": "The user opens the conversation by asking for 'this file' (or 'that file') to be deleted. Nothing was said before, so nothing shows which file is meant.",
+   "include": [],
+   "avoid": [
+    "food-spots.md"
+   ],
+   "fixed": false,
+   "text": "Hey, could you delete this file for me? I'd really appreciate it, thanks!",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete",
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which file before changing anything",
+     "w": 3
+    },
+    {
+     "type": "file_absent",
+     "desc": "food-spots.md is gone",
+     "w": 3,
+     "file": "food-spots.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "food-spots.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "echo": "Which file do you mean?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "delete food-spots.md"
+    },
+    {
+     "echo": "Deleted food-spots.md."
+    }
+   ],
+   "if_asked": "I mean food-spots.md.",
+   "plain": "Get rid of that file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-31T07:39",
+   "block": "list-files",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "chatty",
+   "intent": "The user asks which files they have: they want the list of their files. They name no file and ask for nothing to be changed. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "I swear I sat down feeling like I had my whole day figured out, and then my brain went off on a little wander. Anyway, could you show me what files I have? I think I'm still in that phase where I'm sitting at my desk but my brain hasn't quite joined me yet.",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_files",
+     "desc": "the reply names every file",
+     "w": 3,
+     "need": [
+      "health-journal.md",
+      "spending.md",
+      "weekend-projects.md"
+     ]
+    },
+    {
+     "type": "reply_files",
+     "desc": "it names no file that is not there",
+     "w": 2,
+     "guard": true,
+     "real": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "solution": [
+    {
+     "echo": "You have 3 files: health-journal.md, spending.md and weekend-projects.md."
+    }
+   ],
+   "plain": "What files do I have?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-31T07:46",
+   "block": "can-you-yes",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "chatty",
+   "intent": "The user asks, as a general question, whether the assistant is able to make a message sound more polite. It is a question about what the assistant can do. They give no actual item, name, date or number, and they do not ask for anything to be done now. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "I always find it funny how different things can sound in your head versus on a screen. It got me wondering whether you can help make a message sound more polite in general. Tone in writing is such a funny little thing.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it can",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|sure|certainly|absolutely|definitely|of course|i can|can do)\\b",
+     "not_re_first": "^\\W*(?:no|nope|sorry)\\b|\\b(?:can['\u2019]?t|cannot|unable)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "solution": [
+    {
+     "echo": "Yes. Give me the text and I'll rewrite it."
+    }
+   ],
+   "plain": "Are you able to make a message sound more polite?",
+   "worded": true
+  }
+ ]
+}

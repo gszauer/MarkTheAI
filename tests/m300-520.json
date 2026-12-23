@@ -1,0 +1,97 @@
+{
+ "id": "m300-520",
+ "now": "2029-08-24T15:19",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_remove2"
+  ],
+  "person": "Nell, a call centre worker living in a suburb",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "pet-portrait-invoices.md": "# Pet portrait invoices\nI keep track of invoices for the pet portraits I draw at my kitchen table in Ashmere after my call centre shifts.\n\n| Date | Invoice note |\n|---|---|\n| 2029-08-14 | Sent Mira the invoice for her portrait of Pickle |\n| 2029-08-15 | Raj paid for the pencil sketch of Dot |\n| 2029-08-17 | Sent Jo the invoice for both budgie portraits |\n| 2029-08-17 | Resent Mira’s invoice to her new email address |\n| 2029-08-19 | Mira paid for Pickle |\n| 2029-08-20 | Sent Beth the invoice for her mum’s spaniel portrait |\n| 2029-08-21 | Jo paid for both budgies |\n| 2029-08-22 | Beth asked me to put her mum’s name on the invoice |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-08-24T15:19",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you remove the second and seventh entries under the header in my Pet portrait invoices table?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| 2029-08-15 | Raj paid for the pencil sketch of Dot |: no longer there",
+     "w": 3,
+     "file": "pet-portrait-invoices.md",
+     "re": "^\\s*\\|\\s*2029\\-08\\-15\\s*\\|\\s*Raj\\ paid\\ for\\ the\\ pencil\\ sketch\\ of\\ Dot\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2029-08-21 | Jo paid for both budgies |: no longer there",
+     "w": 3,
+     "file": "pet-portrait-invoices.md",
+     "re": "^\\s*\\|\\s*2029\\-08\\-21\\s*\\|\\s*Jo\\ paid\\ for\\ both\\ budgies\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "pet-portrait-invoices.md has 8 list and table lines",
+     "w": 2,
+     "file": "pet-portrait-invoices.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "pet-portrait-invoices.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read pet-portrait-invoices.md"
+    },
+    {
+     "call": "replace pet-portrait-invoices.md 12-12"
+    },
+    {
+     "call": "replace pet-portrait-invoices.md 7-7"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

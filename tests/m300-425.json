@@ -1,0 +1,79 @@
+{
+ "id": "m300-425",
+ "now": "2027-08-26T14:40",
+ "plan": {
+  "edition": 3,
+  "kind": "exact",
+  "person": "a nurse on night shifts in a city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "night-shift.md": "# Night shift at Harborview\nNotes for my overnight shifts on 6 East in Seattle.\n\n- 2027-08-26: Take the 7:42 PM bus from Beacon Hill.\n- My locker is 38, by the staff shower.\n- Spare badge clip: top pocket of my blue lunch bag.\n- The 6 East break room kettle is in the cupboard under the sink.\n- Leave my mug by the badge so I remember it.",
+  "beacon-hill.md": "# Before and after work\nThings to remember near home on Beacon Hill.\n\n- Tam at the bakery sets aside a sesame bun if I text before 6:00 PM.\n- Pick up my scrub trousers from Mina on 2027-08-28 after 10:00 AM.\n- Borrowed a folding chair from Luis in 3B for Sunday dinner.\n- Put my phone on silent before I get into bed after shift."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-26T14:40",
+   "block": "find-exact",
+   "level": 2,
+   "text": "where's the kettle in our break room again?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives cupboard, under the sink",
+     "w": 3,
+     "has": [
+      "cupboard",
+      "under the sink"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "no meaning search when the word is there",
+     "w": 2,
+     "tool": "find",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search kettle"
+    },
+    {
+     "echo": "The 6 East break room kettle is in the cupboard under the sink."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "exact",
+  "answer_line": "- The 6 East break room kettle is in the cupboard under the sink.",
+  "question_word": null,
+  "search_word": "kettle",
+  "note_word": null,
+  "phrase": null
+ }
+}

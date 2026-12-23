@@ -1,0 +1,173 @@
+{
+ "id": "m300-109",
+ "seed": 947132486,
+ "now": "2028-02-29T21:40",
+ "plan": {
+  "trap": "leap-day",
+  "voice": "typos",
+  "start_files": 0,
+  "length": 120,
+  "n_steps": 2,
+  "actual_files": 0,
+  "trap_step": 0,
+  "topics": [
+   "weight"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-02-29T21:40",
+   "block": "make-table",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "typos",
+   "intent": "The user wants to start tracking their weigh-ins by date (pounds). They have never written them down before. Today's reading is 135.3 lb. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    [
+     "135.3"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "scale said 135.3 lb today. never kept my weigh-ins anywhere befroe but from today im keepign every one of them, day by day",
+   "skills": [
+    "files",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a line holds today's date and the number",
+     "w": 3,
+     "has": [
+      "2028-02-29",
+      [
+       "135.3"
+      ]
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the reading",
+     "w": 1,
+     "has": [
+      "2028-02-29",
+      [
+       "135.3"
+      ]
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make body-weight.md",
+     "body": "# Body weight\nDated record of my body weight.\n\n| Date | Pounds |\n|---|---|\n| 2028-02-29 | 135.3 |"
+    },
+    {
+     "echo": "Started body-weight.md with today's weigh-in: 2028-02-29, 135.3 lb."
+    }
+   ],
+   "plain": "Today's weigh-in came to 135.3 lb. I have never kept my weigh-ins anywhere, and from now on I will.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-02-29T22:32",
+   "block": "calc-no-files",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "typos",
+   "intent": "The user supposes a class of 95 minutes, of which 32 and 35 would be used up. They ask how much would be left. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "95"
+    ],
+    [
+     "32"
+    ],
+    [
+     "35"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "thinkign ahead, say a class ran 95 minutes and the first two parts ate up 32 and 35, wondering how many minutes that woudl leave",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 28",
+     "w": 3,
+     "has": [
+      [
+       "28",
+       "28.0",
+       "28.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 95 - 32 - 35"
+    },
+    {
+     "echo": "That comes to 28."
+    }
+   ],
+   "plain": "If a class runs 95 minutes and the first two parts take 32 and 35, how many minutes does that leave?",
+   "worded": true
+  }
+ ]
+}

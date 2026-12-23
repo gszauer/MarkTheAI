@@ -1,0 +1,117 @@
+{
+ "id": "m300-188",
+ "seed": 1208225801,
+ "now": "2026-04-08T18:46",
+ "plan": {
+  "trap": "none",
+  "voice": "upbeat",
+  "start_files": 3,
+  "length": 3,
+  "n_steps": 1,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "music-practice",
+   "shopping",
+   "watch-list"
+  ]
+ },
+ "files": {
+  "grocery-list.md": "# Grocery list\nFood and household items to pick up this week.\n\n- [ ] romaine hearts\n- [ ] kosher salt\n- [ ] deodorant\n- [ ] celery\n- [x] fabric softener\n- [ ] deli ham\n- [x] vanilla extract\n- [ ] lip balm\n- [ ] napkins\n- [x] fish sticks",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n## 2026-03-30\n- practice before the lesson\n- tuning and a few songs\n\n## 2026-03-31\n- practice with headphones on\n\n## 2026-04-01\n- intonation work\n- quiet practice on the porch\n\n## 2026-04-02\n- morning practice\n- late practice kept quiet\n- timing work\n- half session with interruptions\n\n## 2026-04-04\n- quick warm-up\n- tuning and a few songs\n- practice before the lesson\n\n## 2026-04-05\n- practice with headphones on\n- favorite songs with no plan\n- morning practice\n- quick warm-up\n- longer weekend practice\n\n## 2026-04-06\n- practice before the lesson\n\n## 2026-04-07\n- quiet practice on the porch\n- run-through with mistakes",
+  "watch-list.md": "# Watch list\nMovies and shows to watch.\n\n1. show about cabin builders\n2. comedy about neighbors feuding\n3. nature film about wolves in Yellowstone\n4. series about a suburban book club"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-04-08T18:46",
+   "block": "reword-item",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "upbeat",
+   "intent": "The user wants one title on their watch list to read differently. Where it says \"nature film about wolves in Yellowstone\" it should now say \"coming-of-age film set in the eighties\". It keeps its place on the list and everything else about it; only the wording changes. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "wolves",
+    "eighties"
+   ],
+   "avoid": [
+    "watch-list.md"
+   ],
+   "fixed": false,
+   "text": "Silly me! Where I said I wanted to watch the nature film about wolves in Yellowstone, I really meant the coming-of-age film set in the eighties!",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item now has the new wording",
+     "w": 3,
+     "file": "watch-list.md",
+     "has": [
+      "eighties"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "watch-list.md",
+     "has": [
+      "wolves"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of watch-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "watch-list.md",
+     "drop": [
+      [
+       "wolves"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "watch-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read watch-list.md 6-6"
+    },
+    {
+     "call": "replace watch-list.md 6-6",
+     "body": "3. coming-of-age film set in the eighties"
+    },
+    {
+     "echo": "Changed in your watch list: nature film about wolves in Yellowstone now reads coming-of-age film set in the eighties."
+    }
+   ],
+   "plain": "One thing should read differently: make nature film about wolves in Yellowstone say coming-of-age film set in the eighties instead.",
+   "worded": true
+  }
+ ]
+}

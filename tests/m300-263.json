@@ -1,0 +1,263 @@
+{
+ "id": "m300-263",
+ "seed": 922214787,
+ "now": "2026-06-07T16:02",
+ "plan": {
+  "trap": "typo-in-request",
+  "voice": "indirect-polite",
+  "start_files": 2,
+  "length": 60,
+  "n_steps": 3,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "errands",
+   "food",
+   "reading-sessions"
+  ]
+ },
+ "files": {
+  "eating.md": "# Eating\nRunning record of meals and snacks.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2026-06-02 | pretzels and a pear | 850 |\n| 2026-06-02 | tomato and mozzarella panini | 670 |\n| 2026-06-02 | key lime pie slice | 380 |\n| 2026-06-03 | pork fried rice takeout | 820 |\n| 2026-06-04 | potato casserole | 600 |\n| 2026-06-05 | tomato and mozzarella panini | 700 |\n| 2026-06-06 | shepherd's pie | 680 |",
+  "errands.md": "# Errands\nErrands to run around town.\n\n- [ ] 2026-06-19: get shoelaces\n- [x] 2026-06-23: get lawn mower gas\n- [ ] 2026-06-18: stop at the deli\n- [x] 2026-06-19: buy fresh tortillas\n- [ ] 2026-06-11: buy garden hose\n- [ ] 2026-06-21: pick up ice cream\n- [x] 2026-06-18: buy batteries\n- [x] 2026-07-06: buy greeting cards\n- [x] 2026-06-11: buy cough drops\n- [x] 2026-06-20: buy charcoal\n- [x] 2026-06-15: pick up kids' snacks\n- [ ] 2026-06-27: buy furnace filter\n- [x] 2026-06-26: buy birdseed\n- [x] 2026-06-08: buy dish soap\n- [x] 2026-07-10: grab coffee beans\n- [ ] 2026-06-10: pick up takeout\n- [ ] 2026-06-30: buy wrapping paper\n- [ ] 2026-06-14: drop off mail\n- [x] 2026-07-10: buy paper plates\n- [ ] 2026-06-30: buy bread\n- [ ] 2026-07-06: buy windshield scraper\n- [ ] 2026-07-11: get cash from ATM\n- [ ] 2026-06-15: pick up milk\n- [ ] 2026-07-16: stop by the bank\n- [ ] 2026-06-23: stop at the butcher\n- [x] 2026-06-18: buy light bulbs\n- [ ] 2026-07-06: pick up screws and nails",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-04-21 | morning reading with coffee | 90 |\n| 2026-04-22 | bit of the current novel | 40 |\n| 2026-04-23 | half a chapter at the laundromat | 80 |\n| 2026-04-24 | chapter during the kids' practice | 69 |\n| 2026-04-25 | half a chapter at the laundromat | 45 |\n| 2026-04-25 | bit of the current novel | 65 |\n| 2026-04-25 | prologue and first chapter | 100 |\n| 2026-04-25 | reading on my break | 118 |\n| 2026-04-26 | reading at the campsite | 114 |\n| 2026-04-27 | pages before work | 104 |\n| 2026-04-28 | reading under a blanket | 120 |\n| 2026-04-28 | weekend reading catch-up | 61 |\n| 2026-04-28 | baseball history of the early leagues | 105 |\n| 2026-04-29 | reading aloud to the family | 26 |\n| 2026-04-29 | start of a new book | 60 |\n| 2026-04-30 | reading at the campsite | 110 |\n| 2026-04-30 | reading on the back steps | 5 |\n| 2026-05-01 | reread of a favorite part | 45 |\n| 2026-05-03 | pages before work | 80 |\n| 2026-05-04 | reading by the window | 42 |\n| 2026-05-04 | another chapter down | 87 |\n| 2026-05-06 | chapter during the kids' practice | 41 |\n| 2026-05-07 | introduction and preface | 79 |\n| 2026-05-08 | pages at the coffee shop | 37 |\n| 2026-05-08 | pages before work | 69 |\n| 2026-05-08 | rainy afternoon reading | 36 |\n| 2026-05-10 | slow going in a dense chapter | 56 |\n| 2026-05-12 | rainy afternoon reading | 61 |\n| 2026-05-12 | reading while dinner cooked | 32 |\n| 2026-05-12 | start of a new book | 67 |\n| 2026-05-12 | late-night pages | 50 |\n| 2026-05-14 | morning reading with coffee | 35 |\n| 2026-05-15 | rainy afternoon reading | 79 |\n| 2026-05-17 | slow going in a dense chapter | 32 |\n| 2026-05-17 | reading in the park | 120 |\n| 2026-05-17 | reading in the hammock | 87 |\n| 2026-05-18 | bit of the current novel | 11 |\n| 2026-05-18 | reading on the front stoop | 55 |\n| 2026-05-19 | reading until I dozed off | 56 |\n| 2026-05-20 | reading on my break | 11 |\n| 2026-05-21 | reading by the window | 5 |\n| 2026-05-21 | reading in the hammock | 42 |\n| 2026-05-23 | reading in the hammock | 74 |\n| 2026-05-25 | reading at the campsite | 42 |\n| 2026-05-25 | few pages before sleep | 55 |\n| 2026-05-26 | slow going in a dense chapter | 83 |\n| 2026-05-27 | lunch-hour pages | 21 |\n| 2026-05-28 | pages before work | 92 |\n| 2026-05-28 | quick read before the meeting | 95 |\n| 2026-05-28 | chapter during the kids' practice | 18 |\n| 2026-05-29 | reading past bedtime | 119 |\n| 2026-05-29 | reading in the hammock | 36 |\n| 2026-05-30 | introduction and preface | 26 |\n| 2026-06-01 | reading past bedtime | 11 |\n| 2026-06-01 | reread of a favorite part | 70 |\n| 2026-06-02 | skim of the next section | 92 |\n| 2026-06-03 | chapter on the couch | 24 |\n| 2026-06-05 | half a chapter at the laundromat | 8 |\n| 2026-06-05 | pages at the coffee shop | 76 |\n| 2026-06-06 | reading in the car at pickup | 9 |\n| 2026-06-06 | few pages before sleep | 29 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-07T16:02",
+   "block": "days-since",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "indirect-polite",
+   "intent": "The user asks how many days it has been since this reading session: baseball history of the early leagues. They do not say its date. It is written down in the right file, which the message does not name or describe.",
+   "include": [
+    "baseball"
+   ],
+   "avoid": [
+    "2026-04-28",
+    "April 28",
+    "reading-sessions.md"
+   ],
+   "fixed": false,
+   "text": "I do hope you are having a pleasant day; it has been wonderfully mild here, with the windows open for the first time in ages. If it is not too much trouble, I was wondering how many days it has been since I read that baesball history of the early leagues, as I have quite lost count. There is no hurry at all, of course. I believe the breeze is meant to last through the evening, which would be lovely.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days since the entry, 40",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:40|forty)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search baseball"
+    },
+    {
+     "call": "date 2026-04-28 to today"
+    },
+    {
+     "echo": "baseball history of the early leagues was on 2026-04-28, which is 40 days ago."
+    }
+   ],
+   "plain": "How many days has it been since baseball history of the early leagues?",
+   "worded": true,
+   "twist": {
+    "from": "baseball",
+    "to": "baesball"
+   }
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-07T16:23",
+   "block": "log-with-number",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "indirect-polite",
+   "intent": "Earlier today the user had or did this meal: chocolate chip cookies from the bake sale. The amount matters: 580 cal. They give the amount and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "cookies",
+    [
+     "580"
+    ]
+   ],
+   "avoid": [
+    "eating.md"
+   ],
+   "fixed": false,
+   "text": "Forgive me for rambling, but the clouds this afternoon have been quite a spectacle, great towering things drifting past. I ate chocolate chip cookies from the bake sale earlier today, 580 cal by my reckoning, and then simply sat by the window watching the sky. It was a very peaceful hour, if I may say so. I do hope the weather is as kind where you are.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "eating.md",
+     "has": [
+      "cookies"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-06-07",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "cookies",
+      "2026-06-07"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 580",
+     "w": 2,
+     "file": "eating.md",
+     "has": [
+      "cookies",
+      "580"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of eating.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "eating.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "eating.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append eating.md",
+     "body": "| 2026-06-07 | chocolate chip cookies from the bake sale | 580 |"
+    },
+    {
+     "echo": "Saved to your eating: chocolate chip cookies from the bake sale (580 cal)."
+    }
+   ],
+   "plain": "Earlier today: chocolate chip cookies from the bake sale, 580 cal. Please log it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-07T17:52",
+   "block": "add-item",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "indirect-polite",
+   "intent": "The user wants this errand on their errand list: buy windshield washer fluid. It is for 2026-06-13. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "washer fluid",
+    "2026-06-13"
+   ],
+   "avoid": [
+    "errands.md"
+   ],
+   "fixed": false,
+   "text": "I hope you will not mind another small thought from me. The traffic this morning was dreadfully slow, and a truck ahead kept throwing spray up at everyone. It occurred to me, somewhere in that crawl, that I must buy windshield washer fluid on 2026-06-13, if I may mention it. In any case, the roads cleared eventually, and the drive back was quite pleasant.",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "errands.md",
+     "has": [
+      "washer fluid"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-06-13",
+     "w": 2,
+     "file": "errands.md",
+     "has": [
+      "washer fluid",
+      "2026-06-13"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of errands.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "errands.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "errands.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append errands.md",
+     "body": "- [ ] 2026-06-13: buy windshield washer fluid"
+    },
+    {
+     "echo": "Saved to your errands: buy windshield washer fluid."
+    }
+   ],
+   "plain": "Add buy windshield washer fluid. It is for 2026-06-13.",
+   "worded": true
+  }
+ ]
+}

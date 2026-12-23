@@ -1,0 +1,110 @@
+{
+ "id": "m300-465",
+ "now": "2027-06-13T16:00",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-list",
+  "sub": "checklist",
+  "person": "a dentist's receptionist in a new-build estate",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "courtyard-picnic.md": "# Courtyard picnic\nThings I'm taking to the first picnic at Rowan Reach.\n\n- [x] Yellow picnic blanket\n- [x] Stack of paper plates\n- [ ] Jug of elderflower cordial\n- [ ] Folding stool for Mum\n- [ ] Tub of cheese scones",
+  "reception-handover.md": "# Reception handover\nMy notes for Monday morning at Willow Lane Dental.\n\n- 2027-06-14, 8:15 AM: Nina is covering the desk while I show Beth the new booking screen.\n- Mr Shah is coming in at 9:20 AM instead of his usual afternoon slot.\n- The spare headset is in the drawer under the appointment cards.\n- Ask Priya how she wants us to book the school holiday checkups."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-13T16:00",
+   "block": "markdown-ramble-list",
+   "level": 2,
+   "text": "I woke up at six thinking I'd left someone on hold at the surgery and it took me a full minute to remember it's Sunday. Anyway for the courtyard picnic I still need to take the big blue parasol because there's hardly any shade between these new houses yet, and the little tin of dominoes for Mum. She says she doesn't mind if nobody plays but she absolutely does. Oh and a packet of napkins, I always think I've got those and then I haven't. I saw Leanne from number twelve this morning and we both did that thing where you say see you later and then realise you're walking the same way.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Big blue parasol: on the list as a line of its own",
+     "w": 3,
+     "file": "courtyard-picnic.md",
+     "has": [
+      "parasol"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "Little tin of dominoes for Mum: on the list as a line of its own",
+     "w": 3,
+     "file": "courtyard-picnic.md",
+     "has": [
+      "dominoes"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "Packet of napkins: on the list as a line of its own",
+     "w": 3,
+     "file": "courtyard-picnic.md",
+     "has": [
+      "napkins"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing else was added to the list",
+     "w": 2,
+     "file": "courtyard-picnic.md",
+     "re": "^\\s*[-*]\\s",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was on the list is still there",
+     "w": 3,
+     "file": "courtyard-picnic.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "courtyard-picnic.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read courtyard-picnic.md"
+    },
+    {
+     "call": "append courtyard-picnic.md",
+     "body": "- [ ] Big blue parasol\n- [ ] Little tin of dominoes for Mum\n- [ ] Packet of napkins"
+    },
+    {
+     "echo": "Added them to the list."
+    }
+   ]
+  }
+ ]
+}

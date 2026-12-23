@@ -1,0 +1,260 @@
+{
+ "id": "m300-179",
+ "seed": 1202681116,
+ "now": "2027-11-28T16:19",
+ "plan": {
+  "trap": "archive-twin",
+  "voice": "upbeat",
+  "start_files": 10,
+  "length": 60,
+  "n_steps": 2,
+  "actual_files": 11,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "chores-done",
+   "expenses",
+   "gift-ideas",
+   "meal-ideas",
+   "music-practice",
+   "projects",
+   "subscriptions",
+   "trips",
+   "weight"
+  ]
+ },
+ "files": {
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2027-11-29 6:00 PM: game night at home\n- 2027-12-04 6:55 PM: early pickup for the kids\n- 2027-12-07 11:30 AM: ride to the airport\n- 2027-12-12 5:25 PM: early school pickup\n- 2027-12-15 9:40 AM: lunch with a friend\n- 2027-12-18 3:15 PM: early pickup for the kids\n- 2027-12-19 12:00 PM: weekly check-in call\n- 2027-12-24 10:15 AM: routine lab work\n- 2027-12-27 2:45 PM: dinner out\n- 2027-12-30 5:40 PM: quick checkup",
+  "home-upkeep-2026.md": "# Home upkeep 2026\nArchived chores from 2026. No longer in use.\n\n## 2026-11-19\n- general pickup\n\n## 2026-11-20\n- small cleanup\n\n## 2026-11-22\n- general pickup\n\n## 2026-11-24\n- picking up after the kids\n- sweeping the kitchen\n- making the beds\n\n## 2026-11-25\n- tidying the kitchen\n\n## 2026-11-26\n- morning dishes\n\n## 2026-11-27\n- sweeping the kitchen",
+  "home-upkeep.md": "# Home upkeep\nRunning record of work done around the house.\n\n## 2027-10-19\n- bit of straightening\n\n## 2027-10-20\n- cleaning as I went\n\n## 2027-10-21\n- reset of the family room\n- wiping the table\n\n## 2027-10-22\n- general straightening before bed\n\n## 2027-10-23\n- weekend cleanup\n- sweeping the kitchen\n\n## 2027-10-24\n- weekend cleanup\n- darks in the wash\n\n## 2027-10-26\n- quick tidy of the house\n\n## 2027-10-27\n- load of laundry\n\n## 2027-10-29\n- quick tidy of the house\n\n## 2027-10-30\n- shoes back by the door\n- craft mess cleanup\n\n## 2027-10-31\n- laundry moved to the dryer\n\n## 2027-11-01\n- weekend cleanup\n- reset of the family room\n- dishes after dinner\n- few small chores\n\n## 2027-11-02\n- few small chores\n- clutter cleared off the table\n\n## 2027-11-03\n- sock matching\n- everyday chores\n- dishes again\n\n## 2027-11-04\n- weekend cleanup\n- picking up after the kids\n- making the beds\n\n## 2027-11-05\n- everyday chores\n\n## 2027-11-06\n- counter wiping\n\n## 2027-11-07\n- light cleaning\n\n## 2027-11-08\n- general pickup\n\n## 2027-11-09\n- straightening up the den\n\n## 2027-11-10\n- kitchen bag out to the bin\n\n## 2027-11-11\n- clutter cleared off the table\n- dishes after dinner\n\n## 2027-11-12\n- quick tidy of the house\n- wiping the table\n\n## 2027-11-14\n- quick tidy of the house\n\n## 2027-11-16\n- few small chores\n- general pickup\n- everyday chores\n- dishes after dinner\n\n## 2027-11-17\n- general straightening before bed\n\n## 2027-11-18\n- counter wiping\n\n## 2027-11-19\n- light cleaning\n\n## 2027-11-21\n- small cleanup\n- general cleaning for an hour or so\n- reset of the family room\n- sticky spot on the floor wiped\n\n## 2027-11-22\n- cleaning as I went\n\n## 2027-11-23\n- shoes back by the door\n- dishes again\n- load of laundry\n- sticky spot on the floor wiped\n\n## 2027-11-24\n- sweeping the kitchen\n- straightening up the den\n- sock matching\n\n## 2027-11-25\n- darks in the wash\n\n## 2027-11-27\n- kitchen bag out to the bin\n- kitchen bag out to the bin",
+  "meals.md": "# Meals\nMeals we like and meals we want to try.\n\n1. sausage and kale soup\n2. roasted vegetable grain bowls\n3. coconut shrimp with rice\n4. black-eyed peas and ham hocks\n5. tortellini in broth\n6. scrambled eggs and toast\n7. hash brown breakfast bake\n8. broccoli cheddar soup\n9. pinto beans with flour tortillas\n10. hamburger steaks with onion gravy",
+  "monthly-bills.md": "# Monthly Bills\nServices billed on a schedule and how each one is paid.\n\n## podcast supporter tier\n- Note: barely used lately\n- Renews: 2028-01-02\n- Cost: $170.50\n- Started: 2027-03-24\n\n## genealogy records site\n- Paid from: mailed check each month\n- Note: cancel before the trial ends\n- Cost: $172.00\n\n## golf course twilight membership\n- Note: reimbursed by employer\n- How to cancel: ask the instructor\n\n## diaper delivery\n- Note: device limit is two\n- Started: 2026-10-10\n- Renews: 2028-05-28\n\n## kids' science kit box\n- Plan: punch card, pay per visit\n- Shared with: bandmates\n- Started: 2026-08-29\n- Cost: $28.99",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n- [ ] cheese board\n- [ ] car wash coupons\n- [ ] coffee mug\n- [x] salt and pepper grinders\n- [ ] knit hat\n- [ ] lip gloss\n- [x] oven mitts\n- [x] donation to a charity",
+  "projects.md": "# Projects\nPersonal and home projects with status details for each.\n\n## well pump swap\n- Target date: 2028-09-20\n- Tool needed: chainsaw\n- Started: 2027-05-07\n- Blocked by: nothing, just procrastination\n\n## water heater flush\n- Target date: 2028-05-29\n- Next step: mount the brackets\n- Tool needed: hammer drill\n\n## stair tread carpet\n- Spent so far: $57.99\n- Next step: sketch the layout on graph paper\n- Materials from: tile outlet\n- Started: 2027-01-14\n\n## crib assembly\n- Started: 2026-12-11\n- Materials from: reuse center downtown\n- Spent so far: $14.99\n\n## septic tank riser\n- Helper: wife\n- Materials from: salvage yard\n- Started: 2027-02-08\n\n## beehive frames\n- Helper: landlord's maintenance guy\n- Next step: sort the hardware into jars\n- Materials from: electrical distributor\n- Blocked by: baby's nap routine\n\n## Christmas lights timer\n- Target date: 2028-06-24\n- Next step: level the base\n- Materials from: local sawmill\n- Helper: volunteer crew from church\n\n## emergency go-bag\n- Target date: 2028-02-02\n- Helper: brother-in-law with the truck\n\n## sump battery backup\n- Materials from: flea market vendor\n- Started: 2027-01-17\n\n## toy chest for the grandkids\n- Tool needed: wheelbarrow\n- Helper: nobody, doing it alone\n\n## dining table refinish\n- Helper: husband\n- Started: 2026-12-04\n\n## kayak rack\n- Target date: 2028-11-30\n- Materials from: tool library\n- Spent so far: $56.49\n- Blocked by: can't find the manual\n\n## birdhouses for the school auction\n- Helper: hardware store clerk\n- Blocked by: need a second pair of hands\n- Started: 2026-09-17\n\n## podcast recording corner\n- Next step: photograph the before state\n- Helper: online forum regulars\n- Tool needed: hand plane\n\n## pond liner\n- Started: 2026-03-28\n- Next step: price out the cheaper option\n- Helper: neighbor who used to frame houses\n- Blocked by: rainy forecast\n\n## mower blade sharpening\n- Tool needed: clamps, lots of them\n- Spent so far: $40.00\n- Helper: roommate\n- Blocked by: store is out of stock\n\n## hallway gallery wall\n- Materials from: nursery by the highway\n- Spent so far: $49.49\n\n## solar panel for the cabin\n- Next step: return the wrong parts\n- Materials from: plumbing wholesaler",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n## 2027-11-10\n- replacement umbrella\n\n## 2027-11-11\n- extra key cut at the kiosk\n- printer paper and ink\n- birthday dinner for mom\n- toiletries for the trip\n- shampoo and toothpaste\n\n## 2027-11-12\n- few things at the dollar store\n- extra key cut at the kiosk\n\n## 2027-11-14\n- wool hat and gloves\n\n## 2027-11-15\n- odds and ends from the drugstore\n\n## 2027-11-17\n- birthday dinner for mom\n- paper towels and trash bags\n- tip jar at the cafe\n\n## 2027-11-18\n- lunch out with coworkers\n- donuts for the crew\n\n## 2027-11-19\n- cat litter\n\n## 2027-11-20\n- soup and salad lunch\n\n## 2027-11-22\n- socks and underwear\n\n## 2027-11-24\n- tea and honey for a cold\n\n## 2027-11-26\n- snack from the vending machine\n- toiletries for the trip\n\n## 2027-11-27\n- gift wrap and tape\n- tip jar at the cafe\n- soup and salad lunch",
+  "vacations.md": "# Vacations\nLodging, transport and to-do notes for family trips.\n\n- late spring river rafting in West Virginia\n  - Getting there: convoy of three cars\n  - Nights: 12\n- Eid visit to Dearborn\n  - Staying at: historic boarding house by the depot\n  - Lodging phone: 555-0192\n  - Don't forget: swimsuits\n- September class reunion in Tulsa\n  - Traveling with: my sister\n  - Nights: 2\n  - Staying at: houseboat\n  - Must do: catch a minor league game\n- Veterans Day trip to the memorials\n  - Nights: 7\n  - Lodging phone: 555-0104\n  - Leaves: May 13\n  - Getting there: two-day drive with a stop in Amarillo\n- winter work trip to Seattle\n  - Getting there: motorcycle\n  - Nights: 8\n- autumn antiquing drive through Pennsylvania\n  - Leaves: April 17\n  - Traveling with: godson\n  - Don't forget: guitar\n  - Getting there: one-way moving truck\n- summer lighthouse tour of Maine\n  - Nights: 4\n  - Lodging phone: 555-0110\n  - Getting there: motorhome\n  - Don't forget: sunscreen\n- winter solstice at the Grand Canyon\n  - Nights: 10\n  - Don't forget: fishing license",
+  "weigh-ins.md": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2027-11-05 | 236.8 |\n| 2027-11-07 | 236.4 |\n| 2027-11-08 | 236.8 |\n| 2027-11-09 | 236.6 |\n| 2027-11-10 | 236.8 |\n| 2027-11-11 | 236.2 |\n| 2027-11-13 | 236.6 |\n| 2027-11-14 | 237.4 |\n| 2027-11-15 | 237.0 |\n| 2027-11-16 | 236.6 |\n| 2027-11-17 | 236.6 |\n| 2027-11-18 | 237.4 |\n| 2027-11-20 | 236.8 |\n| 2027-11-21 | 236.8 |\n| 2027-11-23 | 236.6 |\n| 2027-11-24 | 236.4 |\n| 2027-11-25 | 236.8 |\n| 2027-11-27 | 237.2 |",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n- 2027-11-21 9:55 AM: run-through of the usual set, 35 min\n- 2027-11-22 7:10 AM: morning practice, 5 min\n- 2027-11-22 10:20 PM: playing for fun, 60 min\n- 2027-11-23 6:50 PM: repertoire review, 20 min\n- 2027-11-24 3:25 PM: easy pieces only, 75 min\n- 2027-11-24 6:25 PM: practice before dinner, 75 min\n- 2027-11-24 9:55 PM: noodling around, 40 min\n- 2027-11-25 9:20 PM: quiet practice on the porch, 65 min\n- 2027-11-26 8:25 AM: noodling around, 55 min\n- 2027-11-26 12:55 PM: focus on dynamics, 80 min\n- 2027-11-26 9:30 PM: practice in the garage, 15 min\n- 2027-11-27 7:20 AM: accordion polka for the festival, 20 min\n- 2027-11-27 7:30 AM: easy pieces only, 25 min\n- 2027-11-27 12:10 PM: rhythm clapping, 35 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-28T16:19",
+   "block": "save-two-files",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "upbeat",
+   "intent": "In one message the user reports two unrelated things. One is a chore from earlier today, with no clock time: shower curtain wash. The other is a new meal for their meal ideas list: vegetable lasagna. They name no file, list or log.",
+   "include": [
+    "shower curtain",
+    "lasagna"
+   ],
+   "avoid": [
+    "meals.md",
+    "home-upkeep.md"
+   ],
+   "fixed": false,
+   "text": "Happy sunny day! The whole house smells like fresh air with the windows open. I knocked out the shower curtain wash earlier today, and it also struck me that vegetable lasagna would be a great meal idea to try sometime! Now I'm just soaking up the breeze. Hope it stays like this all week!",
+   "skills": [
+    "taking-notes",
+    "files",
+    "dates-times"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the chore",
+     "w": 3,
+     "file": "home-upkeep.md",
+     "has": [
+      "shower curtain"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the meal",
+     "w": 3,
+     "file": "meals.md",
+     "has": [
+      "lasagna"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the chore sits under 2027-11-28",
+     "w": 2,
+     "file": "home-upkeep.md",
+     "heading": [
+      "2027-11-28"
+     ],
+     "has": [
+      "shower curtain"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of home-upkeep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "home-upkeep.md"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of meals.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "meals.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "home-upkeep.md",
+      "meals.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "append home-upkeep.md",
+     "body": "\n## 2027-11-28\n- shower curtain wash"
+    },
+    {
+     "call": "append meals.md",
+     "body": "11. vegetable lasagna"
+    },
+    {
+     "echo": "Saved to your home upkeep: shower curtain wash. Added to your meals: vegetable lasagna."
+    }
+   ],
+   "plain": "Two things. From earlier today: shower curtain wash. And new: vegetable lasagna.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-28T17:47",
+   "block": "correct-number",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "upbeat",
+   "intent": "In the file woodshed.md, the entry \"accordion polka for the festival\" dated 2027-11-27 has the wrong number. It says 20 min and should say 80 min. The user gives the date (November 27), names the entry and gives the right number. Nothing else about the entry changes.",
+   "include": [
+    "accordion",
+    [
+     "November 27",
+     "Nov 27",
+     "2027-11-27"
+    ],
+    [
+     "80"
+    ],
+    "woodshed.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Little correction for woodshed.md! The entry accordion polka for the festival dated November 27 says 20 min, and it should say 80 min, nothing else about it changes!",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 80",
+     "w": 3,
+     "file": "woodshed.md",
+     "has": [
+      "accordion",
+      "80",
+      "2027-11-27"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 7:20 AM",
+     "w": 2,
+     "file": "woodshed.md",
+     "has": [
+      "accordion",
+      "7:20 AM",
+      "2027-11-27"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old number, 20, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "woodshed.md",
+     "has": [
+      "accordion",
+      "2027-11-27"
+     ],
+     "not_re": "(?<![\\d.:/-])20(?![\\d:/-]|\\.\\d)"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of woodshed.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "woodshed.md",
+     "drop": [
+      [
+       "accordion",
+       "2027-11-27"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "woodshed.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read woodshed.md 15-15"
+    },
+    {
+     "call": "replace woodshed.md 15-15",
+     "body": "- 2027-11-27 7:20 AM: accordion polka for the festival, 80 min"
+    },
+    {
+     "echo": "Fixed in your woodshed: accordion polka for the festival on 2027-11-27 is now 80 min."
+    }
+   ],
+   "plain": "The accordion polka for the festival on November 27 in woodshed.md should be 80 min, not 20 min.",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

@@ -1,0 +1,89 @@
+{
+ "id": "m300-140",
+ "seed": 1209103433,
+ "now": "2026-08-09T19:44",
+ "plan": {
+  "trap": "typo-in-request",
+  "voice": "upbeat",
+  "start_files": 2,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "dreams.md": "# Dreams\nTrips and adventures I hope to get to.\n\n1. see a play outdoors\n2. ride a zip line\n3. visit a lavender farm\n4. pan for gold\n5. walk across a suspension bridge\n6. spend a night on a houseboat\n7. ride a tandem bicycle\n8. win a pie contest\n9. finish a giant jigsaw puzzle\n10. learn to juggle\n11. try stand-up paddleboarding\n12. win a trivia night\n13. try fried alligator\n14. go tubing down a river\n15. see a covered bridge\n16. write a letter to future self\n17. learn to whistle with two fingers\n18. make maple syrup from scratch",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n- [x] 2026-08-19: review calendar for next week\n- [ ] 2026-09-15: pull weeds\n- [ ] 2026-09-18: make dinner reservation\n- [x] 2026-09-18: tidy desk\n- [x] 2026-08-30: fold laundry\n- [x] 2026-09-04: sweep porch\n- [x] 2026-08-19: write grocery list\n- [ ] 2026-08-25: file receipts\n- [ ] 2026-08-21: pay electric bill\n- [ ] 2026-09-04: take out recycling\n- [ ] 2026-09-17: return phone call from school\n- [ ] 2026-08-25: check mailbox\n- [ ] 2026-08-14: wipe kitchen counters\n- [ ] 2026-08-14: renew fishing license\n- [x] 2026-09-01: organize spice rack\n- [x] 2026-09-05: empty dishwasher"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-09T19:44",
+   "block": "days-until",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "upbeat",
+   "intent": "The user asks how many days it is from today until this task is due: renew fishing license. They do not say its date. It is written down, with its date, in the right file, which the message does not name or describe.",
+   "include": [
+    "fishing"
+   ],
+   "avoid": [
+    "2026-08-14",
+    "August 14",
+    "tasks.md"
+   ],
+   "fixed": false,
+   "text": "Glassy lake on the drive this morning, absolutely stunning! Oh, and how many days do I have left before I'm due to renew the fihsing license?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the entry, 5",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:5|five)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search fishing"
+    },
+    {
+     "call": "date today to 2026-08-14"
+    },
+    {
+     "echo": "renew fishing license is on 2026-08-14, which is 5 days from today."
+    }
+   ],
+   "plain": "How many days until renew fishing license is due?",
+   "worded": true,
+   "twist": {
+    "from": "fishing",
+    "to": "fihsing"
+   }
+  }
+ ]
+}

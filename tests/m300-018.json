@@ -1,0 +1,97 @@
+{
+ "id": "m300-018",
+ "seed": 1800272555,
+ "now": "2027-03-15T08:08",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 0,
+  "length": 8,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": 0,
+  "topics": [
+   "to-dos"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-15T08:08",
+   "block": "make-unnamed",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "dictated",
+   "intent": "The user has no to-do list yet and wants one started, with this task as the first thing on it: water tomato seedlings. It is for 2027-03-21. They do not say what the file should be called.",
+   "include": [
+    "seedlings",
+    "2027-03-21"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "you know I've never actually kept my to-dos anywhere before um but the first one would be water the tomato seedlings and that's for 2027-03-21",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "has": [
+      "seedlings"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the date 2027-03-21 is written down",
+     "w": 2,
+     "has": [
+      "2027-03-21"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make todo.md",
+     "body": "# To-do list\nTasks that still need doing.\n\n- [ ] 2027-03-21: water tomato seedlings"
+    },
+    {
+     "echo": "Started todo.md and added: water tomato seedlings."
+    }
+   ],
+   "plain": "I have no to-do list yet, and the first thing for one would be water tomato seedlings. It is for 2027-03-21.",
+   "worded": true
+  }
+ ]
+}

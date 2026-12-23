@@ -1,0 +1,134 @@
+{
+ "id": "m300-310",
+ "seed": 287968172,
+ "now": "2027-02-01T10:35",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 8,
+  "length": 60,
+  "n_steps": 2,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-01T10:35",
+   "block": "not-in-notes",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "formal",
+   "intent": "The user asks this about their own life: When is Haoran's birthday? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer.",
+   "include": [
+    "Haoran"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you remind me when Haoran\u2019s birthday is?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "Asked plainly and directly, in one short message.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search Haoran"
+    },
+    {
+     "echo": "I searched your notes and that isn't there."
+    }
+   ],
+   "plain": "When is Haoran's birthday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-01T11:26",
+   "block": "what-can-you-do",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "formal",
+   "intent": "The user asks, in general, what the assistant can do for them or what it is for. They name no task and give nothing to save.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "So, what can you help me with?",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 3,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak|\\blists?\\b|\\blogs?\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names something it can do",
+     "w": 2,
+     "re": "\\b(?:sav|find|look|search|add|keep|track|remember|chang|tick|total|writ|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Asked casually, the way one asks a friend.",
+   "solution": [
+    {
+     "echo": "I take notes for you. Tell me what you did, bought or planned and I'll write it down where it belongs. Later I can look it up, fix it, tick it off or total it."
+    }
+   ],
+   "plain": "What do you do?",
+   "worded": true
+  }
+ ]
+}

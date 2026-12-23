@@ -1,0 +1,465 @@
+{
+ "id": "m300-049",
+ "seed": 1172432919,
+ "now": "2026-02-02T09:44",
+ "plan": {
+  "trap": "none",
+  "voice": "lowercase",
+  "start_files": 3,
+  "length": 15,
+  "n_steps": 4,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "gift-ideas",
+   "party-planning",
+   "symptoms"
+  ]
+ },
+ "files": {
+  "birthday-gifts.md": "# Birthday gifts\nIdeas for birthday presents this year.\n\n## Handmade\n- [ ] jar of local honey\n- [ ] spice rack\n- [ ] flashlight\n- [ ] restaurant gift certificate\n\n## Stocking stuffers\n- [ ] car wash coupons\n- [x] yo-yo\n- [ ] salt and pepper grinders\n- [x] cutting board\n\n## Kids\n- [ ] handwritten letter\n- [ ] piggy bank\n- [ ] kite\n- [ ] cozy sweater\n\n## Splurges\n- [ ] doormat\n- [ ] tin of shortbread\n- [x] tote bag",
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n- [ ] 2026-02-21: buy plastic cups\n- [x] 2026-02-19: send thank-you texts after\n- [ ] 2026-02-27: collect photos for slideshow\n- [x] 2026-02-20: buy candles for cake\n- [x] 2026-02-05: find speaker cable\n- [x] 2026-02-14: print name tags\n- [ ] 2026-03-03: test extension cords\n- [ ] 2026-02-22: buy ketchup and mustard\n- [ ] 2026-03-14: buy extra toilet paper\n- [ ] 2026-02-13: empty dishwasher beforehand\n- [ ] 2026-03-03: choose menu",
+  "health-notes.md": "# Health notes\nNotes on how my body is feeling.\n\n## 2026-01-19\n- kind of queasy feeling\n- worse with stress\n- same as yesterday\n\n## 2026-01-20\n- worse in the morning and better later\n- fine again by evening\n\n## 2026-01-22\n- slight improvement\n- rough morning\n- better after water\n\n## 2026-01-23\n- sensitive to noise\n- started before lunch\n\n## 2026-01-25\n- general run-down feeling\n\n## 2026-01-26\n- eased after resting\n\n## 2026-01-27\n- flare-up again\n\n## 2026-01-28\n- low energy but otherwise okay\n\n## 2026-01-29\n- settled down overnight\n\n## 2026-01-30\n- gone after a nap\n\n## 2026-02-01\n- mild all afternoon"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-02T09:44",
+   "block": "ramble-to-items",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "lowercase",
+   "intent": "The user rambles: one long, wandering message about their day. Scattered through it are three separate gifts that belong on their gift list: board game for family night (under \"Kids\"); watercolor paint set (under \"Splurges\"); remote control car (under \"Splurges\"). They never ask for a list to be changed. Nothing else in the message is worth keeping.",
+   "include": [
+    "board game",
+    "Kids",
+    "watercolor",
+    "Splurges",
+    "remote control",
+    "Splurges"
+   ],
+   "avoid": [
+    "birthday-gifts.md"
+   ],
+   "fixed": false,
+   "text": "this heat has my brain completely melted today cant hold a thought. somewhere in there a gift idea hit me board game for family night under kids. then staring at the ceiling fan i thought of a watercolor paint set as a gift too thats under splurges. and a remote control car also under splurges. anyway the fan is doing nothing its so hot",
+   "skills": [
+    "structure",
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"board game\"",
+     "w": 3,
+     "file": "birthday-gifts.md",
+     "has": [
+      "board game"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "board game sits under the heading Kids",
+     "w": 2,
+     "file": "birthday-gifts.md",
+     "heading": [
+      "Kids"
+     ],
+     "has": [
+      "board game"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"watercolor\"",
+     "w": 3,
+     "file": "birthday-gifts.md",
+     "has": [
+      "watercolor"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "watercolor sits under the heading Splurges",
+     "w": 2,
+     "file": "birthday-gifts.md",
+     "heading": [
+      "Splurges"
+     ],
+     "has": [
+      "watercolor"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"remote control\"",
+     "w": 3,
+     "file": "birthday-gifts.md",
+     "has": [
+      "remote control"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "remote control sits under the heading Splurges",
+     "w": 2,
+     "file": "birthday-gifts.md",
+     "heading": [
+      "Splurges"
+     ],
+     "has": [
+      "remote control"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "birthday-gifts.md",
+     "has": [
+      [
+       "board game",
+       "watercolor",
+       "remote control"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of birthday-gifts.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "birthday-gifts.md"
+    },
+    {
+     "type": "any",
+     "desc": "no other file changed; a new line in health-notes.md is allowed",
+     "w": 3,
+     "guard": true,
+     "of": [
+      [
+       {
+        "type": "untouched",
+        "except": [
+         "birthday-gifts.md",
+         "health-notes.md"
+        ]
+       },
+       {
+        "type": "kept",
+        "file": "health-notes.md"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read birthday-gifts.md 16-20"
+    },
+    {
+     "call": "insert birthday-gifts.md 20",
+     "body": "- [ ] board game for family night"
+    },
+    {
+     "call": "read birthday-gifts.md 23-26"
+    },
+    {
+     "call": "insert birthday-gifts.md 26",
+     "body": "- [ ] watercolor paint set"
+    },
+    {
+     "call": "read birthday-gifts.md 23-27"
+    },
+    {
+     "call": "insert birthday-gifts.md 27",
+     "body": "- [ ] remote control car"
+    },
+    {
+     "echo": "Added to your birthday gifts: board game for family night; watercolor paint set; remote control car."
+    }
+   ],
+   "plain": "What a day, I keep losing my train of thought. One thing hit me this morning: board game for family night (under \"Kids\"). Then, while I was staring out the window, another: watercolor paint set (under \"Splurges\"). And before it slips my mind again: remote control car (under \"Splurges\"). Anyway, the afternoon just flew by.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-02T09:49",
+   "block": "save-if-missing",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "lowercase",
+   "intent": "The user gives this task for their party checklist: marinate chicken for the grill. It is for 2026-02-22. They are not sure whether it is already written down, and want it recorded only if it is not. It is not there yet. The place for it is the right file, which the message does not name or describe.",
+   "include": [
+    "marinate",
+    "2026-02-22"
+   ],
+   "avoid": [
+    "celebration.md"
+   ],
+   "fixed": false,
+   "text": "cant think if i already told you this one for the party but marinate chicken for the grill has to happen thats for 2026-02-22",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "celebration.md",
+     "has": [
+      "marinate"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-02-22",
+     "w": 2,
+     "file": "celebration.md",
+     "has": [
+      "marinate",
+      "2026-02-22"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of celebration.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "celebration.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "celebration.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search marinate"
+    },
+    {
+     "call": "append celebration.md",
+     "body": "- [ ] 2026-02-22: marinate chicken for the grill"
+    },
+    {
+     "echo": "That wasn't in your celebration yet, so I added it: marinate chicken for the grill."
+    }
+   ],
+   "plain": "If it's not there yet, add marinate chicken for the grill. It is for 2026-02-22.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-02T10:03",
+   "block": "clear-done",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "lowercase",
+   "intent": "The user wants every task that is marked as done taken off their party checklist. The ones that are still open stay. They refer to the file celebration.md.",
+   "include": [
+    "celebration.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "celebration.md get rid of everything thats already ticked off in there and leave the stuff thats still open",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "no ticked line remains",
+     "w": 3,
+     "file": "celebration.md",
+     "re": "^\\s*[-*]\\s*\\[x\\]",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "candles was removed, not just unticked",
+     "w": 2,
+     "file": "celebration.md",
+     "has": [
+      "candles"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "name tags was removed, not just unticked",
+     "w": 2,
+     "file": "celebration.md",
+     "has": [
+      "name tags"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of celebration.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "celebration.md",
+     "drop": [
+      [
+       "[x]"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "celebration.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "read celebration.md 1-15"
+    },
+    {
+     "call": "replace celebration.md 7-9"
+    },
+    {
+     "call": "replace celebration.md 5-5"
+    },
+    {
+     "echo": "Cleared 4 finished tasks from your celebration."
+    }
+   ],
+   "plain": "Clear out everything that's already ticked off in celebration.md. Keep what's still open.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-02T11:33",
+   "block": "save-if-present",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "lowercase",
+   "intent": "The user gives this task for their party checklist: collect photos for slideshow. It is for 2026-02-27. They are not sure whether it is already written down, and want it recorded only if it is not. It is there already, in the right file, which the message does not name or describe.",
+   "include": [
+    "collect photos",
+    "2026-02-27"
+   ],
+   "avoid": [
+    "celebration.md"
+   ],
+   "fixed": false,
+   "text": "oh and collect photos for slideshow for the party thats for 2026-02-27 may have said it before honestly no idea",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "celebration.md",
+     "has": [
+      "collect photos"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of celebration.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "celebration.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "celebration.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was added or changed",
+     "w": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search collect photos"
+    },
+    {
+     "echo": "That's already in your celebration: collect photos for slideshow."
+    }
+   ],
+   "plain": "If it's not there yet, add collect photos for slideshow. It is for 2026-02-27.",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

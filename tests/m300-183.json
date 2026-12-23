@@ -1,0 +1,428 @@
+{
+ "id": "m300-183",
+ "seed": 269033031,
+ "now": "2026-08-02T20:32",
+ "plan": {
+  "trap": "empty-files-present",
+  "voice": "terse",
+  "start_files": 1,
+  "length": 250,
+  "n_steps": 4,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "doctor-questions",
+   "reading-list"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-08-03 6:25 PM: coffee with a coworker\n- 2026-08-04 9:05 AM: visit with the neighbors\n- 2026-08-06 4:25 PM: video call with the team\n- 2026-08-07 12:25 PM: paperwork drop-off\n- 2026-08-07 12:50 PM: walk with a neighbor\n- 2026-08-08 2:05 PM: family dinner at home\n- 2026-08-09 8:20 AM: short call with the landlord\n- 2026-08-11 10:20 AM: walkthrough with the contractor\n- 2026-08-14 3:45 PM: package pickup at the counter\n- 2026-08-16 6:50 PM: short call with the landlord\n- 2026-08-18 9:55 AM: stop at the clinic\n- 2026-08-20 11:20 AM: staff lunch\n- 2026-08-21 12:40 PM: lunch with a friend\n- 2026-08-21 2:05 PM: package pickup at the counter\n- 2026-08-22 10:20 AM: visit to the office downtown\n- 2026-08-25 9:20 AM: playdate at the park\n- 2026-08-26 10:30 AM: family dinner at home\n- 2026-08-29 6:25 PM: video call with the team\n- 2026-08-29 6:55 PM: meeting at work\n- 2026-08-30 1:50 PM: package pickup at the counter\n- 2026-09-04 1:10 PM: lunch meeting\n- 2026-09-09 3:05 PM: ride to the airport\n- 2026-09-09 6:40 PM: call to the insurance company\n- 2026-09-10 12:50 PM: errands in town\n- 2026-09-15 5:45 PM: video call with the team\n- 2026-09-20 8:45 AM: grocery pickup window\n- 2026-09-23 6:15 PM: game night at home\n- 2026-09-25 11:25 AM: early dismissal day\n- 2026-09-25 1:45 PM: lunch with a friend\n- 2026-09-27 6:10 PM: short call with the landlord\n- 2026-09-30 5:35 PM: routine lab work\n- 2026-10-02 8:55 AM: errands in town\n- 2026-10-05 3:50 PM: visit with the neighbors\n- 2026-10-05 6:05 PM: stop at the clinic\n- 2026-10-07 3:45 PM: playdate at the park\n- 2026-10-07 5:20 PM: appointment downtown\n- 2026-10-12 11:10 AM: early dismissal day\n- 2026-10-13 12:25 PM: errand at the hardware store\n- 2026-10-14 1:45 PM: movie with the kids\n- 2026-10-15 12:30 PM: quick checkup\n- 2026-10-17 3:25 PM: errand at the hardware store\n- 2026-10-17 3:55 PM: rescheduled standing meeting\n- 2026-10-22 11:10 AM: phone call with the school\n- 2026-10-25 10:25 AM: lunch with a friend\n- 2026-10-30 5:55 PM: early pickup for the kids\n- 2026-11-01 5:05 PM: playdate at the park\n- 2026-11-02 6:10 PM: early pickup for the kids\n- 2026-11-03 9:05 AM: drinks after work\n- 2026-11-06 9:00 AM: breakfast with the team\n- 2026-11-09 11:55 AM: call to the insurance company\n- 2026-11-09 5:20 PM: movie with the kids\n- 2026-11-12 5:20 PM: errands in town\n- 2026-11-13 2:55 PM: meeting at work\n- 2026-11-13 6:05 PM: stop by the bank\n- 2026-11-14 3:05 PM: short call with the landlord\n- 2026-11-14 4:50 PM: catch-up call\n- 2026-11-19 9:00 AM: video call with the team\n- 2026-11-20 6:05 PM: visit to the office downtown\n- 2026-11-23 6:35 PM: package pickup at the counter\n- 2026-11-24 5:25 PM: errands in town\n- 2026-11-25 3:55 PM: walk with a neighbor\n- 2026-11-27 3:20 PM: game night at home\n- 2026-11-28 12:55 PM: quick checkup\n- 2026-11-29 9:10 AM: early dismissal day\n- 2026-11-30 9:00 AM: grocery pickup window\n- 2026-11-30 4:20 PM: paperwork drop-off\n- 2026-12-01 9:30 AM: meeting at work\n- 2026-12-04 2:40 PM: dinner out\n- 2026-12-05 5:15 PM: family dinner at home\n- 2026-12-06 6:50 PM: call to the insurance company\n- 2026-12-09 4:55 PM: coffee with a coworker\n- 2026-12-14 5:20 PM: lunch meeting\n- 2026-12-17 11:10 AM: playdate at the park\n- 2026-12-18 2:05 PM: friend coming over\n- 2026-12-20 4:35 PM: movie with the kids\n- 2026-12-21 4:25 PM: reminder to confirm the time\n- 2026-12-21 5:10 PM: family dinner at home\n- 2026-12-22 4:05 PM: walkthrough with the contractor\n- 2026-12-25 2:05 PM: ride to the airport\n- 2026-12-30 9:15 AM: friend coming over\n- 2026-12-31 11:05 AM: prescription pickup\n- 2026-12-31 12:30 PM: playdate at the park\n- 2027-01-01 5:05 PM: weekly check-in call\n- 2027-01-02 10:00 AM: weekly check-in call\n- 2027-01-07 11:35 AM: dinner out\n- 2027-01-10 12:05 PM: lunch meeting\n- 2027-01-12 10:05 AM: carpool turn\n- 2027-01-15 9:40 AM: ride to the airport\n- 2027-01-20 6:20 PM: carpool turn\n- 2027-01-22 11:10 AM: game night at home\n- 2027-01-27 12:40 PM: drinks after work\n- 2027-01-27 1:35 PM: routine lab work\n- 2027-01-29 2:15 PM: routine lab work\n- 2027-01-30 5:55 PM: walkthrough with the contractor\n- 2027-02-04 9:20 AM: library book return\n- 2027-02-04 4:45 PM: breakfast with the team\n- 2027-02-06 3:50 PM: quick checkup\n- 2027-02-08 5:15 PM: walkthrough with the contractor\n- 2027-02-13 8:35 AM: ride to the airport\n- 2027-02-18 9:55 AM: friend coming over\n- 2027-02-19 10:00 AM: family dinner at home\n- 2027-02-20 10:50 AM: call with mom\n- 2027-02-23 11:50 AM: visit with the neighbors\n- 2027-02-24 10:55 AM: carpool turn\n- 2027-03-01 5:55 PM: early pickup for the kids\n- 2027-03-02 6:10 PM: early school pickup\n- 2027-03-03 1:20 PM: catch-up call\n- 2027-03-06 3:15 PM: rescheduled standing meeting\n- 2027-03-08 8:10 AM: early pickup for the kids\n- 2027-03-09 9:10 AM: package pickup at the counter\n- 2027-03-12 1:45 PM: early dismissal day\n- 2027-03-15 1:10 PM: paperwork drop-off\n- 2027-03-20 9:20 AM: meeting at work\n- 2027-03-25 6:40 PM: follow-up visit\n- 2027-03-28 4:20 PM: early dismissal day\n- 2027-03-29 5:15 PM: early pickup for the kids\n- 2027-04-01 6:15 PM: rescheduled standing meeting\n- 2027-04-04 9:50 AM: call with mom\n- 2027-04-04 6:40 PM: package pickup at the counter\n- 2027-04-05 3:10 PM: movie with the kids\n- 2027-04-05 4:20 PM: early pickup for the kids\n- 2027-04-08 2:05 PM: appointment downtown\n- 2027-04-09 3:10 PM: family dinner at home\n- 2027-04-10 9:55 AM: early pickup for the kids\n- 2027-04-10 10:55 AM: appointment downtown\n- 2027-04-15 3:35 PM: paperwork drop-off\n- 2027-04-18 12:45 PM: staff lunch\n- 2027-04-18 1:40 PM: friend coming over\n- 2027-04-21 6:40 PM: library book return\n- 2027-04-23 4:10 PM: drinks after work\n- 2027-04-24 12:40 PM: meeting at work\n- 2027-04-25 11:55 AM: short call with the landlord\n- 2027-04-30 10:25 AM: weekly check-in call\n- 2027-05-05 8:45 AM: visit with the neighbors\n- 2027-05-08 8:50 AM: grocery pickup window\n- 2027-05-09 3:55 PM: early dismissal day\n- 2027-05-10 1:35 PM: breakfast with the team\n- 2027-05-11 2:50 PM: playdate at the park\n- 2027-05-13 8:25 AM: family dinner at home\n- 2027-05-14 6:05 PM: appointment downtown\n- 2027-05-15 6:35 PM: phone call with the school\n- 2027-05-18 4:00 PM: lunch meeting\n- 2027-05-20 10:30 AM: errand at the hardware store\n- 2027-05-22 9:55 AM: walkthrough with the contractor\n- 2027-05-24 1:50 PM: errand at the hardware store\n- 2027-05-27 8:45 AM: coffee with a coworker\n- 2027-05-30 3:00 PM: library book return\n- 2027-06-02 2:30 PM: breakfast with the team\n- 2027-06-03 5:55 PM: package pickup at the counter\n- 2027-06-08 3:00 PM: catch-up call\n- 2027-06-13 3:00 PM: friend coming over\n- 2027-06-15 6:05 PM: movie with the kids\n- 2027-06-20 10:30 AM: follow-up visit\n- 2027-06-21 9:45 AM: routine lab work\n- 2027-06-22 11:20 AM: errands in town\n- 2027-06-24 12:20 PM: errand at the hardware store\n- 2027-06-27 3:45 PM: family dinner at home\n- 2027-06-28 3:25 PM: drop-in hours at the office\n- 2027-07-01 9:10 AM: prescription pickup\n- 2027-07-01 10:30 AM: short call with the landlord\n- 2027-07-02 9:10 AM: follow-up visit\n- 2027-07-02 9:50 AM: package pickup at the counter\n- 2027-07-04 8:20 AM: family dinner at home\n- 2027-07-05 11:10 AM: early school pickup\n- 2027-07-08 10:50 AM: visit with the neighbors\n- 2027-07-08 4:20 PM: early pickup for the kids\n- 2027-07-09 6:40 PM: errands in town\n- 2027-07-10 5:10 PM: phone call with the school\n- 2027-07-15 5:40 PM: ride to the airport\n- 2027-07-18 1:10 PM: routine lab work\n- 2027-07-23 5:10 PM: drop-in hours at the office\n- 2027-07-25 9:15 AM: friend coming over\n- 2027-07-25 5:45 PM: visit with the neighbors\n- 2027-07-26 11:35 AM: early pickup for the kids\n- 2027-07-28 5:00 PM: errand at the hardware store\n- 2027-08-02 3:05 PM: package pickup at the counter\n- 2027-08-04 5:50 PM: playdate at the park\n- 2027-08-07 10:05 AM: stop at the clinic\n- 2027-08-08 2:55 PM: weekly check-in call\n- 2027-08-09 3:25 PM: follow-up visit\n- 2027-08-10 9:30 AM: early dismissal day\n- 2027-08-11 11:40 AM: drop-in hours at the office\n- 2027-08-12 3:00 PM: meeting at work\n- 2027-08-12 4:15 PM: walk with a neighbor\n- 2027-08-17 2:25 PM: reminder to confirm the time\n- 2027-08-22 5:45 PM: drop-in hours at the office\n- 2027-08-23 9:30 AM: stop at the clinic\n- 2027-08-26 4:05 PM: call to the insurance company\n- 2027-08-29 10:25 AM: phone call with the school\n- 2027-08-30 2:25 PM: walkthrough with the contractor\n- 2027-09-01 8:10 AM: stop by the bank\n- 2027-09-01 8:25 AM: walk with a neighbor\n- 2027-09-01 9:00 AM: catch-up call\n- 2027-09-01 2:45 PM: follow-up visit\n- 2027-09-01 5:05 PM: walkthrough with the contractor\n- 2027-09-02 4:50 PM: early pickup for the kids\n- 2027-09-04 5:40 PM: reminder to confirm the time\n- 2027-09-05 9:20 AM: early school pickup\n- 2027-09-10 12:00 PM: game night at home\n- 2027-09-13 11:05 AM: walk with a neighbor\n- 2027-09-18 3:40 PM: quick checkup\n- 2027-09-19 10:30 AM: routine lab work\n- 2027-09-20 4:40 PM: paperwork drop-off\n- 2027-09-21 3:35 PM: video call with the team\n- 2027-09-24 12:45 PM: library book return\n- 2027-09-26 9:05 AM: call with mom\n- 2027-09-26 3:25 PM: meeting at work\n- 2027-10-01 2:25 PM: library book return\n- 2027-10-02 2:35 PM: appointment downtown\n- 2027-10-03 3:25 PM: errand at the hardware store\n- 2027-10-04 2:20 PM: weekly check-in call\n- 2027-10-04 6:35 PM: visit to the office downtown\n- 2027-10-06 11:00 AM: errand at the hardware store\n- 2027-10-07 9:40 AM: staff lunch\n- 2027-10-07 1:20 PM: drinks after work\n- 2027-10-08 11:05 AM: routine lab work\n- 2027-10-09 8:00 AM: breakfast with the team\n- 2027-10-09 9:15 AM: lunch with a friend\n- 2027-10-11 2:00 PM: carpool turn\n- 2027-10-12 11:35 AM: coffee with a coworker\n- 2027-10-13 3:45 PM: early pickup for the kids\n- 2027-10-16 4:30 PM: reminder to confirm the time\n- 2027-10-17 10:20 AM: call to the insurance company\n- 2027-10-18 8:30 AM: errand at the hardware store\n- 2027-10-20 4:25 PM: prescription pickup\n- 2027-10-20 6:05 PM: visit to the office downtown\n- 2027-10-21 5:50 PM: family dinner at home\n- 2027-10-23 9:40 AM: ride to the airport\n- 2027-10-25 3:05 PM: carpool turn\n- 2027-10-26 12:05 PM: grocery pickup window\n- 2027-10-29 6:40 PM: follow-up visit\n- 2027-10-31 1:35 PM: short call with the landlord\n- 2027-11-02 11:40 AM: carpool turn\n- 2027-11-07 5:25 PM: call to the insurance company\n- 2027-11-12 9:10 AM: paperwork drop-off\n- 2027-11-12 1:00 PM: weekly check-in call\n- 2027-11-14 12:35 PM: grocery pickup window\n- 2027-11-15 9:00 AM: short call with the landlord\n- 2027-11-15 4:00 PM: reminder to confirm the time\n- 2027-11-20 6:45 PM: rescheduled standing meeting\n- 2027-11-21 1:25 PM: grocery pickup window\n- 2027-11-23 5:05 PM: dinner out\n- 2027-11-24 9:30 AM: friend coming over\n- 2027-11-26 9:45 AM: coffee with a coworker\n- 2027-12-01 10:35 AM: lunch with a friend\n- 2027-12-04 12:35 PM: grocery pickup window\n- 2027-12-09 4:30 PM: dinner out\n- 2027-12-12 12:45 PM: visit with the neighbors\n- 2027-12-14 8:15 AM: weekly check-in call\n- 2027-12-14 11:45 AM: call with mom",
+  "appointment-questions.md": "# Appointment questions\nWhat to ask at the next checkup.\n\n## Referrals\n- [x] shaky hands in the morning\n- [ ] twitching eyelid\n- [ ] sunscreen for sensitive skin\n- [ ] calcium chews\n- [ ] diet for high triglycerides\n\n## Tests\n- [ ] stretching routine\n- [ ] specialist wait times\n- [ ] annual lab work\n- [ ] alcohol and medication interactions\n- [ ] quitting smoking plan\n- [ ] telehealth follow-up option\n- [x] blood donor eligibility\n\n## Symptoms\n- [x] popping shoulder joint\n- [ ] next appointment date\n- [ ] compression socks for long flights\n- [ ] constant thirst\n- [ ] jet lag tips\n\n## Medications\n- [ ] probiotic recommendation\n- [x] itchy scalp\n- [ ] multivitamin for seniors\n- [ ] hiccups that last hours\n- [ ] fish oil supplements",
+  "library-holds.md": "# Library holds\nBooks to request from the library.\n\n## History\n- [ ] history of the telephone\n- [ ] novel about rival florists\n\n## Science\n- [ ] guide to composting at home\n- [ ] history of rodeo\n\n## Fiction\n- [ ] introduction to chess openings\n- [ ] thriller set on a cruise ship\n\n## Memoir\n- [ ] guide to houseplant care",
+  "new-file.md": "",
+  "temp.md": ""
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-02T20:32",
+   "block": "add-event-shift",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "terse",
+   "intent": "The user has this appointment coming up: cat grooming, in 3 days from today, at 5:30 PM. They say \"in 3 days\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "grooming",
+    [
+     "in 3 days",
+     "in three days"
+    ],
+    [
+     "5:30 pm",
+     "5:30pm",
+     "5:30 p.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "Cat grooming in 3 days. Cold out today. It's at 5:30 PM.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "grooming"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-08-05",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "grooming",
+      "2026-08-05"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 5:30 PM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "grooming",
+      "5:30 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2026-08-05",
+     "w": 1,
+     "has": [
+      [
+       "2026-08-05",
+       "August 5",
+       "Aug 5",
+       "Aug. 5",
+       "5 August",
+       "8/5"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 3 days"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- 2026-08-05 5:30 PM: cat grooming"
+    },
+    {
+     "echo": "Saved to your agenda: cat grooming, Wednesday 2026-08-05 at 5:30 PM."
+    }
+   ],
+   "plain": "I have cat grooming in 3 days, at 5:30 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-02T21:00",
+   "block": "correct-previous",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "A moment ago the user told the assistant about \"cat grooming\". That was a slip of the tongue: they meant \"plumber for the water heater\". They correct themselves in a few words (\"no wait, I meant ..., not ...\"), and everything else they said about it stands. It concerns the right file, which the message does not name or describe.",
+   "include": [
+    "plumber",
+    "grooming"
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "My mistake. Plumber for the water heater, not cat grooming.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says what the user meant",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "plumber",
+      "2026-08-05"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 5:30 PM",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "plumber",
+      "5:30 PM",
+      "2026-08-05"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the slip is gone",
+     "w": 2,
+     "guard": true,
+     "file": "agenda.md",
+     "has": [
+      "grooming"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md",
+     "drop": [
+      [
+       "grooming",
+       "2026-08-05"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read agenda.md 254-254"
+    },
+    {
+     "call": "replace agenda.md 254-254",
+     "body": "- 2026-08-05 5:30 PM: plumber for the water heater"
+    },
+    {
+     "echo": "Fixed in your agenda: it now says plumber for the water heater, not cat grooming."
+    }
+   ],
+   "plain": "No wait, I meant plumber for the water heater, not cat grooming.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-02T21:58",
+   "block": "add-item",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "terse",
+   "intent": "The user wants this book on their reading list: novel about immigrant sisters in Chicago. It belongs under the heading \"Fiction\". They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "Chicago",
+    "Fiction"
+   ],
+   "avoid": [
+    "library-holds.md"
+   ],
+   "fixed": false,
+   "text": "Sun's out finally. Oh, and I want to read that novel about immigrant sisters in Chicago. Fiction.",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "library-holds.md",
+     "has": [
+      "Chicago"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it sits under the heading for Fiction",
+     "w": 2,
+     "file": "library-holds.md",
+     "heading": [
+      "Fiction"
+     ],
+     "has": [
+      "Chicago"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of library-holds.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "library-holds.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "library-holds.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read library-holds.md 12-14"
+    },
+    {
+     "call": "insert library-holds.md 14",
+     "body": "- [ ] novel about immigrant sisters in Chicago"
+    },
+    {
+     "echo": "Saved to your library holds: novel about immigrant sisters in Chicago."
+    }
+   ],
+   "plain": "Add novel about immigrant sisters in Chicago. It belongs under the heading \"Fiction\".",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-02T23:05",
+   "block": "multi-instruction",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "terse",
+   "intent": "In one message the user says two things. They have done or got this question from their list of questions for the doctor, so it should be marked as done: quitting smoking plan. And they ask what is still open on that list after that. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "smoking"
+   ],
+   "avoid": [
+    "alcohol",
+    "appointment-questions.md"
+   ],
+   "fixed": false,
+   "text": "Asked the doctor about the quitting smoking plan. Wondering what's left to ask.",
+   "skills": [
+    "instructions",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "appointment-questions.md",
+     "item": [
+      "smoking"
+     ],
+     "state": true
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names an item that is still open",
+     "w": 3,
+     "has": [
+      "alcohol"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of appointment-questions.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "appointment-questions.md",
+     "drop": [
+      [
+       "smoking"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "appointment-questions.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read appointment-questions.md 16-16"
+    },
+    {
+     "call": "replace appointment-questions.md 16-16",
+     "body": "- [x] quitting smoking plan"
+    },
+    {
+     "call": "read appointment-questions.md"
+    },
+    {
+     "echo": "Marked as done in your appointment questions: quitting smoking plan. Still open: twitching eyelid, sunscreen for sensitive skin, calcium chews, diet for high triglycerides, stretching routine, specialist wait times, annual lab work, alcohol and medication interactions, telehealth follow-up option, next appointment date, compression socks for long flights, constant thirst, jet lag tips, probiotic recommendation, multivitamin for seniors, hiccups that last hours and fish oil supplements."
+    }
+   ],
+   "plain": "Done with this one: quitting smoking plan. And tell me what is still open there.",
+   "worded": true
+  }
+ ]
+}

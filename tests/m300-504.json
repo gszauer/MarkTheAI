@@ -1,0 +1,96 @@
+{
+ "id": "m300-504",
+ "now": "2031-09-10T15:37",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_renumber"
+  ],
+  "person": "Pip, a care worker living in a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "droitwich-swim-meet.md": "# Droitwich Swim Meet\nMy plan for the masters swim meet on 2031-09-14, from locking up the boat to getting back for tea.\n\n1. Swap my Sunday care visit with Nessa and take her Tuesday tea visit in return.\n2. Lock up the boat by 8:10 AM and meet Jo at the towpath gate with my kit and a flask.\n3. Check in for the fifty metre backstroke and ask Jo to film the finish so I can see if I still reach too early.\n5. Pick up chips on the way back and eat them on the stern if the rain holds off."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2031-09-10T15:37",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you fix the numbering on my Droitwich swim meet list? It skips from 3 to 5.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "4. Pick up chips on the way back and eat them on the stern if the rain: there",
+     "w": 3.0,
+     "file": "droitwich-swim-meet.md",
+     "re": "^\\s*4[.)]\\s*Pick\\ up\\ chips\\ on\\ the\\ way\\ back\\ and\\ eat\\ them\\ on\\ the\\ stern\\ if\\ the\\ rain\\ holds\\ off\\.\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "droitwich-swim-meet.md has 4 list and table lines",
+     "w": 2,
+     "file": "droitwich-swim-meet.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "droitwich-swim-meet.md",
+     "patterns": [
+      "^\\s*1[.)]\\s*Swap\\ my\\ Sunday\\ care\\ visit\\ with\\ Nessa\\ and\\ take\\ her\\ Tuesday\\ tea\\ visit\\ in\\ return\\.\\s*$",
+      "^\\s*2[.)]\\s*Lock\\ up\\ the\\ boat\\ by\\ 8:10\\ AM\\ and\\ meet\\ Jo\\ at\\ the\\ towpath\\ gate\\ with\\ my\\ kit\\ and\\ a\\ flask\\.\\s*$",
+      "^\\s*3[.)]\\s*Check\\ in\\ for\\ the\\ fifty\\ metre\\ backstroke\\ and\\ ask\\ Jo\\ to\\ film\\ the\\ finish\\ so\\ I\\ can\\ see\\ if\\ I\\ still\\ reach\\ too\\ early\\.\\s*$",
+      "^\\s*4[.)]\\s*Pick\\ up\\ chips\\ on\\ the\\ way\\ back\\ and\\ eat\\ them\\ on\\ the\\ stern\\ if\\ the\\ rain\\ holds\\ off\\.\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "droitwich-swim-meet.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read droitwich-swim-meet.md"
+    },
+    {
+     "call": "replace droitwich-swim-meet.md 7-7",
+     "body": "4. Pick up chips on the way back and eat them on the stern if the rain holds off."
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

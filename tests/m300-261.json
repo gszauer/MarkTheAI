@@ -1,0 +1,242 @@
+{
+ "id": "m300-261",
+ "seed": 456134728,
+ "now": "2026-10-03T12:01",
+ "plan": {
+  "trap": "empty-files-present",
+  "voice": "storyteller",
+  "start_files": 5,
+  "length": 500,
+  "n_steps": 2,
+  "actual_files": 7,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "garden",
+   "pets",
+   "symptoms",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n- Smokey\n  - Food: fresh-cooked beef delivery\n  - Kind: hamster\n  - Vet: Dr. Tran on Magnolia\n  - Sitter: pet hotel by the airport\n- Yeti\n  - Last checkup: 2025-11-15\n  - Vet: mobile vet who comes on Thursdays\n- Sparrow\n  - Food: insect protein kibble\n  - Favorite spot: top of the refrigerator\n  - Kind: miniature dachshund\n  - Age: 5\n- Socks\n  - Age: 8\n  - Vet: Canyon Creek Pet Clinic\n- Pistachio\n  - Last checkup: 2024-12-17\n  - Vet: Maplewood Cat Care\n- Radar\n  - Birthday: October 16\n  - Age: 2\n  - Last checkup: 2025-08-21\n  - Sitter: former roommate\n- Whiskers\n  - Age: 10\n  - Kind: chihuahua\n  - Last checkup: 2024-12-07\n  - Favorite spot: laundry basket\n- Comet\n  - Last checkup: 2025-11-02\n  - Sitter: mother-in-law\n  - Favorite spot: driftwood branch\n  - Food: turkey stew topper\n- Bagel\n  - Last checkup: 2025-09-17\n  - Birthday: February 18\n  - Vet: university teaching hospital\n  - Age: 6\n- Copper\n  - Birthday: November 1\n  - Vet: emergency clinic by the interstate\n  - Kind: parakeet\n  - Age: 12\n- Pogo\n  - Favorite spot: stair landing\n  - Food: weight management kibble\n  - Birthday: September 12\n  - Last checkup: 2026-05-21\n- Midnight\n  - Sitter: college student from the co-op\n  - Birthday: April 16\n  - Food: grain-free salmon kibble\n  - Kind: border collie\n- Snickerdoodle\n  - Favorite spot: heating vent in the hallway\n  - Birthday: June 9\n  - Vet: Pine Barrens Veterinary Group\n- Nutmeg\n  - Sitter: vet tech who does house calls\n  - Favorite spot: arm of the recliner",
+  "garden.md": "# Garden\nWhat got done in the garden.\n\n## 2026-09-23\n- deadwood pickup after the wind\n- pots moved into the shade\n- hose untangling and watering\n\n## 2026-09-24\n- bed edges tidied\n- filling the watering cans\n- plant labels rewritten\n\n## 2026-09-26\n- puttering around the beds\n\n## 2026-09-27\n- filling the watering cans\n\n## 2026-09-29\n- few weeds pulled by hand\n\n## 2026-10-01\n- bags of clippings hauled out\n- pots moved into the shade\n\n## 2026-10-02\n- small cleanup by the shed",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n- 2025-10-13 12:00 PM: worse in the morning and better later\n- 2025-10-14 6:35 AM: vague unease\n- 2025-10-16 4:30 PM: noticeable after dinner\n- 2025-10-17 11:00 AM: settled down overnight\n- 2025-10-18 10:50 AM: mild discomfort that passed quickly\n- 2025-10-18 7:05 PM: noticeable after dinner\n- 2025-10-19 6:05 AM: same spot as before\n- 2025-10-19 4:25 PM: sluggish all day\n- 2025-10-19 9:45 PM: felt better outdoors\n- 2025-10-20 10:50 PM: sluggish all day\n- 2025-10-21 1:15 PM: faded by noon\n- 2025-10-22 6:05 AM: mild and barely noticed\n- 2025-10-22 8:30 PM: fine again by evening\n- 2025-10-24 7:40 PM: about the same\n- 2025-10-24 10:50 PM: sluggish all day\n- 2025-10-25 12:20 PM: under the weather\n- 2025-10-26 7:40 PM: mild but annoying\n- 2025-10-28 7:25 AM: worse with stress\n- 2025-10-28 9:50 AM: started before lunch\n- 2025-10-28 12:15 PM: general malaise\n- 2025-10-28 6:55 PM: tired and achy\n- 2025-10-28 9:35 PM: same as yesterday\n- 2025-10-29 6:20 AM: same spot as before\n- 2025-10-29 6:50 AM: off and on since the weekend\n- 2025-10-31 9:45 AM: felt better outdoors\n- 2025-11-01 10:05 AM: woke me up once\n- 2025-11-03 6:40 PM: better after water\n- 2025-11-03 7:20 PM: slightly off all day\n- 2025-11-03 10:10 PM: felt better outdoors\n- 2025-11-04 7:50 AM: faded by noon\n- 2025-11-04 12:55 PM: weak and tired\n- 2025-11-05 8:50 AM: slight improvement\n- 2025-11-05 1:10 PM: low energy but otherwise okay\n- 2025-11-05 7:00 PM: flare-up again\n- 2025-11-06 6:20 PM: on and off all day\n- 2025-11-07 2:35 PM: tired and achy\n- 2025-11-07 6:15 PM: sluggish all day\n- 2025-11-08 3:55 PM: minor aches\n- 2025-11-09 9:15 AM: noticeable after dinner\n- 2025-11-10 7:50 PM: fine again by evening\n- 2025-11-10 8:25 PM: on and off all day\n- 2025-11-12 5:45 PM: mild and barely noticed\n- 2025-11-13 10:50 PM: general run-down feeling\n- 2025-11-14 12:15 PM: gone after a nap\n- 2025-11-15 4:45 PM: slightly worse than usual\n- 2025-11-17 10:05 AM: started before lunch\n- 2025-11-18 1:25 PM: sensitive to noise\n- 2025-11-18 8:35 PM: came on suddenly\n- 2025-11-20 8:15 AM: rough morning\n- 2025-11-20 6:45 PM: under the weather\n- 2025-11-21 10:40 PM: mild all afternoon\n- 2025-11-22 10:25 AM: weak and tired\n- 2025-11-22 8:15 PM: slight improvement\n- 2025-11-24 7:00 AM: faded by noon\n- 2025-11-25 5:15 PM: worse in the morning and better later\n- 2025-11-25 6:40 PM: rough morning\n- 2025-11-26 6:55 AM: tired and achy\n- 2025-11-26 6:10 PM: faded by noon\n- 2025-11-26 9:00 PM: weak and tired\n- 2025-11-27 2:25 PM: mild and barely noticed\n- 2025-11-29 8:35 PM: gone after a nap\n- 2025-11-30 3:15 PM: mild discomfort that passed quickly\n- 2025-12-01 1:30 PM: mild and barely noticed\n- 2025-12-03 8:00 AM: slightly off all day\n- 2025-12-03 9:00 PM: off and on since the weekend\n- 2025-12-04 8:05 PM: general run-down feeling\n- 2025-12-05 7:50 AM: mild all afternoon\n- 2025-12-07 7:20 AM: eased after resting\n- 2025-12-07 11:05 AM: better after water\n- 2025-12-07 4:20 PM: better after water\n- 2025-12-07 6:35 PM: under the weather\n- 2025-12-08 8:40 AM: woke me up once\n- 2025-12-08 2:05 PM: slight improvement\n- 2025-12-08 10:55 PM: weak and tired\n- 2025-12-10 6:50 AM: better after water\n- 2025-12-10 6:20 PM: sensitive to noise\n- 2025-12-10 7:15 PM: vague unease\n- 2025-12-11 6:40 AM: general malaise\n- 2025-12-11 10:45 PM: worse after sitting\n- 2025-12-13 6:30 AM: low energy but otherwise okay\n- 2025-12-14 7:05 AM: came and went\n- 2025-12-15 8:40 AM: kind of queasy feeling\n- 2025-12-15 3:05 PM: general run-down feeling\n- 2025-12-16 7:40 AM: sensitive to noise\n- 2025-12-16 11:10 AM: lingering from last week\n- 2025-12-16 6:40 PM: rough morning\n- 2025-12-16 7:55 PM: faded by noon\n- 2025-12-17 7:45 PM: faded by noon\n- 2025-12-17 8:55 PM: weak and tired\n- 2025-12-18 11:30 AM: lingering from last week\n- 2025-12-18 12:30 PM: worse in the morning and better later\n- 2025-12-19 6:35 PM: general malaise\n- 2025-12-19 9:30 PM: faded by noon\n- 2025-12-20 12:55 PM: eased after resting\n- 2025-12-21 10:10 AM: rough morning\n- 2025-12-22 8:20 PM: sensitive to noise\n- 2025-12-23 2:35 PM: about the same\n- 2025-12-23 4:30 PM: came on suddenly\n- 2025-12-23 5:10 PM: worse in the morning and better later\n- 2025-12-24 7:00 AM: slightly worse than usual\n- 2025-12-26 4:20 PM: settled down overnight\n- 2025-12-26 5:15 PM: slightly worse than usual\n- 2025-12-26 10:15 PM: mild and barely noticed\n- 2025-12-27 2:05 PM: off and on since the weekend\n- 2025-12-28 11:50 AM: bothered me at work\n- 2025-12-28 11:50 AM: off and on since the weekend\n- 2025-12-28 1:15 PM: worse with stress\n- 2025-12-28 5:50 PM: back again after the walk\n- 2025-12-28 9:55 PM: lingering from last week\n- 2025-12-29 9:45 AM: minor aches\n- 2025-12-31 12:40 PM: eased after resting\n- 2026-01-01 5:40 PM: came on suddenly\n- 2026-01-02 5:30 PM: sluggish all day\n- 2026-01-03 12:50 PM: started before lunch\n- 2026-01-03 2:00 PM: kind of queasy feeling\n- 2026-01-05 1:15 PM: about the same\n- 2026-01-06 3:40 PM: lingering from last week\n- 2026-01-08 1:15 PM: eased with stretching\n- 2026-01-09 11:00 AM: mild all afternoon\n- 2026-01-10 10:50 AM: nothing major\n- 2026-01-11 7:35 PM: general malaise\n- 2026-01-12 8:40 AM: eased with stretching\n- 2026-01-12 3:30 PM: flare-up again\n- 2026-01-13 6:35 AM: under the weather\n- 2026-01-13 5:45 PM: gone after a nap\n- 2026-01-14 4:15 PM: noticeable after dinner\n- 2026-01-14 10:55 PM: on and off all day\n- 2026-01-15 7:40 AM: nothing major\n- 2026-01-16 8:45 AM: fine again by evening\n- 2026-01-16 4:50 PM: general malaise\n- 2026-01-17 8:35 AM: lingering from last week\n- 2026-01-17 10:20 AM: sluggish all day\n- 2026-01-17 5:45 PM: worse with stress\n- 2026-01-17 10:00 PM: slightly worse than usual\n- 2026-01-18 6:10 PM: tired and achy\n- 2026-01-19 9:05 PM: worse in the morning and better later\n- 2026-01-21 11:55 AM: same spot as before\n- 2026-01-21 11:55 AM: tired and achy\n- 2026-01-22 11:15 AM: nothing major\n- 2026-01-22 9:05 PM: noticeable after dinner\n- 2026-01-23 11:50 AM: rough morning\n- 2026-01-23 2:50 PM: not quite myself\n- 2026-01-25 6:25 AM: fine again by evening\n- 2026-01-25 7:15 AM: kind of queasy feeling\n- 2026-01-25 9:55 AM: faded by noon\n- 2026-01-25 11:20 AM: fine again by evening\n- 2026-01-25 4:05 PM: noticeable after dinner\n- 2026-01-25 5:40 PM: eased after resting\n- 2026-01-25 10:30 PM: flare-up again\n- 2026-01-25 10:35 PM: vague unease\n- 2026-01-26 10:20 PM: slightly worse than usual\n- 2026-01-27 6:40 PM: settled down overnight\n- 2026-01-28 2:05 PM: came and went\n- 2026-01-30 11:20 AM: tired and achy\n- 2026-01-31 9:45 PM: mild all afternoon\n- 2026-02-01 2:35 PM: general malaise\n- 2026-02-02 9:55 AM: slight improvement\n- 2026-02-04 9:05 AM: on and off all day\n- 2026-02-04 4:25 PM: woke me up once\n- 2026-02-04 5:15 PM: kind of queasy feeling\n- 2026-02-05 8:20 AM: started before lunch\n- 2026-02-05 9:40 PM: same as yesterday\n- 2026-02-07 6:45 PM: slight improvement\n- 2026-02-08 6:50 AM: general run-down feeling\n- 2026-02-09 10:55 PM: same as yesterday\n- 2026-02-10 10:45 AM: faded by noon\n- 2026-02-10 11:50 AM: slight improvement\n- 2026-02-10 2:45 PM: slightly worse than usual\n- 2026-02-11 11:40 AM: not quite myself\n- 2026-02-11 1:20 PM: nothing major\n- 2026-02-11 5:20 PM: nothing major\n- 2026-02-11 8:00 PM: bothered me at work\n- 2026-02-12 9:40 AM: bothered me at work\n- 2026-02-12 6:40 PM: sluggish all day\n- 2026-02-13 6:15 PM: weak and tired\n- 2026-02-14 4:35 PM: came and went\n- 2026-02-15 1:45 PM: vague unease\n- 2026-02-15 4:15 PM: slightly off all day\n- 2026-02-16 7:45 AM: weak and tired\n- 2026-02-16 3:55 PM: on and off all day\n- 2026-02-17 11:05 AM: same spot as before\n- 2026-02-17 9:25 PM: came on suddenly\n- 2026-02-18 7:55 PM: same spot as before\n- 2026-02-20 10:25 AM: vague unease\n- 2026-02-21 7:15 PM: eased after resting\n- 2026-02-22 1:10 PM: slight improvement\n- 2026-02-22 5:30 PM: same spot as before\n- 2026-02-22 8:20 PM: off and on since the weekend\n- 2026-02-23 6:00 AM: on and off all day\n- 2026-02-23 7:00 AM: off and on since the weekend\n- 2026-02-23 9:15 AM: flare-up again\n- 2026-02-23 11:45 AM: mild but annoying\n- 2026-02-23 1:10 PM: worse with stress\n- 2026-02-23 3:40 PM: mild and barely noticed\n- 2026-02-23 3:50 PM: slightly off all day\n- 2026-02-24 11:45 AM: settled down overnight\n- 2026-02-25 8:05 AM: rough morning\n- 2026-02-25 6:50 PM: not quite myself\n- 2026-02-26 10:20 PM: on and off all day\n- 2026-02-28 3:35 PM: same spot as before\n- 2026-03-01 7:25 AM: general run-down feeling\n- 2026-03-01 9:55 PM: bothered me at work\n- 2026-03-02 1:55 PM: sluggish all day\n- 2026-03-03 8:15 AM: mild discomfort that passed quickly\n- 2026-03-04 7:55 AM: vague unease\n- 2026-03-04 12:45 PM: came and went\n- 2026-03-04 2:10 PM: same spot as before\n- 2026-03-05 8:00 AM: weak and tired\n- 2026-03-06 9:45 PM: mild but annoying\n- 2026-03-08 8:35 PM: noticeable after dinner\n- 2026-03-09 4:50 PM: gone after a nap\n- 2026-03-09 7:55 PM: came on suddenly\n- 2026-03-10 2:00 PM: minor aches\n- 2026-03-11 5:40 PM: started before lunch\n- 2026-03-11 7:25 PM: gone after a nap\n- 2026-03-11 10:30 PM: fine again by evening\n- 2026-03-13 5:15 PM: nothing major\n- 2026-03-14 9:45 AM: worse after sitting\n- 2026-03-15 9:25 AM: same spot as before\n- 2026-03-16 8:05 AM: slight improvement\n- 2026-03-16 3:35 PM: slightly worse than usual\n- 2026-03-16 6:15 PM: not quite myself\n- 2026-03-18 10:00 PM: mild all afternoon\n- 2026-03-19 8:10 AM: fine again by evening\n- 2026-03-20 8:00 AM: same spot as before\n- 2026-03-20 1:35 PM: mild but annoying\n- 2026-03-22 8:20 PM: faded by noon\n- 2026-03-23 1:15 PM: lingering from last week\n- 2026-03-25 8:00 AM: fine again by evening\n- 2026-03-27 7:35 PM: flare-up again\n- 2026-03-28 7:55 PM: kind of queasy feeling\n- 2026-03-29 5:30 PM: tired and achy\n- 2026-03-30 2:40 PM: mild and barely noticed\n- 2026-03-30 4:45 PM: on and off all day\n- 2026-03-31 6:55 PM: vague unease\n- 2026-03-31 7:30 PM: sensitive to noise\n- 2026-04-01 8:20 AM: low energy but otherwise okay\n- 2026-04-01 8:15 PM: fine again by evening\n- 2026-04-02 12:40 PM: off and on since the weekend\n- 2026-04-03 10:00 AM: not quite myself\n- 2026-04-05 8:55 AM: came and went\n- 2026-04-05 7:25 PM: slight improvement\n- 2026-04-06 6:30 AM: on and off all day\n- 2026-04-06 10:40 AM: slightly worse than usual\n- 2026-04-06 9:45 PM: noticeable after dinner\n- 2026-04-07 12:40 PM: gone after a nap\n- 2026-04-09 10:20 AM: nothing major\n- 2026-04-09 3:20 PM: started before lunch\n- 2026-04-09 10:25 PM: lingering from last week\n- 2026-04-10 2:20 PM: started before lunch\n- 2026-04-10 2:45 PM: fine again by evening\n- 2026-04-10 3:20 PM: felt better outdoors\n- 2026-04-11 12:50 PM: same spot as before\n- 2026-04-12 7:50 AM: general run-down feeling\n- 2026-04-12 11:55 AM: weak and tired\n- 2026-04-12 1:00 PM: low energy but otherwise okay\n- 2026-04-14 12:20 PM: rough morning\n- 2026-04-15 9:25 AM: worse after sitting\n- 2026-04-15 5:25 PM: general run-down feeling\n- 2026-04-17 10:15 AM: not quite myself\n- 2026-04-17 12:55 PM: woke me up once\n- 2026-04-17 2:50 PM: on and off all day\n- 2026-04-17 3:05 PM: minor aches\n- 2026-04-17 6:40 PM: slight improvement\n- 2026-04-17 8:00 PM: gone after a nap\n- 2026-04-17 10:40 PM: slightly off all day\n- 2026-04-19 3:20 PM: about the same\n- 2026-04-20 7:50 AM: same as yesterday\n- 2026-04-20 2:35 PM: bothered me at work\n- 2026-04-20 8:50 PM: faded by noon\n- 2026-04-20 9:25 PM: about the same\n- 2026-04-20 10:20 PM: sensitive to noise\n- 2026-04-22 5:05 PM: woke me up once\n- 2026-04-23 8:20 AM: same as yesterday\n- 2026-04-24 7:30 AM: came and went\n- 2026-04-25 9:00 AM: started before lunch\n- 2026-04-25 6:15 PM: not quite myself\n- 2026-04-26 1:55 PM: off and on since the weekend\n- 2026-04-26 5:25 PM: mild but annoying\n- 2026-04-26 6:20 PM: vague unease\n- 2026-04-27 12:30 PM: sluggish all day\n- 2026-04-27 10:55 PM: general malaise\n- 2026-04-28 12:05 PM: settled down overnight\n- 2026-04-29 8:40 AM: weak and tired\n- 2026-04-30 7:30 AM: general run-down feeling\n- 2026-04-30 6:40 PM: felt better outdoors\n- 2026-05-01 3:30 PM: started before lunch\n- 2026-05-02 10:00 AM: vague unease\n- 2026-05-02 12:05 PM: slightly off all day\n- 2026-05-02 6:10 PM: about the same\n- 2026-05-03 9:10 PM: worse with stress\n- 2026-05-04 12:50 PM: better after water\n- 2026-05-05 10:50 AM: flare-up again\n- 2026-05-06 11:55 AM: weak and tired\n- 2026-05-06 10:15 PM: tired and achy\n- 2026-05-08 10:45 AM: same spot as before\n- 2026-05-08 1:25 PM: tired and achy\n- 2026-05-09 8:25 AM: back again after the walk\n- 2026-05-10 10:55 PM: eased with stretching\n- 2026-05-11 5:10 PM: mild and barely noticed\n- 2026-05-12 11:25 AM: sensitive to noise\n- 2026-05-14 5:55 PM: weak and tired\n- 2026-05-15 4:35 PM: same spot as before\n- 2026-05-17 11:40 AM: nothing major\n- 2026-05-19 4:20 PM: mild and barely noticed\n- 2026-05-21 1:30 PM: gone after a nap\n- 2026-05-21 3:35 PM: gone after a nap\n- 2026-05-22 6:00 PM: woke me up once\n- 2026-05-24 7:55 PM: noticeable after dinner\n- 2026-05-25 6:20 PM: gone after a nap\n- 2026-05-26 7:25 AM: same spot as before\n- 2026-05-26 1:00 PM: eased with stretching\n- 2026-05-26 6:10 PM: mild but annoying\n- 2026-05-26 9:50 PM: better after water\n- 2026-05-27 9:20 PM: worse with stress\n- 2026-05-28 3:50 PM: worse in the morning and better later\n- 2026-05-30 3:00 PM: nothing major\n- 2026-05-31 10:20 PM: low energy but otherwise okay\n- 2026-06-01 9:05 PM: weak and tired\n- 2026-06-02 9:10 AM: slight improvement\n- 2026-06-02 12:20 PM: bothered me at work\n- 2026-06-03 6:40 AM: minor aches\n- 2026-06-04 6:05 AM: better after water\n- 2026-06-05 2:25 PM: nothing major\n- 2026-06-06 7:20 PM: off and on since the weekend\n- 2026-06-07 12:00 PM: bothered me at work\n- 2026-06-07 7:35 PM: eased after resting\n- 2026-06-08 6:25 AM: bothered me at work\n- 2026-06-08 1:40 PM: flare-up again\n- 2026-06-08 8:30 PM: settled down overnight\n- 2026-06-10 8:15 AM: mild all afternoon\n- 2026-06-11 11:35 AM: about the same\n- 2026-06-11 5:30 PM: not quite myself\n- 2026-06-11 9:05 PM: nothing major\n- 2026-06-13 12:30 PM: on and off all day\n- 2026-06-14 9:40 PM: felt better outdoors\n- 2026-06-15 5:55 PM: same as yesterday\n- 2026-06-15 9:00 PM: mild all afternoon\n- 2026-06-16 8:10 AM: eased after resting\n- 2026-06-16 9:35 AM: tired and achy\n- 2026-06-16 11:10 AM: noticeable after dinner\n- 2026-06-17 7:00 PM: mild and barely noticed\n- 2026-06-18 8:15 AM: faded by noon\n- 2026-06-20 7:25 PM: under the weather\n- 2026-06-22 10:30 PM: general run-down feeling\n- 2026-06-23 10:25 AM: sensitive to noise\n- 2026-06-23 1:40 PM: mild and barely noticed\n- 2026-06-23 1:50 PM: sluggish all day\n- 2026-06-23 7:20 PM: minor aches\n- 2026-06-23 8:30 PM: mild but annoying\n- 2026-06-25 6:15 PM: rough morning\n- 2026-06-25 7:20 PM: worse in the morning and better later\n- 2026-06-27 12:30 PM: worse with stress\n- 2026-06-29 8:20 PM: off and on since the weekend\n- 2026-06-30 10:20 AM: low energy but otherwise okay\n- 2026-07-02 8:25 AM: minor aches\n- 2026-07-02 1:20 PM: slight improvement\n- 2026-07-02 1:30 PM: off and on since the weekend\n- 2026-07-02 3:25 PM: off and on since the weekend\n- 2026-07-02 4:35 PM: general run-down feeling\n- 2026-07-04 8:40 AM: mild discomfort that passed quickly\n- 2026-07-04 3:15 PM: flare-up again\n- 2026-07-04 7:35 PM: nothing major\n- 2026-07-05 9:35 PM: mild all afternoon\n- 2026-07-06 6:45 AM: kind of queasy feeling\n- 2026-07-07 9:25 AM: kind of queasy feeling\n- 2026-07-07 5:10 PM: sensitive to noise\n- 2026-07-08 7:15 AM: better after water\n- 2026-07-09 8:20 AM: low energy but otherwise okay\n- 2026-07-09 1:45 PM: slightly off all day\n- 2026-07-09 10:35 PM: gone after a nap\n- 2026-07-10 7:45 AM: same spot as before\n- 2026-07-10 4:45 PM: back again after the walk\n- 2026-07-11 8:25 AM: started before lunch\n- 2026-07-11 10:00 PM: mild discomfort that passed quickly\n- 2026-07-12 9:45 AM: same as yesterday\n- 2026-07-14 11:20 AM: back again after the walk\n- 2026-07-14 5:30 PM: same as yesterday\n- 2026-07-15 7:00 PM: same as yesterday\n- 2026-07-16 10:45 AM: worse in the morning and better later\n- 2026-07-17 12:35 PM: general malaise\n- 2026-07-17 8:40 PM: worse with stress\n- 2026-07-17 8:40 PM: worse in the morning and better later\n- 2026-07-17 10:00 PM: weak and tired\n- 2026-07-18 8:30 AM: flare-up again\n- 2026-07-18 11:40 AM: mild and barely noticed\n- 2026-07-19 10:40 PM: low energy but otherwise okay\n- 2026-07-20 10:20 AM: mild discomfort that passed quickly\n- 2026-07-20 5:15 PM: settled down overnight\n- 2026-07-20 8:05 PM: noticeable after dinner\n- 2026-07-21 1:30 PM: worse after sitting\n- 2026-07-21 4:30 PM: eased after resting\n- 2026-07-21 8:35 PM: came on suddenly\n- 2026-07-21 9:20 PM: slightly off all day\n- 2026-07-22 7:45 AM: on and off all day\n- 2026-07-23 8:30 AM: bothered me at work\n- 2026-07-23 2:50 PM: low energy but otherwise okay\n- 2026-07-23 9:05 PM: vague unease\n- 2026-07-24 6:20 AM: mild but annoying\n- 2026-07-25 7:00 AM: bothered me at work\n- 2026-07-25 4:30 PM: weak and tired\n- 2026-07-26 5:50 PM: eased with stretching\n- 2026-07-27 9:35 AM: faded by noon\n- 2026-07-27 10:40 AM: started before lunch\n- 2026-07-27 2:40 PM: woke me up once\n- 2026-07-28 11:25 AM: woke me up once\n- 2026-07-29 6:45 AM: tired and achy\n- 2026-07-29 7:25 AM: weak and tired\n- 2026-07-31 2:10 PM: same spot as before\n- 2026-07-31 8:10 PM: came and went\n- 2026-08-01 8:15 AM: under the weather\n- 2026-08-01 4:45 PM: vague unease\n- 2026-08-03 7:05 AM: about the same\n- 2026-08-03 9:00 AM: slightly off all day\n- 2026-08-03 1:00 PM: on and off all day\n- 2026-08-03 8:30 PM: fine again by evening\n- 2026-08-03 10:20 PM: slightly off all day\n- 2026-08-04 11:35 AM: gone after a nap\n- 2026-08-05 12:40 PM: fine again by evening\n- 2026-08-06 11:25 AM: sluggish all day\n- 2026-08-07 11:10 AM: felt better outdoors\n- 2026-08-07 11:30 AM: same as yesterday\n- 2026-08-07 7:35 PM: woke me up once\n- 2026-08-07 9:05 PM: worse with stress\n- 2026-08-07 9:50 PM: kind of queasy feeling\n- 2026-08-08 10:40 AM: back again after the walk\n- 2026-08-10 8:50 AM: weak and tired\n- 2026-08-11 6:40 AM: on and off all day\n- 2026-08-11 8:35 AM: slightly worse than usual\n- 2026-08-11 9:20 AM: gone after a nap\n- 2026-08-11 10:25 PM: nothing major\n- 2026-08-12 10:40 AM: sluggish all day\n- 2026-08-13 7:35 AM: came and went\n- 2026-08-13 1:35 PM: sluggish all day\n- 2026-08-13 6:50 PM: slight improvement\n- 2026-08-14 9:50 AM: noticeable after dinner\n- 2026-08-15 7:50 PM: worse in the morning and better later\n- 2026-08-17 7:10 AM: worse after sitting\n- 2026-08-17 10:55 PM: off and on since the weekend\n- 2026-08-18 4:30 PM: noticeable after dinner\n- 2026-08-19 2:20 PM: woke me up once\n- 2026-08-20 12:00 PM: under the weather\n- 2026-08-21 10:45 AM: rough morning\n- 2026-08-22 9:10 PM: worse with stress\n- 2026-08-23 10:45 AM: slight improvement\n- 2026-08-23 2:15 PM: back again after the walk\n- 2026-08-23 3:00 PM: about the same\n- 2026-08-23 3:15 PM: slightly off all day\n- 2026-08-25 9:25 AM: worse in the morning and better later\n- 2026-08-26 6:25 PM: same as yesterday\n- 2026-08-26 7:05 PM: nothing major\n- 2026-08-27 4:50 PM: slight improvement\n- 2026-08-27 10:35 PM: came on suddenly\n- 2026-08-29 6:10 PM: gone after a nap\n- 2026-08-31 11:20 AM: bothered me at work\n- 2026-09-01 1:05 PM: back again after the walk\n- 2026-09-01 6:50 PM: mild but annoying\n- 2026-09-03 1:50 PM: sensitive to noise\n- 2026-09-04 7:25 AM: worse with stress\n- 2026-09-04 6:35 PM: mild discomfort that passed quickly\n- 2026-09-04 7:15 PM: lingering from last week\n- 2026-09-04 10:30 PM: better after water\n- 2026-09-06 7:05 PM: same as yesterday\n- 2026-09-08 7:35 AM: bothered me at work\n- 2026-09-09 5:20 PM: sensitive to noise\n- 2026-09-09 8:05 PM: came on suddenly\n- 2026-09-11 7:25 PM: rough morning\n- 2026-09-12 4:30 PM: vague unease\n- 2026-09-12 7:05 PM: eased with stretching\n- 2026-09-13 10:50 PM: bothered me at work\n- 2026-09-14 9:00 AM: worse after sitting\n- 2026-09-15 9:40 AM: worse after sitting\n- 2026-09-15 11:35 AM: worse in the morning and better later\n- 2026-09-15 2:00 PM: sluggish all day\n- 2026-09-16 7:25 AM: mild and barely noticed\n- 2026-09-16 6:05 PM: on and off all day\n- 2026-09-17 6:20 PM: started before lunch\n- 2026-09-19 9:35 AM: weak and tired\n- 2026-09-19 12:05 PM: worse with stress\n- 2026-09-19 4:45 PM: mild discomfort that passed quickly\n- 2026-09-20 6:10 AM: general run-down feeling\n- 2026-09-20 10:20 AM: minor aches\n- 2026-09-21 6:45 AM: slight improvement\n- 2026-09-22 7:20 PM: worse in the morning and better later\n- 2026-09-23 8:10 PM: mild discomfort that passed quickly\n- 2026-09-23 10:50 PM: slightly worse than usual\n- 2026-09-24 6:10 PM: lingering from last week\n- 2026-09-25 10:30 PM: general malaise\n- 2026-09-25 10:35 PM: vague unease\n- 2026-09-27 7:00 AM: mild all afternoon\n- 2026-09-28 2:45 PM: same spot as before\n- 2026-09-29 8:50 AM: same spot as before\n- 2026-09-29 2:00 PM: slightly off all day\n- 2026-09-29 5:15 PM: kind of queasy feeling\n- 2026-09-30 9:45 AM: low energy but otherwise okay\n- 2026-10-02 6:20 AM: noticeable after dinner\n- 2026-10-02 8:05 AM: came on suddenly\n- 2026-10-02 10:05 AM: minor aches\n- 2026-10-02 3:40 PM: mild and barely noticed\n- 2026-10-02 10:45 PM: eased after resting",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n- [ ] 2026-10-15: take out recycling\n- [ ] 2026-10-25: set alarm for early flight\n- [x] 2026-11-12: wash bath towels\n- [ ] 2026-10-12: change bed sheets\n- [x] 2026-10-09: sweep porch\n- [ ] 2026-10-16: refill bird feeder\n- [ ] 2026-10-18: pack gym bag\n- [ ] 2026-10-25: buy stamps\n- [ ] 2026-10-31: review calendar for next week\n- [ ] 2026-10-11: clean microwave\n- [x] 2026-10-26: feed sourdough starter\n- [ ] 2026-10-28: read one chapter\n- [x] 2026-10-23: refill soap dispensers\n- [ ] 2026-10-30: fold laundry\n- [ ] 2026-11-05: water houseplants\n- [ ] 2026-10-04: stretch before bed\n- [ ] 2026-10-18: clean out car trunk\n- [ ] 2026-10-25: return phone call from school\n- [ ] 2026-10-06: empty vacuum canister\n- [ ] 2026-10-08: dust bookshelves\n- [ ] 2026-11-05: write grocery list\n- [ ] 2026-10-07: empty dishwasher\n- [ ] 2026-10-10: shred old bank statements\n- [ ] 2026-10-25: plan weekly meals\n- [x] 2026-11-03: brush the cat\n- [ ] 2026-10-10: organize spice rack\n- [ ] 2026-10-11: refill allergy prescription\n- [x] 2026-10-30: tidy desk\n- [ ] 2026-10-21: pay water bill\n- [x] 2026-11-11: take vitamins\n- [ ] 2026-10-11: call mom back",
+  "temp.md": "",
+  "untitled.md": "",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-09-30 | small part ordered online | 664.50 |\n| 2026-09-30 | gas for the borrowed truck | 805.00 |\n| 2026-10-01 | gas with the rewards discount | 577.50 |\n| 2026-10-01 | fill-up in the next town over | 93.00 |\n| 2026-10-02 | fill-up at the rest area | 423.50 |\n| 2026-10-02 | tank filled at the grocery station | 670.50 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-03T12:01",
+   "block": "log-now",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user just now had or did this symptom: brain fog all morning. It is happening or just finished as they write, so they give no time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "brain fog"
+   ],
+   "avoid": [
+    "symptom-log.md"
+   ],
+   "fixed": false,
+   "text": "It has been overcast since I woke up, and the radiator in here keeps clanking every few minutes. Maybe that is part of why I have had brain fog all morning, the thick kind where nothing sticks. The clouds look like they might finally break, though. A bit of sun would be welcome.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "symptom-log.md",
+     "has": [
+      "brain fog"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-10-03",
+     "w": 2,
+     "file": "symptom-log.md",
+     "has": [
+      "brain fog",
+      "2026-10-03"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of symptom-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "symptom-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "symptom-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append symptom-log.md",
+     "body": "- 2026-10-03 12:01 PM: brain fog all morning"
+    },
+    {
+     "echo": "Saved to your symptom log: brain fog all morning."
+    }
+   ],
+   "plain": "Just had this, please log it: brain fog all morning.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-03T12:36",
+   "block": "start-over",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "storyteller",
+   "intent": "The user wants their to-do list wiped and started over. Afterwards it should hold only these 2 tasks: schedule cat's vet checkup (for 2026-10-21); wipe down ceiling fan blades (for 2026-10-14). Everything that was on it before goes, \"refill allergy prescription\" included. The file and its title stay. They refer to their tasks (described in words, not by file name).",
+   "include": [
+    "vet checkup",
+    "2026-10-21",
+    "ceiling fan",
+    "2026-10-14"
+   ],
+   "avoid": [
+    "tasks.md"
+   ],
+   "fixed": false,
+   "text": "My tasks have piled up into something I no longer recognize, and most of it is stale. So wipe my task list clean, keeping the list itself, and stick just these two on it: schedule cat's vet checkup for 2026-10-21, and wipe down ceiling fan blades for 2026-10-14.",
+   "skills": [
+    "taking-notes",
+    "files"
+   ],
+   "tools": [
+    "read",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"vet checkup\"",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "vet checkup"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "vet checkup carries the date 2026-10-21",
+     "w": 2,
+     "file": "tasks.md",
+     "has": [
+      "vet checkup",
+      "2026-10-21"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"ceiling fan\"",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "ceiling fan"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "ceiling fan carries the date 2026-10-14",
+     "w": 2,
+     "file": "tasks.md",
+     "has": [
+      "ceiling fan",
+      "2026-10-14"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "what was on the list before is gone",
+     "w": 3,
+     "file": "tasks.md",
+     "has": [
+      "prescription"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nothing but the new items is on the list",
+     "w": 2,
+     "guard": true,
+     "file": "tasks.md",
+     "re": "^\\s*[-*]\\s*\\[[ x]\\]",
+     "min": 2,
+     "max": 2
+    },
+    {
+     "type": "order",
+     "desc": "the title line and the sentence under it are still at the top",
+     "w": 2,
+     "guard": true,
+     "file": "tasks.md",
+     "sequence": [
+      "# Tasks",
+      "Everything on my plate right now."
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "tasks.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "call": "read tasks.md 1-3"
+    },
+    {
+     "call": "write tasks.md",
+     "body": "# Tasks\nEverything on my plate right now.\n\n- [ ] 2026-10-21: schedule cat's vet checkup\n- [ ] 2026-10-14: wipe down ceiling fan blades"
+    },
+    {
+     "echo": "Started your tasks over. It now holds: schedule cat's vet checkup; wipe down ceiling fan blades."
+    }
+   ],
+   "plain": "Start over with my tasks: clear everything on the list and put just these on it: schedule cat's vet checkup (for 2026-10-21); wipe down ceiling fan blades (for 2026-10-14).",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

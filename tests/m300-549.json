@@ -1,0 +1,182 @@
+{
+ "id": "m300-549",
+ "now": "2028-04-15T21:07",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_remove",
+   "u_undo"
+  ],
+  "person": "Mo, a vet nurse living in a village",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "phone-time.md": "# Where my phone time goes\nThis is my tally of when I pick up my phone at home in Wrenford and what I could do instead.\n\n| When | What I look at | What I could do instead |\n|---|---|---|\n| Before the kettle boils | Clinic group chat | Wait till I have my tea |\n| Over toast | Weather for the walk to work | - |\n| Just in from the clinic | Dog videos on Instagram | Get out of my scrubs first |\n| While the potatoes boil | Village chat | Put the radio on |\n| After tea | Photos from my sister | - |\n| On the sofa with Pip | Secondhand coats | Finish the sleeve I started knitting |\n| When I get into bed | More dog videos | Leave the phone on the landing |\n| If I wake in the night | The time and then the news | Turn the alarm clock towards me |",
+  "plant-swap.md": "# Plant swap\nThings to take to the Wrenford hall plant swap.\n\n- Bring the three spare tomato seedlings.\n- Mark the yellow ones with lolly sticks.\n- Take a shallow tray so the pots stay upright.\n- Save a pot of chives for Nessa behind the cake table."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-04-15T21:07",
+   "block": "markdown-edit",
+   "level": 3,
+   "text": "Could you delete row 7 from my screen time tally?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| When I get into bed | More dog videos | Leave the phone on the landi: no longer there",
+     "w": 3,
+     "file": "phone-time.md",
+     "re": "^\\s*\\|\\s*When\\ I\\ get\\ into\\ bed\\s*\\|\\s*More\\ dog\\ videos\\s*\\|\\s*Leave\\ the\\ phone\\ on\\ the\\ landing\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "phone-time.md has 9 list and table lines",
+     "w": 2,
+     "file": "phone-time.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "phone-time.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read phone-time.md"
+    },
+    {
+     "call": "replace phone-time.md 12-12"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2028-04-15T22:37",
+   "block": "markdown-edit",
+   "level": 3,
+   "text": "Actually, can you undo that last change to my phone time tally?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "calls",
+     "desc": "the page is changed in this step",
+     "w": 3,
+     "tools": [
+      "replace",
+      "insert",
+      "append",
+      "write"
+     ],
+     "min": 1
+    },
+    {
+     "type": "line",
+     "desc": "| When I get into bed | More dog videos | Leave the phone on the landi: there",
+     "w": 3,
+     "file": "phone-time.md",
+     "re": "^\\s*\\|\\s*When\\ I\\ get\\ into\\ bed\\s*\\|\\s*More\\ dog\\ videos\\s*\\|\\s*Leave\\ the\\ phone\\ on\\ the\\ landing\\s*\\|\\s*$",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "phone-time.md has 10 list and table lines",
+     "w": 2,
+     "file": "phone-time.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 10,
+     "max": 10,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "phone-time.md",
+     "patterns": [
+      "^\\s*\\|\\s*When\\s*\\|\\s*What\\ I\\ look\\ at\\s*\\|\\s*What\\ I\\ could\\ do\\ instead\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Before\\ the\\ kettle\\ boils\\s*\\|\\s*Clinic\\ group\\ chat\\s*\\|\\s*Wait\\ till\\ I\\ have\\ my\\ tea\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Over\\ toast\\s*\\|\\s*Weather\\ for\\ the\\ walk\\ to\\ work\\s*\\|\\s*[-–—]\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Just\\ in\\ from\\ the\\ clinic\\s*\\|\\s*Dog\\ videos\\ on\\ Instagram\\s*\\|\\s*Get\\ out\\ of\\ my\\ scrubs\\ first\\s*\\|\\s*$",
+      "^\\s*\\|\\s*While\\ the\\ potatoes\\ boil\\s*\\|\\s*Village\\ chat\\s*\\|\\s*Put\\ the\\ radio\\ on\\s*\\|\\s*$",
+      "^\\s*\\|\\s*After\\ tea\\s*\\|\\s*Photos\\ from\\ my\\ sister\\s*\\|\\s*[-–—]\\s*\\|\\s*$",
+      "^\\s*\\|\\s*On\\ the\\ sofa\\ with\\ Pip\\s*\\|\\s*Secondhand\\ coats\\s*\\|\\s*Finish\\ the\\ sleeve\\ I\\ started\\ knitting\\s*\\|\\s*$",
+      "^\\s*\\|\\s*When\\ I\\ get\\ into\\ bed\\s*\\|\\s*More\\ dog\\ videos\\s*\\|\\s*Leave\\ the\\ phone\\ on\\ the\\ landing\\s*\\|\\s*$",
+      "^\\s*\\|\\s*If\\ I\\ wake\\ in\\ the\\ night\\s*\\|\\s*The\\ time\\ and\\ then\\ the\\ news\\s*\\|\\s*Turn\\ the\\ alarm\\ clock\\ towards\\ me\\s*\\|\\s*$"
+     ],
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "phone-time.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "insert phone-time.md 11",
+     "body": "| When I get into bed | More dog videos | Leave the phone on the landing |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

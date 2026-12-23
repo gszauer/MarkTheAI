@@ -1,0 +1,172 @@
+{
+ "id": "m300-526",
+ "now": "2030-08-13T07:04",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_movecol"
+  ],
+  "person": "Omar, a barista living in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "arabic-with-lina.md": "# Arabic with Lina\nThese are the bits of Arabic I want to try with Dad after my Tuesday lessons with Lina near the university library.\n\n| Lesson | Phrase to keep | Where to try it |\n|---|---|---|\n| Greetings | Sabah el kheir | When Dad calls before my shift |\n| Coffee orders | Biddak ahwe | When Dad comes by the cafe |\n| Family stories | Shu sar | When Dad pauses halfway through a story |\n| Goodbyes | Yalla bye | At the end of our Sunday call |",
+  "bike-shop.md": "# Bike shop\nThings to ask Rosa at the bike shop on Mill Street.\n\n- Back brake squeaks on the hill by the library\n- Ask about a brighter front light\n- Bring the old bell in case she can fix it\n- Pick up the bike after my Thursday shift",
+  "balcony-basil.md": "# Balcony basil\nNotes on the basil pot Priya gave me when she moved across town.\n\n- Move it back from the railing when it gets windy\n- Water before leaving for the cafe\n- Pinch off the flower buds\n- Save a handful for Friday pizza"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2030-08-13T07:04",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Arabic with Lina page, can you move ‘Where to try it’ right before the column with the Arabic phrases?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| Lesson | Where to try it | Phrase to keep |: there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Lesson\\s*\\|\\s*Where\\ to\\ try\\ it\\s*\\|\\s*Phrase\\ to\\ keep\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Greetings | When Dad calls before my shift | Sabah el kheir |: there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Greetings\\s*\\|\\s*When\\ Dad\\ calls\\ before\\ my\\ shift\\s*\\|\\s*Sabah\\ el\\ kheir\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Coffee orders | When Dad comes by the cafe | Biddak ahwe |: there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Coffee\\ orders\\s*\\|\\s*When\\ Dad\\ comes\\ by\\ the\\ cafe\\s*\\|\\s*Biddak\\ ahwe\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Family stories | When Dad pauses halfway through a story | Shu sar |: there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Family\\ stories\\s*\\|\\s*When\\ Dad\\ pauses\\ halfway\\ through\\ a\\ story\\s*\\|\\s*Shu\\ sar\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Goodbyes | At the end of our Sunday call | Yalla bye |: there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Goodbyes\\s*\\|\\s*At\\ the\\ end\\ of\\ our\\ Sunday\\ call\\s*\\|\\s*Yalla\\ bye\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Lesson | Phrase to keep | Where to try it |: no longer there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Lesson\\s*\\|\\s*Phrase\\ to\\ keep\\s*\\|\\s*Where\\ to\\ try\\ it\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| Greetings | Sabah el kheir | When Dad calls before my shift |: no longer there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Greetings\\s*\\|\\s*Sabah\\ el\\ kheir\\s*\\|\\s*When\\ Dad\\ calls\\ before\\ my\\ shift\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| Coffee orders | Biddak ahwe | When Dad comes by the cafe |: no longer there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Coffee\\ orders\\s*\\|\\s*Biddak\\ ahwe\\s*\\|\\s*When\\ Dad\\ comes\\ by\\ the\\ cafe\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| Family stories | Shu sar | When Dad pauses halfway through a story |: no longer there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Family\\ stories\\s*\\|\\s*Shu\\ sar\\s*\\|\\s*When\\ Dad\\ pauses\\ halfway\\ through\\ a\\ story\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| Goodbyes | Yalla bye | At the end of our Sunday call |: no longer there",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*\\|\\s*Goodbyes\\s*\\|\\s*Yalla\\ bye\\s*\\|\\s*At\\ the\\ end\\ of\\ our\\ Sunday\\ call\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "arabic-with-lina.md has 6 list and table lines",
+     "w": 2,
+     "file": "arabic-with-lina.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "arabic-with-lina.md",
+     "patterns": [
+      "^\\s*\\|\\s*Lesson\\s*\\|\\s*Where\\ to\\ try\\ it\\s*\\|\\s*Phrase\\ to\\ keep\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Greetings\\s*\\|\\s*When\\ Dad\\ calls\\ before\\ my\\ shift\\s*\\|\\s*Sabah\\ el\\ kheir\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Coffee\\ orders\\s*\\|\\s*When\\ Dad\\ comes\\ by\\ the\\ cafe\\s*\\|\\s*Biddak\\ ahwe\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Family\\ stories\\s*\\|\\s*When\\ Dad\\ pauses\\ halfway\\ through\\ a\\ story\\s*\\|\\s*Shu\\ sar\\s*\\|\\s*$",
+      "^\\s*\\|\\s*Goodbyes\\s*\\|\\s*At\\ the\\ end\\ of\\ our\\ Sunday\\ call\\s*\\|\\s*Yalla\\ bye\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "arabic-with-lina.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read arabic-with-lina.md"
+    },
+    {
+     "call": "replace arabic-with-lina.md 4-9",
+     "body": "| Lesson | Where to try it | Phrase to keep |\n|---|---|---|\n| Greetings | When Dad calls before my shift | Sabah el kheir |\n| Coffee orders | When Dad comes by the cafe | Biddak ahwe |\n| Family stories | When Dad pauses halfway through a story | Shu sar |\n| Goodbyes | At the end of our Sunday call | Yalla bye |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

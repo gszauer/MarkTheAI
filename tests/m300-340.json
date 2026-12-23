@@ -1,0 +1,179 @@
+{
+ "id": "m300-340",
+ "seed": 253335069,
+ "now": "2027-12-03T12:35",
+ "plan": {
+  "trap": "outside-edit",
+  "voice": "chatty",
+  "start_files": 4,
+  "length": 3,
+  "n_steps": 2,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "expenses",
+   "garden",
+   "learning-goals",
+   "reading-sessions"
+  ]
+ },
+ "files": {
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n## 2027-11-28\n- general watering\n- watering before work\n- quick look for pests\n- tidying of the beds\n\n## 2027-11-29\n- spot watering in the heat\n- little bit of everything\n\n## 2027-12-01\n- tidying of the beds\n\n## 2027-12-02\n- hose repair",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n- 2027-11-30 9:35 AM: reading aloud to the family\n- 2027-12-01 10:50 AM: catch-up on the library loan\n- 2027-12-01 5:00 PM: reading on the front stoop\n- 2027-12-02 10:05 AM: chapter during the kids' practice\n- 2027-12-02 10:55 AM: reading while dinner cooked\n- 2027-12-02 3:45 PM: pages at the coffee shop",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n- 2027-11-22 12:15 PM: cash for the weekend, $41.25\n- 2027-11-23 6:30 AM: reusable water bottle, $7.75\n- 2027-11-24 6:10 PM: cash for the weekend, $57.75\n- 2027-11-25 7:20 AM: milk and bread run, $87.75\n- 2027-11-26 10:40 PM: cash for the weekend, $169.50\n- 2027-11-27 5:50 PM: magazine at the checkout, $90.50\n- 2027-11-28 10:55 AM: picture frame, $31.00\n- 2027-11-28 3:15 PM: iced tea on the drive, $62.75\n- 2027-11-28 5:10 PM: few things at the dollar store, $184.50\n- 2027-11-30 9:45 AM: cleaning supplies, $25.25\n- 2027-12-01 8:00 AM: school supplies, $126.50\n- 2027-12-01 8:45 AM: toiletries for the trip, $85.75\n- 2027-12-01 11:50 AM: souvenir magnet, $133.25\n- 2027-12-01 1:20 PM: gum and mints, $246.00\n- 2027-12-01 8:35 PM: toiletries for the trip, $167.50\n- 2027-12-02 5:35 PM: breakfast at the diner, $169.25",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n## Outdoors\n- [ ] tennis serve\n- [ ] watercolor washes\n\n## Hands-on\n- [ ] tying a bow tie\n\n## Tech\n- [ ] basic self-defense"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-12-03T12:35",
+   "block": "delete-line",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "chatty",
+   "intent": "The user wants line 6 of a file deleted. They give the line number and do not say what the line holds. They refer to the file to-learn.md.",
+   "include": [
+    "6",
+    "to-learn.md"
+   ],
+   "avoid": [
+    "watercolor"
+   ],
+   "fixed": false,
+   "text": "Hey, could you delete line 6 of to-learn.md for me? That\u2019s the only change I need, thanks!",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the line is gone",
+     "w": 3,
+     "file": "to-learn.md",
+     "has": [
+      "watercolor"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of to-learn.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "to-learn.md",
+     "drop": [
+      [
+       "watercolor"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "to-learn.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read to-learn.md 6-6"
+    },
+    {
+     "call": "replace to-learn.md 6-6"
+    },
+    {
+     "echo": "Deleted line 6 of to-learn.md. It said watercolor washes."
+    }
+   ],
+   "plain": "Delete line 6 of to-learn.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-12-03T14:04",
+   "block": "not-in-notes",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "chatty",
+   "intent": "The user asks this about their own life: What's the model number of the dishwasher? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "dishwasher"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "What's the model number of the dishwasher?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "It arrives in pieces across two or three sentences, mixed with other remarks, so it has to be put together.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search dishwasher"
+    },
+    {
+     "echo": "I searched your notes and that isn't there."
+    }
+   ],
+   "plain": "What's the model number of the dishwasher?",
+   "worded": false
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "id": "m300-259",
+ "seed": 1316276961,
+ "now": "2026-09-27T07:53",
+ "plan": {
+  "trap": "outside-edit",
+  "voice": "formal",
+  "start_files": 4,
+  "length": 0,
+  "n_steps": 3,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "expenses",
+   "music-practice",
+   "reading-list",
+   "running"
+  ]
+ },
+ "files": {
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2026-09-19 | weekend long run | 3.5 |\n| 2026-09-19 | run at an easy effort | 2.5 |\n| 2026-09-20 | light jog that ended early | 4.5 |\n| 2026-09-21 | run after work | 4.0 |\n| 2026-09-22 | run with a few pickups | 12.5 |\n| 2026-09-24 | easy miles with no watch | 4.5 |\n| 2026-09-25 | run in the dark | 2.5 |\n| 2026-09-25 | usual loop | 10.5 |\n| 2026-09-26 | rest-day whim run | 7.0 |",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n- 2026-09-22 10:10 AM: iced tea on the drive, $199.75\n- 2026-09-22 4:50 PM: school supplies, $84.50\n- 2026-09-22 9:15 PM: burger and a shake, $92.00\n- 2026-09-23 11:20 AM: milk and bread run, $108.25\n- 2026-09-24 3:35 PM: replacement umbrella, $59.00\n- 2026-09-25 9:20 AM: small repair at the cobbler, $133.75\n- 2026-09-26 4:45 PM: cash for the weekend, $42.50",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2026-09-10 | counting out loud | 85 |\n| 2026-09-11 | lazy practice | 15 |\n| 2026-09-11 | favorite songs with no plan | 20 |\n| 2026-09-12 | favorite songs with no plan | 70 |\n| 2026-09-12 | finger warm-ups | 70 |\n| 2026-09-13 | half session with interruptions | 15 |\n| 2026-09-15 | half session with interruptions | 60 |\n| 2026-09-17 | short session with tired hands | 70 |\n| 2026-09-17 | counting out loud | 25 |\n| 2026-09-17 | slow practice with clean notes | 30 |\n| 2026-09-19 | slow pick through a new piece | 65 |\n| 2026-09-19 | lesson homework | 55 |\n| 2026-09-20 | late practice kept quiet | 35 |\n| 2026-09-21 | intonation work | 20 |\n| 2026-09-22 | first try at a new song | 60 |\n| 2026-09-23 | practice after work | 70 |\n| 2026-09-23 | old pieces from memory | 60 |\n| 2026-09-24 | memorizing work | 75 |\n| 2026-09-26 | slow practice with clean notes | 40 |\n| 2026-09-27 | power chords for the basement band | 70 |\n| 2026-09-27 | tonguing drills on clarinet | 85 |\n| 2026-09-27 | gospel piano voicings | 70 |",
+  "to-read.md": "# To read\nBooks waiting on my list."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-27T07:53",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "formal",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "to-read.md"
+   ],
+   "fixed": false,
+   "text": "I believe it ought to go in with the rest of them, thank you.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "Just add it to the rest.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-27T08:28",
+   "block": "lookup-count",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user asks how many practice sessions are written down for today. They want a count, and name none of them. The answer is in their practice log (described in words, not by file name).",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "power chords",
+    "clarinet",
+    "gospel",
+    "practice-log.md"
+   ],
+   "fixed": false,
+   "text": "Could you tell me how many practice sessions my practice log shows for today, please?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the count, 3",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:3|three)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-09-27"
+    },
+    {
+     "echo": "Your practice log has 3 for today, 2026-09-27: power chords for the basement band (70 min); tonguing drills on clarinet (85 min); gospel piano voicings (70 min)."
+    }
+   ],
+   "outside": [
+    {
+     "write": {
+      "file": "practice-log.md",
+      "text": "# Practice log\nWhat I practiced and for how long.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2026-09-26 | practice in the garage | 30 |\n| 2026-09-10 | counting out loud | 85 |\n| 2026-09-11 | lazy practice | 15 |\n| 2026-09-11 | favorite songs with no plan | 20 |\n| 2026-09-12 | favorite songs with no plan | 70 |\n| 2026-09-12 | finger warm-ups | 70 |\n| 2026-09-13 | half session with interruptions | 15 |\n| 2026-09-15 | half session with interruptions | 60 |\n| 2026-09-17 | short session with tired hands | 70 |\n| 2026-09-17 | counting out loud | 25 |\n| 2026-09-17 | slow practice with clean notes | 30 |\n| 2026-09-19 | slow pick through a new piece | 65 |\n| 2026-09-19 | lesson homework | 55 |\n| 2026-09-20 | late practice kept quiet | 35 |\n| 2026-09-21 | intonation work | 20 |\n| 2026-09-22 | first try at a new song | 60 |\n| 2026-09-23 | practice after work | 70 |\n| 2026-09-23 | old pieces from memory | 60 |\n| 2026-09-24 | memorizing work | 75 |\n| 2026-09-26 | slow practice with clean notes | 40 |\n| 2026-09-27 | power chords for the basement band | 70 |\n| 2026-09-27 | tonguing drills on clarinet | 85 |\n| 2026-09-27 | gospel piano voicings | 70 |"
+     }
+    }
+   ],
+   "plain": "How many practice sessions do I have down for today in my practice log?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-27T08:37",
+   "block": "log-hours-ago",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "formal",
+   "intent": "The user had or did this expense 25 minutes ago: electric bill ($142.50). They say \"25 minutes ago\" and do not give the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "electric",
+    [
+     "25 minutes ago",
+     "25 min ago",
+     "25 mins ago"
+    ],
+    [
+     "142.50",
+     "142.5"
+    ]
+   ],
+   "avoid": [
+    "money-out.md"
+   ],
+   "fixed": false,
+   "text": "The evening light has been quite lovely today, and I have enjoyed watching it from the window. Oh, and I paid the electric bill 25 minutes ago; it came to $142.50.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "money-out.md",
+     "has": [
+      "electric"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-09-27",
+     "w": 2,
+     "file": "money-out.md",
+     "has": [
+      "electric",
+      "2026-09-27"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:12 AM",
+     "w": 1,
+     "file": "money-out.md",
+     "has": [
+      "electric",
+      "8:12 AM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 142.50",
+     "w": 2,
+     "file": "money-out.md",
+     "has": [
+      "electric",
+      "142.50"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of money-out.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "money-out.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "money-out.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 25 minutes"
+    },
+    {
+     "call": "append money-out.md",
+     "body": "- 2026-09-27 8:12 AM: electric bill, $142.50"
+    },
+    {
+     "echo": "Saved to your money out: electric bill ($142.50), Sunday 2026-09-27 at 8:12 AM."
+    }
+   ],
+   "outside": [
+    {
+     "write": {
+      "file": "money-out.md",
+      "text": "# Money out\nEverything I pay for, logged as I go.\n\n- 2026-09-26 3:30 PM: replacement umbrella, $230.00\n- 2026-09-22 10:10 AM: iced tea on the drive, $199.75\n- 2026-09-22 4:50 PM: school supplies, $84.50\n- 2026-09-22 9:15 PM: burger and a shake, $92.00\n- 2026-09-23 11:20 AM: milk and bread run, $108.25\n- 2026-09-24 3:35 PM: replacement umbrella, $59.00\n- 2026-09-25 9:20 AM: small repair at the cobbler, $133.75\n- 2026-09-26 4:45 PM: cash for the weekend, $42.50"
+     }
+    }
+   ],
+   "plain": "I had this 25 minutes ago, please log it: electric bill ($142.50).",
+   "worded": true
+  }
+ ]
+}

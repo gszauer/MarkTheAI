@@ -1,0 +1,144 @@
+{
+ "id": "m300-254",
+ "seed": 1476112159,
+ "now": "2027-07-25T10:41",
+ "plan": {
+  "trap": "archive-twin",
+  "voice": "upbeat",
+  "start_files": 5,
+  "length": 500,
+  "n_steps": 1,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "chores-done",
+   "medication",
+   "reading-list",
+   "work-log"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2027-07-26 12:30 PM: drinks after work\n- 2027-07-27 6:40 PM: quick checkup\n- 2027-08-01 11:35 AM: video call with the team\n- 2027-08-02 12:00 PM: paperwork drop-off\n- 2027-08-04 8:30 AM: library book return\n- 2027-08-06 10:15 AM: dinner out\n- 2027-08-07 11:00 AM: phone call with the school\n- 2027-08-09 8:00 AM: walk with a neighbor\n- 2027-08-09 10:35 AM: friend coming over\n- 2027-08-12 9:55 AM: visit with the neighbors\n- 2027-08-12 2:45 PM: movie with the kids\n- 2027-08-15 5:50 PM: appointment downtown\n- 2027-08-16 11:15 AM: dinner out\n- 2027-08-17 8:40 AM: game night at home\n- 2027-08-18 2:25 PM: breakfast with the team\n- 2027-08-19 8:00 AM: breakfast with the team\n- 2027-08-21 3:05 PM: early pickup for the kids",
+  "daily-work-2026.md": "# Daily work 2026\nArchived tasks from 2026. No longer in use.\n\n## 2026-07-14\n- follow-up emails\n- status update to the team\n\n## 2026-07-15\n- errands for the office\n\n## 2026-07-16\n- tidying the desk and files\n\n## 2026-07-17\n- help for a coworker\n\n## 2026-07-18\n- reading and research\n\n## 2026-07-19\n- prep for the week\n- routine rounds\n\n## 2026-07-21\n- team meeting\n\n## 2026-07-22\n- notes from the weekly sync\n- one-on-one with my boss\n- team meeting\n- errands for the office\n- small jobs while waiting on parts\n\n## 2026-07-23\n- supply run\n\n## 2026-07-24\n- routine rounds",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n## 2026-08-05\n- loading and unloading\n- voicemail and callbacks\n\n## 2026-08-06\n- phone calls and messages\n\n## 2026-08-07\n- miscellaneous requests\n\n## 2026-08-09\n- training a new coworker\n- phone calls and messages\n- supply run\n\n## 2026-08-11\n- timesheet and mileage\n- errands between jobs\n- training a new coworker\n\n## 2026-08-12\n- errands for the office\n- routine tasks on the late shift\n- meetings most of the afternoon\n\n## 2026-08-13\n- wrap-up and notes for the next shift\n\n## 2026-08-15\n- notes from the weekly sync\n\n## 2026-08-16\n- meetings most of the afternoon\n- filing and paperwork\n- errands between jobs\n- general shop work\n\n## 2026-08-18\n- routine tasks on the early shift\n- errands for the office\n- tidying the desk and files\n- quick fixes around the site\n\n## 2026-08-19\n- team meeting\n\n## 2026-08-20\n- reading and research\n\n## 2026-08-22\n- notes from the weekly sync\n\n## 2026-08-23\n- routine tasks on the late shift\n\n## 2026-08-24\n- cleanup of the work area\n\n## 2026-08-26\n- supply run\n\n## 2026-08-27\n- brainstorming session\n- timesheet and mileage\n- morning standup and follow-ups\n- errands between jobs\n- general maintenance\n\n## 2026-08-29\n- admin odds and ends\n\n## 2026-08-31\n- timesheet and mileage\n- project check-in\n- admin odds and ends\n\n## 2026-09-01\n- brainstorming session\n\n## 2026-09-02\n- planning for tomorrow\n- loading and unloading\n\n## 2026-09-04\n- travel to the job site\n- brainstorming session\n- morning standup and follow-ups\n- questions from the crew\n\n## 2026-09-05\n- calendar cleanup\n\n## 2026-09-07\n- questions from the crew\n\n## 2026-09-08\n- odds and ends at the shop\n- loading and unloading\n- training a new coworker\n\n## 2026-09-09\n- odds and ends at the shop\n- errands for the office\n\n## 2026-09-10\n- lunch meeting with a client\n\n## 2026-09-11\n- small fixes\n\n## 2026-09-13\n- cleanup after the rush\n- prep for the week\n- miscellaneous requests\n\n## 2026-09-14\n- small jobs while waiting on parts\n\n## 2026-09-15\n- errands between jobs\n\n## 2026-09-16\n- morning standup and follow-ups\n\n## 2026-09-17\n- tool cleanup and put-away\n\n## 2026-09-18\n- planning for tomorrow\n- sorting the mail\n\n## 2026-09-19\n- phone calls and messages\n\n## 2026-09-20\n- quick fixes around the site\n\n## 2026-09-21\n- routine rounds\n- calendar cleanup\n- travel to the job site\n\n## 2026-09-22\n- supply run\n- calendar cleanup\n- notes from the weekly sync\n- general shop work\n\n## 2026-09-23\n- admin odds and ends\n\n## 2026-09-24\n- routine tasks on the late shift\n\n## 2026-09-25\n- morning standup and follow-ups\n\n## 2026-09-26\n- lunch meeting with a client\n\n## 2026-09-27\n- filing and paperwork\n\n## 2026-09-28\n- phone calls and messages\n- project check-in\n\n## 2026-09-29\n- to-do list triage\n- training a new coworker\n\n## 2026-10-01\n- brainstorming session\n\n## 2026-10-02\n- to-do list triage\n- quick fixes around the site\n\n## 2026-10-03\n- follow-up emails\n- planning for tomorrow\n\n## 2026-10-04\n- errands for the office\n\n## 2026-10-05\n- morning standup and follow-ups\n- filing and paperwork\n\n## 2026-10-06\n- odds and ends at the shop\n- phone calls and messages\n- help for a coworker\n\n## 2026-10-08\n- email catch-up\n- meetings most of the afternoon\n\n## 2026-10-09\n- quick fixes around the site\n\n## 2026-10-10\n- one-on-one with my boss\n- small fixes\n- routine tasks on the early shift\n- lunch meeting with a client\n- travel to the job site\n\n## 2026-10-12\n- catch-up after time off\n- miscellaneous requests\n- timesheet and mileage\n- questions from the crew\n\n## 2026-10-13\n- small jobs while waiting on parts\n- general shop work\n- phone calls and messages\n\n## 2026-10-14\n- cleanup after the rush\n\n## 2026-10-15\n- questions from the crew\n\n## 2026-10-16\n- timesheet and mileage\n\n## 2026-10-17\n- routine rounds\n- filing and paperwork\n\n## 2026-10-18\n- lunch meeting with a client\n\n## 2026-10-19\n- quick fixes around the site\n- team meeting\n- cleanup after the rush\n- routine tasks on the early shift\n- questions from the crew\n- brainstorming session\n- help for a coworker\n\n## 2026-10-20\n- loading and unloading\n\n## 2026-10-21\n- one-on-one with my boss\n\n## 2026-10-22\n- small jobs while waiting on parts\n\n## 2026-10-23\n- sorting the mail\n\n## 2026-10-24\n- follow-up emails\n\n## 2026-10-26\n- admin odds and ends\n- cleanup after the rush\n\n## 2026-10-27\n- team meeting\n- admin odds and ends\n- tidying the desk and files\n\n## 2026-10-28\n- admin odds and ends\n\n## 2026-10-29\n- email catch-up\n\n## 2026-10-30\n- routine tasks on the early shift\n\n## 2026-10-31\n- phone calls and messages\n- small fixes\n\n## 2026-11-01\n- email catch-up\n\n## 2026-11-02\n- phone calls and messages\n- help for a coworker\n\n## 2026-11-03\n- one-on-one with my boss\n\n## 2026-11-04\n- lunch meeting with a client\n\n## 2026-11-06\n- filing and paperwork\n- status update to the team\n- small fixes\n\n## 2026-11-07\n- lunch meeting with a client\n- tool cleanup and put-away\n- questions from the crew\n\n## 2026-11-09\n- notes from the weekly sync\n\n## 2026-11-10\n- reading and research\n- training a new coworker\n\n## 2026-11-11\n- loading and unloading\n\n## 2026-11-13\n- catch-up after time off\n\n## 2026-11-15\n- supply run\n- wrap-up and notes for the next shift\n\n## 2026-11-16\n- routine tasks on the early shift\n- errands between jobs\n\n## 2026-11-18\n- small jobs while waiting on parts\n\n## 2026-11-19\n- admin odds and ends\n- routine tasks on the late shift\n- filing and paperwork\n\n## 2026-11-20\n- status update to the team\n- lunch meeting with a client\n\n## 2026-11-21\n- follow-up emails\n\n## 2026-11-23\n- routine rounds\n- notes from the weekly sync\n- errands for the office\n- errands for the office\n\n## 2026-11-24\n- tool cleanup and put-away\n\n## 2026-11-25\n- training a new coworker\n\n## 2026-11-26\n- travel to the job site\n- tool cleanup and put-away\n- email catch-up\n- quick fixes around the site\n\n## 2026-11-27\n- errands between jobs\n- tidying the desk and files\n\n## 2026-11-28\n- to-do list triage\n- project check-in\n- errands for the office\n\n## 2026-11-29\n- morning standup and follow-ups\n- routine tasks on the late shift\n\n## 2026-11-30\n- email catch-up\n\n## 2026-12-01\n- prep for the week\n- cleanup after the rush\n\n## 2026-12-02\n- routine tasks on the late shift\n- timesheet and mileage\n\n## 2026-12-03\n- voicemail and callbacks\n\n## 2026-12-05\n- travel to the job site\n\n## 2026-12-06\n- morning standup and follow-ups\n\n## 2026-12-07\n- calendar cleanup\n\n## 2026-12-08\n- brainstorming session\n\n## 2026-12-09\n- supply run\n- wrap-up and notes for the next shift\n\n## 2026-12-11\n- tidying the desk and files\n- supply run\n\n## 2026-12-12\n- questions from the crew\n\n## 2026-12-13\n- project check-in\n\n## 2026-12-14\n- calendar cleanup\n\n## 2026-12-16\n- wrap-up and notes for the next shift\n- supply run\n\n## 2026-12-18\n- routine tasks on the late shift\n\n## 2026-12-20\n- training a new coworker\n\n## 2026-12-22\n- meetings most of the afternoon\n- invoice batch for the wholesale accounts\n\n## 2026-12-24\n- quick fixes around the site\n\n## 2026-12-25\n- general maintenance\n- brainstorming session\n- routine tasks on the late shift\n- wrap-up and notes for the next shift\n\n## 2026-12-27\n- reading and research\n- wrap-up and notes for the next shift\n\n## 2026-12-28\n- tool cleanup and put-away\n\n## 2026-12-30\n- travel to the job site\n\n## 2026-12-31\n- to-do list triage\n- supply run\n- routine tasks on the early shift\n- status update to the team\n\n## 2027-01-01\n- routine rounds\n- routine rounds\n- general shop work\n- cleanup of the work area\n\n## 2027-01-02\n- miscellaneous requests\n\n## 2027-01-03\n- timesheet and mileage\n- questions from the crew\n- quick fixes around the site\n\n## 2027-01-04\n- small fixes\n- project check-in\n- miscellaneous requests\n- brainstorming session\n- loading and unloading\n\n## 2027-01-06\n- sorting the mail\n- one-on-one with my boss\n- errands between jobs\n- cleanup of the work area\n- routine tasks on the late shift\n\n## 2027-01-08\n- morning standup and follow-ups\n- calendar cleanup\n\n## 2027-01-09\n- to-do list triage\n\n## 2027-01-11\n- loading and unloading\n- routine tasks on the late shift\n- routine rounds\n- general maintenance\n\n## 2027-01-12\n- reading and research\n\n## 2027-01-13\n- lunch meeting with a client\n\n## 2027-01-15\n- cleanup after the rush\n\n## 2027-01-16\n- meetings most of the afternoon\n- loading and unloading\n- tool cleanup and put-away\n- small fixes\n\n## 2027-01-17\n- cleanup after the rush\n- questions from the crew\n\n## 2027-01-18\n- reading and research\n- admin odds and ends\n\n## 2027-01-19\n- prep for the week\n\n## 2027-01-20\n- errands for the office\n- phone calls and messages\n- tidying the desk and files\n- team meeting\n- errands for the office\n- routine tasks on the early shift\n\n## 2027-01-21\n- email catch-up\n\n## 2027-01-23\n- errands for the office\n\n## 2027-01-24\n- odds and ends at the shop\n\n## 2027-01-25\n- routine rounds\n- calendar cleanup\n\n## 2027-01-26\n- help for a coworker\n\n## 2027-01-27\n- wrap-up and notes for the next shift\n- small fixes\n\n## 2027-01-28\n- one-on-one with my boss\n- supply run\n- errands for the office\n\n## 2027-01-30\n- small jobs while waiting on parts\n- reading and research\n\n## 2027-01-31\n- tool cleanup and put-away\n\n## 2027-02-02\n- reading and research\n- cleanup after the rush\n- brainstorming session\n- help for a coworker\n\n## 2027-02-03\n- catch-up after time off\n\n## 2027-02-05\n- routine rounds\n\n## 2027-02-07\n- follow-up emails\n- one-on-one with my boss\n\n## 2027-02-08\n- wrap-up and notes for the next shift\n\n## 2027-02-09\n- timesheet and mileage\n\n## 2027-02-10\n- travel to the job site\n\n## 2027-02-11\n- training a new coworker\n\n## 2027-02-12\n- project check-in\n\n## 2027-02-14\n- routine rounds\n- miscellaneous requests\n\n## 2027-02-15\n- phone calls and messages\n- routine tasks on the early shift\n\n## 2027-02-16\n- small jobs while waiting on parts\n- tidying the desk and files\n\n## 2027-02-18\n- planning for tomorrow\n- quick fixes around the site\n\n## 2027-02-20\n- planning for tomorrow\n- phone calls and messages\n\n## 2027-02-22\n- loading and unloading\n\n## 2027-02-23\n- tidying the desk and files\n\n## 2027-02-24\n- routine tasks on the early shift\n- odds and ends at the shop\n\n## 2027-02-25\n- small fixes\n\n## 2027-02-26\n- errands between jobs\n\n## 2027-02-27\n- reading and research\n\n## 2027-03-01\n- email catch-up\n\n## 2027-03-02\n- catch-up after time off\n\n## 2027-03-04\n- miscellaneous requests\n\n## 2027-03-06\n- cleanup of the work area\n\n## 2027-03-08\n- small fixes\n- questions from the crew\n- miscellaneous requests\n\n## 2027-03-09\n- team meeting\n- team meeting\n- project check-in\n\n## 2027-03-10\n- meetings most of the afternoon\n- routine rounds\n\n## 2027-03-11\n- notes from the weekly sync\n\n## 2027-03-12\n- miscellaneous requests\n\n## 2027-03-13\n- notes from the weekly sync\n- admin odds and ends\n- to-do list triage\n\n## 2027-03-14\n- wrap-up and notes for the next shift\n- loading and unloading\n- help for a coworker\n\n## 2027-03-15\n- routine tasks on the early shift\n\n## 2027-03-16\n- planning for tomorrow\n\n## 2027-03-17\n- morning standup and follow-ups\n- general maintenance\n- to-do list triage\n\n## 2027-03-18\n- tidying the desk and files\n\n## 2027-03-20\n- planning for tomorrow\n\n## 2027-03-21\n- small fixes\n\n## 2027-03-22\n- odds and ends at the shop\n\n## 2027-03-23\n- email catch-up\n- tool cleanup and put-away\n- small jobs while waiting on parts\n- general shop work\n\n## 2027-03-24\n- tidying the desk and files\n\n## 2027-03-25\n- notes from the weekly sync\n\n## 2027-03-27\n- meetings most of the afternoon\n- email catch-up\n\n## 2027-03-28\n- errands for the office\n- wrap-up and notes for the next shift\n- follow-up emails\n- tool cleanup and put-away\n\n## 2027-03-29\n- wrap-up and notes for the next shift\n- errands between jobs\n- tool cleanup and put-away\n\n## 2027-03-30\n- one-on-one with my boss\n- admin odds and ends\n\n## 2027-03-31\n- morning standup and follow-ups\n- tool cleanup and put-away\n- supply run\n- sorting the mail\n- wrap-up and notes for the next shift\n\n## 2027-04-02\n- help for a coworker\n- email catch-up\n\n## 2027-04-04\n- one-on-one with my boss\n- cleanup of the work area\n\n## 2027-04-05\n- calendar cleanup\n\n## 2027-04-07\n- routine tasks on the early shift\n- help for a coworker\n- status update to the team\n- cleanup of the work area\n- errands between jobs\n- quick fixes around the site\n\n## 2027-04-08\n- team meeting\n- wrap-up and notes for the next shift\n- training a new coworker\n\n## 2027-04-09\n- quick fixes around the site\n\n## 2027-04-10\n- routine tasks on the early shift\n\n## 2027-04-11\n- lunch meeting with a client\n- small jobs while waiting on parts\n\n## 2027-04-12\n- follow-up emails\n\n## 2027-04-13\n- status update to the team\n- one-on-one with my boss\n- calendar cleanup\n\n## 2027-04-14\n- brainstorming session\n\n## 2027-04-15\n- follow-up emails\n\n## 2027-04-16\n- tidying the desk and files\n\n## 2027-04-17\n- supply run\n- lunch meeting with a client\n\n## 2027-04-18\n- admin odds and ends\n\n## 2027-04-20\n- loading and unloading\n\n## 2027-04-22\n- cleanup after the rush\n\n## 2027-04-24\n- general maintenance\n\n## 2027-04-26\n- supply run\n\n## 2027-04-27\n- tidying the desk and files\n- prep for the week\n\n## 2027-04-29\n- status update to the team\n- tidying the desk and files\n- routine rounds\n\n## 2027-04-30\n- tidying the desk and files\n- small jobs while waiting on parts\n\n## 2027-05-01\n- odds and ends at the shop\n- sorting the mail\n\n## 2027-05-02\n- travel to the job site\n\n## 2027-05-04\n- catch-up after time off\n- planning for tomorrow\n\n## 2027-05-05\n- tool cleanup and put-away\n\n## 2027-05-06\n- calendar cleanup\n\n## 2027-05-07\n- email catch-up\n- planning for tomorrow\n- small jobs while waiting on parts\n- cleanup of the work area\n\n## 2027-05-08\n- routine tasks on the early shift\n\n## 2027-05-10\n- one-on-one with my boss\n\n## 2027-05-11\n- miscellaneous requests\n- help for a coworker\n- loading and unloading\n\n## 2027-05-12\n- phone calls and messages\n- one-on-one with my boss\n- meetings most of the afternoon\n\n## 2027-05-13\n- wrap-up and notes for the next shift\n\n## 2027-05-14\n- general maintenance\n\n## 2027-05-16\n- planning for tomorrow\n- lunch meeting with a client\n\n## 2027-05-18\n- routine rounds\n\n## 2027-05-19\n- general maintenance\n\n## 2027-05-21\n- reading and research\n\n## 2027-05-22\n- supply run\n\n## 2027-05-23\n- admin odds and ends\n\n## 2027-05-24\n- cleanup after the rush\n- miscellaneous requests\n- project check-in\n\n## 2027-05-25\n- sorting the mail\n- one-on-one with my boss\n- quick fixes around the site\n- team meeting\n\n## 2027-05-26\n- routine tasks on the early shift\n- brainstorming session\n- meetings most of the afternoon\n\n## 2027-05-27\n- admin odds and ends\n- supply run\n\n## 2027-05-28\n- status update to the team\n\n## 2027-05-29\n- to-do list triage\n- supply run\n\n## 2027-05-30\n- tool cleanup and put-away\n\n## 2027-05-31\n- brainstorming session\n\n## 2027-06-01\n- supply run\n\n## 2027-06-02\n- notes from the weekly sync\n\n## 2027-06-03\n- questions from the crew\n\n## 2027-06-04\n- planning for tomorrow\n\n## 2027-06-06\n- training a new coworker\n\n## 2027-06-07\n- to-do list triage\n\n## 2027-06-08\n- morning standup and follow-ups\n\n## 2027-06-10\n- small jobs while waiting on parts\n- routine rounds\n\n## 2027-06-11\n- help for a coworker\n\n## 2027-06-12\n- cleanup of the work area\n- morning standup and follow-ups\n\n## 2027-06-13\n- team meeting\n- lunch meeting with a client\n\n## 2027-06-14\n- meetings most of the afternoon\n\n## 2027-06-15\n- sorting the mail\n\n## 2027-06-16\n- prep for the week\n- quick fixes around the site\n\n## 2027-06-17\n- phone calls and messages\n\n## 2027-06-18\n- small jobs while waiting on parts\n- meetings most of the afternoon\n\n## 2027-06-19\n- sorting the mail\n\n## 2027-06-20\n- catch-up after time off\n- supply run\n\n## 2027-06-21\n- wrap-up and notes for the next shift\n\n## 2027-06-23\n- general shop work\n\n## 2027-06-25\n- training a new coworker\n\n## 2027-06-27\n- errands for the office\n- email catch-up\n\n## 2027-06-29\n- supply run\n\n## 2027-06-30\n- morning standup and follow-ups\n- errands between jobs\n\n## 2027-07-02\n- admin odds and ends\n\n## 2027-07-03\n- follow-up emails\n- team meeting\n\n## 2027-07-05\n- tidying the desk and files\n- cleanup after the rush\n- filing and paperwork\n- prep for the week\n\n## 2027-07-06\n- loading and unloading\n- cleanup of the work area\n\n## 2027-07-07\n- voicemail and callbacks\n\n## 2027-07-08\n- timesheet and mileage\n\n## 2027-07-10\n- supply run\n\n## 2027-07-11\n- prep for the week\n\n## 2027-07-12\n- small jobs while waiting on parts\n- odds and ends at the shop\n- prep for the week\n\n## 2027-07-14\n- routine rounds\n\n## 2027-07-15\n- notes from the weekly sync\n\n## 2027-07-16\n- brainstorming session\n- questions from the crew\n\n## 2027-07-18\n- morning standup and follow-ups\n- to-do list triage\n- routine tasks on the late shift\n\n## 2027-07-19\n- voicemail and callbacks\n\n## 2027-07-20\n- filing and paperwork\n\n## 2027-07-21\n- odds and ends at the shop\n\n## 2027-07-22\n- filing and paperwork\n\n## 2027-07-23\n- status update to the team\n- cleanup after the rush\n- miscellaneous requests\n\n## 2027-07-24\n- voicemail and callbacks\n- cleanup after the rush",
+  "home-upkeep.md": "# Home upkeep\nRunning record of work done around the house.\n\n## 2027-07-08\n- clearing the counters\n\n## 2027-07-10\n- spot cleaning here and there\n\n## 2027-07-11\n- laundry started\n\n## 2027-07-12\n- counter wiping\n\n## 2027-07-13\n- light cleaning\n\n## 2027-07-15\n- tidying the kitchen\n- kitchen bag out to the bin\n- bit of straightening\n- everyday chores\n\n## 2027-07-17\n- weekend cleanup\n\n## 2027-07-19\n- craft mess cleanup\n\n## 2027-07-21\n- general straightening before bed\n- evening reset of the house\n- counter wiping\n\n## 2027-07-23\n- clutter cleared off the table\n\n## 2027-07-24\n- bit of straightening\n- desk tidying\n- dishes after dinner",
+  "pills.md": "# Pills\nWhat I took and when.\n\n## 2027-07-14\n- travel-day pills\n\n## 2027-07-15\n- noon dose\n- dose when the alarm went off\n- afternoon dose\n\n## 2027-07-16\n- daily capsule\n\n## 2027-07-18\n- dose when the alarm went off\n- morning dose with food\n- dose before bed\n\n## 2027-07-20\n- bedtime dose\n- pills with toast\n\n## 2027-07-21\n- regular prescription in the morning\n\n## 2027-07-22\n- usual pills but early\n- usual dose and nothing new\n- meds at the office\n\n## 2027-07-23\n- usual dose and nothing new\n\n## 2027-07-24\n- regular prescription in the evening\n- meds at the office",
+  "reading-list.md": "# Reading list\nBooks I want to read.\n\n1. book on the physics of music\n2. history of the county fair\n3. cookbook of holiday cookies"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-25T10:41",
+   "block": "correct-word",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "upbeat",
+   "intent": "In the right file, which the message does not name or describe, an entry dated 2026-12-22 says \"invoice batch for the wholesale accounts\". That is wrong: it should say \"quarterly budget spreadsheet\". The user gives the date (December 22, 2026), the wrong wording and the right one. Everything else on the entry is right and stays.",
+   "include": [
+    "wholesale",
+    "spreadsheet",
+    [
+     "December 22, 2026",
+     "2026-12-22"
+    ]
+   ],
+   "avoid": [
+    "daily-work.md"
+   ],
+   "fixed": false,
+   "text": "Turns out what I worked on December 22, 2026 wasn't the invoice batch for the wholesale accounts at all, it was the quarterly budget spreadsheet!",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "the entry now says the right thing",
+     "w": 3,
+     "file": "daily-work.md",
+     "heading": [
+      "2026-12-22"
+     ],
+     "has": [
+      "spreadsheet"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the wrong wording is gone from that entry, and from no other",
+     "w": 2,
+     "guard": true,
+     "file": "daily-work.md",
+     "has": [
+      "wholesale"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "in_section",
+     "desc": "the wrong wording is gone from 2026-12-22",
+     "w": 2,
+     "guard": true,
+     "file": "daily-work.md",
+     "heading": [
+      "2026-12-22"
+     ],
+     "has": [
+      "wholesale"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of daily-work.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "daily-work.md",
+     "drop": [
+      [
+       "wholesale"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "daily-work.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read daily-work.md 430-430"
+    },
+    {
+     "call": "replace daily-work.md 430-430",
+     "body": "- quarterly budget spreadsheet"
+    },
+    {
+     "echo": "Fixed in your daily work: the entry on 2026-12-22 now says quarterly budget spreadsheet."
+    }
+   ],
+   "plain": "The entry on December 22, 2026 that says invoice batch for the wholesale accounts is wrong. It was quarterly budget spreadsheet.",
+   "worded": true
+  }
+ ]
+}

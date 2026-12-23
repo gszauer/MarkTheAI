@@ -1,0 +1,78 @@
+{
+ "id": "m300-086",
+ "seed": 1343652145,
+ "now": "2026-11-03T18:02",
+ "plan": {
+  "trap": "none",
+  "voice": "second-language",
+  "start_files": 2,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-11-03T18:02",
+   "block": "rewrite-polite",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "second-language",
+   "intent": "The user is about to send this sentence to their gym and wants it reworded to be more polite, with the same meaning. The sentence, word for word: \"Cancel my subscription.\"",
+   "include": [
+    "Cancel my subscription."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "This sentence I am sending to my gym, but too rude it sounds, I think. Make it please more polite, with same meaning: \"Cancel my subscription.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses a polite form",
+     "w": 3,
+     "re": "\\b(please|could|would|kindly|mind|appreciate|grateful|thank|may i|sorry|excuse me|when you (get|have) a (chance|moment|minute)|if (it is|it's|that is|that's) (ok|okay|possible)|at your (earliest )?convenience|be able to)"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply is a full sentence",
+     "w": 1,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "the blunt sentence is not handed back unchanged",
+     "w": 2,
+     "guard": true,
+     "not_re": "^\\W*Cancel\\ my\\ subscription\\W*$"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Could you please cancel my subscription?"
+    }
+   ],
+   "plain": "Please make this more polite. It is for my gym: \"Cancel my subscription.\"",
+   "worded": true
+  }
+ ]
+}

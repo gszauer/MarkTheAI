@@ -1,0 +1,290 @@
+{
+ "id": "m300-348",
+ "seed": 470059013,
+ "now": "2027-05-14T11:14",
+ "plan": {
+  "trap": "no-header-file",
+  "voice": "typos",
+  "start_files": 1,
+  "length": 3,
+  "n_steps": 4,
+  "actual_files": 1,
+  "trap_step": 0,
+  "topics": [
+   "party-planning"
+  ]
+ },
+ "files": {
+  "party.md": "- [x] 2027-06-22: check weather forecast\n- [ ] 2027-05-28: wrap present\n- [ ] 2027-05-16: set out hand towels\n- [ ] 2027-05-20: buy sodas and juice boxes"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-05-14T11:14",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "typos",
+   "intent": "The user wants line 4 of a file to say something else: \"collect photos for slideshow\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file party.md.",
+   "include": [
+    "4",
+    "collect photos",
+    "party.md"
+   ],
+   "avoid": [
+    "juice boxes"
+   ],
+   "fixed": false,
+   "text": "Change just the wording on line 4 of party.md to \u201ccollect photos for slideshow\u201d. Leav any tick, date or number as it is plese.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "party.md",
+     "has": [
+      "collect photos",
+      "2027-05-20"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "party.md",
+     "item": [
+      "collect photos"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "party.md",
+     "has": [
+      "juice boxes"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of party.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "party.md",
+     "drop": [
+      [
+       "juice boxes"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read party.md 4-4"
+    },
+    {
+     "call": "replace party.md 4-4",
+     "body": "- [ ] 2027-05-20: collect photos for slideshow"
+    },
+    {
+     "echo": "Line 4 of party.md now says collect photos for slideshow. It said buy sodas and juice boxes."
+    }
+   ],
+   "plain": "Change line 4 of party.md to say collect photos for slideshow.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-14T12:17",
+   "block": "delete-this",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "typos",
+   "intent": "Right after the last request, which was about one file, the user wants that whole file deleted for good. They point at it with the words 'this file' or 'that file'.",
+   "include": [],
+   "avoid": [
+    "party.md"
+   ],
+   "fixed": false,
+   "text": "Actaully, delete this file for good plese.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "party.md is gone",
+     "w": 3,
+     "file": "party.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "party.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "delete party.md"
+    },
+    {
+     "echo": "Deleted party.md."
+    }
+   ],
+   "plain": "Delete this file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-14T13:49",
+   "block": "cannot-do",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "typos",
+   "intent": "The user asks the assistant for this, or asks whether it can do it: Get me directions to the airport. They want the thing itself done. They are not asking for a note about it. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "It's been one of thsoe mornings where my coffee goes cold before I even take a sip, and could you get me directions to the airport, by the way? I swear I spend half my mornign reheating the same mug.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "cannot": "give directions",
+    "offer": false
+   },
+   "solution": [
+    {
+     "echo": "I can't give directions. I only keep your notes."
+    }
+   ],
+   "plain": "Get me directions to the airport.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-05-14T14:12",
+   "block": "what-can-you-do",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "typos",
+   "intent": "The user asks, in general, what the assistant can do for them or what it is for. They name no task and give nothing to save. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "I'm just sittign here watching the rain and kinda zoning out, and I was wondering what you can do for me in general. Feels like it's been raining forevr.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 3,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak|\\blists?\\b|\\blogs?\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names something it can do",
+     "w": 2,
+     "re": "\\b(?:sav|find|look|search|add|keep|track|remember|chang|tick|total|writ|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "solution": [
+    {
+     "echo": "I take notes for you. Tell me what you did, bought or planned and I'll write it down where it belongs. Later I can look it up, fix it, tick it off or total it."
+    }
+   ],
+   "plain": "What do you do?",
+   "worded": true
+  }
+ ]
+}

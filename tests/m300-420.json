@@ -1,0 +1,92 @@
+{
+ "id": "m300-420",
+ "now": "2027-07-08T14:17",
+ "plan": {
+  "edition": 3,
+  "kind": "total",
+  "person": "a translator working from home",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "canal-breaks.md": "# Canal breaks\nThis is my July log for getting out by the Leeds and Liverpool Canal between translation jobs.\n\n- 2027-07-01: I strolled 2.4 km along the towpath after sending Marta the hotel brochure.\n- 2027-07-02: I strolled 1.8 km by the locks before opening the next batch of subtitles.\n- 2027-07-03: Marta sent the revised room descriptions just before lunch.\n- 2027-07-03: I strolled 3.2 km past the boatyard while the house was still cool.\n- 2027-07-04: I strolled 2.6 km along the canal with Jo and her dog Mabel.\n- 2027-07-05: I strolled 1.5 km by the swing bridge during my lunch break.\n- 2027-07-06: The new lamp for my desk arrived with the wrong bulb.\n- 2027-07-07: I strolled 2.1 km along the towpath after a morning of menu edits.\n- 2027-07-08: I strolled 2.8 km past the locks before my call with Marta.",
+  "hotel-word-choices.md": "# Hotel word choices\nThese are my wording notes for Marta's Spanish hotel brochure.\n\n- Use 'front desk' instead of 'reception' for the US version.\n- Keep Patio de los Naranjos in Spanish on the map.\n- Ask Marta whether the terrace is open to all guests.\n- Use 'courtyard room' for rooms facing the orange trees.\n- Check whether breakfast is included in the winter offer."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-08T14:17",
+   "block": "find-total",
+   "level": 2,
+   "text": "how many km have i walked on my canal breaks so far?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 16.4",
+     "w": 3,
+     "has": [
+      "16.4"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 1,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched with the log's own word to get every line",
+     "w": 2,
+     "tool": "search",
+     "min": 2
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search walked"
+    },
+    {
+     "call": "find strolling along the canal"
+    },
+    {
+     "call": "search strolled"
+    },
+    {
+     "call": "calc 2.4 + 1.8 + 3.2 + 2.6 + 1.5 + 2.1 + 2.8"
+    },
+    {
+     "echo": "16.4 km so far."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "total",
+  "answer_line": null,
+  "question_word": "walked",
+  "search_word": null,
+  "note_word": "strolled",
+  "phrase": "strolling along the canal"
+ }
+}

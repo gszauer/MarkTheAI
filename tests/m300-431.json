@@ -1,0 +1,80 @@
+{
+ "id": "m300-431",
+ "now": "2027-03-22T19:22",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "km",
+   "asked": "kilometers"
+  },
+  "person": "a carpenter on a canal boat",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "towpath-log.md": "# Nell’s canal log\nI keep track of my walks from the Willow Wren and jot down boat jobs here too.\n\n- 2027-03-08: Towpath walk to the old lime kilns, 3.2 km.\n- 2027-03-09: Planed the galley drawer so it shuts without a shove.\n- 2027-03-10: Towpath walk past the lock keeper’s cottage, 4.6 km.\n- 2027-03-12: Towpath walk to the bakery in Alrewas, 2.8 km.\n- 2027-03-14: Towpath walk out to the aqueduct, 5.4 km.\n- 2027-03-16: Oiled the oak shelf above the stove.\n- 2027-03-18: Towpath walk to the bench by the weir, 3.7 km.\n- 2027-03-21: Towpath walk past the old mill with Jo, 4.1 km.",
+  "jos-birthday.md": "# Jo’s birthday\nIdeas for Jo’s birthday tea aboard the Willow Wren.\n\n- Ask Mina to bring her lemon cake.\n- Get the good mugs out of the cupboard under the sink.\n- Pick up a bunch of daffodils from the village shop.\n- Put Jo’s folk record on before she gets here."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-22T19:22",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How many kilometers have I walked on the towpath so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 23.8 kilometers",
+     "w": 3,
+     "has": [
+      [
+       "23.8"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search towpath"
+    },
+    {
+     "call": "calc 3.2 + 4.6 + 2.8 + 5.4 + 3.7 + 4.1"
+    },
+    {
+     "echo": "23.8 kilometers so far."
+    }
+   ]
+  }
+ ]
+}

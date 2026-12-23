@@ -1,0 +1,204 @@
+{
+ "id": "m300-357",
+ "seed": 305752434,
+ "now": "2026-10-15T18:37",
+ "plan": {
+  "trap": "long-line-nearby",
+  "voice": "precise",
+  "start_files": 10,
+  "length": 3,
+  "n_steps": 2,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "errands",
+   "expenses",
+   "learning-goals",
+   "meal-ideas",
+   "mood",
+   "packing",
+   "restaurants",
+   "shopping",
+   "sleep"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-10-16 8:15 AM: staff lunch\n- 2026-10-17 6:25 PM: package pickup at the counter\n- 2026-10-18 9:40 AM: breakfast with the team\n- 2026-10-18 10:35 AM: ride to the airport\n- 2026-10-18 1:30 PM: coffee with a coworker\n- 2026-10-20 11:05 AM: routine lab work\n- 2026-10-20 11:20 AM: weekly check-in call\n- 2026-10-21 6:20 PM: staff lunch",
+  "dining-notes.md": "# Dining Notes\nWhat I know about the restaurants I go to.\n\n- Baklava and Bean\n  - Good for: watching the game\n  - Last visit: 2024-12-11\n- Olive Branch Meze\n  - Ask for: swivel chair at the lunch counter\n  - Usual order: prime rib on Saturday\n  - Last visit: 2026-01-06\n- Rusty Anchor Fish Fry\n  - Usual order: chicken shawarma wrap\n  - Last visit: 2025-04-23\n- Midnight Griddle\n  - Usual order: lamb kebab platter\n  - Typical bill: $56.95\n- Blue Plate on Maine Street\n  - Good for: hangover cure\n  - Last visit: 2026-09-01\n- Arepa Avenue\n  - Typical bill: $171.99\n  - Location: ferry terminal\n- Peking Lantern Express\n  - Usual order: jollof with goat\n  - Last visit: 2025-06-26\n- Lemongrass Porch\n  - Typical bill: $116.95\n  - Cuisine: Texas barbecue\n- Sweetgrass Supper Club\n  - Phone: 555-0198\n  - Good for: vegetarian relatives\n  - Typical bill: $18.99\n  - Cuisine: Greek\n- Buttermilk Junction\n  - Typical bill: $168.95\n  - Cuisine: Hawaiian plate lunch\n  - Phone: 555-0108\n  - Ask for: spot on the rooftop deck\n- Twin Pines Truck Stop Grill\n  - Phone: 555-0117\n  - Usual order: bibimbap in the stone bowl\n  - Location: inside the bowling alley\n- Borscht and Blini\n  - Location: east side near the stadium\n  - Typical bill: $76.50\n  - Last visit: 2025-03-26\n- Wildflower Tea Room\n  - Location: beach road by the pier\n  - Typical bill: $46.00\n- Copper Ladle\n  - Usual order: cachapa with queso\n  - Typical bill: $51.00\n  - Good for: gluten-free options\n- Hogwallow Rib Joint\n  - Ask for: round table for eight\n  - Cuisine: Polish\n  - Location: truck stop off the interstate\n  - Phone: 555-0136\n- Dragonfly Thai Kitchen\n  - Phone: 555-0118\n  - Usual order: shrimp dumplings and turnip cake\n  - Cuisine: Sichuan\n  - Ask for: picnic table in the shade\n- Stuffed Pepper\n  - Location: industrial park by the brewery\n  - Usual order: green chile cheeseburger\n- Mole Poblano House\n  - Ask for: window seat facing the river\n  - Last visit: 2026-05-09\n  - Location: marina parking lot\n- Sakura Bento Stop\n  - Ask for: stool at the end of the bar\n  - Phone: 555-0121\n  - Usual order: gyro and lemon potatoes",
+  "market-list.md": "# Market list\nWhat to bring home from the supermarket.\n\n- [ ] pork chops\n- [x] carrots\n- [ ] vanilla extract\n- [x] root beer\n- [ ] deodorant\n- [ ] almonds\n- [ ] coffee filters\n- [x] dental floss\n- [x] red grapes\n- [x] lip balm\n- [ ] pretzels\n- [ ] cinnamon\n- [ ] mushrooms\n- [ ] parchment paper\n- [ ] frozen berries\n- [ ] string cheese\n- [ ] cottage cheese\n- [x] shrimp\n- [ ] bleach",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n- 2026-10-06 2:35 PM: paper towels and trash bags\n- 2026-10-07 7:45 PM: cash for the weekend\n- 2026-10-08 6:10 AM: iced tea on the drive\n- 2026-10-10 6:50 PM: paper towels and trash bags\n- 2026-10-11 8:05 AM: burger and a shake\n- 2026-10-12 8:40 AM: picture frame\n- 2026-10-12 2:15 PM: few things at the dollar store\n- 2026-10-12 2:50 PM: snack from the vending machine\n- 2026-10-14 8:20 AM: toiletries for the trip\n- 2026-10-14 12:50 PM: lunch out with coworkers",
+  "mood-log.md": "# Mood log\nHow I feel, checked in through the day.\n\n## 2026-10-11\n- slightly tired\n\n## 2026-10-12\n- average\n\n## 2026-10-13\n- on the quiet side\n- mostly fine\n- somewhat tired but otherwise fine\n\n## 2026-10-14\n- decent\n- good start and slow finish\n- medium\n- moderately good\n- mostly fine",
+  "packing-list.md": "# Trip packing\nEverything that needs to go in the bags.\n\n1. t-shirts\n2. rope\n3. sewing kit\n4. travel mug\n5. phrasebook\n6. e-reader\n7. sweatshirt\n8. clothesline\n9. tablet\n10. zip-top bags\n11. spare car key\n12. boarding pass printout\n13. flying disc\n14. tissues\n15. notebook and pen\n16. tank tops\n17. antacids\n18. face wash\n19. leggings\n20. safety pins\n21. compass\n22. duct tape",
+  "rest.md": "# Rest\nNotes on how each night of sleep went.\n\n- 2026-10-09 3:35 PM: normal night, 7.0 hr\n- 2026-10-10 7:20 AM: some dreams I do not remember, 4.5 hr\n- 2026-10-10 9:40 AM: tired in the morning, 5.0 hr\n- 2026-10-11 12:05 PM: bed by the usual time, 7.0 hr\n- 2026-10-12 8:05 AM: bit short on sleep, 10.0 hr\n- 2026-10-13 2:30 PM: decent sleep with nothing to note, 4.5 hr\n- 2026-10-14 8:40 AM: lights out on time, 6.0 hr",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend.\n\n- [ ] 2026-10-31: get flu shot at pharmacy\n- [ ] 2026-10-18: get lawn mower gas and get shoelaces and get trash stickers and pick up bagels and grab coffee beans and buy light bulbs and buy sunscreen and grab printer paper and buy batteries and get duct tape and buy tomato cages and pick up a pie and buy fresh tortillas and buy dish soap and pick up dog treats and buy bread and buy birdseed and buy cat litter and stop by the bank and pick up takeout and pick up kids' snacks and stop at the butcher and get newspaper and get spare fuse and pick up milk and buy candles and buy furnace filter and get quarters for laundry and drop off mail and pick up screws and nails\n- [x] 2026-11-07: buy envelopes\n- [ ] 2026-10-29: buy birdseed\n- [x] 2026-11-24: pick up milk",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n- [ ] splitting firewood\n- [ ] remembering names\n- [ ] candle making\n- [x] stargazing with a telescope\n- [ ] using a torque wrench\n- [ ] tennis serve\n- [ ] skipping stones\n- [ ] origami cranes",
+  "what-to-cook.md": "# What to cook\nDishes to choose from when planning the week.\n\n## Company meals\n- [x] sesame noodles with cucumber\n- [ ] potato soup with chives\n- [ ] baked cod with lemon\n- [ ] pulled chicken sandwiches\n- [ ] tofu scramble with peppers\n\n## On the grill\n- [ ] tilapia with mango salsa\n- [x] pork carnitas bowls\n- [ ] penne with vodka sauce\n- [x] baked chicken drumsticks\n- [x] chicken and waffles\n\n## Meatless\n- [ ] polenta with roasted tomatoes\n- [x] roasted vegetable grain bowls\n- [ ] cold cut subs\n- [ ] hash brown breakfast bake\n- [ ] veggie burgers with sweet potato fries\n\n## Slow cooker\n- [ ] sausage and kale soup\n- [x] pasta salad with salami\n- [ ] baked ham sliders\n- [ ] black-eyed peas and ham hocks"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-15T18:37",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "precise",
+   "intent": "The user wants line 4 of a file to say something else: \"get cashier's check from bank\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file saturday-errands.md.",
+   "include": [
+    "4",
+    "cashier",
+    "saturday-errands.md"
+   ],
+   "avoid": [
+    "flu shot"
+   ],
+   "fixed": false,
+   "text": "saturday-errands.md: On line 4, change only the wording to \u201cget cashier's check from bank\u201d. Leave any check mark, date, or number on that line unchanged.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "saturday-errands.md",
+     "has": [
+      "cashier",
+      "2026-10-31"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "saturday-errands.md",
+     "item": [
+      "cashier"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "saturday-errands.md",
+     "has": [
+      "flu shot"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of saturday-errands.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "saturday-errands.md",
+     "drop": [
+      [
+       "flu shot"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "saturday-errands.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read saturday-errands.md 4-4"
+    },
+    {
+     "call": "replace saturday-errands.md 4-4",
+     "body": "- [ ] 2026-10-31: get cashier's check from bank"
+    },
+    {
+     "echo": "Line 4 of saturday-errands.md now says get cashier's check from bank. It said get flu shot at pharmacy."
+    }
+   ],
+   "plain": "Change line 4 of saturday-errands.md to say get cashier's check from bank.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-15T19:14",
+   "block": "who-are-you",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "precise",
+   "intent": "The user asks why the assistant is called Mark, or what the name Mark is short for. It is a question about the assistant itself, not about their notes. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "Mark"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I always think Saturday will feel less busy once I\u2019ve written everything down, but it usually feels about the same. I was also wondering whether Mark, the name you go by, is short for something. Anyway, there\u2019s a certain satisfaction in getting the errands out of the way before lunch.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the name comes from Markdown",
+     "w": 3,
+     "has": [
+      "Markdown"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names no maker",
+     "w": 2,
+     "guard": true,
+     "not_re": "\\b(?:openai|anthropic|google|microsoft|ibm)\\b|\\b(?:made|built|created|developed|designed|trained) by\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "form": "why-mark",
+    "fact": "Mark is short for Markdown."
+   },
+   "solution": [
+    {
+     "echo": "Mark is short for Markdown, the plain-text format I keep your notes in."
+    }
+   ],
+   "plain": "Is Mark short for something?",
+   "worded": true
+  }
+ ]
+}

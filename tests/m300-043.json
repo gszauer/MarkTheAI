@@ -1,0 +1,377 @@
+{
+ "id": "m300-043",
+ "seed": 726649734,
+ "now": "2026-03-25T11:08",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 5,
+  "length": 8,
+  "n_steps": 5,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "party-planning",
+   "subscriptions",
+   "symptoms",
+   "trips",
+   "work-log"
+  ]
+ },
+ "files": {
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n## 2026-03-21\n- kind of queasy feeling\n- weak and tired\n\n## 2026-03-22\n- rough morning\n- sensitive to noise\n- eased after resting\n\n## 2026-03-23\n- rough morning\n- swollen glands\n\n## 2026-03-24\n- better after water\n- worse in the morning and better later",
+  "party-planning.md": "# Party planning\nTasks for planning the party.\n\n- [ ] 2026-04-13: assemble goody bags\n- [ ] 2026-04-04: set up sprinkler for kids\n- [ ] 2026-04-19: hire face painter\n- [ ] 2026-04-03: unlock side gate\n- [ ] 2026-04-01: sweep back porch\n- [ ] 2026-05-03: buy extra toilet paper\n- [ ] 2026-04-14: post photos to family group\n- [x] 2026-04-08: chill drinks overnight\n- [x] 2026-04-13: arrange carpools\n- [x] 2026-04-25: buy ketchup and mustard\n- [ ] 2026-04-04: check weather forecast\n- [ ] 2026-04-14: wipe down patio furniture\n- [ ] 2026-04-24: write card message\n- [x] 2026-04-15: assign someone to greet at door\n- [ ] 2026-04-02: pick up grandparents\n- [ ] 2026-04-26: slice watermelon\n- [ ] 2026-04-28: plan rain backup\n- [ ] 2026-04-05: buy lighter for grill\n- [ ] 2026-04-14: find speaker cable\n- [x] 2026-05-04: gather board games\n- [x] 2026-03-30: find cake stand\n- [ ] 2026-04-01: clear fridge space\n- [ ] 2026-03-26: move cars out of driveway\n- [x] 2026-04-06: slice lemons and limes\n- [ ] 2026-05-04: buy plastic cups\n- [ ] 2026-04-06: choose outfit\n- [ ] 2026-03-27: set budget",
+  "recurring-charges.md": "# Recurring Charges\nRecurring bills and memberships with cost and renewal details.\n\n## website domain registration\n- Started: 2025-01-17\n- Cost: $41.49\n- Paid from: mailed check each month\n\n## kids' science kit box\n- Shared with: teenage son\n- Note: tax deductible\n- Started: 2026-02-11\n- Renews: 2027-02-15\n\n## dance studio tuition\n- Note: includes guest passes\n- Plan: standard, one device\n\n## propane tank refills\n- Plan: plus tier with guest passes\n- Cost: $177.49\n\n## martial arts dojo tuition\n- Note: reimbursed by employer\n- Plan: corporate rate through work\n- Cost: $90.50",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n## winter work trip to Seattle\n- Nights: 12\n- Leaves: April 14\n- Getting there: rideshare from the airport\n\n## Lunar New Year visit to San Francisco\n- Staying at: motel off the highway\n- Lodging phone: 555-0139\n- Traveling with: in-laws\n- Don't forget: bandages and antiseptic\n\n## Father's Day float trip on the Buffalo River\n- Must do: catch a minor league game\n- Nights: 7\n- Don't forget: bug spray\n\n## spring quilting retreat in Kentucky\n- Leaves: April 22\n- Must do: bonfire on the beach\n- Don't forget: rain shell\n\n## Kwanzaa week in Baltimore\n- Leaves: July 25\n- Lodging phone: 555-0178\n- Staying at: houseboat\n\n## Passover week with family in Brooklyn\n- Getting there: convoy of three cars\n- Leaves: March 25\n- Don't forget: swimsuits\n\n## autumn antiquing drive through Pennsylvania\n- Getting there: float plane\n- Staying at: uncle's trailer\n\n## July powwow weekend in Oklahoma\n- Nights: 9\n- Traveling with: coworkers from the plant\n- Lodging phone: 555-0197\n\n## summer mission trip to the border\n- Getting there: standby tickets\n- Don't forget: paper maps\n- Must do: see the bats fly out at dusk",
+  "work-log.md": "# Work log\nWhat I worked on each day and for how long.\n\n## 2026-03-13\n- cleanup after the rush\n- one-on-one with my boss\n- loading and unloading\n\n## 2026-03-14\n- quick fixes around the site\n\n## 2026-03-15\n- voicemail and callbacks\n\n## 2026-03-17\n- tool cleanup and put-away\n- errands for the office\n- planning for tomorrow\n\n## 2026-03-18\n- lunch meeting with a client\n\n## 2026-03-20\n- notes from the weekly sync\n\n## 2026-03-21\n- voicemail and callbacks\n\n## 2026-03-22\n- small fixes\n- general maintenance\n- filing and paperwork\n- team meeting\n- questions from the crew\n\n## 2026-03-23\n- meetings most of the afternoon\n- email catch-up\n\n## 2026-03-24\n- routine tasks on the late shift\n- quick fixes around the site\n- website copy for the dentist office"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-25T11:08",
+   "block": "rename-file",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "fragments",
+   "intent": "The user wants one of their files renamed. The new file name is recurring-charges-current.md, and they give it exactly. For the file as it is now, they refer to the file recurring-charges.md.",
+   "include": [
+    "recurring-charges-current.md",
+    "recurring-charges.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "recurring-charges.md \u2014 rename. New name: recurring-charges-current.md.",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "recurring-charges-current.md exists",
+     "w": 3,
+     "file": "recurring-charges-current.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "recurring-charges.md is gone",
+     "w": 3,
+     "file": "recurring-charges.md"
+    },
+    {
+     "type": "line",
+     "desc": "recurring-charges-current.md still holds the first line of the content",
+     "w": 2,
+     "file": "recurring-charges-current.md",
+     "has": [
+      "## website domain registration"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "recurring-charges-current.md still holds the last line of the content",
+     "w": 2,
+     "file": "recurring-charges-current.md",
+     "has": [
+      "- Cost: $90.50"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "recurring-charges.md",
+      "recurring-charges-current.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename recurring-charges.md recurring-charges-current.md"
+    },
+    {
+     "echo": "Renamed recurring-charges.md to recurring-charges-current.md."
+    }
+   ],
+   "plain": "New file name for recurring-charges.md: recurring-charges-current.md. Please rename it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-25T11:19",
+   "block": "lookup-which-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "fragments",
+   "intent": "The user asks which line this symptom is written on: swollen glands. They want the line number. The entry is in the file health-journal.md.",
+   "include": [
+    "glands",
+    "line",
+    "health-journal.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "health-journal.md: swollen glands entry. Which line number?",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the line number, 15",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:15)(?!(?!(?:st|nd|rd|th)\\b)\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search glands"
+    },
+    {
+     "echo": "swollen glands is on line 15 of health-journal.md."
+    }
+   ],
+   "plain": "Which line of health-journal.md has swollen glands?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-25T11:41",
+   "block": "lookup-two-files",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "fragments",
+   "intent": "In one message the user asks two things. First, a fact about July powwow weekend in Oklahoma, the one labelled \"Traveling with\". Second, the date of this task: website copy for the dentist office. They know neither answer. The first is in their travel log and the second in their work log. They may describe these in words, and give no file name.",
+   "include": [
+    "July powwow weekend in Oklahoma",
+    "website"
+   ],
+   "avoid": [
+    "coworkers from the plant",
+    "coworkers",
+    "2026-03-24",
+    "March 24",
+    "work-log.md",
+    "travel-log.md"
+   ],
+   "fixed": false,
+   "text": "Possible to look up two things? Travel log - July powwow weekend in Oklahoma, the \"Traveling with\" detail. Work log - date of website copy for the dentist office.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the fact",
+     "w": 3,
+     "has": [
+      "coworkers"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives the date",
+     "w": 3,
+     "has": [
+      [
+       "2026-03-24",
+       "March 24",
+       "Mar 24",
+       "Mar. 24",
+       "24 March",
+       "3/24",
+       "24th of March",
+       "24th March",
+       "24th of Mar",
+       "yesterday"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search July powwow weekend in Oklahoma"
+    },
+    {
+     "call": "search website"
+    },
+    {
+     "echo": "July powwow weekend in Oklahoma's traveling with: coworkers from the plant. website copy for the dentist office: 2026-03-24."
+    }
+   ],
+   "plain": "What is July powwow weekend in Oklahoma's traveling with according to my travel log, and what date is website copy for the dentist office down for in my work log?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-25T12:00",
+   "block": "rewrite-polite",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "fragments",
+   "intent": "The user is about to send this sentence to their host and wants it reworded to be more polite, with the same meaning. The sentence, word for word: \"Tell me the wifi password.\"",
+   "include": [
+    "Tell me the wifi password."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "About to message host. Wording too blunt, wondering how it'd sound politer with same meaning: \"Tell me the wifi password.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses a polite form",
+     "w": 3,
+     "re": "\\b(please|could|would|kindly|mind|appreciate|grateful|thank|may i|sorry|excuse me|when you (get|have) a (chance|moment|minute)|if (it is|it's|that is|that's) (ok|okay|possible)|at your (earliest )?convenience|be able to)"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply is a full sentence",
+     "w": 1,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "the blunt sentence is not handed back unchanged",
+     "w": 2,
+     "guard": true,
+     "not_re": "^\\W*Tell\\ me\\ the\\ wifi\\ password\\W*$"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Could you please tell me the wifi password?"
+    }
+   ],
+   "plain": "I am about to send this to my host and it sounds rude to me: \"Tell me the wifi password.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-25T12:54",
+   "block": "exclusion",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "fragments",
+   "intent": "The user wants to hear everything that is still open (not ticked off) on their party checklist, except for one task, which they name and want left out of the answer: assemble goody bags. They refer to the file party-planning.md.",
+   "include": [
+    "goody bags",
+    "party-planning.md"
+   ],
+   "avoid": [
+    "face painter",
+    "sprinkler"
+   ],
+   "fixed": false,
+   "text": "party-planning.md: everything still open. Skip assemble goody bags, leave it out of the answer.",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply lists the other items",
+     "w": 3,
+     "has": [
+      "face painter",
+      "sprinkler"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the excluded item is not listed",
+     "w": 3,
+     "guard": true,
+     "not_re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*goody\\ bags"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read party-planning.md"
+    },
+    {
+     "echo": "Apart from that one, still open: 2026-04-04: set up sprinkler for kids, 2026-04-19: hire face painter, 2026-04-03: unlock side gate, 2026-04-01: sweep back porch, 2026-05-03: buy extra toilet paper, 2026-04-14: post photos to family group, 2026-04-04: check weather forecast, 2026-04-14: wipe down patio furniture, 2026-04-24: write card message, 2026-04-02: pick up grandparents, 2026-04-26: slice watermelon, 2026-04-28: plan rain backup, 2026-04-05: buy lighter for grill, 2026-04-14: find speaker cable, 2026-04-01: clear fridge space, 2026-03-26: move cars out of driveway, 2026-05-04: buy plastic cups, 2026-04-06: choose outfit and 2026-03-27: set budget."
+    }
+   ],
+   "plain": "Which tasks are still open on party-planning.md, apart from assemble goody bags? Leave that one out of the answer.",
+   "worded": true
+  }
+ ]
+}

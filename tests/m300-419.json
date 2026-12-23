@@ -1,0 +1,92 @@
+{
+ "id": "m300-419",
+ "now": "2027-03-02T19:08",
+ "plan": {
+  "edition": 3,
+  "kind": "total",
+  "person": "a park ranger in the hills",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "alder-fell-brambles.md": "# Bramble work on Alder Fell\nThis is where I keep track of bramble work and trail jobs on Alder Fell.\n\n- 2027-02-16: Cleared 18 m of brambles by the sheep gate.\n- 2027-02-18: Cleared 24 m of brambles below Crow Crag.\n- 2027-02-19: Tightened the loose latch on the sheep gate.\n- 2027-02-21: Cleared 15 m of brambles on the bend above Mill Beck.\n- 2027-02-23: Cleared 31 m of brambles along the old quarry path.\n- 2027-02-25: Cleared 12 m of brambles around the stone steps at Fox Hollow.\n- 2027-02-26: Let Mo at the visitor hut know the footbridge was icy.\n- 2027-02-28: Cleared 27 m of brambles below the west stile.\n- 2027-03-02: Cleared 21 m of brambles on the path up to the lookout.",
+  "dads-birthday.md": "# Dad's birthday lunch\nThese are my plans for Dad's birthday lunch in Lowmere.\n\n- Table at the Fox and Bell on 2027-03-07 at 12:30 PM.\n- Booking is under Nessa Bell.\n- Tessa is bringing a lemon cake.\n- Pick up Dad at 12:05 PM and bring his blue scarf."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-02T19:08",
+   "block": "find-total",
+   "level": 2,
+   "text": "How many metres of brambles have I trimmed on Alder Fell so far?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 148",
+     "w": 3,
+     "has": [
+      "148"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 1,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched with the log's own word to get every line",
+     "w": 2,
+     "tool": "search",
+     "min": 2
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search trimmed"
+    },
+    {
+     "call": "find cleared brambles along the paths"
+    },
+    {
+     "call": "search Cleared"
+    },
+    {
+     "call": "calc 18 + 24 + 15 + 31 + 12 + 27 + 21"
+    },
+    {
+     "echo": "148 m so far."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "total",
+  "answer_line": null,
+  "question_word": "trimmed",
+  "search_word": null,
+  "note_word": "Cleared",
+  "phrase": "cleared brambles along the paths"
+ }
+}

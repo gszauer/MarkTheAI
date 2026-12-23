@@ -1,0 +1,197 @@
+{
+ "id": "m300-044",
+ "seed": 1751098271,
+ "now": "2026-03-30T15:13",
+ "plan": {
+  "trap": "none",
+  "voice": "second-language",
+  "start_files": 0,
+  "length": 120,
+  "n_steps": 3,
+  "actual_files": 0,
+  "trap_step": 1,
+  "topics": [
+   "weight"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-30T15:13",
+   "block": "small-talk",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "second-language",
+   "intent": "The user makes a passing remark about a rainbow over the rooftops. It is small talk. They ask for nothing, mention nothing they would want kept, and do not ask a question about their notes.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "Outside is so grey today, whole sky looks like wet wool. Then for one minute the sun came, and over the rooftops was a rainbow, very pretty.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Ha, I know what you mean."
+    }
+   ],
+   "plain": "Just noticing a rainbow over the rooftops.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-30T16:46",
+   "block": "make-table",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "second-language",
+   "intent": "The user wants to start tracking their weigh-ins by date (pounds). They have never written them down before. Today's reading is 188.2 lb. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    [
+     "188.2"
+    ]
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Never before I kept my weight anywhere, but from today I want to follow it day by day, in pounds. Today the scale showed 188.2 lb.",
+   "skills": [
+    "files",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a line holds today's date and the number",
+     "w": 3,
+     "has": [
+      "2026-03-30",
+      [
+       "188.2"
+      ]
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the reading",
+     "w": 1,
+     "has": [
+      "2026-03-30",
+      [
+       "188.2"
+      ]
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make weight-log.md",
+     "body": "# Weight log\nMy weight, logged each time I step on the scale.\n\n| Date | Pounds |\n|---|---|\n| 2026-03-30 | 188.2 |"
+    },
+    {
+     "echo": "Started weight-log.md with today's weigh-in: 2026-03-30, 188.2 lb."
+    }
+   ],
+   "plain": "Today's weigh-in came to 188.2 lb. I have never kept my weigh-ins anywhere, and from now on I will.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-30T16:58",
+   "block": "recall-detail",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "second-language",
+   "intent": "The user asks what the first thing was that they had the assistant write down today. They do not say what it was. They put it as having lost track, not as a direct question.",
+   "include": [
+    "first"
+   ],
+   "avoid": [
+    "188.2"
+   ],
+   "fixed": false,
+   "text": "I lost already the thread: what was the first thing I gave you today to keep, I cannot say anymore.",
+   "skills": [
+    "recall"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the first thing that was saved",
+     "w": 3,
+     "has": [
+      "188.2"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "The first thing you asked me to save today was: weigh-in of 188.2 lb."
+    }
+   ],
+   "plain": "I have lost track of the first thing I had you write down today.",
+   "worded": true
+  }
+ ]
+}

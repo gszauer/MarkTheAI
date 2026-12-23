@@ -1,0 +1,147 @@
+{
+ "id": "m300-087",
+ "seed": 2137938932,
+ "now": "2027-08-04T16:42",
+ "plan": {
+  "trap": "none",
+  "voice": "indirect-polite",
+  "start_files": 13,
+  "length": 3,
+  "n_steps": 1,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "car-reference",
+   "doctor-questions",
+   "exercise",
+   "expenses",
+   "home-reference",
+   "home-repairs",
+   "mood",
+   "packing",
+   "pets",
+   "tech-setup",
+   "trips",
+   "work-log"
+  ]
+ },
+ "files": {
+  "appointment-questions.md": "# Appointment questions\nWhat to ask at the next checkup.\n\n1. telehealth follow-up option\n2. calcium chews\n3. stretching routine\n4. constant thirst\n5. insurance pre-approval\n6. chapped lips all winter\n7. diet for high triglycerides\n8. standing desk advice\n9. trouble swallowing pills\n10. fish oil supplements\n11. ingrown hair bump\n12. safe exercise after sixty\n13. next appointment date\n14. step count goal",
+  "auto-expenses.md": "# Auto expenses\nWhat I spend on the car, by date.\n\n- 2027-07-19 5:20 PM: quick stop for gas, $825.50\n- 2027-07-20 11:50 AM: shop rags and hand cleaner, $776.00\n- 2027-07-20 5:55 PM: fill-up near the highway, $572.00\n- 2027-07-21 1:50 PM: fluids topped up at home, $640.00\n- 2027-07-23 12:10 PM: small part ordered online, $423.50\n- 2027-07-24 7:45 AM: ice scraper and air freshener, $139.50\n- 2027-07-24 2:25 PM: gas for the borrowed truck, $819.50\n- 2027-07-24 3:20 PM: gas on the reservation, $155.00\n- 2027-07-24 6:30 PM: fill-up near the highway, $869.00\n- 2027-07-26 9:30 PM: gas with the rewards discount, $712.50\n- 2027-07-27 8:55 PM: gas after the weekend drive, $899.50\n- 2027-07-29 9:25 AM: gas on the way to work, $471.50\n- 2027-07-30 6:55 PM: regular unleaded for a full tank, $175.50\n- 2027-08-01 6:10 PM: tank filled at the grocery station, $466.50\n- 2027-08-02 6:50 AM: fill-up at night, $776.00\n- 2027-08-02 8:15 PM: coin vacuum at the station, $16.00\n- 2027-08-03 7:50 AM: full tank for the week, $503.50\n- 2027-08-03 5:40 PM: gas at the warehouse club, $502.00",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2027-07-28 3:45 PM: meetings most of the afternoon\n- 2027-07-29 12:05 PM: meetings most of the afternoon\n- 2027-07-29 5:45 PM: team meeting\n- 2027-07-30 11:45 AM: morning standup and follow-ups\n- 2027-07-31 8:20 AM: questions from the crew\n- 2027-08-01 8:55 AM: project check-in\n- 2027-08-01 9:10 AM: to-do list triage\n- 2027-08-01 2:50 PM: email catch-up\n- 2027-08-03 6:25 PM: general shop work",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\nLaptop lid: Closing it puts the machine to sleep\nMap app: Avoids tolls by default\nLabel maker: Top desk drawer, uses half-inch tape",
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\n**Rear defrost**\nShuts off after fifteen minutes\n\n**Seat memory**\nPosition one is mine\n\n**Umbrella**\nUnder the passenger seat\n\n**License plate frame**\nPlain black\n\n**Dog hammock**\nHooks to the headrests\n\n**Cup holder insert**\nRemoves for cleaning\n\n**Wax**\nTwice a year\n\n**Trailer wiring**\nFour-pin flat connector\n\n**Reusable bags**\nCargo area, left side\n\n**Air freshener**\nNone, gives me a headache\n\n**Heated seats**\nLow setting only\n\n**Bumper sticker**\nOnly the park pass decal\n\n**Tire gauge**\nGlove compartment\n\n**Dome light**\nMiddle position\n\n**Radio presets**\nPublic station on one, classic country on two\n\n**Charging cable**\nConsole bin\n\n**Mirror tilt**\nDips in reverse\n\n**Child locks**\nOff since the kids got older\n\n**Flashlight**\nConsole bin\n\n**Cruise control**\nStalk on the right\n\n**Car wash**\nTouchless only, monthly\n\n**Paper towels**\nCargo area\n\n**Garage clearance**\nFits only without the cargo box",
+  "house-projects.md": "# House projects\nRepair jobs waiting to be done at home.\n\n- [x] trim tree branch over roof\n- [ ] tighten loose chair screws\n- [ ] paint over water stain on ceiling\n- [x] hang new curtain rod in den\n- [ ] reglue loose wallpaper seam\n- [x] replace flashlight batteries\n- [ ] replace porch swing chain\n- [ ] pressure wash walkway\n- [ ] rehang fallen pantry shelf\n- [ ] restock spare fuses\n- [ ] clean patio furniture\n- [ ] replace broken toilet paper holder\n- [ ] clean ceiling vents\n- [ ] wipe down stove knobs\n- [x] fix loose shelf bracket in pantry\n- [ ] anchor bookshelf to wall",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\nSpare furnace filters: Stacked beside the water heater\nTax records: Desk, right side drawer\nBoard games: Living room cabinet\nExtra blankets: Chest at the foot of the guest bed\nLuggage: Attic, far end\nSpare keys for the car: Hook by the fridge\nCamping gear: Basement shelves, clear totes\nCard table: Behind the couch\nGrill propane: Spare tank beside the shed\nTrash bags: Under the kitchen sink\nWrapping paper: Under the guest bed\nVacuum bags: Type C, hall closet\nBird seed: Metal can in the garage\nHoliday decorations: Attic, red totes on the right\nStamps and envelopes: Kitchen desk organizer\nDog leash: Entryway bench\nSewing kit: Hall closet, shoebox on the shelf\nFolding chairs: Garage, hanging on the back wall\nUmbrellas: Stand by the front door\nPotting soil: Shed floor\nCooler: Garage shelf above the bikes",
+  "how-i-feel.md": "# How I feel\nRunning record of my mood.\n\n- 2027-07-27 12:00 PM: bit low this morning\n- 2027-07-27 10:05 PM: low energy\n- 2027-07-28 9:30 AM: slightly better\n- 2027-07-30 11:00 AM: somewhat tired but otherwise fine\n- 2027-07-30 2:00 PM: fine ordinary day\n- 2027-07-30 6:25 PM: mostly fine\n- 2027-07-30 7:25 PM: meh\n- 2027-08-01 2:10 PM: good mood most of the day\n- 2027-08-01 3:30 PM: slightly better\n- 2027-08-03 6:45 AM: not great but not terrible\n- 2027-08-03 10:25 PM: good afternoon and flat evening",
+  "pets.md": "# Pets\nCare details for each of my pets.\n\n- Sparrow\n  - Last checkup: 2026-12-02\n  - Sitter: babysitter\n  - Kind: betta fish\n  - Birthday: April 3\n- Radar\n  - Food: fresh-cooked beef delivery\n  - Sitter: former roommate\n  - Vet: Sunflower Veterinary Co-op\n  - Birthday: October 5\n- Socks\n  - Kind: cockatiel\n  - Last checkup: 2027-06-16\n  - Food: orchard grass and parsley\n- Wasabi\n  - Sitter: nurse from the night shift\n  - Food: weight management kibble\n  - Age: 10\n  - Kind: beagle mix\n- Midnight\n  - Sitter: sister who lives nearby\n  - Last checkup: 2025-11-15\n  - Vet: Dr. Castellanos downtown\n  - Food: dental care biscuits\n- Nutmeg\n  - Birthday: December 27\n  - Favorite spot: bathroom sink\n  - Sitter: landlord's daughter\n- Pancake\n  - Kind: blue heeler\n  - Vet: Dr. Abernathy near the fairgrounds\n  - Sitter: mother-in-law",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n- 2027-07-20 9:40 AM: odds and ends from the drugstore\n- 2027-07-20 12:00 PM: souvenir magnet\n- 2027-07-20 4:20 PM: new phone case\n- 2027-07-21 11:30 AM: few things at the dollar store\n- 2027-07-21 12:55 PM: dinner out with the check split\n- 2027-07-22 10:25 PM: lunch out with coworkers\n- 2027-07-23 3:30 PM: dinner out with the check split\n- 2027-07-25 1:50 PM: lunch out with coworkers\n- 2027-07-25 3:45 PM: magazine at the checkout\n- 2027-07-26 8:55 AM: bottled water for the game\n- 2027-07-28 10:35 PM: donuts for the crew\n- 2027-07-30 8:10 AM: reusable water bottle\n- 2027-07-30 3:50 PM: smoothie after the gym\n- 2027-07-30 6:10 PM: ice cream for the kids\n- 2027-07-31 11:55 AM: snack from the vending machine\n- 2027-08-01 7:15 AM: reusable water bottle\n- 2027-08-01 9:10 AM: kitchen odds and ends\n- 2027-08-01 2:35 PM: milk and bread run\n- 2027-08-02 6:15 AM: soup and salad lunch\n- 2027-08-02 6:15 AM: lunch out with coworkers\n- 2027-08-02 4:25 PM: soup and salad lunch\n- 2027-08-02 5:50 PM: wool hat and gloves\n- 2027-08-03 6:25 AM: bottled water for the game",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n1. pain reliever\n2. duct tape\n3. safety pins\n4. picnic blanket\n5. flying disc\n6. t-shirts\n7. reusable tote\n8. clothesline",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n- summer houseboat week on Lake Powell\n  - Must do: ranger talk at the amphitheater\n  - Leaves: January 28\n- April cherry blossom trip to Washington\n  - Traveling with: whole extended family\n  - Leaves: January 16\n  - Must do: live blues on the corner\n  - Lodging phone: 555-0125\n- May volunteer build in Appalachia\n  - Don't forget: beach umbrella\n  - Traveling with: quilting guild\n  - Nights: 4\n- Eid visit to Dearborn\n  - Traveling with: daughter\n  - Staying at: hunting camp bunkhouse\n  - Getting there: two-day drive with a stop in Amarillo\n  - Nights: 7",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-07-24 | upper body session at the gym | 55 |\n| 2027-07-24 | lower body session at the gym | 15 |\n| 2027-07-25 | two walks with the dog | 60 |\n| 2027-07-26 | group fitness class | 35 |\n| 2027-07-28 | stroll on the beach | 115 |\n| 2027-07-28 | game of catch in the yard | 120 |\n| 2027-07-28 | workout video in the living room | 105 |\n| 2027-07-28 | walk around the lake | 60 |\n| 2027-07-28 | deep stretch before bed | 65 |\n| 2027-07-28 | family bike ride | 20 |\n| 2027-07-28 | stroll on the beach | 80 |\n| 2027-07-28 | stroll on the beach | 25 |\n| 2027-07-30 | posture exercises at the desk | 20 |\n| 2027-07-30 | easy walk on the lunch break | 35 |\n| 2027-07-30 | stairs all day at work | 55 |\n| 2027-07-31 | gentle movement class | 70 |\n| 2027-08-01 | game of catch in the yard | 35 |\n| 2027-08-02 | moving boxes all afternoon | 65 |\n| 2027-08-03 | stroll on the beach | 35 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-04T16:42",
+   "block": "update-fact",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "indirect-polite",
+   "intent": "A fact about May volunteer build in Appalachia has changed: Nights is now 6. It was 4. The old value is out of date and should be replaced, not kept. May volunteer build in Appalachia is a trip in the file travel-log.md.",
+   "include": [
+    "May volunteer build in Appalachia",
+    "6",
+    "travel-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "If it's not too much trouble, would you kindly update the May volunteer build in Appalachia in travel-log.md so that the nights read 6 rather than the 4 that's there now? I'd be most grateful.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "May volunteer build in Appalachia: Nights now shows the new value",
+     "w": 3,
+     "file": "travel-log.md",
+     "heading": [
+      "Appalachia"
+     ],
+     "has": [
+      "Nights",
+      "6"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "in_section",
+     "desc": "the old value is gone, not kept beside the new one",
+     "w": 2,
+     "guard": true,
+     "file": "travel-log.md",
+     "heading": [
+      "Appalachia"
+     ],
+     "has": [
+      "Nights",
+      "4"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of travel-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "travel-log.md",
+     "drop": [
+      [
+       "Nights",
+       "4"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "travel-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read travel-log.md 15-15"
+    },
+    {
+     "call": "replace travel-log.md 15-15",
+     "body": "  - Nights: 6"
+    },
+    {
+     "echo": "Updated in your travel log: May volunteer build in Appalachia: Nights is now 6."
+    }
+   ],
+   "plain": "Something changed for May volunteer build in Appalachia in travel-log.md: nights is now 6.",
+   "worded": true
+  }
+ ]
+}

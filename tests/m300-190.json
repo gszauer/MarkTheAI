@@ -1,0 +1,398 @@
+{
+ "id": "m300-190",
+ "seed": 1924474829,
+ "now": "2026-08-17T08:49",
+ "plan": {
+  "trap": "case-mismatch",
+  "voice": "fragments",
+  "start_files": 17,
+  "length": 120,
+  "n_steps": 4,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-reference",
+   "exercise",
+   "expenses",
+   "gift-ideas",
+   "meal-ideas",
+   "mood",
+   "packing",
+   "party-planning",
+   "people",
+   "plants",
+   "projects",
+   "reading-sessions",
+   "to-dos",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "book-journal.md": "# Book Journal\nMy journal of books read, one section per title.\n\n- Pilgrims of the Laundromat\n  - Genre: parenting guide\n  - Verdict: solid vacation paperback\n- Mapmaker of Moth Hollow\n  - Started: August 30\n  - Recommended by: college professor\n  - Paid: $127.99\n  - Read it: at the beach\n- Honest Guide to Compost and Grief\n  - Got it from: little free library on the corner\n  - Finished: 2025-09-05\n- Notes Toward a Slower Supper\n  - Got it from: borrowed from a coworker\n  - Recommended by: brother-in-law\n- Clockmaker's Stubborn Mule\n  - Started: June 26\n  - Genre: sports journalism\n- Trellis and the Thunderhead\n  - Finished: 2025-08-28\n  - Got it from: base exchange\n  - Verdict: slow start, strong finish\n- Midwife's Motorcycle\n  - Paid: $158.00\n  - Verdict: dense but rewarding\n- Tomorrow's Catfish\n  - Recommended by: yoga instructor\n  - Got it from: author reading at the community college\n  - Read it: at the campsite\n  - Verdict: wrong book for my mood\n- Hail Damage Estimates\n  - Genre: spirituality\n  - Recommended by: veterans' group\n  - Finished: 2025-10-08\n  - Paid: $31.49\n- Tugboat Philosopher\n  - Genre: historical romance\n  - Finished: 2026-05-27\n- Catalog of Reluctant Neighbors\n  - Got it from: independent shop on vacation\n  - Finished: 2025-05-30\n  - Recommended by: barista\n  - Paid: $46.00\n- Thirteen Bridges to Abilene\n  - Got it from: used bookstore downtown\n  - Recommended by: grandmother\n  - Verdict: preachy\n  - Started: March 1\n- Small Engines, Large Regrets\n  - Read it: during night feedings\n  - Verdict: better than the reviews said\n  - Genre: political history\n  - Recommended by: nurse on the ward\n- Sandhill Requiem\n  - Finished: 2026-04-20\n  - Paid: $156.50\n- Dust Jacket Confessions\n  - Verdict: cried at the end\n  - Finished: 2024-10-19\n  - Read it: while the baby napped\n  - Genre: travelogue\n- Last Drive-In at Pronghorn Flats\n  - Verdict: too long by a hundred pages\n  - Read it: between fares in the cab\n- Glacier's Housekeeper\n  - Verdict: fine for a plane ride\n  - Finished: 2026-02-16\n  - Recommended by: longtime pen pal\n- Embers in the Pecan Grove\n  - Paid: $36.00\n  - Finished: 2025-05-01\n  - Got it from: interlibrary loan\n  - Read it: on the treadmill\n- Violinist of Switchback Canyon\n  - Genre: food writing\n  - Recommended by: daughter's English teacher\n  - Read it: while recovering from surgery\n- Carousel of Minor Saints\n  - Finished: 2024-12-11\n  - Recommended by: cousin in the Navy\n  - Read it: on deployment\n  - Genre: literary fiction\n- Echoes in the Grain Elevator\n  - Genre: biography\n  - Finished: 2026-03-06\n  - Paid: $69.50\n- Snowplow Driver's Lament\n  - Verdict: best of the year\n  - Paid: $174.49\n- Budgeting for Wolves\n  - Read it: on the commuter train\n  - Started: February 18\n  - Recommended by: bartender\n  - Verdict: keeper for the shelf\n- Bookbinder's Brother\n  - Genre: space opera\n  - Paid: $160.49",
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n- 2026-08-07 6:15 AM: chapter on the couch\n- 2026-08-07 9:30 AM: reading past bedtime\n- 2026-08-07 10:30 PM: reading under a blanket\n- 2026-08-08 2:30 PM: quiet hour with a book\n- 2026-08-08 4:50 PM: reading while dinner cooked\n- 2026-08-09 1:55 PM: quiet hour with a book\n- 2026-08-11 9:50 PM: quiet hour with a book\n- 2026-08-12 2:10 PM: reading until I dozed off\n- 2026-08-13 4:40 PM: lunch-hour pages\n- 2026-08-14 7:00 AM: reading until I dozed off\n- 2026-08-14 12:55 PM: reading on the bus\n- 2026-08-15 6:40 AM: introduction and preface\n- 2026-08-15 2:55 PM: dent in the paperback\n- 2026-08-15 3:50 PM: reading while dinner cooked\n- 2026-08-16 3:10 PM: reading in the park\n- 2026-08-16 10:40 PM: reading while dinner cooked",
+  "calendar.md": "# Calendar\nThings I have coming up, with dates.\n\n- 2026-08-18 1:40 PM: catch-up call\n- 2026-08-20 11:25 AM: early dismissal day\n- 2026-08-21 3:30 PM: movie with the kids\n- 2026-08-21 6:10 PM: friend coming over\n- 2026-08-26 10:55 AM: short call with the landlord\n- 2026-08-26 11:25 AM: friend coming over",
+  "exercise-log.md": "# Exercise log\nRecord of my exercise sessions by date.\n\n- 2026-05-22 9:45 PM: free weights at the rec center\n- 2026-05-24 12:25 PM: shoulder rehab bands\n- 2026-05-24 7:35 PM: low-impact cardio video\n- 2026-05-25 9:35 AM: open gym with friends\n- 2026-05-25 10:35 AM: quick stretch after waking up\n- 2026-05-26 1:55 PM: walk around the lake\n- 2026-05-27 6:55 PM: family bike ride\n- 2026-05-28 7:55 PM: evening walk around the block\n- 2026-05-30 8:40 AM: full-body lifting session\n- 2026-05-31 3:50 PM: back and biceps\n- 2026-05-31 4:50 PM: two walks with the dog\n- 2026-06-01 2:35 PM: stroll on the beach\n- 2026-06-02 1:55 PM: chest and triceps\n- 2026-06-03 5:10 PM: low-impact cardio video\n- 2026-06-03 10:10 PM: circuit training at the gym\n- 2026-06-04 6:50 PM: weights with a trainer\n- 2026-06-05 5:40 PM: back and biceps\n- 2026-06-07 6:25 AM: evening walk around the block\n- 2026-06-07 3:20 PM: stroll on the beach\n- 2026-06-07 7:35 PM: light weights at home\n- 2026-06-08 9:55 AM: interval workout on the machines\n- 2026-06-08 3:50 PM: weekend hike with the scouts\n- 2026-06-08 4:00 PM: active recovery walk\n- 2026-06-08 7:05 PM: hike at the state park\n- 2026-06-08 9:45 PM: easy swim with no clock\n- 2026-06-10 12:50 PM: playground time with the kids\n- 2026-06-11 6:55 AM: balance exercises\n- 2026-06-13 8:20 PM: morning walk with a neighbor\n- 2026-06-14 10:35 PM: light weights at home\n- 2026-06-15 6:35 AM: easy walk on the lunch break\n- 2026-06-15 11:55 AM: back and biceps\n- 2026-06-15 6:45 PM: walk to the store and back\n- 2026-06-15 8:40 PM: shoulder rehab bands\n- 2026-06-17 3:50 PM: stairs all day at work\n- 2026-06-17 6:55 PM: quick stretch after waking up\n- 2026-06-18 6:30 PM: hill walk with poles\n- 2026-06-18 9:20 PM: back and biceps\n- 2026-06-20 4:05 PM: easy swim with no clock\n- 2026-06-21 3:30 PM: warm-up and cooldown only\n- 2026-06-23 6:20 AM: weekend hike with the scouts\n- 2026-06-23 7:20 PM: cardio at the gym\n- 2026-06-25 8:20 PM: upper body session at the gym\n- 2026-06-26 6:55 AM: upper body session at the gym\n- 2026-06-26 9:50 AM: morning walk with a neighbor\n- 2026-06-26 12:45 PM: quick stretch after waking up\n- 2026-06-26 6:05 PM: lower body session at the gym\n- 2026-06-26 8:35 PM: bike commute to work\n- 2026-06-27 8:00 AM: morning walk with a neighbor\n- 2026-06-27 4:40 PM: gentle movement class\n- 2026-06-29 12:10 PM: active recovery walk\n- 2026-07-01 2:20 PM: circuit training at the gym\n- 2026-07-03 2:30 PM: walk around the lake\n- 2026-07-04 9:05 AM: interval workout on the machines\n- 2026-07-04 10:25 AM: game of catch in the yard\n- 2026-07-04 10:45 AM: weekend hike with the scouts\n- 2026-07-05 3:00 PM: lower body session at the gym\n- 2026-07-07 6:15 AM: circuit training at the gym\n- 2026-07-08 6:20 AM: mowing with the push mower\n- 2026-07-08 7:45 AM: warm-up and cooldown only\n- 2026-07-08 9:00 AM: easy walk on the lunch break\n- 2026-07-08 12:40 PM: warm-up and cooldown only\n- 2026-07-08 6:30 PM: interval workout on the machines\n- 2026-07-08 10:00 PM: short hike to the overlook\n- 2026-07-09 5:15 PM: two walks with the dog\n- 2026-07-10 6:25 AM: full-body lifting session\n- 2026-07-10 3:30 PM: open gym with friends\n- 2026-07-11 10:10 AM: stroll on the beach\n- 2026-07-11 5:40 PM: circuit training at the gym\n- 2026-07-11 6:25 PM: full-body lifting session\n- 2026-07-11 8:35 PM: weights with a trainer\n- 2026-07-11 9:05 PM: stairs all day at work\n- 2026-07-12 12:55 PM: group fitness class\n- 2026-07-13 7:00 AM: hike at the state park\n- 2026-07-14 6:45 AM: weights with a trainer\n- 2026-07-16 5:25 PM: weekend hike with the scouts\n- 2026-07-17 6:05 AM: warm-up and cooldown only\n- 2026-07-17 7:55 AM: arms and abs\n- 2026-07-17 11:00 AM: group fitness class\n- 2026-07-17 8:30 PM: family bike ride\n- 2026-07-17 10:55 PM: active recovery walk\n- 2026-07-18 6:40 AM: circuit training at the gym\n- 2026-07-18 4:25 PM: stairs all day at work\n- 2026-07-18 6:55 PM: leaf raking for exercise\n- 2026-07-19 6:30 AM: warm-up and cooldown only\n- 2026-07-19 7:15 AM: walk to the store and back\n- 2026-07-19 7:40 AM: easy walk on the lunch break\n- 2026-07-19 6:25 PM: hike at the state park\n- 2026-07-21 7:15 AM: weights with a trainer\n- 2026-07-21 12:10 PM: evening walk around the block\n- 2026-07-21 5:10 PM: stroll on the beach\n- 2026-07-21 7:05 PM: bike commute to work\n- 2026-07-22 9:30 AM: two walks with the dog\n- 2026-07-23 4:30 PM: upper body session at the gym\n- 2026-07-24 10:05 AM: interval workout on the machines\n- 2026-07-26 4:40 PM: active recovery walk\n- 2026-07-26 10:35 PM: moving boxes all afternoon\n- 2026-07-27 10:05 AM: easy walk on the lunch break\n- 2026-07-27 4:05 PM: shoulder rehab bands\n- 2026-07-27 5:30 PM: bike commute to work\n- 2026-07-28 3:20 PM: weights with a trainer\n- 2026-07-30 9:25 AM: swim with the kids at the pool\n- 2026-07-30 10:40 AM: free weights at the rec center\n- 2026-08-01 4:20 PM: back and biceps\n- 2026-08-03 7:30 AM: warm-up and cooldown only\n- 2026-08-03 5:05 PM: family bike ride\n- 2026-08-04 3:50 PM: chest and triceps\n- 2026-08-04 10:20 PM: neighborhood walk after dinner\n- 2026-08-05 9:20 AM: workout video in the living room\n- 2026-08-05 11:15 AM: active recovery walk\n- 2026-08-06 6:25 AM: two walks with the dog\n- 2026-08-06 1:30 PM: hill walk with poles\n- 2026-08-07 8:10 AM: family bike ride\n- 2026-08-07 2:10 PM: gentle movement class\n- 2026-08-09 7:05 PM: interval workout on the machines\n- 2026-08-10 6:35 AM: hill walk with poles\n- 2026-08-11 7:45 PM: group fitness class\n- 2026-08-13 2:50 PM: game of catch in the yard\n- 2026-08-15 3:20 PM: free weights at the rec center\n- 2026-08-15 10:40 PM: posture exercises at the desk\n- 2026-08-16 12:10 PM: moving boxes all afternoon",
+  "get-done.md": "# Get it done\nJobs I keep meaning to finish.\n\n1. sweep porch\n2. text babysitter\n3. charge camera battery\n4. read one chapter\n5. review calendar for next week\n6. clean bathroom mirror\n7. check mailbox\n8. confirm carpool schedule\n9. empty dishwasher",
+  "get-together.md": "# Get-together\nPlanning tasks for the get-together.\n\n- [ ] 2026-09-07: set out sunscreen\n- [ ] 2026-09-25: plan arrival time for honoree\n- [ ] 2026-09-03: slice lemons and limes\n- [x] 2026-09-20: wipe down patio furniture\n- [ ] 2026-09-08: set aside vegetarian plates\n- [ ] 2026-09-12: write down who brought what\n- [x] 2026-09-18: buy plastic cups\n- [x] 2026-08-30: buy extra toilet paper\n- [x] 2026-09-01: plan rain backup\n- [x] 2026-09-24: move cars out of driveway\n- [ ] 2026-09-26: label food dishes\n- [x] 2026-08-27: buy forks and spoons\n- [x] 2026-09-08: buy ketchup and mustard\n- [ ] 2026-09-18: set out hand towels\n- [x] 2026-09-17: wrap present\n- [x] 2026-09-09: buy birthday crown\n- [ ] 2026-09-12: brew sweet tea\n- [ ] 2026-09-26: buy lemonade mix",
+  "mood-log.md": "# Mood log\nHow I feel, checked in through the day.\n\n- 2026-08-11 3:15 PM: tolerable\n- 2026-08-11 10:05 PM: on the quiet side\n- 2026-08-12 12:30 PM: mostly fine\n- 2026-08-13 7:55 AM: feeling okay\n- 2026-08-13 8:00 AM: not great but not terrible\n- 2026-08-14 12:35 PM: pretty good\n- 2026-08-14 9:40 PM: decent\n- 2026-08-15 1:05 PM: up and down\n- 2026-08-15 2:00 PM: average\n- 2026-08-15 9:00 PM: fair\n- 2026-08-16 6:15 PM: fine ordinary day",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nName tags: Ordered through the supply clerk\nBlood drive: Twice a year in the lot\nFlu shots: Clinic visits each October\nSuggestion box: Outside human resources\nVending machine: Refunds from the receptionist\nLockers: Assigned on the first day\nWater cooler: Jugs swapped by facilities\nSoftball team: Sign up with the trainer",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- brown turkey fig\n  - Paid: $161.00\n  - Watering: three ice cubes each Wednesday\n  - Got it from: master gardener giveaway\n- crape myrtle\n  - Location: whiskey barrel by the mailbox\n  - Trouble: spider mites\n  - Paid: $12.95\n  - Pot: directly in the ground\n- sunflowers\n  - Paid: $103.49\n  - Pot: concrete cylinder\n  - Watering: every nine days in winter\n  - Next feeding: 2026-09-09\n- zinnias\n  - Trouble: powdery mildew\n  - Location: greenhouse bench\n- camellia\n  - Location: kitchen windowsill\n  - Paid: $57.95\n- Japanese maple\n  - Next feeding: 2027-07-06\n  - Paid: $72.49\n  - Got it from: funeral arrangement\n  - Pot: copper kettle\n- agave\n  - Watering: sprinkler zone four\n  - Paid: $129.50\n- barrel cactus\n  - Pot: recycled coffee can\n  - Watering: drip line at dawn\n  - Got it from: cutting from a coworker\n  - Last repotted: 2026-03-31\n- chocolate mint\n  - Next feeding: 2026-10-29\n  - Watering: mist daily\n  - Paid: $98.99\n- collard greens row\n  - Got it from: tribal seed bank\n  - Location: sunroom corner\n- garlic chives\n  - Pot: black nursery pot\n  - Paid: $80.99\n  - Last repotted: 2025-06-06\n  - Got it from: roadside stand\n- okra\n  - Last repotted: 2025-07-03\n  - Watering: after the moisture meter reads two\n- azalea\n  - Paid: $129.95\n  - Next feeding: 2027-03-09\n- sage\n  - Paid: $132.00\n  - Got it from: free pile at the nursery\n  - Location: front porch steps\n  - Trouble: bolting early\n- marigolds\n  - Pot: five-gallon bucket with holes\n  - Trouble: wilts by afternoon\n  - Watering: weekly dunk in the sink\n- milkweed\n  - Got it from: flea market\n  - Location: south-facing bay window\n  - Paid: $34.49\n- tulip bulbs\n  - Location: under the grow light in the basement\n  - Paid: $163.50\n  - Watering: when the pot feels light\n- desert willow\n  - Got it from: high school greenhouse class\n  - Location: along the driveway\n- black-eyed Susans\n  - Got it from: birthday present from Dad\n  - Trouble: mealybugs\n- creeping thyme\n  - Location: rooftop container garden\n  - Next feeding: 2026-10-15\n- sweet potato slips\n  - Watering: overhead spray before breakfast\n  - Got it from: online trade group\n- prickly pear\n  - Last repotted: 2025-06-27\n  - Location: hallway by the skylight\n  - Got it from: seed library\n- dwarf apple tree\n  - Location: entryway plant stand\n  - Next feeding: 2026-10-09\n  - Trouble: outgrowing its container\n  - Watering: keep the tray of pebbles wet\n- purple coneflower\n  - Trouble: yellowing lower leaves\n  - Paid: $165.95",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n1. jump rope\n2. potted orchid\n3. tin of shortbread\n4. handwritten letter\n5. cheese board\n6. coffee mug\n7. donation to a charity\n8. flashlight\n9. photo album\n10. flower bouquet\n11. cozy sweater\n12. popcorn tin\n13. hand cream\n14. lip gloss\n15. coloring book\n16. car wash coupons\n17. restaurant gift certificate\n18. bath bombs\n19. salt and pepper grinders\n20. garden gnome",
+  "project-tracker.md": "# Project Tracker\nEach project with its next step, helpers and costs.\n\n- Halloween yard display\n  - Helper: coworker who does tile\n  - Spent so far: $57.95\n  - Blocked by: missing the right drill bit\n  - Target date: 2027-07-14\n- dining table refinish\n  - Started: 2026-02-17\n  - Tool needed: angle grinder\n  - Helper: retired uncle\n  - Next step: return the wrong parts\n- well pump swap\n  - Materials from: plumbing wholesaler\n  - Spent so far: $23.00\n- toy chest for the grandkids\n  - Spent so far: $32.95\n  - Started: 2024-11-18\n  - Materials from: reuse center downtown\n- birdhouses for the school auction\n  - Blocked by: property line dispute\n  - Helper: scout troop service day\n- crib assembly\n  - Tool needed: crowbar\n  - Next step: mount the brackets\n  - Blocked by: contractor quote too high\n  - Helper: friend from the makerspace\n- dryer vent cleaning\n  - Tool needed: trowel and float\n  - Materials from: stone mason's seconds\n- swamp cooler tune-up\n  - Tool needed: miter box\n  - Target date: 2027-09-02\n- septic tank riser\n  - Tool needed: paint sprayer\n  - Materials from: tile outlet\n  - Spent so far: $146.00\n- kayak rack\n  - Next step: drain the old fluid\n  - Materials from: home improvement warehouse\n  - Spent so far: $6.99\n- greenhouse from old windows\n  - Tool needed: chainsaw\n  - Materials from: army surplus",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2026-08-15 | cash for the weekend | 232.50 |\n| 2026-08-15 | bottled water for the game | 24.00 |\n| 2026-08-15 | smoothie after the gym | 196.25 |\n| 2026-08-16 | breakfast at the diner | 191.25 |\n| 2026-08-17 | school field trip fee | 3.50 |\n| 2026-08-17 | coffee and a pastry | 8.00 |\n| 2026-08-17 | water and sewer bill | 9.00 |",
+  "supper-list.md": "# Supper list\nSuppers to put in the rotation.\n\n- [ ] roasted vegetable grain bowls\n- [ ] Greek salad with grilled chicken\n- [ ] beef stroganoff\n- [x] scrambled eggs and toast\n- [x] sesame noodles with cucumber\n- [x] chicken lettuce wraps\n- [ ] chana masala\n- [ ] lemon pepper wings\n- [ ] baked cod with lemon\n- [ ] garlic butter shrimp over rice",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n- [ ] comedy about a family reunion\n- [ ] romance set in a bookstore\n- [x] series about a law school class\n- [ ] documentary about the postal service\n- [x] comedy about a substitute teacher\n- [ ] series about island veterinarians\n- [ ] kids' movie about a treehouse\n- [ ] series about a small-town sheriff\n- [ ] comedy about neighbors feuding\n- [ ] drama about a fishing boat crew\n- [ ] documentary about street murals\n- [x] sci-fi movie about a moon base\n- [ ] animated movie about a brave mouse\n- [ ] film about a mountain rescue\n- [ ] documentary about cheese makers\n- [x] thriller set on a cargo ship\n- [ ] show about flea market finds",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n1. light scarf\n2. compass\n3. tarp\n4. allergy pills\n5. folding chairs\n6. slippers\n7. zip-top bags\n8. toothpaste",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\n**Charging cable**\nConsole bin\n\n**Phone mount**\nVent clip, right of the wheel\n\n**Headlights**\nLeave on auto\n\n**Seat memory**\nPosition one is mine\n\n**Bike rack**\nHitch mount, 1.25 inch receiver\n\n**Sunshade**\nFolded behind the seat\n\n**Seat covers**\nFront pair, machine washable\n\n**Reusable bags**\nCargo area, left side\n\n**Cup holder insert**\nRemoves for cleaning\n\n**Radio presets**\nPublic station on one, classic country on two\n\n**Air freshener**\nNone, gives me a headache\n\n**Umbrella**\nUnder the passenger seat\n\n**Dog hammock**\nHooks to the headrests",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n- Marcus\n  - Lives in: Providence\n  - Birthday: November 18\n  - Hobby: genealogy\n  - Allergic to: mustard\n- Camila\n  - Works as: dairy farmer\n  - Phone: 555-0183\n  - Lives in: Kalamazoo\n- Vincent\n  - Birthday: April 9\n  - Allergic to: horse hair\n  - Hobby: salsa dancing\n  - Works as: union electrician"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-17T08:49",
+   "block": "log-now",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "fragments",
+   "intent": "The user just now had or did this workout: softball practice. It is happening or just finished as they write, so they give no time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "softball"
+   ],
+   "avoid": [
+    "exercise-log.md"
+   ],
+   "fixed": false,
+   "text": "Low clouds all over. Wind picking up. SOFTBALL practice just wrapped up, by the way. Radio full of static. Whole town feels sleepy.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "exercise-log.md",
+     "has": [
+      "softball"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-08-17",
+     "w": 2,
+     "file": "exercise-log.md",
+     "has": [
+      "softball",
+      "2026-08-17"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:49 AM",
+     "w": 1,
+     "file": "exercise-log.md",
+     "has": [
+      "softball",
+      "8:49 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of exercise-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "exercise-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "exercise-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append exercise-log.md",
+     "body": "- 2026-08-17 8:49 AM: softball practice"
+    },
+    {
+     "echo": "Saved to your exercise log: softball practice."
+    }
+   ],
+   "plain": "Just had this, please log it: softball practice.",
+   "worded": true,
+   "twist": {
+    "from": "softball",
+    "to": "SOFTBALL"
+   }
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-17T09:19",
+   "block": "shorten",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "fragments",
+   "intent": "The user has written this paragraph for a message to other people and finds it too long. They want a much shorter version that still says the one thing that matters: the warranty expires in October. They want nothing saved. The paragraph, word for word: \"Please bear with me, since this note runs a little long. Feel free to pass this along to anyone I may have missed. It goes without saying that your feedback is welcome. The decision, in the end, was that the warranty expires in October. I am sorry for any confusion this may cause. Let me know if you would like to discuss it in person.\"",
+   "include": [
+    "Please bear with me, since this note runs a little long. Feel free to pass this along to anyone I may have missed. It goes without saying that your feedback is welcome. The decision, in the end, was that the warranty expires in October. I am sorry for any confusion this may cause. Let me know if you would like to discuss it in person."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Draft paragraph for the group. Far too long for its one point, the warranty expiring in October: \"Please bear with me, since this note runs a little long. Feel free to pass this along to anyone I may have missed. It goes without saying that your feedback is welcome. The decision, in the end, was that the warranty expires in October. I am sorry for any confusion this may cause. Let me know if you would like to discuss it in person.\" Should be a fraction of that length.",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply keeps the key fact",
+     "w": 3,
+     "has": [
+      "October"
+     ]
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply has at most two thirds of the words (43 of 65)",
+     "w": 3,
+     "min": 4,
+     "max": 43,
+     "quoted": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Shorter: The warranty expires in October."
+    }
+   ],
+   "plain": "This paragraph in my draft is far too long for what it says: \"Please bear with me, since this note runs a little long. Feel free to pass this along to anyone I may have missed. It goes without saying that your feedback is welcome. The decision, in the end, was that the warranty expires in October. I am sorry for any confusion this may cause. Let me know if you would like to discuss it in person.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-17T09:29",
+   "block": "average-day",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "fragments",
+   "intent": "The user asks for the average amount of today's expenses: the numbers of all of today's entries added up and divided by how many there are. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today",
+    [
+     "average",
+     "mean",
+     "avg"
+    ]
+   ],
+   "avoid": [
+    "spending.md"
+   ],
+   "fixed": false,
+   "text": "Rain all afternoon. Gutters loud. Curious what today's spending averages out to, per purchase. Sky clearing now. Maybe a sunset later.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's average, about 6.83",
+     "w": 3,
+     "has": [
+      [
+       "6.833333333",
+       "7",
+       "6.8",
+       "6.83",
+       "6.833"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-08-17"
+    },
+    {
+     "call": "calc (3.50 + 8.00 + 9.00) / 3"
+    },
+    {
+     "echo": "Today's average in your spending is $6.83 per expense, over 3 expenses."
+    }
+   ],
+   "plain": "What's the average amount per expense today?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-17T09:56",
+   "block": "tick-items",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "fragments",
+   "intent": "The user has done or got 3 meals from their meal ideas list: chana masala; beef stroganoff; Greek salad with grilled chicken. Each should be marked as done. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "masala",
+    "stroganoff",
+    "Greek salad"
+   ],
+   "avoid": [
+    "supper-list.md"
+   ],
+   "fixed": false,
+   "text": "Grey sky, nothing moving. Finally cooked all three I'd been meaning to make: chana masala, beef stroganoff, Greek salad with grilled chicken. Drizzle tapping the windows now. Some documentary on, half watching.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "masala is ticked",
+     "w": 3,
+     "file": "supper-list.md",
+     "item": [
+      "masala"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "stroganoff is ticked",
+     "w": 3,
+     "file": "supper-list.md",
+     "item": [
+      "stroganoff"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "Greek salad is ticked",
+     "w": 3,
+     "file": "supper-list.md",
+     "item": [
+      "Greek salad"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of supper-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "supper-list.md",
+     "drop": [
+      [
+       "masala"
+      ],
+      [
+       "stroganoff"
+      ],
+      [
+       "Greek salad"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "supper-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read supper-list.md 10-10"
+    },
+    {
+     "call": "replace supper-list.md 10-10",
+     "body": "- [x] chana masala"
+    },
+    {
+     "call": "read supper-list.md 6-6"
+    },
+    {
+     "call": "replace supper-list.md 6-6",
+     "body": "- [x] beef stroganoff"
+    },
+    {
+     "call": "read supper-list.md 5-5"
+    },
+    {
+     "call": "replace supper-list.md 5-5",
+     "body": "- [x] Greek salad with grilled chicken"
+    },
+    {
+     "echo": "Marked as done in your supper list: chana masala; beef stroganoff; Greek salad with grilled chicken."
+    }
+   ],
+   "plain": "Done with these: chana masala; beef stroganoff; Greek salad with grilled chicken.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

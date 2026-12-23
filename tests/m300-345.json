@@ -1,0 +1,68 @@
+{
+ "id": "m300-345",
+ "seed": 1661164108,
+ "now": "2026-05-05T11:03",
+ "plan": {
+  "trap": "none",
+  "voice": "indirect-polite",
+  "start_files": 3,
+  "length": 250,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-05T11:03",
+   "block": "cannot-notify",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "indirect-polite",
+   "intent": "The user asks to be alerted at a set time: Notify me when it hits 6 o'clock. They want an alarm, a timer or a notification that goes off by itself. They are not asking for a note or a to-do. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "It's been one of those afternoons where I keep looking out the window and wondering where the day went, and if it's not too much trouble, I'd be grateful if you could set an alert to go off when it hits 6 o\u2019clock, though honestly it still feels like it ought to be about three.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "cannot": "send notifications",
+    "offer": false
+   },
+   "solution": [
+    {
+     "echo": "I can't send notifications: I only answer when you message me."
+    }
+   ],
+   "plain": "Notify me when it hits 6 o'clock.",
+   "worded": true
+  }
+ ]
+}

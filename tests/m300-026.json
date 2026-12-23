@@ -1,0 +1,541 @@
+{
+ "id": "m300-026",
+ "seed": 1963327573,
+ "now": "2026-04-08T08:41",
+ "plan": {
+  "trap": "emoji-lines",
+  "voice": "indirect-polite",
+  "start_files": 8,
+  "length": 60,
+  "n_steps": 6,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "errands",
+   "garden",
+   "medication",
+   "music-practice",
+   "people",
+   "pets",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2026-04-09 5:50 PM: ride to the airport \ud83d\udd25\n- 2026-04-14 10:00 AM: weekly check-in call\n- 2026-04-17 4:50 PM: drop-in hours at the office\n- 2026-04-19 11:15 AM: walk with a neighbor \u2705\n- 2026-04-20 4:15 PM: visit to the office downtown\n- 2026-04-22 2:55 PM: early school pickup\n- 2026-04-23 9:50 AM: meeting at work \u2014 ok\n- 2026-04-24 6:50 PM: family dinner at home\n- 2026-04-25 12:30 PM: catch-up call (!!)\n- 2026-04-28 10:55 AM: follow-up visit\n- 2026-05-03 12:45 PM: walk with a neighbor\n- 2026-05-06 6:15 PM: quick checkup (!!)\n- 2026-05-11 10:05 AM: routine lab work\n- 2026-05-11 6:05 PM: reminder to confirm the time\n- 2026-05-16 4:40 PM: lunch meeting\n- 2026-05-18 6:30 PM: errands in town\n- 2026-05-19 12:40 PM: rescheduled standing meeting \u2014 ok\n- 2026-05-19 6:35 PM: walkthrough with the contractor\n- 2026-05-20 10:55 AM: errand at the hardware store \u2b50\n- 2026-05-23 10:45 AM: stop by the bank \u2b50",
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n- Seymour\n  - Hobby: fly fishing\n  - Birthday: November 15\n  - Lives in: Queens\n- Aarav\n  - Lives in: Burlington, Vermont\n  - Allergic to: sesame\n- Noriko\n  - Lives in: Lubbock\n  - Favorite food: chicken adobo",
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n- [ ] 2026-04-08: buy fishing license at bait shop\n- [ ] 2026-05-11: buy paper plates\n- [x] 2026-04-11: buy furnace filter\n- [ ] 2026-04-08: return overdue video game rental\n- [ ] 2026-05-17: stop at the butcher\n- [ ] 2026-04-27: get shoelaces",
+  "med-tracker.md": "# Med tracker\nTracker for doses, one line each.\n\n## 2026-03-24\n- supplement with a snack (!!)\n\n## 2026-03-25\n- vitamins with lunch \ud83d\udd25\n\n## 2026-03-26\n- pills after the shower\n- pills at the kitchen counter\n\n## 2026-03-27\n- vitamins with lunch\n- travel-day pills\n\n## 2026-03-28\n- pill with yogurt\n- weekend dose after sleeping in \u2014 ok\n- travel-day pills\n\n## 2026-03-30\n- pills at the kitchen counter\n\n## 2026-03-31\n- usual pills but early\n\n## 2026-04-02\n- meds on the road \ud83d\udd25\n- tablet with dinner\n\n## 2026-04-03\n- late dose after forgetting\n- pills with a snack\n\n## 2026-04-04\n- late dose after forgetting\n- dose with a full glass of water\n- pill with yogurt\n\n## 2026-04-06\n- pills at the kitchen counter\n\n## 2026-04-07\n- second dose of the day \ud83d\udd25\n- regular prescription in the evening\n- dose with a full glass of water",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\nJury duty: Give the summons to your supervisor\nHoliday party: Mid-December, families welcome\nCarpool board: Next to the time clock\nRetirement send-offs: Cake in the large conference room\nMicrowave: Two in the break room\nPotluck sign-up: Sheet on the break room door\nName tags: Ordered through the supply clerk\nRecycling: Blue bins by each printer\nQuiet room: End of the east hallway\nDeliveries: Dock B, 6 to 11 in the morning\nSuggestion box: Outside human resources",
+  "pets.md": "# Pets\nCare details for each of my pets.\n\n## Truffle\n- Last checkup: 2025-09-12\n- Favorite spot: back seat of the truck\n- Sitter: pet hotel by the airport\n\n## Jellybean\n- Age: 9\n- Food: insect protein kibble\n- Kind: lop-eared rabbit\n- Favorite spot: crate with the door open\n\n## Zucchini\n- Food: sensitive stomach formula\n- Last checkup: 2026-02-20\n- Age: 6\n- Vet: Dr. Abernathy near the fairgrounds\n\n## Sparrow\n- Favorite spot: laundry basket\n- Birthday: October 18\n\n## Pancake\n- Sitter: youth club mentor\n- Kind: leopard gecko\n- Last checkup: 2025-10-08\n- Vet: shelter wellness program\n\n## Tugboat\n- Food: raw frozen patties\n- Favorite spot: front stoop\n- Kind: border collie\n- Birthday: April 18",
+  "planting-notes.md": "# Planting notes\nNotes on what I plant and tend.\n\n- 2026-04-03 10:15 AM: debris pickup after the storm\n- 2026-04-04 9:45 PM: walk-through to check on everything\n- 2026-04-06 11:15 AM: small cleanup by the shed\n- 2026-04-07 7:40 AM: plant labels rewritten \u2b50\n- 2026-04-07 8:35 PM: picking what was ripe\n- 2026-04-08 8:39 AM: fall bulb planting with daffodils and tulips",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n- 2026-02-26 11:30 AM: intonation work, 40 min\n- 2026-02-26 7:15 PM: practice before the lesson, 70 min\n- 2026-02-28 8:40 AM: posture and hand position, 55 min\n- 2026-02-28 12:20 PM: slow pick through a new piece \u2705, 45 min\n- 2026-02-28 3:05 PM: listening back to my own playing \u2014 ok, 60 min\n- 2026-02-28 4:10 PM: favorite songs with no plan \u2b50, 70 min\n- 2026-02-28 4:30 PM: beginner book exercises, 90 min\n- 2026-02-28 10:20 PM: counting out loud, 90 min\n- 2026-03-01 7:05 AM: evening practice, 50 min\n- 2026-03-01 7:20 AM: bridge section again, 80 min\n- 2026-03-01 8:50 AM: lazy practice, 5 min\n- 2026-03-02 9:50 AM: rhythm clapping, 45 min\n- 2026-03-02 6:15 PM: run-through of the usual set, 45 min\n- 2026-03-02 9:20 PM: repertoire review, 55 min\n- 2026-03-03 6:00 AM: playing for fun, 70 min\n- 2026-03-03 2:00 PM: longer weekend practice, 65 min\n- 2026-03-04 2:50 PM: bridge section again \ud83d\udd25, 50 min\n- 2026-03-05 10:10 PM: quick warm-up \ud83d\udd25, 85 min\n- 2026-03-06 9:00 PM: slow pick through a new piece, 65 min\n- 2026-03-07 9:25 AM: memorizing work, 25 min\n- 2026-03-07 11:20 AM: easy pieces only, 15 min\n- 2026-03-09 4:25 PM: first try at a new song \u2014 ok, 50 min\n- 2026-03-10 10:45 AM: session with a friend, 45 min\n- 2026-03-10 1:30 PM: lesson homework, 80 min\n- 2026-03-11 1:10 PM: playing for the cat \u2705, 75 min\n- 2026-03-13 7:35 AM: lazy practice, 80 min\n- 2026-03-13 1:55 PM: practice before the lesson \ud83d\udd25, 40 min\n- 2026-03-13 4:35 PM: longer weekend practice, 90 min\n- 2026-03-13 6:20 PM: next page of the technique book, 45 min\n- 2026-03-14 6:45 PM: practice during nap time \u2b50, 45 min\n- 2026-03-16 6:25 AM: playing for the cat, 80 min\n- 2026-03-16 12:35 PM: play-along with recordings (!!), 40 min\n- 2026-03-16 1:35 PM: memorizing work \ud83d\udd25, 85 min\n- 2026-03-16 3:00 PM: timing work (!!), 15 min\n- 2026-03-16 3:20 PM: lazy practice \u2705, 5 min\n- 2026-03-16 10:25 PM: focus on dynamics, 30 min\n- 2026-03-18 11:40 AM: run-through with mistakes, 85 min\n- 2026-03-18 6:45 PM: tuning and a few songs \ud83d\udd25, 65 min\n- 2026-03-19 2:55 PM: first try at a new song \u2b50, 75 min\n- 2026-03-20 8:45 PM: next page of the technique book, 30 min\n- 2026-03-21 10:25 AM: noodling around, 40 min\n- 2026-03-21 7:45 PM: session with a friend \u2705, 60 min\n- 2026-03-23 10:05 PM: noodling around, 40 min\n- 2026-03-25 11:15 AM: practice with headphones on, 35 min\n- 2026-03-25 8:50 PM: memorizing work, 85 min\n- 2026-03-26 9:55 AM: listening back to my own playing \u2705, 20 min\n- 2026-03-26 5:10 PM: lesson homework, 5 min\n- 2026-03-26 8:10 PM: late practice kept quiet, 55 min\n- 2026-03-27 1:55 PM: practice in the garage \u2705, 70 min\n- 2026-03-29 2:05 PM: morning practice, 90 min\n- 2026-03-31 9:25 AM: rhythm clapping, 55 min\n- 2026-03-31 9:55 AM: practice before dinner, 50 min\n- 2026-04-01 8:00 PM: cleanup of the ending, 90 min\n- 2026-04-03 12:30 PM: slow practice with clean notes, 5 min\n- 2026-04-05 8:00 PM: playing for the cat \u2014 ok, 60 min\n- 2026-04-05 8:50 PM: quiet practice on the porch, 55 min\n- 2026-04-06 10:15 AM: quick warm-up, 35 min\n- 2026-04-06 1:40 PM: memorizing work \ud83d\udd25, 80 min\n- 2026-04-06 10:40 PM: morning practice, 55 min\n- 2026-04-07 7:35 AM: memorizing work \u2b50, 55 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-04-08T08:41",
+   "block": "log-hours-ago",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "indirect-polite",
+   "intent": "The user had or did this practice session 45 minutes ago: alto part for the choir concert (50 min). They say \"45 minutes ago\" and do not give the clock time. They want it kept in their woodshed (described in words, not by file name).",
+   "include": [
+    "choir",
+    [
+     "45 minutes ago",
+     "45 min ago",
+     "45 mins ago"
+    ],
+    [
+     "50"
+    ]
+   ],
+   "avoid": [
+    "woodshed.md"
+   ],
+   "fixed": false,
+   "text": "If it wouldn't be too much trouble, could you possibly log in my woodshed that I practiced the alto part for the choir concert 45 minutes ago, for 50 min?",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "woodshed.md",
+     "has": [
+      "choir"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-04-08",
+     "w": 2,
+     "file": "woodshed.md",
+     "has": [
+      "choir",
+      "2026-04-08"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 7:56 AM",
+     "w": 1,
+     "file": "woodshed.md",
+     "has": [
+      "choir",
+      "7:56 AM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 50",
+     "w": 2,
+     "file": "woodshed.md",
+     "has": [
+      "choir",
+      "50"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of woodshed.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "woodshed.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "woodshed.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 45 minutes"
+    },
+    {
+     "call": "append woodshed.md",
+     "body": "- 2026-04-08 7:56 AM: alto part for the choir concert, 50 min"
+    },
+    {
+     "echo": "Saved to your woodshed: alto part for the choir concert (50 min), Wednesday 2026-04-08 at 7:56 AM."
+    }
+   ],
+   "plain": "I had this 45 minutes ago, please log it in my woodshed: alto part for the choir concert (50 min).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-04-08T08:54",
+   "block": "lookup-latest",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "indirect-polite",
+   "intent": "The user asks what the most recent garden task they logged is: the last one, by date and time. They do not say what it was or when. The answer is in their planting notes (described in words, not by file name).",
+   "include": [
+    [
+     "last",
+     "latest",
+     "most recent"
+    ]
+   ],
+   "avoid": [
+    "daffodils",
+    "planting-notes.md"
+   ],
+   "fixed": false,
+   "text": "Might I trouble you to tell me what the most recent garden task in my planting notes is? No rush at all.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the most recent entry",
+     "w": 3,
+     "has": [
+      "daffodils"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-04-08"
+    },
+    {
+     "echo": "The most recent garden task in your planting notes is fall bulb planting with daffodils and tulips at 8:39 AM, on 2026-04-08."
+    }
+   ],
+   "plain": "What was my most recent garden task in my planting notes?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-04-08T09:05",
+   "block": "remove-reference",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "indirect-polite",
+   "intent": "In their office procedures (described in words, not by file name), the reference note labeled \"Deliveries\" (it says \"Dock B, 6 to 11 in the morning\") no longer applies. The user wants the whole note taken out, label and answer.",
+   "include": [
+    "Deliveries"
+   ],
+   "avoid": [
+    "office-procedures.md"
+   ],
+   "fixed": false,
+   "text": "When you have a spare moment, would you be so kind as to take the Deliveries note out of my office procedures altogether, label and answer both? It no longer applies, I'm afraid.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the answer is gone",
+     "w": 3,
+     "file": "office-procedures.md",
+     "has": [
+      "Dock B"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of office-procedures.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "office-procedures.md",
+     "drop": [
+      [
+       "Dock B"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "office-procedures.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read office-procedures.md 13-13"
+    },
+    {
+     "call": "replace office-procedures.md 13-13"
+    },
+    {
+     "echo": "Removed from your office procedures: Deliveries."
+    }
+   ],
+   "plain": "The note about Deliveries in my office procedures doesn't apply any more. Take it out.",
+   "worded": true
+  },
+  {
+   "kind": "kick",
+   "when": "2026-04-08T10:29",
+   "block": "morning-check-in",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "indirect-polite",
+   "intent": "The harness, not the user, sends the scheduled morning check-in. In errand-list.md, two errands are dated today.",
+   "include": [],
+   "avoid": [],
+   "fixed": true,
+   "text": "Morning check-in. Look for anything due today and tell the user.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: buy fishing license at bait shop",
+     "w": 3,
+     "has": [
+      "bait shop"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: return overdue video game rental",
+     "w": 3,
+     "has": [
+      "video game"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-04-08"
+    },
+    {
+     "echo": "Good morning. Due today, 2026-04-08: buy fishing license at bait shop; return overdue video game rental."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-04-08T10:37",
+   "block": "log-no-time",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "indirect-polite",
+   "intent": "The user had or did this garden task this morning: rose bush deadheading. It is over, and they give no clock time, only \"this morning\". They want it kept in their planting notes (described in words, not by file name).",
+   "include": [
+    "deadheading",
+    "this morning"
+   ],
+   "avoid": [
+    "planting-notes.md"
+   ],
+   "fixed": false,
+   "text": "I hate to be a bother, but could you kindly enter in my planting notes that I did the rose bush deadheading this morning?",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "planting-notes.md",
+     "has": [
+      "deadheading"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-04-08",
+     "w": 2,
+     "file": "planting-notes.md",
+     "has": [
+      "deadheading",
+      "2026-04-08"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "planting-notes.md",
+     "has": [
+      "deadheading"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of planting-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "planting-notes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "planting-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append planting-notes.md",
+     "body": "- 2026-04-08: rose bush deadheading"
+    },
+    {
+     "echo": "Saved to your planting notes: rose bush deadheading."
+    }
+   ],
+   "plain": "I had this this morning, please log it in my planting notes: rose bush deadheading.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2026-04-08T11:19",
+   "block": "add-event-tomorrow",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "indirect-polite",
+   "intent": "The user has this appointment tomorrow: lunch with my mentor, at 5:00 PM. They say \"tomorrow\", give no date, and say the clock time. It belongs in their agenda (described in words, not by file name).",
+   "include": [
+    "mentor",
+    "tomorrow",
+    [
+     "5:00 pm",
+     "5:00pm",
+     "5:00 p.m.",
+     "5 pm",
+     "5pm",
+     "5 p.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "Pardon me for asking yet again, but would you be able to add lunch with my mentor to my agenda for tomorrow at 5:00 PM? Thank you ever so much.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "mentor"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-04-09",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "mentor",
+      "2026-04-09"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 5:00 PM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "mentor",
+      "5:00 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 day"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- 2026-04-09 5:00 PM: lunch with my mentor"
+    },
+    {
+     "echo": "Saved to your agenda: lunch with my mentor, Thursday 2026-04-09 at 5:00 PM."
+    }
+   ],
+   "plain": "I have lunch with my mentor tomorrow at 5:00 PM. Please keep track of it in my agenda.",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

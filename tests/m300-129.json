@@ -1,0 +1,276 @@
+{
+ "id": "m300-129",
+ "seed": 256897387,
+ "now": "2026-09-04T06:31",
+ "plan": {
+  "trap": "none",
+  "voice": "fragments",
+  "start_files": 3,
+  "length": 250,
+  "n_steps": 3,
+  "actual_files": 3,
+  "trap_step": 1,
+  "topics": [
+   "party-planning",
+   "subscriptions",
+   "symptoms"
+  ]
+ },
+ "files": {
+  "body-log.md": "# Body log\nWhat I notice about my health each day.\n\n- 2026-03-11 8:45 AM: slightly off all day\n- 2026-03-11 9:25 AM: same spot as before\n- 2026-03-11 12:25 PM: same as yesterday\n- 2026-03-11 1:05 PM: worse with stress\n- 2026-03-11 2:50 PM: felt better outdoors\n- 2026-03-11 2:55 PM: same spot as before\n- 2026-03-11 3:10 PM: woke me up once\n- 2026-03-11 6:05 PM: rough morning\n- 2026-03-12 7:20 AM: general run-down feeling\n- 2026-03-13 12:00 PM: felt better outdoors\n- 2026-03-14 9:45 AM: worse in the morning and better later\n- 2026-03-15 7:10 AM: mild and barely noticed\n- 2026-03-15 5:15 PM: general run-down feeling\n- 2026-03-15 7:35 PM: worse with stress\n- 2026-03-15 8:10 PM: noticeable after dinner\n- 2026-03-16 9:20 PM: woke me up once\n- 2026-03-17 6:20 PM: bothered me at work\n- 2026-03-18 6:15 PM: fine again by evening\n- 2026-03-19 12:00 PM: weak and tired\n- 2026-03-20 6:55 AM: woke me up once\n- 2026-03-20 11:30 AM: sensitive to noise\n- 2026-03-20 3:40 PM: woke me up once\n- 2026-03-20 4:50 PM: mild and barely noticed\n- 2026-03-21 10:40 AM: mild all afternoon\n- 2026-03-23 7:40 AM: felt better outdoors\n- 2026-03-24 6:05 AM: better after water\n- 2026-03-24 9:55 AM: worse with stress\n- 2026-03-25 12:35 PM: general run-down feeling\n- 2026-03-26 9:40 PM: eased with stretching\n- 2026-03-27 10:10 AM: general run-down feeling\n- 2026-03-27 3:15 PM: rough morning\n- 2026-03-28 9:00 AM: mild but annoying\n- 2026-03-28 4:20 PM: tired and achy\n- 2026-03-28 6:50 PM: worse in the morning and better later\n- 2026-03-28 10:15 PM: noticeable after dinner\n- 2026-03-29 8:40 AM: weak and tired\n- 2026-03-30 12:30 PM: on and off all day\n- 2026-03-30 4:25 PM: weak and tired\n- 2026-03-30 5:20 PM: sensitive to noise\n- 2026-03-30 7:05 PM: tired and achy\n- 2026-03-30 10:30 PM: came on suddenly\n- 2026-04-01 11:25 AM: flare-up again\n- 2026-04-01 8:35 PM: slightly off all day\n- 2026-04-02 8:10 AM: about the same\n- 2026-04-02 3:00 PM: gone after a nap\n- 2026-04-02 6:30 PM: came and went\n- 2026-04-03 9:10 AM: sensitive to noise\n- 2026-04-03 10:25 PM: worse after sitting\n- 2026-04-04 8:40 AM: flare-up again\n- 2026-04-06 10:30 PM: started before lunch\n- 2026-04-07 10:45 AM: slightly off all day\n- 2026-04-07 5:40 PM: bothered me at work\n- 2026-04-07 10:25 PM: slight improvement\n- 2026-04-09 7:50 PM: fine again by evening\n- 2026-04-11 1:30 PM: off and on since the weekend\n- 2026-04-13 4:15 PM: kind of queasy feeling\n- 2026-04-13 9:35 PM: settled down overnight\n- 2026-04-14 10:15 AM: mild all afternoon\n- 2026-04-16 10:10 PM: slightly off all day\n- 2026-04-17 7:45 AM: eased after resting\n- 2026-04-17 7:15 PM: off and on since the weekend\n- 2026-04-18 11:25 AM: fine again by evening\n- 2026-04-18 11:50 AM: gone after a nap\n- 2026-04-20 7:20 PM: worse in the morning and better later\n- 2026-04-21 7:05 PM: kind of queasy feeling\n- 2026-04-22 3:30 PM: off and on since the weekend\n- 2026-04-23 4:00 PM: came and went\n- 2026-04-24 11:30 AM: sluggish all day\n- 2026-04-26 7:55 PM: worse in the morning and better later\n- 2026-04-27 9:10 AM: low energy but otherwise okay\n- 2026-04-28 1:50 PM: lingering from last week\n- 2026-04-29 1:45 PM: back again after the walk\n- 2026-05-01 5:50 PM: faded by noon\n- 2026-05-01 6:25 PM: tired and achy\n- 2026-05-02 8:00 PM: minor aches\n- 2026-05-03 6:20 AM: slight improvement\n- 2026-05-03 12:15 PM: started before lunch\n- 2026-05-03 8:05 PM: back again after the walk\n- 2026-05-04 10:30 AM: bothered me at work\n- 2026-05-04 11:40 AM: on and off all day\n- 2026-05-04 8:30 PM: sluggish all day\n- 2026-05-05 4:55 PM: slightly off all day\n- 2026-05-06 8:50 AM: low energy but otherwise okay\n- 2026-05-07 12:55 PM: lingering from last week\n- 2026-05-07 1:40 PM: worse with stress\n- 2026-05-08 7:15 AM: started before lunch\n- 2026-05-08 7:15 AM: came on suddenly\n- 2026-05-08 9:45 AM: mild but annoying\n- 2026-05-08 11:15 AM: tired and achy\n- 2026-05-08 1:50 PM: noticeable after dinner\n- 2026-05-08 4:40 PM: same spot as before\n- 2026-05-10 11:15 AM: gone after a nap\n- 2026-05-10 11:30 AM: woke me up once\n- 2026-05-11 10:05 PM: same spot as before\n- 2026-05-12 9:55 PM: came and went\n- 2026-05-13 12:35 PM: same spot as before\n- 2026-05-15 9:10 AM: gone after a nap\n- 2026-05-15 10:25 AM: same as yesterday\n- 2026-05-15 2:30 PM: kind of queasy feeling\n- 2026-05-15 6:20 PM: general malaise\n- 2026-05-15 10:05 PM: slight improvement\n- 2026-05-17 8:15 AM: gone after a nap\n- 2026-05-19 7:30 PM: worse with stress\n- 2026-05-19 8:15 PM: felt better outdoors\n- 2026-05-20 6:55 PM: weak and tired\n- 2026-05-20 8:10 PM: mild all afternoon\n- 2026-05-21 6:30 AM: not quite myself\n- 2026-05-21 7:20 AM: started before lunch\n- 2026-05-21 5:40 PM: started before lunch\n- 2026-05-21 8:35 PM: mild and barely noticed\n- 2026-05-21 9:45 PM: came on suddenly\n- 2026-05-23 2:20 PM: mild and barely noticed\n- 2026-05-23 5:25 PM: faded by noon\n- 2026-05-24 3:10 PM: came on suddenly\n- 2026-05-25 3:50 PM: not quite myself\n- 2026-05-26 6:50 AM: back again after the walk\n- 2026-05-27 8:50 AM: rough morning\n- 2026-05-27 9:10 AM: eased after resting\n- 2026-05-27 2:00 PM: minor aches\n- 2026-05-28 9:20 AM: rough morning\n- 2026-05-28 8:40 PM: slightly off all day\n- 2026-05-29 8:25 AM: mild but annoying\n- 2026-05-31 8:10 AM: sluggish all day\n- 2026-05-31 9:10 PM: nothing major\n- 2026-06-01 3:55 PM: mild discomfort that passed quickly\n- 2026-06-01 7:00 PM: started before lunch\n- 2026-06-01 8:50 PM: low energy but otherwise okay\n- 2026-06-01 9:30 PM: sensitive to noise\n- 2026-06-03 9:05 PM: vague unease\n- 2026-06-03 9:50 PM: mild and barely noticed\n- 2026-06-04 12:30 PM: eased after resting\n- 2026-06-06 6:35 PM: under the weather\n- 2026-06-07 7:00 PM: better after water\n- 2026-06-08 8:00 AM: noticeable after dinner\n- 2026-06-08 5:30 PM: general run-down feeling\n- 2026-06-08 6:25 PM: sensitive to noise\n- 2026-06-10 9:45 AM: rough morning\n- 2026-06-11 9:05 PM: tired and achy\n- 2026-06-12 1:10 PM: rough morning\n- 2026-06-13 3:55 PM: weak and tired\n- 2026-06-14 4:15 PM: lingering from last week\n- 2026-06-16 8:30 PM: lingering from last week\n- 2026-06-17 11:20 AM: tired and achy\n- 2026-06-17 7:35 PM: sensitive to noise\n- 2026-06-19 10:40 PM: slight improvement\n- 2026-06-20 6:05 AM: noticeable after dinner\n- 2026-06-20 3:25 PM: back again after the walk\n- 2026-06-20 4:10 PM: slightly off all day\n- 2026-06-21 4:50 PM: minor aches\n- 2026-06-23 9:10 AM: gone after a nap\n- 2026-06-24 4:30 PM: general run-down feeling\n- 2026-06-26 7:40 PM: noticeable after dinner\n- 2026-06-27 12:05 PM: lingering from last week\n- 2026-06-28 12:25 PM: same as yesterday\n- 2026-06-30 9:35 PM: eased with stretching\n- 2026-07-02 12:10 PM: flare-up again\n- 2026-07-03 10:50 AM: mild discomfort that passed quickly\n- 2026-07-03 3:00 PM: same spot as before\n- 2026-07-03 6:35 PM: kind of queasy feeling\n- 2026-07-04 8:30 PM: bothered me at work\n- 2026-07-05 8:20 AM: flare-up again\n- 2026-07-05 1:35 PM: felt better outdoors\n- 2026-07-05 1:45 PM: faded by noon\n- 2026-07-06 9:25 PM: mild but annoying\n- 2026-07-08 4:30 PM: under the weather\n- 2026-07-09 2:20 PM: eased after resting\n- 2026-07-10 6:40 AM: gone after a nap\n- 2026-07-11 6:00 AM: worse with stress\n- 2026-07-11 6:40 AM: eased with stretching\n- 2026-07-11 3:50 PM: general run-down feeling\n- 2026-07-12 7:55 AM: same spot as before\n- 2026-07-12 2:15 PM: weak and tired\n- 2026-07-13 8:45 AM: worse after sitting\n- 2026-07-14 7:10 AM: started before lunch\n- 2026-07-16 6:45 AM: back again after the walk\n- 2026-07-16 11:30 AM: worse in the morning and better later\n- 2026-07-17 6:30 AM: eased with stretching\n- 2026-07-17 9:20 AM: rough morning\n- 2026-07-17 3:00 PM: better after water\n- 2026-07-17 6:25 PM: bothered me at work\n- 2026-07-18 11:20 AM: flare-up again\n- 2026-07-20 9:30 PM: vague unease\n- 2026-07-21 11:25 AM: worse in the morning and better later\n- 2026-07-22 12:45 PM: worse after sitting\n- 2026-07-22 3:30 PM: slight improvement\n- 2026-07-24 11:55 AM: worse with stress\n- 2026-07-24 6:35 PM: not quite myself\n- 2026-07-25 6:15 PM: noticeable after dinner\n- 2026-07-26 1:25 PM: better after water\n- 2026-07-27 1:15 PM: slight improvement\n- 2026-07-27 4:40 PM: felt better outdoors\n- 2026-07-28 7:40 PM: fine again by evening\n- 2026-07-30 9:05 PM: faded by noon\n- 2026-07-31 9:05 AM: sluggish all day\n- 2026-07-31 10:10 AM: nothing major\n- 2026-07-31 8:55 PM: eased with stretching\n- 2026-08-01 10:15 PM: eased after resting\n- 2026-08-02 6:15 AM: general run-down feeling\n- 2026-08-02 7:40 AM: worse in the morning and better later\n- 2026-08-02 4:50 PM: started before lunch\n- 2026-08-02 5:00 PM: weak and tired\n- 2026-08-02 6:35 PM: sensitive to noise\n- 2026-08-03 3:45 PM: slightly off all day\n- 2026-08-05 2:35 PM: weak and tired\n- 2026-08-05 4:20 PM: settled down overnight\n- 2026-08-05 5:00 PM: worse after sitting\n- 2026-08-07 5:40 PM: eased with stretching\n- 2026-08-08 6:35 PM: sluggish all day\n- 2026-08-09 6:10 PM: rough morning\n- 2026-08-09 8:40 PM: kind of queasy feeling\n- 2026-08-10 10:00 AM: eased after resting\n- 2026-08-10 3:15 PM: slight improvement\n- 2026-08-10 3:25 PM: back again after the walk\n- 2026-08-10 7:05 PM: mild but annoying\n- 2026-08-10 9:20 PM: tired and achy\n- 2026-08-11 4:05 PM: bothered me at work\n- 2026-08-13 12:00 PM: low energy but otherwise okay\n- 2026-08-14 10:25 PM: about the same\n- 2026-08-16 8:20 PM: same as yesterday\n- 2026-08-17 2:55 PM: woke me up once\n- 2026-08-17 9:10 PM: felt better outdoors\n- 2026-08-19 5:10 PM: under the weather\n- 2026-08-20 4:10 PM: started before lunch\n- 2026-08-20 7:55 PM: on and off all day\n- 2026-08-21 8:55 AM: eased with stretching\n- 2026-08-21 4:15 PM: tired and achy\n- 2026-08-22 6:25 AM: general malaise\n- 2026-08-22 7:15 AM: on and off all day\n- 2026-08-23 8:30 AM: bothered me at work\n- 2026-08-23 6:20 PM: minor aches\n- 2026-08-23 7:55 PM: mild all afternoon\n- 2026-08-24 6:05 PM: flare-up again\n- 2026-08-24 9:30 PM: same as yesterday\n- 2026-08-25 9:40 AM: slight improvement\n- 2026-08-25 7:10 PM: worse with stress\n- 2026-08-26 8:00 AM: better after water\n- 2026-08-27 11:50 AM: on and off all day\n- 2026-08-28 10:20 AM: flare-up again\n- 2026-08-29 9:10 AM: sluggish all day\n- 2026-08-29 12:20 PM: under the weather\n- 2026-08-30 3:45 PM: settled down overnight\n- 2026-08-30 4:20 PM: low energy but otherwise okay\n- 2026-08-30 6:55 PM: flare-up again\n- 2026-08-30 8:20 PM: felt better outdoors\n- 2026-09-01 8:55 AM: back again after the walk\n- 2026-09-01 10:20 AM: gone after a nap\n- 2026-09-01 2:40 PM: worse in the morning and better later\n- 2026-09-02 10:10 AM: mild discomfort that passed quickly\n- 2026-09-02 12:15 PM: faded by noon\n- 2026-09-03 6:50 PM: slight improvement",
+  "party-prep.md": "# Party prep\nEverything to get ready ahead of the party.\n\n## Decorations\n- [ ] post photos to family group\n- [ ] plan arrival time for honoree\n\n## Guest list\n- [ ] brew sweet tea\n- [x] write down who brought what\n\n## Day of\n- [x] buy lighter for grill\n- [ ] buy birthday crown\n\n## Food and drinks\n- [ ] write card message\n- [ ] buy forks and spoons",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n## golf course twilight membership\n- Shared with: neighbors next door\n- Started: 2025-08-17\n- Plan: duo plan\n- Cost: $24.00\n\n## vitamin refill plan\n- Note: rate locked until next year\n- Shared with: landlord\n\n## campground club\n- Shared with: fiance\n- Paid from: old card that needs updating\n- Renews: 2027-08-29\n- Plan: free trial converting soon\n\n## kids' science kit box\n- Plan: standard, one device\n- Paid from: cash at the front desk\n- Renews: 2027-03-06\n- Shared with: both parents\n\n## credit monitoring\n- Paid from: mom's account\n- Cost: $40.95\n- How to cancel: by the end of the season\n- Note: consider downgrading\n\n## alumni association membership\n- Note: barely used lately\n- Renews: 2026-10-17\n- Cost: $107.99\n\n## boat slip rental\n- Started: 2025-05-26\n- Cost: $51.50\n- Plan: quarterly box\n\n## propane tank refills\n- Cost: $95.49\n- Note: price went up in spring\n- Shared with: nobody\n\n## piano lessons\n- Cost: $22.50\n- How to cancel: thirty days written notice\n- Shared with: team at work\n\n## podcast supporter tier\n- Plan: small box, alternating weeks\n- How to cancel: email the billing office\n\n## union dues\n- How to cancel: certified letter\n- Cost: $9.49\n- Plan: month-to-month\n- Paid from: household envelope\n\n## makerspace membership\n- Cost: $139.00\n- Shared with: godmother\n- Renews: 2027-07-23\n- Plan: off-peak hours only\n\n## professional association dues\n- Shared with: aunt in El Paso\n- Plan: professional tier\n- Renews: 2027-08-06\n\n## fitness tracker premium tier\n- Cost: $77.49\n- Note: late fee waived once\n- Started: 2026-01-14\n\n## wine club\n- Cost: $101.49\n- Shared with: in-laws\n- How to cancel: kiosk in the lobby\n\n## website domain registration\n- How to cancel: early termination fee applies\n- Paid from: personal debit card\n\n## bowling league fees\n- Cost: $108.50\n- Note: kids would revolt if it went away\n\n## diaper delivery\n- Plan: military discount\n- Cost: $100.99\n- Started: 2025-07-07\n\n## satellite radio\n- Started: 2026-03-24\n- Shared with: whole household\n- Renews: 2027-10-06\n- Note: billing date moved to the fifteenth\n\n## genealogy records site\n- Cost: $7.00\n- Plan: ten classes per month\n- Renews: 2026-11-11\n\n## martial arts dojo tuition\n- Started: 2025-10-09\n- How to cancel: retention line, ask for a supervisor\n- Renews: 2027-01-17\n- Shared with: stepmom\n\n## dance studio tuition\n- Shared with: nephew at trade school\n- Cost: $134.50\n\n## snow plowing contract\n- Paid from: split through a payment app\n- How to cancel: close through the bank's bill pay\n\n## symphony season tickets\n- Note: gift from last Christmas\n- How to cancel: app store subscriptions page\n- Plan: 200 gigabytes\n\n## telehealth membership\n- How to cancel: form at the customer service counter\n- Started: 2026-04-03\n- Shared with: girlfriend\n- Renews: 2026-11-09"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-04T06:31",
+   "block": "calc-no-files",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "fragments",
+   "intent": "The user supposes a budget of 70 dollars, of which 16.40 and 32.80 would be used up. They ask how much would be left. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "70"
+    ],
+    [
+     "16.40",
+     "16.4"
+    ],
+    [
+     "32.80",
+     "32.8"
+    ]
+   ],
+   "avoid": [
+    "20.8"
+   ],
+   "fixed": false,
+   "text": "Hypothetical: budget of 70 dollars, 16.40 and 32.80 going out of it. What would be left?",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 20.80",
+     "w": 3,
+     "has": [
+      [
+       "20.80",
+       "20.8"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 70 - 16.40 - 32.80"
+    },
+    {
+     "echo": "That comes to 20.80."
+    }
+   ],
+   "plain": "Say I had a budget of 70 dollars and spent 16.40 and 32.80. How much would be left?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-04T07:03",
+   "block": "log-time-given",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "fragments",
+   "intent": "Earlier today, at 5:10 AM, the user had or did this symptom: tailbone ache from the bleachers. They say the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "tailbone",
+    [
+     "5:10 am",
+     "5:10am",
+     "5:10 a.m."
+    ]
+   ],
+   "avoid": [
+    "body-log.md"
+   ],
+   "fixed": false,
+   "text": "Fog thick this morning. 5:10 AM today, tailbone ache. From the bleachers, no doubt.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "body-log.md",
+     "has": [
+      "tailbone"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-09-04",
+     "w": 2,
+     "file": "body-log.md",
+     "has": [
+      "tailbone",
+      "2026-09-04"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 5:10 AM",
+     "w": 1,
+     "file": "body-log.md",
+     "has": [
+      "tailbone",
+      "5:10 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of body-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "body-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "body-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append body-log.md",
+     "body": "- 2026-09-04 5:10 AM: tailbone ache from the bleachers"
+    },
+    {
+     "echo": "Saved to your body log: tailbone ache from the bleachers."
+    }
+   ],
+   "plain": "At 5:10 AM today I had this, please log it: tailbone ache from the bleachers.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-04T07:07",
+   "block": "remove-fact",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "fragments",
+   "intent": "One fact about wine club is no longer true and has nothing to replace it: Cost: $101.49. The user wants that one fact taken out. The rest about wine club stays. wine club is a subscription in their renewals (described in words, not by file name).",
+   "include": [
+    "wine club",
+    "$101.49"
+   ],
+   "avoid": [
+    "renewals.md"
+   ],
+   "fixed": false,
+   "text": "Renewals, wine club entry: cost of $101.49 no longer true. Take just that line out, rest of wine club stays.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "wine club no longer has that fact",
+     "w": 3,
+     "file": "renewals.md",
+     "heading": [
+      "wine"
+     ],
+     "has": [
+      "Cost",
+      "$101.49"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of renewals.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "renewals.md",
+     "drop": [
+      [
+       "Cost",
+       "$101.49"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "renewals.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read renewals.md 79-79"
+    },
+    {
+     "call": "replace renewals.md 79-79"
+    },
+    {
+     "echo": "Removed from wine club in your renewals: Cost: $101.49."
+    }
+   ],
+   "plain": "Take this out of my renewals, it's no longer true for wine club: cost, $101.49.",
+   "worded": true
+  }
+ ]
+}

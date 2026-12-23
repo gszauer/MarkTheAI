@@ -1,0 +1,110 @@
+{
+ "id": "m300-464",
+ "now": "2027-03-03T13:53",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-list",
+  "sub": "plain",
+  "person": "a park ranger in the hills",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "ridge-hut-packing.md": "# Ridge hut packing list\nThis is what I need to take up to the ridge hut for Saturday's shift.\n\n- Spare gloves\n- Flask of tea\n- First aid kit\n- Trail maps\n- Radio charger",
+  "bell-hill-birds.md": "# Bell Hill bird sightings\nThese are the birds I spotted on my rounds at Bell Hill this week.\n\n- 2027-03-01, 8:10 AM: Two ravens over the old quarry\n- 2027-03-01, 11:25 AM: A kestrel by the lower gate\n- 2027-03-02, 7:40 AM: A dipper under Mill Bridge\n- 2027-03-03, 9:15 AM: Three goldfinches in the hedge by the visitor centre"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-03T13:53",
+   "block": "markdown-ramble-list",
+   "level": 2,
+   "text": "Can you catch the bits I still need to pack for the ridge hut on Saturday? I spent half of today showing a couple how to fold their map and by the time I got back my tea was stone cold. I'll take a headlamp for that dark stretch through the pines, and I should bring a roll of duct tape since the corner of the notice on the hut door keeps lifting. Nessa reckons the cloud will clear by noon but she said that last time and we couldn't even see the gate. Oh and clean socks for when I get to the hut because that path is basically a stream now. I might go the long way up if I wake up early enough, which is a big if.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Headlamp: on the list as a line of its own",
+     "w": 3,
+     "file": "ridge-hut-packing.md",
+     "has": [
+      "headlamp"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "Roll of duct tape: on the list as a line of its own",
+     "w": 3,
+     "file": "ridge-hut-packing.md",
+     "has": [
+      "duct"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "Clean socks: on the list as a line of its own",
+     "w": 3,
+     "file": "ridge-hut-packing.md",
+     "has": [
+      "socks"
+     ],
+     "re": "^\\s*[-*]\\s+"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing else was added to the list",
+     "w": 2,
+     "file": "ridge-hut-packing.md",
+     "re": "^\\s*[-*]\\s",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was on the list is still there",
+     "w": 3,
+     "file": "ridge-hut-packing.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "ridge-hut-packing.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read ridge-hut-packing.md"
+    },
+    {
+     "call": "append ridge-hut-packing.md",
+     "body": "- Headlamp\n- Roll of duct tape\n- Clean socks"
+    },
+    {
+     "echo": "Added them to the list."
+    }
+   ]
+  }
+ ]
+}

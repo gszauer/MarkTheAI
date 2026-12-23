@@ -1,0 +1,650 @@
+{
+ "id": "m300-191",
+ "seed": 1058329714,
+ "now": "2026-09-24T20:56",
+ "plan": {
+  "trap": "long-line-nearby",
+  "voice": "tired",
+  "start_files": 10,
+  "length": 120,
+  "n_steps": 7,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-reference",
+   "exercise",
+   "home-reference",
+   "home-repairs",
+   "plants",
+   "projects",
+   "shopping",
+   "symptoms",
+   "work-log"
+  ]
+ },
+ "files": {
+  "car-facts.md": "# Car Facts\nQuick answers about the car and its maintenance.\n\n**Umbrella**\nUnder the passenger seat\n\n**Rattle**\nHeat shield, harmless\n\n**Seat memory**\nPosition one is mine\n\n**Bike rack**\nHitch mount, 1.25 inch receiver\n\n**License plate frame**\nPlain black\n\n**First aid pouch**\nGlove compartment\n\n**Sunshade**\nFolded behind the seat",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2026-09-16 9:50 AM: tidying the desk and files\n- 2026-09-16 11:25 AM: notes from the weekly sync\n- 2026-09-16 8:00 PM: cleanup after the rush\n- 2026-09-16 8:15 PM: filing and paperwork\n- 2026-09-17 8:20 AM: general shop work\n- 2026-09-18 12:20 PM: questions from the crew\n- 2026-09-19 11:10 AM: tool cleanup and put-away\n- 2026-09-19 4:20 PM: tidying the desk and files\n- 2026-09-20 12:05 PM: routine tasks on the early shift\n- 2026-09-20 1:55 PM: prep for the week\n- 2026-09-20 7:35 PM: meetings most of the afternoon\n- 2026-09-20 10:20 PM: timesheet and mileage\n- 2026-09-21 12:25 PM: prep for the week\n- 2026-09-21 2:15 PM: phone calls and messages\n- 2026-09-21 10:25 PM: follow-up emails\n- 2026-09-22 6:50 AM: cleanup of the work area\n- 2026-09-22 11:10 AM: routine rounds\n- 2026-09-22 6:45 PM: prep for the week\n- 2026-09-22 9:25 PM: filing and paperwork\n- 2026-09-23 12:55 PM: errands between jobs",
+  "dreams.md": "# Dreams\nTrips and adventures I hope to get to.\n\n## Creative\n- [ ] host a big family reunion\n- [ ] snorkel in the Florida Keys\n- [x] tour a state capitol\n- [ ] go tubing down a river\n- [ ] pan for gold\n- [ ] stay up for a meteor shower\n- [ ] see a play outdoors\n- [ ] milk a cow\n- [ ] win a pie contest\n\n## Skills\n- [ ] run a marathon\n- [ ] attend a rodeo in Wyoming\n- [ ] go to a film festival\n- [ ] pet a stingray\n- [ ] learn to whistle with two fingers\n- [x] learn to juggle\n- [x] walk across a suspension bridge\n- [ ] see a geyser erupt\n- [ ] go ice fishing\n- [ ] run for city council\n\n## Adventure\n- [ ] learn to make tamales\n- [ ] go to a hockey game\n- [x] see a bald eagle in the wild\n- [ ] write a letter to future self\n- [x] visit a lavender farm\n- [x] watch a sunset over the desert\n- [x] try stand-up paddleboarding\n\n## Travel\n- [ ] ride a zip line\n- [ ] fly first class once\n- [ ] go to a renaissance fair\n- [x] ride in a helicopter\n- [ ] walk a labyrinth\n- [ ] try fried alligator\n- [x] spend a week off the grid",
+  "fitness.md": "# Fitness\nWorkouts and other physical activity, logged as I go.\n\n- 2026-09-14 7:15 PM: low-impact cardio video, 45 min\n- 2026-09-15 8:30 AM: easy walk on the lunch break, 60 min\n- 2026-09-16 12:25 PM: upper body session at the gym, 115 min\n- 2026-09-17 9:50 AM: morning walk with a neighbor, 65 min\n- 2026-09-17 3:50 PM: two walks with the dog, 55 min\n- 2026-09-19 12:35 PM: active recovery walk, 75 min\n- 2026-09-20 4:40 PM: circuit training at the gym, 105 min\n- 2026-09-22 9:20 AM: workout video in the living room, 30 min\n- 2026-09-23 9:30 AM: upper body session at the gym, 85 min\n- 2026-09-23 5:40 PM: back and biceps, 15 min",
+  "groceries.md": "# Groceries\nWhat we need from the store.\n\n1. peaches\n2. string cheese\n3. black peppercorns\n4. lip balm\n5. romaine hearts\n6. deli ham\n7. plastic wrap\n8. lemonade\n9. shrimp\n10. carrots\n11. macaroni\n12. pretzels\n13. deodorant\n14. bell peppers\n15. ramen noodles\n16. glass cleaner\n17. popcorn kernels\n18. bleach\n19. cucumbers\n20. fish sticks\n21. cotton swabs\n22. broccoli crowns\n23. fabric softener\n24. sour cream\n25. lemons",
+  "home-projects.md": "# Home Projects\nProjects around the house and where each one stands.\n\n- mower blade sharpening\n  - Materials from: reuse center downtown\n  - Helper: mom's steady hands\n  - Target date: 2027-04-22\n  - Tool needed: hand plane\n- solar panel for the cabin\n  - Spent so far: $6.95\n  - Target date: 2027-10-18\n  - Materials from: tile outlet\n  - Tool needed: wet-dry shop vacuum\n- dining table refinish\n  - Blocked by: tight budget until payday\n  - Materials from: home improvement warehouse\n  - Target date: 2027-10-06\n- crib assembly\n  - Tool needed: multimeter\n  - Started: 2024-12-03\n  - Materials from: grandpa's barn\n- stair tread carpet\n  - Next step: grout the last row\n  - Target date: 2027-05-31\n  - Helper: landlord's maintenance guy\n  - Blocked by: muddy yard\n- hallway gallery wall\n  - Helper: coworker who does tile\n  - Tool needed: post hole digger\n  - Target date: 2027-04-08\n  - Materials from: recycling depot\n- Christmas lights timer\n  - Started: 2025-08-12\n  - Target date: 2027-08-08\n- beehive frames\n  - Target date: 2027-09-27\n  - Spent so far: $105.00\n  - Materials from: tool library\n  - Tool needed: staple gun\n- emergency go-bag\n  - Tool needed: four-foot level\n  - Spent so far: $153.99\n  - Next step: tighten everything and road test\n  - Helper: welding student nephew",
+  "house-projects.md": "# House projects\nRepair jobs waiting to be done at home.\n\n## Exterior\n- [ ] paint front door\n- [x] stain picnic table\n- [ ] tighten loose coat rack\n\n## Yard\n- [ ] replace hallway night-light\n- [x] replace broken blind slats\n- [ ] fix loose shelf bracket in pantry\n\n## Electrical\n- [x] tighten loose bed frame bolts\n- [ ] sand rough spot on banister\n- [ ] replace worn doormat\n\n## Plumbing\n- [ ] replace burnt-out lamp bulb\n- [ ] fill nail holes in bedroom wall",
+  "household-reference.md": "# Household Reference\nLocations, sizes and routines for running the household.\n\nCamping gear: Basement shelves, clear totes\nIron and board: Laundry room behind the door\nHoliday decorations: Attic, red totes on the right\nPhoto albums: Office bookcase, lowest shelf\nFolding chairs: Garage, hanging on the back wall\nDog leash: Entryway bench\nCleaning supplies: Under the bathroom sink\nWrapping paper: Under the guest bed\nPotting soil: Shed floor\nCooler: Garage shelf above the bikes\nGarden tools: Shed, pegboard on the right\nPet carrier: Basement by the stairs\nCandles and matches: Dining room sideboard\nBatteries: Kitchen drawer left of the stove\nPassports: Fire safe in the office\nPaper towels: Pantry, top shelf\nOven self-clean: Takes three hours, open a window",
+  "plant-care.md": "# Plant Care\nWatering, light and feeding details for every plant I keep.\n\n- creeping thyme\n  - Paid: $11.99\n  - Trouble: cracked fruit\n  - Last repotted: 2025-07-04\n  - Watering: light sprinkle each morning\n- crape myrtle\n  - Last repotted: 2025-12-25\n  - Paid: $57.99\n- okra\n  - Got it from: division from my sister\n  - Paid: $142.50\n  - Location: stair landing\n  - Pot: recycled coffee can\n- sunflowers\n  - Paid: $4.95\n  - Trouble: scale insects\n  - Watering: every two weeks with distilled water\n  - Last repotted: 2025-01-19\n- sweet potato slips\n  - Last repotted: 2025-08-01\n  - Got it from: propagated from the original\n  - Watering: sprinkler zone four\n- dwarf apple tree\n  - Watering: once a month, sparingly\n  - Trouble: thrips\n- barrel cactus\n  - Trouble: outgrowing its container\n  - Location: sunroom corner\n  - Watering: bottom water on Saturdays\n- Japanese maple\n  - Pot: wall-mounted pocket\n  - Watering: evening can of water at the roots\n  - Got it from: flea market\n- zinnias\n  - Trouble: blossom end rot\n  - Next feeding: 2027-04-02\n  - Pot: window trough\n- brown turkey fig\n  - Last repotted: 2026-02-10\n  - Trouble: slugs\n  - Location: under the grow light in the basement\n- agave\n  - Pot: tire planter\n  - Next feeding: 2027-08-21\n  - Trouble: rabbits\n  - Watering: pint of water per week\n- desert willow\n  - Location: gravel strip by the alley\n  - Next feeding: 2026-11-03\n  - Pot: five-gallon bucket with holes\n  - Trouble: aphids on new growth\n- cherry tomato vine\n  - Location: side yard near the spigot\n  - Pot: blue glazed ceramic\n  - Trouble: Japanese beetles\n- prickly pear\n  - Location: whiskey barrel by the mailbox\n  - Trouble: deer nibbling\n- milkweed\n  - Pot: black nursery pot\n  - Location: window box over the sink\n  - Paid: $69.00\n  - Last repotted: 2026-01-29\n- collard greens row\n  - Location: front porch steps\n  - Paid: $62.49\n- purple coneflower\n  - Watering: soak and drain on the first of the month\n  - Location: dining table centerpiece\n  - Last repotted: 2026-03-05\n  - Paid: $138.99\n- chocolate mint\n  - Trouble: whiteflies\n  - Got it from: grandmother's yard\n  - Pot: speckled green jardiniere\n- black-eyed Susans\n  - Paid: $53.99\n  - Watering: keep the tray of pebbles wet\n- camellia\n  - Trouble: yellowing lower leaves\n  - Got it from: office that was closing\n  - Watering: deep soak every Friday\n  - Location: laundry room counter\n- tulip bulbs\n  - Last repotted: 2026-02-02\n  - Pot: cinder block cavity\n  - Paid: $111.50\n  - Trouble: hornworms",
+  "symptom-diary.md": "# Symptom diary\nDiary of aches, pains and other symptoms.\n\n## 2026-06-24\n- came and went\n\n## 2026-06-25\n- tired and achy\n\n## 2026-06-26\n- under the weather\n\n## 2026-06-27\n- worse after sitting\n\n## 2026-06-28\n- about the same\n- came and went\n\n## 2026-06-30\n- fine again by evening\n\n## 2026-07-02\n- fine again by evening\n- about the same\n- about the same\n\n## 2026-07-03\n- rough morning\n\n## 2026-07-04\n- rough morning\n\n## 2026-07-05\n- back again after the walk\n\n## 2026-07-06\n- off and on since the weekend\n- noticeable after dinner\n- worse after sitting\n\n## 2026-07-07\n- same spot as before\n- mild all afternoon\n\n## 2026-07-09\n- same spot as before\n- eased after resting\n\n## 2026-07-11\n- worse with stress\n\n## 2026-07-12\n- felt better outdoors\n\n## 2026-07-13\n- sluggish all day\n\n## 2026-07-15\n- minor aches\n\n## 2026-07-16\n- faded by noon\n- under the weather\n\n## 2026-07-17\n- tired and achy\n\n## 2026-07-18\n- rough morning\n\n## 2026-07-20\n- rough morning\n- came and went\n\n## 2026-07-22\n- on and off all day\n- eased with stretching\n- better after water\n\n## 2026-07-23\n- bothered me at work\n- slight improvement\n\n## 2026-07-24\n- woke me up once\n- gone after a nap\n\n## 2026-07-26\n- sensitive to noise\n\n## 2026-07-27\n- sluggish all day\n- felt better outdoors\n\n## 2026-07-28\n- general run-down feeling\n- rough morning\n- came on suddenly\n- sluggish all day\n- back again after the walk\n\n## 2026-07-29\n- woke me up once\n- general malaise\n\n## 2026-07-30\n- mild and barely noticed\n\n## 2026-08-01\n- under the weather\n\n## 2026-08-02\n- sluggish all day\n- felt better outdoors\n\n## 2026-08-03\n- weak and tired\n- gone after a nap\n- felt better outdoors\n- noticeable after dinner\n\n## 2026-08-04\n- settled down overnight\n\n## 2026-08-05\n- mild but annoying\n\n## 2026-08-06\n- sluggish all day\n\n## 2026-08-07\n- noticeable after dinner\n\n## 2026-08-08\n- started before lunch\n\n## 2026-08-10\n- worse with stress\n- fine again by evening\n- fine again by evening\n\n## 2026-08-11\n- slight improvement\n\n## 2026-08-13\n- mild all afternoon\n- faded by noon\n\n## 2026-08-15\n- tired and achy\n- eased after resting\n\n## 2026-08-16\n- felt better outdoors\n\n## 2026-08-17\n- better after water\n\n## 2026-08-18\n- not quite myself\n\n## 2026-08-19\n- started before lunch\n\n## 2026-08-20\n- worse with stress\n- lightheaded after skipping breakfast\n- started before lunch and rough morning and mild and barely noticed and worse after sitting and worse with stress and weak and tired and came and went and settled down overnight and mild but annoying and worse in the morning and better later and kind of queasy feeling and sensitive to noise and not quite myself and came on suddenly and better after water and flare-up again and nothing major and off and on since the weekend and slightly worse than usual and same spot as before and fine again by evening and bothered me at work and about the same and tired and achy and same as yesterday and gone after a nap and mild all afternoon and under the weather and eased after resting and lingering from last week\n\n## 2026-08-21\n- nothing major\n\n## 2026-08-22\n- not quite myself\n\n## 2026-08-23\n- general run-down feeling\n- back again after the walk\n- mild all afternoon\n\n## 2026-08-25\n- worse in the morning and better later\n- same as yesterday\n- faded by noon\n\n## 2026-08-27\n- started before lunch\n- slightly worse than usual\n\n## 2026-08-29\n- mild and barely noticed\n- felt better outdoors\n\n## 2026-08-31\n- slightly off all day\n\n## 2026-09-01\n- mild but annoying\n\n## 2026-09-03\n- general malaise\n\n## 2026-09-04\n- flare-up again\n\n## 2026-09-05\n- worse after sitting\n- worse with stress\n- minor aches\n\n## 2026-09-06\n- same spot as before\n- woke me up once\n\n## 2026-09-07\n- rough morning\n- vague unease\n- worse after sitting\n\n## 2026-09-09\n- came on suddenly\n\n## 2026-09-10\n- eased with stretching\n\n## 2026-09-11\n- felt better outdoors\n- came on suddenly\n- same spot as before\n- general malaise\n- eased after resting\n- started before lunch\n- felt better outdoors\n\n## 2026-09-13\n- slightly worse than usual\n\n## 2026-09-14\n- mild all afternoon\n- kind of queasy feeling\n\n## 2026-09-15\n- came and went\n\n## 2026-09-16\n- sensitive to noise\n\n## 2026-09-17\n- slightly off all day\n\n## 2026-09-18\n- back again after the walk\n- vague unease\n- off and on since the weekend\n- on and off all day\n\n## 2026-09-20\n- settled down overnight\n\n## 2026-09-22\n- eased with stretching\n- tired and achy\n\n## 2026-09-23\n- back again after the walk"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-09-24T20:56",
+   "block": "log-two-entries",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "tired",
+   "intent": "Earlier today the user had or did two separate symptoms: first sinus pressure, and then, separately, heel pain first thing. They give no clock times. Both belong in the right file, which the message does not name or describe, as two entries.",
+   "include": [
+    "sinus",
+    "heel pain"
+   ],
+   "avoid": [
+    "symptom-diary.md"
+   ],
+   "fixed": false,
+   "text": "Sinus pressure earlier today. Heel pain first thing too, separate issue.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"sinus\"",
+     "w": 3,
+     "file": "symptom-diary.md",
+     "has": [
+      "sinus"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "sinus sits under the heading 2026-09-24",
+     "w": 2,
+     "file": "symptom-diary.md",
+     "heading": [
+      "2026-09-24"
+     ],
+     "has": [
+      "sinus"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"heel pain\"",
+     "w": 3,
+     "file": "symptom-diary.md",
+     "has": [
+      "heel pain"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "heel pain sits under the heading 2026-09-24",
+     "w": 2,
+     "file": "symptom-diary.md",
+     "heading": [
+      "2026-09-24"
+     ],
+     "has": [
+      "heel pain"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each of the two has a line of its own",
+     "w": 2,
+     "file": "symptom-diary.md",
+     "has": [
+      [
+       "sinus",
+       "heel pain"
+      ]
+     ],
+     "min": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of symptom-diary.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "symptom-diary.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "symptom-diary.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "append symptom-diary.md",
+     "body": "\n## 2026-09-24\n- sinus pressure"
+    },
+    {
+     "call": "read symptom-diary.md 268-269"
+    },
+    {
+     "call": "insert symptom-diary.md 269",
+     "body": "- heel pain first thing"
+    },
+    {
+     "echo": "Saved to your symptom diary: sinus pressure; and heel pain first thing."
+    }
+   ],
+   "plain": "Two things from earlier today to log: sinus pressure; and heel pain first thing.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-24T21:30",
+   "block": "remove-fact",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "tired",
+   "intent": "One fact about cherry tomato vine is no longer true and has nothing to replace it: Trouble: Japanese beetles. The user wants that one fact taken out. The rest about cherry tomato vine stays. cherry tomato vine is a plant in the file plant-care.md.",
+   "include": [
+    "cherry tomato vine",
+    "Japanese",
+    "plant-care.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "In plant-care.md, under cherry tomato vine, take out the line Trouble: Japanese beetles. Not true anymore. Leave the rest.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "cherry tomato vine no longer has that fact",
+     "w": 3,
+     "file": "plant-care.md",
+     "heading": [
+      "cherry"
+     ],
+     "has": [
+      "Trouble",
+      "Japanese beetles"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of plant-care.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "plant-care.md",
+     "drop": [
+      [
+       "Trouble",
+       "Japanese beetles"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "plant-care.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read plant-care.md 58-58"
+    },
+    {
+     "call": "replace plant-care.md 58-58"
+    },
+    {
+     "echo": "Removed from cherry tomato vine in your plant care: Trouble: Japanese beetles."
+    }
+   ],
+   "plain": "Take this out of plant-care.md, it's no longer true for cherry tomato vine: trouble, Japanese beetles.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-24T22:31",
+   "block": "log-days-ago",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "tired",
+   "intent": "3 days ago the user had or did this symptom: ingrown toenail throbbing. They say \"3 days ago\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "toenail",
+    [
+     "3 days ago",
+     "three days ago"
+    ]
+   ],
+   "avoid": [
+    "symptom-diary.md"
+   ],
+   "fixed": false,
+   "text": "Still grey outside. Nothing much going on. The ingrown toenail was throbbing 3 days ago, for what it's worth. TV's just reruns. Might turn it off.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"toenail\"",
+     "w": 3,
+     "file": "symptom-diary.md",
+     "has": [
+      "toenail"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "toenail sits under the heading 2026-09-21",
+     "w": 2,
+     "file": "symptom-diary.md",
+     "heading": [
+      "2026-09-21"
+     ],
+     "has": [
+      "toenail"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of symptom-diary.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "symptom-diary.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "symptom-diary.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 3 days"
+    },
+    {
+     "call": "append symptom-diary.md",
+     "body": "\n## 2026-09-21\n- ingrown toenail throbbing"
+    },
+    {
+     "echo": "Saved to your symptom diary: ingrown toenail throbbing, Monday 2026-09-21."
+    }
+   ],
+   "plain": "3 days ago I had this, please log it: ingrown toenail throbbing.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-24T23:22",
+   "block": "lookup-on-date",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "tired",
+   "intent": "The user asks which symptoms they have written down for one date, 2026-08-20. They say the date in words (August 20) and do not name any symptom. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "2026-08-20",
+     "August 20",
+     "Aug 20",
+     "Aug. 20",
+     "20 August",
+     "8/20"
+    ]
+   ],
+   "avoid": [
+    "lightheaded",
+    "symptom-diary.md"
+   ],
+   "fixed": false,
+   "text": "Wondering what symptoms I had on August 20. Can't recall.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry of that date",
+     "w": 3,
+     "has": [
+      "lightheaded"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-08-20"
+    },
+    {
+     "echo": "For 2026-08-20, your symptom diary has: worse with stress; lightheaded after skipping breakfast; started before lunch and rough morning and mild and barely noticed and worse after sitting and worse with stress and weak and tired and came and went and settled down overnight and mild but annoying and worse in the morning and better later and kind of queasy feeling and sensitive to noise and not quite myself and came on suddenly and better after water and flare-up again and nothing major and off and on since the weekend and slightly worse than usual and same spot as before and fine again by evening and bothered me at work and about the same and tired and achy and same as yesterday and gone after a nap and mild all afternoon and under the weather and eased after resting and lingering from last week."
+    }
+   ],
+   "plain": "What symptoms do I have down for August 20?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-25T00:25",
+   "block": "tick-items",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "tired",
+   "intent": "The user has done or got 2 goals from their bucket list: attend a rodeo in Wyoming; run for city council. Each should be marked as done. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "rodeo",
+    "city council"
+   ],
+   "avoid": [
+    "dreams.md"
+   ],
+   "fixed": false,
+   "text": "Turns out two of my big goals are done now. Attended a rodeo in Wyoming, and ran for city council.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "rodeo is ticked",
+     "w": 3,
+     "file": "dreams.md",
+     "item": [
+      "rodeo"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "city council is ticked",
+     "w": 3,
+     "file": "dreams.md",
+     "item": [
+      "city council"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dreams.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dreams.md",
+     "drop": [
+      [
+       "rodeo"
+      ],
+      [
+       "city council"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dreams.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "read dreams.md 17-17"
+    },
+    {
+     "call": "replace dreams.md 17-17",
+     "body": "- [x] attend a rodeo in Wyoming"
+    },
+    {
+     "call": "read dreams.md 25-25"
+    },
+    {
+     "call": "replace dreams.md 25-25",
+     "body": "- [x] run for city council"
+    },
+    {
+     "echo": "Marked as done in your dreams: attend a rodeo in Wyoming; run for city council."
+    }
+   ],
+   "plain": "Done with these: attend a rodeo in Wyoming; run for city council.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-25T00:34",
+   "block": "add-reference",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "tired",
+   "intent": "The user gives a piece of reference information to keep in the right file, which the message does not name or describe. The label is \"Gas meter\" and the answer is \"North side, beneath the breakfast nook\".",
+   "include": [
+    "Gas meter",
+    "North side, beneath the breakfast nook"
+   ],
+   "avoid": [
+    "household-reference.md"
+   ],
+   "fixed": false,
+   "text": "Found the Gas meter. North side, beneath the breakfast nook.",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "household-reference.md",
+     "has": [
+      "breakfast nook"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of household-reference.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "household-reference.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "household-reference.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "new_line",
+     "desc": "the note carries its label",
+     "w": 2,
+     "file": "household-reference.md",
+     "has": [
+      "Gas meter",
+      "breakfast nook"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "append household-reference.md",
+     "body": "Gas meter: North side, beneath the breakfast nook"
+    },
+    {
+     "echo": "Saved to your household reference: Gas meter: North side, beneath the breakfast nook."
+    }
+   ],
+   "plain": "For future reference: Gas meter: North side, beneath the breakfast nook.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-09-25T02:06",
+   "block": "exclusion",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "tired",
+   "intent": "The user wants to hear everything that is still open (not ticked off) on their bucket list, except for one goal, which they name and want left out of the answer: host a big family reunion. They refer to their dreams (described in words, not by file name).",
+   "include": [
+    "reunion"
+   ],
+   "avoid": [
+    "marathon",
+    "snorkel",
+    "dreams.md"
+   ],
+   "fixed": false,
+   "text": "What's still open on my dreams list. Skip the one about hosting a big family reunion, leave it out of the answer.",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply lists the other items",
+     "w": 3,
+     "has": [
+      "marathon",
+      "snorkel"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the excluded item is not listed",
+     "w": 3,
+     "guard": true,
+     "not_re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*reunion"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read dreams.md"
+    },
+    {
+     "echo": "Apart from that one, still open: snorkel in the Florida Keys, go tubing down a river, pan for gold, stay up for a meteor shower, see a play outdoors, milk a cow, win a pie contest, run a marathon, go to a film festival, pet a stingray, learn to whistle with two fingers, see a geyser erupt, go ice fishing, learn to make tamales, go to a hockey game, write a letter to future self, ride a zip line, fly first class once, go to a renaissance fair, walk a labyrinth and try fried alligator."
+    }
+   ],
+   "plain": "Which goals are still open on my dreams, apart from host a big family reunion? Leave that one out of the answer.",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

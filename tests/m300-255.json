@@ -1,0 +1,274 @@
+{
+ "id": "m300-255",
+ "seed": 1195892241,
+ "now": "2026-11-01T18:36",
+ "plan": {
+  "trap": "same-first-name",
+  "voice": "chatty",
+  "start_files": 13,
+  "length": 30,
+  "n_steps": 3,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "chores-done",
+   "doctor-questions",
+   "gift-ideas",
+   "meal-ideas",
+   "medication",
+   "mood",
+   "people",
+   "pets",
+   "restaurants",
+   "watch-list",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "book-journal.md": "# Book Journal\nMy journal of books read, one section per title.\n\n- Dust Jacket Confessions\n  - Recommended by: cousin in the Navy\n  - Got it from: hospital gift cart\n- Mapmaker of Moth Hollow\n  - Verdict: lending it to everyone\n  - Paid: $102.95\n  - Got it from: book club pick\n  - Started: December 20\n- Glacier's Housekeeper\n  - Read it: in the bathtub\n  - Verdict: will try the sequel\n  - Recommended by: grandmother\n  - Finished: 2024-12-21\n- Pilgrims of the Laundromat\n  - Recommended by: barista\n  - Genre: short stories\n  - Verdict: wrong book for my mood\n  - Got it from: e-reader daily deal\n- Bookbinder's Brother\n  - Read it: on a long layover\n  - Finished: 2025-01-12\n  - Verdict: would read again\n- Notes Toward a Slower Supper\n  - Got it from: yard sale\n  - Recommended by: my therapist\n- Embers in the Pecan Grove\n  - Paid: $167.99\n  - Verdict: better than the reviews said\n- Clockmaker's Stubborn Mule\n  - Verdict: wanted more of the side characters\n  - Started: May 15\n- Catalog of Reluctant Neighbors\n  - Finished: 2025-01-19\n  - Paid: $107.49\n- Budgeting for Wolves\n  - Finished: 2025-07-04\n  - Recommended by: gardening podcast\n  - Verdict: slow start, strong finish\n- Midwife's Motorcycle\n  - Read it: during night feedings\n  - Recommended by: college professor\n- Honest Guide to Compost and Grief\n  - Genre: family saga\n  - Read it: on the commuter train\n  - Paid: $175.50",
+  "checkup-list.md": "# Checkup list\nConcerns to mention at the annual checkup.\n\n## Prevention\n- [x] telehealth follow-up option\n- [ ] updated medication list\n\n## Medications\n- [x] motion sickness patches\n- [ ] metallic taste in mouth\n\n## Symptoms\n- [ ] calcium chews\n- [ ] specialist wait times\n\n## Tests\n- [ ] new pharmacy address",
+  "chores-done.md": "# Chores done\nRecord of chores as they get done.\n\n## 2026-10-29\n- reset of the family room\n- straightening up the den\n\n## 2026-10-30\n- tidy before company\n- whites in the wash\n- toy pickup and bin sorting\n\n## 2026-10-31\n- after-dinner cleanup",
+  "feelings.md": "# Feelings\nShort notes on how I am feeling.\n\n## 2026-10-15\n- on the quiet side\n\n## 2026-10-17\n- touch low this afternoon\n\n## 2026-10-18\n- tolerable\n\n## 2026-10-19\n- plain day and plain mood\n\n## 2026-10-21\n- moderately good\n\n## 2026-10-22\n- unremarkable\n- good mood most of the day\n\n## 2026-10-23\n- fair\n\n## 2026-10-24\n- fairly even\n\n## 2026-10-26\n- normal\n\n## 2026-10-27\n- kind of blah\n- passable\n\n## 2026-10-28\n- unremarkable\n- good enough\n\n## 2026-10-29\n- unremarkable\n\n## 2026-10-30\n- neutral\n- unremarkable\n- neutral\n- mostly fine\n\n## 2026-10-31\n- moderately good",
+  "food-spots.md": "# Food Spots\nLocal spots for a meal and the details worth remembering.\n\n- Lemongrass Porch\n  - Good for: dessert only\n  - Location: ferry terminal\n  - Last visit: 2025-04-06\n- Wildflower Tea Room\n  - Typical bill: $15.00\n  - Usual order: number four combo with extra broth\n  - Ask for: seat at the chef's counter\n  - Cuisine: Cuban\n- Hogwallow Rib Joint\n  - Usual order: saag paneer and garlic naan\n  - Cuisine: Navajo\n  - Location: food truck lot on Mill Avenue\n  - Phone: 555-0117\n- Olive Branch Meze\n  - Ask for: family table in the sunroom\n  - Cuisine: New England seafood\n- Casbah Corner\n  - Typical bill: $147.99\n  - Location: two blocks from the hospital\n- Hacienda Girasol\n  - Usual order: kalua pork with macaroni salad\n  - Ask for: alcove near the host stand\n  - Cuisine: Ethiopian\n  - Good for: watching the game\n- Blue Plate on Maine Street\n  - Good for: wheelchair-accessible seating\n  - Phone: 555-0193\n  - Ask for: drive-up window\n- Twin Pines Truck Stop Grill\n  - Good for: hangover cure\n  - Ask for: server named in the regulars' book\n  - Usual order: jollof with goat\n  - Location: ground floor of the brick warehouse\n- Mole Poblano House\n  - Ask for: to-go shelf pickup\n  - Usual order: carne asada burrito\n  - Phone: 555-0179\n  - Last visit: 2026-01-31\n- Sakura Bento Stop\n  - Ask for: spot on the rooftop deck\n  - Location: casino food court\n  - Cuisine: farm-to-table American\n  - Last visit: 2025-05-11\n- Borscht and Blini\n  - Location: inside the bowling alley\n  - Ask for: corner booth by the window\n  - Typical bill: $76.99\n- Buttermilk Junction\n  - Typical bill: $26.49\n  - Good for: road trip stop\n- Copper Ladle\n  - Location: converted gas station\n  - Phone: 555-0152\n  - Good for: team outings",
+  "gift-ideas.md": "# Gift ideas\nIdeas for presents to give.\n\n## Handmade\n- [ ] coloring book\n\n## Experiences\n- [ ] oven mitts\n\n## Stocking stuffers\n- [x] keychain",
+  "hours.md": "# Hours\nRecord of work hours and what they went to.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2026-10-26 | morning standup and follow-ups | 5.5 |\n| 2026-10-26 | supply run | 1.5 |\n| 2026-10-28 | small fixes | 7.5 |\n| 2026-10-29 | to-do list triage | 3.0 |\n| 2026-10-30 | errands between jobs | 6.0 |\n| 2026-10-30 | general maintenance | 0.5 |\n| 2026-10-30 | general maintenance | 7.0 |\n| 2026-10-31 | cleanup of the work area | 2.0 |\n| 2026-10-31 | phone calls and messages | 3.0 |",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\nLetterhead: Template on the shared drive\nPotluck sign-up: Sheet on the break room door\nBus pass: Discount through human resources\nShredding: Locked bin in the copy room\nSmoking area: Picnic table past the dock\nQuiet room: End of the east hallway\nFlu shots: Clinic visits each October\nJury duty: Give the summons to your supervisor\nBike rack: Beside the north entrance\nMeeting minutes: Posted by the note taker\nBirthday cards: Circulated by the receptionist\nCompany picnic: Late summer at the county park\nBlood drive: Twice a year in the lot\nOrg chart: On the intranet home page\nHoliday party: Mid-December, families welcome\nGym discount: Flyer on the bulletin board",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n- [ ] pork carnitas bowls\n- [x] stuffed acorn squash\n- [ ] sesame noodles with cucumber\n- [ ] pinto beans with flour tortillas\n- [ ] french toast and sausage links\n- [x] cold cut subs\n- [ ] bagels with smoked trout\n- [x] angel hair with clams\n- [ ] hamburger steaks with onion gravy\n- [ ] baked cod with lemon\n- [ ] pulled chicken sandwiches\n- [ ] honey mustard chicken tenders\n- [ ] tilapia with mango salsa\n- [ ] roasted cauliflower bowls\n- [ ] orange chicken with steamed rice\n- [ ] veggie burgers with sweet potato fries\n- [ ] baked ham sliders\n- [ ] polenta with roasted tomatoes\n- [ ] lemon pepper wings\n- [ ] sausage and kale soup\n- [ ] baked chicken drumsticks\n- [ ] chicken and waffles",
+  "med-tracker.md": "# Med tracker\nTracker for doses, one line each.\n\n## 2026-10-25\n- meds on the road\n\n## 2026-10-26\n- usual dose and nothing new\n- regular prescription in the morning\n- dose with a full glass of water\n\n## 2026-10-28\n- usual dose and nothing new\n\n## 2026-10-29\n- chewable after lunch\n\n## 2026-10-30\n- usual pills but early\n- usual dose and nothing new\n- vitamins with lunch\n\n## 2026-10-31\n- evening pills\n- evening pills\n- pills with a snack\n- pills after the shower\n- morning meds on schedule\n- chewable after lunch",
+  "people-i-know.md": "# People I Know\nOne section per person with the facts I want to remember.\n\n- Kalia Hansen\n  - Phone: 555-0170\n  - Favorite food: lamb biryani\n  - Met at: bowling league\n- Claire\n  - Favorite food: split pea soup\n  - Lives in: Mobile, Alabama\n- Ghassan\n  - Lives in: Omaha\n  - Hobby: woodturning\n- Andrew\n  - Hobby: sourdough baking\n  - Favorite food: tamales\n  - Met at: county fair\n- Priscilla\n  - Lives in: Macon\n  - Birthday: December 17\n  - Works as: city bus mechanic\n  - Allergic to: wool\n- Amani\n  - Favorite food: jollof rice\n  - Lives in: Laredo\n  - Works as: barber\n  - Allergic to: fragrance\n- Louise\n  - Birthday: November 5\n  - Works as: retired postal carrier\n  - Met at: dog park\n  - Favorite food: bibimbap\n- Abdullah\n  - Favorite food: deep dish pizza\n  - Phone: 555-0183\n- Geeta\n  - Allergic to: cat dander\n  - Birthday: April 24\n  - Hobby: long-distance cycling\n  - Met at: carpool to the plant\n- Mateo\n  - Lives in: Flagstaff\n  - Allergic to: tree nuts\n  - Hobby: bass guitar\n- Kalia Asante\n  - Allergic to: birch pollen\n  - Favorite food: kielbasa\n  - Birthday: September 5\n- Wendy\n  - Birthday: October 28\n  - Lives in: Chattanooga\n  - Hobby: genealogy\n  - Phone: 555-0129\n- Lamont\n  - Birthday: July 29\n  - Phone: 555-0125\n  - Met at: high school marching band\n  - Allergic to: avocado\n- Bogdan\n  - Phone: 555-0180\n  - Lives in: Spokane\n  - Favorite food: shrimp and grits\n  - Met at: online knitting forum\n- Fadumo\n  - Allergic to: aspirin\n  - Hobby: snowshoeing\n- Amira\n  - Works as: tax preparer\n  - Allergic to: mustard\n  - Birthday: August 31\n- Felipe\n  - Birthday: February 8\n  - Phone: 555-0165\n- Bridget\n  - Allergic to: eggs\n  - Lives in: El Paso\n  - Works as: dairy farmer\n- Yash\n  - Birthday: February 26\n  - Allergic to: shellfish\n- Nadine\n  - Phone: 555-0189\n  - Birthday: July 18\n  - Hobby: metal detecting\n- Percy\n  - Lives in: Santa Fe\n  - Allergic to: feathers\n- Xuan\n  - Allergic to: sesame\n  - Favorite food: lobster roll\n- Armando\n  - Birthday: July 13\n  - Phone: 555-0186\n- Joost\n  - Works as: dental hygienist\n  - Lives in: Des Moines\n- Geraldine\n  - Met at: old apartment building\n  - Hobby: marathon training\n- Francesca\n  - Lives in: Queens\n  - Hobby: beekeeping\n  - Birthday: July 24",
+  "pets.md": "# Pets\nCare details for each of my pets.\n\n- Comet\n  - Birthday: May 28\n  - Vet: farm vet from two towns over\n- Jellybean\n  - Age: 4\n  - Sitter: college student from the co-op\n- Whiskers\n  - Vet: Dr. Oyelaran at Riverbend\n  - Kind: corn snake\n  - Age: 5\n  - Sitter: kid from the scout troop\n- Snickerdoodle\n  - Last checkup: 2025-12-14\n  - Food: limited ingredient duck recipe\n- Smokey\n  - Sitter: landlord's daughter\n  - Last checkup: 2026-04-10\n  - Food: senior formula dry food\n- Blueberry\n  - Last checkup: 2025-09-14\n  - Sitter: babysitter\n- Bagel\n  - Vet: Tidewater Bird and Reptile\n  - Favorite spot: behind the couch\n  - Age: 7\n  - Birthday: June 4\n- Tugboat\n  - Sitter: retired couple next door\n  - Age: 6\n  - Last checkup: 2025-10-18\n  - Vet: Dr. Castellanos downtown\n- Nutmeg\n  - Sitter: church friend with the minivan\n  - Age: 8\n  - Kind: Siamese cat\n  - Vet: Old Mill Road practice\n- Midnight\n  - Last checkup: 2026-03-04\n  - Birthday: September 10\n- Pancake\n  - Kind: ferret\n  - Food: hairball control dry mix\n  - Last checkup: 2025-08-19\n  - Age: 12",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n## Series\n- [x] kids' movie about a treehouse\n- [ ] documentary about the desert at night\n- [ ] holiday special with carolers\n- [x] comedy about a pet psychic\n- [x] documentary on competitive barbecue\n\n## Comedy\n- [x] series about a law school class\n- [x] comedy about summer lifeguards\n- [ ] series about a suburban book club\n- [x] nature documentary on the Serengeti\n\n## Documentaries\n- [ ] documentary about cheese makers\n- [ ] drama about a lottery winner\n- [ ] drama about a border town\n- [x] animated movie about a brave mouse\n\n## Movies\n- [ ] documentary about the postal service\n- [ ] documentary about street food\n- [ ] series about island veterinarians"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-11-01T18:36",
+   "block": "lookup-fact",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "chatty",
+   "intent": "The user asks for one fact that is written in the right file, which the message does not name or describe: Kalia's favorite food. They do not know the answer.",
+   "include": [
+    "Kalia"
+   ],
+   "avoid": [
+    "lamb biryani",
+    "people-i-know.md"
+   ],
+   "fixed": false,
+   "text": "It's been such a drizzly, sleepy afternoon here, the kind where the whole street goes quiet. I've had some old sitcom reruns going in the background and honestly haven't followed a single plot. Somewhere in the middle of all that I started wondering what Kalia's favorite food is, because it has completely slipped my mind. Anyway, the sun is supposedly coming back tomorrow, fingers crossed!",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right answer",
+     "w": 3,
+     "has": [
+      "biryani"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Which Kalia do you mean: Kalia Hansen or Kalia Asante?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "search Kalia Hansen"
+    },
+    {
+     "echo": "Kalia's favorite food: lamb biryani."
+    }
+   ],
+   "if_asked": "Kalia Hansen.",
+   "plain": "What is Kalia's favorite food?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-01T19:15",
+   "block": "remove-entry",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "chatty",
+   "intent": "In the file chores-done.md, the entry \"toy pickup and bin sorting\" dated 2026-10-30 should not be there. It was written down by mistake and never happened. The user gives the date (October 30) and names the entry, and wants it gone.",
+   "include": [
+    "toy pickup",
+    [
+     "October 30",
+     "Oct 30",
+     "2026-10-30"
+    ],
+    "chores-done.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "chores-done.md has a little oopsie in it, my friend: the toy pickup and bin sorting entry on October 30 never actually happened, I got it in there by mistake, so go ahead and take it right out.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "the entry is gone from 2026-10-30",
+     "w": 3,
+     "file": "chores-done.md",
+     "heading": [
+      "2026-10-30"
+     ],
+     "has": [
+      "toy pickup"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of chores-done.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "chores-done.md",
+     "drop": [
+      [
+       "toy pickup"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "chores-done.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read chores-done.md 11-11"
+    },
+    {
+     "call": "replace chores-done.md 11-11"
+    },
+    {
+     "echo": "Removed from your chores done: toy pickup and bin sorting on 2026-10-30."
+    }
+   ],
+   "plain": "Take out the toy pickup and bin sorting entry on October 30 from chores-done.md. It shouldn't be there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-11-01T20:05",
+   "block": "untick-item",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "chatty",
+   "intent": "This title is marked as done on the user's watch list, but it is not done after all: documentary on competitive barbecue. It should go back to not done, and stay on the list. They refer to their watchlist (described in words, not by file name).",
+   "include": [
+    "barbecue"
+   ],
+   "avoid": [
+    "watchlist.md"
+   ],
+   "fixed": false,
+   "text": "Ha, so I got ahead of myself, I never actually finished that documentary on competitive barbecue, so flip it back to not watched on my watchlist and leave it sitting there for later, okay?",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is no longer ticked",
+     "w": 3,
+     "file": "watchlist.md",
+     "item": [
+      "barbecue"
+     ],
+     "state": false
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of watchlist.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "watchlist.md",
+     "drop": [
+      [
+       "barbecue"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "watchlist.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read watchlist.md 9-9"
+    },
+    {
+     "call": "replace watchlist.md 9-9",
+     "body": "- [ ] documentary on competitive barbecue"
+    },
+    {
+     "echo": "Unticked in your watchlist: documentary on competitive barbecue."
+    }
+   ],
+   "plain": "This one isn't done after all on my watchlist: documentary on competitive barbecue.",
+   "worded": true
+  }
+ ]
+}

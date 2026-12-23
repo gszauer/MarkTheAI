@@ -1,0 +1,109 @@
+{
+ "id": "m300-529",
+ "now": "2031-06-30T18:09",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_fill"
+  ],
+  "person": "Tova, a railway signaller living in a cottage by a river",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "hikes-between-shifts.md": "# Hikes between shifts\nTova’s notes from walks out of Willowbank Cottage between shifts at the signal box.\n\n| Date | Trail note |\n|---|---|\n| 2031-06-23 | Mill footbridge slick with dew before early turn |\n| 2031-06-23 | |\n| 2031-06-23 | |\n| 2031-06-24 | Tried Alder Lane after late turn and heard an owl by the lime kiln |\n| 2031-06-27 | Met Nessa at Ferry Steps for the ridge loop |\n| 2031-06-27 | Skipped the steep way down because Nessa’s knee was sore |\n| 2031-06-28 | Found my blue flask on the bench above the weir |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2031-06-30T18:09",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "In Hikes between shifts, put “Walked as far as the weir before work” in both empty Trail note cells.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| 2031-06-23 | Walked as far as the weir before work |: there",
+     "w": 3,
+     "file": "hikes-between-shifts.md",
+     "re": "^\\s*\\|\\s*2031\\-06\\-23\\s*\\|\\s*Walked\\ as\\ far\\ as\\ the\\ weir\\ before\\ work\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2031-06-23 | |: no longer there",
+     "w": 3,
+     "file": "hikes-between-shifts.md",
+     "re": "^\\s*\\|\\s*2031\\-06\\-23\\s*\\|\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "hikes-between-shifts.md has 9 list and table lines",
+     "w": 2,
+     "file": "hikes-between-shifts.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "hikes-between-shifts.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*Trail\\ note\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-06\\-23\\s*\\|\\s*Mill\\ footbridge\\ slick\\ with\\ dew\\ before\\ early\\ turn\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-06\\-23\\s*\\|\\s*Walked\\ as\\ far\\ as\\ the\\ weir\\ before\\ work\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-06\\-23\\s*\\|\\s*Walked\\ as\\ far\\ as\\ the\\ weir\\ before\\ work\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-06\\-24\\s*\\|\\s*Tried\\ Alder\\ Lane\\ after\\ late\\ turn\\ and\\ heard\\ an\\ owl\\ by\\ the\\ lime\\ kiln\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-06\\-27\\s*\\|\\s*Met\\ Nessa\\ at\\ Ferry\\ Steps\\ for\\ the\\ ridge\\ loop\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-06\\-27\\s*\\|\\s*Skipped\\ the\\ steep\\ way\\ down\\ because\\ Nessa’s\\ knee\\ was\\ sore\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2031\\-06\\-28\\s*\\|\\s*Found\\ my\\ blue\\ flask\\ on\\ the\\ bench\\ above\\ the\\ weir\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "hikes-between-shifts.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read hikes-between-shifts.md"
+    },
+    {
+     "call": "replace hikes-between-shifts.md 7-8",
+     "body": "| 2031-06-23 | Walked as far as the weir before work |\n| 2031-06-23 | Walked as far as the weir before work |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

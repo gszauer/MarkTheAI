@@ -1,0 +1,192 @@
+{
+ "id": "m300-193",
+ "seed": 1649828327,
+ "now": "2027-11-20T14:47",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 3,
+  "length": 0,
+  "n_steps": 2,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-log",
+   "symptoms"
+  ]
+ },
+ "files": {
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n- 2027-11-14 10:35 AM: bothered me at work\n- 2027-11-15 9:35 AM: mild discomfort that passed quickly\n- 2027-11-17 10:20 PM: general malaise\n- 2027-11-19 7:45 AM: fine again by evening\n- 2027-11-19 3:10 PM: not quite myself",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n- 2027-11-16 6:05 AM: fluids topped up at home, $817.00\n- 2027-11-16 10:30 AM: gas at the corner station, $706.00\n- 2027-11-16 1:40 PM: fuel pump replacement, $26.00\n- 2027-11-16 9:30 PM: regular unleaded for a full tank, $482.50\n- 2027-11-17 6:45 AM: quick check at the garage, $560.00\n- 2027-11-17 3:55 PM: regular unleaded for a full tank, $165.50\n- 2027-11-17 5:15 PM: gas at the warehouse club, $689.00\n- 2027-11-17 7:00 PM: fill-up at dawn, $15.00\n- 2027-11-17 10:25 PM: fluids topped up at home, $197.00\n- 2027-11-18 3:25 PM: gas in the rain, $41.50\n- 2027-11-18 7:50 PM: gas for the borrowed truck, $701.00\n- 2027-11-19 2:00 PM: misc parts from the auto store, $383.50"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-20T14:47",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "formal",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "big-goals.md"
+   ],
+   "fixed": false,
+   "text": "I believe that one ought to go in with the others as well.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "That goes on the list.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-11-20T16:14",
+   "block": "correct-date",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "formal",
+   "intent": "In the file vehicle-log.md, the entry \"fuel pump replacement\" is dated 2027-11-16 (November 16), and that is the wrong day. The right date is November 19 (that is 2027-11-19). The user names the entry and gives the right date. Nothing else about the entry changes.",
+   "include": [
+    "fuel pump",
+    [
+     "November 19",
+     "Nov 19",
+     "2027-11-19"
+    ],
+    "vehicle-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "In vehicle-log.md, the entry for the fuel pump replacement carries the wrong date. Please change it from November 16 to November 19 and leave the rest of the entry as it is.",
+   "skills": [
+    "taking-notes",
+    "line-numbers",
+    "dates-times"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry is now dated 2027-11-19",
+     "w": 3,
+     "file": "vehicle-log.md",
+     "has": [
+      "fuel pump",
+      "2027-11-19"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 1:40 PM",
+     "w": 2,
+     "file": "vehicle-log.md",
+     "has": [
+      "fuel pump",
+      "1:40 PM",
+      "2027-11-19"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its number is still 26.00",
+     "w": 2,
+     "file": "vehicle-log.md",
+     "has": [
+      "fuel pump",
+      "26.00",
+      "2027-11-19"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry is no longer dated 2027-11-16",
+     "w": 2,
+     "guard": true,
+     "file": "vehicle-log.md",
+     "has": [
+      "fuel pump",
+      "2027-11-16"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of vehicle-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "vehicle-log.md",
+     "drop": [
+      [
+       "fuel pump",
+       "2027-11-16"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "vehicle-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read vehicle-log.md 6-6"
+    },
+    {
+     "call": "replace vehicle-log.md 6-6",
+     "body": "- 2027-11-19 1:40 PM: fuel pump replacement, $26.00"
+    },
+    {
+     "echo": "Fixed in your vehicle log: fuel pump replacement is now on 2027-11-19."
+    }
+   ],
+   "plain": "The fuel pump replacement in vehicle-log.md is on the wrong day. It should be November 19, not November 16.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "m300-505",
+ "now": "2029-02-21T13:41",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "c_tick"
+  ],
+  "person": "Wes, a railway signaller living in a seaside town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "york-weekend.md": "# York weekend with Nell\nWhat I need to pack for two nights at Nell's after my Friday shift in Whitby.\n\n- [ ] Rail staff pass from my work lanyard\n- [ ] Clean shirt for Nell's birthday tea\n- [ ] Lemon biscuits from the bakery by the harbour\n- [ ] Old signal box photo for Nell's frame\n- [ ] Earplugs for the spare room over the pub\n- [x] Waterproof jacket for the walk along the Ouse\n- [x] Phone charger from beside the kettle\n- [x] Spare socks and toothbrush"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-02-21T13:41",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On the York weekend list, I’ve packed my employee train ID.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "- [x] Rail staff pass from my work lanyard: there",
+     "w": 3.0,
+     "file": "york-weekend.md",
+     "re": "^\\s*[-*+]\\s*\\[x\\]\\s*Rail\\ staff\\ pass\\ from\\ my\\ work\\ lanyard\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "york-weekend.md has 8 list and table lines",
+     "w": 2,
+     "file": "york-weekend.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "york-weekend.md",
+     "patterns": [
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Rail\\ staff\\ pass\\ from\\ my\\ work\\ lanyard\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Clean\\ shirt\\ for\\ Nell's\\ birthday\\ tea\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Lemon\\ biscuits\\ from\\ the\\ bakery\\ by\\ the\\ harbour\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Old\\ signal\\ box\\ photo\\ for\\ Nell's\\ frame\\s*$",
+      "^\\s*[-*+]\\s*\\[ \\]\\s*Earplugs\\ for\\ the\\ spare\\ room\\ over\\ the\\ pub\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Waterproof\\ jacket\\ for\\ the\\ walk\\ along\\ the\\ Ouse\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Phone\\ charger\\ from\\ beside\\ the\\ kettle\\s*$",
+      "^\\s*[-*+]\\s*\\[x\\]\\s*Spare\\ socks\\ and\\ toothbrush\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "york-weekend.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read york-weekend.md"
+    },
+    {
+     "call": "replace york-weekend.md 4-4",
+     "body": "- [x] Rail staff pass from my work lanyard"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": "m300-391",
+ "seed": 2091043846,
+ "now": "2027-02-22T18:06",
+ "plan": {
+  "trap": "same-first-name",
+  "voice": "lowercase",
+  "start_files": 17,
+  "length": 0,
+  "n_steps": 4,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "chores-done",
+   "errands",
+   "expenses",
+   "food",
+   "meal-ideas",
+   "music-practice",
+   "packing",
+   "people",
+   "reading-list",
+   "recipes",
+   "running",
+   "subscriptions",
+   "tech-setup",
+   "to-dos",
+   "watch-list",
+   "weight"
+  ]
+ },
+ "files": {
+  "big-goals.md": "# Big goals\nOnce-in-a-lifetime things to do.\n\n## Adventure\n- [ ] tour a state capitol\n- [x] make maple syrup from scratch\n- [ ] walk across a suspension bridge\n\n## Family\n- [ ] visit a ghost town\n- [ ] throw a surprise party\n\n## Skills\n- [ ] go to a film festival\n- [ ] catch a foul ball\n\n## Creative\n- [ ] learn to drive a stick shift\n- [ ] learn to whistle with two fingers",
+  "body-weight.md": "# Body weight\nDated record of my body weight.\n\n| Date | Pounds |\n|---|---|\n| 2027-02-07 | 182.0 |\n| 2027-02-08 | 181.4 |\n| 2027-02-09 | 181.2 |\n| 2027-02-10 | 182.0 |\n| 2027-02-11 | 181.8 |\n| 2027-02-13 | 182.0 |\n| 2027-02-14 | 181.4 |\n| 2027-02-15 | 181.2 |\n| 2027-02-16 | 180.6 |\n| 2027-02-17 | 180.6 |\n| 2027-02-18 | 180.8 |\n| 2027-02-19 | 180.4 |\n| 2027-02-20 | 180.0 |\n| 2027-02-21 | 180.4 |",
+  "dinner-ideas.md": "# Dinner ideas\nIdeas for what to make for dinner.\n\n## Weeknight dinners\n- [x] chicken lettuce wraps\n- [x] grilled chicken thighs with corn on the cob\n\n## Company meals\n- [x] potato soup with chives\n- [x] pork carnitas bowls\n\n## Meatless\n- [x] coconut shrimp with rice\n- [x] chicken and waffles\n\n## Slow cooker\n- [ ] spinach and feta stuffed chicken\n- [ ] vegetable soup with barley",
+  "errands.md": "# Errands\nErrands to run around town.\n\n- [ ] get trash stickers\n- [x] buy furnace filter\n- [ ] pick up bagels\n- [ ] pick up sandwich rolls\n- [ ] get newspaper\n- [ ] buy candles\n- [ ] pick up milk\n- [ ] pick up dog treats\n- [x] buy tomato cages\n- [ ] buy wrapping paper\n- [ ] buy batteries\n- [ ] buy plant food\n- [x] grab coffee beans\n- [ ] pick up takeout\n- [ ] pick up screws and nails\n- [x] buy envelopes\n- [ ] get quarters for laundry\n- [x] stop by the bank\n- [ ] buy bread\n- [ ] get shoelaces",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n## 2027-02-17\n- sock matching\n\n## 2027-02-19\n- spot cleaning here and there\n\n## 2027-02-20\n- desk tidying\n- few small chores\n\n## 2027-02-21\n- picking up after the kids\n- putting things back where they go",
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n- 2027-02-18 6:15 PM: session with a friend, 45 min\n- 2027-02-19 6:20 AM: run-through of the usual set, 35 min\n- 2027-02-19 3:55 PM: session with a friend, 30 min\n- 2027-02-19 8:20 PM: counting out loud, 20 min\n- 2027-02-20 12:20 PM: noodling around, 35 min\n- 2027-02-21 3:00 PM: beginner book exercises, 60 min",
+  "people-i-know.md": "# People I Know\nOne section per person with the facts I want to remember.\n\n- Everett Chatterjee\n  - Met at: roller rink\n  - Works as: barber\n- Everett Lehmann\n  - Phone: 555-0140\n  - Works as: middle school band director\n  - Allergic to: bee stings",
+  "purchases.md": "# Purchases\nThings I buy and what they cost.\n\n- 2027-02-10 7:25 AM: picture frame\n- 2027-02-11 7:30 AM: breakfast at the diner\n- 2027-02-12 6:20 AM: card for a coworker\n- 2027-02-12 7:20 AM: birthday dinner for mom\n- 2027-02-13 8:55 PM: small repair at the cobbler\n- 2027-02-14 6:10 PM: gift wrap and tape\n- 2027-02-14 7:50 PM: birthday dinner for mom\n- 2027-02-16 10:20 PM: iced tea on the drive\n- 2027-02-18 4:50 PM: shoelaces and insoles\n- 2027-02-20 6:10 AM: reusable water bottle\n- 2027-02-20 8:55 AM: lunch out with coworkers\n- 2027-02-20 1:20 PM: hand soap refills\n- 2027-02-20 10:15 PM: sandwich at the deli\n- 2027-02-21 7:30 AM: birthday dinner for mom",
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n- coconut curry\n  - Occasion: late-night cravings\n  - Last made: 2025-06-08\n  - Source: high school home ec binder\n  - Secret ingredient: cardamom pods\n- huevos rancheros\n  - Serves: 12\n  - Pairs with: saltine crackers\n  - Source: mother-in-law's kitchen\n- chicken and dumplings\n  - Batch cost: $32.00\n  - Secret ingredient: nutritional yeast\n  - Occasion: Passover\n- carrot cake\n  - Source: Navy galley days\n  - Cookware: nonstick griddle\n- gingerbread loaf\n  - Pairs with: hot sauce on the side\n  - Serves: 10\n- sloppy joes\n  - Batch cost: $12.99\n  - Last made: 2026-09-01\n  - Source: PTA bake sale sheet\n- frybread\n  - Serves: 11\n  - Secret ingredient: fresh ginger\n- cinnamon rolls\n  - Pairs with: cornbread muffins\n  - Source: uncle's food truck\n  - Occasion: Friday fish fry\n- wild rice hotdish\n  - Last made: 2026-04-13\n  - Source: aunt's handwritten index card\n- granola\n  - Batch cost: $172.95\n  - Secret ingredient: pickle brine\n  - Source: temple sisterhood collection\n- oxtail stew\n  - Serves: 9\n  - Source: great-grandmother's tin box\n  - Occasion: Mardi Gras\n  - Secret ingredient: soy sauce",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n- alumni association membership\n  - Started: 2026-04-10\n  - How to cancel: close through the bank's bill pay\n  - Cost: $165.49\n- boat slip rental\n  - Plan: premium, four screens\n  - How to cancel: send a note to the owner\n- vitamin refill plan\n  - Note: signed up at the county fair\n  - How to cancel: by the end of the season\n- satellite radio\n  - How to cancel: certified letter\n  - Cost: $166.99\n- credit monitoring\n  - How to cancel: email the billing office\n  - Note: bundled discount ends soon\n  - Paid from: partner's card\n  - Started: 2025-10-21\n- campground club\n  - Paid from: automatic bank draft\n  - Plan: nonprofit rate\n  - Renews: 2027-07-06\n- bowling league fees\n  - Paid from: student account\n  - Renews: 2027-08-17\n  - Note: reimbursed by employer",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-02-13 | windy run | 10.0 |\n| 2027-02-14 | run in the dark | 1.5 |\n| 2027-02-15 | windy run | 8.5 |\n| 2027-02-16 | weekend long run | 11.5 |\n| 2027-02-17 | quick run in the rain | 5.0 |\n| 2027-02-19 | quick run in the rain | 9.5 |\n| 2027-02-19 | weekend long run | 5.5 |\n| 2027-02-20 | jog around the block | 5.5 |\n| 2027-02-21 | run on icy sidewalks | 7.5 |",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n1. spare car key\n2. safety pins\n3. light scarf\n4. windbreaker\n5. rope\n6. guidebook\n7. boarding pass printout\n8. wristwatch\n9. wet wipes\n10. trekking poles\n11. reusable tote\n12. t-shirts\n13. hair ties\n14. moisturizer\n15. matches\n16. pain reliever\n17. sewing kit\n18. itinerary\n19. slippers\n20. whistle\n21. leggings",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n- [ ] 2027-03-20: tidy desk\n- [ ] 2027-03-03: take vitamins\n- [x] 2027-02-28: wipe kitchen counters\n- [x] 2027-04-03: read one chapter\n- [ ] 2027-04-01: clean microwave\n- [ ] 2027-03-15: brush the cat\n- [x] 2027-03-04: wash bath towels\n- [ ] 2027-03-17: refill bird feeder\n- [ ] 2027-02-27: empty dishwasher\n- [ ] 2027-03-16: fold laundry\n- [x] 2027-03-28: review calendar for next week\n- [ ] 2027-02-28: balance checkbook\n- [x] 2027-03-31: shred old bank statements\n- [ ] 2027-03-28: scrub bathtub\n- [ ] 2027-03-04: pay water bill",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\nMap app: Avoids tolls by default\nEarbuds: Charge on Mondays\nDark mode: Follows the time of day\nVideo calls: Tablet on its stand in the kitchen\nLaptop lid: Closing it puts the machine to sleep\nPodcast app: Skips silence, speed one and a quarter\nOld phone: Wiped and kept in the drawer\nFamily tech help: Weekends after lunch\nTrackpad: Tap to click enabled\nCharging station: Nightstand, three-port brick\nPhone case: Rugged one with the card slot\nDesk lamp: Dimmable, plugged into the monitor hub\nPrinter default: Double-sided, black and white\nFont size: One step larger than default\nScreen protector: Tempered glass, replaced in spring\nPhoto editing: Free editor on the tower\nTV sleep timer: Two hours\nTV picture mode: Movie mode, motion smoothing turned off\nAlarm clock: Phone on the dresser, 6:15 weekdays",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n1. novel about rival florists\n2. story collection about night-shift workers\n3. book on training for a triathlon\n4. book on the geology of canyons\n5. introduction to chess openings\n6. guide to knitting sweaters\n7. memoir of growing up on a dairy farm\n8. novel about a failing newspaper\n9. handbook on public speaking\n10. book about coral reefs\n11. novel about a small-town librarian\n12. children's book about a lost mitten\n13. guide to composting at home\n14. primer on the stock market",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n- [ ] drama about a lottery winner\n- [ ] documentary about street murals\n- [ ] documentary about the desert at night\n- [ ] drama about a border town\n- [x] romance set in a bookstore\n- [ ] series about a small-town sheriff\n- [ ] series on ancient ruins\n- [ ] documentary about street food\n- [ ] movie about a snow day\n- [ ] documentary about cheese makers\n- [x] documentary about hot air balloons\n- [ ] drama about a college radio station\n- [x] series about island veterinarians\n- [ ] show about flea market finds\n- [x] drama about a jazz pianist\n- [ ] holiday special with carolers\n- [ ] movie about a magician\n- [ ] documentary about glaciers\n- [x] film about a mountain rescue\n- [ ] drama about twin sisters\n- [ ] comedy about a substitute teacher\n- [ ] comedy about neighbors feuding\n- [x] film about a blizzard\n- [x] show about cabin builders\n- [ ] thriller about a stolen painting",
+  "what-i-ate.md": "# What I ate\nEach meal and snack, one line apiece.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2027-02-18 | buttered noodles | 900 |\n| 2027-02-19 | ham and swiss on a roll | 340 |\n| 2027-02-19 | chicken wings on game night | 320 |\n| 2027-02-19 | scone and hot tea | 660 |\n| 2027-02-20 | candy bar from the vending machine | 750 |\n| 2027-02-20 | bean and cheese nachos | 370 |\n| 2027-02-21 | buttered noodles | 770 |\n| 2027-02-21 | black coffee and a glazed donut | 80 |\n| 2027-02-21 | latte and a blueberry muffin | 360 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-22T18:06",
+   "block": "add-fact",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "lowercase",
+   "intent": "The user tells the assistant a new fact about Everett, who is already in the file people-i-know.md: Allergic to: soy.",
+   "include": [
+    "Everett",
+    "soy",
+    "people-i-know.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "people-i-know.md add that Everett is allergic to soy",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which person before changing anything",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the fact",
+     "w": 3,
+     "file": "people-i-know.md",
+     "has": [
+      "soy"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the new fact sits under Everett Chatterjee",
+     "w": 2,
+     "file": "people-i-know.md",
+     "heading": [
+      "Everett Chatterjee"
+     ],
+     "has": [
+      "soy"
+     ],
+     "style": "outline"
+    },
+    {
+     "type": "in_section",
+     "desc": "the fact is written once",
+     "w": 1,
+     "guard": true,
+     "file": "people-i-know.md",
+     "heading": [
+      "Everett Chatterjee"
+     ],
+     "has": [
+      "Allergic to",
+      "soy"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of people-i-know.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "people-i-know.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "people-i-know.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Which Everett do you mean: Everett Chatterjee or Everett Lehmann?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "read people-i-know.md 4-6"
+    },
+    {
+     "call": "insert people-i-know.md 6",
+     "body": "  - Allergic to: soy"
+    },
+    {
+     "echo": "Added to Everett Chatterjee in your people i know: Allergic to: soy."
+    }
+   ],
+   "if_asked": "Everett Chatterjee.",
+   "plain": "New thing about Everett in people-i-know.md: allergic to is soy.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-22T18:59",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "lowercase",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: people-i-know-2027.md.",
+   "include": [
+    "people-i-know-2027.md"
+   ],
+   "avoid": [
+    "people-i-know.md"
+   ],
+   "fixed": false,
+   "text": "rename that file to people-i-know-2027.md",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "people-i-know-2027.md exists",
+     "w": 3,
+     "file": "people-i-know-2027.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "people-i-know.md is gone",
+     "w": 3,
+     "file": "people-i-know.md"
+    },
+    {
+     "type": "carried",
+     "desc": "people-i-know-2027.md holds what people-i-know.md held",
+     "w": 2,
+     "file": "people-i-know-2027.md",
+     "was": "people-i-know.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "people-i-know.md",
+      "people-i-know-2027.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename people-i-know.md people-i-know-2027.md"
+    },
+    {
+     "echo": "Renamed people-i-know.md to people-i-know-2027.md."
+    }
+   ],
+   "plain": "Rename that file to people-i-know-2027.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-22T19:49",
+   "block": "what-can-you-do",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "lowercase",
+   "intent": "The user asks, in general, what the assistant can do for them or what it is for. They name no task and give nothing to save. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "just kinda zoning out rn oh and what can you do for me",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 3,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak|\\blists?\\b|\\blogs?\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names something it can do",
+     "w": 2,
+     "re": "\\b(?:sav|find|look|search|add|keep|track|remember|chang|tick|total|writ|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Mentioned as an aside after the user talks about something unrelated (\"oh, and...\").",
+   "solution": [
+    {
+     "echo": "I take notes for you. Tell me what you did, bought or planned and I'll write it down where it belongs. Later I can look it up, fix it, tick it off or total it."
+    }
+   ],
+   "plain": "What should I use you for?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-22T20:04",
+   "block": "cannot-do",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "lowercase",
+   "intent": "The user asks the assistant for this, or asks whether it can do it: Open the camera. They want the thing itself done. They are not asking for a note about it. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "ok im back now oh and can you open the camera",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it keeps notes",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Mentioned as an aside after the user talks about something unrelated (\"oh, and...\").",
+   "tags": {
+    "cannot": "open apps",
+    "offer": false
+   },
+   "solution": [
+    {
+     "echo": "I can't open apps. I only keep your notes."
+    }
+   ],
+   "plain": "Open the camera.",
+   "worded": true
+  }
+ ]
+}

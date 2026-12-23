@@ -1,0 +1,210 @@
+{
+ "id": "m300-004",
+ "seed": 65394073,
+ "now": "2026-05-25T20:16",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 1,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "medication",
+   "packing"
+  ]
+ },
+ "files": {
+  "doses.md": "# Doses\nRecord of doses taken.\n\n- 2026-05-01 9:50 PM: dose with a full glass of water\n- 2026-05-02 9:50 AM: second dose of the day\n- 2026-05-03 5:20 PM: noon dose\n- 2026-05-04 10:00 AM: dose before the appointment\n- 2026-05-05 4:55 PM: noon dose\n- 2026-05-06 9:35 PM: dose after brushing teeth\n- 2026-05-08 11:40 AM: pill with yogurt\n- 2026-05-08 10:30 PM: afternoon dose\n- 2026-05-09 11:15 AM: early dose before the gym\n- 2026-05-10 6:50 AM: meds before leaving for work\n- 2026-05-11 7:55 PM: bedtime dose\n- 2026-05-13 10:50 AM: usual pills but early\n- 2026-05-13 8:15 PM: morning dose with food\n- 2026-05-14 6:00 PM: morning meds on schedule\n- 2026-05-14 8:00 PM: dose taken with milk\n- 2026-05-15 6:05 PM: chewable after lunch\n- 2026-05-16 6:55 AM: second dose of the day\n- 2026-05-16 9:15 AM: bedtime dose\n- 2026-05-16 10:45 AM: usual dose and nothing new\n- 2026-05-16 9:25 PM: supplement with a snack\n- 2026-05-17 9:20 PM: dose at the airport\n- 2026-05-18 8:50 AM: tablet with dinner\n- 2026-05-19 3:45 PM: usual meds with dinner\n- 2026-05-19 10:50 PM: dose at the airport\n- 2026-05-20 1:40 PM: bedtime dose\n- 2026-05-21 6:20 PM: pill with yogurt\n- 2026-05-22 9:40 PM: tablet with dinner\n- 2026-05-23 10:15 AM: usual dose and nothing new\n- 2026-05-24 9:10 AM: pills at the kitchen counter\n- 2026-05-24 3:35 PM: usual meds with dinner",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n- [ ] antacids\n- [ ] tablet\n- [ ] compass\n- [x] safety pins\n- [ ] pain reliever\n- [x] t-shirts\n- [x] light scarf\n- [x] hair ties\n- [ ] face wash\n- [ ] coloring books and crayons\n- [ ] rain jacket\n- [ ] moisturizer\n- [ ] boarding pass printout\n- [x] guidebook\n- [x] snacks for the drive\n- [ ] tarp\n- [ ] reusable tote"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-25T20:16",
+   "block": "multi-instruction",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "terse",
+   "intent": "In one message the user says two things. They have done or got this item from their packing list, so it should be marked as done: coloring books and crayons. And they ask what is still open on that list after that. They refer to their what to bring (described in words, not by file name).",
+   "include": [
+    "crayons"
+   ],
+   "avoid": [
+    "rain jacket",
+    "what-to-bring.md"
+   ],
+   "fixed": false,
+   "text": "Tick coloring books and crayons off my what to bring list. What's still open on it?",
+   "skills": [
+    "instructions",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "what-to-bring.md",
+     "item": [
+      "crayons"
+     ],
+     "state": true
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names an item that is still open",
+     "w": 3,
+     "has": [
+      "rain jacket"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of what-to-bring.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "what-to-bring.md",
+     "drop": [
+      [
+       "crayons"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "what-to-bring.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-to-bring.md 13-13"
+    },
+    {
+     "call": "replace what-to-bring.md 13-13",
+     "body": "- [x] coloring books and crayons"
+    },
+    {
+     "call": "read what-to-bring.md"
+    },
+    {
+     "echo": "Marked as done in your what to bring: coloring books and crayons. Still open: antacids, tablet, compass, pain reliever, face wash, rain jacket, moisturizer, boarding pass printout, tarp and reusable tote."
+    }
+   ],
+   "plain": "Done with this one on my what to bring: coloring books and crayons. And tell me what is still open there.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-25T20:35",
+   "block": "log-time-given",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "terse",
+   "intent": "Earlier today, at 7:50 AM, the user had or did this dose: fish oil capsule. They say the clock time. They want it kept in their doses (described in words, not by file name).",
+   "include": [
+    "fish oil",
+    [
+     "7:50 am",
+     "7:50am",
+     "7:50 a.m."
+    ]
+   ],
+   "avoid": [
+    "doses.md"
+   ],
+   "fixed": false,
+   "text": "Fish oil capsule at 7:50 AM today. Log it with my doses.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "doses.md",
+     "has": [
+      "fish oil"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-05-25",
+     "w": 2,
+     "file": "doses.md",
+     "has": [
+      "fish oil",
+      "2026-05-25"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 7:50 AM",
+     "w": 1,
+     "file": "doses.md",
+     "has": [
+      "fish oil",
+      "7:50 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of doses.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "doses.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "doses.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append doses.md",
+     "body": "- 2026-05-25 7:50 AM: fish oil capsule"
+    },
+    {
+     "echo": "Saved to your doses: fish oil capsule."
+    }
+   ],
+   "plain": "At 7:50 AM today I had this, please log it in my doses: fish oil capsule.",
+   "worded": true
+  }
+ ]
+}

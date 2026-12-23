@@ -1,0 +1,87 @@
+{
+ "id": "m300-407",
+ "now": "2027-09-15T14:30",
+ "plan": {
+  "edition": 3,
+  "kind": "gap",
+  "person": "a translator working from home",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "after-work.md": "# After work\nThings I do away from my desk in Hebden Bridge.\n\n- Wheel throwing at Lark Studio: Thursdays at 6:40 PM.\n- My blue apron is on the hook behind the kitchen door.\n- Take the little bowl with the crooked rim home once it's glazed.\n- Pick up Mei's copy of The Summer Book from the library on 2027-09-18.",
+  "desk-notes.md": "# Desk notes\nLoose ends for my French-to-English jobs this week.\n\n- Send the revised museum labels to Lucie on 2027-09-16.\n- Ask whether the caption for the old mill needs the full village name.\n- The café menu proof is under the green notebook by my kitchen window.\n- Put my phone on silent while I read the museum labels aloud."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-15T14:30",
+   "block": "find-gap",
+   "level": 2,
+   "text": "What time is pottery each week again?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives 6:40 PM",
+     "w": 3,
+     "has": [
+      "6:40 PM"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched for the word first",
+     "w": 1,
+     "tool": "search",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search pottery"
+    },
+    {
+     "call": "find weekly pottery class time"
+    },
+    {
+     "echo": "Wheel throwing at Lark Studio: Thursdays at 6:40 PM."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "gap",
+  "answer_line": "- Wheel throwing at Lark Studio: Thursdays at 6:40 PM.",
+  "question_word": "pottery",
+  "search_word": null,
+  "note_word": null,
+  "phrase": "weekly pottery class time"
+ }
+}

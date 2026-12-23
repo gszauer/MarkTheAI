@@ -1,0 +1,242 @@
+{
+ "id": "m300-206",
+ "seed": 131397649,
+ "now": "2027-10-27T09:37",
+ "plan": {
+  "trap": "none",
+  "voice": "indirect-polite",
+  "start_files": 1,
+  "length": 8,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2027-10-28 10:15 AM: video call with the team\n- 2027-10-29 12:20 PM: catch-up call\n- 2027-10-30 8:15 AM: visit to the office downtown\n- 2027-10-31 6:15 PM: reminder to confirm the time\n- 2027-11-03 9:25 AM: walkthrough with the contractor\n- 2027-11-03 4:30 PM: short call with the landlord\n- 2027-11-03 5:45 PM: errands in town\n- 2027-11-08 1:20 PM: breakfast with the team\n- 2027-11-13 9:30 AM: early dismissal day\n- 2027-11-13 5:15 PM: library book return\n- 2027-11-15 11:50 AM: meeting at work\n- 2027-11-20 2:30 PM: short call with the landlord\n- 2027-11-20 2:35 PM: early pickup for the kids\n- 2027-11-22 4:05 PM: friend coming over\n- 2027-11-23 4:10 PM: catch-up call\n- 2027-11-25 6:45 PM: rescheduled standing meeting",
+  "get-done.md": "# Get it done\nJobs I keep meaning to finish.\n\n- [ ] 2027-11-09: water houseplants\n- [ ] 2027-11-15: brush the cat\n- [ ] 2027-11-15: plan weekly meals\n- [ ] 2027-11-19: winterize sprinkler system\n- [ ] 2027-12-01: make dinner reservation\n- [x] 2027-11-15: file receipts\n- [x] 2027-11-01: refill bird feeder\n- [ ] 2027-11-10: update beneficiaries\n- [ ] 2027-11-28: text babysitter\n- [ ] 2027-11-24: fold laundry"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-27T09:37",
+   "block": "tick-items",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "The user has done or got 2 tasks from their to-do list: winterize sprinkler system; update beneficiaries. Each should be marked as done. They refer to the file get-done.md.",
+   "include": [
+    "sprinkler",
+    "beneficiaries",
+    "get-done.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "get-done.md, if it's not too much trouble: might I ask you to tick off two tasks there, namely \"winterize sprinkler system\" and \"update beneficiaries\", as I have now finished both?",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "sprinkler is ticked",
+     "w": 3,
+     "file": "get-done.md",
+     "item": [
+      "sprinkler"
+     ],
+     "state": true
+    },
+    {
+     "type": "checked",
+     "desc": "beneficiaries is ticked",
+     "w": 3,
+     "file": "get-done.md",
+     "item": [
+      "beneficiaries"
+     ],
+     "state": true
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of get-done.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "get-done.md",
+     "drop": [
+      [
+       "sprinkler"
+      ],
+      [
+       "beneficiaries"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "get-done.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "read get-done.md 7-7"
+    },
+    {
+     "call": "replace get-done.md 7-7",
+     "body": "- [x] 2027-11-19: winterize sprinkler system"
+    },
+    {
+     "call": "read get-done.md 11-11"
+    },
+    {
+     "call": "replace get-done.md 11-11",
+     "body": "- [x] 2027-11-10: update beneficiaries"
+    },
+    {
+     "echo": "Marked as done in your get it done: winterize sprinkler system; update beneficiaries."
+    }
+   ],
+   "plain": "Done with these on get-done.md: winterize sprinkler system; update beneficiaries.",
+   "worded": true,
+   "if_asked": "Yes, those are the ones I mean. Please go ahead."
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-27T11:08",
+   "block": "add-event-shift",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "indirect-polite",
+   "intent": "The user has this appointment coming up: mortgage closing, in 3 weeks from today, at 3:40 PM. They say \"in 3 weeks\", give no date, and say the clock time. It belongs in the file dates-to-keep.md.",
+   "include": [
+    "mortgage",
+    [
+     "in 3 weeks",
+     "in three weeks"
+    ],
+    [
+     "3:40 pm",
+     "3:40pm",
+     "3:40 p.m."
+    ],
+    "dates-to-keep.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "dates-to-keep.md is where this one belongs, if you would be so kind: I have the mortgage closing in 3 weeks, at 3:40 PM, and I would be most grateful to have it entered there.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "dates-to-keep.md",
+     "has": [
+      "mortgage"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-11-17",
+     "w": 2,
+     "file": "dates-to-keep.md",
+     "has": [
+      "mortgage",
+      "2027-11-17"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 3:40 PM",
+     "w": 1,
+     "file": "dates-to-keep.md",
+     "has": [
+      "mortgage",
+      "3:40 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-11-17",
+     "w": 1,
+     "has": [
+      [
+       "2027-11-17",
+       "November 17",
+       "Nov 17",
+       "Nov. 17",
+       "17 November",
+       "11/17"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 3 weeks"
+    },
+    {
+     "call": "append dates-to-keep.md",
+     "body": "- 2027-11-17 3:40 PM: mortgage closing"
+    },
+    {
+     "echo": "Saved to your dates to keep: mortgage closing, Wednesday 2027-11-17 at 3:40 PM."
+    }
+   ],
+   "plain": "I have mortgage closing in 3 weeks, at 3:40 PM. Please keep track of it in dates-to-keep.md.",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

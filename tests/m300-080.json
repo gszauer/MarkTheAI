@@ -1,0 +1,427 @@
+{
+ "id": "m300-080",
+ "seed": 1128855637,
+ "now": "2026-01-24T20:12",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 4,
+  "length": 60,
+  "n_steps": 5,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-reference",
+   "music-practice",
+   "weight"
+  ]
+ },
+ "files": {
+  "music-practice.md": "# Music practice\nRecord of my practice sessions.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2025-12-12 | first try at a new song | 65 |\n| 2025-12-13 | practice during nap time | 65 |\n| 2025-12-13 | playing for the cat | 25 |\n| 2025-12-13 | rhythm clapping | 65 |\n| 2025-12-13 | favorite songs with no plan | 85 |\n| 2025-12-14 | tuning and a few songs | 15 |\n| 2025-12-14 | counting out loud | 55 |\n| 2025-12-14 | evening practice | 25 |\n| 2025-12-14 | bridge section again | 20 |\n| 2025-12-15 | review of last week's lesson material | 25 |\n| 2025-12-16 | timing work | 70 |\n| 2025-12-16 | repertoire review | 30 |\n| 2025-12-16 | listening back to my own playing | 45 |\n| 2025-12-16 | longer weekend practice | 45 |\n| 2025-12-18 | quiet practice on the porch | 80 |\n| 2025-12-19 | practice before dinner | 20 |\n| 2025-12-20 | counting out loud | 60 |\n| 2025-12-21 | play-along with recordings | 90 |\n| 2025-12-21 | timing work | 20 |\n| 2025-12-21 | slow pick through a new piece | 20 |\n| 2025-12-22 | half session with interruptions | 25 |\n| 2025-12-23 | practice during nap time | 55 |\n| 2025-12-24 | quick warm-up | 5 |\n| 2025-12-26 | hard part again | 5 |\n| 2025-12-28 | focus on dynamics | 60 |\n| 2025-12-28 | beginner book exercises | 50 |\n| 2025-12-28 | next page of the technique book | 85 |\n| 2025-12-29 | cleanup of the ending | 60 |\n| 2025-12-30 | practice with headphones on | 85 |\n| 2025-12-31 | longer weekend practice | 30 |\n| 2026-01-01 | slow pick through a new piece | 80 |\n| 2026-01-02 | first try at a new song | 5 |\n| 2026-01-03 | posture and hand position | 30 |\n| 2026-01-05 | easy pieces only | 50 |\n| 2026-01-05 | practice after work | 45 |\n| 2026-01-07 | slow pick through a new piece | 30 |\n| 2026-01-08 | short session with tired hands | 5 |\n| 2026-01-08 | timing work | 70 |\n| 2026-01-08 | first try at a new song | 85 |\n| 2026-01-08 | beginner book exercises | 80 |\n| 2026-01-09 | playing for fun | 10 |\n| 2026-01-10 | slow pick through a new piece | 25 |\n| 2026-01-11 | rhythm clapping | 75 |\n| 2026-01-11 | session with a friend | 55 |\n| 2026-01-11 | half session with interruptions | 20 |\n| 2026-01-11 | listening back to my own playing | 35 |\n| 2026-01-11 | cleanup of the ending | 20 |\n| 2026-01-12 | bridge section again | 90 |\n| 2026-01-13 | quick warm-up | 20 |\n| 2026-01-15 | slow pick through a new piece | 55 |\n| 2026-01-17 | first try at a new song | 55 |\n| 2026-01-19 | cleanup of the ending | 10 |\n| 2026-01-19 | slow practice with clean notes | 45 |\n| 2026-01-19 | finger warm-ups | 45 |\n| 2026-01-19 | short session with tired hands | 85 |\n| 2026-01-20 | listening back to my own playing | 40 |\n| 2026-01-20 | cleanup of the ending | 40 |\n| 2026-01-21 | memorizing work | 10 |\n| 2026-01-23 | tuning and a few songs | 25 |\n| 2026-01-23 | run-through with mistakes | 25 |\n| 2026-01-24 | dulcimer tune from the mountains | 80 |\n| 2026-01-24 | transcribing a solo by ear | 65 |\n| 2026-01-24 | jazz standards from the fake book | 85 |",
+  "schedule.md": "# Schedule\nAppointments and events I need to be at.\n\n- 2026-01-25 3:20 PM: library book return\n- 2026-01-26 9:15 AM: early pickup for the kids\n- 2026-01-31 3:35 PM: meeting at work\n- 2026-01-31 6:30 PM: coffee with a coworker\n- 2026-02-05 10:45 AM: carpool turn\n- 2026-02-06 11:00 AM: prescription pickup\n- 2026-02-07 8:45 AM: ride to the airport\n- 2026-02-10 5:15 PM: prescription pickup\n- 2026-02-15 12:15 PM: catch-up call\n- 2026-02-20 4:05 PM: early dismissal day\n- 2026-02-21 3:30 PM: follow-up visit\n- 2026-02-22 3:20 PM: early pickup for the kids\n- 2026-02-23 11:30 AM: appointment downtown\n- 2026-02-24 11:35 AM: catch-up call\n- 2026-02-24 5:40 PM: playdate at the park\n- 2026-02-25 9:55 AM: call to the insurance company\n- 2026-02-25 4:05 PM: short call with the landlord",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\nRattle: Heat shield, harmless\nDome light: Middle position\nCargo cover: Stored in the basement\nBike rack: Hitch mount, 1.25 inch receiver\nTrailer wiring: Four-pin flat connector\nMirror tilt: Dips in reverse\nSunshade: Folded behind the seat\nFlashlight: Console bin\nPaper towels: Cargo area\nRadio presets: Public station on one, classic country on two\nFloor mats: Rubber set from November through April\nGarage clearance: Fits only without the cargo box\nDog hammock: Hooks to the headrests\nCar wash: Touchless only, monthly\nPhone mount: Vent clip, right of the wheel\nUmbrella: Under the passenger seat\nReusable bags: Cargo area, left side\nBumper sticker: Only the park pass decal\nCruise control: Stalk on the right\nWindow tint: Factory only\nWax: Twice a year\nLicense plate frame: Plain black\nVacuum: Coin machine at the wash\nChild locks: Off since the kids got older\nTire gauge: Glove compartment\nSeat covers: Front pair, machine washable\nHeadlights: Leave on auto\nCup holder insert: Removes for cleaning\nRegistration renewal: Due each August, sticker goes on the plate",
+  "weight-tracker.md": "# Weight tracker\nTracker for my weight over time.\n\n| Date | Pounds |\n|---|---|\n| 2026-01-18 | 191.2 |\n| 2026-01-19 | 192.0 |\n| 2026-01-21 | 191.6 |\n| 2026-01-22 | 192.4 |\n| 2026-01-23 | 192.8 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-01-24T20:12",
+   "block": "average-day",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "precise",
+   "intent": "The user asks for the average minutes of today's practice sessions: the numbers of all of today's entries added up and divided by how many there are. They state no numbers themselves. The entries are in their music practice (described in words, not by file name).",
+   "include": [
+    "today",
+    [
+     "average",
+     "mean",
+     "avg"
+    ]
+   ],
+   "avoid": [
+    "music-practice.md"
+   ],
+   "fixed": false,
+   "text": "For today's sessions in my music practice log, I would like the average length in minutes: the total of today's entries divided by the number of entries.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's average, about 76.67",
+     "w": 3,
+     "has": [
+      [
+       "76.66666667",
+       "77",
+       "76.7",
+       "76.67",
+       "76.667"
+      ]
+     ],
+     "unit": "min"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-01-24"
+    },
+    {
+     "call": "calc (80 + 65 + 85) / 3"
+    },
+    {
+     "echo": "Today's average in your music practice is 76.67 min per practice session, over 3 practice sessions."
+    }
+   ],
+   "plain": "What's the average minutes per practice session today in my music practice?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T21:42",
+   "block": "add-event-date",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "precise",
+   "intent": "The user has this appointment coming up: knee rehab session, on February 17 (that is 2026-02-17, the next February 17 after today) at 12:40 PM. They name the month and the day, not the year, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "rehab",
+    [
+     "February 17",
+     "Feb 17"
+    ],
+    [
+     "12:40 pm",
+     "12:40pm",
+     "12:40 p.m."
+    ]
+   ],
+   "avoid": [
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "My knee rehab session is set for February 17 at 12:40 PM.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "schedule.md",
+     "has": [
+      "rehab"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-02-17",
+     "w": 2,
+     "file": "schedule.md",
+     "has": [
+      "rehab",
+      "2026-02-17"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 12:40 PM",
+     "w": 1,
+     "file": "schedule.md",
+     "has": [
+      "rehab",
+      "12:40 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of schedule.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "schedule.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append schedule.md",
+     "body": "- 2026-02-17 12:40 PM: knee rehab session"
+    },
+    {
+     "echo": "Saved to your schedule: knee rehab session, Tuesday 2026-02-17 at 12:40 PM."
+    }
+   ],
+   "plain": "I have knee rehab session on February 17 at 12:40 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T21:46",
+   "block": "say-again",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "precise",
+   "intent": "The user mentions once more, in different words, the same thing they told the assistant in their previous message: knee rehab session. It is not a second appointment. They are repeating themselves, as people do, and ask for nothing new.",
+   "include": [
+    "rehab"
+   ],
+   "avoid": [
+    "schedule.md"
+   ],
+   "fixed": false,
+   "text": "So, as I was just saying, the knee rehab session is coming up, the very same one from my last message.",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "schedule.md",
+     "has": [
+      "rehab"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "search rehab"
+    },
+    {
+     "echo": "Yes, that is already in your schedule: knee rehab session. I did not add it again."
+    }
+   ],
+   "plain": "Like I was saying a moment ago: knee rehab session.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T23:00",
+   "block": "log-metric",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "precise",
+   "intent": "The user's weigh-in today came to 192.9 lb. They want today's reading recorded with the earlier ones, in a table of dates and numbers. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "192.9"
+    ]
+   ],
+   "avoid": [
+    "weight-tracker.md"
+   ],
+   "fixed": false,
+   "text": "I weighed in today and the scale read exactly 192.9 lb.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "weight-tracker.md",
+     "has": [
+      "2026-01-24",
+      "192.9"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of weight-tracker.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "weight-tracker.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "weight-tracker.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append weight-tracker.md",
+     "body": "| 2026-01-24 | 192.9 |"
+    },
+    {
+     "echo": "Saved to your weight tracker: 192.9 lb."
+    }
+   ],
+   "plain": "Today's weigh-in: 192.9 lb.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-01-24T23:59",
+   "block": "update-fact",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "precise",
+   "intent": "A piece of reference information has changed. In the right file, which the message does not name or describe, the note labeled \"Registration renewal\" says \"Due each August, sticker goes on the plate\". It should now say \"Due each February, sticker goes on the plate\" (\"August\" became \"February\"). The old answer is out of date and should be replaced, not kept.",
+   "include": [
+    "Registration renewal",
+    "February"
+   ],
+   "avoid": [
+    "vehicle-info.md"
+   ],
+   "fixed": false,
+   "text": "It turns out the Registration renewal is due each February, not each August as I had it; the sticker still goes on the plate.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Registration renewal now shows the new value",
+     "w": 3,
+     "file": "vehicle-info.md",
+     "has": [
+      "Registration renewal",
+      "February"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old value is gone, not kept beside the new one",
+     "w": 2,
+     "guard": true,
+     "file": "vehicle-info.md",
+     "has": [
+      "Registration renewal",
+      "August"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of vehicle-info.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "vehicle-info.md",
+     "drop": [
+      [
+       "Registration renewal",
+       "Due each August, sticker goes on the plate"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "vehicle-info.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read vehicle-info.md 32-32"
+    },
+    {
+     "call": "replace vehicle-info.md 32-32",
+     "body": "Registration renewal: Due each February, sticker goes on the plate"
+    },
+    {
+     "echo": "Updated in your vehicle info: Registration renewal is now Due each February, sticker goes on the plate."
+    }
+   ],
+   "plain": "Registration renewal has changed. It is now: Due each February, sticker goes on the plate.",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

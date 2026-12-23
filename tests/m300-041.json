@@ -1,0 +1,168 @@
+{
+ "id": "m300-041",
+ "seed": 217672820,
+ "now": "2027-01-27T08:44",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 17,
+  "length": 0,
+  "n_steps": 2,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "exercise",
+   "garden",
+   "home-reference",
+   "home-repairs",
+   "learning-goals",
+   "meal-ideas",
+   "music-practice",
+   "people",
+   "projects",
+   "reading-list",
+   "reading-sessions",
+   "restaurants",
+   "running",
+   "tech-setup",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "book-list.md": "# Book list\nBooks people have recommended to me.\n\n## Science\n- [ ] memoir of a line cook\n- [ ] guide to backpacking meals\n- [ ] short stories about suburban neighbors\n- [ ] novel about a traveling circus\n\n## History\n- [ ] cookbook of holiday cookies\n- [x] guide to knitting sweaters\n- [ ] novel about a failing newspaper\n- [ ] history of the county fair\n\n## How-to\n- [ ] handbook on public speaking\n- [ ] book on learning to sail\n- [x] primer on the stock market\n- [x] children's book about a lost mitten\n\n## Memoir\n- [ ] guide to houseplant care\n- [ ] novel set on a river barge\n- [ ] biography of a frontier doctor",
+  "dinner-ideas.md": "# Dinner ideas\nIdeas for what to make for dinner.\n\n## Meatless\n- [ ] sweet potato hash with fried eggs\n- [ ] vegetable soup with barley\n\n## Weeknight dinners\n- [x] hamburger steaks with onion gravy\n\n## On the grill\n- [ ] tortellini in broth\n- [ ] garlic butter shrimp over rice\n\n## Company meals\n- [ ] pork carnitas bowls",
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n## Rosalia\n- Allergic to: aspirin\n- Phone: 555-0190\n\n## Sarah\n- Hobby: model trains\n- Lives in: Omaha\n- Birthday: February 1\n- Met at: jury duty\n\n## Jarvis\n- Hobby: crossword puzzles\n- Met at: old apartment building\n\n## Wyatt\n- Works as: youth pastor\n- Allergic to: shellfish\n- Phone: 555-0175\n\n## Giuseppe\n- Allergic to: avocado\n- Works as: barber\n\n## Octavio\n- Lives in: Tallahassee\n- Birthday: February 6\n\n## Itzel\n- Allergic to: dairy\n- Works as: middle school band director\n- Birthday: July 17\n\n## Dorothy\n- Lives in: Anchorage\n- Phone: 555-0168\n\n## Farhana\n- Works as: tugboat deckhand\n- Hobby: snowshoeing\n- Allergic to: bee stings\n- Phone: 555-0169\n\n## Haneul\n- Lives in: Baton Rouge\n- Met at: citizenship class\n- Birthday: May 18\n- Hobby: birdwatching\n\n## Xuan\n- Phone: 555-0158\n- Birthday: July 26\n- Works as: retired postal carrier\n\n## Marcelo\n- Allergic to: mold\n- Lives in: Macon\n- Works as: dental hygienist\n\n## Brayden\n- Hobby: woodturning\n- Phone: 555-0183\n- Works as: grant writer\n\n## Suzanne\n- Phone: 555-0122\n- Birthday: March 21\n- Hobby: embroidery\n- Allergic to: strawberries\n\n## Seymour\n- Phone: 555-0149\n- Birthday: January 11\n- Works as: warehouse supervisor\n- Met at: rodeo grounds\n\n## Isaiah\n- Birthday: September 12\n- Favorite food: pad thai\n- Allergic to: feathers\n- Works as: dairy farmer\n\n## Esther\n- Lives in: Scranton\n- Birthday: July 30\n- Favorite food: fish tacos\n\n## Leilani\n- Lives in: Laredo\n- Phone: 555-0144\n- Allergic to: nickel\n- Met at: quilting guild",
+  "gadgets.md": "# Gadgets\nSetup facts for the electronics I own.\n\nCamera: Mirrorless, charger in the camera bag\nWeather app: Severe alerts for the home county\nEarbuds: Charge on Mondays\nMemory cards: Formatted in the camera each trip\nPrinter default: Double-sided, black and white\nCharging station: Nightstand, three-port brick\nAlarm clock: Phone on the dresser, 6:15 weekdays\nFont size: One step larger than default\nThumb drives: Small tin in the desk\nPhone case: Rugged one with the card slot\nScreen protector: Tempered glass, replaced in spring\nTripod: Hall closet floor\nMouse pad: Extended desk mat\nOld phone: Wiped and kept in the drawer\nTV picture mode: Movie mode, motion smoothing turned off\nTrackpad: Tap to click enabled\nVideo calls: Tablet on its stand in the kitchen\nNight light mode: Warm screen from dusk\nLaptop lid: Closing it puts the machine to sleep\nTV sleep timer: Two hours\nRemote batteries: AAA, kitchen drawer\nDark mode: Follows the time of day",
+  "garage-record.md": "# Garage record\nService history and fuel for my car.\n\n## 2027-01-20\n- air for the tires\n\n## 2027-01-22\n- fill-up before the holiday\n\n## 2027-01-23\n- gas before the commute\n\n## 2027-01-24\n- fill-up at the rest area\n\n## 2027-01-25\n- gas on the way to work\n\n## 2027-01-26\n- gas on payday\n- shop rags and hand cleaner",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n- 2027-01-18 7:55 AM: planters rearranged on the porch\n- 2027-01-19 8:10 AM: quick look for pests\n- 2027-01-19 9:15 AM: few weeds pulled by hand\n- 2027-01-21 7:55 AM: twine and stakes restocked\n- 2027-01-22 3:55 PM: watering while on the phone\n- 2027-01-23 1:55 PM: bucket of weeds to the bin\n- 2027-01-23 6:35 PM: evening watering\n- 2027-01-25 5:45 PM: watering the hanging baskets\n- 2027-01-26 2:45 PM: pots moved into the shade\n- 2027-01-26 9:00 PM: puttering around the beds",
+  "house-notes.md": "# House Notes\nQuick answers about the house, its systems and its upkeep.\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Grill propane**\nSpare tank beside the shed\n\n**Spare keys for the car**\nHook by the fridge\n\n**Potting soil**\nShed floor\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Umbrellas**\nStand by the front door\n\n**Vacuum bags**\nType C, hall closet\n\n**Trash bags**\nUnder the kitchen sink\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Bird seed**\nMetal can in the garage\n\n**Spare light bulbs**\nLaundry cabinet, second shelf\n\n**Holiday decorations**\nAttic, red totes on the right",
+  "house-projects.md": "# House projects\nRepair jobs waiting to be done at home.\n\n- [ ] 2027-02-20: replace smoke detector battery\n- [ ] 2027-01-31: clean window air unit coils",
+  "miles.md": "# Miles\nMy running miles, logged after each run.\n\n- 2027-01-10 3:30 PM: short jog on sore calves\n- 2027-01-11 1:50 PM: light jog that ended early\n- 2027-01-12 6:45 AM: light jog that ended early\n- 2027-01-13 5:40 PM: run at an easy effort\n- 2027-01-14 2:00 PM: easy miles with no watch\n- 2027-01-15 6:40 AM: birthday miles\n- 2027-01-15 8:55 AM: slow run on tired legs\n- 2027-01-16 7:40 AM: solo run after missing the group\n- 2027-01-16 9:20 AM: easy run\n- 2027-01-17 10:00 AM: solo run after missing the group\n- 2027-01-17 10:55 AM: run with a few pickups\n- 2027-01-19 6:15 PM: rest-day whim run\n- 2027-01-21 1:10 PM: run with podcasts\n- 2027-01-22 2:30 PM: relaxed run with a coworker\n- 2027-01-23 6:50 AM: run after work\n- 2027-01-25 12:50 PM: early run with deer sightings\n- 2027-01-26 3:15 PM: birthday miles",
+  "places-to-eat.md": "# Places to Eat\nRestaurants I like and what to order at each one.\n\n## Wildflower Tea Room\n- Phone: 555-0141\n- Location: neighborhood of bungalows off Park Street\n\n## Harvest Moon Vegan Deli\n- Typical bill: $172.00\n- Good for: romantic evening\n- Location: reservation trading post\n\n## Stuffed Pepper\n- Last visit: 2025-03-02\n- Phone: 555-0185\n\n## Arepa Avenue\n- Good for: kids who are picky\n- Phone: 555-0151\n\n## Blue Plate on Maine Street\n- Cuisine: Nigerian\n- Location: strip mall next to the laundromat\n- Last visit: 2026-01-02\n- Phone: 555-0194\n\n## Copper Ladle\n- Ask for: swivel chair at the lunch counter\n- Phone: 555-0129\n\n## Hacienda Girasol\n- Ask for: corner booth by the window\n- Good for: breakfast after church\n- Location: upstairs over the bookstore\n- Typical bill: $136.50\n\n## Peking Lantern Express\n- Last visit: 2026-04-15\n- Ask for: picnic table in the shade\n- Usual order: half rack with slaw\n\n## Casbah Corner\n- Cuisine: Ethiopian\n- Location: truck stop off the interstate\n\n## Mole Poblano House\n- Typical bill: $48.00\n- Phone: 555-0118\n- Last visit: 2025-11-21\n\n## Sweetgrass Supper Club\n- Ask for: to-go shelf pickup\n- Usual order: bibimbap in the stone bowl\n- Good for: graduation parties\n- Last visit: 2025-09-05",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n- 2027-01-20 12:15 PM: favorite songs with no plan, 85 min\n- 2027-01-21 9:50 AM: repertoire review, 70 min\n- 2027-01-22 7:25 AM: morning practice, 65 min\n- 2027-01-22 1:15 PM: memorizing work, 10 min\n- 2027-01-22 2:15 PM: focus on dynamics, 60 min\n- 2027-01-23 8:05 AM: longer weekend practice, 30 min\n- 2027-01-24 7:15 AM: listening back to my own playing, 45 min\n- 2027-01-25 9:55 AM: cleanup of the ending, 15 min\n- 2027-01-25 1:30 PM: first try at a new song, 70 min\n- 2027-01-25 7:05 PM: old pieces from memory, 60 min\n- 2027-01-26 3:25 PM: timing work, 55 min\n- 2027-01-26 4:00 PM: memorizing work, 50 min\n- 2027-01-26 9:45 PM: practice before the lesson, 55 min\n- 2027-01-26 10:35 PM: late practice kept quiet, 35 min",
+  "reading.md": "# Reading\nRecord of my reading sessions.\n\n- 2027-01-10 4:40 PM: slow going in a dense chapter, 47 pages\n- 2027-01-11 2:55 PM: quiet hour with a book, 81 pages\n- 2027-01-11 3:35 PM: pages in the waiting area, 26 pages\n- 2027-01-11 9:55 PM: return to the book I set down, 52 pages\n- 2027-01-12 5:35 PM: reading at lunch, 89 pages\n- 2027-01-12 10:00 PM: dent in the paperback, 119 pages\n- 2027-01-14 10:30 AM: weekend reading catch-up, 13 pages\n- 2027-01-15 7:20 AM: dent in the paperback, 104 pages\n- 2027-01-16 7:25 PM: reading on the bus, 44 pages\n- 2027-01-17 10:40 PM: lunch-hour pages, 27 pages\n- 2027-01-19 4:00 PM: quiet hour with a book, 75 pages\n- 2027-01-20 2:40 PM: reading in the car at pickup, 79 pages\n- 2027-01-21 6:10 AM: catch-up on the library loan, 92 pages\n- 2027-01-21 7:35 AM: reading in the hammock, 27 pages\n- 2027-01-21 8:05 AM: chapter on the couch, 15 pages\n- 2027-01-21 10:50 AM: return to the book I set down, 57 pages\n- 2027-01-21 4:05 PM: chapter during the kids' practice, 47 pages\n- 2027-01-23 6:45 PM: reading on the bus, 28 pages\n- 2027-01-24 2:05 PM: reading under a blanket, 68 pages\n- 2027-01-25 2:55 PM: few pages before sleep, 109 pages\n- 2027-01-26 9:05 AM: reading in the park, 20 pages\n- 2027-01-26 6:20 PM: chapter during the kids' practice, 37 pages\n- 2027-01-26 6:50 PM: reading in the hammock, 46 pages",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n## Outdoors\n- [x] predicting weather from clouds\n- [ ] reading nutrition labels\n\n## Languages\n- [ ] keeping a daily journal\n- [ ] hanging pictures level\n\n## Tech\n- [ ] tying a bow tie\n- [ ] using a torque wrench\n\n## Hands-on\n- [ ] houseplant propagation",
+  "work-done.md": "# Work done\nTasks I finished, by date.\n\n- 2027-01-13 1:15 PM: to-do list triage, 2.0 hr\n- 2027-01-13 6:30 PM: reading and research, 6.0 hr\n- 2027-01-15 6:45 AM: general shop work, 6.0 hr\n- 2027-01-15 10:05 PM: tidying the desk and files, 6.0 hr\n- 2027-01-17 10:30 AM: general maintenance, 6.0 hr\n- 2027-01-17 1:10 PM: project check-in, 0.5 hr\n- 2027-01-18 12:55 PM: errands between jobs, 6.0 hr\n- 2027-01-18 5:55 PM: voicemail and callbacks, 1.5 hr\n- 2027-01-19 5:20 PM: notes from the weekly sync, 7.5 hr\n- 2027-01-21 2:40 PM: cleanup after the rush, 0.5 hr\n- 2027-01-22 8:55 AM: small jobs while waiting on parts, 1.5 hr\n- 2027-01-24 11:20 AM: questions from the crew, 5.5 hr\n- 2027-01-24 7:40 PM: errands between jobs, 0.5 hr\n- 2027-01-24 9:15 PM: timesheet and mileage, 5.0 hr\n- 2027-01-26 6:55 PM: brainstorming session, 2.0 hr",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n- 2027-01-15 9:25 PM: circuit training at the gym, 115 min\n- 2027-01-17 6:50 PM: hill walk with poles, 25 min\n- 2027-01-18 10:00 PM: moving boxes all afternoon, 110 min\n- 2027-01-20 3:25 PM: stroll on the beach, 110 min\n- 2027-01-22 4:25 PM: free weights at the rec center, 10 min\n- 2027-01-23 2:35 PM: hike at the state park, 50 min\n- 2027-01-23 9:50 PM: quick stretch after waking up, 85 min\n- 2027-01-23 10:55 PM: warm-up and cooldown only, 55 min\n- 2027-01-24 6:15 PM: leaf raking for exercise, 40 min\n- 2027-01-25 2:05 PM: evening walk around the block, 90 min\n- 2027-01-25 3:45 PM: walk to the store and back, 40 min\n- 2027-01-25 6:10 PM: hill walk with poles, 70 min\n- 2027-01-25 7:35 PM: evening walk around the block, 95 min\n- 2027-01-26 3:30 PM: active recovery walk, 40 min",
+  "workplace-info.md": "# Workplace Info\nWho approves what, when things are due and where to go.\n\n**Bike rack**\nBeside the north entrance\n\n**Softball team**\nSign up with the trainer\n\n**Holiday party**\nMid-December, families welcome\n\n**Letterhead**\nTemplate on the shared drive\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Copy paper**\nStorage closet by the copier",
+  "workshop-notes.md": "# Workshop Notes\nNotes on builds and repairs, one section per project.\n\n- mower blade sharpening\n  - Next step: dig the post holes\n  - Target date: 2027-11-01\n  - Helper: electrician from the union hall\n  - Materials from: tile outlet\n- greenhouse from old windows\n  - Next step: return the wrong parts\n  - Spent so far: $6.00\n  - Helper: tribal housing office staff\n  - Tool needed: post hole digger\n- solar panel for the cabin\n  - Started: 2025-06-07\n  - Blocked by: daylight ends too early\n  - Materials from: plumbing wholesaler\n- birdhouses for the school auction\n  - Helper: hardware store clerk\n  - Target date: 2028-01-04\n- household budget spreadsheet\n  - Materials from: salvage yard\n  - Tool needed: socket set\n- podcast recording corner\n  - Tool needed: miter box\n  - Started: 2025-03-09\n  - Spent so far: $79.95\n- beehive frames\n  - Target date: 2027-05-01\n  - Spent so far: $174.95\n  - Next step: ask the landlord for approval\n  - Tool needed: trowel and float\n- Halloween yard display\n  - Target date: 2027-12-27\n  - Helper: hired handyman for one day\n- swamp cooler tune-up\n  - Tool needed: pipe threader\n  - Blocked by: utility locate not done\n  - Helper: coworker who does tile"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-27T08:44",
+   "block": "lookup-which-line",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "formal",
+   "intent": "The user asks which line this repair is written on: clean window air unit coils. They want the line number. The entry is in their house projects (described in words, not by file name).",
+   "include": [
+    "coils",
+    "line"
+   ],
+   "avoid": [
+    "house-projects.md"
+   ],
+   "fixed": false,
+   "text": "Would you be so kind as to tell me on which line of my house projects the entry \"clean window air unit coils\" is written?",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the line number, 5",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:5)(?!(?!(?:st|nd|rd|th)\\b)\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search coils"
+    },
+    {
+     "echo": "clean window air unit coils is on line 5 of house-projects.md."
+    }
+   ],
+   "plain": "Which line of my house projects has clean window air unit coils?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-27T10:14",
+   "block": "lookup-line-n",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "formal",
+   "intent": "The user asks what is written on line 4 of the file house-projects.md. They give the line number and the file name, and nothing about what the line says.",
+   "include": [
+    "4",
+    "house-projects.md"
+   ],
+   "avoid": [
+    "smoke detector"
+   ],
+   "fixed": false,
+   "text": "In house-projects.md, what is written on line 4, if you please?",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives what line 4 says",
+     "w": 3,
+     "has": [
+      "smoke detector"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read house-projects.md 4-4"
+    },
+    {
+     "echo": "Line 4 of house-projects.md says: - [ ] 2027-02-20: replace smoke detector battery"
+    }
+   ],
+   "plain": "What's on line 4 of house-projects.md?",
+   "worded": true
+  }
+ ]
+}

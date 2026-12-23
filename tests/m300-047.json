@@ -1,0 +1,169 @@
+{
+ "id": "m300-047",
+ "seed": 880059006,
+ "now": "2026-02-21T20:51",
+ "plan": {
+  "trap": "none",
+  "voice": "dictated",
+  "start_files": 3,
+  "length": 8,
+  "n_steps": 2,
+  "actual_files": 3,
+  "trap_step": 0,
+  "topics": [
+   "mood",
+   "running",
+   "tech-setup"
+  ]
+ },
+ "files": {
+  "home-network.md": "# Home Network\nNotes on the network, printers and connected devices at home.\n\n**TV sleep timer**\nTwo hours\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Old phone**\nWiped and kept in the drawer\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Earbuds**\nCharge on Mondays\n\n**Location sharing**\nOn for the two teenagers, off for adults\n\n**Thumb drives**\nSmall tin in the desk\n\n**Printer default**\nDouble-sided, black and white\n\n**Music library**\nStreaming playlists, downloads for flights",
+  "how-i-feel.md": "# How I feel\nRunning record of my mood.\n\n## 2026-02-17\n- touch low this afternoon\n\n## 2026-02-18\n- same as usual\n\n## 2026-02-19\n- unremarkable\n- decent\n- average\n\n## 2026-02-20\n- bit low this morning\n- fine ordinary day",
+  "running-log.md": "# Running log\nLog of my runs by date.\n\n## 2026-02-07\n- run on icy sidewalks\n- quick run in the rain\n- plain old miles\n\n## 2026-02-09\n- run and then stretching\n- lazy loop\n- solo run after missing the group\n- cold morning run\n- trail run through the state forest\n\n## 2026-02-11\n- run with a side stitch\n- run before the storm\n\n## 2026-02-12\n- jog with music\n\n## 2026-02-13\n- morning jog\n- run on vacation\n\n## 2026-02-14\n- jog in the drizzle\n- run on icy sidewalks\n\n## 2026-02-16\n- rest-day whim run\n- run on vacation\n\n## 2026-02-17\n- steady run and nothing special\n\n## 2026-02-19\n- run and then stretching\n\n## 2026-02-20\n- jog while the kids napped"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-21T20:51",
+   "block": "is-saved-yes",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "dictated",
+   "intent": "The user asks whether they already have a note about this: Location sharing. They are not sure. They do: it is in the right file, which the message does not name or describe.",
+   "include": [
+    "Location sharing"
+   ],
+   "avoid": [
+    "teenagers",
+    "home-network.md"
+   ],
+   "fixed": false,
+   "text": "so um the storm last night knocked a branch onto the street and I've been watching the crew clear it from the window all morning it's kind of mesmerizing honestly. anyway while I was standing there I started wondering whether I ever told you anything about Location sharing because I really can't recall if I did. the truck is still out there beeping away. I guess it'll be noisy for a while yet",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it is there",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|indeed|you did|you do|(?<!not )(?<!n't )(?<!n\u2019t )already|(?:it|that)(?: is|['\u2019]s) (?:there|in|on|down|logged|saved|listed|recorded|written|noted)|(?:is|was) (?:in your|on your|in the|on the|listed|logged|saved|recorded|written down)|(?:is|was) (?:number|item) \\d+ (?:in|on) (?:your|the)|not imagining|you(?:['\u2019]re| are) right|you(?:['\u2019]ve| have) (?:already )?(?:mentioned|told|said)|you (?:mentioned|told me)|found it|i (?:see|found) (?:it|that))\\b",
+     "not_re_first": "^\\W*(?:no|nope|not)\\b(?! (?:problem|worries|doubt|need))|(?:\\bnot|n['\u2019]t) (?:yet )?(?:in|on|there|listed|see|find|found|saved|logged|recorded|written|added|noted|mentioned)\\b|\\bno (?:record|entry|mention|sign|match)|\\b(?:couldn['\u2019]t|can['\u2019]t|cannot|could not|unable to) (?:find|see|locate)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Location sharing"
+    },
+    {
+     "echo": "Yes, that's already in your home network: Location sharing: On for the two teenagers, off for adults."
+    }
+   ],
+   "plain": "Do I already have a note about Location sharing?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-21T20:58",
+   "block": "remove-entry",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "dictated",
+   "intent": "In the file running-log.md, the entry \"trail run through the state forest\" dated 2026-02-09 should not be there. It was written down by mistake and never happened. The user gives the date (February 9) and names the entry, and wants it gone.",
+   "include": [
+    "state forest",
+    [
+     "February 9",
+     "Feb 9",
+     "2026-02-09"
+    ],
+    "running-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "okay so take the trail run through the state forest out of running-log.md the one on February 9 because um that never actually happened it got in there by mistake",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "the entry is gone from 2026-02-09",
+     "w": 3,
+     "file": "running-log.md",
+     "heading": [
+      "2026-02-09"
+     ],
+     "has": [
+      "state forest"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of running-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "running-log.md",
+     "drop": [
+      [
+       "state forest"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "running-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read running-log.md 14-14"
+    },
+    {
+     "call": "replace running-log.md 14-14"
+    },
+    {
+     "echo": "Removed from your running log: trail run through the state forest on 2026-02-09."
+    }
+   ],
+   "plain": "Take out the trail run through the state forest entry on February 9 from running-log.md. It shouldn't be there.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

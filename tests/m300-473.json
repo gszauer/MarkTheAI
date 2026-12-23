@@ -1,0 +1,97 @@
+{
+ "id": "m300-473",
+ "now": "2027-01-28T15:54",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-table",
+  "sub": "full",
+  "person": "a bus mechanic in a suburb",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "bus-cabin-log.md": "# Bus cabin log\nI keep track of small fixes inside the buses at the Glenroy depot.\n\n| Date | Bay | Finding | Action |\n| --- | --- | --- | --- |\n| 2027-01-25 | West bay | Torn seat cover | Fitted spare cover |\n| 2027-01-27 | East bay | Smudged stop-request sign | Cleaned sign |",
+  "saturday-with-nina.md": "# Saturday with Nina\nThings to remember for my niece Nina's visit to Glenroy.\n\n- Meet Nina and her dad at the library doors at 10:15 AM.\n- Bring the library book she left under my kitchen chair.\n- Pick up two custard tarts from the bakery on Wheatsheaf Road.\n- Ask if she wants to take the blue jigsaw home."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-28T15:54",
+   "block": "markdown-ramble-table",
+   "level": 2,
+   "text": "Can you put a couple of things in my bus cabin log? Barely got to sit down for tea. I replaced the clip on the map frame because the frame was loose, that was on the bus in the east bay. Then Len came by looking for his thermos, which was right where he'd left it. I tightened the bracket on a heater grille too. The grille was rattling on the bus in the west bay.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for east / frame / clip, each value in its column",
+     "w": 3,
+     "file": "bus-cabin-log.md",
+     "re": "^\\s*\\|\\s*2027\\-01\\-28\\s*\\|(?=[^|]*\\beast)[^|]*\\|(?=[^|]*\\bframe)[^|]*\\|(?=[^|]*\\bclip)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for west / grille / bracket, each value in its column",
+     "w": 3,
+     "file": "bus-cabin-log.md",
+     "re": "^\\s*\\|\\s*2027\\-01\\-28\\s*\\|(?=[^|]*\\bwest)[^|]*\\|(?=[^|]*\\bgrille)[^|]*\\|(?=[^|]*\\bbracket)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "one new row for each record, and no more",
+     "w": 2,
+     "file": "bus-cabin-log.md",
+     "re": "^\\s*\\|",
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every row that was there is still there",
+     "w": 3,
+     "file": "bus-cabin-log.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "bus-cabin-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read bus-cabin-log.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append bus-cabin-log.md",
+     "body": "| 2027-01-28 | East bay | Loose map frame | Replaced clip |\n| 2027-01-28 | West bay | Rattling heater grille | Tightened bracket |"
+    },
+    {
+     "echo": "Added them to the log."
+    }
+   ]
+  }
+ ]
+}

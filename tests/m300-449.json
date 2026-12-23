@@ -1,0 +1,86 @@
+{
+ "id": "m300-449",
+ "now": "2027-09-09T17:41",
+ "plan": {
+  "edition": 4,
+  "kind": "convert",
+  "units": {
+   "log": "minutes",
+   "asked": "hours",
+   "per": 60
+  },
+  "person": "a park ranger in the hills",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "alder-ridge-log.md": "# Alder Ridge log\nThis is my field log for the west side of Alder Ridge.\n\n- 2027-08-31: 35 minutes on patrol along the sheep wall below Kite Tor.\n- 2027-09-01: 45 minutes on patrol from Fern Gate to the old limekiln.\n- 2027-09-02: Left the stiff Fern Gate latch on Mo's repair list.\n- 2027-09-03: 50 minutes on patrol around the tarn after the fog lifted.\n- 2027-09-04: 40 minutes on patrol along the bracken path above Mill Beck.\n- 2027-09-06: 55 minutes on patrol up the stone steps to the west lookout.\n- 2027-09-07: Found a blue mitten on the bench and took it to the visitor hut.\n- 2027-09-08: 45 minutes on patrol along the lower ridge before the rain.",
+  "ninas-birthday.md": "# Nina's birthday\nThings to sort out for Nina's birthday tea at my place in Low Fell.\n\n- Ask Mo to bring the folding chairs from her shed.\n- Pick up a lemon cake from Hettie's bakery.\n- Dig out the photo of Nina in Gran's enormous sunhat.\n- Put the kettle on before Nina gets here at 4:30 PM."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-09T17:41",
+   "block": "units-convert",
+   "level": 2,
+   "text": "How many hours of patrol have I logged so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 4.5 hours",
+     "w": 3,
+     "has": [
+      [
+       "4.5",
+       "4 hours 30 minutes",
+       "4 hours and 30 minutes",
+       "4 hr 30 min",
+       "4 h 30 min",
+       "4h 30m"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search patrol"
+    },
+    {
+     "call": "calc (35 + 45 + 50 + 40 + 55 + 45) / 60"
+    },
+    {
+     "echo": "4.5 hours so far."
+    }
+   ]
+  }
+ ]
+}

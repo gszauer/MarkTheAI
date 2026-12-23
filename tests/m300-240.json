@@ -1,0 +1,154 @@
+{
+ "id": "m300-240",
+ "seed": 441724676,
+ "now": "2028-01-02T17:00",
+ "plan": {
+  "trap": "year-boundary",
+  "voice": "chatty",
+  "start_files": 8,
+  "length": 120,
+  "n_steps": 1,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "food",
+   "home-repairs",
+   "packing",
+   "people",
+   "symptoms",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2028-01-03 12:50 PM: early dismissal day\n- 2028-01-04 9:50 AM: call with mom\n- 2028-01-09 10:35 AM: movie with the kids\n- 2028-01-10 11:35 AM: rescheduled standing meeting\n- 2028-01-10 3:40 PM: walkthrough with the contractor\n- 2028-01-13 12:30 PM: library book return\n- 2028-01-15 3:45 PM: early dismissal day\n- 2028-01-18 10:10 AM: visit with the neighbors\n- 2028-01-20 10:05 AM: visit with the neighbors\n- 2028-01-25 3:35 PM: follow-up visit\n- 2028-01-27 11:05 AM: drinks after work\n- 2028-01-27 1:35 PM: routine lab work\n- 2028-01-28 10:25 AM: lunch with a friend\n- 2028-01-31 1:05 PM: meeting at work\n- 2028-02-02 8:40 AM: drinks after work\n- 2028-02-05 2:50 PM: breakfast with the team\n- 2028-02-07 3:20 PM: meeting at work\n- 2028-02-08 2:25 PM: visit with the neighbors\n- 2028-02-10 5:25 PM: library book return\n- 2028-02-13 4:05 PM: call with mom\n- 2028-02-16 6:30 PM: reminder to confirm the time\n- 2028-02-17 3:15 PM: paperwork drop-off\n- 2028-02-20 8:10 AM: ride to the airport\n- 2028-02-23 10:50 AM: ride to the airport\n- 2028-02-25 4:50 PM: catch-up call\n- 2028-02-28 3:20 PM: breakfast with the team\n- 2028-03-01 12:20 PM: errand at the hardware store\n- 2028-03-02 3:20 PM: ride to the airport\n- 2028-03-04 11:25 AM: game night at home\n- 2028-03-07 3:15 PM: staff lunch\n- 2028-03-08 8:45 AM: rescheduled standing meeting\n- 2028-03-08 9:30 AM: package pickup at the counter\n- 2028-03-08 6:50 PM: grocery pickup window\n- 2028-03-13 10:30 AM: walkthrough with the contractor\n- 2028-03-15 5:00 PM: quick checkup\n- 2028-03-16 6:45 PM: early school pickup\n- 2028-03-17 11:50 AM: catch-up call\n- 2028-03-18 6:45 PM: breakfast with the team\n- 2028-03-19 4:25 PM: meetup at the gym\n- 2028-03-24 11:55 AM: drop-in hours at the office\n- 2028-03-25 6:55 PM: prescription pickup\n- 2028-03-28 4:10 PM: ride to the airport\n- 2028-03-28 6:55 PM: stop at the clinic\n- 2028-03-29 3:55 PM: visit to the office downtown\n- 2028-04-01 6:05 PM: meetup at the gym\n- 2028-04-03 3:00 PM: reminder to confirm the time\n- 2028-04-04 1:55 PM: package pickup at the counter\n- 2028-04-05 9:00 AM: stop at the clinic\n- 2028-04-08 10:25 AM: call with mom\n- 2028-04-09 6:50 PM: playdate at the park\n- 2028-04-10 5:05 PM: visit to the office downtown\n- 2028-04-11 8:30 AM: routine lab work\n- 2028-04-16 3:55 PM: phone call with the school\n- 2028-04-17 2:30 PM: visit with the neighbors\n- 2028-04-20 9:15 AM: early dismissal day\n- 2028-04-21 11:40 AM: appointment downtown\n- 2028-04-21 3:05 PM: reminder to confirm the time\n- 2028-04-22 2:45 PM: call to the insurance company\n- 2028-04-23 11:05 AM: dinner out\n- 2028-04-23 2:15 PM: quick checkup\n- 2028-04-24 9:55 AM: visit with the neighbors\n- 2028-04-26 10:30 AM: grocery pickup window\n- 2028-04-29 8:45 AM: video call with the team\n- 2028-04-30 6:35 PM: library book return\n- 2028-05-01 2:30 PM: breakfast with the team\n- 2028-05-02 4:35 PM: follow-up visit\n- 2028-05-04 10:20 AM: drop-in hours at the office\n- 2028-05-05 4:35 PM: errand at the hardware store\n- 2028-05-07 9:20 AM: reminder to confirm the time\n- 2028-05-07 1:40 PM: video call with the team\n- 2028-05-09 6:45 PM: staff lunch\n- 2028-05-10 3:00 PM: follow-up visit\n- 2028-05-10 6:20 PM: errands in town\n- 2028-05-13 3:20 PM: short call with the landlord\n- 2028-05-18 11:15 AM: prescription pickup\n- 2028-05-20 8:40 AM: stop by the bank\n- 2028-05-21 12:25 PM: lunch meeting\n- 2028-05-24 4:55 PM: lunch meeting\n- 2028-05-29 4:00 PM: rescheduled standing meeting\n- 2028-06-03 11:10 AM: coffee with a coworker\n- 2028-06-03 11:45 AM: lunch with a friend\n- 2028-06-03 12:10 PM: errands in town\n- 2028-06-03 4:15 PM: early school pickup\n- 2028-06-05 10:05 AM: meeting at work\n- 2028-06-07 1:35 PM: early school pickup\n- 2028-06-08 2:45 PM: phone call with the school\n- 2028-06-13 10:25 AM: weekly check-in call\n- 2028-06-13 3:05 PM: call with mom\n- 2028-06-16 12:20 PM: stop at the clinic\n- 2028-06-16 12:35 PM: lunch meeting\n- 2028-06-17 9:05 AM: short call with the landlord\n- 2028-06-20 1:20 PM: walkthrough with the contractor\n- 2028-06-21 11:15 AM: catch-up call\n- 2028-06-24 5:45 PM: movie with the kids\n- 2028-06-27 1:00 PM: prescription pickup\n- 2028-06-27 3:50 PM: prescription pickup\n- 2028-06-30 3:25 PM: video call with the team\n- 2028-06-30 5:30 PM: early school pickup\n- 2028-07-02 11:00 AM: carpool turn\n- 2028-07-02 1:20 PM: library book return\n- 2028-07-02 2:05 PM: playdate at the park\n- 2028-07-02 3:20 PM: early pickup for the kids\n- 2028-07-03 2:15 PM: visit with the neighbors\n- 2028-07-04 1:45 PM: breakfast with the team\n- 2028-07-04 3:00 PM: friend coming over\n- 2028-07-05 1:45 PM: movie with the kids\n- 2028-07-08 6:50 PM: ride to the airport\n- 2028-07-13 5:30 PM: walkthrough with the contractor\n- 2028-07-14 2:10 PM: early school pickup\n- 2028-07-15 6:45 PM: movie with the kids\n- 2028-07-18 12:15 PM: carpool turn\n- 2028-07-21 1:35 PM: family dinner at home\n- 2028-07-23 4:10 PM: weekly check-in call\n- 2028-07-24 1:00 PM: drop-in hours at the office\n- 2028-07-25 4:00 PM: errands in town\n- 2028-07-26 8:00 AM: errands in town\n- 2028-07-29 11:40 AM: friend coming over\n- 2028-08-01 12:10 PM: errand at the hardware store\n- 2028-08-01 3:00 PM: quick checkup\n- 2028-08-02 10:25 AM: lunch with a friend",
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n- Mapmaker of Moth Hollow\n  - Paid: $13.95\n  - Genre: philosophy\n  - Finished: 2027-06-22\n- Pilgrims of the Laundromat\n  - Finished: 2026-09-10\n  - Recommended by: newspaper column\n  - Genre: true crime\n- Midwife's Motorcycle\n  - Genre: cozy mystery\n  - Started: July 17\n- Carousel of Minor Saints\n  - Recommended by: dentist\n  - Finished: 2027-05-22\n- Catalog of Reluctant Neighbors\n  - Genre: family saga\n  - Paid: $47.00\n  - Finished: 2027-08-02\n  - Verdict: made me homesick\n- Honest Guide to Compost and Grief\n  - Read it: while snowed in\n  - Genre: business and money\n  - Paid: $123.49\n  - Verdict: slow start, strong finish\n- Thirteen Bridges to Abilene\n  - Started: November 24\n  - Genre: popular science\n- Dust Jacket Confessions\n  - Started: September 23\n  - Recommended by: nobody, just liked the cover\n- Sandhill Requiem\n  - Recommended by: pastor\n  - Genre: humor\n- Clockmaker's Stubborn Mule\n  - Paid: $20.50\n  - Finished: 2027-05-24\n- Glacier's Housekeeper\n  - Got it from: union hall table\n  - Paid: $19.49\n  - Read it: while the baby napped\n- Bookbinder's Brother\n  - Paid: $137.95\n  - Got it from: book club pick\n  - Genre: horror\n- Trellis and the Thunderhead\n  - Read it: during night feedings\n  - Finished: 2027-08-31\n  - Got it from: senior center book cart\n  - Recommended by: mom's best friend",
+  "maintenance.md": "# Maintenance\nRepairs and upkeep the house needs.\n\n- [x] 2028-01-22: hang coat hooks by entry\n- [ ] 2028-01-20: tighten loose bed frame bolts\n- [x] 2028-01-22: restock spare fuses\n- [ ] 2028-01-09: replace trash can lid",
+  "meals.md": "# Meals\nEverything I eat, logged as I go.\n\n- 2027-12-30 9:55 AM: latte and a blueberry muffin\n- 2028-01-01 8:20 PM: candy bar from the vending machine\n- 2028-01-01 10:05 PM: bowl of grapes",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n- 2027-12-25 1:10 PM: tired and achy\n- 2027-12-25 6:10 PM: weak and tired\n- 2027-12-27 8:40 PM: worse after sitting\n- 2027-12-28 6:00 AM: eased after resting\n- 2027-12-29 9:05 AM: under the weather\n- 2027-12-30 10:15 PM: general run-down feeling\n- 2027-12-31 10:35 PM: mild but annoying\n- 2028-01-01 9:40 PM: came and went",
+  "todo.md": "# To-do list\nTasks that still need doing.\n\n- [ ] clean bathroom mirror\n- [x] pay rent\n- [ ] clean microwave\n- [ ] take vitamins\n- [x] return phone call from school\n- [ ] tidy desk\n- [x] call mom back\n- [ ] plan weekly meals\n- [ ] make dinner reservation\n- [ ] write grocery list",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n1. chewing gum\n2. toothpaste\n3. guidebook\n4. matches\n5. sweatshirt\n6. e-reader\n7. rope\n8. folding chairs\n9. allergy pills\n10. pain reliever\n11. boarding pass printout\n12. leggings\n13. t-shirts\n14. duct tape",
+  "who-is-who.md": "# Who Is Who\nA running reference on the people in my life and what I know about them.\n\n## Kanya\n- Met at: pickup soccer\n- Birthday: December 19\n- Hobby: pickleball\n- Lives in: Kalamazoo\n\n## Hadley\n- Phone: 555-0197\n- Lives in: Anchorage\n- Works as: dental hygienist\n\n## Tevita\n- Favorite food: matzo ball soup\n- Met at: PTA meeting\n- Lives in: Fresno\n- Works as: software tester\n\n## Sherman\n- Birthday: April 6\n- Favorite food: banh mi\n- Lives in: Mobile, Alabama\n\n## Emmett\n- Phone: 555-0168\n- Birthday: June 13\n- Favorite food: lamb biryani\n- Met at: online knitting forum\n\n## Kainoa\n- Met at: trivia night\n- Works as: barber\n- Lives in: Santa Fe\n\n## Monica\n- Hobby: fly fishing\n- Works as: home health aide\n- Phone: 555-0104\n\n## Conrad\n- Lives in: Asheville\n- Hobby: crochet\n\n## Moshe\n- Works as: wedding photographer\n- Met at: volunteer fire department\n- Favorite food: pupusas\n- Allergic to: horse hair\n\n## Elke\n- Works as: veterinary assistant\n- Met at: old apartment building\n- Favorite food: peach cobbler\n\n## Bernadette\n- Works as: retired postal carrier\n- Birthday: October 13\n- Allergic to: dairy\n- Hobby: home brewing\n\n## Athena\n- Birthday: September 1\n- Met at: community garden plot\n\n## Audrey\n- Phone: 555-0184\n- Birthday: December 22\n\n## Torsten\n- Met at: jury duty\n- Works as: city bus mechanic\n- Allergic to: red food dye\n\n## Jonah\n- Hobby: sourdough baking\n- Favorite food: injera with lentils\n- Met at: neighborhood block party\n\n## Lamont\n- Phone: 555-0141\n- Lives in: Bakersfield\n\n## Bernardo\n- Phone: 555-0124\n- Met at: language exchange meetup\n\n## Fernanda\n- Favorite food: clam chowder\n- Works as: crab boat captain\n\n## Domingo\n- Works as: tribal librarian\n- Hobby: geocaching\n\n## Sunita\n- Hobby: marathon training\n- Met at: farmers market stall\n- Allergic to: fragrance\n\n## Adwoa\n- Allergic to: bee stings\n- Met at: graduate seminar\n- Favorite food: pierogi\n- Lives in: Providence\n\n## Dennis\n- Met at: summer camp\n- Birthday: November 17\n- Hobby: bonsai\n\n## Haruka\n- Allergic to: codeine\n- Lives in: Omaha\n- Hobby: salsa dancing\n\n## Yolanda\n- Hobby: tabletop role-playing games\n- Phone: 555-0109\n- Works as: hospice nurse\n- Lives in: Macon"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-01-02T17:00",
+   "block": "add-event-shift",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "chatty",
+   "intent": "The user has this appointment coming up: fantasy football draft, in 2 weeks from today, at 11:15 AM. They say \"in 2 weeks\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "football",
+    [
+     "in 2 weeks",
+     "in two weeks"
+    ],
+    [
+     "11:15 am",
+     "11:15am",
+     "11:15 a.m."
+    ]
+   ],
+   "avoid": [
+    "agenda.md"
+   ],
+   "fixed": false,
+   "text": "I swear this group chat never sleeps, my phone has been buzzing nonstop. It's all about the fantasy football draft, which is happening in 2 weeks. We landed on 11:15 AM for it, and everybody is already trash-talking like it's the playoffs.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "football"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2028-01-16",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "football",
+      "2028-01-16"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 11:15 AM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "football",
+      "11:15 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2028-01-16",
+     "w": 1,
+     "has": [
+      [
+       "2028-01-16",
+       "January 16",
+       "Jan 16",
+       "Jan. 16",
+       "16 January",
+       "1/16"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 2 weeks"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- 2028-01-16 11:15 AM: fantasy football draft"
+    },
+    {
+     "echo": "Saved to your agenda: fantasy football draft, Sunday 2028-01-16 at 11:15 AM."
+    }
+   ],
+   "plain": "I have fantasy football draft in 2 weeks, at 11:15 AM. Please keep track of it.",
+   "worded": true
+  }
+ ]
+}

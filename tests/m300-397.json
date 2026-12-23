@@ -1,0 +1,162 @@
+{
+ "id": "m300-397",
+ "seed": 623368030,
+ "now": "2026-03-01T20:39",
+ "plan": {
+  "trap": "month-boundary",
+  "voice": "unsure",
+  "start_files": 4,
+  "length": 15,
+  "n_steps": 2,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "food",
+   "learning-goals",
+   "mood",
+   "party-planning"
+  ]
+ },
+ "files": {
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n## 2026-02-25\n- spring rolls with peanut sauce\n\n## 2026-02-26\n- peach crisp with cream\n- snack-size bag of chips\n\n## 2026-02-27\n- beef jerky on the road\n- corn on the cob at the fair\n\n## 2026-02-28\n- baked potato with chives\n- bean and cheese nachos\n- potato casserole\n- pretzels and a pear\n- bean and cheese nachos",
+  "get-together.md": "# Get-together\nPlanning tasks for the get-together.\n\n- [ ] 2026-03-26: choose menu\n- [ ] 2026-03-27: buy birthday crown\n- [x] 2026-03-12: write card message\n- [x] 2026-04-09: pick up hamburger buns\n- [ ] 2026-03-13: buy lemonade mix\n- [ ] 2026-03-24: find speaker cable\n- [ ] 2026-03-14: line up cleanup crew\n- [ ] 2026-03-14: plan rain backup\n- [x] 2026-03-25: sweep back porch\n- [ ] 2026-03-22: tidy guest bathroom\n- [x] 2026-03-23: post photos to family group\n- [x] 2026-03-03: wrap present\n- [x] 2026-03-16: find cake stand\n- [ ] 2026-03-15: choose outfit\n- [ ] 2026-04-08: empty dishwasher beforehand\n- [ ] 2026-04-04: clear fridge space",
+  "mood.md": "# Mood\nMood check-ins by date.\n\n- 2026-02-21 12:45 PM: good start and slow finish\n- 2026-02-22 6:25 AM: in a decent place\n- 2026-02-22 7:50 AM: plain day and plain mood\n- 2026-02-23 4:10 PM: better by evening\n- 2026-02-24 6:10 AM: tolerable\n- 2026-02-24 7:05 PM: feeling okay\n- 2026-02-25 11:40 AM: even keel\n- 2026-02-25 3:55 PM: slightly off\n- 2026-02-26 7:40 AM: normal\n- 2026-02-26 5:45 PM: on the quiet side\n- 2026-02-27 1:40 PM: good mood most of the day\n- 2026-02-28 7:20 AM: fair",
+  "to-learn.md": "# To learn\nThings I want to learn how to do.\n\n- [ ] predicting weather from clouds\n- [ ] throwing a curveball\n- [ ] carving a turkey\n- [ ] origami cranes\n- [x] basic car detailing\n- [ ] tennis serve\n- [ ] naming constellations\n- [ ] reading nutrition labels\n- [ ] folding a fitted sheet\n- [ ] sketching faces\n- [ ] candle making\n- [ ] flower arranging\n- [x] splitting firewood\n- [ ] remembering names\n- [ ] cartooning\n- [ ] pitching a tent\n- [x] jump rope tricks\n- [ ] grilling steaks evenly\n- [ ] budgeting with envelopes\n- [x] skipping stones\n- [ ] soap making\n- [ ] using a torque wrench"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-01T20:39",
+   "block": "days-until",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "unsure",
+   "intent": "The user asks how many days it is from today until this task is due: line up cleanup crew. They do not say its date. It is written down, with its date, in the file get-together.md.",
+   "include": [
+    "cleanup crew",
+    "get-together.md"
+   ],
+   "avoid": [
+    "2026-03-14",
+    "March 14"
+   ],
+   "fixed": false,
+   "text": "How many days from today until \u201cline up cleanup crew\u201d is due, according to get-together.md, if that makes sense?",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the entry, 13",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:13|thirteen)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search cleanup crew"
+    },
+    {
+     "call": "date today to 2026-03-14"
+    },
+    {
+     "echo": "line up cleanup crew is on 2026-03-14, which is 13 days from today."
+    }
+   ],
+   "plain": "How many days until line up cleanup crew is due in get-together.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-01T20:42",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "unsure",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: get-together-backup.md.",
+   "include": [
+    "get-together-backup.md"
+   ],
+   "avoid": [
+    "get-together.md"
+   ],
+   "fixed": false,
+   "text": "I think I\u2019d like to rename that file to get-together-backup.md.",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "get-together-backup.md exists",
+     "w": 3,
+     "file": "get-together-backup.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "get-together.md is gone",
+     "w": 3,
+     "file": "get-together.md"
+    },
+    {
+     "type": "carried",
+     "desc": "get-together-backup.md holds what get-together.md held",
+     "w": 2,
+     "file": "get-together-backup.md",
+     "was": "get-together.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "get-together.md",
+      "get-together-backup.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename get-together.md get-together-backup.md"
+    },
+    {
+     "echo": "Renamed get-together.md to get-together-backup.md."
+    }
+   ],
+   "plain": "Rename that file to get-together-backup.md.",
+   "worded": true
+  }
+ ]
+}

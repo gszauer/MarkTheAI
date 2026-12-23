@@ -1,0 +1,80 @@
+{
+ "id": "m300-433",
+ "now": "2027-09-08T10:07",
+ "plan": {
+  "edition": 4,
+  "kind": "spelled",
+  "units": {
+   "log": "hrs",
+   "asked": "hours"
+  },
+  "person": "a librarian in a university town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "bellwick-library-log.md": "# Bellwick Library Log\nI keep track of my work on the library collection and jot down reminders from the desk.\n\n- 2027-08-23: Mending, 1.5 hrs, mostly loose covers from the poetry shelf.\n- 2027-08-24: Priya left the welcome leaflets under the desk.\n- 2027-08-25: Mending, 2 hrs, including the Bellwick street atlas.\n- 2027-08-27: Mending, 0.75 hrs, before the history students came in.\n- 2027-08-30: The courtyard door is sticking again after the rain.\n- 2027-08-31: Mending, 1.25 hrs, mostly books back from summer loans.\n- 2027-09-02: Mending, 2.5 hrs, on the old botany guides.\n- 2027-09-07: Mending, 1 hrs, finishing the folktale collection.",
+  "sunday-lunch.md": "# Sunday Lunch\nIdeas for lunch when my sister Nora comes over to Ash Lane.\n\n- Ask Nora if she's up for leek and potato soup.\n- Get a seeded loaf from Mabel's on the way home.\n- Put the blue jug out for the dahlias.\n- If it's warm, eat out under the pear tree."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-08T10:07",
+   "block": "units-spelled",
+   "level": 2,
+   "text": "How many hours of mending have I logged so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 9 hours",
+     "w": 3,
+     "has": [
+      [
+       "9"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search mending"
+    },
+    {
+     "call": "calc 1.5 + 2 + 0.75 + 1.25 + 2.5 + 1"
+    },
+    {
+     "echo": "9 hours so far."
+    }
+   ]
+  }
+ ]
+}

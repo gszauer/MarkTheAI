@@ -1,0 +1,395 @@
+{
+ "id": "m300-050",
+ "seed": 888125306,
+ "now": "2027-06-06T09:09",
+ "plan": {
+  "trap": "none",
+  "voice": "tired",
+  "start_files": 4,
+  "length": 8,
+  "n_steps": 4,
+  "actual_files": 4,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "doctor-questions",
+   "expenses",
+   "reading-list"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2027-06-07 12:50 PM: game night at home\n- 2027-06-12 3:45 PM: playdate at the park\n- 2027-06-17 10:30 AM: drinks after work\n- 2027-06-19 11:20 AM: prescription pickup\n- 2027-06-24 2:50 PM: routine lab work\n- 2027-06-24 4:40 PM: package pickup at the counter\n- 2027-06-25 11:25 AM: walkthrough with the contractor\n- 2027-06-26 1:20 PM: staff lunch",
+  "doctor-visit.md": "# Doctor visit\nTopics to cover at the doctor's office.\n\n- [x] next appointment date\n- [x] flu shot timing\n- [ ] updated medication list\n- [ ] specialist wait times\n- [x] constant thirst\n- [ ] telehealth follow-up option\n- [ ] compression socks for long flights\n- [ ] calcium chews\n- [ ] brittle nails",
+  "library-holds.md": "# Library holds\nBooks to request from the library.\n\n1. book about honeybee decline\n2. memoir of growing up on a dairy farm\n3. story collection about night-shift workers\n4. book of logic puzzles\n5. memoir of a line cook\n6. history of the zipper\n7. history of the telephone\n8. cookbook of holiday cookies\n9. handbook on public speaking\n10. novel set on a river barge\n11. novel about a high school marching band\n12. book about coral reefs\n13. short stories about suburban neighbors",
+  "spending.md": "# Spending\nRecord of purchases and payments by date.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-05-20 | shoelaces and insoles | 150.25 |\n| 2027-05-21 | drinks with friends | 57.75 |\n| 2027-05-21 | socks and underwear | 225.50 |\n| 2027-05-23 | breakfast at the diner | 20.00 |\n| 2027-05-24 | lunch out with coworkers | 79.75 |\n| 2027-05-24 | magazine at the checkout | 166.00 |\n| 2027-05-24 | cleaning supplies | 66.00 |\n| 2027-05-26 | reusable water bottle | 59.00 |\n| 2027-05-27 | magazine at the checkout | 222.00 |\n| 2027-05-28 | bottled water for the game | 46.75 |\n| 2027-05-29 | dinner out with the check split | 210.75 |\n| 2027-05-29 | extra key cut at the kiosk | 218.00 |\n| 2027-05-31 | gift wrap and tape | 54.25 |\n| 2027-06-01 | quick stop at the corner store | 125.00 |\n| 2027-06-01 | kitchen odds and ends | 94.75 |\n| 2027-06-03 | shoelaces and insoles | 87.25 |\n| 2027-06-04 | snack from the vending machine | 21.75 |\n| 2027-06-04 | ice cream for the kids | 48.75 |\n| 2027-06-04 | picture frame | 152.50 |\n| 2027-06-05 | bottled water for the game | 140.00 |\n| 2027-06-05 | online order of household things | 209.75 |\n| 2027-06-05 | snack from the vending machine | 195.50 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-06T09:09",
+   "block": "untick-item",
+   "level": 2,
+   "level_kind": "2a",
+   "voice": "tired",
+   "intent": "This question is marked as done on the user's list of questions for the doctor, but it is not done after all: flu shot timing. It should go back to not done, and stay on the list. They refer to their doctor visit (described in words, not by file name).",
+   "include": [
+    "flu shot"
+   ],
+   "avoid": [
+    "doctor-visit.md"
+   ],
+   "fixed": false,
+   "text": "Flu shot timing on my doctor visit questions isn't done after all. Set it back to open and keep it there.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is no longer ticked",
+     "w": 3,
+     "file": "doctor-visit.md",
+     "item": [
+      "flu shot"
+     ],
+     "state": false
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of doctor-visit.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "doctor-visit.md",
+     "drop": [
+      [
+       "flu shot"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "doctor-visit.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read doctor-visit.md 5-5"
+    },
+    {
+     "call": "replace doctor-visit.md 5-5",
+     "body": "- [ ] flu shot timing"
+    },
+    {
+     "echo": "Unticked in your doctor visit: flu shot timing."
+    }
+   ],
+   "plain": "This one isn't done after all on my doctor visit: flu shot timing.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-06T10:15",
+   "block": "save-two-files",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "tired",
+   "intent": "In one message the user reports two unrelated things. One is a expense from earlier today, with no clock time: scout troop dues ($180.75). The other is a new book for their reading list: history of American quilting. They name no file, list or log.",
+   "include": [
+    "scout",
+    "quilting",
+    [
+     "180.75"
+    ]
+   ],
+   "avoid": [
+    "library-holds.md",
+    "spending.md"
+   ],
+   "fixed": false,
+   "text": "Rain all day. Oh, and I paid the scout troop dues earlier today, $180.75. Also want to read that history of American quilting sometime.",
+   "skills": [
+    "taking-notes",
+    "files",
+    "dates-times"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the expense",
+     "w": 3,
+     "file": "spending.md",
+     "has": [
+      "scout"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the book",
+     "w": 3,
+     "file": "library-holds.md",
+     "has": [
+      "quilting"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the expense carries the date 2027-06-06",
+     "w": 2,
+     "file": "spending.md",
+     "has": [
+      "scout",
+      "2027-06-06"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the expense carries the number 180.75",
+     "w": 2,
+     "file": "spending.md",
+     "has": [
+      "scout",
+      [
+       "180.75"
+      ]
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of spending.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "spending.md"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of library-holds.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "library-holds.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "spending.md",
+      "library-holds.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "append spending.md",
+     "body": "| 2027-06-06 | scout troop dues | 180.75 |"
+    },
+    {
+     "call": "append library-holds.md",
+     "body": "14. history of American quilting"
+    },
+    {
+     "echo": "Saved to your spending: scout troop dues ($180.75). Added to your library holds: history of American quilting."
+    }
+   ],
+   "plain": "Two things. From earlier today: scout troop dues ($180.75). And new: history of American quilting.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-06T10:30",
+   "block": "add-event-date",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "tired",
+   "intent": "The user has this appointment coming up: tire rotation, on July 5 (that is 2027-07-05, the next July 5 after today) at 2:15 PM. They name the month and the day, not the year, and say the clock time. It belongs in the file agenda.md.",
+   "include": [
+    "rotation",
+    [
+     "July 5",
+     "Jul 5"
+    ],
+    [
+     "2:15 pm",
+     "2:15pm",
+     "2:15 p.m."
+    ],
+    "agenda.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Goes in agenda.md: tire rotation on July 5 at 2:15 PM. That's the appointment.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "rotation"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-07-05",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "rotation",
+      "2027-07-05"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 2:15 PM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "rotation",
+      "2:15 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append agenda.md",
+     "body": "- 2027-07-05 2:15 PM: tire rotation"
+    },
+    {
+     "echo": "Saved to your agenda: tire rotation, Monday 2027-07-05 at 2:15 PM."
+    }
+   ],
+   "plain": "I have tire rotation on July 5 at 2:15 PM. Please keep track of it in agenda.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-06-06T10:50",
+   "block": "proofread",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "tired",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"We need an independent anwser about the posession of the equiptment.\"",
+   "include": [
+    "We need an independent anwser about the posession of the equiptment."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Sending this to someone shortly. Spelling's wrong somewhere, and the corrected sentence alone is all I want back: \"We need an independent anwser about the posession of the equiptment.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "possession",
+      "answer",
+      "equipment"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the rest of the sentence is still there",
+     "w": 1,
+     "has": [
+      "about",
+      "need"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "posession",
+      "anwser",
+      "equiptment"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "We need an independent answer about the possession of the equipment."
+    }
+   ],
+   "plain": "The spelling in this sentence looks off to me, and I only need the fixed sentence back: \"We need an independent anwser about the posession of the equiptment.\"",
+   "worded": true
+  }
+ ]
+}

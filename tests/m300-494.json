@@ -1,0 +1,116 @@
+{
+ "id": "m300-494",
+ "now": "2029-02-28T16:21",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "l_insert"
+  ],
+  "person": "Keira, a social worker living in a new-build estate",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "hawthorn-market.md": "# My Seed Stall at Hawthorn Market\nWhat I need for my first seed stall at the market on our estate.\n\n1. Pick up the folding table from Nisha at number twelve\n2. Put the sweet pea seeds from Mum in the blue tin\n3. Write sowing dates on the envelopes after my Thursday visits\n4. Keep a few basil packets aside for the estate welcome bags\n5. Borrow two paving bricks to hold the tablecloth down\n6. Make a sign that says take a packet even if you have nothing to swap\n7. Ask Mo for the spot by the bakery door so I can see who is coming\n8. Bring the big flask and a spare cup for Nisha",
+  "hallway-light.md": "# Hallway Light\nNotes for the builder about the light by my front door.\n\n- The light flickers when I use the switch by the stairs\n- The switch by the front door works fine\n- Ask Leon if he can come on 2029-03-02\n- I should be home from visits by 4:30 PM"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2029-02-28T16:21",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "On my Hawthorn Market seed stall list, can you add “Bring a jar of pencils so people can label their packets” right after the sign item?",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "7. Bring a jar of pencils so people can label their packets: there",
+     "w": 3,
+     "file": "hawthorn-market.md",
+     "re": "^\\s*7[.)]\\s*(?=.*\\bbring)(?=.*\\bpencils).*$"
+    },
+    {
+     "type": "line",
+     "desc": "8. Ask Mo for the spot by the bakery door so I can see who is coming: there",
+     "w": 1.5,
+     "file": "hawthorn-market.md",
+     "re": "^\\s*8[.)]\\s*Ask\\ Mo\\ for\\ the\\ spot\\ by\\ the\\ bakery\\ door\\ so\\ I\\ can\\ see\\ who\\ is\\ coming\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "9. Bring the big flask and a spare cup for Nisha: there",
+     "w": 1.5,
+     "file": "hawthorn-market.md",
+     "re": "^\\s*9[.)]\\s*Bring\\ the\\ big\\ flask\\ and\\ a\\ spare\\ cup\\ for\\ Nisha\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "hawthorn-market.md has 9 list and table lines",
+     "w": 2,
+     "file": "hawthorn-market.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 9,
+     "max": 9,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "hawthorn-market.md",
+     "patterns": [
+      "^\\s*1[.)]\\s*Pick\\ up\\ the\\ folding\\ table\\ from\\ Nisha\\ at\\ number\\ twelve\\s*$",
+      "^\\s*2[.)]\\s*Put\\ the\\ sweet\\ pea\\ seeds\\ from\\ Mum\\ in\\ the\\ blue\\ tin\\s*$",
+      "^\\s*3[.)]\\s*Write\\ sowing\\ dates\\ on\\ the\\ envelopes\\ after\\ my\\ Thursday\\ visits\\s*$",
+      "^\\s*4[.)]\\s*Keep\\ a\\ few\\ basil\\ packets\\ aside\\ for\\ the\\ estate\\ welcome\\ bags\\s*$",
+      "^\\s*5[.)]\\s*Borrow\\ two\\ paving\\ bricks\\ to\\ hold\\ the\\ tablecloth\\ down\\s*$",
+      "^\\s*6[.)]\\s*Make\\ a\\ sign\\ that\\ says\\ take\\ a\\ packet\\ even\\ if\\ you\\ have\\ nothing\\ to\\ swap\\s*$",
+      "^\\s*7[.)]\\s*(?=.*\\bbring)(?=.*\\bpencils).*$",
+      "^\\s*8[.)]\\s*Ask\\ Mo\\ for\\ the\\ spot\\ by\\ the\\ bakery\\ door\\ so\\ I\\ can\\ see\\ who\\ is\\ coming\\s*$",
+      "^\\s*9[.)]\\s*Bring\\ the\\ big\\ flask\\ and\\ a\\ spare\\ cup\\ for\\ Nisha\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "hawthorn-market.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read hawthorn-market.md"
+    },
+    {
+     "call": "replace hawthorn-market.md 10-11",
+     "body": "7. Bring a jar of pencils so people can label their packets\n8. Ask Mo for the spot by the bakery door so I can see who is coming\n9. Bring the big flask and a spare cup for Nisha"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

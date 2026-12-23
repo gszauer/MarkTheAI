@@ -1,0 +1,165 @@
+{
+ "id": "m300-107",
+ "seed": 1192699954,
+ "now": "2026-12-27T21:18",
+ "plan": {
+  "trap": "empty-files-present",
+  "voice": "precise",
+  "start_files": 3,
+  "length": 8,
+  "n_steps": 1,
+  "actual_files": 5,
+  "trap_step": 0,
+  "topics": [
+   "home-reference",
+   "music-practice",
+   "reading-list"
+  ]
+ },
+ "files": {
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\nBoard games: Living room cabinet\nVacuum bags: Type C, hall closet\nCooler: Garage shelf above the bikes\nSpare light bulbs: Laundry cabinet, second shelf\nTax records: Desk, right side drawer\nCleaning supplies: Under the bathroom sink\nTrash bags: Under the kitchen sink\nPicture hanging kit: Desk organizer in the office\nWrapping paper: Under the guest bed\nBird seed: Metal can in the garage\nStamps and envelopes: Kitchen desk organizer\nFolding chairs: Garage, hanging on the back wall\nSewing kit: Hall closet, shoebox on the shelf",
+  "new-file.md": "",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n| Date | Practice session | Minutes |\n|---|---|---|\n| 2026-12-21 | lesson homework | 55 |\n| 2026-12-22 | practice before the lesson | 20 |\n| 2026-12-23 | bridge section again | 60 |\n| 2026-12-24 | slow practice with clean notes | 10 |\n| 2026-12-24 | memorizing work | 30 |\n| 2026-12-24 | first try at a new song | 45 |\n| 2026-12-25 | playing for the cat | 80 |\n| 2026-12-26 | rhythm clapping | 50 |",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n## Fiction\n- [ ] short stories about suburban neighbors\n- [ ] story collection about night-shift workers\n- [ ] history of the blues\n- [x] biography of a suffragist\n- [ ] memoir of a line cook\n- [x] primer on the stock market\n\n## History\n- [x] novel about a traveling circus\n- [ ] guide to backpacking meals\n- [ ] book on the geology of canyons\n- [x] history of rodeo\n- [ ] handbook on public speaking\n- [ ] biography of a frontier doctor\n\n## Memoir\n- [ ] poetry about city summers\n- [ ] book about glaciers\n- [x] guide to houseplant care\n- [ ] novel about a failing newspaper\n- [x] introduction to chess openings\n- [ ] guide to knitting sweaters\n\n## How-to\n- [ ] book about honeybee decline\n- [ ] family saga set in the Ozarks\n- [ ] novel set on a river barge\n- [x] cookbook of holiday cookies\n- [ ] novel about a high school marching band",
+  "untitled.md": ""
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-27T21:18",
+   "block": "save-two-files",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "precise",
+   "intent": "In one message the user reports two unrelated things. One is a practice session from earlier today, with no clock time: nylon-string rumba strumming (45 min). The other is a new book for their reading list: memoir of a long-haul trucker. The book belongs under the heading \"Memoir\". They name no file, list or log.",
+   "include": [
+    "rumba",
+    "trucker",
+    [
+     "45"
+    ],
+    "Memoir"
+   ],
+   "avoid": [
+    "to-read.md",
+    "practice.md"
+   ],
+   "fixed": false,
+   "text": "The day started very clear, with a thin band of cloud to the west and no wind at all. Earlier today I practiced nylon-string rumba strumming for exactly 45 minutes, and I have also decided that I want to read the memoir of a long-haul trucker, which belongs under the heading \"Memoir\". By mid-afternoon the cloud had thickened, and it now looks like rain. I have left the window open regardless.",
+   "skills": [
+    "taking-notes",
+    "files",
+    "dates-times"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the practice session",
+     "w": 3,
+     "file": "practice.md",
+     "has": [
+      "rumba"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the book",
+     "w": 3,
+     "file": "to-read.md",
+     "has": [
+      "trucker"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the practice session carries the date 2026-12-27",
+     "w": 2,
+     "file": "practice.md",
+     "has": [
+      "rumba",
+      "2026-12-27"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the practice session carries the number 45",
+     "w": 2,
+     "file": "practice.md",
+     "has": [
+      "rumba",
+      [
+       "45"
+      ]
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the book sits under the heading for Memoir",
+     "w": 2,
+     "file": "to-read.md",
+     "heading": [
+      "Memoir"
+     ],
+     "has": [
+      "trucker"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of practice.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "practice.md"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of to-read.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "to-read.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "practice.md",
+      "to-read.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "append practice.md",
+     "body": "| 2026-12-27 | nylon-string rumba strumming | 45 |"
+    },
+    {
+     "call": "read to-read.md 20-26"
+    },
+    {
+     "call": "insert to-read.md 26",
+     "body": "- [ ] memoir of a long-haul trucker"
+    },
+    {
+     "echo": "Saved to your practice: nylon-string rumba strumming (45 min). Added to your to read: memoir of a long-haul trucker."
+    }
+   ],
+   "plain": "Two things. From earlier today: nylon-string rumba strumming (45 min). And new: memoir of a long-haul trucker. The book belongs under the heading \"Memoir\".",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "m300-287",
+ "seed": 419090768,
+ "now": "2027-02-13T13:19",
+ "plan": {
+  "trap": "none",
+  "voice": "lowercase",
+  "start_files": 8,
+  "length": 8,
+  "n_steps": 3,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "chores-done",
+   "party-planning",
+   "people",
+   "plants",
+   "sleep",
+   "tech-setup",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "friends-and-family.md": "# Friends and Family\nBirthdays, phone numbers and personal details for friends and relatives.\n\n- Beatrice\n  - Lives in: Fresno\n  - Met at: citizenship class\n  - Hobby: watercolor painting\n- Dalia\n  - Lives in: Laredo\n  - Favorite food: falafel\n  - Works as: dental hygienist\n  - Hobby: woodturning\n- Britta\n  - Allergic to: cat dander\n  - Phone: 555-0191\n  - Hobby: marathon training\n- Giuseppe\n  - Phone: 555-0165\n  - Met at: quilting guild\n  - Birthday: January 1\n  - Allergic to: strawberries\n- Gonzalo\n  - Hobby: vegetable gardening\n  - Phone: 555-0137\n  - Works as: warehouse supervisor\n- Lloyd\n  - Favorite food: injera with lentils\n  - Allergic to: adhesive bandages\n  - Birthday: February 14\n- Annette\n  - Allergic to: kiwi\n  - Works as: HVAC installer\n- Victoria\n  - Favorite food: pot roast\n  - Birthday: October 9\n  - Allergic to: mold\n  - Works as: grant writer\n- Ifrah\n  - Met at: chess club\n  - Phone: 555-0109\n- Melinda\n  - Phone: 555-0146\n  - Favorite food: mac and cheese\n- Charlotte\n  - Met at: recovery group\n  - Allergic to: feathers\n  - Favorite food: deep dish pizza\n  - Phone: 555-0149\n- Rocio\n  - Lives in: Des Moines\n  - Favorite food: peach cobbler\n  - Met at: dog park\n- Mabel\n  - Phone: 555-0141\n  - Hobby: sourdough baking\n  - Works as: wildland firefighter\n  - Lives in: Chattanooga\n- Mauricio\n  - Birthday: January 24\n  - Works as: court interpreter\n  - Lives in: Fargo\n  - Allergic to: shellfish\n- Rakesh\n  - Met at: hospital waiting room\n  - Phone: 555-0185\n  - Birthday: September 7\n- Zeynep\n  - Phone: 555-0111\n  - Allergic to: dust mites",
+  "garage-record.md": "# Garage record\nService history and fuel for my car.\n\n- 2027-02-06 2:25 PM: gas on the reservation, $723.50\n- 2027-02-07 9:55 PM: shop visit for small stuff, $832.00\n- 2027-02-08 4:50 PM: gas before the ferry, $285.50\n- 2027-02-09 5:10 PM: fill-up at the usual station, $251.50\n- 2027-02-10 7:55 AM: fill-up at night, $326.00\n- 2027-02-11 12:35 PM: tank filled at the grocery station, $426.00\n- 2027-02-11 5:45 PM: fill-up across the state line, $284.00\n- 2027-02-12 3:50 PM: fluids topped up at home, $275.00\n- 2027-02-12 9:15 PM: fill-up with prices up again, $93.00",
+  "get-together.md": "# Get-together\nPlanning tasks for the get-together.\n\n## Decorations\n- [ ] empty dishwasher beforehand\n\n## Food and drinks\n- [ ] pick up grandparents\n\n## Guest list\n- [ ] choose outfit",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n## 2027-02-02\n- few small chores\n\n## 2027-02-03\n- spot cleaning here and there\n- wiping the table\n- evening reset of the house\n- picking up after the kids\n- laundry moved to the dryer\n- yard pickup\n- dishes again\n\n## 2027-02-05\n- laundry started\n\n## 2027-02-06\n- wiping the table\n\n## 2027-02-07\n- counter wiping\n\n## 2027-02-08\n- quick sweep\n\n## 2027-02-09\n- cleaning as I went\n\n## 2027-02-10\n- tidy before company\n- darks in the wash\n- counter wiping\n- sock matching\n\n## 2027-02-11\n- clearing the counters\n\n## 2027-02-12\n- cleanup after breakfast\n- evening reset of the house",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\nLetterhead: Template on the shared drive\nGym discount: Flyer on the bulletin board\nCharity drive: Collection box in the lobby\nBirthday cards: Circulated by the receptionist\nBike rack: Beside the north entrance\nCarpool board: Next to the time clock\nJury duty: Give the summons to your supervisor\nBus pass: Discount through human resources",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\nPrinter default: Double-sided, black and white\nKeyboard layout: US English\nMap app: Avoids tolls by default\nNight light mode: Warm screen from dusk\nWallpaper: Photo from the lake trip\nRingtone: Default chime, vibrate at work",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n- barrel cactus\n  - Pot: hand-thrown stoneware\n  - Last repotted: 2026-09-25\n  - Next feeding: 2027-04-25\n  - Paid: $53.99\n- tulip bulbs\n  - Pot: concrete cylinder\n  - Paid: $86.50\n  - Next feeding: 2027-07-03\n- azalea\n  - Trouble: crispy edges\n  - Got it from: tent sale in the mall parking lot\n- okra\n  - Next feeding: 2027-10-19\n  - Got it from: online trade group\n- marigolds\n  - Watering: whenever the saucer is empty\n  - Last repotted: 2025-09-07\n- agave\n  - Next feeding: 2027-10-13\n  - Location: trellis on the garage wall\n  - Got it from: farmers market seedling table\n- brown turkey fig\n  - Paid: $160.00\n  - Watering: hardly ever, maybe quarterly",
+  "sleep.md": "# Sleep\nNightly record of my sleep.\n\n## 2027-02-04\n- tired in the morning\n- tired in the morning\n\n## 2027-02-05\n- rough start but fine after\n\n## 2027-02-06\n- one wake-up\n\n## 2027-02-07\n- light sleep\n\n## 2027-02-08\n- awake before the alarm\n\n## 2027-02-10\n- heavy sleep\n\n## 2027-02-11\n- quiet night\n- nightmare about falling\n\n## 2027-02-12\n- heavy sleep"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-13T13:19",
+   "block": "delete-file",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "lowercase",
+   "intent": "The user wants one whole file deleted because they no longer need it. It is their my setup: A reference for how each gadget and account is configured. They name the file: my-setup.md.",
+   "include": [
+    "my-setup.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "delete my-setup.md the whole file dont need it anymore",
+   "skills": [
+    "files"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "my-setup.md is gone",
+     "w": 3,
+     "file": "my-setup.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "my-setup.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "solution": [
+    {
+     "call": "delete my-setup.md"
+    },
+    {
+     "echo": "Deleted my-setup.md."
+    }
+   ],
+   "plain": "Delete my-setup.md. I don't need it anymore.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-13T14:51",
+   "block": "which-file",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "lowercase",
+   "intent": "The user asks for the name of the file that holds their work reference notes (How We Do Things: A reference of procedures and schedules at my job.) They do not know the file name. They ask where it is kept, without using the file's title.",
+   "include": [],
+   "avoid": [
+    "how-we-do-things.md"
+   ],
+   "fixed": false,
+   "text": "no idea where you keep all that reference stuff about procedures and schedules at my job wonder what its even called",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "how-we-do-things.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is how-we-do-things.md."
+    }
+   ],
+   "plain": "Where do you keep my work reference notes? I mean which file.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-13T15:43",
+   "block": "days-since",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "lowercase",
+   "intent": "The user asks how many days it has been since this night: nightmare about falling. They do not say its date. It is written down in the right file, which the message does not name or describe.",
+   "include": [
+    "nightmare"
+   ],
+   "avoid": [
+    "2027-02-11",
+    "February 11",
+    "sleep.md"
+   ],
+   "fixed": false,
+   "text": "its pouring here cant hear myself think. keep thinking about that nightmare about falling. how many days has it been since that night anyway",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days since the entry, 2",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:2|two)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search nightmare"
+    },
+    {
+     "call": "date 2027-02-11 to today"
+    },
+    {
+     "echo": "nightmare about falling was on 2027-02-11, which is 2 days ago."
+    }
+   ],
+   "plain": "How many days has it been since nightmare about falling?",
+   "worded": true
+  }
+ ]
+}

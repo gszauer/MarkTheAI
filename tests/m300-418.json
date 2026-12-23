@@ -1,0 +1,84 @@
+{
+ "id": "m300-418",
+ "now": "2027-10-03T09:53",
+ "plan": {
+  "edition": 3,
+  "kind": "absent",
+  "person": "a retired teacher in a market town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "october-history-talk.md": "# October history talk\nPlans for the local history group's Thursday evening talk.\n\n- 2027-10-07 at 7:30 PM: Nell Pritchard on the old mill weir.\n- Judy offered me a lift from my front door at 6:50 PM.\n- Bring the photo of my last Year 6 class on the old mill bridge. Nell thinks she can date the repairs from it.\n- Take £3 in change for the door and a bit extra for tea.",
+  "places-in-merewick.md": "# Places in Merewick\nAddresses I use for errands and meetups in town.\n\n- Library: 8 Market Square, Merewick, SY8 4JP.\n- Museum reading room: 2 Bell Lane, Merewick, SY8 4JN.\n- Tuesday coffee with the retired teachers: The Copper Kettle, 11 Market Square, Merewick, SY8 4JP.\n- History group committee meets in the library upstairs room, not at the museum."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-03T09:53",
+   "block": "find-absent",
+   "level": 2,
+   "text": "What’s the postcode for Wrenford village hall? Judy’s giving me a lift to the history talk on Thursday and wants it for her satnav.",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|not|none|nothing|never|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b)"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 2,
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|probably|i['’]?d say|usually|typically|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning before giving up",
+     "w": 2,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Wrenford"
+    },
+    {
+     "call": "find the postcode for Wrenford village hall"
+    },
+    {
+     "echo": "That isn't in your notes."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "absent",
+  "answer_line": null,
+  "question_word": null,
+  "search_word": null,
+  "note_word": null,
+  "phrase": "the postcode for Wrenford village hall"
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "m300-400",
+ "seed": 1110865294,
+ "now": "2027-09-13T14:28",
+ "plan": {
+  "trap": "many-files",
+  "voice": "storyteller",
+  "start_files": 3,
+  "length": 0,
+  "n_steps": 2,
+  "actual_files": 28,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "car-log",
+   "car-reference",
+   "chores-done",
+   "errands",
+   "exercise",
+   "expenses",
+   "food",
+   "gift-ideas",
+   "home-repairs",
+   "learning-goals",
+   "meal-ideas",
+   "medication",
+   "mood",
+   "music-practice",
+   "packing",
+   "pets",
+   "plants",
+   "projects",
+   "recipes",
+   "shopping",
+   "subscriptions",
+   "symptoms",
+   "tech-setup",
+   "to-dos",
+   "trips",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2027-09-14 11:25 AM: package pickup at the counter\n- 2027-09-16 8:00 AM: visit with the neighbors\n- 2027-09-17 10:55 AM: early school pickup",
+  "book-journal.md": "# Book Journal\nMy journal of books read, one section per title.",
+  "car-log.md": "# Car log\nFuel, service and repairs for the car.\n\n- 2027-08-31 8:25 AM: fill-up on the way back\n- 2027-09-01 7:25 AM: quick stop for gas\n- 2027-09-01 10:05 AM: gas near the airport\n- 2027-09-01 2:05 PM: quick stop for gas\n- 2027-09-01 3:10 PM: gas on the reservation\n- 2027-09-01 6:20 PM: gas\n- 2027-09-03 7:00 PM: gas before the commute\n- 2027-09-03 9:30 PM: fuses and odds and ends\n- 2027-09-04 5:30 PM: regular unleaded for a full tank\n- 2027-09-05 1:40 PM: ice scraper and air freshener\n- 2027-09-05 3:55 PM: gas paid inside\n- 2027-09-06 6:15 AM: fill-up with prices up again\n- 2027-09-06 7:05 AM: fill-up on the way back\n- 2027-09-07 10:15 PM: gas at the corner station\n- 2027-09-08 12:25 PM: cheap gas out by the county road\n- 2027-09-09 7:15 AM: small part ordered online\n- 2027-09-10 8:50 AM: gas on the way to work\n- 2027-09-10 9:40 AM: fill-up at the usual station\n- 2027-09-10 8:40 PM: gas near the airport\n- 2027-09-12 7:00 AM: gas and a squeegee\n- 2027-09-12 9:20 AM: fill-up near the highway",
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n## minestrone\n- Secret ingredient: fresh ginger\n- Batch cost: $96.49\n\n## pulled jackfruit sandwiches\n- Occasion: anniversary dinner\n- Last made: 2026-09-01\n- Serves: 4\n- Source: food bank newsletter\n\n## elote salad\n- Occasion: Easter brunch\n- Last made: 2026-01-19\n- Batch cost: $41.99\n\n## deviled eggs\n- Last made: 2026-09-13\n- Batch cost: $93.95\n- Occasion: Hanukkah\n\n## carrot cake\n- Batch cost: $156.95\n- Serves: 3\n- Last made: 2027-08-11\n\n## sweet potato pie\n- Occasion: Fourth of July cookout\n- Secret ingredient: dash of cinnamon\n- Serves: 9\n\n## gingerbread loaf\n- Cookware: mason jars\n- Secret ingredient: dried mushrooms\n- Serves: 11\n\n## huevos rancheros\n- Occasion: back-to-school lunches\n- Secret ingredient: lard\n\n## clam linguine\n- Source: college roommate\n- Occasion: harvest supper\n- Serves: 7\n\n## strawberry rhubarb jam\n- Serves: 12\n- Batch cost: $124.49\n- Secret ingredient: instant espresso powder\n- Source: firehouse fundraiser booklet\n\n## split pea soup\n- Batch cost: $60.50\n- Secret ingredient: star anise\n- Last made: 2026-03-02\n\n## falafel wraps\n- Batch cost: $13.00\n- Pairs with: kimchi\n- Last made: 2026-01-25\n- Secret ingredient: soy sauce\n\n## oxtail stew\n- Serves: 2\n- Pairs with: sparkling water with lemon\n- Occasion: funeral luncheon\n- Last made: 2026-08-21\n\n## pierogi filling\n- Serves: 8\n- Occasion: graduation open house\n- Secret ingredient: white miso\n- Cookware: comal\n\n## focaccia\n- Secret ingredient: crushed fennel seed\n- Pairs with: dill yogurt\n- Source: my own trial and error\n\n## coconut curry\n- Last made: 2026-03-06\n- Secret ingredient: anchovy paste\n\n## tamale pie\n- Cookware: roasting pan with a rack\n- Batch cost: $109.99\n- Occasion: New Year's Day",
+  "fix-it.md": "# Fix-it list\nWhat is broken and needs to be fixed.\n\n- [x] restock spare fuses\n- [ ] replace hallway night-light\n- [ ] repaint garden bench\n- [ ] sand rough spot on banister\n- [ ] anchor bookshelf to wall",
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2027-09-07 | banana on the way out the door | 240 |\n| 2027-09-09 | pork chops with applesauce | 760 |\n| 2027-09-10 | handful of cashews | 770 |\n| 2027-09-10 | black coffee and a glazed donut | 140 |\n| 2027-09-10 | leftover lasagna | 620 |\n| 2027-09-10 | leftover lasagna | 710 |\n| 2027-09-11 | peach crisp with cream | 400 |\n| 2027-09-11 | cheese omelet with peppers | 700 |\n| 2027-09-11 | peach crisp with cream | 280 |\n| 2027-09-11 | sliced cucumbers with dill dip | 430 |\n| 2027-09-11 | teriyaki chicken bowl | 380 |\n| 2027-09-11 | steamed rice and vegetables | 570 |\n| 2027-09-12 | fruit cup from the cafeteria | 950 |",
+  "gift-list.md": "# Gift list\nRunning list of gift ideas for upcoming occasions.\n\n1. tote bag\n2. lip gloss\n3. cheese board\n4. popcorn tin\n5. car wash coupons\n6. bath bombs\n7. jump rope\n8. nail polish set",
+  "gym-notes.md": "# Gym notes\nNotes on each workout, one per line.\n\n## 2027-09-08\n- workout video in the living room\n- lower body session at the gym\n- back and biceps\n\n## 2027-09-09\n- neighborhood walk after dinner\n\n## 2027-09-10\n- active recovery walk\n\n## 2027-09-11\n- full-body lifting session\n\n## 2027-09-12\n- cardio at the gym",
+  "home-network.md": "# Home Network\nNotes on the network, printers and connected devices at home.\n\n**Charging station**\nNightstand, three-port brick\n\n**Night light mode**\nWarm screen from dusk\n\n**Trackpad**\nTap to click enabled\n\n**Weather app**\nSevere alerts for the home county\n\n**Dark mode**\nFollows the time of day\n\n**Map app**\nAvoids tolls by default\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Old phone**\nWiped and kept in the drawer\n\n**Photo editing**\nFree editor on the tower\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Remote batteries**\nAAA, kitchen drawer\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Family tech help**\nWeekends after lunch\n\n**Earbuds**\nCharge on Mondays\n\n**Podcast app**\nSkips silence, speed one and a quarter\n\n**Keyboard layout**\nUS English\n\n**TV picture mode**\nMovie mode, motion smoothing turned off",
+  "home-projects.md": "# Home Projects\nProjects around the house and where each one stands.\n\n- swamp cooler tune-up\n  - Target date: 2027-11-01\n  - Materials from: curb finds\n  - Tool needed: cordless impact driver\n- mower blade sharpening\n  - Tool needed: wheelbarrow\n  - Next step: back up the files\n  - Spent so far: $159.00\n- hallway gallery wall\n  - Helper: teenage daughter\n  - Tool needed: router table\n- dining table refinish\n  - Target date: 2027-11-08\n  - Materials from: pallets behind the grocery\n  - Blocked by: indecision about the color",
+  "housework.md": "# Housework\nWhat got cleaned or tidied and when.\n\n## 2027-09-10\n- whites in the wash\n- morning dishes\n- putting things back where they go\n- sticky spot on the floor wiped\n\n## 2027-09-11\n- making the beds\n\n## 2027-09-12\n- sock matching",
+  "instrument-time.md": "# Instrument time\nTime spent practicing, by date.\n\n## 2027-09-03\n- play-along with recordings\n\n## 2027-09-05\n- noodling around\n\n## 2027-09-06\n- run-through with mistakes\n- short session with tired hands\n\n## 2027-09-07\n- half session with interruptions\n- practice in the garage\n- late practice kept quiet\n\n## 2027-09-09\n- practice before the lesson\n- finger warm-ups\n- beginner book exercises\n- evening practice\n- quick warm-up\n- review of last week's lesson material\n- review of last week's lesson material\n- practice before the lesson\n\n## 2027-09-10\n- next page of the technique book\n- run-through with mistakes\n\n## 2027-09-12\n- posture and hand position\n- slow practice with clean notes\n- play-along with recordings",
+  "market-list.md": "# Market list\nWhat to bring home from the supermarket.\n\n## Pantry\n- [x] red grapes\n- [ ] coffee filters\n- [ ] fish sticks\n\n## Produce\n- [ ] deodorant\n- [ ] dental floss\n\n## Dairy\n- [x] sour cream\n- [ ] bell peppers\n- [x] deli ham\n\n## Frozen\n- [ ] tissues\n- [x] cucumbers",
+  "medicine.md": "# Medicine\nLog of medicines and supplements I take.\n\n- 2027-08-27 9:15 AM: chewable after lunch\n- 2027-08-27 10:25 AM: morning meds on schedule\n- 2027-08-27 3:35 PM: meds before leaving for work\n- 2027-08-29 10:40 AM: supplement with a snack\n- 2027-08-29 4:20 PM: morning pills\n- 2027-08-30 8:40 AM: meds on the road\n- 2027-08-30 3:25 PM: pills after the shower\n- 2027-08-31 3:00 PM: dose taken with milk\n- 2027-09-01 8:00 AM: travel-day pills\n- 2027-09-02 1:00 PM: noon dose\n- 2027-09-03 4:40 PM: late-night dose\n- 2027-09-04 3:35 PM: pills after the shower\n- 2027-09-04 8:55 PM: bedtime dose\n- 2027-09-05 8:45 PM: meds at the office\n- 2027-09-06 3:15 PM: dose after brushing teeth\n- 2027-09-07 1:35 PM: evening meds an hour late\n- 2027-09-08 8:15 AM: late dose after forgetting\n- 2027-09-08 2:55 PM: early dose before the gym\n- 2027-09-10 7:25 AM: dose taken with milk\n- 2027-09-10 7:35 PM: dose when the alarm went off\n- 2027-09-11 10:05 AM: pills with a snack\n- 2027-09-11 5:35 PM: morning meds on schedule\n- 2027-09-11 6:00 PM: dose before the appointment\n- 2027-09-11 6:30 PM: meds before leaving for work\n- 2027-09-12 8:55 PM: weekend dose after sleeping in",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n| Date | Expense | Amount |\n|---|---|---|\n| 2027-09-03 | magazine at the checkout | 96.25 |\n| 2027-09-05 | sandwich at the deli | 140.00 |\n| 2027-09-06 | new phone case | 25.75 |\n| 2027-09-07 | wool hat and gloves | 234.00 |\n| 2027-09-09 | magazine at the checkout | 176.75 |\n| 2027-09-09 | socks and underwear | 27.50 |\n| 2027-09-09 | milk and bread run | 217.50 |\n| 2027-09-09 | soup and salad lunch | 239.00 |\n| 2027-09-11 | ice cream for the kids | 131.50 |\n| 2027-09-11 | sandwich at the deli | 98.00 |\n| 2027-09-11 | tip jar at the cafe | 213.00 |\n| 2027-09-12 | socks and underwear | 19.50 |\n| 2027-09-12 | breakfast at the diner | 201.25 |\n| 2027-09-12 | online order of household things | 246.25 |",
+  "mood-log.md": "# Mood log\nHow I feel, checked in through the day.\n\n- 2027-09-01 1:10 PM: so-so\n- 2027-09-03 10:25 PM: low energy\n- 2027-09-04 6:20 PM: tolerable\n- 2027-09-06 7:25 AM: quiet mood\n- 2027-09-07 1:45 PM: hard to say\n- 2027-09-08 6:45 AM: somewhat tired but otherwise fine\n- 2027-09-08 9:30 PM: decent\n- 2027-09-09 2:00 PM: quiet mood\n- 2027-09-11 8:15 PM: moderately good\n- 2027-09-12 4:35 PM: neutral",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\n**Agenda items**\nTo the chair ahead of time\n\n**Company picnic**\nLate summer at the county park\n\n**Holiday party**\nMid-December, families welcome\n\n**Recycling**\nBlue bins by each printer",
+  "out-and-about.md": "# Out and about\nPick-ups, drop-offs and other stops.\n\n## Drop off\n- [ ] pick up bagels\n- [ ] pick up a pie\n- [x] buy batteries\n\n## Car\n- [x] get trash stickers\n- [ ] drop off mail\n- [ ] pick up kids' snacks\n\n## Bank and mail\n- [x] buy cough drops\n- [x] buy dish soap\n- [ ] get lawn mower gas\n\n## Pick up\n- [ ] get shoelaces\n- [ ] buy candles",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n## Nutmeg\n- Kind: fancy rat\n- Sitter: groomer who also boards\n- Food: romaine and carrot tops\n- Favorite spot: laundry basket\n\n## Pancake\n- Birthday: March 4\n- Sitter: former roommate\n- Vet: Tidewater Bird and Reptile\n\n## Jellybean\n- Last checkup: 2025-11-07\n- Birthday: August 11\n\n## Gumbo\n- Last checkup: 2026-04-04\n- Age: 9\n\n## Mango\n- Food: large breed formula\n- Sitter: bird club volunteer\n- Age: 12\n\n## Tugboat\n- Last checkup: 2026-12-28\n- Birthday: March 20\n- Vet: county low-cost clinic\n\n## Truffle\n- Kind: Maine coon\n- Food: thawed mice every ten days\n\n## Sparrow\n- Last checkup: 2026-01-25\n- Age: 7\n- Vet: Dr. Petrov at Northgate\n- Food: lab blocks and sunflower seeds\n\n## Socks\n- Food: fresh-cooked beef delivery\n- Vet: Dr. Lindqvist at Lakeshore\n\n## Comet\n- Sitter: doggy daycare downtown\n- Age: 3\n\n## Midnight\n- Vet: university teaching hospital\n- Kind: orange shorthair cat\n- Last checkup: 2026-06-27\n- Food: puppy chow soaked in water\n\n## Whiskers\n- Favorite spot: shoulder perch\n- Vet: Dr. Nakamura on Fulton Avenue\n- Food: turkey stew topper\n\n## Pogo\n- Birthday: January 8\n- Favorite spot: hammock in the cage\n- Kind: calico kitten\n\n## Smokey\n- Food: limited ingredient duck recipe\n- Kind: pit bull terrier\n- Birthday: January 27\n\n## Blueberry\n- Food: mealworms and chopped collards\n- Sitter: elderly aunt\n- Last checkup: 2026-08-24\n\n## Fennel\n- Kind: blue heeler\n- Favorite spot: kitchen rug\n\n## Bagel\n- Age: 8\n- Vet: shelter wellness program\n- Sitter: cousin on the east side\n- Kind: hedgehog",
+  "plant-inventory.md": "# Plant Inventory\nEvery plant I own with its location and care schedule.\n\n## milkweed\n- Trouble: scale insects\n- Got it from: grocery store checkout\n\n## purple coneflower\n- Pot: bonsai tray\n- Last repotted: 2026-12-09\n- Trouble: sunscald\n- Got it from: master gardener giveaway\n\n## collard greens row\n- Paid: $71.99\n- Location: living room mantel\n- Next feeding: 2027-10-21\n- Last repotted: 2027-08-05\n\n## Japanese maple\n- Location: top of the bookcase\n- Next feeding: 2028-05-08\n- Got it from: botanical garden gift shop\n- Trouble: whiteflies\n\n## crape myrtle\n- Next feeding: 2028-07-18\n- Got it from: neighbor who was moving\n- Pot: woven basket with a liner\n\n## camellia\n- Trouble: leggy stems\n- Last repotted: 2026-02-27\n\n## okra\n- Last repotted: 2026-11-20\n- Pot: five-gallon bucket with holes\n- Paid: $148.95\n- Location: hanging basket by the back door\n\n## azalea\n- Paid: $5.50\n- Watering: soak and drain on the first of the month\n\n## creeping thyme\n- Location: rooftop container garden\n- Last repotted: 2026-08-09\n\n## prickly pear\n- Watering: every nine days in winter\n- Trouble: cracked fruit\n- Last repotted: 2026-05-12\n\n## sage\n- Location: foundation bed out front\n- Trouble: crispy edges\n\n## marigolds\n- Pot: cedar planter box\n- Next feeding: 2028-02-15\n- Paid: $126.50\n- Trouble: wilts by afternoon\n\n## brown turkey fig\n- Watering: when the top inch is dry\n- Got it from: school fundraiser\n\n## dwarf apple tree\n- Got it from: grandmother's yard\n- Trouble: powdery mildew\n\n## zinnias\n- Next feeding: 2027-12-25\n- Last repotted: 2027-02-28\n- Trouble: refuses to bloom\n\n## sunflowers\n- Trouble: hornworms\n- Pot: blue glazed ceramic\n- Got it from: feed store spring delivery\n\n## black-eyed Susans\n- Got it from: hardware store clearance rack\n- Pot: directly in the ground\n\n## agave\n- Last repotted: 2027-02-17\n- Next feeding: 2028-02-04\n\n## barrel cactus\n- Last repotted: 2026-10-06\n- Watering: three ice cubes each Wednesday\n- Trouble: mealybugs\n\n## tulip bulbs\n- Last repotted: 2026-06-26\n- Got it from: propagated from the original\n- Paid: $145.49\n\n## sweet potato slips\n- Last repotted: 2027-04-30\n- Pot: galvanized tub\n- Got it from: farmers market seedling table\n- Paid: $78.95\n\n## garlic chives\n- Paid: $64.49\n- Watering: twice a week in summer\n\n## desert willow\n- Pot: wooden crate\n- Location: stair landing\n- Got it from: landlord's leftover pots",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n1. macrame plant hangers\n2. keeping a daily journal\n3. bowling a hook\n4. ironing a dress shirt\n5. making pie crust\n6. flower arranging\n7. budgeting with envelopes\n8. tennis serve\n9. jump-starting a car\n10. candle making\n11. trimming a cat's claws\n12. tying a bow tie\n13. poaching an egg\n14. using a torque wrench\n15. jump rope tricks\n16. predicting weather from clouds\n17. brewing pour-over coffee\n18. hanging pictures level\n19. cartwheels\n20. houseplant propagation\n21. telling a good joke\n22. writing thank-you notes",
+  "subscription-tracker.md": "# Subscription Tracker\nA tracker of subscriptions with plan, payment and cancellation notes.\n\n## snow plowing contract\n- Plan: punch card, pay per visit\n- Note: want to compare competitors\n- Started: 2027-01-13\n\n## symphony season tickets\n- How to cancel: ask the organizer to remove me\n- Started: 2027-04-12\n- Renews: 2028-03-14\n\n## credit monitoring\n- Paid from: credit union savings\n- Shared with: roommates\n\n## golf course twilight membership\n- Paid from: mailed check each month\n- Started: 2026-03-13\n- Note: worth every penny\n- How to cancel: pause instead, up to three months\n\n## website domain registration\n- Started: 2027-04-07\n- How to cancel: anytime, no fee\n- Shared with: grandpa\n\n## bowling league fees\n- Started: 2025-11-23\n- Shared with: both parents\n\n## piano lessons\n- Paid from: household envelope\n- Shared with: teenage son\n- Plan: family tier, six seats\n\n## boat slip rental\n- Plan: premium, four screens\n- How to cancel: HR benefits site\n\n## genealogy records site\n- Paid from: cash at the front desk\n- How to cancel: visit the county office\n\n## telehealth membership\n- Plan: teacher discount\n- Paid from: organizer bills me\n- Shared with: neighbors next door\n\n## professional association dues\n- Started: 2025-11-29\n- Shared with: girlfriend\n\n## makerspace membership\n- Plan: free trial converting soon\n- Shared with: book club\n\n## dance studio tuition\n- How to cancel: thirty days written notice\n- Started: 2025-12-12\n- Cost: $102.99\n- Plan: founding member rate\n\n## vitamin refill plan\n- Renews: 2028-08-01\n- How to cancel: return the equipment first\n- Plan: senior rate\n\n## campground club\n- How to cancel: by the end of the season\n- Note: only needed during tax season\n- Renews: 2027-10-22\n- Started: 2026-05-12\n\n## union dues\n- Cost: $50.49\n- Started: 2025-11-08\n- Plan: individual\n- Shared with: wife\n\n## kids' science kit box\n- Plan: small box, alternating weeks\n- Shared with: old Army buddy\n- Renews: 2028-03-13\n\n## diaper delivery\n- Plan: two-year contract\n- How to cancel: let the term lapse\n- Renews: 2027-12-04\n\n## alumni association membership\n- How to cancel: kiosk in the lobby\n- Renews: 2028-08-06\n\n## podcast supporter tier\n- Paid from: roommate fund jar\n- Started: 2026-08-07",
+  "symptoms.md": "# Symptoms\nHealth symptoms I notice, by date.\n\n- 2027-08-30 10:45 AM: on and off all day\n- 2027-08-30 3:10 PM: eased after resting\n- 2027-08-31 5:15 PM: same as yesterday\n- 2027-09-02 8:55 AM: slightly off all day\n- 2027-09-04 11:10 AM: worse after sitting\n- 2027-09-04 4:20 PM: mild discomfort that passed quickly\n- 2027-09-06 6:25 AM: worse with stress\n- 2027-09-07 12:25 PM: general malaise\n- 2027-09-09 5:10 PM: mild and barely noticed\n- 2027-09-10 12:35 PM: low energy but otherwise okay\n- 2027-09-10 1:10 PM: general malaise\n- 2027-09-10 3:45 PM: rough morning\n- 2027-09-10 9:45 PM: mild discomfort that passed quickly\n- 2027-09-11 8:30 AM: felt better outdoors\n- 2027-09-11 1:40 PM: bothered me at work\n- 2027-09-11 2:30 PM: settled down overnight\n- 2027-09-12 7:50 AM: eased with stretching",
+  "things-to-do.md": "# Things to do\nChores and tasks for the coming days.\n\n## Work\n- [x] stretch before bed\n- [ ] plan weekly meals\n- [x] charge camera battery\n- [x] feed sourdough starter\n- [ ] mow lawn\n\n## Personal\n- [ ] wipe kitchen counters\n- [ ] dust bookshelves\n- [ ] balance checkbook\n- [ ] wash bath towels\n\n## Family\n- [ ] pay rent\n- [ ] take out recycling\n- [ ] refill bird feeder\n- [ ] pay electric bill\n\n## Home\n- [ ] check mailbox\n- [ ] clean out car trunk\n- [x] refill soap dispensers\n- [x] brush the cat",
+  "travel-checklist.md": "# Travel checklist\nChecklist of things to pack for travel.\n\n- [ ] spare car key\n- [x] pain reliever\n- [ ] face wash",
+  "travel-plans.md": "# Travel Plans\nWhere I am going, how I am getting there and what to bring.\n\n## April cherry blossom trip to Washington\n- Leaves: December 26\n- Nights: 10\n- Must do: museum of local history\n- Traveling with: stepson\n\n## autumn antiquing drive through Pennsylvania\n- Don't forget: beach umbrella\n- Must do: scenic chairlift\n- Lodging phone: 555-0162\n\n## Kwanzaa week in Baltimore\n- Must do: watch the parade\n- Getting there: float plane\n- Staying at: church retreat center\n- Don't forget: bandages and antiseptic\n\n## October chili cook-off trip to Terlingua\n- Leaves: November 22\n- Lodging phone: 555-0193\n\n## spring quilting retreat in Kentucky\n- Traveling with: new boyfriend\n- Leaves: April 12\n\n## Eid visit to Dearborn\n- Nights: 12\n- Getting there: standby tickets\n- Must do: catch a minor league game\n- Leaves: July 19\n\n## Halloween weekend in Salem\n- Staying at: cabin with the green roof\n- Traveling with: neighbors\n- Leaves: April 26\n- Lodging phone: 555-0155\n\n## Veterans Day trip to the memorials\n- Lodging phone: 555-0150\n- Staying at: motel off the highway\n- Traveling with: my mother\n- Don't forget: hiking poles\n\n## Father's Day float trip on the Buffalo River\n- Getting there: puddle jumper from the hub\n- Traveling with: solo\n- Leaves: August 11\n- Staying at: casino resort\n\n## January ice fishing weekend in Wisconsin\n- Nights: 5\n- Don't forget: bear canister\n- Getting there: ferry and then a shuttle\n- Must do: fry bread at the roadside stand\n\n## August state fair trip to Des Moines\n- Lodging phone: 555-0145\n- Leaves: July 26\n- Must do: see the bats fly out at dusk\n\n## winter work trip to Seattle\n- Nights: 3\n- Staying at: sister's basement apartment\n\n## Lunar New Year visit to San Francisco\n- Don't forget: dress shoes\n- Must do: climb the dunes\n- Lodging phone: 555-0123\n- Nights: 8\n\n## summer lighthouse tour of Maine\n- Lodging phone: 555-0151\n- Nights: 6\n- Traveling with: kids and the dog\n- Staying at: RV park with hookups\n\n## Diwali visit to cousins in Edison\n- Lodging phone: 555-0119\n- Leaves: June 4\n- Nights: 4\n- Staying at: forest service lookout tower\n\n## February snowbird stay in Yuma\n- Staying at: cousin's guest room\n- Don't forget: folding chairs\n\n## June music festival in the Tennessee hills\n- Traveling with: whole extended family\n- Getting there: motorcycle\n- Nights: 7\n\n## summer mission trip to the border\n- Nights: 2\n- Lodging phone: 555-0185\n\n## fall elk-viewing drive in Montana\n- Staying at: pop-up camper\n- Must do: dance at the reception\n- Getting there: my pickup with the camper shell\n\n## summer houseboat week on Lake Powell\n- Lodging phone: 555-0102\n- Must do: pie at the diner\n- Staying at: bed and breakfast on the square\n- Getting there: one-way moving truck",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\nCargo cover: Stored in the basement\nTrailer wiring: Four-pin flat connector\nHeadlights: Leave on auto\nCar wash: Touchless only, monthly\nCruise control: Stalk on the right\nBumper sticker: Only the park pass decal\nBike rack: Hitch mount, 1.25 inch receiver\nSeat covers: Front pair, machine washable\nPaper towels: Cargo area\nReusable bags: Cargo area, left side\nLicense plate frame: Plain black\nMirror tilt: Dips in reverse\nWindow tint: Factory only\nRear defrost: Shuts off after fifteen minutes\nPhone mount: Vent clip, right of the wheel\nChild locks: Off since the kids got older\nFirst aid pouch: Glove compartment\nFloor mats: Rubber set from November through April\nDog hammock: Hooks to the headrests\nUmbrella: Under the passenger seat\nWax: Twice a year\nFlashlight: Console bin\nAir freshener: None, gives me a headache\nSunshade: Folded behind the seat\nRadio presets: Public station on one, classic country on two",
+  "what-to-cook.md": "# What to cook\nDishes to choose from when planning the week.\n\n## Weeknight dinners\n- [x] polenta with roasted tomatoes\n- [ ] black-eyed peas and ham hocks\n- [ ] chicken lettuce wraps\n- [ ] tomato basil pasta\n- [ ] roasted vegetable grain bowls\n\n## Slow cooker\n- [ ] pork carnitas bowls\n- [ ] chicken kebabs with couscous\n- [x] sausage and kale soup\n- [ ] chicken and waffles\n- [ ] grilled chicken thighs with corn on the cob\n\n## Meatless\n- [ ] veggie burgers with sweet potato fries\n- [ ] hamburger steaks with onion gravy\n- [ ] ravioli with brown butter\n- [ ] chicken and wild rice soup\n- [x] bagels with smoked trout\n\n## Company meals\n- [ ] penne with vodka sauce\n- [ ] chicken salad on croissants\n- [ ] tofu scramble with peppers\n- [ ] vegetable soup with barley\n- [ ] sesame noodles with cucumber"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-13T14:28",
+   "block": "which-file",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "storyteller",
+   "intent": "The user asks for the name of the file that holds their notes on books (Book Journal: My journal of books read, one section per title.) They do not know the file name.",
+   "include": [],
+   "avoid": [
+    "book-journal.md"
+   ],
+   "fixed": false,
+   "text": "I jot down notes on the books I\u2019ve read, with a section for each title. What\u2019s the file for my reading journal called again?",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the file",
+     "w": 3,
+     "has": [
+      "book-journal.md"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "echo": "That is book-journal.md."
+    }
+   ],
+   "plain": "What is the file for my book journal called?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-13T15:47",
+   "block": "not-in-notes",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user asks this about their own life: Which locker is mine at the gym? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "locker"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I was half asleep on my way to the gym and spent most of the walk thinking about breakfast, but which locker did I write down as mine at the gym again? Anyway, I\u2019m still waking up.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search locker"
+    },
+    {
+     "echo": "Nothing in your notes about that. Tell me and I'll save it."
+    }
+   ],
+   "plain": "Which locker is mine at the gym?",
+   "worded": true
+  }
+ ]
+}

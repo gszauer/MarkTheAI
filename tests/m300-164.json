@@ -1,0 +1,123 @@
+{
+ "id": "m300-164",
+ "seed": 344034648,
+ "now": "2026-03-12T12:14",
+ "plan": {
+  "trap": "long-line-nearby",
+  "voice": "chatty",
+  "start_files": 8,
+  "length": 60,
+  "n_steps": 1,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "food",
+   "home-repairs",
+   "packing",
+   "people",
+   "projects",
+   "sleep",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n- Julius\n  - Works as: tugboat deckhand\n  - Hobby: genealogy\n- Floyd\n  - Allergic to: grass pollen\n  - Lives in: Mobile, Alabama\n  - Phone: 555-0128\n- Annette\n  - Met at: citizenship class\n  - Works as: school bus driver\n  - Lives in: Chattanooga\n- Gaston\n  - Allergic to: nickel\n  - Phone: 555-0106\n- Elke\n  - Phone: 555-0131\n  - Lives in: Boise\n- Damian\n  - Phone: 555-0143\n  - Allergic to: strawberries\n  - Met at: trivia night\n  - Birthday: November 11\n- Giuseppe\n  - Birthday: June 14\n  - Met at: high school marching band\n- Golnaz\n  - Met at: kids' swim lessons\n  - Allergic to: peanuts\n  - Hobby: amateur astronomy\n  - Phone: 555-0129\n- Mabel\n  - Met at: night shift at the cannery\n  - Works as: middle school band director\n- Itzel\n  - Lives in: Tucson\n  - Met at: neighborhood block party\n- Vincent\n  - Favorite food: falafel\n  - Works as: air traffic controller\n  - Phone: 555-0111\n  - Birthday: April 17\n- Ivana\n  - Favorite food: smoked brisket\n  - Allergic to: cat dander\n  - Phone: 555-0137\n- Kennedy\n  - Lives in: Providence\n  - Phone: 555-0198\n- Genevieve\n  - Birthday: April 2\n  - Phone: 555-0122\n  - Works as: grant writer\n  - Favorite food: bibimbap\n- Caleb\n  - Met at: pottery class\n  - Phone: 555-0130\n  - Works as: pharmacy technician\n  - Allergic to: adhesive bandages\n- Kenneth\n  - Birthday: April 3\n  - Hobby: vintage motorcycles\n- Adelaide\n  - Met at: mosque potluck\n  - Allergic to: mango\n  - Works as: wildland firefighter\n- Nancy\n  - Birthday: July 1\n  - Allergic to: sesame\n- Jaroslav\n  - Allergic to: latex\n  - Favorite food: split pea soup\n  - Phone: 555-0105\n  - Birthday: May 10\n- Frieda\n  - Birthday: March 27\n  - Works as: court interpreter\n  - Allergic to: soy\n  - Favorite food: gumbo\n- Phoebe\n  - Birthday: February 14\n  - Phone: 555-0194\n  - Hobby: watercolor painting\n- Priya\n  - Works as: hospice nurse\n  - Lives in: Tulsa\n  - Met at: cousin's wedding\n  - Allergic to: sulfa drugs\n- Seoyeon\n  - Lives in: Dayton\n  - Birthday: September 23\n- Domingo\n  - Phone: 555-0157\n  - Lives in: Flagstaff\n  - Birthday: October 25\n  - Hobby: stand-up comedy",
+  "doctor-questions.md": "# Questions for the doctor\nThings to bring up at the next appointment.\n\n## Medications\n- [ ] loss of appetite\n- [ ] stiff fingers in winter\n- [ ] itchy scalp\n\n## Referrals\n- [ ] salt intake\n- [x] stretching routine\n\n## Symptoms\n- [x] daily water goal\n- [ ] ingrown hair bump\n\n## Prevention\n- [ ] specialist wait times\n- [ ] advance directive paperwork",
+  "food-log.md": "# Food log\nWhat I eat each day, with times.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2026-01-29 | watermelon wedges | 290 |\n| 2026-01-29 | black coffee and a glazed donut | 400 |\n| 2026-01-30 | baked cod with lemon | 530 |\n| 2026-01-31 | slice of banana bread | 320 |\n| 2026-01-31 | sesame noodles from the deli | 390 |\n| 2026-02-01 | baked cod with lemon | 330 |\n| 2026-02-01 | bean and cheese nachos | 240 |\n| 2026-02-02 | fruit cup from the cafeteria | 210 |\n| 2026-02-02 | latte and a blueberry muffin | 90 |\n| 2026-02-03 | baked cod with lemon | 540 |\n| 2026-02-03 | buttered noodles | 780 |\n| 2026-02-04 | latte and a blueberry muffin | 720 |\n| 2026-02-04 | baked potato with chives | 580 |\n| 2026-02-04 | black coffee and a glazed donut | 240 |\n| 2026-02-05 | steamed rice and vegetables | 410 |\n| 2026-02-06 | pork chops with applesauce | 130 |\n| 2026-02-08 | fried catfish with hush puppies | 330 |\n| 2026-02-08 | leftover lasagna | 290 |\n| 2026-02-10 | cheese omelet with peppers | 830 |\n| 2026-02-11 | fruit cup from the cafeteria | 810 |\n| 2026-02-11 | steamed rice and vegetables | 600 |\n| 2026-02-12 | watermelon wedges | 190 |\n| 2026-02-12 | teriyaki chicken bowl | 610 |\n| 2026-02-12 | beef jerky on the road | 360 |\n| 2026-02-12 | snack-size bag of chips | 550 |\n| 2026-02-14 | snack-size bag of chips | 620 |\n| 2026-02-14 | handful of cashews | 500 |\n| 2026-02-15 | garden salad with vinaigrette | 870 |\n| 2026-02-16 | beef jerky on the road | 170 |\n| 2026-02-17 | pork fried rice takeout | 110 |\n| 2026-02-18 | scone and hot tea | 890 |\n| 2026-02-19 | steamed rice and vegetables | 190 |\n| 2026-02-20 | potato casserole | 880 |\n| 2026-02-22 | half a grapefruit | 250 |\n| 2026-02-23 | latte and a blueberry muffin | 80 |\n| 2026-02-24 | tomato and mozzarella panini | 900 |\n| 2026-02-26 | bean and cheese nachos | 310 |\n| 2026-02-26 | beef jerky on the road | 570 |\n| 2026-02-27 | ham and swiss on a roll | 300 |\n| 2026-02-27 | ham and swiss on a roll | 700 |\n| 2026-02-27 | snack-size bag of chips | 350 |\n| 2026-02-27 | pork chops with applesauce | 410 |\n| 2026-02-28 | baked cod with lemon | 220 |\n| 2026-02-28 | shepherd's pie | 650 |\n| 2026-03-02 | vanilla ice cream cone | 140 |\n| 2026-03-03 | fried catfish with hush puppies | 430 |\n| 2026-03-04 | fruit cup from the cafeteria | 950 |\n| 2026-03-05 | corn on the cob at the fair | 300 |\n| 2026-03-06 | grilled chicken thighs with zucchini | 230 |\n| 2026-03-08 | leftover lasagna | 310 |\n| 2026-03-08 | scone and hot tea | 740 |\n| 2026-03-08 | toast with jam | 920 |\n| 2026-03-08 | tomato and mozzarella panini | 290 |\n| 2026-03-08 | black coffee and a glazed donut | 460 |\n| 2026-03-08 | grilled chicken thighs with zucchini | 930 |\n| 2026-03-08 | pork chops with applesauce | 890 |\n| 2026-03-08 | chicken fried steak with mashed potatoes | 560 |\n| 2026-03-08 | pork chops with applesauce and teriyaki chicken bowl and banana on the way out the door and buttered noodles and tomato and mozzarella panini and black coffee and a glazed donut and grilled chicken thighs with zucchini and fruit cup from the cafeteria and pretzels and a pear and scone and hot tea and corn on the cob at the fair and half a grapefruit and watermelon wedges and fried catfish with hush puppies and slice of banana bread and leftover lasagna and latte and a blueberry muffin and snack-size bag of chips and garden salad with vinaigrette and toast with jam and beef jerky on the road and baked cod with lemon and sliced cucumbers with dill dip and bean and cheese nachos and baked potato with chives and handful of cashews and cheese omelet with peppers and steamed rice and vegetables and sloppy joes and key lime pie slice | 330 |\n| 2026-03-09 | tortilla chips and guacamole | 150 |\n| 2026-03-10 | fried catfish with hush puppies | 100 |\n| 2026-03-10 | ham and swiss on a roll | 620 |\n| 2026-03-10 | carnitas burrito bowl | 220 |\n| 2026-03-11 | buttered noodles | 800 |\n| 2026-03-11 | potato casserole | 500 |",
+  "nights.md": "# Nights\nOne line per night about how I slept.\n\n| Date | Night | Hours |\n|---|---|---|\n| 2026-02-23 | lots of clock checking | 9.0 |\n| 2026-02-24 | up too late again | 4.5 |\n| 2026-02-25 | in bed early and up early | 4.0 |\n| 2026-02-25 | lots of clock checking | 6.0 |\n| 2026-02-26 | yawning all afternoon | 4.5 |\n| 2026-02-27 | hungry on waking | 4.5 |\n| 2026-03-01 | mostly restful | 6.0 |\n| 2026-03-01 | some dreams I do not remember | 4.5 |\n| 2026-03-01 | light sleep | 5.0 |\n| 2026-03-02 | so-so night | 5.0 |\n| 2026-03-03 | good sleep for once | 8.0 |\n| 2026-03-04 | rough start but fine after | 5.5 |\n| 2026-03-06 | shallow sleep | 10.0 |\n| 2026-03-07 | slow start to the day | 6.5 |\n| 2026-03-08 | up and down for a while | 4.5 |\n| 2026-03-09 | okay sleep | 4.0 |\n| 2026-03-10 | tired in the morning | 8.5 |\n| 2026-03-11 | thirsty on waking | 7.0 |\n| 2026-03-11 | some dreams I do not remember | 8.5 |",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\n**Microwave**\nTwo in the break room\n\n**Org chart**\nOn the intranet home page\n\n**Bus pass**\nDiscount through human resources\n\n**Copy paper**\nStorage closet by the copier\n\n**Suggestion box**\nOutside human resources\n\n**Agenda items**\nTo the chair ahead of time\n\n**Letterhead**\nTemplate on the shared drive\n\n**Shredding**\nLocked bin in the copy room\n\n**Blood drive**\nTwice a year in the lot\n\n**Lost and found**\nFront desk drawer\n\n**Mother's room**\nAsk the front desk for scheduling\n\n**Lockers**\nAssigned on the first day",
+  "project-tracker.md": "# Project Tracker\nEach project with its next step, helpers and costs.\n\n## emergency go-bag\n- Blocked by: contractor quote too high\n- Spent so far: $96.50\n- Target date: 2026-11-23\n\n## solar panel for the cabin\n- Started: 2025-09-12\n- Blocked by: kids' tournament season\n\n## septic tank riser\n- Helper: nobody, doing it alone\n- Spent so far: $108.50\n- Materials from: recycling depot\n\n## dining table refinish\n- Materials from: tile outlet\n- Helper: retired uncle\n- Blocked by: landlord has not answered\n\n## swamp cooler tune-up\n- Started: 2026-02-17\n- Tool needed: floor jack\n- Helper: online forum regulars\n\n## well pump swap\n- Target date: 2026-05-26\n- Blocked by: inspector's schedule\n\n## toy chest for the grandkids\n- Next step: label every wire\n- Target date: 2026-12-26\n\n## Christmas lights timer\n- Blocked by: daylight ends too early\n- Started: 2024-06-16\n\n## water heater flush\n- Started: 2024-06-14\n- Helper: college friend visiting in June\n\n## sump battery backup\n- Blocked by: overtime at work\n- Next step: dig the post holes\n- Tool needed: orbital sander\n\n## birdhouses for the school auction\n- Blocked by: property line dispute\n- Next step: pull the permit\n\n## cedar trunk refurbish\n- Spent so far: $163.99\n- Started: 2025-08-02\n- Target date: 2026-08-03\n- Helper: friend from the makerspace\n\n## dryer vent cleaning\n- Helper: tribal housing office staff\n- Blocked by: store is out of stock\n- Materials from: lumber yard on the county road\n\n## pond liner\n- Materials from: fabric shop on Main\n- Next step: prime the bare wood\n- Spent so far: $65.49\n- Started: 2024-07-27\n\n## Halloween yard display\n- Materials from: flea market vendor\n- Tool needed: trowel and float\n\n## hallway gallery wall\n- Next step: clear out the work area\n- Started: 2024-09-20\n\n## greenhouse from old windows\n- Materials from: school district auction\n- Target date: 2026-06-03\n- Spent so far: $142.95\n- Tool needed: reciprocating blade set",
+  "repairs.md": "# Repairs\nRunning list of repairs to make.\n\n- [x] replace house numbers\n- [x] add felt pads to chair legs\n- [ ] hang new curtain rod in den\n- [ ] sharpen mower blade\n- [x] paint front door\n- [x] tighten loose curtain bracket\n- [ ] replace shower curtain rod\n- [ ] replace worn doormat\n- [ ] replace laundry room light cover\n- [ ] wash exterior windows\n- [ ] clean bathroom fan grille\n- [ ] replace flashlight batteries\n- [x] replace stove burner drip pans\n- [x] tighten loose bed frame bolts\n- [ ] restock spare fuses\n- [x] replace cracked soap dish\n- [ ] anchor bookshelf to wall\n- [ ] replace cracked flowerpot\n- [ ] reglue loose wallpaper seam\n- [ ] replace trash can lid\n- [x] hang coat hooks by entry",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n- [ ] toothpaste\n- [ ] e-reader\n- [ ] allergy pills"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-12T12:14",
+   "block": "total-range",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "chatty",
+   "intent": "The user asks for the total calories over three days in a row: 2026-03-08, 2026-03-09 and 2026-03-10, first and last day included. It is the numbers of all meals on those days, added up. They give the first and the last day in words (March 8, March 10) and state no numbers. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    [
+     "2026-03-08",
+     "March 8",
+     "Mar 8",
+     "Mar. 8",
+     "8 March",
+     "3/8"
+    ],
+    [
+     "2026-03-10",
+     "March 10",
+     "Mar 10",
+     "Mar. 10",
+     "10 March",
+     "3/10"
+    ]
+   ],
+   "avoid": [
+    "6520",
+    "food-log.md"
+   ],
+   "fixed": false,
+   "text": "Just watched the most ridiculous game show rerun, I was laughing so hard at the contestants. Oh, and by the way, I'm dying to know how many calories I ate in total from March 8 through March 10, all three days included.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the three-day total, 6520",
+     "w": 3,
+     "has": [
+      [
+       "6520",
+       "6520.0",
+       "6520.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 11 calls",
+     "w": 1,
+     "guard": true,
+     "max": 11
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-03-08"
+    },
+    {
+     "call": "search 2026-03-09"
+    },
+    {
+     "call": "search 2026-03-10"
+    },
+    {
+     "call": "calc 310 + 740 + 920 + 290 + 460 + 930 + 890 + 560 + 330 + 150 + 100 + 620 + 220"
+    },
+    {
+     "echo": "From 2026-03-08 through 2026-03-10 the total in your food log is 6520 cal, from 13 meals."
+    }
+   ],
+   "plain": "What's my total calories from March 8 through March 10?",
+   "worded": true
+  }
+ ]
+}

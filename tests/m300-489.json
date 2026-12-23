@@ -1,0 +1,112 @@
+{
+ "id": "m300-489",
+ "now": "2027-08-23T11:14",
+ "plan": {
+  "edition": 5,
+  "kind": "reformat",
+  "sub": "table-to-list",
+  "person": "a dog groomer by the sea",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "tuesday-grooms.md": "# Tuesday grooms\nMy appointments for 2027-08-24 at Salt Paws in Whitby.\n\n| Dog | Time | Groom |\n| --- | --- | --- |\n| Mabel Shaw | 9:00 AM | spaniel trim, leave the ears long |\n| Pip Bell | 10:30 AM | terrier hand strip |\n| Nori Dale | 1:00 PM | poodle clip, short around the feet |\n| Dot Preece | 2:30 PM | whippet bath with unscented shampoo |",
+  "pottery-class.md": "# Pottery class\nThings to remember for my Thursday evening class at the old sail loft.\n\n- Class starts at 6:15 PM on 2027-08-26.\n- Bring the blue apron from the hook by the back door.\n- Ask Tessa which glaze she used on her speckled mug.\n- Pick up the little bowl I made for Mum."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-23T11:14",
+   "block": "markdown-reformat",
+   "level": 2,
+   "text": "Can you turn the table in Tuesday grooms into plain bullets? One bullet per dog, with the time and groom on the same line. Keep the order as it is.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "Mabel Shaw: a list line of its own",
+     "w": 2,
+     "file": "tuesday-grooms.md",
+     "has": [
+      "spaniel"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "Pip Bell: a list line of its own",
+     "w": 2,
+     "file": "tuesday-grooms.md",
+     "has": [
+      "terrier"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "Nori Dale: a list line of its own",
+     "w": 2,
+     "file": "tuesday-grooms.md",
+     "has": [
+      "poodle"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "Dot Preece: a list line of its own",
+     "w": 2,
+     "file": "tuesday-grooms.md",
+     "has": [
+      "whippet"
+     ],
+     "re": "^\\s*[-*]\\s"
+    },
+    {
+     "type": "line",
+     "desc": "no table row is left",
+     "w": 2,
+     "file": "tuesday-grooms.md",
+     "re": "^\\s*\\|",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "tuesday-grooms.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read tuesday-grooms.md"
+    },
+    {
+     "call": "write tuesday-grooms.md",
+     "body": "# Tuesday grooms\nMy appointments for 2027-08-24 at Salt Paws in Whitby.\n\n- Mabel Shaw, 9:00 AM, spaniel trim, leave the ears long\n- Pip Bell, 10:30 AM, terrier hand strip\n- Nori Dale, 1:00 PM, poodle clip, short around the feet\n- Dot Preece, 2:30 PM, whippet bath with unscented shampoo"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

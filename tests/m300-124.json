@@ -1,0 +1,440 @@
+{
+ "id": "m300-124",
+ "seed": 1960248945,
+ "now": "2027-04-23T09:50",
+ "plan": {
+  "trap": "none",
+  "voice": "terse",
+  "start_files": 8,
+  "length": 15,
+  "n_steps": 5,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "car-log",
+   "doctor-questions",
+   "errands",
+   "meal-ideas",
+   "reading-sessions",
+   "running",
+   "sleep"
+  ]
+ },
+ "files": {
+  "agenda.md": "# Agenda\nMy upcoming appointments, one per line.\n\n- 2027-04-24 8:35 AM: short call with the landlord\n- 2027-04-24 9:15 AM: early dismissal day\n- 2027-04-25 9:30 AM: video call with the team\n- 2027-04-26 8:45 AM: game night at home\n- 2027-04-28 11:25 AM: walk with a neighbor\n- 2027-05-01 5:00 PM: lunch meeting\n- 2027-05-06 8:55 AM: quick checkup\n- 2027-05-07 6:40 PM: friend coming over\n- 2027-05-08 12:00 PM: visit with the neighbors\n- 2027-05-10 2:55 PM: prescription pickup\n- 2027-05-13 8:40 AM: friend coming over\n- 2027-05-14 1:45 PM: ride to the airport\n- 2027-05-19 1:05 PM: errands in town\n- 2027-05-24 6:20 PM: call to the insurance company\n- 2027-05-26 8:35 AM: library book return\n- 2027-05-26 1:55 PM: package pickup at the counter\n- 2027-05-27 9:30 AM: grocery pickup window\n- 2027-05-28 5:30 PM: early school pickup\n- 2027-05-28 6:10 PM: meeting at work\n- 2027-05-29 9:40 AM: meeting at work\n- 2027-05-29 12:05 PM: stop by the bank\n- 2027-05-30 10:50 AM: quick checkup\n- 2027-05-30 2:45 PM: drinks after work\n- 2027-06-04 12:25 PM: walk with a neighbor\n- 2027-06-04 5:05 PM: stop by the bank\n- 2027-06-05 10:05 AM: ride to the airport\n- 2027-06-05 4:55 PM: carpool turn\n- 2027-06-10 2:00 PM: video call with the team\n- 2027-06-11 4:15 PM: library book return\n- 2027-06-14 12:50 PM: catch-up call",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n## 2027-04-12\n- fuses and odds and ends\n- fill-up at night\n- fill-up with prices up again\n\n## 2027-04-14\n- gas for the borrowed truck\n\n## 2027-04-15\n- gas before the commute\n- fill-up across the state line\n\n## 2027-04-17\n- gas at the slow pump\n- fill-up on the way back\n\n## 2027-04-19\n- gas for the errands\n\n## 2027-04-20\n- fill-up at the usual station\n\n## 2027-04-21\n- gas on the reservation\n- tank filled at the grocery station\n\n## 2027-04-22\n- gas and a squeegee",
+  "checkup-list.md": "# Checkup list\nConcerns to mention at the annual checkup.\n\n- [x] advance directive paperwork\n- [ ] new pharmacy address\n- [x] calcium chews\n- [ ] trouble swallowing pills\n- [x] chapped lips all winter",
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n- [ ] 2027-05-19: stop by the bank\n- [x] 2027-04-28: get lawn mower gas\n- [x] 2027-05-20: buy batteries\n- [ ] 2027-05-25: buy greeting cards\n- [x] 2027-05-25: pick up bagels\n- [x] 2027-05-22: get cash from ATM\n- [x] 2027-05-11: buy plant food\n- [ ] 2027-04-26: stop at the deli\n- [x] 2027-04-29: pick up kids' snacks\n- [ ] 2027-05-29: buy light bulbs\n- [ ] 2027-05-09: buy paper plates\n- [ ] 2027-05-31: buy furnace filter\n- [ ] 2027-05-24: get duct tape\n- [ ] 2027-04-27: drop off mail\n- [x] 2027-05-06: pick up a pie\n- [ ] 2027-05-28: get shoelaces\n- [x] 2027-05-13: pick up dog treats\n- [x] 2027-05-11: buy fresh tortillas\n- [ ] 2027-05-24: buy envelopes\n- [ ] 2027-05-28: buy bread\n- [ ] 2027-05-25: buy charcoal\n- [ ] 2027-04-29: pick up sandwich rolls\n- [ ] 2027-05-08: pick up milk\n- [x] 2027-05-30: buy birdseed\n- [ ] 2027-05-21: pick up screws and nails",
+  "meals.md": "# Meals\nMeals we like and want to make again.\n\n- [x] polenta with roasted tomatoes\n- [x] honey mustard chicken tenders\n- [x] spinach and feta stuffed chicken\n- [ ] penne with vodka sauce\n- [ ] baked chicken drumsticks\n- [ ] tilapia with mango salsa\n- [x] baked ham sliders\n- [ ] broccoli cheddar soup\n- [x] french toast and sausage links\n- [x] sweet potato hash with fried eggs\n- [x] roasted cauliflower bowls\n- [ ] coconut shrimp with rice\n- [ ] chicken and wild rice soup\n- [x] stuffed acorn squash\n- [ ] grilled chicken thighs with corn on the cob",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n| Date | Run | Miles |\n|---|---|---|\n| 2027-04-15 | solo run after missing the group | 8.5 |\n| 2027-04-15 | run after dinner | 8.0 |\n| 2027-04-16 | short run before work | 4.5 |\n| 2027-04-18 | run after dinner | 13.0 |\n| 2027-04-18 | jog in the drizzle | 10.0 |\n| 2027-04-19 | run by feel | 10.0 |\n| 2027-04-19 | light jog that ended early | 12.0 |\n| 2027-04-19 | cold morning run | 2.5 |\n| 2027-04-19 | flat loop on the prairie path | 11.5 |\n| 2027-04-20 | lazy loop | 2.0 |\n| 2027-04-21 | easy run | 1.5 |\n| 2027-04-21 | run in the dark | 7.5 |\n| 2027-04-22 | early run with deer sightings | 4.5 |",
+  "nights.md": "# Nights\nOne line per night about how I slept.\n\n- 2027-04-12 6:00 AM: hungry on waking\n- 2027-04-14 8:55 AM: fine sleep\n- 2027-04-14 9:05 AM: decent sleep with nothing to note\n- 2027-04-14 1:05 PM: bed by the usual time\n- 2027-04-14 6:40 PM: quiet night\n- 2027-04-14 6:50 PM: decent sleep with nothing to note\n- 2027-04-15 8:10 PM: in bed early and up early\n- 2027-04-16 5:50 PM: good night overall\n- 2027-04-17 7:40 AM: better than the night before\n- 2027-04-17 12:20 PM: no trouble sleeping\n- 2027-04-17 4:10 PM: usual bedtime\n- 2027-04-17 4:20 PM: bit short on sleep\n- 2027-04-17 6:15 PM: rested feeling on waking\n- 2027-04-19 7:00 PM: tired in the morning\n- 2027-04-20 1:25 PM: lights out on time\n- 2027-04-21 9:35 AM: thirsty on waking\n- 2027-04-21 11:35 AM: straight through until morning\n- 2027-04-21 1:40 PM: quiet night\n- 2027-04-21 2:40 PM: fine night with sore shoulders\n- 2027-04-22 6:55 PM: shallow sleep",
+  "reading.md": "# Reading\nRecord of my reading sessions.\n\n- 2027-04-08 6:55 AM: reading in the car at pickup, 6 pages\n- 2027-04-08 4:35 PM: reading at lunch, 18 pages\n- 2027-04-10 1:20 PM: weekend reading catch-up, 75 pages\n- 2027-04-11 11:50 AM: chapter on the couch, 37 pages\n- 2027-04-13 11:15 AM: another chapter down, 45 pages\n- 2027-04-14 4:40 PM: chapter at the kitchen table, 98 pages\n- 2027-04-14 6:30 PM: catch-up on the library loan, 50 pages\n- 2027-04-15 4:25 PM: reading on my break, 23 pages\n- 2027-04-16 5:40 PM: reading until I dozed off, 69 pages\n- 2027-04-18 9:25 AM: introduction and preface, 106 pages\n- 2027-04-18 6:10 PM: rest of the chapter I started, 108 pages\n- 2027-04-19 9:45 AM: morning reading with coffee, 109 pages\n- 2027-04-20 8:35 AM: reading at lunch, 34 pages\n- 2027-04-21 10:50 PM: reading on my break, 22 pages\n- 2027-04-22 8:00 AM: reading under a blanket, 54 pages\n- 2027-04-22 2:00 PM: start of a new book, 53 pages"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-23T09:50",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "terse",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "meals.md"
+   ],
+   "fixed": false,
+   "text": "It goes on there too.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "List it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T10:51",
+   "block": "lookup-when",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "The user asks on which date this run is written down: flat loop on the prairie path. They do not know the date and give none. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "prairie"
+   ],
+   "avoid": [
+    "2027-04-19",
+    "April 19",
+    "mileage.md"
+   ],
+   "fixed": false,
+   "text": "Wonder what day I ran the flat loop on the prairie path.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right date",
+     "w": 3,
+     "has": [
+      [
+       "2027-04-19",
+       "April 19",
+       "Apr 19",
+       "Apr. 19",
+       "19 April",
+       "4/19",
+       "19th of April",
+       "19th April",
+       "19th of Apr"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search prairie"
+    },
+    {
+     "echo": "flat loop on the prairie path: 2027-04-19, a Monday."
+    }
+   ],
+   "plain": "What date is flat loop on the prairie path down for?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T12:01",
+   "block": "log-time-given",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "Earlier today, at 7:25 AM, the user had or did this reading session: family saga for book club (77 pages). They say the clock time. They want it kept in the file reading.md.",
+   "include": [
+    "book club",
+    [
+     "7:25 am",
+     "7:25am",
+     "7:25 a.m."
+    ],
+    [
+     "77"
+    ],
+    "reading.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "reading.md, today 7:25 AM: family saga for book club, 77 pages.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "reading.md",
+     "has": [
+      "book club"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-04-23",
+     "w": 2,
+     "file": "reading.md",
+     "has": [
+      "book club",
+      "2027-04-23"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 7:25 AM",
+     "w": 1,
+     "file": "reading.md",
+     "has": [
+      "book club",
+      "7:25 AM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 77",
+     "w": 2,
+     "file": "reading.md",
+     "has": [
+      "book club",
+      "77"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of reading.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "reading.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "reading.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append reading.md",
+     "body": "- 2027-04-23 7:25 AM: family saga for book club, 77 pages"
+    },
+    {
+     "echo": "Saved to your reading: family saga for book club (77 pages)."
+    }
+   ],
+   "plain": "At 7:25 AM today I had this, please log it in reading.md: family saga for book club (77 pages).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T12:16",
+   "block": "date-no-files",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "terse",
+   "intent": "The user asks how many days there are from the coming Thursday (the first Thursday after today) to 2027-07-01, which they say in words (July 1). No file is involved, and nothing is to be saved.",
+   "include": [
+    "Thursday",
+    [
+     "2027-07-01",
+     "July 1",
+     "Jul 1",
+     "Jul. 1",
+     "1 July",
+     "7/1"
+    ]
+   ],
+   "avoid": [
+    "2027-04-29",
+    "April 29"
+   ],
+   "fixed": false,
+   "text": "Curious how many days from this coming Thursday to July 1.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days between the two dates, 63",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:63|sixty\\-three|sixty\\ three)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Thu"
+    },
+    {
+     "call": "date 2027-04-29 to 2027-07-01"
+    },
+    {
+     "echo": "The coming Thursday is 2027-04-29. From then to 2027-07-01 is 63 days."
+    }
+   ],
+   "plain": "How many days are there from this coming Thursday to July 1?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-23T12:27",
+   "block": "add-event-weekday",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "terse",
+   "intent": "The user has this appointment coming up: college campus tour, this Thursday (the next Thursday after today) at 4:30 PM. They say \"this Thursday\", give no date, and say the clock time. It belongs in the file agenda.md.",
+   "include": [
+    "campus",
+    [
+     "this Thursday",
+     "this coming Thursday"
+    ],
+    [
+     "4:30 pm",
+     "4:30pm",
+     "4:30 p.m."
+    ],
+    "agenda.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "agenda.md: college campus tour, this Thursday, 4:30 PM.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "agenda.md",
+     "has": [
+      "campus"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-04-29",
+     "w": 2,
+     "file": "agenda.md",
+     "has": [
+      "campus",
+      "2027-04-29"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 4:30 PM",
+     "w": 1,
+     "file": "agenda.md",
+     "has": [
+      "campus",
+      "4:30 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of agenda.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "agenda.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "agenda.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-04-29",
+     "w": 1,
+     "has": [
+      [
+       "2027-04-29",
+       "April 29",
+       "Apr 29",
+       "Apr. 29",
+       "29 April",
+       "4/29"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Thu"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- 2027-04-29 4:30 PM: college campus tour"
+    },
+    {
+     "echo": "Saved to your agenda: college campus tour, Thursday 2027-04-29 at 4:30 PM."
+    }
+   ],
+   "plain": "I have college campus tour this Thursday at 4:30 PM. Please keep track of it in agenda.md.",
+   "worded": true
+  }
+ ]
+}

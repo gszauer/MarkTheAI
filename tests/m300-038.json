@@ -1,0 +1,220 @@
+{
+ "id": "m300-038",
+ "seed": 164329500,
+ "now": "2027-09-08T17:25",
+ "plan": {
+  "trap": "none",
+  "voice": "storyteller",
+  "start_files": 1,
+  "length": 8,
+  "n_steps": 3,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "doctor-questions",
+   "work-log"
+  ]
+ },
+ "files": {
+  "appointment-questions.md": "# Appointment questions\nWhat to ask at the next checkup.\n\n## Symptoms\n- [x] copy of last visit summary\n- [ ] gallbladder ultrasound\n- [ ] second opinion on surgery\n\n## Tests\n- [x] bloating after meals\n- [ ] annual lab work\n\n## Medications\n- [x] over-the-counter sleep aids\n\n## Referrals\n- [x] jet lag tips",
+  "hours.md": "# Hours\nRecord of work hours and what they went to.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2027-09-02 | reading and research | 6.0 |\n| 2027-09-03 | timesheet and mileage | 6.5 |\n| 2027-09-03 | small jobs while waiting on parts | 1.0 |\n| 2027-09-05 | one-on-one with my boss | 2.0 |\n| 2027-09-06 | small fixes | 8.0 |\n| 2027-09-06 | circuit panel upgrade | 3.0 |\n| 2027-09-07 | phone calls and messages | 1.5 |\n| 2027-09-07 | training a new coworker | 3.0 |\n| 2027-09-07 | admin odds and ends | 8.0 |\n| 2027-09-07 | tree trimming at the corner lot | 3.5 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-08T17:25",
+   "block": "lookup-yesterday",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user asks which tasks they have written down for yesterday. They say \"yesterday\", give no date and do not name any task. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "yesterday"
+   ],
+   "avoid": [
+    "trimming",
+    "2027-09-07",
+    "September 7",
+    "hours.md"
+   ],
+   "fixed": false,
+   "text": "The fog was so thick this morning I could barely see the end of the driveway, and it has only just started to lift. It left me in a slow, drifty mood, and somewhere in there I caught myself wondering which tasks I actually had down for yesterday, because the whole day is a blur now. Anyway, the sun is finally trying to come through. Maybe the afternoon will feel more awake.",
+   "skills": [
+    "answering",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry from yesterday",
+     "w": 3,
+     "has": [
+      "trimming"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "search 2027-09-07"
+    },
+    {
+     "echo": "Yesterday, 2027-09-07, your hours has: phone calls and messages (1.5 hr); training a new coworker (3.0 hr); admin odds and ends (8.0 hr); tree trimming at the corner lot (3.5 hr)."
+    }
+   ],
+   "plain": "What tasks do I have down for yesterday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-08T18:43",
+   "block": "format-limit",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "storyteller",
+   "intent": "The user asks which questions are still open (not ticked off) on their list of questions for the doctor, and says the answer must come as a numbered list. They do not name any of the questions. They refer to the file appointment-questions.md.",
+   "include": [
+    [
+     "numbered list",
+     "numbered"
+    ],
+    "appointment-questions.md"
+   ],
+   "avoid": [
+    "gallbladder",
+    "second opinion"
+   ],
+   "fixed": false,
+   "text": "I've been going back over what I want to ask the doctor, so show me which questions are still open in appointment-questions.md, as a numbered list.",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "gallbladder",
+      "second opinion"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "each open item is on a numbered line",
+     "w": 3,
+     "re": "(?ims)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*gallbladder)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*second\\ opinion)"
+    },
+    {
+     "type": "reply",
+     "desc": "the ticked item is not listed as open",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*bloating"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read appointment-questions.md"
+    },
+    {
+     "echo": "Still open:\n1. gallbladder ultrasound\n2. second opinion on surgery\n3. annual lab work"
+    }
+   ],
+   "plain": "Which questions are still open on appointment-questions.md? Give me the answer as a numbered list.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-08T19:30",
+   "block": "lookup-which-line",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "storyteller",
+   "intent": "The user asks which line this task is written on: circuit panel upgrade. They want the line number. The entry is in the file hours.md.",
+   "include": [
+    "circuit",
+    "line",
+    "hours.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "hours.md is where my job entries live, and I'm hunting for one of them: which line is circuit panel upgrade on?",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the line number, 11",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:11)(?!(?!(?:st|nd|rd|th)\\b)\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search circuit"
+    },
+    {
+     "echo": "circuit panel upgrade is on line 11 of hours.md."
+    }
+   ],
+   "plain": "Which line of hours.md has circuit panel upgrade?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

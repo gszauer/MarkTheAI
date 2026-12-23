@@ -1,0 +1,192 @@
+{
+ "id": "m300-056",
+ "seed": 1320642161,
+ "now": "2026-05-12T07:49",
+ "plan": {
+  "trap": "none",
+  "voice": "typos",
+  "start_files": 0,
+  "length": 8,
+  "n_steps": 2,
+  "actual_files": 0,
+  "trap_step": 0,
+  "topics": [
+   "gift-ideas"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-12T07:49",
+   "block": "make-named",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "typos",
+   "intent": "The user wants a new file called birthday-gifts.md for their gifts, with this as its first entry: museum membership.",
+   "include": [
+    "birthday-gifts.md",
+    "museum"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Start a new file caled birthday-gifts.md for my gifts, and teh first thing in it shoud be museum membership.",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "birthday-gifts.md exists",
+     "w": 3,
+     "file": "birthday-gifts.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "birthday-gifts.md"
+    },
+    {
+     "type": "line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "file": "birthday-gifts.md",
+     "has": [
+      "museum"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make birthday-gifts.md",
+     "body": "# Birthday gifts\nIdeas for birthday presents this year.\n\n## Kids\n- [ ] museum membership"
+    },
+    {
+     "echo": "Created birthday-gifts.md and added: museum membership."
+    }
+   ],
+   "plain": "Create birthday-gifts.md for my gifts and put this in it: museum membership.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-12T08:06",
+   "block": "reword-item",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "typos",
+   "intent": "The user wants one gift on their gift list to read differently. Where it says \"museum membership\" it should now say \"bird feeder with a suction mount\". It keeps its place on the list and everything else about it; only the wording changes. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "museum",
+    "bird feeder"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Thinking it over, teh museum membership gift idea is out, it's goign to be a bird feeder with a suction mount insted.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the item now has the new wording",
+     "w": 3,
+     "has": [
+      "bird feeder"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "it is still under the heading Kids",
+     "w": 2,
+     "has": [
+      "bird feeder"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "item": [
+      "bird feeder"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "museum"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true,
+     "drop": [
+      [
+       "museum"
+      ]
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read birthday-gifts.md 5-5"
+    },
+    {
+     "call": "replace birthday-gifts.md 5-5",
+     "body": "- [ ] bird feeder with a suction mount"
+    },
+    {
+     "echo": "Changed in your birthday gifts: museum membership now reads bird feeder with a suction mount."
+    }
+   ],
+   "plain": "One thing should read differently: make museum membership say bird feeder with a suction mount instead.",
+   "worded": true
+  }
+ ]
+}

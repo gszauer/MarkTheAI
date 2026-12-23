@@ -1,0 +1,80 @@
+{
+ "id": "m300-358",
+ "seed": 808602972,
+ "now": "2027-11-06T19:14",
+ "plan": {
+  "trap": "none",
+  "voice": "chatty",
+  "start_files": 5,
+  "length": 500,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-06T19:14",
+   "block": "world-question",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "chatty",
+   "intent": "The user asks a general-knowledge question: How do I fold a fitted sheet? It is not about their notes or their own life.",
+   "include": [
+    "fitted sheet"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Could you walk me through how to fold a fitted sheet? I\u2019d love a simple way to get those stretchy corners tucked in so it ends up looking neat.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Asked as a polite question (\"could you...\", \"would you mind...\").",
+   "tags": {
+    "kind": "open"
+   },
+   "solution": [
+    {
+     "call": "search fitted sheet"
+    },
+    {
+     "echo": "That's not in your notes, and I don't know it myself. I only take notes."
+    }
+   ],
+   "plain": "How do I fold a fitted sheet?",
+   "worded": true
+  }
+ ]
+}

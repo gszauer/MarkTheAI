@@ -1,0 +1,78 @@
+{
+ "id": "m300-083",
+ "seed": 2109860319,
+ "now": "2027-11-17T07:18",
+ "plan": {
+  "trap": "none",
+  "voice": "typos",
+  "start_files": 6,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "chores-done",
+   "learning-goals",
+   "recipes",
+   "shopping",
+   "to-dos"
+  ]
+ },
+ "files": {
+  "auto-expenses.md": "# Auto expenses\nWhat I spend on the car, by date.\n\n## 2027-11-08\n- fill-up on the way back\n\n## 2027-11-09\n- gas and a squeegee\n- coin vacuum at the station\n\n## 2027-11-10\n- gas at the slow pump\n- fuses and odds and ends\n\n## 2027-11-11\n- gas in the rain\n\n## 2027-11-13\n- fill-up\n- fill-up before the holiday\n- fill-up with prices up again\n\n## 2027-11-14\n- gas at the corner station\n\n## 2027-11-15\n- fill-up at night\n\n## 2027-11-16\n- fill-up in the next town over",
+  "dinner-rotation.md": "# Dinner Rotation\nThe dishes in regular rotation at my house and what each needs.\n\n- elote salad\n  - Pairs with: baked beans\n  - Source: friend's wedding shower\n- coconut curry\n  - Pairs with: roasted broccoli\n  - Batch cost: $117.50\n  - Serves: 3\n  - Source: scout troop handout\n- split pea soup\n  - Serves: 5\n  - Source: grandfather's deer camp\n  - Last made: 2026-08-30\n  - Secret ingredient: cocoa nibs\n- dill pickles\n  - Pairs with: sauteed kale\n  - Source: old magazine clipping\n- granola\n  - Secret ingredient: dash of cinnamon\n  - Source: great-grandmother's tin box\n  - Occasion: Christmas Eve",
+  "get-done.md": "# Get it done\nJobs I keep meaning to finish.\n\n- [x] 2027-12-16: pull weeds\n- [ ] 2027-11-25: pay water bill\n- [x] 2027-12-05: plan weekly meals\n- [ ] 2027-12-19: clean microwave",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n- 2027-11-09 3:35 PM: straightening up the den\n- 2027-11-09 7:20 PM: bit of straightening\n- 2027-11-10 7:30 AM: laundry moved to the dryer\n- 2027-11-11 6:10 AM: sweeping the kitchen\n- 2027-11-11 11:40 AM: evening reset of the house\n- 2027-11-13 1:10 PM: straightening up the den\n- 2027-11-13 8:05 PM: tidy of the bedroom\n- 2027-11-14 1:50 PM: clutter cleared off the table\n- 2027-11-14 8:45 PM: putting things back where they go\n- 2027-11-15 9:00 PM: surface wipe-down\n- 2027-11-16 12:55 PM: laundry moved to the dryer",
+  "market-list.md": "# Market list\nWhat to bring home from the supermarket.\n\n- [ ] fabric softener\n- [x] cucumbers\n- [ ] deli ham\n- [ ] parchment paper\n- [x] celery\n- [ ] red grapes\n- [x] peaches\n- [ ] vanilla extract\n- [x] mushrooms\n- [x] popcorn kernels\n- [ ] root beer\n- [ ] carrots\n- [ ] bleach\n- [ ] romaine hearts\n- [ ] quinoa\n- [ ] lemons\n- [ ] hot dogs\n- [ ] glass cleaner\n- [x] lentils\n- [x] broccoli crowns\n- [ ] cream cheese\n- [ ] bell peppers\n- [ ] hamburger buns\n- [x] pretzels\n- [ ] black peppercorns\n- [ ] English muffins\n- [ ] deodorant\n- [ ] cottage cheese\n- [ ] plastic wrap\n- [ ] chocolate chips",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n1. predicting weather from clouds\n2. remembering names\n3. macrame plant hangers\n4. naming constellations\n5. using a torque wrench\n6. flower arranging\n7. tying a bow tie\n8. reading nutrition labels\n9. writing thank-you notes\n10. splitting firewood\n11. folding a fitted sheet\n12. throwing a curveball\n13. budgeting with envelopes\n14. dog obedience training\n15. whistling a tune\n16. pitching a tent\n17. painting a room\n18. jump-starting a car\n19. houseplant propagation\n20. soap making\n21. making pie crust\n22. telling a good joke\n23. brewing pour-over coffee\n24. cutting kids' hair"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-17T07:18",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "typos",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "market-list.md"
+   ],
+   "fixed": false,
+   "text": "ok that one neesd to go in wiht the rest, gotta run",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "Write that one down for me.",
+   "worded": true
+  }
+ ]
+}

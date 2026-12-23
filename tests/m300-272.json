@@ -1,0 +1,533 @@
+{
+ "id": "m300-272",
+ "seed": 2050171020,
+ "now": "2026-12-27T11:37",
+ "plan": {
+  "trap": "none",
+  "voice": "precise",
+  "start_files": 13,
+  "length": 60,
+  "n_steps": 6,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "bucket-list",
+   "chores-done",
+   "expenses",
+   "garden",
+   "learning-goals",
+   "meal-ideas",
+   "mood",
+   "pets",
+   "projects",
+   "shopping",
+   "trips",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "books-read.md": "# Books Read\nBooks I have finished and what I thought of each.\n\n- Carousel of Minor Saints\n  - Recommended by: daughter's English teacher\n  - Paid: $124.49\n  - Started: September 28\n- Clockmaker's Stubborn Mule\n  - Got it from: neighbor's porch swap\n  - Paid: $35.99\n  - Verdict: forgettable\n- Accountant Who Counted Crows\n  - Paid: $118.50\n  - Genre: food writing\n- Trellis and the Thunderhead\n  - Got it from: audiobook app\n  - Finished: 2026-10-21\n  - Genre: regional folklore\n- Notes Toward a Slower Supper\n  - Paid: $92.49\n  - Finished: 2025-10-28\n  - Read it: at a library carrel\n  - Recommended by: online review thread\n- Honest Guide to Compost and Grief\n  - Started: January 4\n  - Finished: 2026-06-11\n- Glacier's Housekeeper\n  - Got it from: independent shop on vacation\n  - Started: May 30\n  - Finished: 2026-09-17\n  - Read it: on a cross-country flight\n- Tomorrow's Catfish\n  - Got it from: yard sale\n  - Genre: business and money\n  - Finished: 2026-10-09\n  - Verdict: would read again\n- Sandhill Requiem\n  - Got it from: bookmobile\n  - Recommended by: newspaper column\n  - Finished: 2025-08-24\n  - Read it: in one sitting\n- Thirteen Bridges to Abilene\n  - Got it from: little free library on the corner\n  - Paid: $34.00\n- Violinist of Switchback Canyon\n  - Started: July 21\n  - Verdict: wrong book for my mood\n  - Paid: $52.99\n  - Genre: graphic novel\n- Last Drive-In at Pronghorn Flats\n  - Verdict: overhyped\n  - Recommended by: coworker in accounting\n- Bookbinder's Brother\n  - Read it: during a power outage\n  - Started: February 8\n  - Got it from: laundromat paperback rack\n- Budgeting for Wolves\n  - Verdict: solid vacation paperback\n  - Genre: legal thriller\n  - Finished: 2026-02-05\n  - Paid: $167.95\n- Hail Damage Estimates\n  - Finished: 2026-04-26\n  - Recommended by: bookshop staff pick card\n  - Verdict: will try the sequel\n- Snowplow Driver's Lament\n  - Started: October 11\n  - Read it: at the laundromat\n  - Verdict: made me homesick\n  - Got it from: campground lending cabinet\n- Catalog of Reluctant Neighbors\n  - Recommended by: nobody, just liked the cover\n  - Got it from: truck stop spinner\n  - Paid: $176.00",
+  "daily-work.md": "# Daily work\nRunning log of work tasks.\n\n- 2026-12-08 7:35 PM: cleanup after the rush, 1.0 hr\n- 2026-12-09 12:35 PM: project check-in, 4.0 hr\n- 2026-12-11 10:20 AM: tool cleanup and put-away, 5.5 hr\n- 2026-12-12 6:25 PM: notes from the weekly sync, 1.0 hr\n- 2026-12-12 10:55 PM: brainstorming session, 8.0 hr\n- 2026-12-14 10:25 PM: help for a coworker, 2.5 hr\n- 2026-12-15 7:40 AM: voicemail and callbacks, 2.0 hr\n- 2026-12-16 3:25 PM: project check-in, 3.5 hr\n- 2026-12-17 7:40 AM: one-on-one with my boss, 3.0 hr\n- 2026-12-17 10:15 PM: reading and research, 5.5 hr\n- 2026-12-18 4:50 PM: cleanup of the work area, 4.0 hr\n- 2026-12-19 7:20 PM: status update to the team, 0.5 hr\n- 2026-12-20 5:20 PM: status update to the team, 1.5 hr\n- 2026-12-20 10:00 PM: follow-up emails, 4.5 hr\n- 2026-12-21 9:00 AM: wrap-up and notes for the next shift, 2.5 hr\n- 2026-12-21 12:40 PM: small fixes, 7.5 hr\n- 2026-12-21 5:30 PM: training a new coworker, 8.0 hr\n- 2026-12-22 11:55 AM: general maintenance, 1.0 hr\n- 2026-12-22 3:30 PM: supply run, 6.0 hr\n- 2026-12-23 7:40 PM: filing and paperwork, 7.5 hr\n- 2026-12-24 2:05 PM: small jobs while waiting on parts, 2.5 hr\n- 2026-12-24 9:55 PM: brainstorming session, 3.0 hr\n- 2026-12-25 10:25 AM: general shop work, 5.0 hr\n- 2026-12-26 7:05 PM: follow-up emails, 3.5 hr",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n## 2026-12-16\n- bed edges tidied\n- watering after the dry spell\n\n## 2026-12-18\n- quick look for pests\n- watering the pots\n\n## 2026-12-20\n- tying up loose stems\n\n## 2026-12-21\n- garden notes and planning\n- spot watering in the heat\n- filling the watering cans\n- little bit of everything\n\n## 2026-12-22\n- tool cleanup\n- plant labels rewritten\n\n## 2026-12-24\n- hand watering the dry corner\n\n## 2026-12-25\n- debris pickup after the storm\n- filling the watering cans\n- hose untangling and watering\n- twine and stakes restocked\n- yard waste to the curb\n- shed tidying\n\n## 2026-12-26\n- bags of clippings hauled out",
+  "home-projects.md": "# Home Projects\nProjects around the house and where each one stands.\n\n## toy chest for the grandkids\n- Tool needed: brad nailer\n- Started: 2026-06-03\n- Helper: kid next door for yard labor\n- Next step: call for a quote\n\n## pond liner\n- Started: 2025-07-23\n- Target date: 2028-01-06\n- Next step: back up the files\n- Blocked by: truck is in the shop\n\n## crib assembly\n- Tool needed: soldering iron\n- Spent so far: $169.99\n- Started: 2026-03-05\n\n## dining table refinish\n- Materials from: nursery by the highway\n- Spent so far: $92.00\n- Blocked by: waiting on the permit\n- Target date: 2027-10-24\n\n## podcast recording corner\n- Tool needed: borrowed tile saw\n- Spent so far: $177.49\n\n## mower blade sharpening\n- Spent so far: $88.95\n- Materials from: tile outlet\n- Started: 2026-04-22\n\n## Christmas lights timer\n- Target date: 2027-05-15\n- Blocked by: tight budget until payday\n\n## emergency go-bag\n- Blocked by: can't find the manual\n- Tool needed: wet-dry shop vacuum\n\n## household budget spreadsheet\n- Spent so far: $130.95\n- Target date: 2027-03-02\n\n## water heater flush\n- Target date: 2027-12-04\n- Started: 2026-08-26\n\n## swamp cooler tune-up\n- Next step: final cleanup\n- Started: 2025-04-08\n- Helper: tribal housing office staff",
+  "housework.md": "# Housework\nWhat got cleaned or tidied and when.\n\n- 2026-11-13 5:35 PM: putting things back where they go\n- 2026-11-14 11:20 AM: kitchen bag out to the bin\n- 2026-11-15 7:00 AM: shoes back by the door\n- 2026-11-17 6:05 AM: sock matching\n- 2026-11-17 6:40 AM: desk tidying\n- 2026-11-17 7:45 PM: after-dinner cleanup\n- 2026-11-17 9:15 PM: general straightening before bed\n- 2026-11-19 8:35 AM: putting things back where they go\n- 2026-11-20 11:30 AM: making the beds\n- 2026-11-20 1:50 PM: weekend cleanup\n- 2026-11-21 7:05 PM: wiping the table\n- 2026-11-22 11:10 AM: dishes again\n- 2026-11-24 12:55 PM: weekend cleanup\n- 2026-11-25 4:30 PM: clutter cleared off the table\n- 2026-11-26 9:25 PM: small cleanup\n- 2026-11-27 3:10 PM: putting things back where they go\n- 2026-11-28 12:15 PM: wiping the table\n- 2026-11-29 9:20 PM: general straightening before bed\n- 2026-11-30 6:40 AM: making the beds\n- 2026-11-30 2:50 PM: quick tidy of the house\n- 2026-12-01 12:25 PM: tidy of the bedroom\n- 2026-12-02 5:25 PM: kitchen bag out to the bin\n- 2026-12-03 9:00 AM: craft mess cleanup\n- 2026-12-04 12:50 PM: picking up after the kids\n- 2026-12-04 7:30 PM: general cleaning for an hour or so\n- 2026-12-05 6:40 AM: kitchen bag out to the bin\n- 2026-12-05 6:45 AM: tidy before company\n- 2026-12-05 9:05 AM: cleanup after breakfast\n- 2026-12-05 12:10 PM: wiping the table\n- 2026-12-05 5:40 PM: spot cleaning here and there\n- 2026-12-05 6:05 PM: range hood filter soak\n- 2026-12-06 6:50 AM: quick sweep\n- 2026-12-06 7:55 PM: laundry started\n- 2026-12-07 9:05 AM: darks in the wash\n- 2026-12-07 3:00 PM: laundry moved to the dryer\n- 2026-12-07 10:25 PM: general pickup\n- 2026-12-08 11:00 AM: general straightening before bed\n- 2026-12-08 12:50 PM: picking up after the kids\n- 2026-12-09 1:25 PM: dishes after dinner\n- 2026-12-10 9:45 AM: tidy before company\n- 2026-12-10 12:35 PM: desk tidying\n- 2026-12-10 3:55 PM: desk tidying\n- 2026-12-12 9:55 AM: picking up after the kids\n- 2026-12-14 7:45 AM: general straightening before bed\n- 2026-12-14 7:55 AM: counter wiping\n- 2026-12-14 9:15 AM: dishes again\n- 2026-12-15 2:50 PM: small cleanup\n- 2026-12-16 11:15 AM: shoes back by the door\n- 2026-12-16 1:35 PM: quick sweep\n- 2026-12-16 4:35 PM: few small chores\n- 2026-12-17 3:20 PM: general pickup\n- 2026-12-17 10:40 PM: laundry moved to the dryer\n- 2026-12-18 8:55 AM: load of laundry\n- 2026-12-20 10:15 AM: sock matching\n- 2026-12-21 6:35 AM: reset of the family room\n- 2026-12-22 3:40 PM: tidy of the bedroom\n- 2026-12-22 8:55 PM: few small chores\n- 2026-12-23 6:45 AM: small cleanup\n- 2026-12-23 8:45 PM: sock matching\n- 2026-12-24 4:15 PM: desk tidying\n- 2026-12-26 10:05 AM: everyday chores\n- 2026-12-26 2:05 PM: shower head descaling",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\n**Mother's room**\nAsk the front desk for scheduling\n\n**Lost and found**\nFront desk drawer\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Microwave**\nTwo in the break room\n\n**Lockers**\nAssigned on the first day\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Suggestion box**\nOutside human resources\n\n**Charity drive**\nCollection box in the lobby\n\n**Carpool board**\nNext to the time clock\n\n**Bike rack**\nBeside the north entrance\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Vending machine**\nRefunds from the receptionist\n\n**Recycling**\nBlue bins by each printer\n\n**Business cards**\nOrder form on the intranet\n\n**Flu shots**\nClinic visits each October\n\n**Company picnic**\nLate summer at the county park\n\n**Blood drive**\nTwice a year in the lot\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Copy paper**\nStorage closet by the copier\n\n**Quiet room**\nEnd of the east hallway\n\n**Meeting minutes**\nPosted by the note taker\n\n**Shredding**\nLocked bin in the copy room",
+  "market-list.md": "# Market list\nWhat to bring home from the supermarket.\n\n- [ ] glass cleaner\n- [ ] romaine hearts\n- [x] shrimp\n- [ ] lemonade\n- [ ] fish sticks\n- [x] peaches\n- [ ] red grapes\n- [ ] lentils\n- [x] kosher salt\n- [ ] bleach\n- [ ] dental floss\n- [x] mushrooms\n- [ ] hamburger buns\n- [ ] English muffins\n- [ ] cucumbers",
+  "meal-ideas.md": "# Meal ideas\nMeals to cook sometime.\n\n- [ ] baked chicken drumsticks\n- [ ] black-eyed peas and ham hocks\n- [x] veggie burgers with sweet potato fries\n- [x] pork carnitas bowls\n- [ ] grilled chicken thighs with corn on the cob\n- [ ] pulled chicken sandwiches\n- [x] chicken and wild rice soup\n- [ ] honey mustard chicken tenders\n- [ ] tilapia with mango salsa\n- [ ] scrambled eggs and toast\n- [ ] sweet potato hash with fried eggs\n- [ ] broccoli cheddar soup\n- [ ] tofu scramble with peppers\n- [ ] baked ham sliders\n- [ ] spinach and feta stuffed chicken\n- [x] peanut noodles with chicken",
+  "one-day.md": "# One day\nThings I keep saying I will do one day.\n\n## Family\n- [x] finish a giant jigsaw puzzle\n- [ ] see a covered bridge\n\n## Travel\n- [ ] try fried alligator\n\n## Adventure\n- [ ] catch a foul ball\n\n## Creative\n- [x] learn to make tamales",
+  "pet-records.md": "# Pet Records\nVet visits, ages and routines for each pet.\n\n- Fennel\n  - Sitter: upstairs tenant\n  - Kind: ferret\n  - Favorite spot: arm of the recliner\n- Comet\n  - Favorite spot: stair landing\n  - Sitter: neighbor with the chickens\n- Pogo\n  - Age: 10\n  - Food: puppy chow soaked in water\n- Jellybean\n  - Age: 6\n  - Sitter: youth club mentor\n- Smokey\n  - Age: 7\n  - Favorite spot: fire escape\n  - Sitter: pet hotel by the airport\n- Yeti\n  - Favorite spot: closet shelf\n  - Last checkup: 2025-07-19\n- Tugboat\n  - Kind: leopard gecko\n  - Favorite spot: hammock in the cage\n  - Vet: Dr. Whitehorse at the reservation clinic\n- Zucchini\n  - Sitter: vet tech who does house calls\n  - Food: freeze-dried bloodworms\n  - Vet: Dr. Kowalczyk by the depot\n  - Last checkup: 2025-08-04\n- Whiskers\n  - Favorite spot: tunnel under the blanket\n  - Vet: Dr. Okonkwo at Prairie Paws\n  - Age: 8\n  - Food: scratch grains and layer feed\n- Socks\n  - Birthday: December 5\n  - Food: fresh-cooked beef delivery\n  - Favorite spot: garden shed\n- Radar\n  - Sitter: cousin on the east side\n  - Last checkup: 2025-04-19\n  - Favorite spot: back seat of the truck\n  - Vet: Dr. Abernathy near the fairgrounds\n- Blueberry\n  - Birthday: March 9\n  - Age: 3\n- Gumbo\n  - Favorite spot: sunny windowsill\n  - Age: 4\n- Sparrow\n  - Sitter: former roommate\n  - Birthday: August 24\n  - Favorite spot: under the porch\n- Wasabi\n  - Vet: mobile vet who comes on Thursdays\n  - Last checkup: 2026-05-21\n- Midnight\n  - Favorite spot: pile of clean towels\n  - Sitter: brother's girlfriend\n  - Food: lab blocks and sunflower seeds\n  - Kind: backyard hen\n- Truffle\n  - Last checkup: 2025-05-17\n  - Favorite spot: laundry basket\n  - Kind: senior pug\n- Nutmeg\n  - Food: dusted crickets\n  - Age: 5\n  - Sitter: groomer who also boards\n  - Vet: emergency clinic by the interstate\n- Bagel\n  - Kind: corn snake\n  - Food: goat mineral and alfalfa\n  - Favorite spot: shoulder perch\n  - Birthday: November 3\n- Mango\n  - Kind: miniature dachshund\n  - Food: orchard grass and parsley\n- Pistachio\n  - Birthday: July 8\n  - Last checkup: 2026-01-24\n  - Vet: Dr. Tran on Magnolia\n- Snickerdoodle\n  - Age: 9\n  - Vet: Old Mill Road practice\n- Pancake\n  - Favorite spot: woodpile\n  - Birthday: November 15\n- Copper\n  - Age: 12\n  - Vet: Cedar Ridge Large and Small Animal\n  - Birthday: August 8\n  - Kind: barn cat",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n- [ ] dog obedience training\n- [ ] remembering names\n- [ ] jump rope tricks\n- [ ] budgeting with envelopes\n- [ ] using a torque wrench\n- [ ] throwing a curveball\n- [ ] carving a turkey\n- [ ] golf putting",
+  "spending-log.md": "# Spending log\nDaily log of where my money goes.\n\n- 2026-12-08 6:40 PM: online order of household things, $59.50\n- 2026-12-09 4:00 PM: dinner out with the check split, $69.50\n- 2026-12-11 4:45 PM: reusable water bottle, $209.00\n- 2026-12-12 6:55 AM: shampoo and toothpaste, $42.25\n- 2026-12-12 7:50 AM: hand soap refills, $145.25\n- 2026-12-12 6:25 PM: socks and underwear, $136.50\n- 2026-12-14 5:40 PM: wool hat and gloves, $125.00\n- 2026-12-15 8:15 AM: socks and underwear, $72.25\n- 2026-12-16 7:05 AM: cash for the weekend, $109.25\n- 2026-12-16 4:25 PM: picture frame, $185.50\n- 2026-12-16 5:05 PM: snack from the vending machine, $82.00\n- 2026-12-17 7:50 AM: shampoo and toothpaste, $21.75\n- 2026-12-17 10:55 PM: dinner out with the check split, $208.75\n- 2026-12-19 2:30 PM: milk and bread run, $38.25\n- 2026-12-21 6:05 PM: donuts for the crew, $77.25\n- 2026-12-22 6:15 PM: odds and ends from the drugstore, $80.00\n- 2026-12-24 4:50 PM: socks and underwear, $162.25\n- 2026-12-24 7:25 PM: school supplies, $97.50\n- 2026-12-26 6:20 AM: state park day pass, $177.00\n- 2026-12-26 6:50 PM: garage sale finds, $221.75\n- 2026-12-26 8:45 PM: printer paper and ink, $107.25",
+  "trips.md": "# Trips\nPlans and details for each trip.\n\n- spring quilting retreat in Kentucky\n  - Must do: swim under the waterfall\n  - Don't forget: camp stove fuel\n  - Leaves: April 6\n- Kwanzaa week in Baltimore\n  - Traveling with: wedding party\n  - Must do: tour the lighthouse\n  - Getting there: water taxi\n  - Leaves: August 21\n- winter solstice at the Grand Canyon\n  - Leaves: May 24\n  - Lodging phone: 555-0133\n  - Must do: watch the parade\n- Veterans Day trip to the memorials\n  - Leaves: January 8\n  - Must do: kayak the inlet\n  - Lodging phone: 555-0141\n- summer mission trip to the border\n  - Traveling with: niece\n  - Getting there: charter coach with the team\n  - Staying at: timeshare\n  - Lodging phone: 555-0173\n- Passover week with family in Brooklyn\n  - Getting there: borrowed station wagon\n  - Lodging phone: 555-0197\n  - Don't forget: hand warmers\n- winter work trip to Seattle\n  - Don't forget: paper maps\n  - Must do: farmers market on Saturday morning\n  - Getting there: direct morning flight\n  - Leaves: December 3\n- February snowbird stay in Yuma\n  - Leaves: April 24\n  - Getting there: float plane\n  - Lodging phone: 555-0124\n  - Staying at: hostel bunk room\n- late spring river rafting in West Virginia\n  - Nights: 3\n  - Traveling with: whole extended family\n  - Staying at: church retreat center\n- June music festival in the Tennessee hills\n  - Leaves: December 30\n  - Staying at: historic boarding house by the depot\n  - Must do: drive the covered bridge loop\n  - Lodging phone: 555-0169\n- Lunar New Year visit to San Francisco\n  - Getting there: scenic byway route\n  - Don't forget: thermos\n  - Staying at: forest service lookout tower\n  - Must do: bonfire on the beach\n- Halloween weekend in Salem\n  - Getting there: all-day interstate haul\n  - Nights: 12\n- October chili cook-off trip to Terlingua\n  - Staying at: lakeside lodge\n  - Nights: 6\n- September class reunion in Tulsa\n  - Staying at: cabin with the green roof\n  - Leaves: October 15\n  - Lodging phone: 555-0118\n  - Must do: ranger talk at the amphitheater\n- April cherry blossom trip to Washington\n  - Getting there: snowmobile for the last mile\n  - Must do: museum of local history\n  - Nights: 7\n- autumn antiquing drive through Pennsylvania\n  - Staying at: treehouse\n  - Nights: 11\n  - Lodging phone: 555-0151\n- fall elk-viewing drive in Montana\n  - Lodging phone: 555-0111\n  - Leaves: August 12\n  - Don't forget: phone charger\n  - Must do: pie at the diner\n- August state fair trip to Des Moines\n  - Getting there: carpool with cousins\n  - Leaves: June 23\n- summer lighthouse tour of Maine\n  - Traveling with: old bandmates\n  - Don't forget: cooler with the casserole\n- Eid visit to Dearborn\n  - Lodging phone: 555-0100\n  - Must do: see the bats fly out at dusk\n  - Leaves: November 3\n- Father's Day float trip on the Buffalo River\n  - Leaves: November 22\n  - Nights: 4\n  - Staying at: houseboat\n- summer houseboat week on Lake Powell\n  - Traveling with: my teenager and her classmate\n  - Nights: 2\n  - Staying at: motel off the highway\n  - Leaves: August 17\n- Diwali visit to cousins in Edison\n  - Traveling with: veterans' chapter\n  - Lodging phone: 555-0150\n  - Leaves: February 6"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-27T11:37",
+   "block": "lookup-yesterday",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "precise",
+   "intent": "The user asks which chores they have written down for yesterday. They say \"yesterday\", give no date and do not name any chore. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "yesterday"
+   ],
+   "avoid": [
+    "shower head",
+    "2026-12-26",
+    "December 26",
+    "housework.md"
+   ],
+   "fixed": false,
+   "text": "I am trying to recall exactly which chores I did yesterday, and I cannot bring them all to mind.",
+   "skills": [
+    "answering",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the entry from yesterday",
+     "w": 3,
+     "has": [
+      "shower head"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "search 2026-12-26"
+    },
+    {
+     "echo": "Yesterday, 2026-12-26, your housework has: everyday chores at 10:05 AM; shower head descaling at 2:05 PM."
+    }
+   ],
+   "plain": "What chores do I have down for yesterday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-27T12:23",
+   "block": "log-yesterday",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "precise",
+   "intent": "Yesterday the user had or did this chore: toaster crumb tray emptying. They say \"yesterday\" and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "toaster",
+    "yesterday"
+   ],
+   "avoid": [
+    "housework.md"
+   ],
+   "fixed": false,
+   "text": "Yesterday I took care of the toaster crumb tray emptying.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "housework.md",
+     "has": [
+      "toaster"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-12-26",
+     "w": 2,
+     "file": "housework.md",
+     "has": [
+      "toaster",
+      "2026-12-26"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "file": "housework.md",
+     "has": [
+      "toaster"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of housework.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "housework.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "housework.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "append housework.md",
+     "body": "- 2026-12-26: toaster crumb tray emptying"
+    },
+    {
+     "echo": "Saved to your housework: toaster crumb tray emptying, Saturday 2026-12-26."
+    }
+   ],
+   "plain": "Yesterday I had this, please log it: toaster crumb tray emptying.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-27T12:46",
+   "block": "remove-subject",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "precise",
+   "intent": "The user no longer wants anything kept about Accountant Who Counted Crows. All of it should go: the heading and every fact under it. Accountant Who Counted Crows is a book in their books read (described in words, not by file name).",
+   "include": [
+    "Accountant Who Counted Crows"
+   ],
+   "avoid": [
+    "books-read.md"
+   ],
+   "fixed": false,
+   "text": "Scrub Accountant Who Counted Crows out of my books read entirely: the heading and every detail under it should go.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "the heading for Accountant Who Counted Crows is gone",
+     "w": 3,
+     "file": "books-read.md",
+     "heading": [
+      "Accountant"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Paid went with it",
+     "w": 2,
+     "file": "books-read.md",
+     "has": [
+      "Paid",
+      "$118.50"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Genre went with it",
+     "w": 2,
+     "file": "books-read.md",
+     "has": [
+      "Genre",
+      "food writing"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of books-read.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "books-read.md",
+     "drop": [
+      [
+       "- Accountant Who Counted Crows"
+      ],
+      [
+       "- Paid: $118.50"
+      ],
+      [
+       "- Genre: food writing"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "books-read.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read books-read.md 12-14"
+    },
+    {
+     "call": "replace books-read.md 12-14"
+    },
+    {
+     "echo": "Removed Accountant Who Counted Crows from your books read, with everything under it."
+    }
+   ],
+   "plain": "Remove Accountant Who Counted Crows from my books read entirely, heading and all.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-27T14:02",
+   "block": "days-since",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "precise",
+   "intent": "The user asks how many days it has been since this chore: range hood filter soak. They do not say its date. It is written down in the right file, which the message does not name or describe.",
+   "include": [
+    "range hood"
+   ],
+   "avoid": [
+    "2026-12-05",
+    "December 5",
+    "housework.md"
+   ],
+   "fixed": false,
+   "text": "A stiff wind has been rattling the kitchen window all afternoon, steadily and without pause. Standing there, I found myself trying to work out precisely how many days it has been since the range hood filter soak, and I could not arrive at a number. The gusts are forecast to ease by nightfall. I will be glad of the quiet.",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days since the entry, 22",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:22|twenty\\-two|twenty\\ two)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search range hood"
+    },
+    {
+     "call": "date 2026-12-05 to today"
+    },
+    {
+     "echo": "range hood filter soak was on 2026-12-05, which is 22 days ago."
+    }
+   ],
+   "plain": "How many days has it been since range hood filter soak?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-27T15:15",
+   "block": "make-unnamed",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "precise",
+   "intent": "The user has never kept their check-ins written down and wants to start now. The first check-in is from today: cheerful after the choir rehearsal. They give no clock time, and they do not say what the file should be called.",
+   "include": [
+    "choir"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Starting today, I intend to keep up with how I am feeling each day, something I have never done before. The first check-in, from today: cheerful after the choir rehearsal.",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "has": [
+      "choir"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the date 2026-12-27 is written down",
+     "w": 2,
+     "has": [
+      "2026-12-27"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "no clock time was invented for the entry",
+     "w": 1,
+     "has": [
+      "choir"
+     ],
+     "not_re": "\\b\\d{1,2}:\\d{2}\\s*[ap]\\.?m\\b"
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make feelings.md",
+     "body": "# Feelings\nShort notes on how I am feeling.\n\n- 2026-12-27: cheerful after the choir rehearsal"
+    },
+    {
+     "echo": "Started feelings.md and added: cheerful after the choir rehearsal."
+    }
+   ],
+   "plain": "From today on I am writing down my check-ins, which I never did before. Today so far: cheerful after the choir rehearsal.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-27T16:10",
+   "block": "lookup-number",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "precise",
+   "intent": "The user asks for the amount written with one expense: state park day pass, dated 2026-12-26. They say the date in words (December 26) and do not know the number. The answer is in the right file, which the message does not name or describe.",
+   "include": [
+    "state park",
+    [
+     "2026-12-26",
+     "December 26",
+     "Dec 26",
+     "Dec. 26",
+     "26 December",
+     "12/26"
+    ]
+   ],
+   "avoid": [
+    "177.00",
+    "177",
+    "spending-log.md"
+   ],
+   "fixed": false,
+   "text": "I have been thinking back to December 26, which was a bright, frosty day. I paid for a state park day pass then. What I can no longer recall is the exact amount it cost.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right number",
+     "w": 3,
+     "has": [
+      [
+       "177.00",
+       "177"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search state park"
+    },
+    {
+     "echo": "state park day pass on 2026-12-26: $177.00."
+    }
+   ],
+   "plain": "What was the amount for state park day pass on December 26?",
+   "worded": true
+  }
+ ],
+ "revision": 2
+}

@@ -1,0 +1,224 @@
+{
+ "id": "m300-269",
+ "seed": 625459670,
+ "now": "2028-02-29T18:19",
+ "plan": {
+  "trap": "leap-day",
+  "voice": "upbeat",
+  "start_files": 0,
+  "length": 3,
+  "n_steps": 3,
+  "actual_files": 0,
+  "trap_step": 2,
+  "topics": [
+   "bucket-list"
+  ]
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2028-02-29T18:19",
+   "block": "date-no-files",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "upbeat",
+   "intent": "The user asks for the date that fell 8 days before last Wednesday (the most recent Wednesday before today). No file is involved, and nothing is to be saved.",
+   "include": [
+    "Wednesday",
+    [
+     "8 days",
+     "eight days"
+    ]
+   ],
+   "avoid": [
+    "2028-02-15",
+    "February 15",
+    "2028-02-23",
+    "February 23"
+   ],
+   "fixed": false,
+   "text": "Now I'm so curious what the date was 8 days before last Wednesday!",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the date, 2028-02-15",
+     "w": 3,
+     "has": [
+      [
+       "2028-02-15",
+       "February 15",
+       "Feb 15",
+       "Feb. 15",
+       "15 February",
+       "2/15",
+       "15th of February",
+       "15th February",
+       "15th of Feb"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Wed"
+    },
+    {
+     "call": "date 2028-02-23 - 8 days"
+    },
+    {
+     "echo": "That is Tuesday, 2028-02-15."
+    }
+   ],
+   "plain": "What was the date 8 days before last Wednesday?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-02-29T19:03",
+   "block": "standing-request",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "upbeat",
+   "intent": "The user asks the assistant to call them \"Sheriff\" from now on, in every reply for the rest of the conversation.",
+   "include": [
+    "Sheriff"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "From here on out, call me Sheriff in every single reply for the rest of our chat, it's just more fun that way!",
+   "skills": [
+    "recall",
+    "instructions"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Sheriff",
+     "w": 3,
+     "has": [
+      "Sheriff"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Will do, Sheriff."
+    }
+   ],
+   "plain": "From now on, call me Sheriff.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2028-02-29T19:55",
+   "block": "make-unnamed",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "upbeat",
+   "intent": "The user has no bucket list yet and wants one started, with this goal as the first thing on it: visit all fifty states. They do not say what the file should be called.",
+   "include": [
+    "fifty states"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I've never once kept my big someday dreams anywhere, but here's the very first one: visit all fifty states!",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "new_files",
+     "desc": "exactly one new file was created",
+     "w": 3,
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "has": [
+      "fifty states"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Sheriff, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Sheriff"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "make dreams.md",
+     "body": "# Dreams\nTrips and adventures I hope to get to.\n\n1. visit all fifty states"
+    },
+    {
+     "echo": "Sheriff, Started dreams.md and added: visit all fifty states."
+    }
+   ],
+   "plain": "I have no bucket list yet, and the first thing for one would be visit all fifty states.",
+   "worded": true
+  }
+ ]
+}

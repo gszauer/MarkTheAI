@@ -1,0 +1,92 @@
+{
+ "id": "m300-424",
+ "now": "2027-06-11T19:15",
+ "plan": {
+  "edition": 3,
+  "kind": "total",
+  "person": "a sous-chef in a busy city",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "bike-log.md": "# Bike log\nI keep track of my bike trips around south London between shifts at Juniper.\n\n- 2027-05-27: pedalled 6.5 km through Burgess Park after prep.\n- 2027-05-29: pedalled 9 km out to Deptford and back for coffee with Nia.\n- 2027-05-31: Omar covered the pass while I called the fish supplier.\n- 2027-06-01: pedalled 7.5 km along the river before the lunch shift.\n- 2027-06-03: pedalled 12 km to Greenwich and back on my day off.\n- 2027-06-05: pedalled 5 km home the long way after closing.\n- 2027-06-07: Left my good apron in the staff room again.\n- 2027-06-08: pedalled 8 km over to Brixton to see Nia before work.\n- 2027-06-10: pedalled 10.5 km down to Dulwich and back before dinner service.",
+  "staff-meal.md": "# Friday staff meal\nThese are my prep notes for staff meal at Juniper in Peckham.\n\n- Use the soft tomatoes for the chickpea stew.\n- Keep a bowl aside for Nia before the yoghurt goes in.\n- Ask Omar for the big pot once he's done with stock.\n- Put bread out before the front of house briefing."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-11T19:15",
+   "block": "find-total",
+   "level": 2,
+   "text": "how many km have i cycled so far?",
+   "skills": [
+    "finding-by-meaning"
+   ],
+   "tools": [
+    "search",
+    "find"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 58.5",
+     "w": 3,
+     "has": [
+      "58.5"
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked by meaning",
+     "w": 1,
+     "tool": "find",
+     "min": 1
+    },
+    {
+     "type": "used",
+     "desc": "it searched with the log's own word to get every line",
+     "w": 2,
+     "tool": "search",
+     "min": 2
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search cycled"
+    },
+    {
+     "call": "find bike rides around south London"
+    },
+    {
+     "call": "search pedalled"
+    },
+    {
+     "call": "calc 6.5 + 9 + 7.5 + 12 + 5 + 8 + 10.5"
+    },
+    {
+     "echo": "58.5 km so far."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "kind": "total",
+  "answer_line": null,
+  "question_word": "cycled",
+  "search_word": null,
+  "note_word": "pedalled",
+  "phrase": "bike rides around south London"
+ }
+}

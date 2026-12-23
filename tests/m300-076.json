@@ -1,0 +1,84 @@
+{
+ "id": "m300-076",
+ "seed": 800003181,
+ "now": "2027-08-11T17:38",
+ "plan": {
+  "trap": "none",
+  "voice": "formal",
+  "start_files": 5,
+  "length": 500,
+  "n_steps": 1,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-11T17:38",
+   "block": "calc-no-files",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "formal",
+   "intent": "The user imagines 11 boxes at 22.8 pounds each, and asks what that would come to altogether. Every number is in the message. The question is a what-if or a plan: nothing has happened, so the message must not report it as something the user did, bought or spent. Nothing is to be saved, and no file is involved.",
+   "include": [
+    [
+     "11",
+     "eleven"
+    ],
+    [
+     "22.8"
+    ]
+   ],
+   "avoid": [
+    "250.8"
+   ],
+   "fixed": false,
+   "text": "I am merely thinking ahead, and nothing has been sent: were there 11 boxes of 22.8 pounds apiece, I wonder what they would weigh altogether.",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the answer, 250.8",
+     "w": 3,
+     "has": [
+      [
+       "250.8",
+       "250.80"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "calc 11 * 22.8"
+    },
+    {
+     "echo": "That comes to 250.8."
+    }
+   ],
+   "plain": "Suppose I shipped 11 boxes weighing 22.8 pounds each. What would the total weight be?",
+   "worded": true
+  }
+ ]
+}

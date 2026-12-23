@@ -1,0 +1,178 @@
+{
+ "id": "m300-523",
+ "now": "2027-11-09T16:40",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "t_addcol"
+  ],
+  "person": "Omar, a carpenter living in a village",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "workshop-water.md": "# Water at the bench\nI keep track of the water I drink while working in my shed in Alderwick.\n\n| Date | Water drunk | Job at the bench |\n|---|---|---|\n| 2027-11-01 | Two blue bottles | Mina's kitchen shelves |\n| 2027-11-04 | One blue bottle | Oak stool for the chapel |\n| 2027-11-07 | Three blue bottles | New gate for the allotment |\n| 2027-11-08 | One mug | Drawer handle for Dad |",
+  "supper-at-nadias.md": "# Supper at Nadia's\nWhat I need to remember for supper at my sister's on Friday.\n\n- Get there at 6:30 PM.\n- Pick up a lemon from Priya's shop.\n- Take the big dish for the baked rice.\n- Bring Dad's scarf back with me."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-11-09T16:40",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you add a column called Tea at the end of my Water at the bench table? I’ve got nothing to put in it yet.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| Date | Water drunk | Job at the bench | Tea |: there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*Date\\s*\\|\\s*Water\\ drunk\\s*\\|\\s*Job\\ at\\ the\\ bench\\s*\\|\\s*Tea\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "|---|---|---|---|: there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|(\\s*:?-{3,}:?\\s*\\|){4}\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2027-11-01 | Two blue bottles | Mina's kitchen shelves | - |: there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*2027\\-11\\-01\\s*\\|\\s*Two\\ blue\\ bottles\\s*\\|\\s*Mina's\\ kitchen\\ shelves\\s*\\|\\s*[-–—]\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2027-11-04 | One blue bottle | Oak stool for the chapel | - |: there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*2027\\-11\\-04\\s*\\|\\s*One\\ blue\\ bottle\\s*\\|\\s*Oak\\ stool\\ for\\ the\\ chapel\\s*\\|\\s*[-–—]\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2027-11-07 | Three blue bottles | New gate for the allotment | - |: there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*2027\\-11\\-07\\s*\\|\\s*Three\\ blue\\ bottles\\s*\\|\\s*New\\ gate\\ for\\ the\\ allotment\\s*\\|\\s*[-–—]\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2027-11-08 | One mug | Drawer handle for Dad | - |: there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*2027\\-11\\-08\\s*\\|\\s*One\\ mug\\s*\\|\\s*Drawer\\ handle\\ for\\ Dad\\s*\\|\\s*[-–—]\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| Date | Water drunk | Job at the bench |: no longer there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*Date\\s*\\|\\s*Water\\ drunk\\s*\\|\\s*Job\\ at\\ the\\ bench\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2027-11-01 | Two blue bottles | Mina's kitchen shelves |: no longer there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*2027\\-11\\-01\\s*\\|\\s*Two\\ blue\\ bottles\\s*\\|\\s*Mina's\\ kitchen\\ shelves\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2027-11-04 | One blue bottle | Oak stool for the chapel |: no longer there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*2027\\-11\\-04\\s*\\|\\s*One\\ blue\\ bottle\\s*\\|\\s*Oak\\ stool\\ for\\ the\\ chapel\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2027-11-07 | Three blue bottles | New gate for the allotment |: no longer there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*2027\\-11\\-07\\s*\\|\\s*Three\\ blue\\ bottles\\s*\\|\\s*New\\ gate\\ for\\ the\\ allotment\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "| 2027-11-08 | One mug | Drawer handle for Dad |: no longer there",
+     "w": 3,
+     "file": "workshop-water.md",
+     "re": "^\\s*\\|\\s*2027\\-11\\-08\\s*\\|\\s*One\\ mug\\s*\\|\\s*Drawer\\ handle\\ for\\ Dad\\s*\\|\\s*$",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "workshop-water.md has 6 list and table lines",
+     "w": 2,
+     "file": "workshop-water.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "workshop-water.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*Water\\ drunk\\s*\\|\\s*Job\\ at\\ the\\ bench\\s*\\|\\s*Tea\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-11\\-01\\s*\\|\\s*Two\\ blue\\ bottles\\s*\\|\\s*Mina's\\ kitchen\\ shelves\\s*\\|\\s*[-–—]\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-11\\-04\\s*\\|\\s*One\\ blue\\ bottle\\s*\\|\\s*Oak\\ stool\\ for\\ the\\ chapel\\s*\\|\\s*[-–—]\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-11\\-07\\s*\\|\\s*Three\\ blue\\ bottles\\s*\\|\\s*New\\ gate\\ for\\ the\\ allotment\\s*\\|\\s*[-–—]\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-11\\-08\\s*\\|\\s*One\\ mug\\s*\\|\\s*Drawer\\ handle\\ for\\ Dad\\s*\\|\\s*[-–—]\\s*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "workshop-water.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read workshop-water.md"
+    },
+    {
+     "call": "replace workshop-water.md 4-9",
+     "body": "| Date | Water drunk | Job at the bench | Tea |\n|---|---|---|---|\n| 2027-11-01 | Two blue bottles | Mina's kitchen shelves | - |\n| 2027-11-04 | One blue bottle | Oak stool for the chapel | - |\n| 2027-11-07 | Three blue bottles | New gate for the allotment | - |\n| 2027-11-08 | One mug | Drawer handle for Dad | - |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

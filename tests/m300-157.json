@@ -1,0 +1,253 @@
+{
+ "id": "m300-157",
+ "seed": 626202848,
+ "now": "2027-09-13T11:11",
+ "plan": {
+  "trap": "emoji-lines",
+  "voice": "precise",
+  "start_files": 17,
+  "length": 30,
+  "n_steps": 3,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-log",
+   "garden",
+   "mood",
+   "packing",
+   "pets",
+   "plants",
+   "projects",
+   "reading-sessions",
+   "recipes",
+   "shopping",
+   "subscriptions",
+   "symptoms",
+   "to-dos",
+   "trips",
+   "weight",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "body-weight.md": "# Body weight\nDated record of my body weight.\n\n| Date | Pounds |\n|---|---|\n| 2027-08-17 | 223.6 |\n| 2027-08-18 | 224.4 |\n| 2027-08-19 | 224.2 |\n| 2027-08-20 | 224.6 |\n| 2027-08-22 | 224.6 |\n| 2027-08-23 | 224.2 |\n| 2027-08-24 | 225.0 |\n| 2027-08-25 | 225.0 |\n| 2027-08-27 | 224.4 |\n| 2027-08-28 | 224.0 |\n| 2027-08-29 | 223.8 |\n| 2027-08-30 | 224.2 |\n| 2027-08-31 | 224.0 |\n| 2027-09-02 | 224.0 |\n| 2027-09-04 | 224.2 |\n| 2027-09-06 | 223.8 |\n| 2027-09-07 | 223.8 |\n| 2027-09-08 | 224.0 |\n| 2027-09-10 | 223.6 |\n| 2027-09-11 | 223.6 |\n| 2027-09-12 | 223.0 |",
+  "check-ins.md": "# Check-ins\nQuick mood check-ins, one per line.\n\n- 2027-09-08 6:05 AM: bit low this morning\n- 2027-09-08 10:55 PM: no complaints \u2705\n- 2027-09-10 6:20 AM: even keel \u2b50\n- 2027-09-10 10:20 AM: better by evening\n- 2027-09-10 1:00 PM: medium\n- 2027-09-11 6:25 AM: feeling okay \u2705\n- 2027-09-12 2:35 PM: slightly better",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n## cinnamon rolls\n- Last made: 2026-07-27\n- Cookware: loaf pan\n\n## pierogi filling\n- Pairs with: sharp cheddar\n- Cookware: toaster oven tray\n- Last made: 2027-05-06\n\n## granola\n- Pairs with: mashed potatoes\n- Batch cost: $175.50\n\n## strawberry rhubarb jam\n- Occasion: Eid al-Fitr\n- Cookware: carbon steel wok\n\n## carrot cake\n- Occasion: Passover\n- Cookware: pressure cooker\n- Batch cost: $133.00\n- Secret ingredient: dark molasses\n\n## split pea soup\n- Batch cost: $17.00\n- Pairs with: green salad with vinaigrette\n\n## coconut curry\n- Last made: 2026-04-13\n- Source: high school home ec binder\n\n## wild rice hotdish\n- Source: friend's wedding shower\n- Serves: 6\n\n## tamale pie\n- Cookware: ramekins\n- Batch cost: $129.50\n- Secret ingredient: bacon drippings\n- Serves: 8\n\n## focaccia\n- Last made: 2027-05-01\n- Pairs with: sauteed kale\n- Cookware: immersion blender\n\n## dill pickles\n- Secret ingredient: mustard powder\n- Source: recipe exchange at the laundromat\n- Pairs with: tortilla chips\n\n## falafel wraps\n- Pairs with: apple cider\n- Source: great-grandmother's tin box\n- Serves: 5\n- Secret ingredient: instant espresso powder\n\n## sloppy joes\n- Secret ingredient: nutritional yeast\n- Batch cost: $97.00\n- Source: Navy galley days\n- Occasion: church bake sale\n\n## oxtail stew\n- Pairs with: sparkling water with lemon\n- Batch cost: $70.00\n- Cookware: bundt pan\n\n## huevos rancheros\n- Cookware: comal\n- Occasion: weeknight dinner\n\n## frybread\n- Source: farmers market vendor\n- Serves: 10\n\n## gingerbread loaf\n- Batch cost: $81.99\n- Cookware: glass casserole dish\n- Serves: 4\n- Occasion: Juneteenth\n\n## minestrone\n- Secret ingredient: sesame oil\n- Last made: 2025-12-30\n- Serves: 2\n\n## chicken and dumplings\n- Last made: 2026-10-10\n- Source: church potluck cookbook\n- Batch cost: $45.00\n- Serves: 7",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n## 2027-08-30\n- small cleanup by the shed\n\n## 2027-09-01\n- cleanup of spent plants\n\n## 2027-09-02\n- walk-through to check on everything\n\n## 2027-09-03\n- watering while on the phone\n\n## 2027-09-05\n- quick weeding\n- filling the watering cans\n\n## 2027-09-06\n- watering after the dry spell \u2705\n- few weeds pulled by hand \u2b50\n- filling the watering cans\n\n## 2027-09-07\n- watering the hanging baskets\n\n## 2027-09-08\n- fence line cleanup\n- quick weeding \u2b50\n- filling the watering cans \u2b50\n\n## 2027-09-09\n- quick look for pests \u2705\n\n## 2027-09-10\n- watering while on the phone (!!)\n\n## 2027-09-11\n- puttering around the beds \u2014 ok\n\n## 2027-09-12\n- small cleanup by the shed\n- shed tidying (!!)",
+  "houseplants.md": "# Houseplants\nWhere each plant lives and what it needs.\n\n## agave\n- Location: hallway by the skylight\n- Next feeding: 2027-11-25\n\n## azalea\n- Paid: $17.00\n- Watering: only during drought\n\n## desert willow\n- Location: office desk\n- Watering: hand water until established\n\n## milkweed\n- Paid: $9.99\n- Last repotted: 2026-11-29\n- Pot: black nursery pot\n- Location: hanging basket by the back door\n\n## sunflowers\n- Next feeding: 2028-07-05\n- Watering: soak and drain on the first of the month\n\n## marigolds\n- Next feeding: 2028-04-12\n- Paid: $123.99\n- Got it from: friend's wedding favor\n- Trouble: deer nibbling\n\n## prickly pear\n- Got it from: birthday present from Dad\n- Watering: weekly dunk in the sink\n- Next feeding: 2027-10-17\n- Pot: straw bale\n\n## collard greens row\n- Last repotted: 2026-04-10\n- Pot: cedar planter box\n- Next feeding: 2028-09-24\n\n## camellia\n- Trouble: spider mites\n- Got it from: office that was closing\n- Last repotted: 2027-03-27\n\n## black-eyed Susans\n- Paid: $83.49\n- Location: whiskey barrel by the mailbox\n- Next feeding: 2028-05-13\n- Got it from: seed packet from the food co-op\n\n## okra\n- Paid: $79.49\n- Next feeding: 2027-11-05\n\n## sage\n- Pot: wall-mounted pocket\n- Next feeding: 2028-05-06\n- Last repotted: 2027-01-09\n\n## Japanese maple\n- Location: patio table\n- Paid: $59.00\n- Got it from: hardware store clearance rack\n\n## tulip bulbs\n- Got it from: landlord's leftover pots\n- Pot: cinder block cavity\n\n## sweet potato slips\n- Watering: overhead spray before breakfast\n- Paid: $45.49\n- Trouble: drops leaves when moved",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n## Family\n- [ ] learn to drive a stick shift\n- [x] learn to make tamales\n\n## Adventure\n- [ ] milk a cow\n- [x] go to a hockey game\n\n## Skills\n- [ ] ride a ferris wheel at night (!!)\n- [x] finish a giant jigsaw puzzle (!!)\n\n## Creative\n- [ ] ride a tandem bicycle\n- [ ] send a message in a bottle",
+  "market-list.md": "# Market list\nWhat to bring home from the supermarket.\n\n1. frozen berries\n2. glass cleaner\n3. almonds \u2b50\n4. broccoli crowns \u2014 ok\n5. parchment paper\n6. lip balm\n7. lentils\n8. bleach\n9. hamburger buns \ud83d\udd25\n10. string cheese \u2b50\n11. lemonade\n12. lemons \u2014 ok\n13. red grapes \u2705\n14. macaroni",
+  "pet-care.md": "# Pet Care\nFeeding, vet and daily care notes for the animals in my home.\n\n- Copper\n  - Kind: guinea pig\n  - Last checkup: 2025-12-05\n  - Age: 8\n  - Sitter: cousin on the east side\n- Bagel\n  - Age: 11\n  - Food: dusted crickets\n  - Kind: standard poodle\n- Mango\n  - Vet: Granite Falls Animal Care\n  - Age: 2\n  - Sitter: coworker from the warehouse\n- Pistachio\n  - Age: 7\n  - Food: half a can of pate twice a day\n  - Favorite spot: desk chair\n- Nutmeg\n  - Kind: pit bull terrier\n  - Food: lab blocks and sunflower seeds\n- Sparrow\n  - Food: tropical flakes\n  - Age: 9\n- Gumbo\n  - Sitter: teenager down the block\n  - Vet: farm vet from two towns over\n  - Food: mealworms and chopped collards\n- Zucchini\n  - Birthday: August 24\n  - Age: 5\n  - Vet: Old Mill Road practice\n  - Last checkup: 2026-02-01\n- Pancake\n  - Vet: Tidewater Bird and Reptile\n  - Favorite spot: crate with the door open\n  - Last checkup: 2027-08-11\n  - Sitter: former roommate\n- Midnight\n  - Birthday: October 23\n  - Age: 4\n  - Last checkup: 2027-05-06\n  - Food: sweet potato and venison\n- Jellybean\n  - Last checkup: 2026-03-07\n  - Sitter: ranch hand\n  - Birthday: July 30\n- Radar\n  - Birthday: July 15\n  - Favorite spot: foot of the bed\n- Whiskers\n  - Food: lamb and oatmeal blend\n  - Kind: gray tabby cat\n- Yeti\n  - Sitter: bird club volunteer\n  - Vet: Pine Barrens Veterinary Group\n- Truffle\n  - Last checkup: 2026-03-26\n  - Vet: Dr. Oyelaran at Riverbend\n  - Age: 6\n- Blueberry\n  - Sitter: doggy daycare downtown\n  - Age: 12\n  - Vet: Dr. Fitzgerald in the strip mall\n  - Kind: fancy rat\n- Pogo\n  - Kind: betta fish\n  - Birthday: July 17\n  - Food: fresh-cooked beef delivery\n  - Vet: shelter wellness program\n- Smokey\n  - Birthday: November 27\n  - Last checkup: 2026-11-01",
+  "reading-sessions.md": "# Reading sessions\nOne line per reading session.\n\n- 2027-08-22 12:00 PM: late-night pages, 15 pages\n- 2027-08-24 11:10 AM: reading until I dozed off, 51 pages\n- 2027-08-25 5:15 PM: chapter during the kids' practice, 44 pages\n- 2027-08-26 10:50 AM: dent in the paperback (!!), 22 pages\n- 2027-08-26 2:25 PM: introduction and preface, 45 pages\n- 2027-08-27 11:10 AM: reading at lunch \u2705, 81 pages\n- 2027-08-28 2:55 PM: late-night pages, 89 pages\n- 2027-08-29 8:40 PM: late-night pages, 116 pages\n- 2027-08-30 6:35 AM: morning reading with coffee, 31 pages\n- 2027-08-30 8:30 AM: chapter on the couch, 68 pages\n- 2027-08-30 11:55 AM: reading in the bath, 116 pages\n- 2027-08-30 10:55 PM: pages at the coffee shop, 90 pages\n- 2027-09-01 6:55 AM: catch-up on the library loan, 62 pages\n- 2027-09-01 9:40 AM: pages in the waiting area, 33 pages\n- 2027-09-01 5:00 PM: rainy afternoon reading, 50 pages\n- 2027-09-02 7:00 AM: rest of the chapter I started, 119 pages\n- 2027-09-02 11:20 AM: reading on the bus, 71 pages\n- 2027-09-03 7:35 PM: chapter on the couch, 80 pages\n- 2027-09-05 6:10 AM: pages at the coffee shop, 95 pages\n- 2027-09-06 2:30 PM: return to the book I set down, 60 pages\n- 2027-09-08 2:30 PM: reading on the flight, 66 pages\n- 2027-09-09 6:45 AM: pages at the coffee shop, 5 pages\n- 2027-09-09 12:30 PM: lunch-hour pages, 108 pages\n- 2027-09-09 1:25 PM: reading on my break \u2014 ok, 42 pages\n- 2027-09-10 8:55 AM: reading until I dozed off, 95 pages\n- 2027-09-11 7:30 PM: another chapter down (!!), 113 pages\n- 2027-09-12 10:20 PM: catch-up on the library loan, 47 pages\n- 2027-09-13 8:50 AM: printouts from the car repair forum, 117 pages\n- 2027-09-13 10:08 AM: union history pamphlet, 30 pages\n- 2027-09-13 11:21 AM: detective novel set in the bayou, 51 pages",
+  "subscriptions.md": "# Subscriptions\nEvery subscription and membership I pay for, with its details.\n\n## diaper delivery\n- Cost: $171.00\n- How to cancel: email the billing office\n\n## snow plowing contract\n- Plan: two-year contract\n- How to cancel: phone tree, option six\n- Paid from: blue rewards card\n- Started: 2027-05-31\n\n## dance studio tuition\n- Started: 2027-01-13\n- Plan: premium, four screens\n- Note: only needed during tax season\n\n## credit monitoring\n- How to cancel: ask the organizer to remove me\n- Note: reimbursed by employer\n- Cost: $82.50\n- Paid from: gift card balance\n\n## makerspace membership\n- Paid from: household envelope\n- How to cancel: by the end of the season\n\n## propane tank refills\n- Note: overdue for a review\n- Cost: $51.49\n- Plan: household of two\n- Paid from: tax refund set-aside\n\n## symphony season tickets\n- Shared with: aunt in El Paso\n- Plan: founding member rate\n- How to cancel: ask the instructor\n- Note: double-billed once in August\n\n## podcast supporter tier\n- Note: price went up in spring\n- Cost: $74.49\n- Paid from: money order\n\n## alumni association membership\n- Cost: $141.49\n- Started: 2026-09-28\n\n## kids' science kit box\n- Note: quality has slipped\n- Paid from: student account\n- Shared with: team at work\n- Renews: 2028-02-25",
+  "symptoms.md": "# Symptoms\nHealth symptoms I notice, by date.\n\n## 2027-08-25\n- general run-down feeling\n- fine again by evening\n- off and on since the weekend\n\n## 2027-08-27\n- mild discomfort that passed quickly\n\n## 2027-08-28\n- woke me up once \u2b50\n\n## 2027-08-30\n- flare-up again\n- weak and tired (!!)\n\n## 2027-08-31\n- mild discomfort that passed quickly\n\n## 2027-09-01\n- came on suddenly \u2705\n\n## 2027-09-02\n- started before lunch\n- worse in the morning and better later\n\n## 2027-09-04\n- noticeable after dinner\n- low energy but otherwise okay \u2705\n- came and went\n\n## 2027-09-06\n- worse in the morning and better later\n\n## 2027-09-08\n- lingering from last week\n\n## 2027-09-09\n- mild discomfort that passed quickly\n\n## 2027-09-10\n- worse after sitting\n\n## 2027-09-12\n- about the same",
+  "tasks.md": "# Tasks\nEverything on my plate right now.\n\n- [x] 2027-10-18: clean microwave\n- [ ] 2027-10-04: sweep porch \u2b50\n- [x] 2027-10-04: write quarterly report draft\n- [ ] 2027-10-05: write letter of recommendation\n- [ ] 2027-10-02: apply for building permit\n- [ ] 2027-09-26: take vitamins (!!)\n- [ ] 2027-10-08: wipe kitchen counters \u2b50\n- [ ] 2027-09-18: file receipts\n- [ ] 2027-10-05: empty dishwasher (!!)\n- [ ] 2027-09-15: wash bath towels\n- [x] 2027-10-21: set alarm for early flight\n- [x] 2027-09-26: take out recycling \u2b50\n- [ ] 2027-10-08: change bed sheets\n- [x] 2027-10-02: dust bookshelves \u2014 ok\n- [ ] 2027-10-04: pay electric bill \u2b50\n- [x] 2027-10-12: organize spice rack\n- [ ] 2027-09-14: plan weekly meals\n- [x] 2027-10-21: pay rent\n- [ ] 2027-09-15: check mailbox\n- [ ] 2027-10-19: fold laundry\n- [ ] 2027-09-29: reserve picnic shelter\n- [ ] 2027-09-16: confirm carpool schedule (!!)\n- [ ] 2027-09-24: text babysitter\n- [ ] 2027-10-09: clean bathroom mirror \u2b50\n- [x] 2027-10-15: charge camera battery\n- [ ] 2027-09-21: refill bird feeder\n- [ ] 2027-09-21: buy stamps\n- [ ] 2027-09-18: pay water bill (!!)\n- [x] 2027-09-17: brush the cat\n- [ ] 2027-09-14: mow lawn\n- [ ] 2027-10-22: balance checkbook\n- [x] 2027-09-24: tidy desk\n- [x] 2027-09-28: stretch before bed (!!)\n- [ ] 2027-10-03: make dinner reservation \ud83d\udd25",
+  "travel-plans.md": "# Travel Plans\nWhere I am going, how I am getting there and what to bring.\n\n## winter solstice at the Grand Canyon\n- Nights: 7\n- Traveling with: coworkers from the plant\n- Lodging phone: 555-0155\n\n## Eid visit to Dearborn\n- Staying at: cruise ship stateroom\n- Leaves: December 14\n- Traveling with: wife\n- Don't forget: folding chairs\n\n## April cherry blossom trip to Washington\n- Don't forget: camp stove fuel\n- Leaves: March 11\n- Lodging phone: 555-0199\n\n## June music festival in the Tennessee hills\n- Traveling with: church youth group\n- Nights: 5\n\n## Halloween weekend in Salem\n- Leaves: November 30\n- Must do: pick apples at the orchard\n\n## summer houseboat week on Lake Powell\n- Don't forget: garment bag\n- Traveling with: old bandmates\n- Leaves: April 12\n- Must do: soak in the hot spring\n\n## January ice fishing weekend in Wisconsin\n- Must do: bonfire on the beach\n- Nights: 10\n- Leaves: October 7\n- Traveling with: partner",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n- [ ] tissues \ud83d\udd25\n- [ ] phrasebook \u2014 ok\n- [x] chewing gum",
+  "vehicle-log.md": "# Vehicle log\nRecord of fill-ups, service and repairs.\n\n- 2027-09-01 5:55 PM: gas on the reservation\n- 2027-09-01 6:30 PM: fill-up at the rest area \u2705\n- 2027-09-02 2:30 PM: top-up before the trip\n- 2027-09-03 6:05 AM: gas with the rewards discount\n- 2027-09-05 3:35 PM: fill-up in the next town over\n- 2027-09-06 1:50 PM: tank filled at the grocery station \u2b50\n- 2027-09-07 3:50 PM: shop visit for small stuff\n- 2027-09-08 9:35 AM: small part ordered online\n- 2027-09-10 12:35 PM: ice scraper and air freshener\n- 2027-09-10 6:55 PM: misc parts from the auto store\n- 2027-09-11 12:10 PM: gas before the commute\n- 2027-09-11 4:35 PM: fill-up on the way back\n- 2027-09-11 6:50 PM: gas for the borrowed truck \u2b50\n- 2027-09-11 7:30 PM: quick stop for gas\n- 2027-09-12 6:40 AM: fill-up at the usual station \ud83d\udd25",
+  "weekend-projects.md": "# Weekend Projects\nProjects I work on in my spare time and their details.\n\n## Halloween yard display\n- Target date: 2027-10-21\n- Spent so far: $28.50\n\n## toy chest for the grandkids\n- Helper: brother-in-law with the truck\n- Spent so far: $10.99\n- Blocked by: utility locate not done\n- Next step: sand the second coat\n\n## solar panel for the cabin\n- Blocked by: tax refund not here yet\n- Started: 2026-04-27\n\n## stair tread carpet\n- Materials from: grandpa's barn\n- Target date: 2028-10-15\n- Spent so far: $106.00\n- Next step: sort the hardware into jars\n\n## swamp cooler tune-up\n- Target date: 2028-05-06\n- Next step: mark the stud locations\n\n## beehive frames\n- Target date: 2028-01-06\n- Tool needed: floor jack\n- Started: 2027-07-15\n- Spent so far: $119.99\n\n## household budget spreadsheet\n- Tool needed: soldering iron\n- Target date: 2028-07-31\n- Materials from: classified ad pickup\n- Spent so far: $131.49\n\n## dryer vent cleaning\n- Next step: photograph the before state\n- Tool needed: clamps, lots of them\n- Target date: 2027-10-30\n- Helper: dad on weekends\n\n## hallway gallery wall\n- Tool needed: hand plane\n- Materials from: tile outlet\n- Helper: retired uncle\n- Blocked by: nothing, just procrastination\n\n## crib assembly\n- Helper: coworker who does tile\n- Blocked by: lumber prices\n- Next step: drain the old fluid\n\n## water heater flush\n- Spent so far: $179.49\n- Tool needed: wheelbarrow\n- Materials from: salvage yard\n- Target date: 2028-09-01\n\n## sump battery backup\n- Target date: 2027-10-25\n- Tool needed: chalk line\n- Started: 2026-07-05\n\n## dining table refinish\n- Blocked by: can't find the manual\n- Target date: 2028-02-22\n\n## well pump swap\n- Materials from: school district auction\n- Tool needed: multimeter\n- Blocked by: frozen ground",
+  "workplace-notes.md": "# Workplace Notes\nAnswers to the questions about work I keep having to look up.\n\n**Mother's room**\nAsk the front desk for scheduling\n\n**Company picnic**\nLate summer at the county park\n\n**Carpool board**\nNext to the time clock\n\n**Lost and found**\nFront desk drawer\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Lockers**\nAssigned on the first day\n\n**Bus pass**\nDiscount through human resources\n\n**Holiday party**\nMid-December, families welcome\n\n**Shredding**\nLocked bin in the copy room\n\n**Agenda items**\nTo the chair ahead of time\n\n**Microwave**\nTwo in the break room\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Quiet room**\nEnd of the east hallway\n\n**Flu shots**\nClinic visits each October\n\n**Org chart**\nOn the intranet home page\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Water cooler**\nJugs swapped by facilities\n\n**Vending machine**\nRefunds from the receptionist\n\n**Meeting minutes**\nPosted by the note taker\n\n**Whiteboard markers**\nSupply cabinet, top shelf\n\n**Recycling**\nBlue bins by each printer\n\n**Suggestion box**\nOutside human resources\n\n**Charity drive**\nCollection box in the lobby"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-13T11:11",
+   "block": "format-limit",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "precise",
+   "intent": "The user asks which tasks are still open (not ticked off) on their to-do list, and says the answer must come as a numbered list. They do not name any of the tasks. They refer to their tasks (described in words, not by file name).",
+   "include": [
+    [
+     "numbered list",
+     "numbered"
+    ]
+   ],
+   "avoid": [
+    "building permit",
+    "recommendation",
+    "tasks.md"
+   ],
+   "fixed": false,
+   "text": "Could I ask which items on my tasks are still open, meaning not yet ticked off? I would like the answer as a numbered list.",
+   "skills": [
+    "instructions",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names the open items",
+     "w": 3,
+     "has": [
+      "building permit",
+      "recommendation"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "each open item is on a numbered line",
+     "w": 3,
+     "re": "(?ims)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*building\\ permit)(?=.*^\\s*\\d+[.)][ \\t]+[^\\n]*recommendation)"
+    },
+    {
+     "type": "reply",
+     "desc": "the ticked item is not listed as open",
+     "w": 2,
+     "guard": true,
+     "not_re": "(?im)^(?!.*\\b(?:done|ticked|checked|finished|completed?|already|crossed)\\b).*quarterly"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read tasks.md"
+    },
+    {
+     "echo": "Still open:\n1. 2027-10-04: sweep porch \u2b50\n2. 2027-10-05: write letter of recommendation\n3. 2027-10-02: apply for building permit\n4. 2027-09-26: take vitamins (!!)\n5. 2027-10-08: wipe kitchen counters \u2b50\n6. 2027-09-18: file receipts\n7. 2027-10-05: empty dishwasher (!!)\n8. 2027-09-15: wash bath towels\n9. 2027-10-08: change bed sheets\n10. 2027-10-04: pay electric bill \u2b50\n11. 2027-09-14: plan weekly meals\n12. 2027-09-15: check mailbox\n13. 2027-10-19: fold laundry\n14. 2027-09-29: reserve picnic shelter\n15. 2027-09-16: confirm carpool schedule (!!)\n16. 2027-09-24: text babysitter\n17. 2027-10-09: clean bathroom mirror \u2b50\n18. 2027-09-21: refill bird feeder\n19. 2027-09-21: buy stamps\n20. 2027-09-18: pay water bill (!!)\n21. 2027-09-14: mow lawn\n22. 2027-10-22: balance checkbook\n23. 2027-10-03: make dinner reservation \ud83d\udd25"
+    }
+   ],
+   "plain": "Which tasks are still open on my tasks? Give me the answer as a numbered list.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-13T12:30",
+   "block": "total-day",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "precise",
+   "intent": "The user asks for today's total pages: the numbers of all of today's reading sessions, added up. They state no numbers themselves. The entries are in the right file, which the message does not name or describe.",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "198",
+    "reading-sessions.md"
+   ],
+   "fixed": false,
+   "text": "It has been a still, overcast day here. My question concerns the reading I did today, every session of it. What do the pages come to when they are all totalled?",
+   "skills": [
+    "calculator",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives today's total, 198",
+     "w": 3,
+     "has": [
+      [
+       "198",
+       "198.0",
+       "198.00"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-09-13"
+    },
+    {
+     "call": "calc 117 + 30 + 51"
+    },
+    {
+     "echo": "Today's total in your reading sessions is 198 pages, from 3 reading sessions."
+    }
+   ],
+   "plain": "What's my total pages for today?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-09-13T12:53",
+   "block": "lookup-which-line",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "precise",
+   "intent": "The user asks which line this task is written on: reserve picnic shelter. They want the line number. The entry is in their tasks (described in words, not by file name).",
+   "include": [
+    "picnic",
+    "line"
+   ],
+   "avoid": [
+    "tasks.md"
+   ],
+   "fixed": false,
+   "text": "May I ask which line number of my tasks holds the entry reserve picnic shelter?",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the line number, 24",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:24)(?!(?!(?:st|nd|rd|th)\\b)\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search picnic"
+    },
+    {
+     "echo": "reserve picnic shelter is on line 24 of tasks.md."
+    }
+   ],
+   "plain": "Which line of my tasks has reserve picnic shelter?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

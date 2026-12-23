@@ -1,0 +1,81 @@
+{
+ "id": "m300-445",
+ "now": "2027-09-08T13:02",
+ "plan": {
+  "edition": 4,
+  "kind": "convert",
+  "units": {
+   "log": "grams",
+   "asked": "kilograms",
+   "per": 1000
+  },
+  "person": "a retired teacher in a market town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "blackberry-picking.md": "# Blackberry picking\nI weigh what I pick along the old mill path in Ludlow before it goes in the freezer.\n\n- 2027-08-23: Picked 320 grams of blackberries by the mill gate.\n- 2027-08-25: Picked 475 grams of blackberries behind the old pump house.\n- 2027-08-26: Saw a kingfisher from the footbridge.\n- 2027-08-28: Picked 280 grams of blackberries by the stile.\n- 2027-08-31: Picked 510 grams of blackberries from the hedge past the bend.\n- 2027-09-02: Stopped to chat with Gwen on the bridge.\n- 2027-09-04: Picked 415 grams of blackberries on the sunny side of the path.\n- 2027-09-07: Picked 500 grams of blackberries by the mill wall.",
+  "school-reunion.md": "# School reunion\nThese are my reminders for the reunion at the school where I used to teach.\n\n- Ask Janet if she'd like to walk over from the market square together.\n- Find the photo of my last Year Six class in the blue album.\n- See if the old staffroom clock is still there.\n- Bring Gwen the lemon cake recipe I promised her."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-09-08T13:02",
+   "block": "units-convert",
+   "level": 2,
+   "text": "How many kilograms of blackberries have I picked so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 2.5 kilograms",
+     "w": 3,
+     "has": [
+      [
+       "2.5"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search blackberries"
+    },
+    {
+     "call": "calc (320 + 475 + 280 + 510 + 415 + 500) / 1000"
+    },
+    {
+     "echo": "2.5 kilograms so far."
+    }
+   ]
+  }
+ ]
+}

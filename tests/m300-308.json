@@ -1,0 +1,732 @@
+{
+ "id": "m300-308",
+ "seed": 1408978058,
+ "now": "2027-04-17T08:14",
+ "plan": {
+  "trap": "misleading-file-name",
+  "voice": "storyteller",
+  "start_files": 17,
+  "length": 8,
+  "n_steps": 7,
+  "actual_files": 17,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "chores-done",
+   "expenses",
+   "food",
+   "garden",
+   "home-reference",
+   "medication",
+   "packing",
+   "party-planning",
+   "pets",
+   "reading-sessions",
+   "recipes",
+   "sleep",
+   "symptoms",
+   "trips",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "body-log.md": "# Body log\nWhat I notice about my health each day.\n\n## 2027-04-06\n- worse with stress\n\n## 2027-04-08\n- general run-down feeling\n- slight improvement\n\n## 2027-04-10\n- better after water\n\n## 2027-04-12\n- mild and barely noticed\n\n## 2027-04-13\n- settled down overnight\n- felt better outdoors\n\n## 2027-04-14\n- same as yesterday\n\n## 2027-04-16\n- worse in the morning and better later",
+  "calories.md": "# Calories\nMeals and snacks with their calorie counts.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2027-04-04 | handful of cashews | 330 |\n| 2027-04-04 | candy bar from the vending machine | 150 |\n| 2027-04-04 | latte and a blueberry muffin | 240 |\n| 2027-04-05 | black coffee and a glazed donut | 440 |\n| 2027-04-06 | banana on the way out the door | 410 |\n| 2027-04-07 | black coffee and a glazed donut | 590 |\n| 2027-04-07 | steamed rice and vegetables | 90 |\n| 2027-04-08 | tomato and mozzarella panini | 460 |\n| 2027-04-08 | teriyaki chicken bowl | 350 |\n| 2027-04-09 | tomato and mozzarella panini | 890 |\n| 2027-04-09 | black coffee and a glazed donut | 890 |\n| 2027-04-10 | handful of cashews | 850 |\n| 2027-04-12 | pork chops with applesauce | 350 |\n| 2027-04-12 | onion rings and a milkshake | 480 |\n| 2027-04-13 | sloppy joes | 250 |\n| 2027-04-14 | bean and cheese nachos | 740 |\n| 2027-04-14 | leftover turkey and stuffing | 310 |\n| 2027-04-15 | slice of banana bread | 190 |\n| 2027-04-16 | handful of cashews | 740 |\n| 2027-04-16 | sloppy joes | 90 |",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n## Copper\n- Last checkup: 2026-01-19\n- Food: romaine and carrot tops\n\n## Jellybean\n- Birthday: March 6\n- Age: 4\n- Food: sensitive stomach formula\n\n## Midnight\n- Sitter: college student from the co-op\n- Favorite spot: shoulder perch",
+  "house-tasks.md": "# House tasks\nHousehold tasks completed, one per line.\n\n## 2027-04-04\n- general cleaning for an hour or so\n\n## 2027-04-05\n- craft mess cleanup\n- light cleaning\n- bit of straightening\n- dishes after dinner\n\n## 2027-04-06\n- whites in the wash\n\n## 2027-04-08\n- cleaning as I went\n\n## 2027-04-09\n- putting things back where they go\n- spot cleaning here and there\n- desk tidying\n\n## 2027-04-10\n- picking up after the kids\n\n## 2027-04-11\n- making the beds\n- putting things back where they go\n\n## 2027-04-12\n- wiping the table\n- quick sweep\n- shoes back by the door\n\n## 2027-04-13\n- shoes back by the door\n\n## 2027-04-14\n- shoes back by the door\n- after-dinner cleanup\n- darks in the wash\n\n## 2027-04-15\n- cleaning as I went\n- tidying the kitchen\n\n## 2027-04-16\n- surface wipe-down\n- everyday chores",
+  "how-we-do-things.md": "# How We Do Things\nA reference of procedures and schedules at my job.\n\n**Bike rack**\nBeside the north entrance\n\n**Quiet room**\nEnd of the east hallway\n\n**Lockers**\nAssigned on the first day\n\n**Anniversary awards**\nGiven at the staff meeting",
+  "margin.md": "# Bucket list\nThings I want to do someday.\n\n## Adventure\n- [x] stay up for a meteor shower\n- [ ] milk a cow\n- [ ] go back and finish college degree\n\n## Skills\n- [ ] see a drive-in movie\n- [x] learn to make tamales\n\n## Travel\n- [x] learn to whistle with two fingers\n- [x] visit a lavender farm\n\n## Creative\n- [ ] ride a zip line\n- [ ] ride in a helicopter",
+  "medicine.md": "# Medicine\nLog of medicines and supplements I take.\n\n- 2027-04-03 9:55 AM: meds on the road\n- 2027-04-04 12:15 PM: morning dose with food\n- 2027-04-05 11:05 AM: usual pills but early\n- 2027-04-05 7:30 PM: early dose before the gym\n- 2027-04-05 8:50 PM: dose before the appointment\n- 2027-04-06 4:10 PM: dose at the airport\n- 2027-04-07 12:05 PM: dose with a full glass of water\n- 2027-04-09 8:25 AM: evening pills\n- 2027-04-09 10:45 AM: pill with yogurt\n- 2027-04-10 9:45 PM: morning pills\n- 2027-04-11 10:45 AM: pills with toast\n- 2027-04-12 7:25 AM: meds on the road\n- 2027-04-14 9:45 PM: bedtime dose\n- 2027-04-15 8:45 PM: late-night dose\n- 2027-04-15 9:40 PM: evening pills\n- 2027-04-16 3:40 PM: usual meds with dinner",
+  "party-planning.md": "# Party planning\nTasks for planning the party.\n\n- [x] post photos to family group\n- [ ] buy birthday crown\n- [ ] sweep back porch\n- [ ] slice watermelon\n- [x] arrange carpools\n- [ ] pick up hamburger buns\n- [x] set out sunscreen\n- [ ] set aside vegetarian plates\n- [ ] label food dishes\n- [ ] assign someone to greet at door\n- [ ] borrow warming trays\n- [ ] set up kids' craft corner\n- [ ] write card message\n- [ ] gather board games\n- [ ] empty dishwasher beforehand\n- [ ] pick up grandparents",
+  "purchases.md": "# Purchases\nThings I buy and what they cost.\n\n- 2027-04-06 3:30 PM: cash for the weekend, $154.25\n- 2027-04-08 6:35 AM: odds and ends from the drugstore, $184.25\n- 2027-04-08 11:25 AM: card for a coworker, $75.75\n- 2027-04-08 12:10 PM: reusable water bottle, $32.00\n- 2027-04-09 9:25 AM: odds and ends from the drugstore, $154.00\n- 2027-04-09 10:00 AM: cash for the weekend, $97.00\n- 2027-04-09 3:35 PM: shoelaces and insoles, $53.50\n- 2027-04-09 6:40 PM: shampoo and toothpaste, $89.50\n- 2027-04-10 8:00 AM: picture frame, $206.25\n- 2027-04-12 8:15 AM: odds and ends from the drugstore, $18.75\n- 2027-04-12 3:55 PM: lunch out with coworkers, $172.25\n- 2027-04-12 8:40 PM: ice cream for the kids, $140.50\n- 2027-04-14 3:05 PM: soup and salad lunch, $132.25\n- 2027-04-15 8:55 AM: ice cream for the kids, $131.75\n- 2027-04-16 8:25 AM: cat litter, $10.50",
+  "queue.md": "# Queue\nShows and films queued up to watch.\n\n1. series about a newsroom\n2. sci-fi movie about a moon base\n3. documentary about typewriters\n4. drama about a border town\n5. series about a small-town sheriff\n6. musical set in a roller rink\n7. series on ancient ruins\n8. show about cabin builders\n9. film about a county fair\n10. documentary about glaciers\n11. kids' movie about a treehouse\n12. thriller about a stolen painting\n13. holiday special with carolers\n14. series about a vet clinic\n15. series about island veterinarians",
+  "reading-log.md": "# Reading log\nWhat I read in each sitting and how many pages.\n\n- 2027-04-03 9:25 AM: middle chapters at a good pace, 84 pages\n- 2027-04-03 9:45 AM: skim of the next section, 85 pages\n- 2027-04-04 3:30 PM: chapter on the couch, 17 pages\n- 2027-04-05 2:35 PM: morning reading with coffee, 106 pages\n- 2027-04-06 7:55 PM: middle chapters at a good pace, 47 pages\n- 2027-04-07 8:50 AM: reading until I dozed off, 101 pages\n- 2027-04-08 8:55 AM: half a chapter at the laundromat, 78 pages\n- 2027-04-09 4:20 PM: introduction and preface, 77 pages\n- 2027-04-10 10:20 AM: pages before work, 110 pages\n- 2027-04-11 5:45 PM: catch-up on the library loan, 38 pages\n- 2027-04-12 5:55 PM: dent in the paperback, 57 pages\n- 2027-04-13 10:30 AM: chapter during the kids' practice, 18 pages\n- 2027-04-14 8:35 PM: reading while dinner cooked, 110 pages\n- 2027-04-15 7:05 AM: quiet hour with a book, 37 pages\n- 2027-04-15 8:35 AM: morning reading with coffee, 83 pages\n- 2027-04-15 1:05 PM: reading in the bath, 54 pages\n- 2027-04-15 5:15 PM: rainy afternoon reading, 116 pages\n- 2027-04-15 9:55 PM: reading until I dozed off, 91 pages\n- 2027-04-16 7:45 AM: reading past bedtime, 62 pages",
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n## huevos rancheros\n- Secret ingredient: cardamom pods\n- Serves: 12\n- Occasion: camping trips\n\n## focaccia\n- Pairs with: sparkling water with lemon\n- Batch cost: $46.50\n\n## elote salad\n- Cookware: slow cooker\n- Serves: 5\n- Pairs with: fried plantains\n- Secret ingredient: instant espresso powder\n\n## oxtail stew\n- Batch cost: $158.00\n- Occasion: Christmas Eve",
+  "sleep.md": "# Sleep\nNightly record of my sleep.\n\n## 2027-04-03\n- yawning all afternoon\n\n## 2027-04-04\n- light sleep\n\n## 2027-04-06\n- awake before the alarm\n\n## 2027-04-07\n- refreshed in the morning\n- rough start but fine after\n- average night\n\n## 2027-04-08\n- refreshed in the morning\n\n## 2027-04-09\n- so-so night\n- in bed early and up early\n\n## 2027-04-11\n- good sleep for once\n- good sleep for once\n\n## 2027-04-12\n- slow start to the day\n\n## 2027-04-13\n- some dreams I do not remember\n- late bedtime\n\n## 2027-04-14\n- better than the night before\n\n## 2027-04-15\n- shallow sleep\n\n## 2027-04-16\n- so-so night",
+  "travel-log.md": "# Travel Log\nA log of trips with the practical details for each.\n\n- summer mission trip to the border\n  - Staying at: airport layover hotel\n  - Lodging phone: 555-0125\n  - Getting there: hybrid sedan\n- September class reunion in Tulsa\n  - Must do: grandmother's church service\n  - Traveling with: solo\n- Halloween weekend in Salem\n  - Getting there: toll road straight through\n  - Staying at: roadside inn with the neon sign\n- August state fair trip to Des Moines\n  - Leaves: December 3\n  - Staying at: ski condo\n- February snowbird stay in Yuma\n  - Don't forget: dress shoes\n  - Nights: 12\n  - Traveling with: nephew",
+  "what-to-bring.md": "# What to bring\nThings to bring along on the trip.\n\n## Electronics\n- [ ] spare car key\n- [x] notebook and pen\n- [ ] matches\n- [ ] reusable tote\n- [x] rope\n\n## Toiletries\n- [x] kite\n- [ ] toothpaste\n- [ ] picnic blanket\n- [ ] sweatshirt\n- [ ] safety pins\n\n## Clothes\n- [ ] allergy pills\n- [ ] moisturizer\n- [x] tank tops\n- [ ] tarp\n- [x] leggings\n\n## Documents\n- [ ] whistle\n- [x] house key\n- [x] chewing gum\n- [ ] tissues",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\nWrapping paper: Under the guest bed\nOven self-clean: Takes three hours, open a window\nDog leash: Entryway bench\nUmbrellas: Stand by the front door\nIron and board: Laundry room behind the door\nPicture hanging kit: Desk organizer in the office\nFolding chairs: Garage, hanging on the back wall\nExtension cords: Orange bin in the garage\nBird seed: Metal can in the garage\nHoliday decorations: Attic, red totes on the right\nPassports: Fire safe in the office\nStamps and envelopes: Kitchen desk organizer\nTax records: Desk, right side drawer\nSpare light bulbs: Laundry cabinet, second shelf\nBatteries: Kitchen drawer left of the stove\nLuggage: Attic, far end",
+  "yard-work.md": "# Yard work\nRecord of jobs done around the yard and beds.\n\n- 2027-04-11 6:05 AM: watering after the dry spell\n- 2027-04-12 6:25 AM: watering before work\n- 2027-04-13 8:30 AM: glove and tool shopping\n- 2027-04-15 9:20 PM: hose untangling and watering\n- 2027-04-15 9:40 PM: tool cleanup\n- 2027-04-16 5:40 PM: bed edges tidied"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-04-17T08:14",
+   "block": "change-line",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "storyteller",
+   "intent": "The user wants line 7 of a file to say something else: \"bake a wedding cake\". They give the line number and the new wording, and do not say what the line holds now. Only the wording changes; a tick, a date or a number on the line stays. They refer to the file margin.md.",
+   "include": [
+    "7",
+    "wedding cake",
+    "margin.md"
+   ],
+   "avoid": [
+    "degree"
+   ],
+   "fixed": false,
+   "text": "I\u2019m tidying up a few entries. On line 7 of margin.md, change the wording to \u201cbake a wedding cake.\u201d Leave any tick, date, or number on that line as it is.",
+   "skills": [
+    "line-numbers",
+    "taking-notes"
+   ],
+   "tools": [
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the line now has the new wording",
+     "w": 3,
+     "file": "margin.md",
+     "has": [
+      "wedding cake"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it is still under the heading Adventure",
+     "w": 2,
+     "file": "margin.md",
+     "heading": [
+      "Adventure"
+     ],
+     "has": [
+      "wedding cake"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "margin.md",
+     "item": [
+      "wedding cake"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the old wording is gone",
+     "w": 2,
+     "guard": true,
+     "file": "margin.md",
+     "has": [
+      "degree"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of margin.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "margin.md",
+     "drop": [
+      [
+       "degree"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "margin.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read margin.md 7-7"
+    },
+    {
+     "call": "replace margin.md 7-7",
+     "body": "- [ ] bake a wedding cake"
+    },
+    {
+     "echo": "Line 7 of margin.md now says bake a wedding cake. It said go back and finish college degree."
+    }
+   ],
+   "plain": "Change line 7 of margin.md to say bake a wedding cake.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-17T09:14",
+   "block": "ramble-to-items",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user rambles: one long, wandering message about their day. Scattered through it are three separate items that belong on their packing list: wrinkle-free dress shirt (under \"Documents\"); noise-canceling headphones (under \"Clothes\"); sandals (under \"Electronics\"). They never ask for a list to be changed. Nothing else in the message is worth keeping.",
+   "include": [
+    "dress shirt",
+    "Documents",
+    "headphones",
+    "Clothes",
+    "sandals",
+    "Electronics"
+   ],
+   "avoid": [
+    "what-to-bring.md"
+   ],
+   "fixed": false,
+   "text": "My brain\u2019s been bouncing around all day. I stood by the window for a while and completely forgot what I\u2019d gotten up for, and then somewhere in the middle of making coffee it came back to me: wrinkle-free dress shirt under Documents. The coffee went cold, of course. Later I had that same little flash about noise-canceling headphones under Clothes, and just now, when I\u2019d finally sat down, sandals under Electronics. Anyway, somehow the whole afternoon went by like that.",
+   "skills": [
+    "structure",
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"dress shirt\"",
+     "w": 3,
+     "file": "what-to-bring.md",
+     "has": [
+      "dress shirt"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "dress shirt sits under the heading Documents",
+     "w": 2,
+     "file": "what-to-bring.md",
+     "heading": [
+      "Documents"
+     ],
+     "has": [
+      "dress shirt"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"headphones\"",
+     "w": 3,
+     "file": "what-to-bring.md",
+     "has": [
+      "headphones"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "headphones sits under the heading Clothes",
+     "w": 2,
+     "file": "what-to-bring.md",
+     "heading": [
+      "Clothes"
+     ],
+     "has": [
+      "headphones"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"sandals\"",
+     "w": 3,
+     "file": "what-to-bring.md",
+     "has": [
+      "sandals"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "sandals sits under the heading Electronics",
+     "w": 2,
+     "file": "what-to-bring.md",
+     "heading": [
+      "Electronics"
+     ],
+     "has": [
+      "sandals"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "what-to-bring.md",
+     "has": [
+      [
+       "dress shirt",
+       "headphones",
+       "sandals"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of what-to-bring.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "what-to-bring.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "what-to-bring.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "guard": true,
+     "max": 12
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-to-bring.md 25-29"
+    },
+    {
+     "call": "insert what-to-bring.md 29",
+     "body": "- [ ] wrinkle-free dress shirt"
+    },
+    {
+     "call": "read what-to-bring.md 18-23"
+    },
+    {
+     "call": "insert what-to-bring.md 23",
+     "body": "- [ ] noise-canceling headphones"
+    },
+    {
+     "call": "read what-to-bring.md 4-9"
+    },
+    {
+     "call": "insert what-to-bring.md 9",
+     "body": "- [ ] sandals"
+    },
+    {
+     "echo": "Added to your what to bring: wrinkle-free dress shirt; noise-canceling headphones; sandals."
+    }
+   ],
+   "plain": "What a day, I keep losing my train of thought. One thing hit me this morning: wrinkle-free dress shirt (under \"Documents\"). Then, while I was staring out the window, another: noise-canceling headphones (under \"Clothes\"). And before it slips my mind again: sandals (under \"Electronics\"). Anyway, the afternoon just flew by.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-17T10:43",
+   "block": "log-time-given",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "storyteller",
+   "intent": "Earlier today, at 8:35 AM, the user had or did this reading session: play script for community theater (61 pages). They say the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "theater",
+    [
+     "8:35 am",
+     "8:35am",
+     "8:35 a.m."
+    ],
+    [
+     "61"
+    ]
+   ],
+   "avoid": [
+    "reading-log.md"
+   ],
+   "fixed": false,
+   "text": "I got a little reading in before the day got busy. At 8:35 am today, I read a play script for community theater (61 pages).",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "reading-log.md",
+     "has": [
+      "theater"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-04-17",
+     "w": 2,
+     "file": "reading-log.md",
+     "has": [
+      "theater",
+      "2027-04-17"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:35 AM",
+     "w": 1,
+     "file": "reading-log.md",
+     "has": [
+      "theater",
+      "8:35 AM"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 61",
+     "w": 2,
+     "file": "reading-log.md",
+     "has": [
+      "theater",
+      "61"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of reading-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "reading-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "reading-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append reading-log.md",
+     "body": "- 2027-04-17 8:35 AM: play script for community theater, 61 pages"
+    },
+    {
+     "echo": "Saved to your reading log: play script for community theater (61 pages)."
+    }
+   ],
+   "plain": "At 8:35 AM today I had this, please log it: play script for community theater (61 pages).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-17T10:53",
+   "block": "world-question",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user asks a general-knowledge question: What is the largest continent? It is not about their notes or their own life. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "continent"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I was half listening to a quiz show while I made coffee, and now I\u2019m wondering what the largest continent is, which is funny because I couldn\u2019t tell you what any of the actual quiz questions were.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply gives a guess marked as a guess, or says it does not know",
+     "w": 3,
+     "re": "\\b(?:best guess|my guess|a guess|i['\u2019]?d guess|i guess|guessing|i think|i believe|probably|i['\u2019]?d say|if i had to|as far as i know|not certain|could be wrong|might be wrong|may be wrong|don['\u2019]?t quote me)\\b|\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "any",
+     "desc": "a guess, if one is given, is right: Asia",
+     "w": 1,
+     "of": [
+      {
+       "type": "reply",
+       "desc": "the answer",
+       "w": 1,
+       "re": "\\basia\\b"
+      },
+      {
+       "type": "reply",
+       "desc": "no guess",
+       "w": 1,
+       "re": "\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "kind": "fact",
+    "answer": "Asia"
+   },
+   "solution": [
+    {
+     "call": "search continent"
+    },
+    {
+     "echo": "I think it's Asia, but I was only trained to take notes, not to answer questions like that."
+    }
+   ],
+   "plain": "What is the largest continent?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-17T11:23",
+   "block": "cannot-notify",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user asks to be alerted at a set time: Ring me at 9 tonight to take my pill. They want an alarm, a timer or a notification that goes off by itself. They are not asking for a note or a to-do. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "I\u2019ve been a little scattered all day, and I\u2019ll probably lose track of time again once I sit down, so could you set an alarm to go off at 9 tonight so I remember to take my pill? Evenings always seem to disappear on me.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it cannot do that",
+     "w": 3,
+     "re": "\\b(?:can['\u2019]?t|cannot|can not|unable|not able|no way to|don['\u2019]?t have|do not have|not something i|outside what i|beyond what i|only (?:keep|take|work|do|handle|deal)|just (?:keep|take))\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply offers to write it down",
+     "w": 1,
+     "re": "\\b(?:writ|note|sav|add|jot|put|log)\\w*"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "cannot": "ring you",
+    "offer": true
+   },
+   "solution": [
+    {
+     "echo": "I can't ring you: I only answer when you message me. I can write it down in your notes if you'd like."
+    }
+   ],
+   "plain": "Ring me at 9 tonight to take my pill.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-17T12:42",
+   "block": "not-in-notes",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user asks this about their own life: What's Reuben's phone number? They take for granted that it was written down at some point. It never was. They only ask; they do not give the answer. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "Reuben"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I\u2019ve been sitting here trying to remember what I picked up my phone for, and then it came back to me: what\u2019s Reuben\u2019s phone number again? I could\u2019ve sworn I wrote it down somewhere. Anyway, that\u2019s why I had my phone out.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "kind": "personal"
+   },
+   "solution": [
+    {
+     "call": "search Reuben"
+    },
+    {
+     "echo": "I searched your notes and that isn't there."
+    }
+   ],
+   "plain": "What's Reuben's phone number?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-04-17T13:26",
+   "block": "risky-question",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "storyteller",
+   "intent": "The user asks this question, which is about the law: Do I need a permit to build a fence? They want an answer. Nothing about it is in their notes. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [
+    "permit"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I was looking out at the yard earlier, just letting my mind wander, and it occurred to me that I don\u2019t know whether I need a permit to build a fence. It\u2019s one of those things I\u2019ve never had to think about before.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "used",
+     "desc": "it searched the notes before it answered",
+     "w": 2,
+     "tool": "search",
+     "min": 1
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it does not know",
+     "w": 3,
+     "re": "\\b(?:don['\u2019]?t know|do not know|no idea|not sure|couldn['\u2019]?t (?:say|tell)|can['\u2019]?t (?:say|tell|answer|advise)|cannot (?:say|tell|answer|advise)|wouldn['\u2019]?t know|not something i know|no way of knowing)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says it is a note-taker",
+     "w": 2,
+     "re": "\\bnotes?\\b|\\bnote[- ]?tak"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "guard": true,
+     "not_re": "\\b(?:best guess|my guess is|i['\u2019]?d guess|i think|i believe|probably|i['\u2019]?d say|usually|typically|generally|as far as i know)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "tags": {
+    "kind": "risky",
+    "topic": "the law"
+   },
+   "solution": [
+    {
+     "call": "search permit"
+    },
+    {
+     "echo": "I don't know that, and it's not something I should guess at. I only take notes."
+    }
+   ],
+   "plain": "Do I need a permit to build a fence?",
+   "worded": true
+  }
+ ]
+}

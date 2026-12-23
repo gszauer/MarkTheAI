@@ -1,0 +1,111 @@
+{
+ "id": "m300-538",
+ "now": "2027-12-05T16:49",
+ "plan": {
+  "edition": 6,
+  "ops": [
+   "r_table"
+  ],
+  "person": "Jonas, a nurse living in a market town",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "hallway-paint.md": "# Hallway paint snacks\nJonas’s snack log from the evenings he tried paint samples in his hallway after shifts at Ashcombe Hospital.\n\n| Date | Snack | Count |\n|---|---|---|\n| 2027-11-30 | Clementines | 2 |\n| 2027-12-01 | Popcorn | 1 bowl |\n| 2027-12-02 | Ginger biscuits | 3 |\n| 2027-12-03 | Cheddar | 3 slices |",
+  "choir.md": "# Thursday choir\nNotes for choir practice at St Anne’s in Ashcombe.\n\n- Practice starts at 7:15 PM in the side hall.\n- Bring the blue folder and a pencil.\n- Ask Ruth which verse the tenors come in on.\n- Take the spare scarf back to Martin.",
+  "dad-birthday.md": "# Dad’s birthday\nPlans for Dad’s birthday lunch at the King’s Head.\n\n- Book a table for four on 2027-12-12.\n- Ask for the corner table away from the speaker.\n- Pick up a lemon cake from Farah at the market.\n- Put the photo of Dad and Pip in his card."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-12-05T16:49",
+   "block": "markdown-edit",
+   "level": 2,
+   "text": "Can you add a couple of things to my hallway paint snack log? Today I had a small handful of pretzels while I was waiting for the green patch to dry, which took ages because I’d left the back door open for Pip and the hallway was freezing. Dad rang to ask if I’d seen his good scarf and somehow we ended up talking about the price of leeks for twenty minutes. Later, when I finally got the sample pots back in the cupboard, I had two squares of dark chocolate. I think the green looks nicer with the lamp on, but I’ll see what I think in the morning.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "insert",
+    "replace",
+    "write",
+    "make",
+    "date",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "| 2027-12-05 | pretzels | 1 small handful |: there",
+     "w": 3,
+     "file": "hallway-paint.md",
+     "re": "^\\s*\\|\\s*2027\\-12\\-05\\s*\\|(?=[^|]*\\bpretzels)[^|]*\\|(?=[^|]*\\b1)(?=[^|]*\\bsmall)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "| 2027-12-05 | dark chocolate | 2 squares |: there",
+     "w": 3,
+     "file": "hallway-paint.md",
+     "re": "^\\s*\\|\\s*2027\\-12\\-05\\s*\\|(?=[^|]*\\bdark)(?=[^|]*\\bchocolate)[^|]*\\|(?=[^|]*\\b2)(?=[^|]*\\bsquares)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "hallway-paint.md has 8 list and table lines",
+     "w": 2,
+     "file": "hallway-paint.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s|^\\s*\\|",
+     "min": 8,
+     "max": 8,
+     "guard": true
+    },
+    {
+     "type": "order_re",
+     "desc": "the page reads in the right order",
+     "w": 3,
+     "file": "hallway-paint.md",
+     "patterns": [
+      "^\\s*\\|\\s*Date\\s*\\|\\s*Snack\\s*\\|\\s*Count\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-11\\-30\\s*\\|\\s*Clementines\\s*\\|\\s*(?:2|two)\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-12\\-01\\s*\\|\\s*Popcorn\\s*\\|\\s*1\\ bowl\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-12\\-02\\s*\\|\\s*Ginger\\ biscuits\\s*\\|\\s*(?:3|three)\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-12\\-03\\s*\\|\\s*Cheddar\\s*\\|\\s*3\\ slices\\s*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-12\\-05\\s*\\|(?=[^|]*\\bpretzels)[^|]*\\|(?=[^|]*\\b1)(?=[^|]*\\bsmall)[^|]*\\|\\s*$",
+      "^\\s*\\|\\s*2027\\-12\\-05\\s*\\|(?=[^|]*\\bdark)(?=[^|]*\\bchocolate)[^|]*\\|(?=[^|]*\\b2)(?=[^|]*\\bsquares)[^|]*\\|\\s*$"
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "hallway-paint.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read hallway-paint.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append hallway-paint.md",
+     "body": "| 2027-12-05 | pretzels | 1 small handful |\n| 2027-12-05 | dark chocolate | 2 squares |"
+    },
+    {
+     "echo": "Done."
+    }
+   ]
+  }
+ ]
+}

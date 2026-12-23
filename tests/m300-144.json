@@ -1,0 +1,623 @@
+{
+ "id": "m300-144",
+ "seed": 1227812519,
+ "now": "2026-05-01T11:20",
+ "plan": {
+  "trap": "none",
+  "voice": "rushed",
+  "start_files": 22,
+  "length": 120,
+  "n_steps": 5,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "car-log",
+   "errands",
+   "exercise",
+   "expenses",
+   "food",
+   "home-reference",
+   "learning-goals",
+   "music-practice",
+   "packing",
+   "plants",
+   "projects",
+   "reading-list",
+   "reading-sessions",
+   "running",
+   "subscriptions",
+   "symptoms",
+   "tech-setup",
+   "trips",
+   "watch-list",
+   "work-log",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-04-22 | few pages before sleep | 91 |\n| 2026-04-22 | slow going in a dense chapter | 24 |\n| 2026-04-23 | reading on the bus | 107 |\n| 2026-04-23 | pages at the coffee shop | 54 |\n| 2026-04-24 | weekend reading catch-up | 5 |\n| 2026-04-25 | catch-up on the library loan | 30 |\n| 2026-04-25 | reading past bedtime | 106 |\n| 2026-04-25 | start of a new book | 77 |\n| 2026-04-25 | reading in the hammock | 19 |\n| 2026-04-27 | reading until I dozed off | 15 |\n| 2026-04-29 | dent in the paperback | 51 |\n| 2026-04-29 | reading on the bus | 10 |\n| 2026-04-29 | pages at the coffee shop | 12 |\n| 2026-04-29 | chapter at the kitchen table | 83 |\n| 2026-04-29 | slow going in a dense chapter | 79 |\n| 2026-04-29 | start of a new book | 119 |\n| 2026-04-30 | another chapter down | 119 |",
+  "books.md": "# Books\nBooks to pick up next.\n\n1. guide to tide pools of California\n2. novel about a traveling circus\n3. memoir of growing up on a dairy farm\n4. novel set on a river barge\n5. book of logic puzzles\n6. book on writing better emails\n7. memoir of a line cook\n8. guide to canning tomatoes\n9. guide to composting at home\n10. cookbook of holiday cookies\n11. history of the blues\n12. thriller set on a cruise ship\n13. introduction to chess openings\n14. primer on the stock market\n15. history of the telephone\n16. book about coral reefs\n17. book on training for a triathlon",
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n1. ride a tandem bicycle\n2. write a letter to future self\n3. throw a surprise party\n4. visit a ghost town\n5. win a pie contest\n6. go tubing down a river\n7. ride in a helicopter\n8. ride a ferris wheel at night\n9. tour a state capitol\n10. see a geyser erupt\n11. pick apples at an orchard\n12. ride a zip line\n13. see a drive-in movie",
+  "car-costs.md": "# Car costs\nCosts of running the car, logged as they come.\n\n| Date | Car expense | Cost |\n|---|---|---|\n| 2026-04-29 | regular unleaded for a full tank | 570.50 |\n| 2026-04-29 | top-up before the trip | 36.50 |\n| 2026-04-30 | shop rags and hand cleaner | 804.50 |\n| 2026-04-30 | gas at the corner station | 578.50 |\n| 2026-04-30 | gas at the warehouse club | 757.50 |",
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n- 2026-02-06 7:05 AM: shepherd's pie, 820 cal\n- 2026-02-07 2:20 PM: snack-size bag of chips, 170 cal\n- 2026-02-08 6:35 AM: vanilla ice cream cone, 200 cal\n- 2026-02-08 7:45 AM: shepherd's pie, 840 cal\n- 2026-02-08 10:50 AM: key lime pie slice, 550 cal\n- 2026-02-08 11:50 AM: snack-size bag of chips, 150 cal\n- 2026-02-09 9:30 AM: sliced cucumbers with dill dip, 790 cal\n- 2026-02-09 9:55 AM: candy bar from the vending machine, 650 cal\n- 2026-02-09 4:15 PM: beef jerky on the road, 540 cal\n- 2026-02-11 8:55 AM: onion rings and a milkshake, 800 cal\n- 2026-02-13 6:35 AM: clementine and a cheese stick, 460 cal\n- 2026-02-13 8:40 AM: toast with jam, 760 cal\n- 2026-02-13 3:45 PM: sloppy joes, 460 cal\n- 2026-02-13 9:30 PM: sliced cucumbers with dill dip, 470 cal\n- 2026-02-15 1:45 PM: pork chops with applesauce, 780 cal\n- 2026-02-17 7:20 PM: leftover turkey and stuffing, 830 cal\n- 2026-02-18 6:20 PM: pretzels and a pear, 660 cal\n- 2026-02-20 8:30 AM: black coffee and a glazed donut, 790 cal\n- 2026-02-20 1:50 PM: baked potato with chives, 400 cal\n- 2026-02-20 10:00 PM: baked potato with chives, 530 cal\n- 2026-02-21 12:20 PM: tomato and mozzarella panini, 740 cal\n- 2026-02-22 1:55 PM: grilled chicken thighs with zucchini, 510 cal\n- 2026-02-23 3:10 PM: vanilla ice cream cone, 900 cal\n- 2026-02-24 3:40 PM: toast with jam, 850 cal\n- 2026-02-24 4:55 PM: sliced cucumbers with dill dip, 690 cal\n- 2026-02-25 8:35 AM: candy bar from the vending machine, 90 cal\n- 2026-02-25 11:15 AM: fried catfish with hush puppies, 650 cal\n- 2026-02-27 3:30 PM: latte and a blueberry muffin, 210 cal\n- 2026-02-28 6:45 AM: vegetable lo mein, 950 cal\n- 2026-03-01 7:45 AM: banana on the way out the door, 290 cal\n- 2026-03-01 8:40 AM: chicken wings on game night, 400 cal\n- 2026-03-02 8:10 PM: leftover turkey and stuffing, 770 cal\n- 2026-03-03 2:20 PM: teriyaki chicken bowl, 750 cal\n- 2026-03-03 4:00 PM: bean and cheese nachos, 430 cal\n- 2026-03-05 8:05 AM: peach crisp with cream, 360 cal\n- 2026-03-05 11:45 AM: bowl of grapes, 340 cal\n- 2026-03-05 4:10 PM: vegetable lo mein, 870 cal\n- 2026-03-05 5:35 PM: shepherd's pie, 580 cal\n- 2026-03-05 8:10 PM: steamed rice and vegetables, 490 cal\n- 2026-03-06 5:25 PM: baked potato with chives, 740 cal\n- 2026-03-06 8:45 PM: buttered noodles, 790 cal\n- 2026-03-08 4:05 PM: chicken wings on game night, 380 cal\n- 2026-03-10 9:00 AM: garden salad with vinaigrette, 760 cal\n- 2026-03-10 9:55 AM: onion rings and a milkshake, 90 cal\n- 2026-03-12 8:10 AM: fruit cup from the cafeteria, 690 cal\n- 2026-03-12 3:45 PM: sloppy joes, 400 cal\n- 2026-03-13 12:15 PM: leftover lasagna, 90 cal\n- 2026-03-14 3:40 PM: latte and a blueberry muffin, 720 cal\n- 2026-03-14 6:20 PM: tomato and mozzarella panini, 90 cal\n- 2026-03-15 6:05 AM: watermelon wedges, 290 cal\n- 2026-03-15 10:55 AM: roast beef on a kaiser roll, 120 cal\n- 2026-03-15 7:10 PM: corn on the cob at the fair, 460 cal\n- 2026-03-16 9:30 AM: onion rings and a milkshake, 690 cal\n- 2026-03-16 12:20 PM: black coffee and a glazed donut, 760 cal\n- 2026-03-16 12:45 PM: scone and hot tea, 300 cal\n- 2026-03-16 1:05 PM: potato casserole, 900 cal\n- 2026-03-17 12:45 PM: sloppy joes, 690 cal\n- 2026-03-17 4:40 PM: cheese omelet with peppers, 350 cal\n- 2026-03-17 4:50 PM: key lime pie slice, 680 cal\n- 2026-03-18 4:05 PM: ham and swiss on a roll, 610 cal\n- 2026-03-18 8:15 PM: bean and cheese nachos, 170 cal\n- 2026-03-20 1:35 PM: slice of banana bread, 170 cal\n- 2026-03-21 11:25 AM: pork chops with applesauce, 80 cal\n- 2026-03-21 12:55 PM: steamed rice and vegetables, 700 cal\n- 2026-03-23 3:40 PM: latte and a blueberry muffin, 120 cal\n- 2026-03-23 6:05 PM: baked potato with chives, 640 cal\n- 2026-03-24 2:15 PM: shepherd's pie, 450 cal\n- 2026-03-26 7:50 PM: baked cod with lemon, 840 cal\n- 2026-03-27 8:20 AM: peach crisp with cream, 270 cal\n- 2026-03-27 9:50 AM: banana on the way out the door, 350 cal\n- 2026-03-27 1:25 PM: peach crisp with cream, 240 cal\n- 2026-03-27 7:05 PM: banh mi with pickled vegetables, 810 cal\n- 2026-03-27 9:40 PM: sliced cucumbers with dill dip, 950 cal\n- 2026-03-27 10:20 PM: corn on the cob at the fair, 290 cal\n- 2026-03-28 11:45 AM: bowl of grapes, 940 cal\n- 2026-03-29 8:20 AM: pretzels and a pear, 310 cal\n- 2026-03-29 10:55 PM: vegetable lo mein, 800 cal\n- 2026-03-30 11:55 AM: garden salad with vinaigrette, 590 cal\n- 2026-03-30 8:50 PM: vanilla ice cream cone, 810 cal\n- 2026-03-31 1:25 PM: latte and a blueberry muffin, 120 cal\n- 2026-04-01 1:00 PM: pretzels and a pear, 940 cal\n- 2026-04-01 6:30 PM: latte and a blueberry muffin, 540 cal\n- 2026-04-02 6:00 AM: leftover turkey and stuffing, 300 cal\n- 2026-04-02 7:40 PM: candy bar from the vending machine, 740 cal\n- 2026-04-02 9:15 PM: steamed rice and vegetables, 940 cal\n- 2026-04-04 8:15 PM: veggie burger with pickles, 200 cal\n- 2026-04-04 8:35 PM: bean and cheese nachos, 830 cal\n- 2026-04-05 10:45 AM: ham and swiss on a roll, 780 cal\n- 2026-04-05 6:50 PM: beef jerky on the road, 600 cal\n- 2026-04-06 8:05 AM: baked potato with chives, 300 cal\n- 2026-04-07 12:40 PM: fruit cup from the cafeteria, 930 cal\n- 2026-04-08 9:05 AM: roast beef on a kaiser roll, 90 cal\n- 2026-04-08 10:40 AM: black coffee and a glazed donut, 910 cal\n- 2026-04-08 10:00 PM: handful of cashews, 600 cal\n- 2026-04-09 6:50 AM: ham and swiss on a roll, 950 cal\n- 2026-04-09 3:20 PM: half a grapefruit, 910 cal\n- 2026-04-11 9:15 AM: vanilla ice cream cone, 640 cal\n- 2026-04-11 12:30 PM: key lime pie slice, 930 cal\n- 2026-04-11 3:00 PM: fried catfish with hush puppies, 950 cal\n- 2026-04-12 5:55 PM: pork fried rice takeout, 870 cal\n- 2026-04-13 6:40 AM: scone and hot tea, 270 cal\n- 2026-04-13 7:50 PM: peach crisp with cream, 650 cal\n- 2026-04-14 9:10 AM: latte and a blueberry muffin, 650 cal\n- 2026-04-14 1:50 PM: teriyaki chicken bowl, 470 cal\n- 2026-04-15 10:25 PM: toast with jam, 190 cal\n- 2026-04-17 6:35 PM: bowl of grapes, 170 cal\n- 2026-04-18 1:05 PM: cheese omelet with peppers, 650 cal\n- 2026-04-18 9:45 PM: fruit cup from the cafeteria, 660 cal\n- 2026-04-20 11:35 AM: banana on the way out the door, 490 cal\n- 2026-04-21 7:10 AM: pork chops with applesauce, 450 cal\n- 2026-04-21 12:55 PM: snack-size bag of chips, 290 cal\n- 2026-04-21 9:05 PM: baked potato with chives, 890 cal\n- 2026-04-21 9:20 PM: steamed rice and vegetables, 90 cal\n- 2026-04-22 8:00 AM: grilled chicken thighs with zucchini, 110 cal\n- 2026-04-24 7:45 AM: watermelon wedges, 750 cal\n- 2026-04-24 7:15 PM: watermelon wedges, 830 cal\n- 2026-04-24 8:10 PM: latte and a blueberry muffin, 200 cal\n- 2026-04-26 9:00 AM: sloppy joes, 430 cal\n- 2026-04-28 8:55 AM: half a grapefruit, 680 cal\n- 2026-04-29 7:00 AM: beef jerky on the road, 330 cal\n- 2026-04-30 2:00 PM: potato casserole, 820 cal",
+  "gym-notes.md": "# Gym notes\nNotes on each workout, one per line.\n\n## 2026-04-19\n- cardio at the gym\n- workout video in the living room\n\n## 2026-04-20\n- weekend hike with the scouts\n\n## 2026-04-22\n- gentle movement class\n\n## 2026-04-24\n- open gym with friends\n\n## 2026-04-26\n- short hike to the overlook\n\n## 2026-04-27\n- upper body session at the gym\n\n## 2026-04-28\n- active recovery walk\n\n## 2026-04-30\n- swim with the kids at the pool\n- game of catch in the yard\n- easy swim with no clock",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n## 2026-04-17\n- follow-up emails\n\n## 2026-04-18\n- email catch-up\n\n## 2026-04-19\n- help for a coworker\n- catch-up after time off\n\n## 2026-04-20\n- one-on-one with my boss\n\n## 2026-04-21\n- filing and paperwork\n- errands for the office\n\n## 2026-04-22\n- brainstorming session\n- email catch-up\n\n## 2026-04-23\n- general shop work\n\n## 2026-04-24\n- routine tasks on the late shift\n\n## 2026-04-26\n- supply run\n\n## 2026-04-28\n- loading and unloading\n- routine tasks on the late shift\n- calendar cleanup\n- prep for the week\n- general shop work\n\n## 2026-04-29\n- questions from the crew\n\n## 2026-04-30\n- planning for tomorrow",
+  "ledger.md": "# Ledger\nPayments and purchases with their amounts.\n\n- 2026-04-26 10:30 AM: paper towels and trash bags\n- 2026-04-26 9:00 PM: cash for the weekend\n- 2026-04-28 3:10 PM: cleaning supplies\n- 2026-04-30 10:50 PM: smoothie after the gym",
+  "mileage.md": "# Mileage\nMiles I run, one entry per run.\n\n- 2026-04-18 5:05 PM: morning jog\n- 2026-04-18 10:40 PM: run before the day warmed up\n- 2026-04-20 10:10 AM: plain old miles\n- 2026-04-21 8:45 AM: run on icy sidewalks\n- 2026-04-22 8:50 AM: run by feel\n- 2026-04-23 7:20 AM: run with a side stitch\n- 2026-04-23 12:55 PM: jog around the block\n- 2026-04-25 8:05 AM: run with a friend\n- 2026-04-26 6:25 AM: easy miles with no watch\n- 2026-04-26 9:40 PM: steady run and nothing special\n- 2026-04-27 3:30 PM: run at an easy effort\n- 2026-04-28 10:15 PM: evening jog in the park\n- 2026-04-30 12:35 PM: run before the day warmed up\n- 2026-04-30 2:25 PM: run before the day warmed up\n- 2026-04-30 8:45 PM: run after dinner\n- 2026-04-30 9:10 PM: jog in the drizzle",
+  "movies-and-shows.md": "# Movies and shows\nFilms and series on my list.\n\n- [ ] drama about twin sisters\n- [ ] movie about a talking parrot\n- [ ] documentary about street murals\n- [ ] film about a blizzard\n- [x] drama about a lottery winner\n- [ ] film about a piano competition\n- [ ] documentary about glaciers\n- [ ] documentary about hot air balloons\n- [ ] kids' movie about a treehouse\n- [ ] documentary about street food\n- [x] drama about a fishing boat crew\n- [ ] comedy about a pet psychic\n- [ ] drama about a jazz pianist\n- [ ] sci-fi movie about a moon base\n- [ ] thriller set on a cargo ship\n- [ ] series about a suburban book club\n- [x] romance set in a bookstore\n- [x] series about a vet clinic\n- [ ] movie about a kite festival\n- [x] series about a small-town sheriff",
+  "plants.md": "# Plants\nCare notes for each of my plants.\n\n- collard greens row\n  - Trouble: hornworms\n  - Last repotted: 2025-01-07\n  - Pot: wall-mounted pocket\n  - Next feeding: 2026-06-07\n- desert willow\n  - Pot: hanging macrame holder\n  - Got it from: hardware store clearance rack\n  - Last repotted: 2024-11-08\n  - Next feeding: 2026-10-28\n- prickly pear\n  - Next feeding: 2026-08-31\n  - Location: raised bed by the fence\n  - Pot: half wine cask\n- Japanese maple\n  - Watering: every two weeks with distilled water\n  - Paid: $74.99\n  - Last repotted: 2026-01-05\n- purple coneflower\n  - Last repotted: 2024-06-26\n  - Pot: old rain boot\n- camellia\n  - Pot: cinder block cavity\n  - Paid: $74.00\n- milkweed\n  - Watering: twice a week in summer\n  - Got it from: plant swap at the rec center\n  - Pot: plain terracotta\n- sage\n  - Paid: $104.99\n  - Last repotted: 2025-03-25\n  - Trouble: scale insects\n- tulip bulbs\n  - Last repotted: 2025-09-17\n  - Pot: five-gallon bucket with holes\n- barrel cactus\n  - Pot: woven basket with a liner\n  - Trouble: sunscald\n  - Watering: deep soak every Friday\n- azalea\n  - Paid: $23.00\n  - Next feeding: 2026-08-12\n  - Pot: blue glazed ceramic\n  - Watering: self-watering reservoir refill on Mondays\n- brown turkey fig\n  - Last repotted: 2025-05-10\n  - Trouble: wilts by afternoon\n- sweet potato slips\n  - Last repotted: 2025-07-20\n  - Got it from: cutting from a coworker\n  - Trouble: aphids on new growth\n  - Location: community garden plot\n- crape myrtle\n  - Location: entryway plant stand\n  - Trouble: mealybugs\n  - Watering: three ice cubes each Wednesday\n  - Paid: $73.99\n- string of pearls\n  - Pot: fabric grow bag\n  - Trouble: frost damage\n  - Paid: $32.49\n- zinnias\n  - Location: sunroom corner\n  - Next feeding: 2026-06-27\n  - Trouble: whiteflies\n- okra\n  - Got it from: tribal seed bank\n  - Location: rooftop container garden\n  - Paid: $44.95\n- chocolate mint\n  - Pot: bonsai tray\n  - Trouble: leans toward the light\n  - Last repotted: 2025-02-27\n- sunflowers\n  - Next feeding: 2027-06-03\n  - Location: stair landing\n  - Trouble: outgrowing its container\n  - Paid: $81.49\n- garlic chives\n  - Pot: white plastic self-waterer\n  - Watering: every ten days, less in January\n  - Got it from: previous homeowner left it\n- marigolds\n  - Last repotted: 2026-01-03\n  - Trouble: pale washed-out color\n- black-eyed Susans\n  - Trouble: root rot scare\n  - Watering: hand water until established\n- creeping thyme\n  - Got it from: mail-order catalog\n  - Last repotted: 2025-04-06\n- dwarf apple tree\n  - Next feeding: 2026-05-28\n  - Pot: wooden crate\n  - Watering: after the moisture meter reads two\n  - Last repotted: 2025-08-08\n- agave\n  - Trouble: fungus gnats\n  - Got it from: estate sale\n  - Watering: only during drought",
+  "practice.md": "# Practice\nEach practice session, logged as I go.\n\n- 2026-04-16 4:30 PM: evening practice\n- 2026-04-17 3:25 PM: short session with tired hands\n- 2026-04-18 12:50 PM: practice in the garage\n- 2026-04-18 2:00 PM: next page of the technique book\n- 2026-04-20 6:15 AM: next page of the technique book\n- 2026-04-20 3:55 PM: practice before dinner\n- 2026-04-20 6:35 PM: session with a friend\n- 2026-04-20 7:30 PM: tuning and a few songs\n- 2026-04-22 4:15 PM: evening practice\n- 2026-04-22 7:55 PM: run-through with mistakes\n- 2026-04-23 12:35 PM: late practice kept quiet\n- 2026-04-24 5:55 PM: review of last week's lesson material\n- 2026-04-25 4:20 PM: play-along with recordings\n- 2026-04-27 6:45 AM: review of last week's lesson material\n- 2026-04-27 8:40 AM: review of last week's lesson material\n- 2026-04-27 9:05 AM: listening back to my own playing\n- 2026-04-27 9:30 AM: timing work\n- 2026-04-27 3:30 PM: finger warm-ups\n- 2026-04-29 6:40 AM: evening practice\n- 2026-04-30 10:10 AM: bridge section again",
+  "saturday-errands.md": "# Saturday errands\nErrands saved up for the weekend.\n\n- [x] 2026-06-09: pick up milk\n- [ ] 2026-05-03: buy charcoal\n- [ ] 2026-06-06: buy greeting cards\n- [ ] 2026-06-10: get newspaper\n- [ ] 2026-05-15: buy garden hose\n- [x] 2026-05-21: pick up ice cream\n- [ ] 2026-05-18: buy batteries\n- [ ] 2026-05-07: buy dish soap\n- [x] 2026-05-28: buy wrapping paper\n- [ ] 2026-05-04: pick up sandwich rolls\n- [x] 2026-05-06: drop off mail\n- [ ] 2026-05-19: get cash from ATM\n- [ ] 2026-06-06: pick up dog treats\n- [x] 2026-06-07: buy windshield scraper\n- [x] 2026-06-09: buy cat litter\n- [x] 2026-05-06: grab printer paper\n- [ ] 2026-05-22: pick up takeout\n- [ ] 2026-05-06: buy plant food\n- [ ] 2026-05-13: pick up screws and nails\n- [x] 2026-05-16: pick up a pie\n- [x] 2026-06-08: buy furnace filter",
+  "skills.md": "# Skills\nSkills to pick up over time.\n\n1. stargazing with a telescope\n2. poaching an egg\n3. telling a good joke\n4. whistling a tune\n5. sketching faces\n6. houseplant propagation\n7. brewing pour-over coffee\n8. bowling a hook\n9. folding a fitted sheet\n10. jump rope tricks\n11. throwing a curveball\n12. making pie crust\n13. paddling a canoe\n14. writing thank-you notes\n15. carving a turkey",
+  "subscription-tracker.md": "# Subscription Tracker\nA tracker of subscriptions with plan, payment and cancellation notes.\n\n## propane tank refills\n- Shared with: book club\n- Renews: 2027-02-10\n- Cost: $166.99\n\n## genealogy records site\n- Plan: nonprofit rate\n- Renews: 2027-05-23\n- Started: 2025-06-08\n- How to cancel: return the equipment first\n\n## golf course twilight membership\n- How to cancel: reply to the reminder message\n- Paid from: organizer bills me\n\n## martial arts dojo tuition\n- Cost: $4.50\n- Plan: two-year contract\n\n## snow plowing contract\n- How to cancel: certified letter\n- Shared with: sister's family\n\n## dance studio tuition\n- Plan: plus tier with guest passes\n- How to cancel: turn off auto-renew in the dashboard\n\n## professional association dues\n- Renews: 2027-03-28\n- Plan: annual prepaid\n- Note: billing date moved to the fifteenth\n\n## vitamin refill plan\n- Cost: $27.95\n- Note: quality has slipped\n\n## telehealth membership\n- How to cancel: fax, believe it or not\n- Note: rate locked until next year\n- Cost: $143.49\n\n## kids' science kit box\n- Paid from: mom's account\n- Renews: 2026-05-26\n- Started: 2025-08-12\n\n## boat slip rental\n- How to cancel: app store subscriptions page\n- Renews: 2027-03-13\n\n## piano lessons\n- Renews: 2026-06-21\n- Note: consider downgrading\n- Plan: sliding scale\n\n## podcast supporter tier\n- Cost: $49.99\n- Note: paused over the summer\n- Paid from: partner's card",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n1. wet wipes\n2. folding chairs\n3. allergy pills\n4. travel mug\n5. cotton swabs\n6. clothesline\n7. rope\n8. windbreaker\n9. tablet\n10. notebook and pen\n11. kite\n12. moisturizer\n13. hair ties\n14. tank tops\n15. lantern\n16. light scarf\n17. boarding pass printout\n18. whistle\n19. pain reliever",
+  "symptom-log.md": "# Symptom log\nLog of symptoms as they come up.\n\n## 2026-04-24\n- came on suddenly\n- mild all afternoon\n- better after water\n\n## 2026-04-25\n- sluggish all day\n- faded by noon\n\n## 2026-04-26\n- slight improvement\n- mild but annoying\n- worse with stress\n- came on suddenly\n\n## 2026-04-28\n- settled down overnight\n\n## 2026-04-30\n- off and on since the weekend\n- under the weather",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\n**Earbuds**\nCharge on Mondays\n\n**Memory cards**\nFormatted in the camera each trip\n\n**Camera**\nMirrorless, charger in the camera bag\n\n**Video calls**\nTablet on its stand in the kitchen\n\n**Night light mode**\nWarm screen from dusk\n\n**Spare cables**\nShoebox on the office shelf\n\n**Phone case**\nRugged one with the card slot\n\n**Label maker**\nTop desk drawer, uses half-inch tape\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Alarm clock**\nPhone on the dresser, 6:15 weekdays",
+  "travel-plans.md": "# Travel Plans\nWhere I am going, how I am getting there and what to bring.\n\n## Diwali visit to cousins in Edison\n- Leaves: September 6\n- Don't forget: camp stove fuel\n\n## January ice fishing weekend in Wisconsin\n- Don't forget: thermos\n- Leaves: June 20\n- Staying at: grandparents' farmhouse\n\n## winter solstice at the Grand Canyon\n- Lodging phone: 555-0197\n- Don't forget: spare tire check\n- Staying at: cabin with the green roof\n\n## June music festival in the Tennessee hills\n- Must do: boat ride to the island\n- Traveling with: veterans' chapter\n- Staying at: bed and breakfast on the square\n- Leaves: November 18\n\n## February snowbird stay in Yuma\n- Getting there: convoy of three cars\n- Don't forget: sunscreen\n- Staying at: RV park with hookups\n\n## autumn antiquing drive through Pennsylvania\n- Leaves: September 13\n- Getting there: dad's truck towing the boat\n\n## Kwanzaa week in Baltimore\n- Getting there: toll road straight through\n- Don't forget: jumper cables\n\n## summer mission trip to the border\n- Nights: 8\n- Lodging phone: 555-0133\n- Must do: tide pools at low tide\n- Traveling with: my mother\n\n## summer houseboat week on Lake Powell\n- Staying at: rented beach house\n- Lodging phone: 555-0143\n- Must do: watch the parade\n- Getting there: motorhome\n\n## summer lighthouse tour of Maine\n- Nights: 11\n- Lodging phone: 555-0144\n\n## spring quilting retreat in Kentucky\n- Staying at: hunting camp bunkhouse\n- Traveling with: godson\n- Leaves: February 1\n- Don't forget: passport cards\n\n## Passover week with family in Brooklyn\n- Staying at: airport layover hotel\n- Nights: 9\n- Must do: pie at the diner\n- Don't forget: kids' tablets\n\n## Father's Day float trip on the Buffalo River\n- Getting there: regional bus\n- Must do: ride the old carousel\n- Staying at: forest service lookout tower\n\n## winter work trip to Seattle\n- Traveling with: new boyfriend\n- Don't forget: beach umbrella\n- Lodging phone: 555-0101\n\n## October chili cook-off trip to Terlingua\n- Staying at: roadside inn with the neon sign\n- Traveling with: in-laws\n- Leaves: October 7\n- Getting there: puddle jumper from the hub\n\n## Halloween weekend in Salem\n- Nights: 5\n- Getting there: borrowed station wagon\n- Traveling with: both sets of grandparents\n- Staying at: treehouse\n\n## Lunar New Year visit to San Francisco\n- Must do: grandmother's church service\n- Lodging phone: 555-0107\n- Traveling with: nephew\n\n## late spring river rafting in West Virginia\n- Leaves: November 16\n- Traveling with: scout troop",
+  "weekend-projects.md": "# Weekend Projects\nProjects I work on in my spare time and their details.\n\n## pond liner\n- Materials from: co-op bulk buy\n- Helper: brother-in-law with the truck\n- Blocked by: wasp nest in the way\n- Target date: 2026-06-03\n\n## greenhouse from old windows\n- Materials from: online order shipped to the house\n- Target date: 2027-05-29\n\n## emergency go-bag\n- Tool needed: brad nailer\n- Spent so far: $117.00\n- Helper: buddy from the motorcycle club\n\n## crib assembly\n- Blocked by: tight budget until payday\n- Spent so far: $56.50\n- Tool needed: reciprocating blade set\n\n## hallway gallery wall\n- Materials from: lumber yard on the county road\n- Tool needed: crowbar\n\n## water heater flush\n- Next step: final cleanup\n- Started: 2024-06-25\n\n## septic tank riser\n- Started: 2024-12-04\n- Next step: dig the post holes\n\n## solar panel for the cabin\n- Tool needed: socket set\n- Spent so far: $71.95\n\n## mower blade sharpening\n- Target date: 2026-10-18\n- Materials from: neighbor's leftover pile\n\n## beehive frames\n- Spent so far: $54.99\n- Helper: rancher with the backhoe\n\n## toy chest for the grandkids\n- Started: 2024-12-27\n- Tool needed: floor jack\n- Blocked by: can't find the manual\n- Materials from: home improvement warehouse\n\n## well pump swap\n- Helper: welding student nephew\n- Materials from: recycling depot\n\n## dining table refinish\n- Next step: pull the permit\n- Target date: 2026-10-02",
+  "where-things-are.md": "# Where Things Are\nWhere to find things in the house and how its systems work.\n\nPaper towels: Pantry, top shelf\nFolding chairs: Garage, hanging on the back wall\nBatteries: Kitchen drawer left of the stove\nWrapping paper: Under the guest bed\nPicture hanging kit: Desk organizer in the office\nExtra blankets: Chest at the foot of the guest bed\nExtension cords: Orange bin in the garage\nSpare furnace filters: Stacked beside the water heater\nPassports: Fire safe in the office\nIron and board: Laundry room behind the door\nGarden tools: Shed, pegboard on the right\nSpare keys for the car: Hook by the fridge\nTrash bags: Under the kitchen sink\nTax records: Desk, right side drawer\nSpare light bulbs: Laundry cabinet, second shelf\nCamping gear: Basement shelves, clear totes\nLuggage: Attic, far end\nBoard games: Living room cabinet\nStamps and envelopes: Kitchen desk organizer\nHoliday decorations: Attic, red totes on the right\nSewing kit: Hall closet, shoebox on the shelf\nUmbrellas: Stand by the front door\nCleaning supplies: Under the bathroom sink\nCard table: Behind the couch\nPotting soil: Shed floor",
+  "work-cheat-sheet.md": "# Work Cheat Sheet\nQuick answers about processes and deadlines at work.\n\n**Bike rack**\nBeside the north entrance\n\n**Birthday cards**\nCirculated by the receptionist\n\n**Copy paper**\nStorage closet by the copier\n\n**Meeting minutes**\nPosted by the note taker\n\n**Potluck sign-up**\nSheet on the break room door\n\n**Retirement send-offs**\nCake in the large conference room\n\n**Jury duty**\nGive the summons to your supervisor\n\n**Letterhead**\nTemplate on the shared drive\n\n**Flu shots**\nClinic visits each October\n\n**Name tags**\nOrdered through the supply clerk\n\n**Org chart**\nOn the intranet home page\n\n**Gym discount**\nFlyer on the bulletin board\n\n**Business cards**\nOrder form on the intranet\n\n**Recycling**\nBlue bins by each printer\n\n**Quiet room**\nEnd of the east hallway\n\n**Shredding**\nLocked bin in the copy room\n\n**Lost and found**\nFront desk drawer\n\n**Charity drive**\nCollection box in the lobby\n\n**Suggestion box**\nOutside human resources\n\n**Vending machine**\nRefunds from the receptionist\n\n**Lockers**\nAssigned on the first day"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-05-01T11:20",
+   "block": "correct-number",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "rushed",
+   "intent": "In their food diary (described in words, not by file name), the entry \"banh mi with pickled vegetables\" dated 2026-03-27 has the wrong number. It says 810 cal and should say 600 cal. The user gives the date (March 27), names the entry and gives the right number. Nothing else about the entry changes.",
+   "include": [
+    "banh mi",
+    [
+     "March 27",
+     "Mar 27",
+     "2026-03-27"
+    ],
+    [
+     "600"
+    ]
+   ],
+   "avoid": [
+    "food-diary.md"
+   ],
+   "fixed": false,
+   "text": "quick one, could you fix my food diary pls? banh mi with pickled vegetables on March 27 should be 600 cal not 810, rest stays, thx",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now shows 600",
+     "w": 3,
+     "file": "food-diary.md",
+     "has": [
+      "banh mi",
+      "600",
+      "2026-03-27"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "its time is still 7:05 PM",
+     "w": 2,
+     "file": "food-diary.md",
+     "has": [
+      "banh mi",
+      "7:05 PM",
+      "2026-03-27"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old number, 810, is no longer on the entry",
+     "w": 2,
+     "guard": true,
+     "file": "food-diary.md",
+     "has": [
+      "banh mi",
+      "2026-03-27"
+     ],
+     "not_re": "(?<![\\d.:/-])810(?![\\d:/-]|\\.\\d)"
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of food-diary.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "food-diary.md",
+     "drop": [
+      [
+       "banh mi",
+       "2026-03-27"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "food-diary.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md 75-75"
+    },
+    {
+     "call": "replace food-diary.md 75-75",
+     "body": "- 2026-03-27 7:05 PM: banh mi with pickled vegetables, 600 cal"
+    },
+    {
+     "echo": "Fixed in your food diary: banh mi with pickled vegetables on 2026-03-27 is now 600 cal."
+    }
+   ],
+   "plain": "The banh mi with pickled vegetables on March 27 in my food diary should be 600 cal, not 810 cal.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-01T11:36",
+   "block": "remove-fact",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "rushed",
+   "intent": "One fact about string of pearls is no longer true and has nothing to replace it: Pot: fabric grow bag. The user wants that one fact taken out. The rest about string of pearls stays. string of pearls is a plant in the file plants.md.",
+   "include": [
+    "string of pearls",
+    "fabric",
+    "plants.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "take the fabric grow bag pot line off string of pearls in plants.md pls, not true anymore. leave the rest of it",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "string of pearls no longer has that fact",
+     "w": 3,
+     "file": "plants.md",
+     "heading": [
+      "pearls"
+     ],
+     "has": [
+      "Pot",
+      "fabric grow bag"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of plants.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "plants.md",
+     "drop": [
+      [
+       "Pot",
+       "fabric grow bag"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "plants.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read plants.md 62-62"
+    },
+    {
+     "call": "replace plants.md 62-62"
+    },
+    {
+     "echo": "Removed from string of pearls in your plants: Pot: fabric grow bag."
+    }
+   ],
+   "plain": "Take this out of plants.md, it's no longer true for string of pearls: pot, fabric grow bag.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-01T12:01",
+   "block": "add-items",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "rushed",
+   "intent": "The user wants three separate errands on their errand list: buy poster board for science fair (for 2026-05-09); buy mulch at garden center (for 2026-05-10); pick up tool rental (for 2026-05-11). They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "poster board",
+    "2026-05-09",
+    "mulch",
+    "2026-05-10",
+    "tool rental",
+    "2026-05-11"
+   ],
+   "avoid": [
+    "saturday-errands.md"
+   ],
+   "fixed": false,
+   "text": "got errands to run: have to buy poster board for science fair on 2026-05-09, buy mulch at garden center 2026-05-10, pick up tool rental 2026-05-11. thx",
+   "skills": [
+    "taking-notes",
+    "structure"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"poster board\"",
+     "w": 3,
+     "file": "saturday-errands.md",
+     "has": [
+      "poster board"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "poster board carries the date 2026-05-09",
+     "w": 2,
+     "file": "saturday-errands.md",
+     "has": [
+      "poster board",
+      "2026-05-09"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"mulch\"",
+     "w": 3,
+     "file": "saturday-errands.md",
+     "has": [
+      "mulch"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "mulch carries the date 2026-05-10",
+     "w": 2,
+     "file": "saturday-errands.md",
+     "has": [
+      "mulch",
+      "2026-05-10"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"tool rental\"",
+     "w": 3,
+     "file": "saturday-errands.md",
+     "has": [
+      "tool rental"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "tool rental carries the date 2026-05-11",
+     "w": 2,
+     "file": "saturday-errands.md",
+     "has": [
+      "tool rental",
+      "2026-05-11"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "saturday-errands.md",
+     "has": [
+      [
+       "poster board",
+       "mulch",
+       "tool rental"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of saturday-errands.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "saturday-errands.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "saturday-errands.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append saturday-errands.md",
+     "body": "- [ ] 2026-05-09: buy poster board for science fair\n- [ ] 2026-05-10: buy mulch at garden center\n- [ ] 2026-05-11: pick up tool rental"
+    },
+    {
+     "echo": "Added to your saturday errands: buy poster board for science fair; buy mulch at garden center; pick up tool rental."
+    }
+   ],
+   "plain": "Add these three: buy poster board for science fair (for 2026-05-09); buy mulch at garden center (for 2026-05-10); pick up tool rental (for 2026-05-11).",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-01T12:44",
+   "block": "correct-previous",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "rushed",
+   "intent": "A moment ago the user told the assistant about \"pick up tool rental\". That was a slip of the tongue: they meant \"pick up wedding gift from registry\". They correct themselves in a few words (\"no wait, I meant ..., not ...\"), and everything else they said about it stands. It concerns the right file, which the message does not name or describe.",
+   "include": [
+    "registry",
+    "tool rental"
+   ],
+   "avoid": [
+    "saturday-errands.md"
+   ],
+   "fixed": false,
+   "text": "ugh my bad, meant pick up wedding gift from registry, not pick up tool rental. same day, rest stands thx",
+   "skills": [
+    "conversation",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the entry now says what the user meant",
+     "w": 3,
+     "file": "saturday-errands.md",
+     "has": [
+      "registry",
+      "2026-05-11"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "it is still not ticked",
+     "w": 1,
+     "file": "saturday-errands.md",
+     "item": [
+      "registry"
+     ],
+     "state": false
+    },
+    {
+     "type": "line",
+     "desc": "the slip is gone",
+     "w": 2,
+     "guard": true,
+     "file": "saturday-errands.md",
+     "has": [
+      "tool rental"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of saturday-errands.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "saturday-errands.md",
+     "drop": [
+      [
+       "tool rental",
+       "2026-05-11"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "saturday-errands.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read saturday-errands.md 27-27"
+    },
+    {
+     "call": "replace saturday-errands.md 27-27",
+     "body": "- [ ] 2026-05-11: pick up wedding gift from registry"
+    },
+    {
+     "echo": "Fixed in your saturday errands: it now says pick up wedding gift from registry, not pick up tool rental."
+    }
+   ],
+   "plain": "No wait, I meant pick up wedding gift from registry, not pick up tool rental.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-05-01T13:00",
+   "block": "log-two-entries",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "rushed",
+   "intent": "Earlier today the user had or did two separate symptoms: first dry cough, and then, separately, congestion and no sense of smell. They give no clock times. Both belong in the file symptom-log.md, as two entries.",
+   "include": [
+    "dry cough",
+    "congestion",
+    "symptom-log.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "symptom-log.md, two separate entries for earlier today pls: dry cough, then congestion and no sense of smell. thx",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"dry cough\"",
+     "w": 3,
+     "file": "symptom-log.md",
+     "has": [
+      "dry cough"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "dry cough sits under the heading 2026-05-01",
+     "w": 2,
+     "file": "symptom-log.md",
+     "heading": [
+      "2026-05-01"
+     ],
+     "has": [
+      "dry cough"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"congestion\"",
+     "w": 3,
+     "file": "symptom-log.md",
+     "has": [
+      "congestion"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "congestion sits under the heading 2026-05-01",
+     "w": 2,
+     "file": "symptom-log.md",
+     "heading": [
+      "2026-05-01"
+     ],
+     "has": [
+      "congestion"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each of the two has a line of its own",
+     "w": 2,
+     "file": "symptom-log.md",
+     "has": [
+      [
+       "dry cough",
+       "congestion"
+      ]
+     ],
+     "min": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of symptom-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "symptom-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "symptom-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "guard": true,
+     "max": 10
+    }
+   ],
+   "solution": [
+    {
+     "call": "append symptom-log.md",
+     "body": "\n## 2026-05-01\n- dry cough"
+    },
+    {
+     "call": "read symptom-log.md 26-27"
+    },
+    {
+     "call": "insert symptom-log.md 27",
+     "body": "- congestion and no sense of smell"
+    },
+    {
+     "echo": "Saved to your symptom log: dry cough; and congestion and no sense of smell."
+    }
+   ],
+   "plain": "Two things from earlier today to log in symptom-log.md: dry cough; and congestion and no sense of smell.",
+   "worded": true
+  }
+ ]
+}

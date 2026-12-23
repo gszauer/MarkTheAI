@@ -1,0 +1,239 @@
+{
+ "id": "m300-279",
+ "seed": 1005643722,
+ "now": "2027-02-13T06:18",
+ "plan": {
+  "trap": "same-first-name",
+  "voice": "terse",
+  "start_files": 1,
+  "length": 30,
+  "n_steps": 2,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "people"
+  ]
+ },
+ "files": {
+  "address-book.md": "# Address Book\nWhere people live, how to reach them and what they like.\n\n## Jawad\n- Hobby: marathon training\n- Favorite food: frybread\n- Birthday: May 2\n- Phone: 555-0102\n\n## Thabo\n- Phone: 555-0127\n- Birthday: December 6\n\n## Aarav\n- Works as: HVAC installer\n- Birthday: October 7\n- Lives in: Omaha\n- Hobby: kayaking\n\n## Harish\n- Works as: freelance illustrator\n- Hobby: sourdough baking\n\n## Louise\n- Works as: air traffic controller\n- Lives in: Duluth\n- Met at: bowling league\n- Hobby: karaoke\n\n## Seymour\n- Hobby: genealogy\n- Phone: 555-0100\n- Met at: cousin's wedding\n- Allergic to: aspirin\n\n## Adwoa\n- Lives in: Boise\n- Allergic to: soy\n\n## Piotr\n- Birthday: June 24\n- Phone: 555-0153\n- Allergic to: wheat\n- Works as: dental hygienist\n\n## Anthony\n- Lives in: Spokane\n- Allergic to: shellfish\n\n## Tesfaye\n- Allergic to: cat dander\n- Hobby: amateur astronomy\n- Lives in: Bakersfield\n\n## Genevieve\n- Works as: grant writer\n- Met at: online knitting forum\n- Hobby: beekeeping\n\n## Jimena\n- Works as: welding instructor\n- Hobby: embroidery\n\n## Kaylee\n- Birthday: January 11\n- Allergic to: kiwi\n\n## Ziva\n- Hobby: restoring old radios\n- Favorite food: fish tacos\n- Lives in: Baton Rouge\n\n## Tanvi Llewellyn\n- Favorite food: dumplings\n- Phone: 555-0134\n- Allergic to: ragweed\n\n## Arturo\n- Met at: citizenship class\n- Hobby: snowshoeing\n- Birthday: April 13\n- Works as: veterinary assistant\n\n## Socorro\n- Favorite food: mac and cheese\n- Lives in: Anchorage\n\n## Pilar\n- Favorite food: bibimbap\n- Phone: 555-0143\n- Birthday: December 8\n- Met at: jury duty\n\n## Patricia\n- Phone: 555-0140\n- Lives in: Hilo\n- Favorite food: pierogi\n\n## Beatrice\n- Birthday: March 4\n- Lives in: Pensacola\n- Allergic to: mustard\n- Favorite food: chicken adobo\n\n## Philippe\n- Birthday: April 7\n- Hobby: woodturning\n\n## Tanvi Sesay\n- Works as: software tester\n- Birthday: December 30\n- Hobby: geocaching\n- Favorite food: fried catfish\n\n## Jalen\n- Birthday: January 2\n- Phone: 555-0156\n- Works as: long-haul trucker\n- Favorite food: enchiladas verdes\n\n## Asif\n- Phone: 555-0151\n- Birthday: June 7\n- Works as: dairy farmer\n- Favorite food: pupusas\n\n## Gianna\n- Lives in: Queens\n- Birthday: May 17\n- Phone: 555-0141\n\n## Amira\n- Works as: court interpreter\n- Allergic to: mold\n- Hobby: square dancing",
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2027-02-14 6:30 PM: staff lunch\n- 2027-02-16 3:55 PM: errand at the hardware store\n- 2027-02-18 8:15 AM: paperwork drop-off\n- 2027-02-20 1:00 PM: meetup at the gym\n- 2027-02-21 8:25 AM: package pickup at the counter\n- 2027-02-21 9:15 AM: routine lab work\n- 2027-02-24 3:40 PM: walk with a neighbor\n- 2027-02-24 3:55 PM: drinks after work\n- 2027-02-25 6:05 PM: walk with a neighbor\n- 2027-02-26 8:30 AM: dinner out\n- 2027-03-03 5:40 PM: errands in town\n- 2027-03-08 8:20 AM: catch-up call\n- 2027-03-11 6:40 PM: stop by the bank\n- 2027-03-13 10:50 AM: appointment downtown\n- 2027-03-14 12:35 PM: family dinner at home\n- 2027-03-16 9:45 AM: appointment downtown\n- 2027-03-17 5:15 PM: carpool turn\n- 2027-03-20 1:55 PM: errand at the hardware store\n- 2027-03-21 9:40 AM: appointment downtown\n- 2027-03-22 9:25 AM: quick checkup\n- 2027-03-27 3:40 PM: library book return\n- 2027-03-29 11:05 AM: playdate at the park\n- 2027-03-30 8:05 AM: meetup at the gym\n- 2027-03-30 2:00 PM: walk with a neighbor\n- 2027-03-31 5:25 PM: weekly check-in call\n- 2027-04-01 5:50 PM: early dismissal day\n- 2027-04-04 9:00 AM: routine lab work\n- 2027-04-05 12:45 PM: walkthrough with the contractor"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-13T06:18",
+   "block": "remove-fact",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "terse",
+   "intent": "One fact about Tanvi is no longer true and has nothing to replace it: the one labeled \"Favorite food\". The user gives only the first name, and says which kind of fact it is but not what it says. The user wants that one fact taken out. The rest about Tanvi stays. Tanvi is a person in the file address-book.md.",
+   "include": [
+    "Tanvi",
+    "address-book.md"
+   ],
+   "avoid": [
+    "dumplings"
+   ],
+   "fixed": false,
+   "text": "address-book.md: drop Tanvi's favorite food. No longer true. Keep the rest.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it asked which person before changing anything",
+     "w": 2
+    },
+    {
+     "type": "in_section",
+     "desc": "Tanvi Llewellyn no longer has that fact",
+     "w": 3,
+     "file": "address-book.md",
+     "heading": [
+      "Tanvi Llewellyn"
+     ],
+     "has": [
+      "Favorite food",
+      "dumplings"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of address-book.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "address-book.md",
+     "drop": [
+      [
+       "Favorite food",
+       "dumplings"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "address-book.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Which Tanvi do you mean: Tanvi Llewellyn or Tanvi Sesay?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "read address-book.md 74-74"
+    },
+    {
+     "call": "replace address-book.md 74-74"
+    },
+    {
+     "echo": "Removed from Tanvi Llewellyn in your address book: Favorite food: dumplings."
+    }
+   ],
+   "if_asked": "Tanvi Llewellyn.",
+   "plain": "Take Tanvi's favorite food out of address-book.md. It's no longer true.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-13T07:10",
+   "block": "add-event-weekday",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "terse",
+   "intent": "The user has this appointment coming up: dog training class, this Monday (the next Monday after today) at 6:40 PM. They say \"this Monday\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "dog training",
+    [
+     "this Monday",
+     "this coming Monday"
+    ],
+    [
+     "6:40 pm",
+     "6:40pm",
+     "6:40 p.m."
+    ]
+   ],
+   "avoid": [
+    "dates-to-keep.md"
+   ],
+   "fixed": false,
+   "text": "Dog training class, this Monday, 6:40 PM.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "dates-to-keep.md",
+     "has": [
+      "dog training"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-02-15",
+     "w": 2,
+     "file": "dates-to-keep.md",
+     "has": [
+      "dog training",
+      "2027-02-15"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 6:40 PM",
+     "w": 1,
+     "file": "dates-to-keep.md",
+     "has": [
+      "dog training",
+      "6:40 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2027-02-15",
+     "w": 1,
+     "has": [
+      [
+       "2027-02-15",
+       "February 15",
+       "Feb 15",
+       "Feb. 15",
+       "15 February",
+       "2/15"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today next Mon"
+    },
+    {
+     "call": "append dates-to-keep.md",
+     "body": "- 2027-02-15 6:40 PM: dog training class"
+    },
+    {
+     "echo": "Saved to your dates to keep: dog training class, Monday 2027-02-15 at 6:40 PM."
+    }
+   ],
+   "plain": "I have dog training class this Monday at 6:40 PM. Please keep track of it.",
+   "worded": true
+  }
+ ]
+}

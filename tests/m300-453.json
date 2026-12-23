@@ -1,0 +1,83 @@
+{
+ "id": "m300-453",
+ "now": "2027-07-11T15:35",
+ "plan": {
+  "edition": 4,
+  "kind": "mixed",
+  "units": {
+   "worth": {
+    "min": 1,
+    "hr": 60
+   },
+   "asked": "minutes"
+  },
+  "person": "a beekeeper on a smallholding",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "garden-time.md": "# Garden time\nI keep track of garden chores at Lark Acre, where I keep my bees.\n\n- 2027-06-21: 35 min weeding the path to the hives\n- 2027-06-23: 1 hr weeding the currant patch\n- 2027-06-25: Spotted a toad under the back step\n- 2027-06-27: 45 min weeding around the lavender by the honey shed\n- 2027-07-01: 1.5 hr weeding the onion bed\n- 2027-07-04: The latch on the orchard gate is sticking again\n- 2027-07-07: 25 min weeding under the gooseberries\n- 2027-07-10: 50 min weeding the gravel by the water trough",
+  "choir-notes.md": "# Choir notes\nThings I want to remember for choir practice at Ludlow Methodist Hall.\n\n- Ask Judith if I can borrow her spare blue folder.\n- Pencil a breath before the last verse of The Water Is Wide.\n- Bring the lemon cake on Thursday; Maureen is bringing tea.\n- Look for my green scarf on the hook by the piano."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-07-11T15:35",
+   "block": "units-mixed",
+   "level": 2,
+   "text": "How many minutes of weeding have I logged so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 305 minutes",
+     "w": 3,
+     "has": [
+      [
+       "305"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search weeding"
+    },
+    {
+     "call": "calc 35 + 1 * 60 + 45 + 1.5 * 60 + 25 + 50"
+    },
+    {
+     "echo": "305 minutes so far."
+    }
+   ]
+  }
+ ]
+}

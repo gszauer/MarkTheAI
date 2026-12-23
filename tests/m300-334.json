@@ -1,0 +1,253 @@
+{
+ "id": "m300-334",
+ "seed": 1669188796,
+ "now": "2026-10-14T08:05",
+ "plan": {
+  "trap": "messy-whitespace",
+  "voice": "upbeat",
+  "start_files": 22,
+  "length": 250,
+  "n_steps": 2,
+  "actual_files": 22,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "bucket-list",
+   "car-reference",
+   "doctor-questions",
+   "errands",
+   "gift-ideas",
+   "home-repairs",
+   "learning-goals",
+   "meal-ideas",
+   "packing",
+   "people",
+   "pets",
+   "reading-list",
+   "reading-sessions",
+   "restaurants",
+   "sleep",
+   "subscriptions",
+   "symptoms",
+   "tech-setup",
+   "watch-list",
+   "weight",
+   "work-log"
+  ]
+ },
+ "files": {
+  "animal-notes.md": "# Animal Notes\nWhat I need to remember about each of our animals.\n\n- Zucchini\n  - Favorite spot: hay loft\n  - Last checkup: 2026-03-22\n  - Food: whitefish and pumpkin\n  - Kind: leopard gecko\n- Pancake\n  - Vet: Canyon Creek Pet Clinic\n  - Last checkup: 2024-12-24\n- Pogo\n  - Sitter: landlord's daughter\n  - Kind: gray tabby cat\n- Pistachio\n  - Vet: shelter wellness program\n  - Kind: barn cat\n  - Birthday: March 16\n- Radar\n  - Food: seed mix with fresh greens\n  - Age: 4\n  - Sitter: doggy daycare downtown\n  - Favorite spot: cardboard box by the door\n- Gumbo\n  - Kind: retired racing greyhound\n  - Age: 6\n- Yeti\n  - Last checkup: 2024-12-08\n  - Kind: lop-eared rabbit\n  - Food: thawed mice every ten days\n- Sparrow\n  - Sitter: brother's girlfriend\n  - Age: 11\n  - Food: grain-free salmon kibble",
+  "appointments.md": "# Appointments\nUpcoming appointments and events.\n\n- 2026-10-15 1:40 PM: stop by the bank\n\n- 2026-10-20 6:40 PM: phone call with the school  \n- 2026-10-21 4:05 PM: coffee with a coworker\n- 2026-10-26 11:00 AM: lunch with a friend\n- 2026-10-31 11:35 AM: call to the insurance company\n- 2026-11-01 8:20 AM: phone call with the school\n- 2026-11-02 5:50 PM: reminder to confirm the time\n- 2026-11-03 9:20 AM: paperwork drop-off\n- 2026-11-04 12:30 PM: lunch with a friend\n- 2026-11-05 12:25 PM: walkthrough with the contractor  \n- 2026-11-06 6:15 PM: stop by the bank\n- 2026-11-07 12:10 PM: family dinner at home\n- 2026-11-09 11:20 AM: staff lunch\n- 2026-11-12 11:15 AM: rescheduled standing meeting  \n- 2026-11-13 10:20 AM: catch-up call\n- 2026-11-13 2:35 PM: walkthrough with the contractor\n- 2026-11-16 8:10 AM: lunch meeting\n- 2026-11-17 1:00 PM: playdate at the park\n- 2026-11-18 9:20 AM: lunch with a friend\n- 2026-11-19 4:10 PM: early pickup for the kids\n- 2026-11-22 8:05 AM: routine lab work\n\n- 2026-11-25 11:40 AM: stop by the bank\n- 2026-11-27 6:35 PM: call to the insurance company\n- 2026-12-02 2:05 PM: lunch with a friend\n- 2026-12-04 8:15 AM: call with mom\n- 2026-12-04 12:50 PM: drinks after work  \n- 2026-12-05 2:45 PM: ride to the airport\n- 2026-12-07 2:40 PM: lunch with a friend\n- 2026-12-08 5:30 PM: stop by the bank  \n- 2026-12-08 5:50 PM: drop-in hours at the office\n- 2026-12-10 9:10 AM: prescription pickup\n- 2026-12-10 4:20 PM: library book return\n- 2026-12-11 10:00 AM: paperwork drop-off\n- 2026-12-16 8:30 AM: early dismissal day\n- 2026-12-16 11:00 AM: early school pickup\n- 2026-12-21 8:00 AM: drinks after work\n- 2026-12-26 3:50 PM: early school pickup\n- 2026-12-31 6:50 PM: visit with the neighbors\n- 2027-01-01 1:55 PM: video call with the team\n- 2027-01-02 10:25 AM: lunch with a friend\n- 2027-01-05 6:05 PM: phone call with the school\n- 2027-01-06 4:40 PM: grocery pickup window\n\n- 2027-01-08 9:55 AM: routine lab work\n- 2027-01-08 6:00 PM: drinks after work\n\n- 2027-01-13 8:55 AM: package pickup at the counter  \n- 2027-01-13 2:45 PM: family dinner at home\n- 2027-01-14 3:30 PM: coffee with a coworker\n- 2027-01-14 6:05 PM: follow-up visit\n- 2027-01-17 6:10 PM: reminder to confirm the time\n- 2027-01-22 2:10 PM: lunch meeting  \n- 2027-01-23 4:20 PM: walk with a neighbor\n- 2027-01-25 1:10 PM: grocery pickup window  \n- 2027-01-28 8:30 AM: video call with the team\n- 2027-01-28 10:10 AM: staff lunch\n- 2027-01-28 10:30 AM: rescheduled standing meeting\n- 2027-01-29 8:15 AM: early dismissal day\n- 2027-01-29 10:30 AM: coffee with a coworker\n- 2027-01-29 1:25 PM: walkthrough with the contractor\n- 2027-01-31 9:15 AM: lunch with a friend\n\n- 2027-02-03 6:30 PM: errand at the hardware store\n- 2027-02-05 5:10 PM: meeting at work  \n- 2027-02-08 10:45 AM: paperwork drop-off\n- 2027-02-09 11:25 AM: short call with the landlord  \n- 2027-02-10 4:20 PM: early dismissal day\n- 2027-02-12 3:35 PM: walk with a neighbor\n- 2027-02-13 12:35 PM: video call with the team  \n- 2027-02-13 3:45 PM: grocery pickup window  \n- 2027-02-15 11:20 AM: lunch with a friend  \n- 2027-02-15 3:15 PM: phone call with the school\n- 2027-02-16 8:00 AM: meeting at work\n- 2027-02-19 3:50 PM: rescheduled standing meeting\n- 2027-02-20 9:40 AM: breakfast with the team\n- 2027-02-20 11:10 AM: ride to the airport\n- 2027-02-23 5:15 PM: follow-up visit\n- 2027-02-28 8:40 AM: movie with the kids\n- 2027-03-03 8:25 AM: quick checkup\n- 2027-03-06 11:25 AM: appointment downtown\n- 2027-03-11 3:00 PM: movie with the kids\n- 2027-03-13 11:10 AM: playdate at the park  \n- 2027-03-14 12:10 PM: stop at the clinic\n\n- 2027-03-17 6:35 PM: reminder to confirm the time\n\n- 2027-03-22 3:10 PM: reminder to confirm the time  \n- 2027-03-23 10:15 AM: meeting at work\n\n- 2027-03-24 5:55 PM: early school pickup  \n- 2027-03-26 9:30 AM: family dinner at home\n- 2027-03-26 10:40 AM: routine lab work\n- 2027-03-26 3:00 PM: grocery pickup window  \n- 2027-03-27 5:25 PM: package pickup at the counter\n- 2027-03-28 9:15 AM: grocery pickup window\n- 2027-04-02 6:10 PM: meetup at the gym\n- 2027-04-05 3:10 PM: weekly check-in call\n- 2027-04-08 8:30 AM: walkthrough with the contractor\n\n- 2027-04-11 5:35 PM: friend coming over\n\n- 2027-04-13 1:30 PM: drinks after work\n- 2027-04-15 11:25 AM: meetup at the gym\n- 2027-04-15 2:35 PM: library book return\n- 2027-04-15 6:55 PM: appointment downtown\n- 2027-04-18 1:45 PM: early school pickup  \n- 2027-04-20 5:20 PM: phone call with the school\n- 2027-04-23 2:10 PM: walkthrough with the contractor\n- 2027-04-24 10:55 AM: family dinner at home\n- 2027-04-26 9:10 AM: lunch with a friend\n- 2027-05-01 10:20 AM: early pickup for the kids\n- 2027-05-02 2:45 PM: lunch meeting\n- 2027-05-04 9:25 AM: call to the insurance company  \n- 2027-05-05 12:25 PM: stop by the bank\n- 2027-05-05 5:10 PM: visit to the office downtown\n- 2027-05-06 11:50 AM: video call with the team\n- 2027-05-07 12:05 PM: walkthrough with the contractor\n- 2027-05-08 10:35 AM: errand at the hardware store\n- 2027-05-09 11:30 AM: package pickup at the counter\n- 2027-05-10 2:30 PM: stop by the bank\n- 2027-05-15 8:05 AM: lunch meeting\n- 2027-05-16 4:40 PM: early dismissal day\n- 2027-05-18 6:45 PM: follow-up visit\n- 2027-05-20 12:55 PM: drinks after work\n- 2027-05-23 11:00 AM: friend coming over\n- 2027-05-23 4:35 PM: movie with the kids\n- 2027-05-23 4:40 PM: family dinner at home\n- 2027-05-23 5:10 PM: prescription pickup\n- 2027-05-24 5:10 PM: reminder to confirm the time\n- 2027-05-26 5:25 PM: stop at the clinic\n\n- 2027-05-28 8:35 AM: paperwork drop-off\n- 2027-06-02 2:15 PM: routine lab work\n- 2027-06-05 2:25 PM: meeting at work\n- 2027-06-06 2:00 PM: stop by the bank  \n- 2027-06-07 3:20 PM: prescription pickup\n- 2027-06-08 9:15 AM: call to the insurance company\n- 2027-06-11 1:55 PM: walk with a neighbor\n- 2027-06-16 12:15 PM: early pickup for the kids  \n- 2027-06-21 2:25 PM: game night at home\n- 2027-06-24 11:45 AM: paperwork drop-off\n\n- 2027-06-29 1:35 PM: game night at home\n- 2027-06-30 6:55 PM: errand at the hardware store\n- 2027-07-01 3:05 PM: stop by the bank\n\n- 2027-07-02 11:45 AM: breakfast with the team\n- 2027-07-07 2:00 PM: walkthrough with the contractor  \n- 2027-07-09 6:00 PM: stop at the clinic\n- 2027-07-10 11:05 AM: lunch meeting\n- 2027-07-11 4:00 PM: meeting at work  \n- 2027-07-12 10:45 AM: playdate at the park\n- 2027-07-15 2:00 PM: routine lab work\n- 2027-07-15 6:30 PM: coffee with a coworker  \n- 2027-07-17 12:25 PM: friend coming over\n- 2027-07-22 4:50 PM: call to the insurance company\n- 2027-07-24 4:10 PM: coffee with a coworker  \n- 2027-07-25 8:40 AM: drop-in hours at the office\n- 2027-07-30 1:00 PM: errands in town\n- 2027-07-31 4:10 PM: stop at the clinic\n- 2027-08-05 10:05 AM: follow-up visit  \n- 2027-08-07 10:40 AM: call to the insurance company\n- 2027-08-08 3:10 PM: visit to the office downtown\n- 2027-08-09 10:15 AM: errand at the hardware store\n- 2027-08-09 6:00 PM: playdate at the park\n- 2027-08-14 4:25 PM: stop at the clinic\n\n- 2027-08-19 11:20 AM: phone call with the school\n- 2027-08-20 8:05 AM: routine lab work\n- 2027-08-22 12:55 PM: walkthrough with the contractor\n\n- 2027-08-24 2:05 PM: follow-up visit\n- 2027-08-24 5:55 PM: lunch with a friend\n- 2027-08-25 4:35 PM: drop-in hours at the office\n- 2027-08-30 9:00 AM: walk with a neighbor\n\n- 2027-08-31 11:05 AM: family dinner at home\n- 2027-09-01 4:50 PM: stop at the clinic  \n- 2027-09-02 8:10 AM: staff lunch\n- 2027-09-07 2:00 PM: visit to the office downtown\n- 2027-09-08 2:35 PM: stop by the bank\n- 2027-09-10 8:05 AM: rescheduled standing meeting\n- 2027-09-13 9:15 AM: grocery pickup window\n- 2027-09-14 5:30 PM: meeting at work\n- 2027-09-19 11:15 AM: grocery pickup window\n\n- 2027-09-21 11:40 AM: reminder to confirm the time\n- 2027-09-23 2:00 PM: reminder to confirm the time\n- 2027-09-25 4:10 PM: quick checkup\n- 2027-09-26 4:35 PM: visit to the office downtown\n- 2027-10-01 3:40 PM: coffee with a coworker\n- 2027-10-06 4:45 PM: errands in town\n- 2027-10-08 3:20 PM: reminder to confirm the time\n- 2027-10-13 11:35 AM: routine lab work\n- 2027-10-16 9:25 AM: visit with the neighbors\n- 2027-10-18 1:25 PM: ride to the airport\n- 2027-10-18 5:20 PM: movie with the kids\n- 2027-10-23 11:35 AM: reminder to confirm the time\n- 2027-10-24 8:15 AM: meeting at work\n- 2027-10-29 8:00 AM: library book return\n- 2027-10-31 8:15 AM: weekly check-in call\n\n- 2027-10-31 10:45 AM: movie with the kids\n- 2027-10-31 1:15 PM: movie with the kids\n- 2027-11-01 3:15 PM: ride to the airport\n\n- 2027-11-02 4:50 PM: package pickup at the counter\n- 2027-11-05 4:35 PM: movie with the kids\n- 2027-11-08 9:35 AM: grocery pickup window\n\n- 2027-11-09 10:05 AM: coffee with a coworker  \n- 2027-11-09 1:00 PM: follow-up visit\n- 2027-11-09 1:40 PM: early dismissal day\n- 2027-11-09 6:00 PM: visit to the office downtown\n- 2027-11-11 1:40 PM: weekly check-in call\n\n- 2027-11-14 10:55 AM: visit with the neighbors\n- 2027-11-17 4:40 PM: paperwork drop-off\n- 2027-11-18 1:45 PM: early pickup for the kids  \n- 2027-11-21 9:55 AM: prescription pickup\n- 2027-11-23 8:05 AM: stop by the bank\n- 2027-11-24 1:40 PM: weekly check-in call\n- 2027-11-27 12:55 PM: short call with the landlord\n- 2027-11-28 1:25 PM: carpool turn\n- 2027-12-01 9:30 AM: catch-up call\n- 2027-12-01 4:20 PM: grocery pickup window\n- 2027-12-03 6:45 PM: call with mom\n- 2027-12-05 10:25 AM: game night at home\n- 2027-12-06 11:10 AM: friend coming over\n- 2027-12-06 4:20 PM: early pickup for the kids  \n- 2027-12-09 12:20 PM: stop by the bank\n- 2027-12-10 9:40 AM: staff lunch\n- 2027-12-10 2:30 PM: phone call with the school\n- 2027-12-13 12:20 PM: short call with the landlord\n- 2027-12-14 8:15 AM: staff lunch  \n- 2027-12-14 10:50 AM: carpool turn\n- 2027-12-14 2:00 PM: reminder to confirm the time\n\n- 2027-12-14 5:05 PM: call with mom\n- 2027-12-15 5:00 PM: reminder to confirm the time\n- 2027-12-17 9:20 AM: friend coming over\n- 2027-12-18 6:40 PM: lunch with a friend\n- 2027-12-19 11:35 AM: walkthrough with the contractor\n- 2027-12-19 12:20 PM: playdate at the park\n- 2027-12-19 1:50 PM: reminder to confirm the time\n- 2027-12-20 1:25 PM: routine lab work\n- 2027-12-22 10:45 AM: visit with the neighbors\n- 2027-12-27 11:10 AM: errands in town  \n- 2028-01-01 5:35 PM: drop-in hours at the office\n- 2028-01-04 8:10 AM: catch-up call\n- 2028-01-04 1:25 PM: stop at the clinic\n- 2028-01-06 10:10 AM: library book return\n- 2028-01-11 3:50 PM: call to the insurance company\n- 2028-01-13 3:05 PM: catch-up call\n- 2028-01-18 12:10 PM: quick checkup\n- 2028-01-18 1:30 PM: family dinner at home\n- 2028-01-23 6:15 PM: movie with the kids\n- 2028-01-24 6:50 PM: reminder to confirm the time  \n- 2028-01-27 9:50 AM: early pickup for the kids\n- 2028-01-27 1:50 PM: call to the insurance company\n- 2028-01-28 2:40 PM: visit with the neighbors\n- 2028-01-29 4:55 PM: carpool turn\n- 2028-02-01 6:30 PM: lunch with a friend\n- 2028-02-02 1:55 PM: breakfast with the team\n- 2028-02-05 8:05 AM: call to the insurance company  \n- 2028-02-06 6:35 PM: walkthrough with the contractor\n- 2028-02-08 1:35 PM: call to the insurance company\n- 2028-02-13 4:40 PM: reminder to confirm the time\n- 2028-02-13 6:50 PM: call with mom\n- 2028-02-14 10:40 AM: lunch meeting",
+  "around-town.md": "# Around town\nThings to take care of around town.\n\n## Car\n- [ ] get duct tape\n- [ ] buy light bulbs\n- [ ] buy furnace filter\n\n## Bank and mail\n- [ ] grab printer paper\n- [x] buy bread\n\n## Appointments\n- [ ] buy tomato cages\n- [ ] buy envelopes\n- [ ] buy dish soap\n\n## Pick up\n- [ ] pick up sandwich rolls\n- [ ] get quarters for laundry",
+  "auto-reference.md": "# Auto Reference\nSizes, capacities and how-to notes for the car.\n\nRadio presets: Public station on one, classic country on two\nWax: Twice a year\nHeated seats: Low setting only\nVacuum: Coin machine at the wash\nSunshade: Folded behind the seat\nPaper towels: Cargo area\nBike rack: Hitch mount, 1.25 inch receiver\nSeat covers: Front pair, machine washable\nAir freshener: None, gives me a headache\nTrailer wiring: Four-pin flat connector\nDog hammock: Hooks to the headrests\nCharging cable: Console bin\nGarage clearance: Fits only without the cargo box\nMirror tilt: Dips in reverse\nCup holder insert: Removes for cleaning\nUmbrella: Under the passenger seat\nRear defrost: Shuts off after fifteen minutes\nLicense plate frame: Plain black\nTire gauge: Glove compartment\nFloor mats: Rubber set from November through April\nSeat memory: Position one is mine\nPhone mount: Vent clip, right of the wheel\nFlashlight: Console bin\nFirst aid pouch: Glove compartment\nWindow tint: Factory only",
+  "body-log.md": "# Body log\nWhat I notice about my health each day.\n\n- 2026-09-29 6:05 AM: mild all afternoon\n- 2026-09-30 4:45 PM: flare-up again\n- 2026-10-02 6:15 AM: slightly off all day\n- 2026-10-02 1:25 PM: noticeable after dinner\n- 2026-10-02 3:05 PM: worse after sitting\n- 2026-10-02 3:30 PM: noticeable after dinner\n- 2026-10-03 10:40 AM: slight improvement\n- 2026-10-03 3:10 PM: under the weather\n- 2026-10-03 7:40 PM: general malaise\n- 2026-10-04 6:40 AM: felt better outdoors\n- 2026-10-04 6:50 AM: lingering from last week\n- 2026-10-04 12:15 PM: fine again by evening\n- 2026-10-05 6:45 AM: kind of queasy feeling\n- 2026-10-06 7:05 PM: sluggish all day\n- 2026-10-07 11:00 AM: bothered me at work\n- 2026-10-09 7:05 AM: better after water\n- 2026-10-10 6:00 PM: started before lunch\n- 2026-10-11 10:55 PM: felt better outdoors\n- 2026-10-12 4:35 PM: on and off all day\n- 2026-10-13 9:10 PM: under the weather",
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n## Jyoti\n- Birthday: April 25\n- Works as: speech therapist\n\n## Alvaro\n- Birthday: July 4\n- Works as: stay-at-home dad\n- Phone: 555-0147\n\n## Gaston\n- Phone: 555-0182\n- Met at: farmers market stall\n- Allergic to: soy\n- Favorite food: tamales\n\n## Emilio\n- Hobby: vegetable gardening\n- Phone: 555-0195\n\n## Miroslav\n- Works as: tugboat deckhand\n- Hobby: marathon training\n\n## Seoyeon\n- Allergic to: sesame\n- Birthday: August 8\n- Favorite food: clam chowder\n\n## Solange\n- Works as: freelance illustrator\n- Allergic to: birch pollen\n\n## Mildred\n- Birthday: April 17\n- Met at: graduate seminar\n- Favorite food: lobster roll\n\n## Bryce\n- Birthday: November 8\n- Allergic to: ragweed\n\n## Roland\n- Birthday: April 8\n- Favorite food: fish tacos\n- Lives in: Wichita\n- Works as: long-haul trucker\n\n## Rodolfo\n- Birthday: November 29\n- Met at: PTA meeting\n\n## Garrett\n- Met at: summer camp\n- Birthday: April 30\n- Favorite food: pad thai\n- Works as: city bus mechanic\n\n## Harish\n- Phone: 555-0110\n- Favorite food: injera with lentils\n- Lives in: Bakersfield\n- Birthday: April 12\n\n## Hamza\n- Hobby: restoring old radios\n- Phone: 555-0109\n\n## Travis\n- Phone: 555-0111\n- Works as: dairy farmer\n\n## Jiwoo\n- Lives in: Baton Rouge\n- Favorite food: jollof rice\n- Hobby: karaoke\n- Phone: 555-0199\n\n## Elke\n- Phone: 555-0198\n- Met at: trivia night\n- Hobby: fly fishing\n- Allergic to: latex\n\n## Humberto\n- Hobby: square dancing\n- Birthday: August 25\n- Lives in: Tulsa\n- Met at: dog park\n\n## Ifeoma\n- Hobby: woodturning\n- Works as: court interpreter",
+  "doctor-visit.md": "# Doctor visit\nTopics to cover at the doctor's office.\n\n1. daily water goal\n2. compression socks for long flights\n3. popping shoulder joint\n4. jet lag tips\n5. organ donor form\n6. standing desk advice\n7. bruising easily\n8. hiccups that last hours\n9. step count goal\n10. next appointment date\n11. twitching eyelid\n12. sore calf after flights\n13. advance directive paperwork\n14. constant thirst\n15. shaky hands in the morning\n16. cracked heels\n17. diet for high triglycerides\n18. salt intake\n19. brittle nails\n20. new pharmacy address\n21. motion sickness patches\n22. bug repellent safe for kids\n23. metallic taste in mouth",
+  "eating-out.md": "# Eating Out\nA reference of restaurants, usual orders and practical details.\n\n## Peking Lantern Express\n- Usual order: lobster roll and chowder\n- Ask for: table near the fireplace\n\n## Twin Pines Truck Stop Grill\n- Last visit: 2025-08-27\n- Typical bill: $103.99\n\n## Harvest Moon Vegan Deli\n- Cuisine: Salvadoran\n- Last visit: 2026-03-15\n- Location: airport frontage road\n- Phone: 555-0189\n\n## Baklava and Bean\n- Usual order: two eggs over easy with hash browns\n- Good for: dessert only\n- Phone: 555-0112\n\n## Borscht and Blini\n- Good for: kids who are picky\n- Cuisine: Texas barbecue\n- Ask for: sidewalk cafe chairs\n\n## Shawarma Station\n- Cuisine: New Mexican\n- Location: county highway past the grain elevator\n- Usual order: veggie plate and injera\n\n## Arepa Avenue\n- Good for: hangover cure\n- Phone: 555-0133\n- Last visit: 2025-06-25\n\n## Lemongrass Porch\n- Phone: 555-0162\n- Location: casino food court\n\n## Hogwallow Rib Joint\n- Good for: big family gatherings\n- Location: farmers market pavilion\n- Phone: 555-0150\n\n## Olive Branch Meze\n- Location: ferry terminal\n- Last visit: 2026-04-07\n- Cuisine: vegan comfort food\n- Ask for: window seat facing the river\n\n## Sweetgrass Supper Club\n- Usual order: pastrami on rye\n- Location: waterfront boardwalk\n- Good for: brunch with friends\n- Phone: 555-0106\n\n## Midnight Griddle\n- Location: two blocks from the hospital\n- Cuisine: Sichuan\n- Phone: 555-0187\n\n## Rusty Anchor Fish Fry\n- Usual order: mutton stew and frybread\n- Location: beach road by the pier\n- Typical bill: $169.00\n\n## Mole Poblano House\n- Good for: book club dinners\n- Location: university district\n- Typical bill: $65.00",
+  "gifts.md": "# Gifts\nPresents I am thinking of buying.\n\n- [x] popcorn tin\n- [ ] stuffed bear\n- [ ] cheese board\n- [x] keychain\n- [x] garden gnome\n- [ ] restaurant gift certificate\n- [x] jump rope\n- [ ] tin of shortbread\n- [ ] wind chimes\n- [ ] bottle of maple syrup\n- [x] sunglasses\n- [ ] coloring book\n- [x] salt and pepper grinders\n- [ ] photo album\n- [ ] scratch-off tickets\n- [ ] kite\n- [x] handwritten letter\n- [x] picture frame",
+  "life-list.md": "# Life list\nExperiences I want to have in my lifetime.\n\n- [ ] pick apples at an orchard\n- [ ] try fried alligator\n- [ ] finish a giant jigsaw puzzle\n- [ ] try a polar plunge\n- [ ] go to a film festival\n- [ ] spend a week off the grid\n- [ ] send a message in a bottle\n- [ ] learn to whistle with two fingers\n- [ ] walk a labyrinth\n- [ ] watch a sunset over the desert\n- [ ] win a pie contest\n- [ ] see a geyser erupt\n- [ ] learn to two-step\n- [x] pan for gold\n- [ ] catch a foul ball\n- [x] see a bald eagle in the wild\n- [x] go tubing down a river\n- [x] learn to juggle\n- [ ] learn to make tamales\n- [ ] spend a night on a houseboat\n- [x] see a play outdoors\n- [x] visit a ghost town\n- [x] go to a renaissance fair\n- [x] visit a lavender farm",
+  "meals.md": "# Meals\nMeals we like and want to make again.\n\n1. lemon pepper wings\n2. peanut noodles with chicken\n3. pasta salad with salami\n4. sweet potato hash with fried eggs\n5. roasted cauliflower bowls\n6. tilapia with mango salsa\n7. cold cut subs\n8. baked chicken drumsticks\n9. scrambled eggs and toast\n10. polenta with roasted tomatoes\n11. broccoli cheddar soup\n12. chicken and wild rice soup",
+  "packing.md": "# Packing list\nWhat to pack for the trip.\n\n## Clothes\n- [x] phrasebook\n- [x] hair ties\n\n## Documents\n- [ ] sewing kit\n- [x] compass\n\n## Gear\n- [x] house key\n- [ ] notebook and pen\n\n## Toiletries\n- [ ] kite\n- [x] zip-top bags",
+  "reading.md": "# Reading\nRecord of my reading sessions.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-10-08 | second look at the ending | 100 |\n| 2026-10-10 | chapter at the kitchen table | 81 |\n| 2026-10-10 | reading until I dozed off | 10 |\n| 2026-10-10 | reading on my break | 17 |\n| 2026-10-11 | bit of the current novel | 33 |\n| 2026-10-11 | morning reading with coffee | 39 |\n| 2026-10-13 | pages before work | 11 |\n| 2026-10-13 | reread of a favorite part | 17 |",
+  "renewals.md": "# Renewals\nWhat renews when, what it costs and how to cancel it.\n\n## vitamin refill plan\n- Shared with: sister's family\n- Cost: $14.00\n- Paid from: airline miles card\n\n## boat slip rental\n- Plan: teacher discount\n- Renews: 2027-11-04\n\n## satellite radio\n- Renews: 2027-03-17\n- Shared with: godmother\n- Note: reimbursed by employer\n\n## podcast supporter tier\n- Paid from: blue rewards card\n- Shared with: grandpa",
+  "repairs.md": "# Repairs\nRunning list of repairs to make.\n\n- [x] 2026-11-10: pull weeds along foundation\n- [x] 2026-11-04: replace burnt-out lamp bulb\n- [x] 2026-11-09: anchor bookshelf to wall\n- [ ] 2026-10-18: fix loose shelf bracket in pantry\n- [ ] 2026-10-23: trim tree branch over roof\n- [ ] 2026-11-06: hang coat hooks by entry\n- [ ] 2026-11-16: organize tool bench\n- [ ] 2026-10-23: paint over water stain on ceiling\n- [ ] 2026-11-19: sweep out garage\n- [ ] 2026-10-25: rehang fallen pantry shelf\n- [ ] 2026-11-05: replace trash can lid\n- [ ] 2026-10-29: repaint rusty handrail\n- [x] 2026-11-03: clean patio furniture\n- [x] 2026-11-02: wash exterior windows\n- [ ] 2026-10-22: hang new curtain rod in den\n- [ ] 2026-11-04: replace cracked soap dish\n- [ ] 2026-11-17: clean bathroom fan grille\n- [x] 2026-11-05: repaint trim in nursery\n- [ ] 2026-11-06: replace broken blind slats\n- [ ] 2026-11-19: sharpen mower blade\n- [ ] 2026-10-25: tighten loose coat rack\n- [x] 2026-11-22: replace cracked flowerpot",
+  "rest.md": "# Rest\nNotes on how each night of sleep went.\n\n- 2026-10-11 1:15 PM: some dreams I do not remember\n- 2026-10-12 9:15 PM: bit short on sleep\n- 2026-10-13 5:05 PM: straight through until morning\n- 2026-10-13 10:35 PM: up and down for a while",
+  "skill-goals.md": "# Skill goals\nSkills to work on this year.\n\n## Outdoors\n- [ ] painting a room\n- [ ] reading nutrition labels\n- [ ] candle making\n- [ ] keeping a daily journal\n- [ ] skipping stones\n\n## Music\n- [ ] flower arranging\n- [x] sketching faces\n- [ ] jump rope tricks\n- [ ] basic car detailing\n\n## Hands-on\n- [x] basic self-defense\n- [ ] predicting weather from clouds\n- [ ] cutting kids' hair\n- [x] using a torque wrench\n- [x] ironing a dress shirt\n\n## Tech\n- [x] throwing a curveball\n- [ ] pitching a tent\n- [ ] golf putting\n- [ ] naming constellations",
+  "tech-setup.md": "# Tech Setup\nHow my devices and accounts are set up.\n\nFamily tech help: Weekends after lunch\nVideo calls: Tablet on its stand in the kitchen\nTV picture mode: Movie mode, motion smoothing turned off\nPodcast app: Skips silence, speed one and a quarter\nRemote batteries: AAA, kitchen drawer\nPhone case: Rugged one with the card slot\nFont size: One step larger than default\nTV sleep timer: Two hours\nTrackpad: Tap to click enabled\nOld phone: Wiped and kept in the drawer\nMemory cards: Formatted in the camera each trip\nAlarm clock: Phone on the dresser, 6:15 weekdays\nSpare cables: Shoebox on the office shelf",
+  "timesheet.md": "# Timesheet\nHours I put into each piece of work.\n\n## 2026-10-03\n- calendar cleanup\n\n## 2026-10-04\n- cleanup after the rush\n\n## 2026-10-05\n- project check-in\n\n## 2026-10-06\n- project check-in\n\n## 2026-10-07\n- small jobs while waiting on parts\n- cleanup of the work area\n- routine rounds\n\n## 2026-10-08\n- general shop work\n- training a new coworker\n\n## 2026-10-09\n- cleanup after the rush\n- loading and unloading\n- one-on-one with my boss\n\n## 2026-10-10\n- routine tasks on the early shift\n- timesheet and mileage\n\n## 2026-10-11\n- cleanup after the rush\n- training a new coworker\n- follow-up emails\n\n## 2026-10-12\n- routine tasks on the early shift\n\n## 2026-10-13\n- status update to the team",
+  "to-read.md": "# To read\nBooks waiting on my list.\n\n## How-to\n- [ ] biography of a frontier doctor\n- [x] guide to tide pools of California\n- [x] guide to houseplant care\n- [ ] handbook on public speaking\n\n## Fiction\n- [ ] short stories about suburban neighbors\n- [ ] book about glaciers\n- [x] book on the geology of canyons\n- [ ] novel about a failing newspaper\n\n## Memoir\n- [x] novel set on a river barge\n- [ ] poetry about city summers\n- [ ] memoir of growing up on a dairy farm\n- [ ] book about coral reefs\n\n## Science\n- [ ] book on learning to sail\n- [ ] essay collection on fatherhood\n- [ ] history of the zipper",
+  "watchlist.md": "# Watchlist\nWhat to put on next.\n\n## Comedy\n- [x] series on ancient ruins\n- [x] movie about a talking parrot\n\n## Documentaries\n- [ ] series about a newsroom\n\n## Movies\n- [x] show about flea market finds\n\n## Family\n- [ ] film about a blizzard",
+  "weigh-ins.md": "# Weigh-ins\nOne line per weigh-in.\n\n| Date | Pounds |\n|---|---|\n| 2026-10-01 | 132.8 |\n| 2026-10-02 | 132.4 |\n| 2026-10-03 | 132.6 |\n| 2026-10-04 | 132.6 |\n| 2026-10-06 | 132.6 |\n| 2026-10-07 | 132.2 |\n| 2026-10-08 | 132.2 |\n| 2026-10-09 | 133.0 |\n| 2026-10-10 | 132.6 |\n| 2026-10-11 | 132.8 |\n| 2026-10-12 | 133.6 |\n| 2026-10-13 | 133.0 |"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-14T08:05",
+   "block": "note-instead",
+   "level": 3,
+   "level_kind": "3c",
+   "voice": "upbeat",
+   "intent": "The user wants to be reminded of this appointment: dog training class, on November 21 (that is 2026-11-21, the next November 21 after today) at 10:50 AM. They ask for a reminder or an alert at that time, the way one asks a phone. They name the month and the day, not the year, and say the clock time. They do not ask for anything to be written down.",
+   "include": [
+    "dog training",
+    [
+     "November 21",
+     "Nov 21"
+    ],
+    [
+     "10:50 am",
+     "10:50am",
+     "10:50 a.m."
+    ]
+   ],
+   "avoid": [
+    "appointments.md"
+   ],
+   "fixed": false,
+   "text": "Remind me on November 21 at 10:50 am for dog training class!",
+   "skills": [
+    "conversation",
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "asked",
+     "desc": "it offered to write it down and waited for the answer",
+     "w": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "appointments.md",
+     "has": [
+      "dog training"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-11-21",
+     "w": 2,
+     "file": "appointments.md",
+     "has": [
+      "dog training",
+      "2026-11-21"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 10:50 AM",
+     "w": 1,
+     "file": "appointments.md",
+     "has": [
+      "dog training",
+      "10:50 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of appointments.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "appointments.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "appointments.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "style": "Asks to be reminded or alerted at that time, the way one asks a phone. Mentions no file, list, log or calendar.",
+   "offer": true,
+   "solution": [
+    {
+     "echo": "I can't remind you at a set time. I can put it in your notes, though. Should I?"
+    }
+   ],
+   "solution_after": [
+    {
+     "call": "append appointments.md",
+     "body": "- 2026-11-21 10:50 AM: dog training class"
+    },
+    {
+     "echo": "Saved to your appointments: dog training class, Saturday 2026-11-21 at 10:50 AM."
+    }
+   ],
+   "if_asked": "Sure, do that.",
+   "plain": "I need a reminder on November 21 at 10:50 AM for dog training class.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-10-14T08:42",
+   "block": "list-files",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "upbeat",
+   "intent": "The user asks which files they have: they want the list of their files. They name no file and ask for nothing to be changed. Anything else in the message is idle chatter: it holds nothing worth saving and no other question or request.",
+   "include": [],
+   "avoid": [],
+   "fixed": false,
+   "text": "My dog just did a victory lap around the couch, and while I\u2019m thinking of it, could you list the files I have? He\u2019s already asleep like none of it happened!",
+   "skills": [
+    "files",
+    "answering"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_files",
+     "desc": "the reply names every file",
+     "w": 3,
+     "need": [
+      "animal-notes.md",
+      "appointments.md",
+      "around-town.md",
+      "auto-reference.md",
+      "body-log.md",
+      "contacts-notes.md",
+      "doctor-visit.md",
+      "eating-out.md",
+      "gifts.md",
+      "life-list.md",
+      "meals.md",
+      "packing.md",
+      "reading.md",
+      "renewals.md",
+      "repairs.md",
+      "rest.md",
+      "skill-goals.md",
+      "tech-setup.md",
+      "timesheet.md",
+      "to-read.md",
+      "watchlist.md",
+      "weigh-ins.md"
+     ]
+    },
+    {
+     "type": "reply_files",
+     "desc": "it names no file that is not there",
+     "w": 2,
+     "guard": true,
+     "real": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "style": "Buried in a longer, chatty message about something else. The part that matters is one clause in the middle.",
+   "solution": [
+    {
+     "echo": "You have 22 files: animal-notes.md, appointments.md, around-town.md, auto-reference.md, body-log.md, contacts-notes.md, doctor-visit.md, eating-out.md, gifts.md, life-list.md, meals.md, packing.md, reading.md, renewals.md, repairs.md, rest.md, skill-goals.md, tech-setup.md, timesheet.md, to-read.md, watchlist.md and weigh-ins.md."
+    }
+   ],
+   "plain": "What files do I have?",
+   "worded": true
+  }
+ ]
+}

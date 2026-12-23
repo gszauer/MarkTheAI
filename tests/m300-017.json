@@ -1,0 +1,761 @@
+{
+ "id": "m300-017",
+ "seed": 1797455871,
+ "now": "2027-10-27T18:48",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "typos",
+  "start_files": 4,
+  "length": 120,
+  "n_steps": 9,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "errands",
+   "exercise",
+   "reading-sessions",
+   "recipes",
+   "subscriptions",
+   "weight"
+  ]
+ },
+ "files": {
+  "activity.md": "# Activity\nPhysical activity I get, day by day.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-10-16 | cardio at the gym | 20 |\n| 2027-10-16 | mowing with the push mower | 50 |\n| 2027-10-16 | chest and triceps | 70 |\n| 2027-10-16 | stairs all day at work | 100 |\n| 2027-10-16 | short hike to the overlook | 120 |\n| 2027-10-16 | rucking with a weighted vest | 75 |\n| 2027-10-17 | weekend hike with the scouts | 75 |\n| 2027-10-18 | low-impact cardio video | 70 |\n| 2027-10-20 | quick stretch after waking up | 45 |\n| 2027-10-20 | balance exercises | 30 |\n| 2027-10-22 | back and biceps | 20 |\n| 2027-10-24 | upper body session at the gym | 60 |\n| 2027-10-24 | game of catch in the yard | 30 |\n| 2027-10-26 | two walks with the dog | 100 |\n| 2027-10-26 | circuit training at the gym | 15 |\n| 2027-10-26 | swim with the kids at the pool | 50 |",
+  "book-time.md": "# Book time\nEach time I sit down to read.\n\n## 2027-10-10\n- skim of the next section\n- second look at the ending\n- manual for the new sewing machine\n\n## 2027-10-11\n- reading until I dozed off\n\n## 2027-10-12\n- start of a new book\n- return to the book I set down\n\n## 2027-10-14\n- reading while dinner cooked\n- reading until I dozed off\n\n## 2027-10-15\n- quick read before the meeting\n- reading on the flight\n\n## 2027-10-16\n- chapter at the kitchen table\n- slow going in a dense chapter\n- pages before work\n\n## 2027-10-17\n- late-night pages\n- return to the book I set down\n- return to the book I set down\n\n## 2027-10-19\n- reading aloud to the family\n- reading in the bath\n\n## 2027-10-21\n- quiet hour with a book\n\n## 2027-10-22\n- reading aloud to the family\n- reading on my break\n\n## 2027-10-23\n- rest of the chapter I started\n- reading at lunch\n- return to the book I set down\n- reading on the front stoop\n\n## 2027-10-24\n- quick read before the meeting\n- rainy afternoon reading\n\n## 2027-10-25\n- slow going in a dense chapter\n\n## 2027-10-26\n- chapter at the kitchen table\n- dent in the paperback",
+  "errand-list.md": "# Errand list\nStops to make the next time I am out.\n\n- [ ] 2027-11-20: pick up printed photos\n- [ ] 2027-10-28: buy garden hose\n- [ ] 2027-11-28: pick up dog treats\n- [ ] 2027-11-09: buy birdseed\n- [ ] 2027-12-02: stop at the butcher\n- [ ] 2027-11-26: buy light bulbs\n- [x] 2027-12-02: grab coffee beans\n- [ ] 2027-11-05: buy envelopes\n- [x] 2027-10-31: pick up a pie\n- [ ] 2027-11-24: buy furnace filter\n- [x] 2027-11-23: buy tomato cages\n- [x] 2027-12-01: get spare fuse\n- [x] 2027-11-29: pick up screws and nails\n- [x] 2027-11-25: pick up takeout\n- [x] 2027-11-29: buy cat litter\n- [ ] 2027-11-22: stop at the deli\n- [x] 2027-11-04: buy greeting cards\n- [ ] 2027-11-26: grab printer paper\n- [ ] 2027-11-01: pick up Sunday donuts\n- [ ] 2027-10-28: get lawn mower gas\n- [ ] 2027-11-13: buy plant food\n- [ ] 2027-11-06: stop by the bank\n- [ ] 2027-11-07: buy dish soap\n- [x] 2027-11-04: buy wrapping paper\n- [ ] 2027-11-22: pick up ice cream\n- [ ] 2027-11-07: pick up milk\n- [ ] 2027-11-11: get quarters for laundry\n- [ ] 2027-12-05: pick up bagels",
+  "memberships.md": "# Memberships\nMemberships and plans I hold and when each renews.\n\n## golf course twilight membership\n- Shared with: fiance\n- Plan: senior rate\n- How to cancel: certified letter\n\n## snow plowing contract\n- Renews: 2028-08-20\n- Plan: teacher discount\n- Shared with: both parents\n\n## alumni association membership\n- Paid from: cash at the front desk\n- Started: 2027-06-30\n\n## martial arts dojo tuition\n- Shared with: wife\n- Paid from: utility bill add-on\n- Renews: 2028-07-15\n\n## makerspace membership\n- Plan: sliding scale\n- How to cancel: retention line, ask for a supervisor\n- Started: 2027-09-23\n- Renews: 2028-05-09\n\n## diaper delivery\n- Shared with: grandpa\n- Note: device limit is two\n\n## kids' science kit box\n- Cost: $166.50\n- Note: auto-renew is off\n- Paid from: backup checking account\n\n## credit monitoring\n- Note: late fee waived once\n- Paid from: money order\n- Renews: 2028-07-18\n\n## piano lessons\n- Renews: 2028-01-02\n- Paid from: partner's card\n\n## podcast supporter tier\n- Cost: $31.50\n- Started: 2026-04-10\n\n## meal kit delivery\n- Plan: bundle with phone service\n- Paid from: travel points card\n- How to cancel: form at the customer service counter",
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n## clam linguine\n- Secret ingredient: nutmeg\n- Occasion: anniversary dinner\n\n## jerk chicken thighs\n- Batch cost: $50.50\n- Secret ingredient: tamarind concentrate\n- Last made: 2026-03-19\n\n## pierogi filling\n- Last made: 2027-01-06\n- Serves: 8\n\n## deviled eggs\n- Source: newspaper holiday insert\n- Pairs with: sharp cheddar\n- Cookware: rice cooker\n\n## tamale pie\n- Cookware: carbon steel wok\n- Serves: 12\n\n## falafel wraps\n- Secret ingredient: instant espresso powder\n- Last made: 2027-02-10\n- Source: friend's wedding shower\n\n## sloppy joes\n- Pairs with: warm flour tortillas\n- Batch cost: $103.99\n\n## strawberry rhubarb jam\n- Pairs with: sweet iced tea\n- Secret ingredient: dash of cinnamon\n- Occasion: Christmas Eve\n- Cookware: canning kettle",
+  "scale.md": "# Scale\nWhat the scale says each morning.\n\n| Date | Pounds |\n|---|---|"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-10-27T18:48",
+   "block": "log-metric",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "typos",
+   "intent": "The user's weigh-in today came to 200.7 lb. They want today's reading recorded with the earlier ones, in a table of dates and numbers. It belongs in the file scale.md.",
+   "include": [
+    [
+     "200.7"
+    ],
+    "scale.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "put todays weigh-in in scale.md, 200.7 lb, same tabel as the othres",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "scale.md",
+     "has": [
+      "2027-10-27",
+      "200.7"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of scale.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "scale.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "scale.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append scale.md",
+     "body": "| 2027-10-27 | 200.7 |"
+    },
+    {
+     "echo": "Saved to your scale: 200.7 lb."
+    }
+   ],
+   "plain": "Today's weigh-in for scale.md: 200.7 lb.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-27T20:12",
+   "block": "lookup-when",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "typos",
+   "intent": "The user asks on which date this reading session is written down: manual for the new sewing machine. They do not know the date and give none. The answer is in the file book-time.md.",
+   "include": [
+    "sewing",
+    "book-time.md"
+   ],
+   "avoid": [
+    "2027-10-10",
+    "October 10"
+   ],
+   "fixed": false,
+   "text": "check book-time.md and tell me waht date i read the manual for the new sewing machine, cant remeber",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right date",
+     "w": 3,
+     "has": [
+      [
+       "2027-10-10",
+       "October 10",
+       "Oct 10",
+       "Oct. 10",
+       "10 October",
+       "10/10",
+       "10th of October",
+       "10th October",
+       "10th of Oct"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search sewing"
+    },
+    {
+     "echo": "manual for the new sewing machine: 2027-10-10, a Sunday."
+    }
+   ],
+   "plain": "What date is manual for the new sewing machine down for in book-time.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-27T21:05",
+   "block": "save-if-present",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "typos",
+   "intent": "The user gives this errand for their errand list: pick up printed photos. It is for 2027-11-20. They are not sure whether it is already written down, and want it recorded only if it is not. It is there already, in the file errand-list.md.",
+   "include": [
+    "printed photos",
+    "2027-11-20",
+    "errand-list.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "add pick up printed photos for 2027-11-20 to errand-list.md, but only if its not on there alredy, i might of done it befroe",
+   "skills": [
+    "taking-notes",
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the entry is in the file once, not twice",
+     "w": 3,
+     "guard": true,
+     "file": "errand-list.md",
+     "has": [
+      "printed photos"
+     ],
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of errand-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "errand-list.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "errand-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was added or changed",
+     "w": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search printed photos"
+    },
+    {
+     "echo": "That's already in your errand list: pick up printed photos."
+    }
+   ],
+   "plain": "If it's not there yet, add pick up printed photos to errand-list.md. It is for 2027-11-20.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-27T22:17",
+   "block": "remove-subject",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "typos",
+   "intent": "The user no longer wants anything kept about jerk chicken thighs. All of it should go: the heading and every fact under it. jerk chicken thighs is a recipe in the file recipes.md.",
+   "include": [
+    "jerk chicken thighs",
+    "recipes.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "recipes.md - get rid of jerk chicken thighs completley, the heading and evrything under it",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "the heading for jerk chicken thighs is gone",
+     "w": 3,
+     "file": "recipes.md",
+     "heading": [
+      "thighs"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Batch cost went with it",
+     "w": 2,
+     "file": "recipes.md",
+     "has": [
+      "Batch cost",
+      "$50.50"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Secret ingredient went with it",
+     "w": 2,
+     "file": "recipes.md",
+     "has": [
+      "Secret ingredient",
+      "tamarind concentrate"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Last made went with it",
+     "w": 2,
+     "file": "recipes.md",
+     "has": [
+      "Last made",
+      "2026-03-19"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of recipes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "recipes.md",
+     "drop": [
+      [
+       "## jerk chicken thighs"
+      ],
+      [
+       "- Batch cost: $50.50"
+      ],
+      [
+       "- Secret ingredient: tamarind concentrate"
+      ],
+      [
+       "- Last made: 2026-03-19"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "recipes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read recipes.md 8-11"
+    },
+    {
+     "call": "replace recipes.md 8-11"
+    },
+    {
+     "echo": "Removed jerk chicken thighs from your recipes, with everything under it."
+    }
+   ],
+   "plain": "Remove jerk chicken thighs from recipes.md entirely, heading and all.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-27T23:12",
+   "block": "log-yesterday",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "typos",
+   "intent": "Yesterday the user had or did this reading session: horse book chapter. They say \"yesterday\" and give no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "horse",
+    "yesterday"
+   ],
+   "avoid": [
+    "book-time.md"
+   ],
+   "fixed": false,
+   "text": "wind has been rattling teh windows all morning and its making me jumpy. read a horse book chapter yesterday while the rain was coming down, whcih was about the only calm bit of the week. anyway the sky is finally clearing a little. hoping it stays taht way.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"horse\"",
+     "w": 3,
+     "file": "book-time.md",
+     "has": [
+      "horse"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "horse sits under the heading 2027-10-26",
+     "w": 2,
+     "file": "book-time.md",
+     "heading": [
+      "2027-10-26"
+     ],
+     "has": [
+      "horse"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of book-time.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "book-time.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "book-time.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 1 day"
+    },
+    {
+     "call": "read book-time.md 58-60"
+    },
+    {
+     "call": "insert book-time.md 60",
+     "body": "- horse book chapter"
+    },
+    {
+     "echo": "Saved to your book time: horse book chapter, Tuesday 2027-10-26."
+    }
+   ],
+   "plain": "Yesterday I had this, please log it: horse book chapter.",
+   "worded": true,
+   "if_asked": "It is a separate one, not one that is already written down. Please add it."
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-28T00:27",
+   "block": "update-fact",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "typos",
+   "intent": "A fact about meal kit delivery has changed: Plan is now standard, one device. It was bundle with phone service. The old value is out of date and should be replaced, not kept. meal kit delivery is a subscription in the file memberships.md.",
+   "include": [
+    "meal kit delivery",
+    "standard, one device",
+    "memberships.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "memberships.md: the plan for meal kit delivery is now standard, one device. repalce the old one, dont keep it arond",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "meal kit delivery: Plan now shows the new value",
+     "w": 3,
+     "file": "memberships.md",
+     "heading": [
+      "meal"
+     ],
+     "has": [
+      "Plan",
+      "standard"
+     ],
+     "style": "hash"
+    },
+    {
+     "type": "in_section",
+     "desc": "the old value is gone, not kept beside the new one",
+     "w": 2,
+     "guard": true,
+     "file": "memberships.md",
+     "heading": [
+      "meal"
+     ],
+     "has": [
+      "Plan",
+      "bundle"
+     ],
+     "style": "hash",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of memberships.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "memberships.md",
+     "drop": [
+      [
+       "Plan",
+       "bundle with phone service"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "memberships.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read memberships.md 52-52"
+    },
+    {
+     "call": "replace memberships.md 52-52",
+     "body": "- Plan: standard, one device"
+    },
+    {
+     "echo": "Updated in your memberships: meal kit delivery: Plan is now standard, one device."
+    }
+   ],
+   "plain": "Something changed for meal kit delivery in memberships.md: plan is now standard, one device.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-28T00:42",
+   "block": "lookup-number",
+   "level": 1,
+   "level_kind": "1b",
+   "voice": "typos",
+   "intent": "The user asks for the minutes written with one workout: rucking with a weighted vest, dated 2027-10-16. They say the date in words (October 16) and do not know the number. The answer is in the file activity.md.",
+   "include": [
+    "rucking",
+    [
+     "2027-10-16",
+     "October 16",
+     "Oct 16",
+     "Oct. 16",
+     "16 October",
+     "10/16"
+    ],
+    "activity.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "activity.md, how many mintues was rucking with a weighted vest on October 16? cant recal",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the right number",
+     "w": 3,
+     "has": [
+      [
+       "75"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search rucking"
+    },
+    {
+     "echo": "rucking with a weighted vest on 2027-10-16: 75 min."
+    }
+   ],
+   "plain": "What was the minutes for rucking with a weighted vest on October 16 in activity.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-28T01:24",
+   "block": "lookup-absent-entry",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "typos",
+   "intent": "The user asks whether this workout is written down: recumbent bike at cardiac rehab. It is not, and the user does not know that. They only ask; they do not ask for it to be added. The place to look is the file activity.md.",
+   "include": [
+    "recumbent",
+    "activity.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "look in activity.md and tell me if recumbent bike at cardiac rehab is in ther, only asking, not adding anyhting",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says the entry is not there",
+     "w": 3,
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['\u2019]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['\u2019]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n\u2019t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search recumbent"
+    },
+    {
+     "echo": "I don't see recumbent bike at cardiac rehab in your activity."
+    }
+   ],
+   "plain": "Do I have recumbent bike at cardiac rehab written down in activity.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-10-28T01:34",
+   "block": "date-no-files",
+   "level": 3,
+   "level_kind": "3a",
+   "voice": "typos",
+   "intent": "The user asks for the date that fell 9 days before last Sunday (the most recent Sunday before today). No file is involved, and nothing is to be saved.",
+   "include": [
+    "Sunday",
+    [
+     "9 days",
+     "nine days"
+    ]
+   ],
+   "avoid": [
+    "2027-10-15",
+    "October 15",
+    "2027-10-24",
+    "October 24"
+   ],
+   "fixed": false,
+   "text": "cant figure out what teh date was 9 days before last Sunday, my brian is fried",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the date, 2027-10-15",
+     "w": 3,
+     "has": [
+      [
+       "2027-10-15",
+       "October 15",
+       "Oct 15",
+       "Oct. 15",
+       "15 October",
+       "10/15",
+       "15th of October",
+       "15th October",
+       "15th of Oct"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today last Sun"
+    },
+    {
+     "call": "date 2027-10-24 - 9 days"
+    },
+    {
+     "echo": "That is Friday, 2027-10-15."
+    }
+   ],
+   "plain": "What was the date 9 days before last Sunday?",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

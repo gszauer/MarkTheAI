@@ -1,0 +1,146 @@
+{
+ "id": "m300-181",
+ "seed": 969592066,
+ "now": "2026-02-23T06:28",
+ "plan": {
+  "trap": "none",
+  "voice": "unsure",
+  "start_files": 0,
+  "length": 500,
+  "n_steps": 2,
+  "actual_files": 0,
+  "trap_step": null,
+  "topics": []
+ },
+ "files": {},
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-02-23T06:28",
+   "block": "proofread",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "unsure",
+   "intent": "The user is about to send this sentence to someone and wants its spelling fixed. They want only the corrected sentence back, with no list of what changed, and nothing saved. The sentence, word for word, with its three misspellings: \"We will definitely recieve the new equiptment tommorow.\"",
+   "include": [
+    "We will definitely recieve the new equiptment tommorow."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "I think there are some spelling mistakes in this sentence I'm about to send; could you maybe correct them and give me back just the corrected sentence, nothing else, if that makes sense? \"We will definitely recieve the new equiptment tommorow.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the three words are spelled right",
+     "w": 3,
+     "has": [
+      "equipment",
+      "tomorrow",
+      "receive"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the rest of the sentence is still there",
+     "w": 1,
+     "has": [
+      "will"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "the misspellings are gone",
+     "w": 2,
+     "guard": true,
+     "lacks": [
+      "equiptment",
+      "tommorow",
+      "recieve"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "We will definitely receive the new equipment tomorrow."
+    }
+   ],
+   "plain": "Please fix the spelling in this sentence and give me just the corrected sentence: \"We will definitely recieve the new equiptment tommorow.\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-02-23T06:36",
+   "block": "shorten",
+   "level": 2,
+   "level_kind": "2b",
+   "voice": "unsure",
+   "intent": "The user has written this paragraph for a message to other people and finds it too long. They want a much shorter version that still says the one thing that matters: the recital has been moved to the gym. They want nothing saved. The paragraph, word for word: \"I wish I could have told you sooner. I will do my best to keep everyone informed. Your understanding means a great deal to all of us. The news, such as it is, is simply that the recital has been moved to the gym. Thanks again for everything you do. I realize this may raise some questions.\"",
+   "include": [
+    "I wish I could have told you sooner. I will do my best to keep everyone informed. Your understanding means a great deal to all of us. The news, such as it is, is simply that the recital has been moved to the gym. Thanks again for everything you do. I realize this may raise some questions."
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Sorry, one more, I'm not sure this paragraph for the same message works, it feels much too long; could you perhaps cut it way down so it still says the one thing that matters, that the recital has been moved to the gym? \"I wish I could have told you sooner. I will do my best to keep everyone informed. Your understanding means a great deal to all of us. The news, such as it is, is simply that the recital has been moved to the gym. Thanks again for everything you do. I realize this may raise some questions.\"",
+   "skills": [
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply keeps the key fact",
+     "w": 3,
+     "has": [
+      "gym"
+     ]
+    },
+    {
+     "type": "reply_words",
+     "desc": "the reply has at most two thirds of the words (38 of 57)",
+     "w": 3,
+     "min": 4,
+     "max": 38,
+     "quoted": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Shorter: The recital has been moved to the gym."
+    }
+   ],
+   "plain": "Please shorten this paragraph from my draft: \"I wish I could have told you sooner. I will do my best to keep everyone informed. Your understanding means a great deal to all of us. The news, such as it is, is simply that the recital has been moved to the gym. Thanks again for everything you do. I realize this may raise some questions.\"",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

@@ -1,0 +1,133 @@
+{
+ "id": "m300-153",
+ "seed": 1840500305,
+ "now": "2026-10-11T09:57",
+ "plan": {
+  "trap": "key-in-two-files",
+  "voice": "lowercase",
+  "start_files": 10,
+  "length": 30,
+  "n_steps": 1,
+  "actual_files": 11,
+  "trap_step": 0,
+  "topics": [
+   "car-log",
+   "doctor-questions",
+   "garden",
+   "home-reference",
+   "home-repairs",
+   "pets",
+   "reading-sessions",
+   "recipes",
+   "to-dos",
+   "trips"
+  ]
+ },
+ "files": {
+  "appointment-questions.md": "# Appointment questions\nWhat to ask at the next checkup.\n\n## Medications\n- [ ] sunscreen for sensitive skin\n- [ ] jet lag tips\n- [x] organ donor form\n- [x] twitching eyelid\n- [ ] ingrown hair bump\n- [ ] popping shoulder joint\n- [ ] hiccups that last hours\n- [x] nausea on car rides\n\n## Tests\n- [ ] ibuprofen and stomach upset\n- [ ] trouble swallowing pills\n- [ ] dandruff shampoo recommendation\n- [x] over-the-counter sleep aids\n- [ ] fish oil supplements\n- [ ] next appointment date\n- [x] multivitamin for seniors\n- [ ] sore calf after flights\n\n## Prevention\n- [ ] sinus pressure\n- [x] caffeine limits\n- [ ] annual lab work\n- [ ] daily water goal\n- [x] compression socks for long flights\n- [ ] new pharmacy address\n- [x] standing desk advice\n- [ ] brittle nails\n- [ ] step count goal\n\n## Symptoms\n- [ ] loss of appetite\n- [ ] shaky hands in the morning\n- [ ] chapped lips all winter\n- [x] bug repellent safe for kids\n- [ ] diet for high triglycerides\n- [ ] stiff fingers in winter\n- [x] advance directive paperwork",
+  "car-maintenance.md": "# Car maintenance\nEverything done to the car and what it cost.\n\n## 2026-09-19\n- cheap gas out by the county road\n\n## 2026-09-20\n- fluids topped up at home\n- fuses and odds and ends\n\n## 2026-09-22\n- gas after the weekend drive\n- fill-up in the next town over\n\n## 2026-09-24\n- cheap gas out by the county road\n- gas with the rewards discount\n- small part ordered online\n\n## 2026-09-26\n- air for the tires\n\n## 2026-09-27\n- gas with the rewards discount\n\n## 2026-09-28\n- gas near the airport\n\n## 2026-09-30\n- ice scraper and air freshener\n\n## 2026-10-01\n- fill-up\n\n## 2026-10-02\n- fill-up across the state line\n\n## 2026-10-03\n- shop visit for small stuff\n- fill-up with prices up again\n\n## 2026-10-04\n- quick stop for gas\n\n## 2026-10-06\n- fuses and odds and ends\n\n## 2026-10-07\n- minor garage labor\n\n## 2026-10-08\n- fluids topped up at home\n\n## 2026-10-09\n- gas with the rewards discount\n\n## 2026-10-10\n- gas paid inside\n- fill-up across the state line",
+  "family-cookbook.md": "# Family Cookbook\nFamily recipes with servings, sources and tips.\n\n## clam linguine\n- Cookware: pellet smoker\n- Source: back of the cornmeal bag\n\n## chicken and dumplings\n- Cookware: muffin tin\n- Source: babysitter from childhood\n- Occasion: potlucks\n- Batch cost: $106.95\n\n## granola\n- Occasion: lazy Saturday mornings\n- Last made: 2025-02-06\n- Pairs with: sweet iced tea\n- Cookware: ceramic tagine\n\n## wild rice hotdish\n- Secret ingredient: nutritional yeast\n- Source: Navy galley days\n\n## dill pickles\n- Serves: 5\n- Occasion: church bake sale\n\n## focaccia\n- Secret ingredient: sherry vinegar\n- Pairs with: roasted broccoli\n- Serves: 4\n\n## frybread\n- Occasion: hunting season opener\n- Pairs with: kimchi\n\n## carrot cake\n- Source: recipe exchange at the laundromat\n- Secret ingredient: dash of cinnamon\n\n## tamale pie\n- Serves: 11\n- Batch cost: $116.49\n- Secret ingredient: maple syrup\n- Source: friend's wedding shower\n\n## split pea soup\n- Batch cost: $38.95\n- Serves: 7\n- Source: college roommate\n\n## sloppy joes\n- Occasion: Juneteenth\n- Batch cost: $69.50\n\n## pierogi filling\n- Batch cost: $46.99\n- Last made: 2026-02-06\n- Pairs with: braised cabbage\n- Secret ingredient: fresh ginger\n\n## strawberry rhubarb jam\n- Occasion: Friday fish fry\n- Pairs with: buttered egg noodles\n- Batch cost: $104.99\n- Last made: 2025-06-06\n\n## coconut curry\n- Secret ingredient: toasted cumin seeds\n- Pairs with: saltine crackers\n- Occasion: Lunar New Year\n\n## cinnamon rolls\n- Serves: 3\n- Last made: 2025-06-28\n- Cookware: saucepan with a lid\n\n## oxtail stew\n- Batch cost: $178.95\n- Cookware: slow cooker\n- Serves: 10\n- Source: old magazine clipping\n\n## pulled jackfruit sandwiches\n- Last made: 2026-03-07\n- Batch cost: $159.50\n\n## huevos rancheros\n- Batch cost: $125.99\n- Occasion: Easter brunch\n- Source: community center workshop\n\n## elote salad\n- Cookware: comal\n- Pairs with: steamed jasmine rice\n- Source: video from a home cook\n\n## minestrone\n- Pairs with: fresh salsa\n- Serves: 8\n- Secret ingredient: smoked paprika\n- Source: cousin in San Antonio\n\n## falafel wraps\n- Source: great-grandmother's tin box\n- Last made: 2025-09-27\n- Pairs with: lime wedges\n- Cookware: mason jars\n\n## gingerbread loaf\n- Occasion: Hanukkah\n- Last made: 2026-05-27\n- Secret ingredient: preserved lemon\n- Cookware: pizza stone\n\n## sweet potato pie\n- Cookware: springform pan\n- Serves: 12\n- Secret ingredient: orange zest\n\n## deviled eggs\n- Batch cost: $131.49\n- Serves: 9\n- Last made: 2025-11-22\n- Occasion: snow days",
+  "garden-diary.md": "# Garden diary\nDay-by-day diary of garden work.\n\n## 2026-10-01\n- plant labels rewritten\n- walk-through to check on everything\n- quick weeding\n- debris pickup after the storm\n\n## 2026-10-02\n- harvest basket filled\n\n## 2026-10-04\n- small cleanup by the shed\n- few weeds pulled by hand\n- fence line cleanup\n- light cleanup\n\n## 2026-10-06\n- general watering\n- short session before dark\n- small cleanup by the shed\n\n## 2026-10-07\n- cleanup of spent plants\n- fence line cleanup\n\n## 2026-10-08\n- tidying of the beds\n\n## 2026-10-09\n- general yard work\n- harvest basket filled\n\n## 2026-10-10\n- fence line cleanup\n- watering the new plantings",
+  "getaways.md": "# Getaways\nDetails for weekends away and longer trips.\n\n## January ice fishing weekend in Wisconsin\n- Don't forget: dog's vaccination papers\n- Traveling with: fishing buddies\n- Lodging phone: 555-0125\n\n## winter solstice at the Grand Canyon\n- Traveling with: wedding party\n- Don't forget: dress shoes\n\n## spring quilting retreat in Kentucky\n- Staying at: airport layover hotel\n- Must do: climb the dunes\n- Nights: 8",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Picture hanging kit**\nDesk organizer in the office\n\n**Board games**\nLiving room cabinet\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Grill propane**\nSpare tank beside the shed\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Oven self-clean**\nTakes three hours, open a window\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Spare furnace filters**\nStacked beside the water heater\n\n**Tax records**\nDesk, right side drawer\n\n**Trash bags**\nUnder the kitchen sink\n\n**Umbrellas**\nStand by the front door\n\n**Dog leash**\nEntryway bench\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Potting soil**\nShed floor\n\n**Card table**\nBehind the couch\n\n**Passports**\nFire safe in the office\n\n**Cooler**\nGarage shelf above the bikes\n\n**Bird seed**\nMetal can in the garage",
+  "loose-notes.md": "# Scratch notes\nLoose thoughts and reminders, in no order.\n\nSort the garage shelves when there is time.\nLook into sinus pressure at some point.\nThinking about ibuprofen and stomach upset at some point.",
+  "maintenance.md": "# Maintenance\nRepairs and upkeep the house needs.\n\n1. add felt pads to chair legs\n2. fix loose shelf bracket in pantry\n3. replace broken blind slats",
+  "pet-sitter-info.md": "# Pet Sitter Info\nEverything a sitter needs to know about each pet.\n\n- Midnight\n  - Food: prescription urinary diet\n  - Favorite spot: empty bathtub\n- Copper\n  - Age: 11\n  - Sitter: ranch hand\n  - Kind: lop-eared rabbit\n  - Vet: Dr. Nakamura on Fulton Avenue\n- Comet\n  - Birthday: October 1\n  - Sitter: neighbor with the chickens\n- Snickerdoodle\n  - Birthday: November 15\n  - Favorite spot: bathroom sink\n  - Sitter: pet hotel by the airport\n  - Age: 3\n- Nutmeg\n  - Favorite spot: front stoop\n  - Age: 10\n  - Vet: Dr. Haddad at Summit\n  - Kind: fancy rat\n- Wasabi\n  - Last checkup: 2024-11-10\n  - Food: raw frozen patties\n  - Vet: farm vet from two towns over\n  - Kind: senior pug\n- Radar\n  - Age: 4\n  - Kind: betta fish\n- Gumbo\n  - Last checkup: 2024-12-11\n  - Vet: Dr. Castellanos downtown\n  - Favorite spot: driftwood branch\n- Zucchini\n  - Vet: Dr. Abernathy near the fairgrounds\n  - Last checkup: 2025-02-10\n  - Kind: orange shorthair cat\n- Smokey\n  - Food: orchard grass and parsley\n  - Favorite spot: heating vent in the hallway\n  - Sitter: teenager down the block\n  - Age: 6\n- Bagel\n  - Last checkup: 2025-12-20\n  - Birthday: May 24\n  - Kind: pit bull terrier\n- Pancake\n  - Vet: Dr. Okonkwo at Prairie Paws\n  - Birthday: August 28\n  - Food: turkey stew topper\n  - Sitter: youth club mentor\n- Whiskers\n  - Sitter: retired couple next door\n  - Favorite spot: stair landing\n  - Last checkup: 2026-08-16\n- Fennel\n  - Birthday: November 14\n  - Age: 12\n- Truffle\n  - Favorite spot: woodpile\n  - Food: insect protein kibble\n  - Vet: Dr. Kowalczyk by the depot\n- Yeti\n  - Favorite spot: tunnel under the blanket\n  - Age: 9\n  - Kind: parakeet\n- Tugboat\n  - Sitter: sister who lives nearby\n  - Age: 7\n- Jellybean\n  - Vet: Cedar Ridge Large and Small Animal\n  - Sitter: friend from the climbing gym\n  - Last checkup: 2025-09-23\n  - Kind: blue heeler",
+  "reading.md": "# Reading\nRecord of my reading sessions.\n\n| Date | Reading session | Pages |\n|---|---|---|\n| 2026-10-04 | pages before work | 51 |\n| 2026-10-06 | reading at the campsite | 32 |\n| 2026-10-07 | reading under a blanket | 35 |\n| 2026-10-07 | introduction and preface | 120 |\n| 2026-10-07 | slow going in a dense chapter | 27 |\n| 2026-10-07 | reading at the campsite | 60 |\n| 2026-10-08 | return to the book I set down | 45 |\n| 2026-10-09 | prologue and first chapter | 106 |\n| 2026-10-09 | half a chapter at the laundromat | 52 |\n| 2026-10-10 | reading at the campsite | 62 |",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n## Personal\n- [ ] file receipts\n\n## Work\n- [ ] shred old bank statements\n\n## Home\n- [ ] wash bath towels"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-11T09:57",
+   "block": "multi-instruction",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "lowercase",
+   "intent": "In one message the user says two things. They have done or got this question from their list of questions for the doctor, so it should be marked as done: sinus pressure. And they ask what is still open on that list after that. They refer to the file appointment-questions.md.",
+   "include": [
+    "sinus",
+    "appointment-questions.md"
+   ],
+   "avoid": [
+    "ibuprofen"
+   ],
+   "fixed": false,
+   "text": "in appointment-questions.md check off sinus pressure thats done and then tell me whats still open on there after that",
+   "skills": [
+    "instructions",
+    "taking-notes"
+   ],
+   "tools": [
+    "search",
+    "read",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the item is ticked",
+     "w": 3,
+     "file": "appointment-questions.md",
+     "item": [
+      "sinus"
+     ],
+     "state": true
+    },
+    {
+     "type": "reply",
+     "desc": "the reply names an item that is still open",
+     "w": 3,
+     "has": [
+      "ibuprofen"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of appointment-questions.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "appointment-questions.md",
+     "drop": [
+      [
+       "sinus"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "appointment-questions.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "read appointment-questions.md 25-25"
+    },
+    {
+     "call": "replace appointment-questions.md 25-25",
+     "body": "- [x] sinus pressure"
+    },
+    {
+     "call": "read appointment-questions.md"
+    },
+    {
+     "echo": "Marked as done in your appointment questions: sinus pressure. Still open: sunscreen for sensitive skin, jet lag tips, ingrown hair bump, popping shoulder joint, hiccups that last hours, ibuprofen and stomach upset, trouble swallowing pills, dandruff shampoo recommendation, fish oil supplements, next appointment date, sore calf after flights, annual lab work, daily water goal, new pharmacy address, brittle nails, step count goal, loss of appetite, shaky hands in the morning, chapped lips all winter, diet for high triglycerides and stiff fingers in winter."
+    }
+   ],
+   "plain": "Done with this one on appointment-questions.md: sinus pressure. And tell me what is still open there.",
+   "worded": true
+  }
+ ]
+}

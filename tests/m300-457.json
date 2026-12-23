@@ -1,0 +1,83 @@
+{
+ "id": "m300-457",
+ "now": "2027-08-28T12:12",
+ "plan": {
+  "edition": 4,
+  "kind": "mixed",
+  "units": {
+   "worth": {
+    "min": 1,
+    "hrs": 60
+   },
+   "asked": "minutes"
+  },
+  "person": "a student in a houseshare",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "viola-log.md": "# Audition practice\nThis is my August practice log for the music society audition.\n\n- 2027-08-12: 35 min of viola practice in my room before Priya got home\n- 2027-08-14: 1.5 hrs of viola practice in the music block\n- 2027-08-15: Picked up spare strings from the shop by campus\n- 2027-08-17: 45 min of viola practice with the mute on while Ellis studied downstairs\n- 2027-08-20: 1.0 hrs of viola practice in the music block\n- 2027-08-22: Priya lent me her folding music stand\n- 2027-08-24: 25 min of viola practice after my seminar\n- 2027-08-27: 1.25 hrs of viola practice in the music block",
+  "house-dinner.md": "# House dinner\nThese are my notes for Saturday dinner with Priya and Ellis.\n\n- Make chickpea curry and put yoghurt on the table separately\n- Ellis has rice in the top cupboard\n- Pick up coriander at the shop by campus\n- Leave Priya a bowl in the fridge if her shift finishes late"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-28T12:12",
+   "block": "units-mixed",
+   "level": 2,
+   "text": "How many minutes of viola practice have I done so far?",
+   "skills": [
+    "units"
+   ],
+   "tools": [
+    "search",
+    "calc"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the total, 330 minutes",
+     "w": 3,
+     "has": [
+      [
+       "330"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search viola"
+    },
+    {
+     "call": "calc 35 + 1.5 * 60 + 45 + 1 * 60 + 25 + 1.25 * 60"
+    },
+    {
+     "echo": "330 minutes so far."
+    }
+   ]
+  }
+ ]
+}

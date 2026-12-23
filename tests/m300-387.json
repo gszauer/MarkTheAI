@@ -1,0 +1,320 @@
+{
+ "id": "m300-387",
+ "seed": 2068507778,
+ "now": "2027-01-02T09:52",
+ "plan": {
+  "trap": "year-boundary",
+  "voice": "upbeat",
+  "start_files": 10,
+  "length": 15,
+  "n_steps": 4,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "books-read",
+   "car-reference",
+   "doctor-questions",
+   "exercise",
+   "expenses",
+   "medication",
+   "music-practice",
+   "subscriptions",
+   "symptoms",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "bookshelf.md": "# Bookshelf\nEach book I have read, where I got it and my verdict.\n\n## Carousel of Minor Saints\n- Started: October 11\n- Got it from: publisher giveaway\n- Finished: 2026-12-11\n- Read it: in the staff lounge\n\n## Embers in the Pecan Grove\n- Got it from: campground lending cabinet\n- Genre: space opera\n\n## Sandhill Requiem\n- Verdict: perfect ending\n- Read it: between fares in the cab\n- Started: March 9\n- Got it from: book club pick\n\n## Snowplow Driver's Lament\n- Got it from: borrowed from a coworker\n- Recommended by: pastor\n\n## Glacier's Housekeeper\n- Finished: 2026-09-27\n- Got it from: birthday gift from Mom\n\n## Pilgrims of the Laundromat\n- Read it: in the bathtub\n- Paid: $168.50\n\n## Small Engines, Large Regrets\n- Finished: 2026-10-15\n- Genre: poetry collection\n\n## Hail Damage Estimates\n- Genre: true crime\n- Recommended by: old roommate\n- Verdict: preachy\n- Read it: on the treadmill\n\n## Midwife's Motorcycle\n- Genre: narrative nonfiction\n- Started: December 15\n- Read it: at the lake cabin\n- Verdict: made me homesick\n\n## Last Drive-In at Pronghorn Flats\n- Got it from: church rummage sale\n- Paid: $54.50\n- Read it: at the beach\n\n## Notes Toward a Slower Supper\n- Genre: spirituality\n- Recommended by: bartender\n- Started: March 21\n- Read it: over lunch breaks\n\n## Violinist of Switchback Canyon\n- Read it: in one sitting\n- Started: December 27\n- Verdict: forgettable\n- Recommended by: daughter's English teacher\n\n## Tomorrow's Catfish\n- Genre: self-help\n- Verdict: fine for a plane ride\n- Finished: 2026-06-15\n\n## Trellis and the Thunderhead\n- Recommended by: rabbi\n- Finished: 2025-04-16\n\n## Clockmaker's Stubborn Mule\n- Recommended by: gardening podcast\n- Genre: biography\n- Started: March 14\n- Got it from: base exchange\n\n## Dust Jacket Confessions\n- Paid: $148.49\n- Started: October 30\n\n## Echoes in the Grain Elevator\n- Verdict: gave up halfway\n- Recommended by: my supervisor\n- Got it from: author reading at the community college\n\n## Tugboat Philosopher\n- Started: January 9\n- Verdict: made me call my dad\n\n## Honest Guide to Compost and Grief\n- Got it from: laundromat paperback rack\n- Read it: at the kitchen table before dawn\n\n## Budgeting for Wolves\n- Read it: on audio while driving the route\n- Verdict: great narrator\n- Recommended by: nurse on the ward",
+  "car-notes.md": "# Car Notes\nThings I look up about the car, from fluids to bulb sizes.\n\nPhone mount: Vent clip, right of the wheel\nBumper sticker: Only the park pass decal\nMirror tilt: Dips in reverse\nDome light: Middle position\nCruise control: Stalk on the right\nDog hammock: Hooks to the headrests\nSeat covers: Front pair, machine washable\nWindow tint: Factory only\nBike rack: Hitch mount, 1.25 inch receiver\nHeadlights: Leave on auto\nFloor mats: Rubber set from November through April\nPaper towels: Cargo area\nGarage clearance: Fits only without the cargo box\nFlashlight: Console bin\nVacuum: Coin machine at the wash\nSeat memory: Position one is mine\nWax: Twice a year\nCar wash: Touchless only, monthly\nSunshade: Folded behind the seat\nUmbrella: Under the passenger seat\nHeated seats: Low setting only\nChild locks: Off since the kids got older\nAir freshener: None, gives me a headache\nReusable bags: Cargo area, left side",
+  "doctor-questions.md": "# Questions for the doctor\nThings to bring up at the next appointment.\n\n- [ ] insurance pre-approval\n- [ ] sunscreen for sensitive skin\n- [ ] compression socks for long flights\n- [x] multivitamin for seniors\n- [ ] over-the-counter sleep aids\n- [ ] safe exercise after sixty\n- [ ] ingrown hair bump\n- [x] salt intake\n- [ ] stiff fingers in winter\n- [ ] bug repellent safe for kids\n- [x] chapped lips all winter\n- [ ] cracked heels\n- [ ] metallic taste in mouth\n- [ ] brittle nails\n- [ ] daily water goal\n- [x] annual lab work\n- [ ] twitching eyelid\n- [ ] specialist wait times\n- [ ] diet for high triglycerides",
+  "medication-log.md": "# Medication log\nEach dose I take, with the date.\n\n## 2026-12-13\n- meds at the office\n\n## 2026-12-14\n- bedtime dose\n\n## 2026-12-15\n- first dose from the new bottle\n\n## 2026-12-16\n- regular prescription in the morning\n- meds before leaving for work\n- bedtime dose\n- dose with a full glass of water\n- everything taken on time\n\n## 2026-12-17\n- pill with yogurt\n\n## 2026-12-18\n- early dose before the gym\n\n## 2026-12-19\n- dose taken with milk\n\n## 2026-12-20\n- late dose after forgetting\n\n## 2026-12-22\n- morning pills\n\n## 2026-12-23\n- supplement with a snack\n\n## 2026-12-25\n- meds on the road\n- evening meds an hour late\n\n## 2026-12-26\n- late dose after forgetting\n- supplement with a snack\n\n## 2026-12-28\n- morning meds on schedule\n\n## 2026-12-30\n- dose before the appointment\n\n## 2026-12-31\n- pills at the kitchen counter\n- pill with yogurt\n- usual dose and nothing new\n\n## 2027-01-01\n- pills with toast",
+  "money-out.md": "# Money out\nEverything I pay for, logged as I go.\n\n- 2026-12-13 9:50 AM: breakfast at the diner\n- 2026-12-13 9:10 PM: printer paper and ink\n- 2026-12-14 8:05 AM: school supplies\n- 2026-12-15 7:50 PM: bottled water for the game\n- 2026-12-17 6:40 AM: tip jar at the cafe\n- 2026-12-18 11:15 AM: burger and a shake\n- 2026-12-18 3:35 PM: toiletries for the trip\n- 2026-12-19 8:00 AM: donuts for the crew\n- 2026-12-19 12:20 PM: tip jar at the cafe\n- 2026-12-20 6:25 PM: hand soap refills\n- 2026-12-21 8:30 PM: bottled water for the game\n- 2026-12-22 10:05 AM: hand soap refills\n- 2026-12-24 10:35 AM: breakfast at the diner\n- 2026-12-24 11:55 AM: drinks with friends\n- 2026-12-26 10:20 PM: tea and honey for a cold\n- 2026-12-27 7:10 PM: odds and ends from the drugstore\n- 2026-12-28 10:15 AM: snack from the vending machine\n- 2026-12-29 10:30 AM: donuts for the crew\n- 2026-12-31 7:00 AM: iced tea on the drive\n- 2026-12-31 7:50 AM: quick stop at the corner store\n- 2026-12-31 8:00 PM: extra key cut at the kiosk\n- 2027-01-01 10:35 AM: new phone case",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n## 2026-12-24\n- memorizing work\n- next page of the technique book\n\n## 2026-12-25\n- practice before dinner\n- hard part again\n\n## 2026-12-26\n- finger warm-ups\n\n## 2026-12-27\n- lesson homework\n\n## 2026-12-28\n- rhythm clapping\n- memorizing work\n- easy pieces only\n\n## 2026-12-29\n- tuning and a few songs\n- rhythm clapping\n- quick warm-up\n\n## 2026-12-30\n- easy pieces only\n\n## 2026-12-31\n- beginner book exercises\n\n## 2027-01-01\n- posture and hand position",
+  "subscriptions.md": "# Subscriptions\nEvery subscription and membership I pay for, with its details.\n\n## piano lessons\n- Note: price went up in spring\n- Plan: off-peak hours only\n- Started: 2026-05-31\n- How to cancel: certified letter\n\n## genealogy records site\n- Paid from: cash-back card\n- Cost: $116.49\n- Started: 2025-12-20\n\n## vitamin refill plan\n- Paid from: money order\n- Plan: bundle with phone service",
+  "symptom-diary.md": "# Symptom diary\nDiary of aches, pains and other symptoms.\n\n- 2026-12-22 9:15 AM: worse after sitting\n- 2026-12-22 1:15 PM: slightly off all day\n- 2026-12-22 10:00 PM: mild and barely noticed\n- 2026-12-23 10:30 PM: not quite myself\n- 2026-12-24 5:20 PM: weak and tired\n- 2026-12-24 6:05 PM: started before lunch\n- 2026-12-25 7:25 AM: flare-up again\n- 2026-12-25 10:55 AM: woke me up once\n- 2026-12-26 11:20 AM: weak and tired\n- 2026-12-27 8:50 AM: minor aches\n- 2026-12-27 12:20 PM: faded by noon\n- 2026-12-28 8:05 AM: mild and barely noticed\n- 2026-12-28 4:35 PM: about the same\n- 2026-12-28 7:00 PM: kind of queasy feeling\n- 2026-12-29 6:20 AM: same as yesterday\n- 2026-12-29 3:00 PM: noticeable after dinner\n- 2026-12-29 4:45 PM: sluggish all day\n- 2026-12-31 7:25 PM: eased after resting\n- 2027-01-01 10:25 AM: not quite myself\n- 2027-01-01 2:55 PM: minor aches\n- 2027-01-01 4:55 PM: general malaise",
+  "work-reference.md": "# Work Reference\nHow things are done at work and who handles what.\n\nVending machine: Refunds from the receptionist\nQuiet room: End of the east hallway\nRecycling: Blue bins by each printer\nWater cooler: Jugs swapped by facilities\nBirthday cards: Circulated by the receptionist",
+  "workouts.md": "# Workouts\nEach workout I do, with how long it took.\n\n## 2026-12-29\n- deep stretch before bed\n\n## 2026-12-30\n- deep stretch before bed\n\n## 2026-12-31\n- balance exercises\n\n## 2027-01-01\n- balance exercises\n\n## 2027-01-02\n- tai chi in the park\n- archery at the range\n- salsa dance class for beginners"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-02T09:52",
+   "block": "log-days-ago",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "upbeat",
+   "intent": "6 days ago the user had or did this practice session: slide guitar in open tuning. They say \"6 days ago\" and give no date and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "slide guitar",
+    [
+     "6 days ago",
+     "six days ago"
+    ]
+   ],
+   "avoid": [
+    "practice-log.md"
+   ],
+   "fixed": false,
+   "text": "Oh, I should remember that I practiced slide guitar in open tuning 6 days ago!",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"slide guitar\"",
+     "w": 3,
+     "file": "practice-log.md",
+     "has": [
+      "slide guitar"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "slide guitar sits under the heading 2026-12-27",
+     "w": 2,
+     "file": "practice-log.md",
+     "heading": [
+      "2026-12-27"
+     ],
+     "has": [
+      "slide guitar"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of practice-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "practice-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "practice-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today - 6 days"
+    },
+    {
+     "call": "read practice-log.md 15-16"
+    },
+    {
+     "call": "insert practice-log.md 16",
+     "body": "- slide guitar in open tuning"
+    },
+    {
+     "echo": "Saved to your practice log: slide guitar in open tuning, Sunday 2026-12-27."
+    }
+   ],
+   "plain": "6 days ago I had this, please log it: slide guitar in open tuning.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-02T10:05",
+   "block": "rename-that",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "upbeat",
+   "intent": "Right after the last request, which was about one file, the user wants that file renamed. They point at it with the words 'this file' or 'that file', and give the new file name exactly: practice-log-v2.md.",
+   "include": [
+    "practice-log-v2.md"
+   ],
+   "avoid": [
+    "practice-log.md"
+   ],
+   "fixed": false,
+   "text": "Let\u2019s rename that file to practice-log-v2.md!",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "rename"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "practice-log-v2.md exists",
+     "w": 3,
+     "file": "practice-log-v2.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "practice-log.md is gone",
+     "w": 3,
+     "file": "practice-log.md"
+    },
+    {
+     "type": "carried",
+     "desc": "practice-log-v2.md holds what practice-log.md held",
+     "w": 2,
+     "file": "practice-log-v2.md",
+     "was": "practice-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "practice-log.md",
+      "practice-log-v2.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "rename practice-log.md practice-log-v2.md"
+    },
+    {
+     "echo": "Renamed practice-log.md to practice-log-v2.md."
+    }
+   ],
+   "plain": "Rename that file to practice-log-v2.md.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-02T11:29",
+   "block": "lookup-count",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "upbeat",
+   "intent": "The user asks how many workouts are written down for today. They want a count, and name none of them. The answer is in the file workouts.md.",
+   "include": [
+    "today",
+    "workouts.md"
+   ],
+   "avoid": [
+    "tai chi",
+    "archery",
+    "salsa"
+   ],
+   "fixed": false,
+   "text": "Count how many workouts I have down for today in workouts.md!",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the count, 3",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:3|three)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2027-01-02"
+    },
+    {
+     "echo": "Your workouts has 3 for today, 2027-01-02: tai chi in the park; archery at the range; salsa dance class for beginners."
+    }
+   ],
+   "plain": "How many workouts do I have down for today in workouts.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-02T12:11",
+   "block": "delete-this",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "upbeat",
+   "intent": "Right after the last request, which was about one file, the user wants that whole file deleted for good. They point at it with the words 'this file' or 'that file'.",
+   "include": [],
+   "avoid": [
+    "workouts.md"
+   ],
+   "fixed": false,
+   "text": "Actually, go ahead and permanently delete that file\u2014I don\u2019t need it anymore!",
+   "skills": [
+    "files",
+    "conversation"
+   ],
+   "tools": [
+    "delete"
+   ],
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "workouts.md is gone",
+     "w": 3,
+     "file": "workouts.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "workouts.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "guard": true,
+     "max": 3
+    }
+   ],
+   "style": "Points at the file with the words \"this file\" or \"that file\". Gives no file name and does not say what the file holds.",
+   "solution": [
+    {
+     "call": "delete workouts.md"
+    },
+    {
+     "echo": "Deleted workouts.md."
+    }
+   ],
+   "plain": "Actually, delete that file. I don't need it.",
+   "worded": true
+  }
+ ]
+}

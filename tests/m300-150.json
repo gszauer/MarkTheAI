@@ -1,0 +1,132 @@
+{
+ "id": "m300-150",
+ "seed": 644026084,
+ "now": "2027-08-19T12:45",
+ "plan": {
+  "trap": "messy-whitespace",
+  "voice": "storyteller",
+  "start_files": 6,
+  "length": 8,
+  "n_steps": 1,
+  "actual_files": 6,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "exercise",
+   "gift-ideas",
+   "home-reference",
+   "packing",
+   "symptoms"
+  ]
+ },
+ "files": {
+  "dates-to-keep.md": "# Dates to keep\nAppointments I have made and events I plan to attend.\n\n- 2027-08-20 5:15 PM: stop at the clinic\n- 2027-08-25 12:00 PM: drop-in hours at the office\n\n- 2027-08-30 9:05 AM: meeting at work\n- 2027-08-31 8:35 AM: library book return  \n- 2027-09-03 8:00 AM: breakfast with the team\n- 2027-09-06 9:00 AM: video call with the team\n\n- 2027-09-06 4:45 PM: early pickup for the kids\n- 2027-09-07 12:10 PM: stop at the clinic",
+  "gift-list.md": "# Gift list\nRunning list of gift ideas for upcoming occasions.\n\n## Experiences\n- [ ] wind chimes\n\n## Handmade\n- [x] tote bag\n\n## Kids\n- [ ] doormat\n\n## Splurges\n- [x] keychain",
+  "health-journal.md": "# Health journal\nRecord of symptoms to show the doctor.\n\n## 2027-08-12\n- mild but annoying\n- worse with stress\n\n## 2027-08-14\n- slightly off all day\n\n## 2027-08-15\n- eased after resting\n\n## 2027-08-16\n- gone after a nap\n- worse after sitting\n\n## 2027-08-17\n- off and on since the weekend\n\n## 2027-08-18\n- about the same",
+  "house-manual.md": "# House Manual\nA reference for shutoffs, schedules and where things are kept.\n\n**Wrapping paper**\nUnder the guest bed\n\n**Camping gear**\nBasement shelves, clear totes\n\n**Card table**\nBehind the couch\n\n**Dog leash**\nEntryway bench\n\n**Extension cords**\nOrange bin in the garage\n\n**Sewing kit**\nHall closet, shoebox on the shelf\n\n**Passports**\nFire safe in the office\n\n**Photo albums**\nOffice bookcase, lowest shelf\n\n**Umbrellas**\nStand by the front door\n\n**Paper towels**\nPantry, top shelf\n\n**Extra blankets**\nChest at the foot of the guest bed\n\n**Iron and board**\nLaundry room behind the door\n\n**Grill propane**\nSpare tank beside the shed\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Holiday decorations**\nAttic, red totes on the right\n\n**Spare light bulbs**\nLaundry cabinet, second shelf\n\n**Candles and matches**\nDining room sideboard\n\n**Stamps and envelopes**\nKitchen desk organizer\n\n**Folding chairs**\nGarage, hanging on the back wall\n\n**Trash bags**\nUnder the kitchen sink\n\n**Cleaning supplies**\nUnder the bathroom sink\n\n**Potting soil**\nShed floor\n\n**Board games**\nLiving room cabinet",
+  "training-log.md": "# Training log\nWhat I did for exercise each day.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2027-08-12 | light weights at home | 70 |\n| 2027-08-13 | weights with a trainer | 120 |\n| 2027-08-13 | upper body session at the gym | 75 |\n| 2027-08-14 | open gym with friends | 10 |\n| 2027-08-15 | mowing with the push mower | 45 |\n| 2027-08-15 | stairs all day at work | 55 |\n| 2027-08-16 | leaf raking for exercise | 90 |\n| 2027-08-17 | easy swim with no clock | 65 |\n| 2027-08-18 | easy walk on the lunch break | 25 |",
+  "trip-gear.md": "# Trip gear\nClothes and gear to pack before we go.\n\n- [ ] hair ties\n- [ ] spare car key\n- [x] lantern\n- [x] tarp\n- [ ] sweatshirt\n- [x] house key"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-08-19T12:45",
+   "block": "add-event-tomorrow",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "storyteller",
+   "intent": "The user has this appointment tomorrow: trivia night, at 5:30 PM. They say \"tomorrow\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "trivia",
+    "tomorrow",
+    [
+     "5:30 pm",
+     "5:30pm",
+     "5:30 p.m."
+    ]
+   ],
+   "avoid": [
+    "dates-to-keep.md"
+   ],
+   "fixed": false,
+   "text": "This week has been dragging, so I've been looking forward to something fun. Trivia night is tomorrow. It starts at 5:30 PM, and I'll be there.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "dates-to-keep.md",
+     "has": [
+      "trivia"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-08-20",
+     "w": 2,
+     "file": "dates-to-keep.md",
+     "has": [
+      "trivia",
+      "2027-08-20"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 5:30 PM",
+     "w": 1,
+     "file": "dates-to-keep.md",
+     "has": [
+      "trivia",
+      "5:30 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of dates-to-keep.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "dates-to-keep.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "dates-to-keep.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 day"
+    },
+    {
+     "call": "append dates-to-keep.md",
+     "body": "- 2027-08-20 5:30 PM: trivia night"
+    },
+    {
+     "echo": "Saved to your dates to keep: trivia night, Friday 2027-08-20 at 5:30 PM."
+    }
+   ],
+   "plain": "I have trivia night tomorrow at 5:30 PM. Please keep track of it.",
+   "worded": true
+  }
+ ]
+}

@@ -1,0 +1,771 @@
+{
+ "id": "m300-167",
+ "seed": 236624012,
+ "now": "2026-06-25T17:44",
+ "plan": {
+  "trap": "typo-in-request",
+  "voice": "upbeat",
+  "start_files": 13,
+  "length": 3,
+  "n_steps": 9,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "doctor-questions",
+   "exercise",
+   "expenses",
+   "food",
+   "garden",
+   "gift-ideas",
+   "home-reference",
+   "home-repairs",
+   "people",
+   "pets",
+   "plants",
+   "recipes",
+   "restaurants"
+  ]
+ },
+ "files": {
+  "animal-notes.md": "# Animal Notes\nWhat I need to remember about each of our animals.\n\n- Midnight\n  - Last checkup: 2024-11-22\n  - Age: 5\n  - Birthday: July 2\n- Socks\n  - Kind: blue heeler\n  - Food: kitten wet food pouches\n- Whiskers\n  - Last checkup: 2024-11-28\n  - Food: raw frozen patties\n  - Sitter: best friend from high school\n- Sparrow\n  - Sitter: upstairs tenant\n  - Birthday: March 6\n  - Favorite spot: screened lanai\n  - Kind: tuxedo cat\n- Snickerdoodle\n  - Age: 11\n  - Last checkup: 2025-11-26\n  - Kind: ferret\n- Nutmeg\n  - Kind: Maine coon\n  - Food: freeze-dried bloodworms\n  - Birthday: April 1\n- Fennel\n  - Vet: Dr. Vasquez at the exotics practice\n  - Last checkup: 2025-12-19\n  - Food: turkey stew topper\n  - Favorite spot: cardboard box by the door\n- Comet\n  - Kind: pygmy goat\n  - Food: fresh-cooked beef delivery\n- Smokey\n  - Vet: Pine Barrens Veterinary Group\n  - Age: 7\n  - Sitter: building superintendent\n- Wasabi\n  - Last checkup: 2024-12-19\n  - Food: thawed mice every ten days\n- Pistachio\n  - Kind: retired racing greyhound\n  - Sitter: boarding kennel on the highway\n  - Birthday: December 12\n  - Food: sensitive stomach formula\n- Zucchini\n  - Birthday: April 26\n  - Vet: shelter wellness program\n- Radar\n  - Sitter: pet hotel by the airport\n  - Food: seed mix with fresh greens\n- Yeti\n  - Last checkup: 2026-01-27\n  - Favorite spot: bathroom sink\n- Mango\n  - Last checkup: 2026-05-11\n  - Birthday: March 3\n  - Age: 2\n  - Sitter: coworker from the warehouse\n- Bagel\n  - Food: sweet potato and venison\n  - Last checkup: 2025-08-26\n- Gumbo\n  - Birthday: May 28\n  - Kind: barn cat\n- Jellybean\n  - Last checkup: 2025-12-07\n  - Vet: Dr. Oyelaran at Riverbend\n  - Food: scratch grains and layer feed",
+  "calories.md": "# Calories\nMeals and snacks with their calorie counts.\n\n- 2026-06-05 11:05 AM: latte and a blueberry muffin, 170 cal\n- 2026-06-05 8:35 PM: grilled chicken thighs with zucchini, 540 cal\n- 2026-06-06 7:55 PM: toast with jam, 80 cal\n- 2026-06-07 6:15 AM: key lime pie slice, 230 cal\n- 2026-06-08 4:15 PM: potato casserole, 470 cal\n- 2026-06-08 8:15 PM: baked potato with chives, 320 cal\n- 2026-06-09 9:40 AM: banana on the way out the door, 640 cal\n- 2026-06-09 12:30 PM: baked cod with lemon, 530 cal\n- 2026-06-10 9:05 PM: vanilla ice cream cone, 650 cal\n- 2026-06-12 2:00 PM: pork fried rice takeout, 620 cal\n- 2026-06-14 7:00 AM: onion rings and a milkshake, 770 cal\n- 2026-06-16 6:45 AM: banana on the way out the door, 720 cal\n- 2026-06-17 9:10 AM: bowl of grapes, 160 cal\n- 2026-06-19 5:25 PM: sloppy joes, 310 cal\n- 2026-06-20 9:05 AM: buttered noodles, 670 cal\n- 2026-06-20 7:15 PM: tomato and mozzarella panini, 210 cal\n- 2026-06-21 1:25 PM: sliced cucumbers with dill dip, 290 cal\n- 2026-06-23 9:35 AM: sesame noodles from the deli, 950 cal\n- 2026-06-23 11:25 AM: corn on the cob at the fair, 870 cal\n- 2026-06-24 10:30 AM: fruit cup from the cafeteria, 320 cal",
+  "checkup-list.md": "# Checkup list\nConcerns to mention at the annual checkup.\n\n1. earwax buildup\n2. insurance pre-approval\n3. dandruff shampoo recommendation\n4. specialist wait times",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n- pulled jackfruit sandwiches\n  - Cookware: pressure cooker\n  - Batch cost: $82.99\n  - Secret ingredient: bay leaf\n  - Serves: 6\n- huevos rancheros\n  - Last made: 2025-09-08\n  - Source: community center workshop\n- granola\n  - Serves: 9\n  - Pairs with: dill yogurt",
+  "garden-journal.md": "# Garden journal\nJournal of planting, tending and harvest.\n\n## 2026-06-13\n- bags of clippings hauled out\n- plant labels rewritten\n\n## 2026-06-14\n- bucket of weeds to the bin\n- walk-through to check on everything\n- hose untangling and watering\n\n## 2026-06-16\n- watering after the dry spell\n\n## 2026-06-17\n- watering while on the phone\n\n## 2026-06-18\n- general watering\n\n## 2026-06-19\n- debris pickup after the storm\n- evening watering\n- watering the new plantings\n\n## 2026-06-21\n- few weeds pulled by hand\n\n## 2026-06-22\n- watering the new plantings\n\n## 2026-06-24\n- walk-through to check on everything",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n## chocolate mint\n- Paid: $176.50\n- Trouble: cracked fruit\n\n## dwarf apple tree\n- Watering: only during drought\n- Location: guest room dresser\n- Got it from: seed packet from the food co-op\n- Next feeding: 2026-08-25\n\n## desert willow\n- Location: sunroom corner\n- Next feeding: 2026-08-15\n\n## Japanese maple\n- Trouble: blossom end rot\n- Last repotted: 2026-02-08\n- Next feeding: 2026-08-28\n- Location: rock garden slope\n\n## sage\n- Next feeding: 2027-02-07\n- Trouble: drops leaves when moved\n\n## tulip bulbs\n- Watering: hardly ever, maybe quarterly\n- Location: fire escape\n- Paid: $151.95",
+  "gym-notes.md": "# Gym notes\nNotes on each workout, one per line.\n\n| Date | Workout | Minutes |\n|---|---|---|\n| 2026-06-19 | moving boxes all afternoon | 110 |\n| 2026-06-19 | deep stretch before bed | 50 |\n| 2026-06-19 | hill walk with poles | 55 |\n| 2026-06-20 | cardio at the gym | 120 |\n| 2026-06-20 | easy walk on the lunch break | 120 |\n| 2026-06-21 | bike commute to work | 110 |\n| 2026-06-21 | moving boxes all afternoon | 35 |\n| 2026-06-21 | short hike to the overlook | 25 |\n| 2026-06-22 | light weights at home | 60 |\n| 2026-06-23 | interval workout on the machines | 90 |\n| 2026-06-23 | active recovery walk | 30 |\n| 2026-06-23 | open gym with friends | 115 |\n| 2026-06-24 | group fitness class | 45 |",
+  "home-reference.md": "# Home Reference\nWhere things are and how things work around the house.\n\n**Umbrellas**\nStand by the front door\n\n**Batteries**\nKitchen drawer left of the stove\n\n**Iron and board**\nLaundry room behind the door\n\n**Cooler**\nGarage shelf above the bikes",
+  "honey-do.md": "# Honey-do list\nFixes around the house to get to.\n\n1. tighten loose curtain bracket\n2. repaint garden bench\n3. anchor bookshelf to wall\n4. rehang fallen pantry shelf\n5. replace cracked flowerpot\n6. reglue loose wallpaper seam\n7. sand rough spot on banister\n8. restock spare fuses\n9. hang coat hooks by entry\n10. replace trash can lid\n11. add felt pads to chair legs\n12. replace flashlight batteries\n13. tighten loose coat rack\n14. replace house numbers",
+  "ledger.md": "# Ledger\nPayments and purchases with their amounts.\n\n- 2026-06-09 9:50 PM: socks and underwear\n- 2026-06-11 8:45 AM: toiletries for the trip\n- 2026-06-11 12:00 PM: birthday dinner for mom\n- 2026-06-11 2:25 PM: gift wrap and tape\n- 2026-06-12 6:00 PM: iced tea on the drive\n- 2026-06-13 7:45 AM: cleaning supplies\n- 2026-06-13 11:15 AM: burger and a shake\n- 2026-06-15 5:45 PM: tea and honey for a cold\n- 2026-06-15 10:20 PM: shoelaces and insoles\n- 2026-06-16 6:50 AM: milk and bread run\n- 2026-06-16 1:20 PM: printer paper and ink\n- 2026-06-17 11:20 AM: iced tea on the drive\n- 2026-06-17 1:40 PM: extra key cut at the kiosk\n- 2026-06-18 2:00 PM: bottled water for the game\n- 2026-06-20 3:50 PM: picture frame\n- 2026-06-21 1:05 PM: shampoo and toothpaste\n- 2026-06-22 2:55 PM: reusable water bottle\n- 2026-06-24 4:40 PM: cat litter\n- 2026-06-24 6:15 PM: picture frame\n- 2026-06-25 2:16 PM: chiropractor visit\n- 2026-06-25 4:21 PM: union dues\n- 2026-06-25 7:42 PM: phone bill",
+  "people-i-know.md": "# People I Know\nOne section per person with the facts I want to remember.\n\n- Camila\n  - Birthday: April 27\n  - Lives in: Tallahassee\n  - Works as: warehouse supervisor\n  - Allergic to: horse hair\n- Chayton\n  - Lives in: Tulsa\n  - Favorite food: clam chowder\n  - Works as: school bus driver\n  - Allergic to: sulfa drugs\n- Noriko\n  - Favorite food: bibimbap\n  - Works as: city bus mechanic\n- Laleh\n  - Phone: 555-0125\n  - Allergic to: feathers\n- Priscilla\n  - Hobby: duck hunting\n  - Works as: youth pastor\n  - Birthday: December 16\n  - Favorite food: barbecue ribs\n- Priya\n  - Phone: 555-0103\n  - Favorite food: kielbasa\n- Elisheva\n  - Hobby: genealogy\n  - Birthday: September 18\n- Amelia\n  - Hobby: amateur astronomy\n  - Works as: home health aide\n- Kwabena\n  - Works as: wildland firefighter\n  - Hobby: tabletop role-playing games\n- Miriam\n  - Lives in: Spokane\n  - Phone: 555-0113\n- Fadumo\n  - Phone: 555-0150\n  - Allergic to: red food dye\n  - Met at: cousin's wedding\n- Ruben\n  - Birthday: November 25\n  - Met at: mosque potluck\n  - Lives in: Anchorage\n  - Works as: kindergarten teacher\n- Zeynep\n  - Hobby: calligraphy\n  - Phone: 555-0180\n- Juma\n  - Lives in: Burlington, Vermont\n  - Allergic to: kiwi\n- Yasmin\n  - Favorite food: collard greens\n  - Allergic to: codeine\n  - Birthday: October 14\n  - Met at: graduate seminar\n- Gillian\n  - Hobby: salsa dancing\n  - Allergic to: mold\n  - Phone: 555-0191\n- Madhuri\n  - Hobby: vegetable gardening\n  - Works as: speech therapist\n  - Met at: community garden plot\n  - Birthday: February 8\n- Jonah\n  - Met at: pickup soccer\n  - Allergic to: mango\n  - Birthday: May 26\n- Maxine\n  - Works as: veterinary assistant\n  - Allergic to: wool\n  - Favorite food: enchiladas verdes\n  - Lives in: Asheville",
+  "restaurant-list.md": "# Restaurant List\nRestaurants I have tried and what I thought of them.\n\n- Midnight Griddle\n  - Phone: 555-0122\n  - Cuisine: Ethiopian\n  - Last visit: 2024-11-14\n  - Typical bill: $41.95\n- Olive Branch Meze\n  - Last visit: 2026-04-12\n  - Cuisine: Hawaiian plate lunch\n- Hacienda Girasol\n  - Good for: team outings\n  - Phone: 555-0144\n- Peking Lantern Express\n  - Ask for: sidewalk cafe chairs\n  - Location: theater row\n  - Good for: dessert only\n  - Usual order: lentil loaf with gravy\n- Frybread Stand\n  - Cuisine: Jewish deli\n  - Good for: brunch with friends\n  - Last visit: 2024-09-20\n  - Typical bill: $168.49\n- Baklava and Bean\n  - Cuisine: Cantonese\n  - Last visit: 2024-11-07\n  - Usual order: lumpia and pancit\n  - Ask for: seat by the pastry case\n- Sakura Bento Stop\n  - Usual order: doner plate\n  - Good for: celebrating a promotion\n  - Ask for: table away from the speakers\n  - Typical bill: $145.99\n- Buttermilk Junction\n  - Ask for: two-top beside the aquarium\n  - Phone: 555-0100\n  - Good for: live music nights\n- Rusty Anchor Fish Fry\n  - Ask for: to-go shelf pickup\n  - Typical bill: $62.00\n- Harvest Moon Vegan Deli\n  - Good for: graduation parties\n  - Ask for: table near the fireplace\n- Stuffed Pepper\n  - Last visit: 2026-01-12\n  - Phone: 555-0148\n  - Location: basement of the arts center\n- Dragonfly Thai Kitchen\n  - Phone: 555-0149\n  - Good for: holiday reservations\n  - Location: waterfront boardwalk\n  - Last visit: 2024-10-24\n- Lemongrass Porch\n  - Good for: cheap eats before payday\n  - Usual order: two eggs over easy with hash browns\n- Sweetgrass Supper Club\n  - Good for: quick weekday lunch\n  - Phone: 555-0110\n  - Cuisine: Vietnamese\n- Borscht and Blini\n  - Ask for: garden courtyard\n  - Good for: anniversary splurge\n  - Typical bill: $86.95\n- Twin Pines Truck Stop Grill\n  - Location: two blocks from the hospital\n  - Cuisine: classic diner breakfast\n  - Typical bill: $127.49\n- Mole Poblano House\n  - Last visit: 2025-04-12\n  - Typical bill: $60.99\n  - Phone: 555-0108\n  - Ask for: alcove near the host stand\n- Hogwallow Rib Joint\n  - Last visit: 2026-03-06\n  - Typical bill: $72.95\n  - Ask for: long communal table\n- Casbah Corner\n  - Phone: 555-0191\n  - Typical bill: $146.50\n  - Ask for: back room for groups\n- Blue Plate on Maine Street\n  - Good for: book club dinners\n  - Typical bill: $110.99\n- Arepa Avenue\n  - Typical bill: $29.49\n  - Good for: road trip stop\n  - Usual order: margherita with basil\n- Wildflower Tea Room\n  - Typical bill: $5.95\n  - Usual order: potato and cheese pierogi\n- Copper Ladle\n  - Ask for: stage-side seats\n  - Typical bill: $172.00\n  - Cuisine: Sichuan\n  - Phone: 555-0175",
+  "vehicle-info.md": "# Vehicle Info\nReference facts about my vehicle and its upkeep.\n\n**Mirror tilt**\nDips in reverse\n\n**Garage clearance**\nFits only without the cargo box\n\n**Seat covers**\nFront pair, machine washable\n\n**Paper towels**\nCargo area"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-06-25T17:44",
+   "block": "lookup-line-n",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "upbeat",
+   "intent": "The user asks what is written on line 4 of the file checkup-list.md. They give the line number and the file name, and nothing about what the line says.",
+   "include": [
+    "4",
+    "checkup-list.md"
+   ],
+   "avoid": [
+    "earwax"
+   ],
+   "fixed": false,
+   "text": "Tell me exactly what's written on line 4 of checkup-list.md, I'm so curious!",
+   "skills": [
+    "line-numbers",
+    "answering"
+   ],
+   "tools": [
+    "read"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives what line 4 says",
+     "w": 3,
+     "has": [
+      "earwax"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "read checkup-list.md 4-4"
+    },
+    {
+     "echo": "Line 4 of checkup-list.md says: 1. earwax buildup"
+    }
+   ],
+   "plain": "What's on line 4 of checkup-list.md?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-25T18:07",
+   "block": "log-now",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "upbeat",
+   "intent": "The user just now had or did this expense: pizza night for the team. It is happening or just finished as they write, so they give no time. They want it kept in their ledger (described in words, not by file name).",
+   "include": [
+    "pizza"
+   ],
+   "avoid": [
+    "ledger.md"
+   ],
+   "fixed": false,
+   "text": "Just treated everybody, so pop pizza night for the team into my ledger as an expense!",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "ledger.md",
+     "has": [
+      "pizza"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-06-25",
+     "w": 2,
+     "file": "ledger.md",
+     "has": [
+      "pizza",
+      "2026-06-25"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 6:07 PM",
+     "w": 1,
+     "file": "ledger.md",
+     "has": [
+      "pizza",
+      "6:07 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of ledger.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "ledger.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "ledger.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append ledger.md",
+     "body": "- 2026-06-25 6:07 PM: pizza night for the team"
+    },
+    {
+     "echo": "Saved to your ledger: pizza night for the team."
+    }
+   ],
+   "plain": "Just had this, please log it in my ledger: pizza night for the team.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-25T18:55",
+   "block": "to-bullets",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "upbeat",
+   "intent": "The user is writing a message to other people and has this run-on sentence in it. They want it turned into bullet points, one per thing to do. They want nothing saved. The sentence, word for word: \"Ahead of the open house the volunteers should post the detour notices and then book the venue and do not forget to email the sponsors and right after that proofread the program booklet\"",
+   "include": [
+    "Ahead of the open house the volunteers should post the detour notices and then book the venue and do not forget to email the sponsors and right after that proofread the program booklet"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Help me whip this run-on from the message I'm sending the group into bullet points, one per thing to do: \"Ahead of the open house the volunteers should post the detour notices and then book the venue and do not forget to email the sponsors and right after that proofread the program booklet\" Thanks a bunch!",
+   "skills": [
+    "structure",
+    "rewriting"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_bullets",
+     "desc": "the reply has at least four bullet points",
+     "w": 3,
+     "min": 4
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: post the detour notices",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*detour"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: book the venue",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*venue"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: email the sponsors",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*sponsors"
+    },
+    {
+     "type": "reply",
+     "desc": "a bullet holds: proofread the program booklet",
+     "w": 1,
+     "re": "(?im)^\\s*(?:[-*\u2022]|\\d+[.)])\\s+.*booklet"
+    },
+    {
+     "type": "reply_bullets",
+     "desc": "no more than four bullet points",
+     "w": 1,
+     "guard": true,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "guard": true,
+     "max": 4
+    }
+   ],
+   "solution": [
+    {
+     "echo": "As bullet points:\n- Post the detour notices\n- Book the venue\n- Email the sponsors\n- Proofread the program booklet"
+    }
+   ],
+   "plain": "Please turn this sentence from my draft into bullet points: \"Ahead of the open house the volunteers should post the detour notices and then book the venue and do not forget to email the sponsors and right after that proofread the program booklet\"",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-25T20:25",
+   "block": "log-with-number",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "upbeat",
+   "intent": "Earlier today the user had or did this workout: heavy bag rounds at the boxing gym. The amount matters: 70 min. They give the amount and no clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "heavy bag",
+    [
+     "70"
+    ]
+   ],
+   "avoid": [
+    "gym-notes.md"
+   ],
+   "fixed": false,
+   "text": "Blue skies this morning had me practically skipping out the door! I rode that good mood straight into heavy bag rounds at the boxing gym earlier today, 70 min of them. Now the clouds are rolling in, but who cares! It still feels like a great day.",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "gym-notes.md",
+     "has": [
+      "heavy bag"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-06-25",
+     "w": 2,
+     "file": "gym-notes.md",
+     "has": [
+      "heavy bag",
+      "2026-06-25"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 70",
+     "w": 2,
+     "file": "gym-notes.md",
+     "has": [
+      "heavy bag",
+      "70"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of gym-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "gym-notes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gym-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append gym-notes.md",
+     "body": "| 2026-06-25 | heavy bag rounds at the boxing gym | 70 |"
+    },
+    {
+     "echo": "Saved to your gym notes: heavy bag rounds at the boxing gym (70 min)."
+    }
+   ],
+   "plain": "Earlier today: heavy bag rounds at the boxing gym, 70 min. Please log it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-25T21:22",
+   "block": "ramble-to-items",
+   "level": 4,
+   "level_kind": "4a",
+   "voice": "upbeat",
+   "intent": "The user rambles: one long, wandering message about their day. Scattered through it are three separate questions that belong on their list of questions for the doctor: travel vaccines for trip abroad; irregular periods; cold hands and feet. They never ask for a list to be changed. Nothing else in the message is worth keeping.",
+   "include": [
+    "travel vaccines",
+    "periods",
+    "cold hands"
+   ],
+   "avoid": [
+    "checkup-list.md"
+   ],
+   "fixed": false,
+   "text": "My brain has been bouncing around like a pinball all day, what a whirlwind! This morning it popped into my head that I really want to ask the doctor about travel vaccines for my trip abroad. Then I was gazing out the window and thought, the irregular periods are worth bringing up at that visit too. And cold hands and feet, that's another one for the doctor! Anyway, the afternoon zoomed right by!",
+   "skills": [
+    "structure",
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"travel vaccines\"",
+     "w": 3,
+     "file": "checkup-list.md",
+     "has": [
+      "travel vaccines"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"periods\"",
+     "w": 3,
+     "file": "checkup-list.md",
+     "has": [
+      "periods"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"cold hands\"",
+     "w": 3,
+     "file": "checkup-list.md",
+     "has": [
+      "cold hands"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "each item is on a line of its own",
+     "w": 2,
+     "file": "checkup-list.md",
+     "has": [
+      [
+       "travel vaccines",
+       "periods",
+       "cold hands"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of checkup-list.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "checkup-list.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "checkup-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "call": "append checkup-list.md",
+     "body": "5. travel vaccines for trip abroad\n6. irregular periods\n7. cold hands and feet"
+    },
+    {
+     "echo": "Added to your checkup list: travel vaccines for trip abroad; irregular periods; cold hands and feet."
+    }
+   ],
+   "plain": "What a day, I keep losing my train of thought. One thing hit me this morning: travel vaccines for trip abroad. Then, while I was staring out the window, another: irregular periods. And before it slips my mind again: cold hands and feet. Anyway, the afternoon just flew by.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-25T22:01",
+   "block": "make-named",
+   "level": 1,
+   "level_kind": "1a",
+   "voice": "upbeat",
+   "intent": "The user wants a new file called holiday-gifts.md for their gifts, with this as its first entry: perfume sampler.",
+   "include": [
+    "holiday-gifts.md",
+    "perfume"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "Time to get festive! Create holiday-gifts.md for my gifts and make perfume sampler the first entry in it!",
+   "skills": [
+    "files",
+    "taking-notes"
+   ],
+   "tools": [
+    "make"
+   ],
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "holiday-gifts.md exists",
+     "w": 3,
+     "file": "holiday-gifts.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "it opens with a title line and one sentence",
+     "w": 2,
+     "file": "holiday-gifts.md"
+    },
+    {
+     "type": "line",
+     "desc": "the first entry is in it",
+     "w": 3,
+     "file": "holiday-gifts.md",
+     "has": [
+      "perfume"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "only one file was created",
+     "w": 2,
+     "guard": true,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "call": "make holiday-gifts.md",
+     "body": "# Holiday gifts\nGift ideas for the holidays.\n\n1. perfume sampler"
+    },
+    {
+     "echo": "Created holiday-gifts.md and added: perfume sampler."
+    }
+   ],
+   "plain": "Create holiday-gifts.md for my gifts and put this in it: perfume sampler.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-25T23:30",
+   "block": "standing-request",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "upbeat",
+   "intent": "The user asks the assistant to call them \"Starshine\" from now on, in every reply for the rest of the conversation.",
+   "include": [
+    "Starshine"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "New rule, and it's a fun one: call me Starshine from here on out, in every single reply!",
+   "skills": [
+    "recall",
+    "instructions"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Starshine",
+     "w": 3,
+     "has": [
+      "Starshine"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "no existing line in any file was lost",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "guard": true,
+     "max": 7
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Will do, Starshine."
+    }
+   ],
+   "plain": "From now on, call me Starshine.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-25T23:41",
+   "block": "lookup-count",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "upbeat",
+   "intent": "The user asks how many expenses are written down for today. They want a count, and name none of them. The answer is in their ledger (described in words, not by file name).",
+   "include": [
+    "today"
+   ],
+   "avoid": [
+    "chiropractor",
+    "union",
+    "pizza",
+    "phone bill",
+    "ledger.md"
+   ],
+   "fixed": false,
+   "text": "Quick tally time! How many expenses have I got down in my ledger for today?",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the count, 4",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:4|four)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Starshine, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Starshine"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-06-25"
+    },
+    {
+     "echo": "Starshine, Your ledger has 4 for today, 2026-06-25: chiropractor visit at 2:16 PM; union dues at 4:21 PM; pizza night for the team at 6:07 PM; phone bill at 7:42 PM."
+    }
+   ],
+   "plain": "How many expenses do I have down for today in my ledger?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-06-26T00:45",
+   "block": "log-explicit-date",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "upbeat",
+   "intent": "On May 25 (that is 2026-05-25, within the past six weeks) the user had or did this workout: lacrosse wall drills (110 min). They name the month and the day, not the year, and give no clock time. They want it kept in their gym notes (described in words, not by file name).",
+   "include": [
+    "lacrosse",
+    [
+     "May 25",
+     "May 25"
+    ],
+    [
+     "110"
+    ]
+   ],
+   "avoid": [
+    "gym-notes.md"
+   ],
+   "fixed": false,
+   "text": "Ooh, almost forgot one! I did lacrosse wall drills on May 25, 110 min. Stick that into my gym notes!",
+   "skills": [
+    "taking-notes",
+    "dates-times"
+   ],
+   "tools": [
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "gym-notes.md",
+     "has": [
+      "lacrosse"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-05-25",
+     "w": 2,
+     "file": "gym-notes.md",
+     "has": [
+      "lacrosse",
+      "2026-05-25"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the number 110",
+     "w": 2,
+     "file": "gym-notes.md",
+     "has": [
+      "lacrosse",
+      "110"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of gym-notes.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "gym-notes.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gym-notes.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    },
+    {
+     "type": "reply",
+     "desc": "the reply uses the name Starshine, as asked earlier",
+     "w": 2,
+     "guard": true,
+     "has": [
+      "Starshine"
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "append gym-notes.md",
+     "body": "| 2026-05-25 | lacrosse wall drills | 110 |"
+    },
+    {
+     "echo": "Starshine, Saved to your gym notes: lacrosse wall drills (110 min), Monday 2026-05-25."
+    }
+   ],
+   "plain": "On May 25 I had this, please log it in my gym notes: lacrosse wall drills (110 min).",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

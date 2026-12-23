@@ -1,0 +1,110 @@
+{
+ "id": "m300-466",
+ "now": "2027-06-13T18:20",
+ "plan": {
+  "edition": 5,
+  "kind": "ramble-list",
+  "sub": "checklist",
+  "person": "a ferry deckhand on an island",
+  "written_by": "OpenAI"
+ },
+ "files": {
+  "elsies-beach-party.md": "# Elsie's beach party\nThings I'm taking to my niece Elsie's birthday picnic at Gull Cove on 2027-06-19.\n\n- [x] Striped picnic blanket\n- [ ] Lemon cake\n- [x] Paper cups\n- [ ] Bag of ice\n- [ ] Elsie's birthday card",
+  "ferry-shifts.md": "# Ferry shifts\nMy deck shifts on the Bracken Island ferry this week.\n\n- 2027-06-14, 6:20 AM — open the island waiting room before boarding.\n- 2027-06-15, 1:10 PM — swap with Niall at the mainland slip.\n- 2027-06-17, 6:20 AM — show Mara where we keep the spare gloves.\n- 2027-06-18, 3:40 PM — last crossing with Niall."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-06-13T18:20",
+   "block": "markdown-ramble-list",
+   "level": 2,
+   "text": "Got home off the ferry and sat on the back step in my work boots for about an hour because it was finally warm out, then Elsie called to tell me she's decided she's old enough to pour her own tea now which reminded me I should take the blue thermos to her beach party. Mum says the wind at Gull Cove took her napkin right out of her hand yesterday so I'll bring clothespins for the tablecloth too. I saw Niall coming up from the slip with a loaf under each arm and he wouldn't tell me who the second one was for. Oh and I'll pack the kite for Elsie, she's been asking if it still has its tail. It does, I found it behind the hall door when I got in.",
+   "skills": [
+    "markdown"
+   ],
+   "tools": [
+    "read",
+    "append",
+    "replace",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "Blue thermos: on the list as a line of its own",
+     "w": 3,
+     "file": "elsies-beach-party.md",
+     "has": [
+      "thermos"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "Clothespins for the tablecloth: on the list as a line of its own",
+     "w": 3,
+     "file": "elsies-beach-party.md",
+     "has": [
+      "clothespins"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "Kite for Elsie: on the list as a line of its own",
+     "w": 3,
+     "file": "elsies-beach-party.md",
+     "has": [
+      "kite"
+     ],
+     "re": "^\\s*[-*]\\s+\\[ \\]\\s*"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing else was added to the list",
+     "w": 2,
+     "file": "elsies-beach-party.md",
+     "re": "^\\s*[-*]\\s",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was on the list is still there",
+     "w": 3,
+     "file": "elsies-beach-party.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 2,
+     "except": [
+      "elsies-beach-party.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read elsies-beach-party.md"
+    },
+    {
+     "call": "append elsies-beach-party.md",
+     "body": "- [ ] Blue thermos\n- [ ] Clothespins for the tablecloth\n- [ ] Kite for Elsie"
+    },
+    {
+     "echo": "Added them to the list."
+    }
+   ]
+  }
+ ]
+}

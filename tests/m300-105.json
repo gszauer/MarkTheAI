@@ -1,0 +1,158 @@
+{
+ "id": "m300-105",
+ "seed": 1552764497,
+ "now": "2026-10-03T13:03",
+ "plan": {
+  "trap": "header-only-file",
+  "voice": "tired",
+  "start_files": 10,
+  "length": 15,
+  "n_steps": 1,
+  "actual_files": 10,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "books-read",
+   "mood",
+   "people",
+   "pets",
+   "plants",
+   "recipes",
+   "shopping",
+   "to-dos",
+   "work-log"
+  ]
+ },
+ "files": {
+  "book-journal.md": "# Book Journal\nMy journal of books read, one section per title.\n\n## Budgeting for Wolves\n- Recommended by: radio interview\n- Read it: on audio while driving the route\n- Started: March 27\n- Got it from: e-reader daily deal\n\n## Echoes in the Grain Elevator\n- Finished: 2026-01-18\n- Got it from: birthday gift from Mom\n\n## Tomorrow's Catfish\n- Started: February 20\n- Recommended by: my supervisor\n- Verdict: made me homesick\n\n## Notes Toward a Slower Supper\n- Recommended by: grandmother\n- Got it from: publisher giveaway\n- Read it: at soccer practice\n- Verdict: will try the sequel\n\n## Catalog of Reluctant Neighbors\n- Got it from: campground lending cabinet\n- Genre: spirituality\n- Started: March 17\n- Read it: during night feedings\n\n## Midwife's Motorcycle\n- Paid: $173.00\n- Started: October 3\n- Genre: popular science\n\n## Tugboat Philosopher\n- Paid: $83.50\n- Finished: 2025-05-08\n- Read it: on a cross-country flight\n\n## Bookbinder's Brother\n- Verdict: too long by a hundred pages\n- Got it from: audiobook app\n- Finished: 2025-06-15\n- Paid: $177.50\n\n## Embers in the Pecan Grove\n- Paid: $86.50\n- Read it: at the beach\n- Got it from: union hall table\n\n## Carousel of Minor Saints\n- Verdict: best of the year\n- Paid: $59.50\n\n## Thirteen Bridges to Abilene\n- Paid: $131.50\n- Recommended by: daughter's English teacher\n- Got it from: sister's hand-me-down box\n- Finished: 2025-06-30\n\n## Last Drive-In at Pronghorn Flats\n- Genre: horror\n- Got it from: thrift store dollar bin\n- Finished: 2025-05-12\n\n## Sandhill Requiem\n- Read it: at the campsite\n- Got it from: school book fair\n- Verdict: confusing timeline\n- Finished: 2025-08-02\n\n## Snowplow Driver's Lament\n- Started: September 7\n- Finished: 2025-02-17\n- Got it from: independent shop on vacation\n- Verdict: forgettable\n\n## Trellis and the Thunderhead\n- Got it from: laundromat paperback rack\n- Recommended by: my teenager\n- Genre: political history\n- Finished: 2025-03-10\n\n## Clockmaker's Stubborn Mule\n- Got it from: holiday exchange at work\n- Paid: $133.00\n\n## Small Engines, Large Regrets\n- Genre: family saga\n- Read it: on a long layover\n- Started: November 27\n- Paid: $152.95\n\n## Dust Jacket Confessions\n- Genre: literary fiction\n- Paid: $176.49\n- Verdict: gave up halfway\n\n## Violinist of Switchback Canyon\n- Recommended by: union steward\n- Genre: business and money\n\n## Pilgrims of the Laundromat\n- Paid: $79.00\n- Verdict: comfort reread\n- Genre: cozy mystery\n- Finished: 2024-11-13\n\n## Hail Damage Estimates\n- Read it: at the laundromat\n- Recommended by: mom's best friend\n- Got it from: little free library on the corner\n\n## Mapmaker of Moth Hollow\n- Genre: biography\n- Paid: $108.49\n- Got it from: bookmobile",
+  "contacts-notes.md": "# Contact Notes\nDetails worth remembering about each person I keep in touch with.\n\n## Jaroslav\n- Met at: roller rink\n- Birthday: May 16\n- Allergic to: cilantro\n- Works as: HVAC installer\n\n## Marianne\n- Birthday: October 27\n- Hobby: geocaching\n\n## Domingo\n- Lives in: Omaha\n- Birthday: June 26\n- Phone: 555-0107\n\n## Santiago\n- Lives in: Scranton\n- Birthday: November 12\n- Allergic to: shellfish\n- Favorite food: jollof rice\n\n## Ellis\n- Lives in: Queens\n- Phone: 555-0196\n\n## Xuan\n- Hobby: rock climbing\n- Met at: PTA meeting\n- Birthday: March 2\n- Allergic to: red food dye\n\n## Fernando\n- Met at: old apartment building\n- Hobby: thrift store hunting\n- Lives in: Lubbock\n\n## Rosalia\n- Allergic to: fragrance\n- Met at: graduate seminar\n- Birthday: March 19\n- Hobby: tabletop role-playing games\n\n## Josefina\n- Favorite food: dumplings\n- Met at: online knitting forum\n- Lives in: Dayton\n- Allergic to: ibuprofen\n\n## Renee\n- Birthday: February 20\n- Favorite food: injera with lentils\n\n## Amani\n- Favorite food: lamb biryani\n- Allergic to: mango\n\n## Harish\n- Favorite food: enchiladas verdes\n- Hobby: genealogy\n\n## Margot\n- Works as: youth pastor\n- Phone: 555-0172\n\n## Morgan\n- Favorite food: cornbread\n- Works as: paralegal\n\n## Hadley\n- Works as: line cook\n- Birthday: October 8\n- Met at: summer camp\n\n## Kaito\n- Phone: 555-0109\n- Hobby: watercolor painting\n- Met at: carpool to the plant\n- Lives in: Bozeman\n\n## Tesfaye\n- Lives in: Chattanooga\n- Met at: farmers market stall\n\n## Mauricio\n- Phone: 555-0153\n- Birthday: February 22\n- Hobby: long-distance cycling\n\n## Lucas\n- Hobby: woodturning\n- Lives in: Tulsa\n\n## Ambrose\n- Met at: mosque potluck\n- Allergic to: penicillin\n- Phone: 555-0154\n- Hobby: kayaking",
+  "cooking-log.md": "# Cooking Log\nA reference of recipes I have tried and want to keep.\n\n## falafel wraps\n- Source: old magazine clipping\n- Batch cost: $54.50\n- Pairs with: hot sauce on the side\n\n## elote salad\n- Occasion: late-night cravings\n- Batch cost: $118.99\n- Source: college roommate\n- Last made: 2025-06-10\n\n## deviled eggs\n- Batch cost: $49.99\n- Pairs with: fresh salsa\n\n## sweet potato pie\n- Occasion: hunting season opener\n- Serves: 4\n- Last made: 2026-02-09\n- Source: neighbor from across the hall\n\n## strawberry rhubarb jam\n- Occasion: anniversary dinner\n- Cookware: charcoal grill\n\n## granola\n- Batch cost: $162.99\n- Serves: 7\n\n## chicken and dumplings\n- Last made: 2024-12-08\n- Source: cousin in San Antonio\n- Secret ingredient: cocoa nibs\n\n## coconut curry\n- Pairs with: mashed potatoes\n- Last made: 2024-11-10\n- Cookware: clay bean pot\n\n## frybread\n- Occasion: Fourth of July cookout\n- Source: grandfather's deer camp\n- Serves: 6\n- Last made: 2026-04-23",
+  "critters.md": "# Critters\nOne section per pet with its care facts.\n\n- Radar\n  - Kind: barn cat\n  - Vet: Dr. Tran on Magnolia\n  - Age: 12\n- Pistachio\n  - Age: 10\n  - Sitter: groomer who also boards\n  - Vet: Granite Falls Animal Care\n- Fennel\n  - Favorite spot: hammock in the cage\n  - Vet: Dr. Haddad at Summit\n  - Age: 5",
+  "garden-notes.md": "# Garden Notes\nWhat is growing in the house and yard and how I look after it.\n\n- azalea\n  - Trouble: deer nibbling\n  - Next feeding: 2027-05-18\n  - Location: gravel strip by the alley\n- crape myrtle\n  - Location: patio table\n  - Got it from: grocery store checkout\n  - Watering: soaker hose Tuesday and Thursday\n- creeping thyme\n  - Last repotted: 2026-02-16\n  - Pot: copper kettle\n- black-eyed Susans\n  - Trouble: hornworms\n  - Watering: soak and drain on the first of the month\n  - Paid: $169.00\n- garlic chives\n  - Next feeding: 2027-05-25\n  - Got it from: seed library\n  - Location: along the driveway",
+  "job-notes.md": "# Job notes\nNotes on each piece of work I do.\n\n| Date | Task | Hours |\n|---|---|---|\n| 2026-09-27 | wrap-up and notes for the next shift | 1.0 |\n| 2026-09-27 | routine tasks on the late shift | 1.0 |\n| 2026-09-27 | questions from the crew | 2.5 |\n| 2026-09-28 | planning for tomorrow | 3.0 |\n| 2026-09-30 | email catch-up | 6.5 |\n| 2026-10-02 | general maintenance | 7.5 |",
+  "mood-journal.md": "# Mood journal\nJournal of my moods and what was behind them.\n\n- 2026-09-18 10:55 AM: slightly better\n- 2026-09-18 1:55 PM: no complaints\n- 2026-09-18 2:05 PM: kind of blah\n- 2026-09-19 8:50 AM: good start and slow finish\n- 2026-09-20 11:00 AM: middling\n- 2026-09-20 11:05 AM: passable\n- 2026-09-20 3:35 PM: unremarkable\n- 2026-09-20 4:35 PM: in a decent place\n- 2026-09-22 3:50 PM: good mood most of the day\n- 2026-09-24 9:20 AM: bit better than yesterday\n- 2026-09-24 4:50 PM: hard to say\n- 2026-09-26 9:45 PM: slightly off\n- 2026-09-28 12:35 PM: feeling okay\n- 2026-09-28 6:35 PM: bit low this morning\n- 2026-09-29 7:20 AM: so-so\n- 2026-09-29 9:50 PM: up and down\n- 2026-09-30 3:15 PM: good mood most of the day\n- 2026-10-01 6:00 AM: on the quiet side\n- 2026-10-01 8:05 AM: pretty good\n- 2026-10-01 11:30 AM: good start and slow finish\n- 2026-10-01 4:55 PM: moderately good\n- 2026-10-01 7:30 PM: average\n- 2026-10-01 10:55 PM: kind of blah\n- 2026-10-02 10:10 PM: somewhat tired but otherwise fine",
+  "store-run.md": "# Store run\nRunning list of things we are out of.\n\n1. fabric softener\n2. cottage cheese\n3. cotton swabs\n4. carrots\n5. shrimp\n6. macaroni\n7. mushrooms\n8. plastic wrap\n9. coffee filters",
+  "to-dos.md": "# To-dos\nRunning list of things to take care of.\n\n- [ ] 2026-10-11: pack gym bag\n- [ ] 2026-10-18: clean out car trunk\n- [x] 2026-10-04: take vitamins\n- [x] 2026-10-16: organize spice rack\n- [ ] 2026-10-27: pay water bill\n- [ ] 2026-10-12: sweep porch\n- [x] 2026-10-06: take out recycling\n- [ ] 2026-10-16: stretch before bed\n- [x] 2026-11-11: review calendar for next week\n- [ ] 2026-11-08: plan weekly meals\n- [ ] 2026-10-07: mop kitchen floor\n- [x] 2026-11-01: wipe kitchen counters\n- [x] 2026-11-04: return phone call from school\n- [ ] 2026-11-11: tidy desk\n- [ ] 2026-10-15: shred old bank statements\n- [x] 2026-10-06: empty vacuum canister\n- [ ] 2026-11-03: pull weeds",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-10-03T13:03",
+   "block": "add-event-shift",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "tired",
+   "intent": "The user has this appointment coming up: faculty meeting, in 2 weeks from today, at 8:20 AM. They say \"in 2 weeks\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "faculty",
+    [
+     "in 2 weeks",
+     "in two weeks"
+    ],
+    [
+     "8:20 am",
+     "8:20am",
+     "8:20 a.m."
+    ]
+   ],
+   "avoid": [
+    "upcoming.md"
+   ],
+   "fixed": false,
+   "text": "Turns out there's a faculty meeting in 2 weeks, at 8:20 AM.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "upcoming.md",
+     "has": [
+      "faculty"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-10-17",
+     "w": 2,
+     "file": "upcoming.md",
+     "has": [
+      "faculty",
+      "2026-10-17"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:20 AM",
+     "w": 1,
+     "file": "upcoming.md",
+     "has": [
+      "faculty",
+      "8:20 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of upcoming.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "upcoming.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "upcoming.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    },
+    {
+     "type": "reply",
+     "desc": "the reply states the full date, 2026-10-17",
+     "w": 1,
+     "has": [
+      [
+       "2026-10-17",
+       "October 17",
+       "Oct 17",
+       "Oct. 17",
+       "17 October",
+       "10/17"
+      ]
+     ]
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 2 weeks"
+    },
+    {
+     "call": "append upcoming.md",
+     "body": "- 2026-10-17 8:20 AM: faculty meeting"
+    },
+    {
+     "echo": "Saved to your upcoming: faculty meeting, Saturday 2026-10-17 at 8:20 AM."
+    }
+   ],
+   "plain": "I have faculty meeting in 2 weeks, at 8:20 AM. Please keep track of it.",
+   "worded": true
+  }
+ ]
+}

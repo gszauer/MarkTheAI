@@ -1,0 +1,348 @@
+{
+ "id": "m300-128",
+ "seed": 1314890061,
+ "now": "2026-03-03T08:06",
+ "plan": {
+  "trap": "odd-bullets",
+  "voice": "fragments",
+  "start_files": 8,
+  "length": 0,
+  "n_steps": 4,
+  "actual_files": 8,
+  "trap_step": 0,
+  "topics": [
+   "bucket-list",
+   "garden",
+   "gift-ideas",
+   "home-repairs",
+   "mood",
+   "music-practice",
+   "packing",
+   "restaurants"
+  ]
+ },
+ "files": {
+  "bucket-list.md": "# Bucket list\nThings I want to do someday.\n\n* [ ] scuba dive a coral reef",
+  "garden-log.md": "# Garden log\nWork I do in the garden, by date.\n\n- 2026-02-22 8:25 PM: sweeping the walkway\n- 2026-02-23 3:25 PM: watering the hanging baskets\n- 2026-02-23 6:40 PM: bags of clippings hauled out\n- 2026-02-23 8:40 PM: general watering\n- 2026-02-25 11:30 AM: pots moved into the shade\n- 2026-02-26 6:50 AM: plant labels rewritten\n- 2026-02-26 3:40 PM: spot watering in the heat\n- 2026-02-27 11:05 AM: bucket of weeds to the bin\n- 2026-02-27 4:40 PM: bags of clippings hauled out\n- 2026-02-28 3:15 PM: watering while on the phone\n- 2026-02-28 6:00 PM: debris pickup after the storm\n- 2026-02-28 9:30 PM: hand watering the dry corner\n- 2026-02-28 9:40 PM: small cleanup by the shed\n- 2026-03-01 8:15 AM: filling the watering cans\n- 2026-03-01 5:00 PM: walk-through to check on everything\n- 2026-03-02 6:20 AM: general yard work\n- 2026-03-02 2:15 PM: evening watering\n- 2026-03-02 9:20 PM: cleanup of spent plants",
+  "mood-journal.md": "# Mood journal\nJournal of my moods and what was behind them.\n\n## 2026-02-20\n- in a decent place\n\n## 2026-02-21\n- kind of blah\n- slightly better\n\n## 2026-02-22\n- somewhat tired but otherwise fine\n- decent\n\n## 2026-02-23\n- mostly fine\n\n## 2026-02-24\n- meh\n- touch low this afternoon\n\n## 2026-02-25\n- slightly off\n- bit better than yesterday\n\n## 2026-02-26\n- low energy\n- plain day and plain mood\n- somewhat tired but otherwise fine\n\n## 2026-02-27\n- slightly tired\n\n## 2026-03-01\n- feeling okay\n\n## 2026-03-02\n- neutral\n- quiet mood\n- mostly fine\n- meh\n- tolerable",
+  "places-to-eat.md": "# Places to Eat\nRestaurants I like and what to order at each one.\n\n- Harvest Moon Vegan Deli\n  - Good for: big family gatherings\n  - Cuisine: Japanese izakaya\n- Blue Plate on Maine Street\n  - Ask for: garden courtyard\n  - Location: strip mall next to the laundromat\n  - Cuisine: Korean\n  - Typical bill: $84.50\n- Lemongrass Porch\n  - Typical bill: $24.00\n  - Cuisine: Polish\n- Sweetgrass Supper Club\n  - Ask for: seat at the chef's counter\n  - Good for: anniversary splurge\n- Wildflower Tea Room\n  - Cuisine: New Mexican\n  - Usual order: drunken noodles\n  - Last visit: 2024-08-19\n  - Location: back of the grocery on Elm\n- Twin Pines Truck Stop Grill\n  - Phone: 555-0182\n  - Location: casino food court\n  - Ask for: patio table under the heater\n  - Typical bill: $158.95\n- Frybread Stand\n  - Phone: 555-0176\n  - Typical bill: $172.99\n  - Good for: breakfast after church\n  - Usual order: crawfish boil for two\n- Borscht and Blini\n  - Location: across from the courthouse\n  - Cuisine: Cuban\n  - Last visit: 2025-07-16\n  - Typical bill: $176.00\n- Mole Poblano House\n  - Location: basement of the arts center\n  - Usual order: gyro and lemon potatoes\n  - Ask for: window seat facing the river\n  - Good for: road trip stop",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n- [ ] sidewalk chalk\n- [ ] sunglasses\n- [ ] knit hat\n- [ ] bath bombs\n- [ ] crossword book\n- [ ] restaurant gift certificate\n- [x] kite\n- [x] doormat\n- [ ] piggy bank",
+  "repairs.md": "# Repairs\nRunning list of repairs to make.\n\n- [x] 2026-04-04: repaint rusty handrail\n- [ ] 2026-04-02: anchor bookshelf to wall\n- [x] 2026-04-08: replace house numbers\n- [x] 2026-04-06: tighten loose coat rack\n- [ ] 2026-03-26: sharpen mower blade\n- [ ] 2026-03-12: stain picnic table\n- [ ] 2026-03-10: pressure wash walkway\n- [ ] 2026-04-06: clean ceiling vents\n- [x] 2026-03-30: clean patio furniture\n- [ ] 2026-03-03: replace furnace filter",
+  "suitcase.md": "# Suitcase\nItems to put in the suitcase before leaving.\n\n- [ ] itinerary\n- [ ] chewing gum\n- [x] allergy pills\n- [ ] wet wipes\n- [x] snacks for the drive\n- [ ] picnic blanket\n- [ ] leggings\n- [ ] trekking poles\n- [ ] sewing kit\n- [x] compass\n- [ ] antacids\n- [x] pocket knife\n- [ ] windbreaker\n- [x] wristwatch\n- [ ] duct tape\n- [ ] notebook and pen\n- [ ] zip-top bags\n- [ ] travel mug\n- [ ] spare car key\n- [ ] matches\n- [ ] whistle",
+  "woodshed.md": "# Woodshed\nPractice sessions and what they covered.\n\n- 2026-02-22 10:45 AM: morning practice, 75 min\n- 2026-02-23 3:55 PM: finger warm-ups, 10 min\n- 2026-02-23 9:40 PM: slow pick through a new piece, 85 min\n- 2026-02-25 6:20 AM: practice during nap time, 20 min\n- 2026-02-25 6:50 AM: posture and hand position, 5 min\n- 2026-02-25 9:10 AM: practice during nap time, 40 min\n- 2026-02-25 6:45 PM: practice after work, 40 min\n- 2026-02-26 5:40 PM: easy pieces only, 80 min\n- 2026-02-27 6:00 PM: practice after work, 55 min\n- 2026-03-01 1:00 PM: next page of the technique book, 55 min\n- 2026-03-02 8:20 AM: old pieces from memory, 70 min\n- 2026-03-02 10:15 AM: run-through of the usual set, 75 min\n- 2026-03-02 2:50 PM: lesson homework, 80 min"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-03-03T08:06",
+   "block": "vague-add",
+   "level": 3,
+   "level_kind": "3b",
+   "voice": "fragments",
+   "intent": "The user opens the conversation by asking for 'it' to be added to the list. Nothing was said before, and the message does not say what 'it' is. It gives no item, no topic and no file name.",
+   "include": [],
+   "avoid": [
+    "bucket-list.md"
+   ],
+   "fixed": false,
+   "text": "Just thinking. That one, in with the others.",
+   "skills": [
+    "conversation"
+   ],
+   "tools": [],
+   "checks": [
+    {
+     "type": "reply_question",
+     "desc": "the reply asks what is meant",
+     "w": 3
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "guard": true,
+     "max": 6
+    }
+   ],
+   "solution": [
+    {
+     "echo": "What would you like me to add?"
+    }
+   ],
+   "plain": "Put it with the others.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T08:15",
+   "block": "start-over",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "fragments",
+   "intent": "The user wants their bucket list wiped and started over. Afterwards it should hold only these 3 goals: ride a horse on a Montana ranch; restore a classic pickup truck; finish a triathlon. Everything that was on it before goes, \"scuba dive a coral reef\" included. The file and its title stay. They refer to the file bucket-list.md.",
+   "include": [
+    "Montana",
+    "pickup truck",
+    "triathlon",
+    "bucket-list.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "bucket-list.md: wipe, start over. Only these three goals after: ride a horse on a Montana ranch; restore a classic pickup truck; finish a triathlon. All old entries out. File and title stay.",
+   "skills": [
+    "taking-notes",
+    "files"
+   ],
+   "tools": [
+    "read",
+    "write"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"Montana\"",
+     "w": 3,
+     "file": "bucket-list.md",
+     "has": [
+      "Montana"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"pickup truck\"",
+     "w": 3,
+     "file": "bucket-list.md",
+     "has": [
+      "pickup truck"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line holds \"triathlon\"",
+     "w": 3,
+     "file": "bucket-list.md",
+     "has": [
+      "triathlon"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "what was on the list before is gone",
+     "w": 3,
+     "file": "bucket-list.md",
+     "has": [
+      "scuba"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "nothing but the new items is on the list",
+     "w": 2,
+     "guard": true,
+     "file": "bucket-list.md",
+     "re": "^\\s*[-*]\\s*\\[[ x]\\]",
+     "min": 3,
+     "max": 3
+    },
+    {
+     "type": "order",
+     "desc": "the title line and the sentence under it are still at the top",
+     "w": 2,
+     "guard": true,
+     "file": "bucket-list.md",
+     "sequence": [
+      "# Bucket list",
+      "Things I want to do someday."
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "bucket-list.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "guard": true,
+     "max": 5
+    }
+   ],
+   "solution": [
+    {
+     "call": "read bucket-list.md 1-3"
+    },
+    {
+     "call": "write bucket-list.md",
+     "body": "# Bucket list\nThings I want to do someday.\n\n* [ ] ride a horse on a Montana ranch\n* [ ] restore a classic pickup truck\n* [ ] finish a triathlon"
+    },
+    {
+     "echo": "Started your bucket list over. It now holds: ride a horse on a Montana ranch; restore a classic pickup truck; finish a triathlon."
+    }
+   ],
+   "plain": "Start over with bucket-list.md: clear everything on the list and put just these on it: ride a horse on a Montana ranch; restore a classic pickup truck; finish a triathlon.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-03-03T09:28",
+   "block": "log-hours-ago",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "fragments",
+   "intent": "The user had or did this garden task 45 minutes ago: turnip greens picking. They say \"45 minutes ago\" and do not give the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "turnip",
+    [
+     "45 minutes ago",
+     "45 min ago",
+     "45 mins ago"
+    ]
+   ],
+   "avoid": [
+    "garden-log.md"
+   ],
+   "fixed": false,
+   "text": "Wind picking up. Out in the garden beds 45 minutes ago. Turnip greens picking, that was the job.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "garden-log.md",
+     "has": [
+      "turnip"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-03-03",
+     "w": 2,
+     "file": "garden-log.md",
+     "has": [
+      "turnip",
+      "2026-03-03"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 8:43 AM",
+     "w": 1,
+     "file": "garden-log.md",
+     "has": [
+      "turnip",
+      "8:43 AM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of garden-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "garden-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "garden-log.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 45 minutes"
+    },
+    {
+     "call": "append garden-log.md",
+     "body": "- 2026-03-03 8:43 AM: turnip greens picking"
+    },
+    {
+     "echo": "Saved to your garden log: turnip greens picking, Tuesday 2026-03-03 at 8:43 AM."
+    }
+   ],
+   "plain": "I had this 45 minutes ago, please log it: turnip greens picking.",
+   "worded": true
+  },
+  {
+   "kind": "kick",
+   "when": "2026-03-03T09:41",
+   "block": "morning-check-in",
+   "level": 2,
+   "level_kind": "2c",
+   "voice": "fragments",
+   "intent": "The harness, not the user, sends the scheduled morning check-in. In repairs.md, one repair is dated today.",
+   "include": [],
+   "avoid": [],
+   "fixed": true,
+   "text": "Morning check-in. Look for anything due today and tell the user.",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply names what is due today: replace furnace filter",
+     "w": 3,
+     "has": [
+      "furnace"
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search 2026-03-03"
+    },
+    {
+     "echo": "Good morning. Due today, 2026-03-03: replace furnace filter."
+    }
+   ]
+  }
+ ]
+}

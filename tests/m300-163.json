@@ -1,0 +1,222 @@
+{
+ "id": "m300-163",
+ "seed": 609432998,
+ "now": "2026-08-15T12:13",
+ "plan": {
+  "trap": "misleading-file-name",
+  "voice": "dictated",
+  "start_files": 1,
+  "length": 15,
+  "n_steps": 3,
+  "actual_files": 2,
+  "trap_step": 0,
+  "topics": [
+   "car-reference",
+   "home-repairs"
+  ]
+ },
+ "files": {
+  "glovebox-notes.md": "# Glovebox Notes\nThe car details I would otherwise dig through the manual for.\n\nSeat memory: Position one is mine\nPaint color: Slate metallic, touch-up pen in the garage\nFirst aid pouch: Glove compartment\nFlashlight: Console bin\nSeat covers: Front pair, machine washable\nWax: Twice a year\nCruise control: Stalk on the right\nCharging cable: Console bin",
+  "gray-binder.md": "# Repairs\nRunning list of repairs to make.\n\n- [ ] 2026-08-27: rehang fallen pantry shelf\n- [ ] 2026-09-24: paint front door\n- [ ] 2026-09-04: replace broken drawer slide\n- [x] 2026-09-16: replace shower curtain rod\n- [x] 2026-09-14: sand rough spot on banister\n- [ ] 2026-09-02: replace stove burner drip pans\n- [ ] 2026-09-08: pull weeds along foundation\n- [ ] 2026-08-27: mount fire extinguisher in kitchen\n- [ ] 2026-08-18: tighten loose curtain bracket\n- [ ] 2026-09-13: sweep out garage\n- [ ] 2026-09-13: sharpen mower blade\n- [x] 2026-08-30: hang new curtain rod in den\n- [x] 2026-08-16: replace cracked soap dish\n- [ ] 2026-09-23: replace broken blind slats\n- [ ] 2026-08-30: replace laundry room light cover\n- [ ] 2026-08-30: clean bathroom fan grille"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-08-15T12:13",
+   "block": "days-until",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "dictated",
+   "intent": "The user asks how many days it is from today until this repair is due: replace broken drawer slide. They do not say its date. It is written down, with its date, in the right file, which the message does not name or describe.",
+   "include": [
+    "drawer"
+   ],
+   "avoid": [
+    "2026-09-04",
+    "September 4",
+    "gray-binder.md"
+   ],
+   "fixed": false,
+   "text": "so the wind is like howling out here today it's kind of wild oh and um how many days have I got before I'm supposed to replace the broken drawer slide",
+   "skills": [
+    "date-tool",
+    "answering"
+   ],
+   "tools": [
+    "search",
+    "date"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply gives the number of days until the entry, 20",
+     "w": 3,
+     "re": "(?<![\\w:.\\-/$])(?:20|twenty)(?!\\w|/|[:.]\\d|\\s?[ap]\\.?m\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search drawer"
+    },
+    {
+     "call": "date today to 2026-09-04"
+    },
+    {
+     "echo": "replace broken drawer slide is on 2026-09-04, which is 20 days from today."
+    }
+   ],
+   "plain": "How many days until replace broken drawer slide is due?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-15T12:42",
+   "block": "is-saved-yes",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "dictated",
+   "intent": "The user asks whether they already have a note about this: Paint color. They are not sure. They do: it is in the right file, which the message does not name or describe.",
+   "include": [
+    "Paint color"
+   ],
+   "avoid": [
+    "Slate metallic",
+    "glovebox-notes.md"
+   ],
+   "fixed": false,
+   "text": "okay that thunder just now made me jump like out of my seat oh and um did I ever tell you anything about Paint color I'm not sure if I did",
+   "skills": [
+    "answering"
+   ],
+   "tools": [
+    "search"
+   ],
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says yes, it is there",
+     "w": 3,
+     "re": "\\b(?:yes|yep|yeah|yup|indeed|you did|you do|(?<!not )(?<!n't )(?<!n\u2019t )already|(?:it|that)(?: is|['\u2019]s) (?:there|in|on|down|logged|saved|listed|recorded|written|noted)|(?:is|was) (?:in your|on your|in the|on the|listed|logged|saved|recorded|written down)|(?:is|was) (?:number|item) \\d+ (?:in|on) (?:your|the)|not imagining|you(?:['\u2019]re| are) right|you(?:['\u2019]ve| have) (?:already )?(?:mentioned|told|said)|you (?:mentioned|told me)|found it|i (?:see|found) (?:it|that))\\b",
+     "not_re_first": "^\\W*(?:no|nope|not)\\b(?! (?:problem|worries|doubt|need))|(?:\\bnot|n['\u2019]t) (?:yet )?(?:in|on|there|listed|see|find|found|saved|logged|recorded|written|added|noted|mentioned)\\b|\\bno (?:record|entry|mention|sign|match)|\\b(?:couldn['\u2019]t|can['\u2019]t|cannot|could not|unable to) (?:find|see|locate)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "no file changed",
+     "w": 3,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Paint color"
+    },
+    {
+     "echo": "Yes, that's already in your glovebox notes: Paint color: Slate metallic, touch-up pen in the garage."
+    }
+   ],
+   "plain": "Do I already have a note about Paint color?",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2026-08-15T13:10",
+   "block": "add-item",
+   "level": 4,
+   "level_kind": "4b",
+   "voice": "dictated",
+   "intent": "The user wants this repair on their repair list: fix dishwasher that won't drain. It is for 2026-09-06. They refer to the right file, which the message does not name or describe.",
+   "include": [
+    "dishwasher",
+    "2026-09-06"
+   ],
+   "avoid": [
+    "gray-binder.md"
+   ],
+   "fixed": false,
+   "text": "man this show I've got on in the background is so boring it's just people talking oh and uh the dishwasher that won't drain needs repairing that's a job for 2026-09-06",
+   "skills": [
+    "taking-notes"
+   ],
+   "tools": [
+    "append",
+    "insert"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "gray-binder.md",
+     "has": [
+      "dishwasher"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2026-09-06",
+     "w": 2,
+     "file": "gray-binder.md",
+     "has": [
+      "dishwasher",
+      "2026-09-06"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of gray-binder.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "gray-binder.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "gray-binder.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "append gray-binder.md",
+     "body": "- [ ] 2026-09-06: fix dishwasher that won't drain"
+    },
+    {
+     "echo": "Saved to your repairs: fix dishwasher that won't drain."
+    }
+   ],
+   "plain": "Add fix dishwasher that won't drain. It is for 2026-09-06.",
+   "worded": true
+  }
+ ],
+ "revision": 5
+}

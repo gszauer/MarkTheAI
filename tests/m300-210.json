@@ -1,0 +1,359 @@
+{
+ "id": "m300-210",
+ "seed": 1440884774,
+ "now": "2027-03-10T18:17",
+ "plan": {
+  "trap": "messy-whitespace",
+  "voice": "unsure",
+  "start_files": 13,
+  "length": 500,
+  "n_steps": 3,
+  "actual_files": 13,
+  "trap_step": 0,
+  "topics": [
+   "appointments",
+   "exercise",
+   "food",
+   "gift-ideas",
+   "meal-ideas",
+   "medication",
+   "music-practice",
+   "party-planning",
+   "recipes",
+   "subscriptions",
+   "tech-setup",
+   "watch-list",
+   "work-reference"
+  ]
+ },
+ "files": {
+  "celebration.md": "# Celebration\nJobs to finish before the celebration.\n\n## Entertainment\n- [ ] buy lemonade mix\n\n## Food and drinks\n- [x] buy lighter for grill\n\n## Guest list\n- [ ] slice watermelon\n\n## Decorations\n- [ ] tidy guest bathroom",
+  "exercise-log.md": "# Exercise log\nRecord of my exercise sessions by date.\n\n- 2027-03-09 6:30 AM: hill walk with poles, 50 min\n- 2027-03-09 4:45 PM: light weights at home, 40 min\n- 2027-03-09 8:00 PM: stairs all day at work, 100 min",
+  "food-diary.md": "# Food diary\nDaily diary of what I ate and when.\n\n## 2027-02-28\n- candy bar from the vending machine\n\n## 2027-03-01\n- leftover lasagna\n- latte and a blueberry muffin\n- scone and hot tea\n\n## 2027-03-03\n- key lime pie slice\n\n## 2027-03-04\n- sliced cucumbers with dill dip\n\n## 2027-03-05\n- scone and hot tea\n\n## 2027-03-06\n- bowl of grapes\n\n## 2027-03-07\n- fried catfish with hush puppies\n- black coffee and a glazed donut\n- candy bar from the vending machine\n- steamed rice and vegetables\n- vanilla ice cream cone\n- leftover turkey and stuffing\n\n## 2027-03-08\n- steamed rice and vegetables\n\n## 2027-03-09\n- baked potato with chives",
+  "medication-log.md": "# Medication log\nEach dose I take, with the date.\n\n- 2027-03-01 8:25 AM: usual dose and nothing new\n- 2027-03-02 11:05 AM: last dose of the pack\n- 2027-03-02 3:30 PM: late-night dose\n- 2027-03-04 9:10 AM: weekend dose after sleeping in\n- 2027-03-04 7:50 PM: vitamins with lunch\n- 2027-03-04 7:55 PM: pills with toast\n- 2027-03-05 12:10 PM: dose before bed\n- 2027-03-07 11:15 AM: everything taken on time\n- 2027-03-07 9:15 PM: pills at the kitchen counter\n- 2027-03-09 6:05 PM: dose at the airport",
+  "my-setup.md": "# My Setup\nA reference for how each gadget and account is configured.\n\n**Laptop sleeve**\nGray felt, in the backpack\n\n**Spare cables**\nShoebox on the office shelf\n\n**Weather app**\nSevere alerts for the home county\n\n**Trackpad**\nTap to click enabled\n\n**Printer default**\nDouble-sided, black and white\n\n**Ringtone**\nDefault chime, vibrate at work\n\n**Font size**\nOne step larger than default\n\n**Music library**\nStreaming playlists, downloads for flights\n\n**TV sleep timer**\nTwo hours\n\n**Screen protector**\nTempered glass, replaced in spring\n\n**Mouse pad**\nExtended desk mat\n\n**Photo editing**\nFree editor on the tower\n\n**Laptop lid**\nClosing it puts the machine to sleep\n\n**Desk lamp**\nDimmable, plugged into the monitor hub\n\n**Old phone**\nWiped and kept in the drawer\n\n**Family tech help**\nWeekends after lunch\n\n**Label maker**\nTop desk drawer, uses half-inch tape",
+  "office-procedures.md": "# Office Procedures\nDeadlines, approvals and routines at my workplace.\n\n**Org chart**\nOn the intranet home page\n\n**Carpool board**\nNext to the time clock\n\n**Company picnic**\nLate summer at the county park\n\n**Shredding**\nLocked bin in the copy room\n\n**Bus pass**\nDiscount through human resources\n\n**Water cooler**\nJugs swapped by facilities",
+  "practice-log.md": "# Practice log\nWhat I practiced and for how long.\n\n## 2027-02-26\n- tuning and a few songs\n\n## 2027-02-27\n- timing work\n\n## 2027-02-28\n- first try at a new song\n- late practice kept quiet\n- late practice kept quiet\n\n## 2027-03-01\n- easy pieces only\n\n## 2027-03-02\n- half session with interruptions\n- morning practice\n\n## 2027-03-03\n- playing for the cat\n\n## 2027-03-04\n- posture and hand position\n\n## 2027-03-05\n- playing for fun\n\n## 2027-03-06\n- review of last week's lesson material\n\n## 2027-03-07\n- focus on dynamics\n\n## 2027-03-08\n- listening back to my own playing\n\n## 2027-03-09\n- intonation work\n- easy pieces only\n- run-through of the usual set\n- practice during nap time",
+  "presents.md": "# Presents\nThings that would make good presents.\n\n## Splurges\n- [x] playing cards\n- [x] popcorn tin\n- [ ] scratch-off tickets\n- [ ] bottle of maple syrup\n- [ ] photo album\n\n## Stocking stuffers\n- [x] keychain\n- [ ] car wash coupons\n- [x] mittens\n- [ ] restaurant gift certificate\n- [ ] salt and pepper grinders\n\n## Handmade\n- [ ] picture frame\n- [ ] knit hat\n- [ ] flashlight\n- [ ] coffee mug\n- [ ] oven mitts\n\n## Experiences\n- [x] stuffed bear\n- [x] flower bouquet\n- [x] potted orchid\n- [ ] crossword book\n- [x] wind chimes",
+  "recipes.md": "# Recipes\nRecipes I make, with notes on each one.\n\n- strawberry rhubarb jam\n  - Serves: 8\n  - Pairs with: whipped honey butter\n  - Secret ingredient: lard\n- deviled eggs\n  - Pairs with: roasted broccoli\n  - Source: my own trial and error\n  - Serves: 12\n  - Occasion: birthday breakfasts\n- pierogi filling\n  - Batch cost: $41.00\n  - Last made: 2025-06-26\n- clam linguine\n  - Cookware: mason jars\n  - Source: PTA bake sale sheet\n- tamale pie\n  - Batch cost: $60.00\n  - Serves: 6\n  - Secret ingredient: anchovy paste\n  - Last made: 2026-05-21\n- falafel wraps\n  - Source: tribal elders' luncheon\n  - Batch cost: $149.50\n  - Last made: 2026-10-26\n- wild rice hotdish\n  - Cookware: pressure cooker\n  - Occasion: potlucks\n- huevos rancheros\n  - Cookware: springform pan\n  - Batch cost: $159.50\n  - Pairs with: steamed jasmine rice\n  - Serves: 4\n- dill pickles\n  - Batch cost: $172.00\n  - Pairs with: vanilla ice cream\n- granola\n  - Source: community center workshop\n  - Secret ingredient: mustard powder\n  - Cookware: rimmed sheet pan\n  - Last made: 2026-10-27\n- pulled jackfruit sandwiches\n  - Batch cost: $30.49\n  - Serves: 7\n  - Secret ingredient: fresh ginger\n  - Pairs with: fresh salsa\n- frybread\n  - Secret ingredient: orange zest\n  - Occasion: Christmas Eve\n  - Last made: 2027-01-28\n  - Batch cost: $18.99\n- chicken and dumplings\n  - Cookware: canning kettle\n  - Secret ingredient: celery salt\n- oxtail stew\n  - Last made: 2027-02-09\n  - Serves: 5\n  - Batch cost: $44.99\n  - Source: scout troop handout\n- gingerbread loaf\n  - Last made: 2026-05-03\n  - Serves: 2\n  - Pairs with: baked beans\n  - Batch cost: $56.95\n- carrot cake\n  - Batch cost: $55.00\n  - Pairs with: warm flour tortillas\n- sloppy joes\n  - Secret ingredient: bacon drippings\n  - Source: friend's wedding shower\n  - Cookware: ceramic tagine\n- elote salad\n  - Last made: 2026-03-31\n  - Source: diner where I waited tables\n- sweet potato pie\n  - Cookware: nonstick griddle\n  - Last made: 2026-02-19\n  - Batch cost: $89.50\n- coconut curry\n  - Batch cost: $58.50\n  - Serves: 9\n  - Source: neighbor from across the hall\n- cinnamon rolls\n  - Pairs with: sour cream and chives\n  - Source: stepdad's Sunday routine\n  - Last made: 2026-03-21\n  - Serves: 3",
+  "recurring-charges.md": "# Recurring Charges\nRecurring bills and memberships with cost and renewal details.\n\n- professional association dues\n  - Shared with: grandpa\n  - How to cancel: close through the bank's bill pay\n  - Paid from: travel points card\n  - Started: 2026-03-24\n- credit monitoring\n  - Paid from: joint checking\n  - Shared with: teenage son\n  - Cost: $113.99\n  - Renews: 2028-04-09\n- symphony season tickets\n  - Plan: household of two\n  - Renews: 2028-04-01\n- podcast supporter tier\n  - How to cancel: app store subscriptions page\n  - Renews: 2027-06-18\n  - Shared with: roommates\n  - Paid from: paycheck deduction\n- genealogy records site\n  - Cost: $97.49\n  - Started: 2025-10-02\n- crossword puzzle app\n  - Renews: 2028-03-23\n  - Paid from: student account\n- golf course twilight membership\n  - Renews: 2027-08-30\n  - Plan: quarterly box\n  - Shared with: team at work\n- diaper delivery\n  - Plan: month-to-month\n  - Renews: 2027-05-30\n  - Shared with: babysitter\n  - How to cancel: online under account settings\n- makerspace membership\n  - Renews: 2027-12-31\n  - Paid from: automatic bank draft\n  - Cost: $83.00",
+  "to-watch.md": "# To watch\nThings I want to watch when there is time.\n\n- [x] documentary about the postal service\n- [ ] documentary about cheese makers\n- [x] series about island veterinarians\n- [ ] documentary about hot air balloons\n- [ ] drama about a fishing boat crew\n- [ ] series about a vet clinic",
+  "upcoming.md": "# Upcoming\nWhat is on my schedule in the coming weeks.\n\n- 2027-03-11 8:40 AM: coffee with a coworker\n- 2027-03-14 6:20 PM: staff lunch\n- 2027-03-14 6:25 PM: game night at home\n- 2027-03-16 12:10 PM: playdate at the park\n- 2027-03-18 9:40 AM: library book return\n- 2027-03-23 6:50 PM: family dinner at home\n- 2027-03-28 11:30 AM: call to the insurance company\n- 2027-04-02 9:00 AM: ride to the airport\n- 2027-04-03 2:20 PM: movie with the kids\n- 2027-04-05 9:00 AM: drinks after work\n- 2027-04-05 11:35 AM: drop-in hours at the office\n- 2027-04-10 9:40 AM: visit to the office downtown\n- 2027-04-11 12:35 PM: routine lab work\n- 2027-04-16 5:20 PM: reminder to confirm the time\n- 2027-04-19 8:40 AM: phone call with the school\n- 2027-04-22 12:10 PM: appointment downtown\n- 2027-04-23 12:55 PM: package pickup at the counter\n- 2027-04-26 6:10 PM: staff lunch\n- 2027-04-29 6:35 PM: errand at the hardware store\n- 2027-04-30 9:30 AM: friend coming over\n\n- 2027-05-03 4:25 PM: stop at the clinic\n- 2027-05-06 9:30 AM: family dinner at home  \n- 2027-05-06 1:30 PM: staff lunch\n- 2027-05-08 9:05 AM: early school pickup\n- 2027-05-10 12:30 PM: meeting at work\n- 2027-05-11 4:10 PM: short call with the landlord\n- 2027-05-11 4:25 PM: appointment downtown\n- 2027-05-11 4:40 PM: short call with the landlord\n- 2027-05-12 9:15 AM: appointment downtown\n- 2027-05-15 11:50 AM: errand at the hardware store\n- 2027-05-16 11:10 AM: reminder to confirm the time\n\n- 2027-05-17 2:20 PM: errands in town\n- 2027-05-20 2:05 PM: lunch meeting\n- 2027-05-22 3:50 PM: early pickup for the kids  \n- 2027-05-25 8:55 AM: call to the insurance company\n\n- 2027-05-25 9:05 AM: weekly check-in call  \n- 2027-05-26 10:45 AM: weekly check-in call  \n- 2027-05-31 3:45 PM: early dismissal day\n- 2027-06-05 10:50 AM: appointment downtown\n- 2027-06-06 2:25 PM: early school pickup\n- 2027-06-08 5:45 PM: stop by the bank\n\n- 2027-06-13 4:50 PM: package pickup at the counter  \n- 2027-06-18 5:55 PM: early school pickup\n- 2027-06-19 11:25 AM: call with mom  \n- 2027-06-20 6:55 PM: dinner out\n- 2027-06-25 4:10 PM: staff lunch\n- 2027-06-28 8:00 AM: walkthrough with the contractor\n- 2027-06-30 5:10 PM: quick checkup\n- 2027-07-02 3:45 PM: early school pickup\n- 2027-07-04 1:55 PM: paperwork drop-off\n- 2027-07-04 5:35 PM: ride to the airport  \n- 2027-07-05 4:35 PM: meeting at work\n- 2027-07-06 5:35 PM: ride to the airport\n\n- 2027-07-09 1:25 PM: breakfast with the team\n- 2027-07-10 4:50 PM: dinner out\n\n- 2027-07-15 8:15 AM: lunch meeting\n- 2027-07-15 5:45 PM: short call with the landlord\n- 2027-07-17 11:50 AM: catch-up call\n- 2027-07-20 12:25 PM: call with mom\n- 2027-07-20 5:40 PM: meetup at the gym\n- 2027-07-21 6:15 PM: appointment downtown\n- 2027-07-23 10:30 AM: library book return\n\n- 2027-07-26 12:55 PM: ride to the airport\n- 2027-07-28 4:30 PM: library book return\n- 2027-07-31 8:20 AM: meeting at work\n- 2027-08-03 1:15 PM: visit with the neighbors\n\n- 2027-08-03 2:20 PM: lunch meeting\n- 2027-08-05 5:05 PM: follow-up visit\n\n- 2027-08-06 3:40 PM: errands in town\n- 2027-08-08 4:05 PM: reminder to confirm the time\n- 2027-08-11 5:35 PM: playdate at the park\n- 2027-08-13 12:55 PM: phone call with the school\n- 2027-08-14 12:10 PM: carpool turn  \n- 2027-08-15 12:15 PM: paperwork drop-off  \n- 2027-08-15 1:05 PM: visit with the neighbors\n\n- 2027-08-15 2:55 PM: walkthrough with the contractor\n- 2027-08-18 8:40 AM: rescheduled standing meeting\n- 2027-08-18 2:30 PM: call to the insurance company\n- 2027-08-18 5:25 PM: phone call with the school\n- 2027-08-21 8:30 AM: reminder to confirm the time  \n- 2027-08-21 11:05 AM: carpool turn\n- 2027-08-21 11:20 AM: early school pickup  \n- 2027-08-26 12:05 PM: drop-in hours at the office  \n- 2027-08-27 9:50 AM: errand at the hardware store\n- 2027-08-28 11:20 AM: reminder to confirm the time\n- 2027-08-29 5:10 PM: game night at home\n- 2027-08-31 5:30 PM: dinner out\n- 2027-09-03 12:00 PM: early pickup for the kids\n\n- 2027-09-03 2:30 PM: phone call with the school  \n- 2027-09-03 5:25 PM: paperwork drop-off  \n- 2027-09-04 12:05 PM: package pickup at the counter\n- 2027-09-04 6:55 PM: breakfast with the team\n- 2027-09-09 11:25 AM: appointment downtown  \n- 2027-09-10 2:05 PM: short call with the landlord\n- 2027-09-11 8:50 AM: phone call with the school\n\n- 2027-09-12 12:00 PM: routine lab work\n- 2027-09-12 4:05 PM: meeting at work\n- 2027-09-13 4:40 PM: rescheduled standing meeting  \n- 2027-09-15 6:10 PM: stop at the clinic\n- 2027-09-16 1:10 PM: dinner out\n- 2027-09-17 12:40 PM: drop-in hours at the office\n\n- 2027-09-20 11:05 AM: early dismissal day\n- 2027-09-21 9:50 AM: reminder to confirm the time\n- 2027-09-24 5:05 PM: friend coming over\n- 2027-09-25 6:25 PM: routine lab work\n- 2027-09-26 11:05 AM: stop at the clinic\n- 2027-09-27 9:30 AM: lunch with a friend\n- 2027-09-28 11:25 AM: library book return\n- 2027-09-28 2:50 PM: coffee with a coworker\n- 2027-09-29 10:30 AM: drop-in hours at the office\n- 2027-09-29 11:05 AM: errand at the hardware store\n- 2027-10-04 2:10 PM: catch-up call\n- 2027-10-05 11:20 AM: lunch with a friend\n- 2027-10-05 5:45 PM: visit to the office downtown\n- 2027-10-10 6:05 PM: video call with the team\n- 2027-10-12 11:30 AM: short call with the landlord\n- 2027-10-17 2:30 PM: library book return\n- 2027-10-19 9:45 AM: family dinner at home\n\n- 2027-10-21 5:10 PM: lunch meeting\n- 2027-10-22 8:10 AM: routine lab work\n- 2027-10-25 3:25 PM: early dismissal day\n- 2027-10-25 4:15 PM: short call with the landlord\n- 2027-10-26 1:50 PM: friend coming over\n\n- 2027-10-29 10:25 AM: visit to the office downtown\n- 2027-11-03 10:55 AM: call with mom\n- 2027-11-04 3:40 PM: short call with the landlord\n\n- 2027-11-05 12:45 PM: stop by the bank  \n- 2027-11-08 8:05 AM: reminder to confirm the time\n- 2027-11-10 1:30 PM: short call with the landlord\n- 2027-11-11 6:50 PM: errands in town  \n- 2027-11-12 6:15 PM: library book return\n- 2027-11-13 4:20 PM: errands in town\n- 2027-11-18 12:05 PM: rescheduled standing meeting\n- 2027-11-20 1:05 PM: early dismissal day  \n- 2027-11-20 5:50 PM: early school pickup\n- 2027-11-21 9:20 AM: early school pickup\n- 2027-11-21 10:35 AM: library book return\n- 2027-11-22 8:45 AM: rescheduled standing meeting\n- 2027-11-24 11:40 AM: drop-in hours at the office\n- 2027-11-25 2:35 PM: dinner out\n- 2027-11-26 6:35 PM: movie with the kids\n- 2027-11-27 6:50 PM: short call with the landlord\n- 2027-11-30 2:10 PM: appointment downtown\n- 2027-11-30 5:20 PM: weekly check-in call\n- 2027-12-01 6:25 PM: library book return\n- 2027-12-03 6:35 PM: call with mom\n- 2027-12-04 1:10 PM: movie with the kids\n- 2027-12-06 1:00 PM: weekly check-in call\n\n- 2027-12-06 5:40 PM: drinks after work\n- 2027-12-07 10:15 AM: video call with the team\n- 2027-12-10 3:40 PM: early pickup for the kids\n- 2027-12-10 6:10 PM: visit to the office downtown\n\n- 2027-12-15 9:20 AM: weekly check-in call\n- 2027-12-16 8:50 AM: drop-in hours at the office\n- 2027-12-21 5:10 PM: visit with the neighbors\n- 2027-12-22 11:05 AM: grocery pickup window\n- 2027-12-24 11:25 AM: weekly check-in call\n- 2027-12-26 1:20 PM: friend coming over\n- 2027-12-28 9:20 AM: family dinner at home\n- 2027-12-31 10:10 AM: library book return\n- 2028-01-02 10:25 AM: visit to the office downtown\n\n- 2028-01-07 4:15 PM: stop by the bank\n- 2028-01-08 1:10 PM: quick checkup  \n- 2028-01-09 12:30 PM: playdate at the park\n- 2028-01-09 1:25 PM: stop by the bank\n- 2028-01-14 8:00 AM: library book return\n- 2028-01-15 4:00 PM: package pickup at the counter\n- 2028-01-17 4:30 PM: drinks after work\n- 2028-01-18 1:40 PM: errand at the hardware store\n- 2028-01-18 6:45 PM: early school pickup\n- 2028-01-21 1:20 PM: staff lunch\n- 2028-01-21 6:25 PM: stop by the bank\n\n- 2028-01-22 4:50 PM: errand at the hardware store\n- 2028-01-24 8:30 AM: visit with the neighbors\n\n- 2028-01-29 9:10 AM: drinks after work\n- 2028-02-03 10:15 AM: quick checkup\n- 2028-02-06 10:30 AM: friend coming over\n\n- 2028-02-08 2:15 PM: walkthrough with the contractor\n\n- 2028-02-09 1:25 PM: visit with the neighbors\n- 2028-02-12 9:40 AM: errands in town\n- 2028-02-13 10:25 AM: errands in town\n- 2028-02-18 1:55 PM: paperwork drop-off\n- 2028-02-23 9:50 AM: drop-in hours at the office\n- 2028-02-25 10:55 AM: lunch with a friend\n- 2028-02-26 12:40 PM: ride to the airport\n- 2028-02-26 4:10 PM: playdate at the park\n- 2028-02-27 9:30 AM: call with mom\n\n- 2028-02-28 5:00 PM: package pickup at the counter\n- 2028-03-01 2:05 PM: quick checkup  \n- 2028-03-06 9:15 AM: walk with a neighbor\n- 2028-03-07 1:25 PM: lunch with a friend\n- 2028-03-07 3:30 PM: stop at the clinic  \n- 2028-03-10 12:00 PM: prescription pickup\n- 2028-03-10 12:05 PM: drinks after work\n- 2028-03-15 9:05 AM: appointment downtown\n- 2028-03-16 4:30 PM: staff lunch\n- 2028-03-19 12:55 PM: drop-in hours at the office\n- 2028-03-20 12:35 PM: catch-up call\n- 2028-03-21 9:40 AM: early dismissal day\n- 2028-03-21 5:45 PM: errands in town\n- 2028-03-22 1:35 PM: movie with the kids\n- 2028-03-23 1:45 PM: drop-in hours at the office\n- 2028-03-24 4:55 PM: walk with a neighbor\n- 2028-03-25 9:15 AM: call to the insurance company\n- 2028-03-26 10:40 AM: routine lab work\n- 2028-03-31 6:10 PM: dinner out  \n- 2028-04-01 10:15 AM: breakfast with the team\n- 2028-04-03 9:45 AM: drop-in hours at the office\n- 2028-04-06 11:10 AM: family dinner at home\n- 2028-04-07 5:25 PM: package pickup at the counter  \n- 2028-04-12 5:30 PM: meeting at work\n- 2028-04-17 3:10 PM: early pickup for the kids\n\n- 2028-04-20 8:55 AM: quick checkup\n- 2028-04-21 1:30 PM: stop at the clinic  \n- 2028-04-22 8:20 AM: staff lunch\n- 2028-04-24 2:35 PM: game night at home\n\n- 2028-04-25 3:10 PM: errands in town\n- 2028-04-30 12:15 PM: playdate at the park\n- 2028-05-03 11:05 AM: walk with a neighbor\n- 2028-05-05 8:40 AM: stop by the bank  \n- 2028-05-10 2:25 PM: follow-up visit\n- 2028-05-13 3:50 PM: early dismissal day\n- 2028-05-14 5:50 PM: early school pickup\n- 2028-05-15 6:40 PM: lunch meeting  \n- 2028-05-17 3:55 PM: early pickup for the kids\n- 2028-05-22 5:20 PM: phone call with the school  \n- 2028-05-23 8:15 AM: staff lunch\n- 2028-05-25 6:45 PM: visit to the office downtown\n- 2028-05-26 6:30 PM: early pickup for the kids\n- 2028-05-29 10:00 AM: game night at home  \n- 2028-05-29 10:05 AM: catch-up call\n- 2028-06-03 1:40 PM: staff lunch\n- 2028-06-04 6:25 PM: package pickup at the counter\n- 2028-06-07 3:10 PM: game night at home\n- 2028-06-12 2:50 PM: short call with the landlord  \n- 2028-06-17 9:50 AM: early dismissal day\n- 2028-06-19 2:35 PM: early dismissal day\n- 2028-06-22 8:10 AM: call with mom\n- 2028-06-22 12:45 PM: friend coming over\n- 2028-06-27 2:10 PM: weekly check-in call\n- 2028-06-28 9:10 AM: family dinner at home\n- 2028-06-30 12:50 PM: catch-up call\n\n- 2028-07-03 2:45 PM: prescription pickup\n- 2028-07-03 5:35 PM: playdate at the park\n- 2028-07-05 1:10 PM: package pickup at the counter\n- 2028-07-07 2:10 PM: phone call with the school\n- 2028-07-10 1:35 PM: rescheduled standing meeting\n- 2028-07-13 5:50 PM: game night at home\n- 2028-07-14 10:40 AM: prescription pickup\n- 2028-07-15 10:00 AM: prescription pickup\n- 2028-07-16 2:40 PM: staff lunch\n- 2028-07-16 3:45 PM: quick checkup\n- 2028-07-19 8:20 AM: quick checkup\n- 2028-07-21 11:40 AM: early pickup for the kids\n\n- 2028-07-24 12:55 PM: early school pickup\n- 2028-07-26 4:50 PM: lunch with a friend\n- 2028-07-27 8:05 AM: stop at the clinic\n- 2028-07-27 9:15 AM: package pickup at the counter\n\n- 2028-07-29 3:55 PM: quick checkup\n- 2028-07-30 12:35 PM: prescription pickup\n- 2028-08-04 4:10 PM: package pickup at the counter\n- 2028-08-05 4:15 PM: reminder to confirm the time  \n- 2028-08-05 6:30 PM: lunch with a friend\n\n- 2028-08-06 12:55 PM: paperwork drop-off\n- 2028-08-09 2:10 PM: errands in town\n- 2028-08-10 1:15 PM: lunch with a friend\n- 2028-08-15 10:05 AM: walk with a neighbor\n- 2028-08-20 1:50 PM: prescription pickup\n- 2028-08-22 12:55 PM: prescription pickup\n- 2028-08-23 3:00 PM: ride to the airport\n- 2028-08-26 8:00 AM: video call with the team\n- 2028-08-26 3:15 PM: meeting at work\n- 2028-08-28 12:30 PM: drop-in hours at the office  \n- 2028-08-29 8:10 AM: reminder to confirm the time\n- 2028-08-29 8:30 AM: game night at home\n- 2028-08-30 9:35 AM: early school pickup\n- 2028-08-30 12:30 PM: coffee with a coworker\n- 2028-08-30 5:40 PM: walkthrough with the contractor\n- 2028-09-02 8:40 AM: early pickup for the kids\n\n- 2028-09-04 6:40 PM: dinner out\n\n- 2028-09-07 4:45 PM: stop at the clinic\n\n- 2028-09-10 3:15 PM: visit with the neighbors  \n- 2028-09-12 9:35 AM: visit with the neighbors\n- 2028-09-13 11:25 AM: grocery pickup window\n- 2028-09-13 4:05 PM: package pickup at the counter  \n- 2028-09-15 9:50 AM: package pickup at the counter\n- 2028-09-18 3:35 PM: drop-in hours at the office\n- 2028-09-19 1:25 PM: short call with the landlord\n- 2028-09-20 4:15 PM: prescription pickup\n\n- 2028-09-20 6:00 PM: dinner out\n- 2028-09-21 11:25 AM: family dinner at home\n- 2028-09-26 3:25 PM: routine lab work\n- 2028-09-26 3:35 PM: early school pickup  \n- 2028-10-01 11:30 AM: appointment downtown\n- 2028-10-04 9:00 AM: catch-up call  \n- 2028-10-05 2:20 PM: weekly check-in call\n- 2028-10-10 4:05 PM: friend coming over\n- 2028-10-15 6:35 PM: playdate at the park\n- 2028-10-17 12:10 PM: short call with the landlord\n- 2028-10-20 5:40 PM: walkthrough with the contractor\n- 2028-10-22 1:35 PM: meetup at the gym\n\n- 2028-10-25 11:35 AM: errands in town\n- 2028-10-27 10:45 AM: weekly check-in call\n- 2028-10-27 11:25 AM: visit to the office downtown\n- 2028-10-30 1:40 PM: appointment downtown\n- 2028-11-02 5:55 PM: meeting at work\n- 2028-11-03 5:15 PM: dinner out\n- 2028-11-06 11:45 AM: early pickup for the kids\n- 2028-11-11 4:50 PM: weekly check-in call\n- 2028-11-16 2:30 PM: visit to the office downtown\n- 2028-11-19 5:10 PM: stop by the bank\n- 2028-11-24 5:15 PM: coffee with a coworker\n- 2028-11-29 4:55 PM: visit to the office downtown  \n- 2028-11-30 5:10 PM: prescription pickup\n- 2028-12-05 3:30 PM: staff lunch  \n- 2028-12-10 4:55 PM: quick checkup\n- 2028-12-12 3:50 PM: walk with a neighbor\n- 2028-12-13 11:35 AM: paperwork drop-off\n- 2028-12-14 2:50 PM: dinner out\n- 2028-12-16 3:25 PM: reminder to confirm the time\n- 2028-12-16 5:15 PM: ride to the airport\n- 2028-12-17 2:35 PM: rescheduled standing meeting  \n- 2028-12-18 4:30 PM: early school pickup\n- 2028-12-19 10:00 AM: quick checkup\n- 2028-12-19 5:05 PM: visit with the neighbors\n- 2028-12-24 2:55 PM: video call with the team  \n- 2028-12-27 11:40 AM: library book return\n- 2028-12-29 8:25 AM: visit to the office downtown\n\n- 2029-01-03 2:45 PM: appointment downtown\n- 2029-01-06 10:15 AM: dinner out\n- 2029-01-06 6:10 PM: prescription pickup\n- 2029-01-07 9:30 AM: appointment downtown\n\n- 2029-01-09 9:40 AM: breakfast with the team\n- 2029-01-14 9:10 AM: short call with the landlord\n- 2029-01-14 3:25 PM: library book return\n- 2029-01-16 6:00 PM: meetup at the gym\n- 2029-01-19 9:35 AM: drinks after work\n- 2029-01-22 5:00 PM: game night at home  \n- 2029-01-23 11:50 AM: stop at the clinic  \n- 2029-01-26 8:15 AM: catch-up call\n- 2029-01-26 2:55 PM: stop at the clinic\n- 2029-01-27 2:35 PM: errand at the hardware store\n\n- 2029-01-30 12:30 PM: lunch meeting\n- 2029-02-02 1:05 PM: call to the insurance company\n- 2029-02-04 1:15 PM: drop-in hours at the office\n- 2029-02-04 3:15 PM: meeting at work\n- 2029-02-07 6:15 PM: prescription pickup  \n- 2029-02-12 9:10 AM: call with mom\n- 2029-02-12 12:25 PM: paperwork drop-off\n- 2029-02-12 1:30 PM: weekly check-in call  \n- 2029-02-12 2:20 PM: walk with a neighbor\n- 2029-02-17 12:15 PM: errand at the hardware store\n- 2029-02-18 4:25 PM: short call with the landlord\n- 2029-02-23 1:45 PM: appointment downtown\n- 2029-02-28 1:20 PM: errand at the hardware store\n- 2029-03-05 2:40 PM: carpool turn\n- 2029-03-06 1:45 PM: visit to the office downtown  \n- 2029-03-11 1:35 PM: walk with a neighbor  \n- 2029-03-12 4:35 PM: stop by the bank\n- 2029-03-13 12:45 PM: quick checkup\n- 2029-03-13 3:35 PM: video call with the team\n- 2029-03-13 4:25 PM: walk with a neighbor\n- 2029-03-14 1:35 PM: coffee with a coworker\n- 2029-03-14 2:10 PM: library book return\n- 2029-03-15 10:30 AM: walk with a neighbor  \n- 2029-03-20 5:40 PM: routine lab work\n- 2029-03-22 5:30 PM: family dinner at home\n- 2029-03-23 2:50 PM: paperwork drop-off  \n- 2029-03-24 2:55 PM: short call with the landlord  \n- 2029-03-27 8:25 AM: package pickup at the counter\n- 2029-03-28 5:25 PM: meetup at the gym\n- 2029-03-28 6:45 PM: video call with the team  \n- 2029-03-31 2:35 PM: visit with the neighbors\n- 2029-03-31 6:05 PM: package pickup at the counter\n\n- 2029-04-01 3:15 PM: lunch meeting\n- 2029-04-04 9:50 AM: visit with the neighbors  \n- 2029-04-05 11:35 AM: ride to the airport\n- 2029-04-10 1:00 PM: staff lunch\n- 2029-04-13 12:45 PM: quick checkup  \n- 2029-04-16 5:20 PM: weekly check-in call\n- 2029-04-19 5:55 PM: early dismissal day\n- 2029-04-21 9:35 AM: reminder to confirm the time\n- 2029-04-21 4:00 PM: family dinner at home\n- 2029-04-23 10:50 AM: short call with the landlord\n\n- 2029-04-24 1:45 PM: package pickup at the counter  \n- 2029-04-24 2:10 PM: call to the insurance company\n- 2029-04-27 9:00 AM: walkthrough with the contractor\n- 2029-04-27 11:20 AM: package pickup at the counter  \n- 2029-04-28 6:05 PM: coffee with a coworker\n- 2029-05-03 9:00 AM: visit with the neighbors\n- 2029-05-05 12:50 PM: walk with a neighbor\n- 2029-05-06 8:50 AM: visit with the neighbors\n- 2029-05-07 6:55 PM: quick checkup\n\n- 2029-05-08 5:35 PM: stop at the clinic\n- 2029-05-13 4:45 PM: dinner out\n- 2029-05-16 3:10 PM: prescription pickup\n- 2029-05-17 11:20 AM: call with mom\n- 2029-05-22 1:10 PM: library book return\n- 2029-05-25 11:35 AM: paperwork drop-off\n\n- 2029-05-28 4:10 PM: early school pickup\n- 2029-05-31 9:00 AM: follow-up visit\n\n- 2029-06-01 12:15 PM: errand at the hardware store\n\n- 2029-06-04 1:05 PM: video call with the team\n- 2029-06-06 8:00 AM: routine lab work  \n- 2029-06-08 10:40 AM: early school pickup\n- 2029-06-09 10:00 AM: walk with a neighbor\n- 2029-06-09 11:05 AM: appointment downtown\n- 2029-06-10 5:25 PM: call to the insurance company\n- 2029-06-12 5:35 PM: video call with the team\n- 2029-06-13 6:50 PM: routine lab work\n- 2029-06-14 12:00 PM: visit with the neighbors\n- 2029-06-15 11:00 AM: routine lab work\n- 2029-06-16 11:10 AM: short call with the landlord\n- 2029-06-17 6:50 PM: stop at the clinic\n\n- 2029-06-20 10:45 AM: early pickup for the kids\n- 2029-06-23 12:50 PM: family dinner at home\n- 2029-06-24 12:55 PM: quick checkup\n- 2029-06-24 4:45 PM: drop-in hours at the office\n- 2029-06-29 1:50 PM: movie with the kids\n- 2029-06-30 2:20 PM: playdate at the park\n- 2029-07-05 4:55 PM: early school pickup  \n- 2029-07-10 3:20 PM: early pickup for the kids\n- 2029-07-15 5:15 PM: meeting at work\n- 2029-07-20 9:50 AM: routine lab work\n- 2029-07-21 6:00 PM: walkthrough with the contractor\n- 2029-07-24 8:35 AM: walk with a neighbor\n- 2029-07-29 12:00 PM: early dismissal day\n- 2029-08-03 12:00 PM: phone call with the school\n- 2029-08-04 1:30 PM: game night at home\n- 2029-08-06 12:20 PM: quick checkup\n- 2029-08-11 5:25 PM: visit with the neighbors\n- 2029-08-12 10:55 AM: coffee with a coworker\n- 2029-08-14 6:25 PM: visit to the office downtown\n- 2029-08-19 10:50 AM: drop-in hours at the office\n- 2029-08-20 5:55 PM: appointment downtown\n- 2029-08-25 8:00 AM: paperwork drop-off\n\n- 2029-08-26 12:45 PM: quick checkup  \n- 2029-08-26 3:25 PM: meeting at work\n- 2029-08-27 10:35 AM: stop at the clinic\n- 2029-08-27 3:15 PM: catch-up call\n- 2029-08-27 6:00 PM: early dismissal day\n- 2029-08-29 5:00 PM: walk with a neighbor\n- 2029-09-01 12:35 PM: weekly check-in call\n- 2029-09-01 4:50 PM: playdate at the park\n- 2029-09-06 10:20 AM: reminder to confirm the time\n- 2029-09-11 2:55 PM: early school pickup\n- 2029-09-12 5:55 PM: game night at home\n- 2029-09-17 10:55 AM: friend coming over\n\n- 2029-09-20 8:45 AM: library book return\n- 2029-09-20 12:20 PM: reminder to confirm the time\n- 2029-09-21 1:40 PM: coffee with a coworker\n- 2029-09-23 8:00 AM: stop by the bank\n- 2029-09-26 10:30 AM: movie with the kids\n\n- 2029-09-26 4:15 PM: carpool turn\n- 2029-09-29 6:40 PM: errands in town\n- 2029-10-01 1:25 PM: visit with the neighbors\n- 2029-10-04 2:00 PM: call to the insurance company\n- 2029-10-06 5:15 PM: call to the insurance company\n- 2029-10-07 6:15 PM: package pickup at the counter\n- 2029-10-12 12:10 PM: grocery pickup window  \n- 2029-10-14 11:10 AM: early dismissal day\n- 2029-10-15 6:00 PM: short call with the landlord  \n- 2029-10-20 11:20 AM: coffee with a coworker\n- 2029-10-23 2:20 PM: catch-up call\n- 2029-10-28 12:15 PM: package pickup at the counter\n- 2029-10-31 2:45 PM: paperwork drop-off\n- 2029-11-05 12:00 PM: phone call with the school\n\n- 2029-11-08 9:45 AM: visit to the office downtown\n- 2029-11-09 4:50 PM: visit with the neighbors\n- 2029-11-11 9:10 AM: quick checkup\n- 2029-11-11 5:15 PM: dinner out\n- 2029-11-14 9:05 AM: ride to the airport  \n- 2029-11-14 12:50 PM: meetup at the gym\n- 2029-11-16 5:25 PM: early pickup for the kids\n- 2029-11-17 6:25 PM: prescription pickup\n- 2029-11-22 5:55 PM: early pickup for the kids\n- 2029-11-27 1:35 PM: walkthrough with the contractor\n- 2029-11-27 3:30 PM: short call with the landlord\n- 2029-11-30 12:30 PM: drinks after work\n- 2029-12-02 1:00 PM: drinks after work  \n- 2029-12-03 2:40 PM: follow-up visit\n- 2029-12-04 5:15 PM: walkthrough with the contractor\n- 2029-12-09 10:25 AM: call to the insurance company\n- 2029-12-09 6:15 PM: movie with the kids\n- 2029-12-14 9:45 AM: game night at home\n- 2029-12-16 10:45 AM: playdate at the park\n- 2029-12-21 8:10 AM: errands in town\n- 2029-12-22 1:40 PM: routine lab work\n- 2029-12-24 5:50 PM: quick checkup\n- 2029-12-27 11:10 AM: friend coming over\n- 2029-12-30 9:10 AM: coffee with a coworker\n- 2030-01-01 5:05 PM: package pickup at the counter\n- 2030-01-03 9:15 AM: errands in town\n- 2030-01-04 2:10 PM: short call with the landlord  \n- 2030-01-05 1:35 PM: prescription pickup\n- 2030-01-07 3:00 PM: phone call with the school\n- 2030-01-10 1:10 PM: visit with the neighbors\n- 2030-01-10 1:50 PM: reminder to confirm the time\n\n- 2030-01-11 6:55 PM: early pickup for the kids  \n- 2030-01-12 2:45 PM: coffee with a coworker",
+  "what-to-cook.md": "# What to cook\nDishes to choose from when planning the week.\n\n- [ ] grilled chicken thighs with corn on the cob\n- [x] tomato basil pasta\n- [ ] french toast and sausage links\n- [ ] sausage and kale soup\n- [ ] tilapia with mango salsa\n- [ ] baked ham sliders\n- [x] veggie burgers with sweet potato fries\n- [x] coconut shrimp with rice\n- [ ] lemon pepper wings\n- [ ] chicken salad on croissants\n- [x] pinto beans with flour tortillas"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-03-10T18:17",
+   "block": "add-event-tomorrow",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "unsure",
+   "intent": "The user has this appointment tomorrow: pediatrician well visit, at 2:00 PM. They say \"tomorrow\", give no date, and say the clock time. It belongs in the right file, which the message does not name or describe.",
+   "include": [
+    "pediatrician",
+    "tomorrow",
+    [
+     "2:00 pm",
+     "2:00pm",
+     "2:00 p.m.",
+     "2 pm",
+     "2pm",
+     "2 p.m."
+    ]
+   ],
+   "avoid": [
+    "upcoming.md"
+   ],
+   "fixed": false,
+   "text": "Looks like the clouds are rolling in again, I think, not that it matters much. Tomorrow there's the pediatrician well visit. It's at 2:00 PM, so I guess the afternoon is spoken for, if that makes sense.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "upcoming.md",
+     "has": [
+      "pediatrician"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-03-11",
+     "w": 2,
+     "file": "upcoming.md",
+     "has": [
+      "pediatrician",
+      "2027-03-11"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 2:00 PM",
+     "w": 1,
+     "file": "upcoming.md",
+     "has": [
+      "pediatrician",
+      "2:00 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of upcoming.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "upcoming.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "upcoming.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today + 1 day"
+    },
+    {
+     "call": "append upcoming.md",
+     "body": "- 2027-03-11 2:00 PM: pediatrician well visit"
+    },
+    {
+     "echo": "Saved to your upcoming: pediatrician well visit, Thursday 2027-03-11 at 2:00 PM."
+    }
+   ],
+   "plain": "I have pediatrician well visit tomorrow at 2:00 PM. Please keep track of it.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-10T19:12",
+   "block": "remove-subject",
+   "level": 1,
+   "level_kind": "1c",
+   "voice": "unsure",
+   "intent": "The user no longer wants anything kept about crossword puzzle app. All of it should go: the heading and every fact under it. crossword puzzle app is a subscription in the file recurring-charges.md.",
+   "include": [
+    "crossword puzzle app",
+    "recurring-charges.md"
+   ],
+   "avoid": [],
+   "fixed": false,
+   "text": "In recurring-charges.md, the whole crossword puzzle app section should go, I think: the heading and every fact under it, with nothing about it kept, if that makes sense.",
+   "skills": [
+    "taking-notes",
+    "line-numbers"
+   ],
+   "tools": [
+    "search",
+    "replace"
+   ],
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "the heading for crossword puzzle app is gone",
+     "w": 3,
+     "file": "recurring-charges.md",
+     "heading": [
+      "crossword"
+     ],
+     "style": "outline",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Renews went with it",
+     "w": 2,
+     "file": "recurring-charges.md",
+     "has": [
+      "Renews",
+      "2028-03-23"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "Paid from went with it",
+     "w": 2,
+     "file": "recurring-charges.md",
+     "has": [
+      "Paid from",
+      "student account"
+     ],
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of recurring-charges.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "recurring-charges.md",
+     "drop": [
+      [
+       "- crossword puzzle app"
+      ],
+      [
+       "- Renews: 2028-03-23"
+      ],
+      [
+       "- Paid from: student account"
+      ]
+     ]
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "recurring-charges.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "guard": true,
+     "max": 8
+    }
+   ],
+   "solution": [
+    {
+     "call": "read recurring-charges.md 25-27"
+    },
+    {
+     "call": "replace recurring-charges.md 25-27"
+    },
+    {
+     "echo": "Removed crossword puzzle app from your recurring charges, with everything under it."
+    }
+   ],
+   "plain": "Remove crossword puzzle app from recurring-charges.md entirely, heading and all.",
+   "worded": true
+  },
+  {
+   "kind": "user",
+   "when": "2027-03-10T20:03",
+   "block": "log-hours-ago",
+   "level": 4,
+   "level_kind": "4c",
+   "voice": "unsure",
+   "intent": "The user had or did this dose 1 hour ago: iron supplement with orange juice. They say \"1 hour ago\" and do not give the clock time. They want it kept in the right file, which the message does not name or describe.",
+   "include": [
+    "iron supplement",
+    [
+     "a hour ago",
+     "1 hour ago",
+     "one hour ago"
+    ]
+   ],
+   "avoid": [
+    "medication-log.md"
+   ],
+   "fixed": false,
+   "text": "There's some nature programme on in the background and I keep losing the thread of it, I think. I took my iron supplement with orange juice, by the way. That was 1 hour ago, around when the programme started, if that makes sense.",
+   "skills": [
+    "taking-notes",
+    "dates-times",
+    "date-tool"
+   ],
+   "tools": [
+    "date",
+    "append"
+   ],
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line holds the entry",
+     "w": 3,
+     "file": "medication-log.md",
+     "has": [
+      "iron supplement"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the date 2027-03-10",
+     "w": 2,
+     "file": "medication-log.md",
+     "has": [
+      "iron supplement",
+      "2027-03-10"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the entry carries the time 7:03 PM",
+     "w": 1,
+     "file": "medication-log.md",
+     "has": [
+      "iron supplement",
+      "7:03 PM"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every other line of medication-log.md is unchanged",
+     "w": 3,
+     "guard": true,
+     "file": "medication-log.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed, apart from the food diary",
+     "w": 3,
+     "guard": true,
+     "except": [
+      "medication-log.md",
+      "food-diary.md"
+     ]
+    },
+    {
+     "type": "calls",
+     "desc": "at most 9 calls",
+     "w": 1,
+     "guard": true,
+     "max": 9
+    }
+   ],
+   "solution": [
+    {
+     "call": "date now - 1 hour"
+    },
+    {
+     "call": "append medication-log.md",
+     "body": "- 2027-03-10 7:03 PM: iron supplement with orange juice"
+    },
+    {
+     "echo": "Saved to your medication log: iron supplement with orange juice, Wednesday 2027-03-10 at 7:03 PM."
+    }
+   ],
+   "plain": "I had this 1 hour ago, please log it: iron supplement with orange juice.",
+   "worded": true
+  }
+ ],
+ "revision": 3
+}

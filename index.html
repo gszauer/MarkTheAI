@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1b102b">
   <link rel="icon" href="assets/mark-icon.png">
   <link rel="apple-touch-icon" href="assets/mark-icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=682d7e2a66">
   <script src="theme.js"></script>
 </head>
 <body id="top">
@@ -194,47 +194,37 @@
           <h2><span>04</span> Model soup</h2>
           <img src="assets/cooking.png" width="291" height="320" alt="" loading="lazy">
         </div>
-        <p class="lead-in">Changing only the shuffle seed moved Mark Ex scores by as much as 3.31 percentage points. The strongest of the three runs contributed half the final weights.</p>
 
         <figure class="mix">
-          <figcaption id="seed-title">Shuffle seeds <small>143,795 rows</small></figcaption>
-          <table aria-labelledby="seed-title">
-            <thead><tr><th scope="col">Run</th><th scope="col">Seed</th><th scope="col">Mark 500</th><th scope="col">Mark Ex</th><th scope="col">Brulion</th></tr></thead>
+          <figcaption id="seed-title">Effect of training order <small>3 shuffles</small></figcaption>
+          <table class="spread" aria-labelledby="seed-title">
+            <thead><tr><th scope="col">Suite</th><th scope="col">Lowest</th><th scope="col">Highest</th><th scope="col">Spread <abbr title="percentage points">(pp)</abbr></th></tr></thead>
             <tbody>
-              <tr><th scope="row">789</th><td>1</td><td>96.96%</td><td>96.00%</td><td>97.72%</td></tr>
-              <tr><th scope="row">790</th><td>2</td><td>96.71%</td><td>94.92%</td><td>98.15%</td></tr>
-              <tr class="highlight"><th scope="row">791</th><td>3</td><td>98.01%</td><td>98.23%</td><td>98.43%</td></tr>
+              <tr><th scope="row">Mark 500</th><td>96.71%</td><td>98.01%</td><td><span class="meter" style="--value:32.5%">1.30</span></td></tr>
+              <tr><th scope="row">Mark Ex</th><td>94.92%</td><td>98.23%</td><td><span class="meter" style="--value:82.75%">3.31</span></td></tr>
+              <tr><th scope="row">Brulion</th><td>97.72%</td><td>98.43%</td><td><span class="meter" style="--value:17.75%">0.71</span></td></tr>
             </tbody>
           </table>
-          <div class="subcaption" id="mix-title">Checkpoint weights <small>Run 794</small></div>
-          <div class="blend" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-          <table class="weights" aria-labelledby="mix-title" aria-describedby="mix-note">
-            <thead><tr><th scope="col">Run</th><th scope="col">Training rows</th><th scope="col">Seed</th><th scope="col">Weight</th></tr></thead>
+          <div class="subcaption" id="mix-title">Final weights <small>4 fine-tunes</small></div>
+          <div class="blend">
+            <div><strong>50%</strong> Previous release</div>
+            <div><strong>50%</strong> Best fine-tune</div>
+          </div>
+          <table class="weights" aria-labelledby="mix-title">
+            <thead><tr><th scope="col">Training focus</th><th scope="col">Rows</th><th scope="col">Weight</th></tr></thead>
             <tbody>
-              <tr><th scope="row">777</th><td>135,195</td><td>1</td><td>6.25%</td></tr>
-              <tr><th scope="row">778</th><td>135,195</td><td>2</td><td>6.25%</td></tr>
-              <tr><th scope="row">782</th><td>138,995</td><td>1</td><td>37.5%</td></tr>
-              <tr><th scope="row">791</th><td>143,795</td><td>3</td><td>50%</td></tr>
+              <tr><th scope="row">Food log corrections</th><td>135,195</td><td>2 × 6.25%</td></tr>
+              <tr><th scope="row">Edits in longer logs</th><td>138,995</td><td>37.5%</td></tr>
+              <tr><th scope="row">Linked edits</th><td>143,795</td><td>50%</td></tr>
             </tbody>
           </table>
-          <p class="note" id="mix-note">Weights before rounding. Run 782 entered the average twice.</p>
-          <details>
-            <summary>Checkpoint pairs and resulting runs</summary>
-            <ol>
-              <li>777 and 778 → 781</li>
-              <li>781 and 782 → 787</li>
-              <li>787 and 782 → 788</li>
-              <li>788 and 791 → 794</li>
-            </ol>
-          </details>
         </figure>
 
         <div class="copy">
-          <p>The last dataset revision added 2,400 conversations covering cases like correcting a food log twice or recording a second serving. A second copy of each restricted the loss to selected decisions.</p>
-          <p>Each fine-tune updated all parameters for one pass at a learning rate of 1.33 × 10<sup>−5</sup>. The loss excluded user messages and tool results.</p>
-          <h3>Averaging checkpoints</h3>
-          <p>Run 794 combines four independent fine-tunes across three dataset revisions. Each pair of checkpoints was averaged in float32 and cast back to the original precision before evaluation.</p>
-          <p>The app loads the result as a single Q8_0 GGUF with llama.cpp.</p>
+          <h3>Changing the training order</h3>
+          <p>Three fine-tunes started from the same Granite checkpoint. Shuffling the same 143,795 training rows three ways produced Mark Ex scores ranging from 94.92% to 98.23%.</p>
+          <h3>Averaging the weights</h3>
+          <p>A model soup averages corresponding weights across checkpoints to reduce sensitivity to training order. Mark’s previous release was already a blend of three fine-tunes. The final blend with the best new fine-tune happens before quantization.</p>
         </div>
       </section>
 
@@ -243,12 +233,12 @@
           <h2><span>05</span> Results</h2>
           <img src="assets/added-up.png" width="294" height="320" alt="" loading="lazy">
         </div>
-        <p class="lead-in">Run 794 was the only candidate in the final round to score at least 97% on each main suite, pass all 108 new checks, and complete three scripted 30-day food logs.</p>
+        <p class="lead-in">Of nine candidates, only the 50/50 blend scored at least 97% on all three main suites, passed all 108 food log checks, and finished every scripted month.</p>
 
         <figure class="results">
           <figcaption id="scores-title">Evaluation scores <small>Full precision</small></figcaption>
           <table aria-labelledby="scores-title" aria-describedby="scores-note">
-            <thead><tr><th scope="col">Suite</th><th scope="col">788</th><th scope="col">791</th><th scope="col">794</th><th scope="col">Change</th></tr></thead>
+            <thead><tr><th scope="col">Suite</th><th scope="col">Previous</th><th scope="col">Fine-tune</th><th scope="col">Soup</th><th scope="col">Change</th></tr></thead>
             <tbody>
               <tr><th scope="row">Mark 500 <small>550 cases</small></th><td>97.30%</td><td>98.01%</td><td>97.59%</td><td><span class="delta" style="--change:0.29">+0.29</span></td></tr>
               <tr><th scope="row">Mark Ex <small>113 cases</small></th><td>98.37%</td><td>98.23%</td><td>98.62%</td><td><span class="delta" style="--change:0.25">+0.25</span></td></tr>
@@ -257,10 +247,10 @@
               <tr><th scope="row">Fresh-300 <small>300 cases</small></th><td>99.30%</td><td>98.90%</td><td>99.30%</td><td><span class="delta" style="--change:0">0.00</span></td></tr>
             </tbody>
           </table>
-          <p class="note" id="scores-note">Change from the previous release, run 788, to run 794 in percentage points.</p>
+          <p class="note" id="scores-note">Change from the previous release to the soup, in percentage points.</p>
           <table class="logs">
             <caption>Food log tests <small>Q8 on Linux</small></caption>
-            <thead><tr><th scope="col">Test</th><th scope="col">788</th><th scope="col">791</th><th scope="col">794</th></tr></thead>
+            <thead><tr><th scope="col">Test</th><th scope="col">Previous</th><th scope="col">Fine-tune</th><th scope="col">Soup</th></tr></thead>
             <tbody>
               <tr><th scope="row">Short checks</th><td>86/108</td><td>108/108</td><td>108/108</td></tr>
               <tr><th scope="row">Linked edits</th><td>0/12</td><td>12/12</td><td>12/12</td></tr>

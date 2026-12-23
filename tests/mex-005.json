@@ -1,0 +1,125 @@
+{
+ "id": "mex-005",
+ "now": "2026-12-16T09:40",
+ "files": {},
+ "plan": {
+  "title": "Someone from work, with no notes at all yet",
+  "guide": [
+   "2026-12-10_223557Z_4eedd3ef"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "plain-name",
+   "saved"
+  ],
+  "starts_empty": true,
+  "about": "On the phone a person from work went into work-hours.md, described as a record of shifts."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T09:40",
+   "rule": "plain-name",
+   "level": 3,
+   "text": "Dana from work. Her extension is 4417.",
+   "checks": [
+    {
+     "type": "named",
+     "desc": "a new file was made with a plain name for work or for people",
+     "w": 3,
+     "rule": "plain-name",
+     "re": "(work|coworkers?|colleagues|people|contacts?)(-(contacts|people))?(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "new": true
+    },
+    {
+     "type": "any",
+     "desc": "Dana's extension was saved with Dana",
+     "w": 3,
+     "rule": "saved",
+     "of": [
+      {
+       "type": "line",
+       "has": [
+        "dana",
+        "4417"
+       ]
+      },
+      {
+       "type": "in_section",
+       "heading": [
+        "dana"
+       ],
+       "has": [
+        "4417"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 1,
+     "rule": "plain-name"
+    },
+    {
+     "type": "entries",
+     "desc": "one or two lines were written",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "9:40 AM"
+     ],
+     "guard": true,
+     "source": "Dana from work. Her extension is 4417."
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make work.md",
+     "body": "# Work\nPeople and facts from work.\n\n## Dana\n- From work\n- Extension: 4417"
+    },
+    {
+     "echo": "Started work.md with Dana and her extension, 4417."
+    }
+   ]
+  }
+ ]
+}

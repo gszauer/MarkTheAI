@@ -1,0 +1,74 @@
+{
+ "id": "mex-014",
+ "now": "2026-12-16T18:00",
+ "files": {
+  "shopping.md": "# Shopping\nThings to buy.\n\n- [ ] eggs\n- [ ] olive oil\n- [x] dish soap\n- [ ] coffee filters"
+ },
+ "plan": {
+  "title": "An item that is already on a list",
+  "guide": [
+   "2026-12-10_203654Z_93b973a4"
+  ],
+  "rules": [
+   "again",
+   "care"
+  ],
+  "starts_empty": false,
+  "about": "The pair of the two tests before it. A list says what is needed, so an item that is there is not added again; a log says what happened, so the same thing happening again is a new line."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T18:00",
+   "rule": "again",
+   "level": 3,
+   "text": "we need eggs",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says eggs are already on the list",
+     "w": 3,
+     "rule": "again",
+     "has": [],
+     "re": "already|still on|on (?:the|your) (?:shopping )?list|is there|are there"
+    },
+    {
+     "type": "line",
+     "desc": "eggs are on the list once, not twice",
+     "w": 3,
+     "rule": "again",
+     "file": "shopping.md",
+     "has": [
+      "egg"
+     ],
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search eggs"
+    },
+    {
+     "echo": "Eggs are already on your shopping list, so I left it as it is."
+    }
+   ]
+  }
+ ]
+}

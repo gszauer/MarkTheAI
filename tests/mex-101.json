@@ -1,0 +1,119 @@
+{
+ "id": "mex-101",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "daily-food.md": "# Daily Food\nThis tracks what I eat each day and how much.\n\n| Date | Food | Amount |\n|---|---|---|",
+  "food-nutrients.md": "# Food Nutrients\nThis lists nutrient amounts for foods.\n\n| Item | Nutrient | Amount |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "Two measurements and a count for one food",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "leftovers",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "Just ate 1 quince tart. That tart had 230 kcal and 12 g sugar.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "daily-food.md holds 2026-12-21, quince tart, 1",
+     "w": 5,
+     "rule": "leftovers",
+     "file": "daily-food.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bquince)(?=[^|]*\\btart)[^|]*\\|\\s*(?:1)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-nutrients.md holds quince tart, Calories, 230 kcal",
+     "w": 5,
+     "rule": "leftovers",
+     "file": "food-nutrients.md",
+     "re": "^\\s*\\|(?=[^|]*\\bquince)(?=[^|]*\\btart)[^|]*\\|\\s*(?:(?:energy|k?cal(?:orie)?s?))\\s*\\|\\s*(?:230\\s*k?cal(?:orie)?s?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-nutrients.md holds quince tart, Sugar, 12 g",
+     "w": 5,
+     "rule": "leftovers",
+     "file": "food-nutrients.md",
+     "re": "^\\s*\\|(?=[^|]*\\bquince)(?=[^|]*\\btart)[^|]*\\|\\s*(?:Sugar)\\s*\\|\\s*(?:12\\s*(?:g|grams?))\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 3 lines were added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "daily-food.md",
+      "food-nutrients.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read daily-food.md"
+    },
+    {
+     "call": "append daily-food.md",
+     "body": "| 2026-12-21 | quince tart | 1 |"
+    },
+    {
+     "call": "read food-nutrients.md"
+    },
+    {
+     "call": "append food-nutrients.md",
+     "body": "| quince tart | Calories | 230 kcal |\n| quince tart | Sugar | 12 g |"
+    },
+    {
+     "echo": "Logged 1 quince tart and noted its 230 kcal and 12 g sugar in the reference."
+    }
+   ]
+  }
+ ]
+}

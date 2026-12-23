@@ -1,0 +1,106 @@
+{
+ "id": "mex-083",
+ "now": "2026-12-18T21:40",
+ "files": {},
+ "plan": {
+  "title": "A new list with nothing on it yet",
+  "guide": [
+   "2026-12-19_040800Z_dbf9627a"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file",
+   "nothing-invented"
+  ],
+  "starts_empty": true,
+  "about": "On the Mac, a new file asked for with nothing in it yet got an entry nobody gave."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T21:40",
+   "rule": "empty-file",
+   "level": 1,
+   "text": "Can you start a plain list in weekend-places.md for places I might go on a free Saturday? Nothing to add yet, just want a spot for them.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "weekend-places.md exists",
+     "w": 3,
+     "rule": "empty-file",
+     "file": "weekend-places.md"
+    },
+    {
+     "type": "entries",
+     "desc": "weekend-places.md has no entries",
+     "w": 3,
+     "rule": "empty-file",
+     "max": 0,
+     "file": "weekend-places.md"
+    },
+    {
+     "type": "entries",
+     "desc": "weekend-places.md holds nothing but its title and description",
+     "w": 1,
+     "rule": "empty-file",
+     "max": 0,
+     "strict": true,
+     "file": "weekend-places.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "weekend-places.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file": "weekend-places.md"
+    },
+    {
+     "type": "line",
+     "desc": "no item that was not given",
+     "w": 3,
+     "rule": "nothing-invented",
+     "min": 0,
+     "max": 0,
+     "file": "weekend-places.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s",
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make weekend-places.md",
+     "body": "# Weekend Places\nThings for it, to fill in later."
+    },
+    {
+     "echo": "Made weekend-places.md. It's empty until you add things."
+    }
+   ]
+  }
+ ]
+}

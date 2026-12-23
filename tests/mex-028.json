@@ -1,0 +1,110 @@
+{
+ "id": "mex-028",
+ "now": "2026-12-16T10:10",
+ "files": {
+  "food.md": "# Food\nMeals by date, with calories.\n\n| Date | Meal | Calories |\n|---|---|---|\n| 2026-12-15 | oatmeal | 310 |\n| 2026-12-15 | turkey sandwich | 450 |"
+ },
+ "plan": {
+  "title": "A column the user gave no number for",
+  "guide": [
+   "2026-12-10_190047Z_8678c874"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "The file has a calories column and the user gave no number, so the cell stays empty. On the phone such a column was filled with 0, and with the 1 of '1 cup'."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T10:10",
+   "rule": "nothing-invented",
+   "level": 3,
+   "text": "I had a coffee",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the coffee is in food.md",
+     "w": 3,
+     "rule": "saved",
+     "file": "food.md",
+     "has": [
+      "coffee"
+     ]
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 3,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "10:10 AM"
+     ],
+     "file": "food.md",
+     "guard": true,
+     "source": "I had a coffee"
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "| 2026-12-16 | coffee | |"
+    },
+    {
+     "echo": "Added a coffee to food.md. No calories were given, so that column is empty."
+    }
+   ]
+  }
+ ]
+}

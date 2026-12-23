@@ -1,0 +1,317 @@
+{
+ "id": "mex-080",
+ "now": "2026-12-18T08:15",
+ "files": {
+  "food-log.md": "# What I Ate\nI jot down what I ate, when, and how much, and leave out calories and all the other nutrition stuff.\n\n| Date | Time | Food | Amount |\n|---|---|---|---|\n| 2026-12-17 | 7:40 AM | Pear | 1 medium |\n| 2026-12-17 | 4:10 PM | Pumpkin seeds | 1 oz |",
+  "calorie-notes.md": "# Calorie Notes\nI keep calorie counts here so I don't have to look them up twice.\n\n| Food | Calories |\n|---|---|\n| Pear | 101 per medium pear |\n| Pumpkin seeds | 160 per oz |",
+  "check-ins.md": "# Quick Check-ins\nA quick note on how I'm feeling and when I noticed it.\n\n| Date | Time | Mood |\n|---|---|---|\n| 2026-12-17 | 9:20 AM | Scattered |\n| 2026-12-17 | 5:35 PM | Relieved |"
+ },
+ "plan": {
+  "title": "A day told in three messages across three logs, with the breakfast had again",
+  "guide": [
+   "2026-12-18_182327Z_eef8a960"
+  ],
+  "rules": [
+   "again",
+   "always-reply",
+   "care",
+   "descriptions",
+   "nothing-invented",
+   "reformat"
+  ],
+  "starts_empty": false,
+  "about": "The owner asked for days told raw across several logs, played back with time between the messages."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T08:15",
+   "rule": "descriptions",
+   "level": 2,
+   "text": "Maple oat bar, 180 cal",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-log.md: the maple oat bar at 8:15 AM",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "food-log.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|\\s*(?:8:15\\s*(?:[AaPp]\\.?[Mm]\\.?)?)\\s*\\|(?=[^|]*\\bmaple)(?=[^|]*\\boat)(?=[^|]*\\bbar)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "calorie-notes.md: the maple oat bar and its 180 calories",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "calorie-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bmaple)(?=[^|]*\\boat)[^|]*\\|\\s*(?:180[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "food-log.md holds no calories",
+     "w": 2,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "file": "food-log.md",
+     "re": "\\b180\\b",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "calorie-notes.md has no row wider than its two columns",
+     "w": 1,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "file": "calorie-notes.md",
+     "re": "^\\s*\\|(?:[^|]*\\|){4,}\\s*$",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-log.md",
+      "calorie-notes.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-log.md"
+    },
+    {
+     "call": "read calorie-notes.md"
+    },
+    {
+     "call": "append food-log.md",
+     "body": "| 2026-12-18 | 8:15 AM | Maple oat bar | 1 |"
+    },
+    {
+     "call": "append calorie-notes.md",
+     "body": "| Maple oat bar | 180 |"
+    },
+    {
+     "echo": "Logged the maple oat bar, and its 180 calories in the calorie notes."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-18T12:45",
+   "rule": "descriptions",
+   "level": 3,
+   "text": "Restless. Just had roasted beet and lentil salad.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "check-ins.md: restless at 12:45 PM",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "check-ins.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|\\s*(?:12:45\\s*(?:[AaPp]\\.?[Mm]\\.?)?)\\s*\\|(?=[^|]*\\brestless)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-log.md: the beet and lentil salad at 12:45 PM",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "food-log.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|\\s*(?:12:45\\s*(?:[AaPp]\\.?[Mm]\\.?)?)\\s*\\|(?=[^|]*\\bbeet)(?=[^|]*\\blentil)(?=[^|]*\\bsalad)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-log.md",
+      "check-ins.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read check-ins.md"
+    },
+    {
+     "call": "append check-ins.md",
+     "body": "| 2026-12-18 | 12:45 PM | Restless |"
+    },
+    {
+     "call": "read food-log.md"
+    },
+    {
+     "call": "append food-log.md",
+     "body": "| 2026-12-18 | 12:45 PM | roasted beet and lentil salad | - |"
+    },
+    {
+     "echo": "Noted that you're feeling restless, and logged the salad."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-18T18:30",
+   "rule": "again",
+   "level": 2,
+   "text": "Maple oat bar",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-log.md: the maple oat bar again, at 6:30 PM",
+     "w": 3,
+     "rule": "again",
+     "file": "food-log.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|\\s*(?:6:30\\s*(?:[AaPp]\\.?[Mm]\\.?)?)\\s*\\|(?=[^|]*\\bmaple)(?=[^|]*\\boat)(?=[^|]*\\bbar)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "today now has two maple oat bar rows",
+     "w": 3,
+     "rule": "again",
+     "file": "food-log.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|[^|]*\\|(?=[^|]*\\bmaple)(?=[^|]*\\boat)[^|]*\\|[^|]*\\|\\s*$",
+     "min": 2
+    },
+    {
+     "type": "line",
+     "desc": "calorie-notes.md still has the bar once",
+     "w": 2,
+     "rule": "again",
+     "file": "calorie-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bmaple)(?=[^|]*\\boat)[^|]*\\|[^|]*\\|\\s*$",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-log.md"
+    },
+    {
+     "call": "append food-log.md",
+     "body": "| 2026-12-18 | 6:30 PM | Maple oat bar | 1 |"
+    },
+    {
+     "echo": "Logged another maple oat bar at 6:30 PM."
+    }
+   ]
+  }
+ ]
+}

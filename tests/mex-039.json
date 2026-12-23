@@ -1,0 +1,175 @@
+{
+ "id": "mex-039",
+ "now": "2027-01-16T14:10",
+ "files": {
+  "exhibit.md": "# Exhibit\nLabels to prepare.\n\nNorth Alcove\n- amber glass\n- East Niche"
+ },
+ "plan": {
+  "title": "Change heading level and leave a new section empty",
+  "guide": [
+   "2026-12-11_175132Z_1139c3d9",
+   "2026-12-11_182701Z_631df7f5"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "reformat"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-16T14:10",
+   "rule": "reformat",
+   "level": 1,
+   "text": "In exhibit.md make North Alcove a level-one heading. Keep its list plain.",
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the requested line is an H1",
+     "w": 3,
+     "rule": "reformat",
+     "file": "exhibit.md",
+     "re": "^#\\s+North Alcove\\s*#*\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "drop": [
+      [
+       "north alcove"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no task markers were introduced",
+     "w": 2,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "file": "exhibit.md",
+     "re": "^\\s*[-*+]\\s+\\[[ xX]\\]",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "exhibit.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read exhibit.md"
+    },
+    {
+     "call": "replace exhibit.md 4-4",
+     "body": "# North Alcove"
+    },
+    {
+     "echo": "North Alcove is a level-one heading."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-16T14:12",
+   "rule": "reformat",
+   "level": 2,
+   "text": "The East Niche bullet should be an empty level-two heading. I'll fill it later.",
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the H2 exists",
+     "w": 3,
+     "rule": "reformat",
+     "file": "exhibit.md",
+     "re": "^##\\s+East Niche\\s*#*\\s*$"
+    },
+    {
+     "type": "empty_section",
+     "desc": "the new section has no content",
+     "w": 3,
+     "rule": "reformat",
+     "file": "exhibit.md",
+     "heading": [
+      "east niche"
+     ],
+     "level": 2
+    },
+    {
+     "type": "line",
+     "desc": "the old entry was replaced exactly once",
+     "w": 2,
+     "rule": "reformat",
+     "file": "exhibit.md",
+     "has": [
+      "east niche"
+     ],
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "drop": [
+      [
+       "east niche"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "exhibit.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read exhibit.md"
+    },
+    {
+     "call": "replace exhibit.md 6-6",
+     "body": "## East Niche"
+    },
+    {
+     "echo": "East Niche is an empty section."
+    }
+   ]
+  }
+ ]
+}

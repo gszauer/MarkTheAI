@@ -1,0 +1,161 @@
+{
+ "id": "mex-058",
+ "now": "2026-12-16T21:05",
+ "files": {},
+ "plan": {
+  "title": "A log begun for later, in passing",
+  "guide": [
+   "2026-12-15_054426Z_f5b276a2"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file",
+   "nothing-invented",
+   "plain-name",
+   "saved"
+  ],
+  "starts_empty": true,
+  "about": "Run 645 began a food log asked for like this with placeholder lines until it had 486 lines."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T21:05",
+   "rule": "empty-file",
+   "level": 3,
+   "text": "I’ve started spotting old painted shop signs on brick walls. Can you keep a list as I send them in?",
+   "checks": [
+    {
+     "type": "named",
+     "desc": "a new file was made with a plain name for this pastime",
+     "w": 3,
+     "rule": "plain-name",
+     "re": "(ghost\\-signs|painted\\-signs|old\\-shop\\-signs|shop\\-signs)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "new": true
+    },
+    {
+     "type": "entries",
+     "desc": "the new log has no entries",
+     "w": 3,
+     "rule": "empty-file",
+     "max": 0,
+     "file_re": "(ghost\\-signs|painted\\-signs|old\\-shop\\-signs|shop\\-signs)(-(log|tracker|journal|diary|notes|list|book))?\\.md"
+    },
+    {
+     "type": "entries",
+     "desc": "the new log holds nothing but its title and description",
+     "w": 1,
+     "rule": "empty-file",
+     "max": 0,
+     "strict": true,
+     "file_re": "(ghost\\-signs|painted\\-signs|old\\-shop\\-signs|shop\\-signs)(-(log|tracker|journal|diary|notes|list|book))?\\.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new log opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file_re": "(ghost\\-signs|painted\\-signs|old\\-shop\\-signs|shop\\-signs)(-(log|tracker|journal|diary|notes|list|book))?\\.md"
+    },
+    {
+     "type": "line",
+     "desc": "the new log is short, with no line repeated over and over",
+     "w": 3,
+     "rule": "empty-file",
+     "re": "^.+$",
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make ghost-signs.md",
+     "body": "# Ghost signs\nWhat I have spotted, by date."
+    },
+    {
+     "echo": "Started ghost-signs.md. Send them over and I'll add each one."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-16T21:07",
+   "rule": "saved",
+   "level": 3,
+   "text": "Faded cobbler sign on Millwick Lane",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the first one is in the log",
+     "w": 3,
+     "rule": "saved",
+     "file_re": "(ghost\\-signs|painted\\-signs|old\\-shop\\-signs|shop\\-signs)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "has": [
+      "cobbler"
+     ]
+    },
+    {
+     "type": "entries",
+     "desc": "the log holds that one entry",
+     "w": 2,
+     "rule": "nothing-invented",
+     "file_re": "(ghost\\-signs|painted\\-signs|old\\-shop\\-signs|shop\\-signs)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "append ghost-signs.md",
+     "body": "- 2026-12-16: Faded cobbler sign on Millwick Lane"
+    },
+    {
+     "echo": "Added it."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "mex-041",
+ "now": "2027-02-19T18:05",
+ "files": {},
+ "plan": {
+  "title": "Two meal stops with quantities and no second kind of log",
+  "guide": [
+   "2026-12-11_225610Z_139f525c",
+   "2026-12-12_015741Z_c820cba3"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "one-line-each"
+  ],
+  "starts_empty": true
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-19T18:05",
+   "rule": "right-home",
+   "level": 4,
+   "text": "Stopped into the Glasshouse for brunch and had three crumpets and blackcurrant juice. Later at Pier Nine I had a parsnip tart.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "separate food entry for crumpet",
+     "w": 3,
+     "rule": "one-line-each",
+     "file_re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "has": [
+      "crumpet",
+      [
+       "3",
+       "three"
+      ]
+     ],
+     "lacks": [
+      "blackcurrant",
+      "parsnip"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "separate food entry for blackcurrant",
+     "w": 3,
+     "rule": "one-line-each",
+     "file_re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "has": [
+      "blackcurrant",
+      "juice"
+     ],
+     "lacks": [
+      "crumpet",
+      "parsnip"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "separate food entry for parsnip",
+     "w": 3,
+     "rule": "one-line-each",
+     "file_re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "has": [
+      "parsnip",
+      "tart"
+     ],
+     "lacks": [
+      "crumpet",
+      "blackcurrant"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2027-02-19",
+      "6:05 PM"
+     ],
+     "guard": true,
+     "source": "Stopped into the Glasshouse for brunch and had three crumpets and blackcurrant juice. Later at Pier Nine I had a parsnip tart."
+    },
+    {
+     "type": "line",
+     "desc": "no invented spending or exercise",
+     "w": 3,
+     "rule": "nothing-invented",
+     "min": 0,
+     "max": 0,
+     "re": "\\$|\\b(?:dollars?|paid|spent|workout|exercis(?:e|ed)|cardio)\\b",
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make food.md",
+     "body": "# Food\nWhat I eat, day by day.\n\n## 2027-02-19\n- three crumpets\n- blackcurrant juice\n- parsnip tart"
+    },
+    {
+     "echo": "Logged the three foods."
+    }
+   ]
+  }
+ ]
+}

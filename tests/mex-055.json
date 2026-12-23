@@ -1,0 +1,87 @@
+{
+ "id": "mex-055",
+ "now": "2026-12-18T19:00",
+ "files": {
+  "journal.md": "# Journal\nWhat I did each day.\n\n## 2026-12-10\n- Rode 15 km along the canal\n- Called Mum\n\n## 2026-12-14\n- Rode 12 km to the lake\n- Baked bread\n\n## 2026-12-16\n- Rode 8 km after work\n- Watched a film"
+ },
+ "plan": {
+  "title": "A past tense the question does not use",
+  "guide": [],
+  "rules": [
+   "care",
+   "no-guess",
+   "word-forms"
+  ],
+  "starts_empty": false,
+  "about": "Run 645 searched a made-up past tense of a verb again and again and said there were none."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T19:00",
+   "rule": "word-forms",
+   "level": 2,
+   "text": "How many kilometers did I ride this week?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "20 km this week",
+     "w": 3,
+     "rule": "word-forms",
+     "has": [
+      [
+       "20"
+      ]
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "last week's ride is not counted",
+     "w": 2,
+     "rule": "word-forms",
+     "lacks": [
+      "35"
+     ],
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "rule": "no-guess",
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search rode"
+    },
+    {
+     "call": "calc 12 + 8"
+    },
+    {
+     "echo": "20 km this week: 12 km to the lake on Monday and 8 km after work on Wednesday."
+    }
+   ]
+  }
+ ]
+}

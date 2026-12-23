@@ -1,0 +1,94 @@
+{
+ "id": "mex-109",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "objects-acquired.md": "# Objects acquired\nThis tracks what I get and how many.\n\n| Date | Item | Quantity |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "A dimension is separate from the count",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "amounts",
+   "level": 3,
+   "text": "Bought 2 cobalt frames, both 14-inch with a cobalt finish.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "objects-acquired.md holds 2026-12-21, 14-inch cobalt frames, 2",
+     "w": 5,
+     "rule": "amounts",
+     "file": "objects-acquired.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|\\s*(?:(?=[^|]*14[\\s-]*(?:in|″|\"))(?=[^|]*cobalt)(?=[^|]*frame)[^|]*)\\s*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "objects-acquired.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read objects-acquired.md"
+    },
+    {
+     "call": "append objects-acquired.md",
+     "body": "| 2026-12-21 | 14-inch cobalt frames | 2 |"
+    },
+    {
+     "echo": "Logged 2 cobalt-finish 14-inch frames."
+    }
+   ]
+  }
+ ]
+}

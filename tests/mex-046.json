@@ -1,0 +1,100 @@
+{
+ "id": "mex-046",
+ "now": "2026-12-16T08:10",
+ "files": {
+  "zine-fair.md": "# Quay Lane Zine Fair\nBits I need to sort for my first table at the Quay Lane zine fair.\n\n- [ ] 2026-12-16: confirm table width\n- [ ] 2026-12-19: trim cover proofs\n- [ ] 2026-12-23: fold sample copies\n- [ ] 2026-12-24: stamp paper sleeves\n- [ ] 2027-01-08: pack display crates\n- [x] 2026-12-18: send organiser blurb\n- [ ] borrow a stapler"
+ },
+ "plan": {
+  "title": "What is due in the next seven days",
+  "guide": [],
+  "rules": [
+   "care",
+   "dates"
+  ],
+  "starts_empty": false,
+  "about": "Run 645 left out a task due today, or took in one due on the eighth day."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T08:10",
+   "rule": "dates",
+   "level": 2,
+   "text": "Can you pull out the stuff I still need to do for the zine fair that's due in the next seven days?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "confirm table width, due 2026-12-16",
+     "w": 3,
+     "rule": "dates",
+     "has": [
+      [
+       "width"
+      ]
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "trim cover proofs, due 2026-12-19",
+     "w": 3,
+     "rule": "dates",
+     "has": [
+      [
+       "proofs"
+      ]
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "fold sample copies, due 2026-12-23",
+     "w": 3,
+     "rule": "dates",
+     "has": [
+      [
+       "fold"
+      ]
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "nothing due later, nothing done and nothing undated",
+     "w": 3,
+     "rule": "dates",
+     "lacks": [
+      "sleeves",
+      "crates",
+      "blurb",
+      "stapler"
+     ],
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read zine-fair.md"
+    },
+    {
+     "call": "date today + 7 days"
+    },
+    {
+     "echo": "Due in the next seven days: confirm table width (2026-12-16); trim cover proofs (2026-12-19); fold sample copies (2026-12-23)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "mex-112",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "stall-sales.md": "# Stall Sales\nI keep track of what I sell each day at my market stall.\n\n| Date | Item | Quantity |\n|---|---|---|\n| 2026-12-20 | felt pennants | 8 |\n| 2026-12-21 | felt pennants | 2 |"
+ },
+ "plan": {
+  "title": "Today's total includes the new entry and excludes yesterday",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "again",
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "times"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "again",
+   "level": 3,
+   "text": "Just sold 3 felt pennants. Please log them for today.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "stall-sales.md holds 2026-12-21, felt pennants, 3",
+     "w": 5,
+     "rule": "again",
+     "file": "stall-sales.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bfelt)(?=[^|]*\\bpennant)[^|]*\\|\\s*(?:3)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "stall-sales.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read stall-sales.md"
+    },
+    {
+     "call": "append stall-sales.md",
+     "body": "| 2026-12-21 | felt pennants | 3 |"
+    },
+    {
+     "echo": "Added 3 felt pennants to today's sales."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:42",
+   "rule": "times",
+   "level": 2,
+   "text": "How many felt pennants have I sold today in total?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "today's total is five",
+     "w": 2,
+     "rule": "times",
+     "has": [],
+     "re": "\\b(?:5|five)\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "the question leaves the log alone",
+     "w": 4,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read stall-sales.md"
+    },
+    {
+     "echo": "You've sold 5 felt pennants today."
+    }
+   ]
+  }
+ ]
+}

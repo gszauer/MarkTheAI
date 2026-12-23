@@ -1,0 +1,88 @@
+{
+ "id": "mex-034",
+ "now": "2027-01-14T16:30",
+ "files": {
+  "pantry.md": "# Pantry\nDry ingredients in the cupboard.\n\n- barley"
+ },
+ "plan": {
+  "title": "An activity beside an unrelated notebook",
+  "guide": [
+   "2026-12-11_061458Z_65ce5ad4"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "right-home"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-14T16:30",
+   "rule": "right-home",
+   "level": 3,
+   "text": "Got in 24 minutes of kayaking today.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "activity and duration together in an exercise log",
+     "w": 4,
+     "rule": "right-home",
+     "file_re": "(workouts?|exercises?|fitness|gym|training|runs?|running|swims?|swimming|activity)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "has": [
+      "kayak",
+      "24"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "pantry contents preserved",
+     "w": 2,
+     "rule": "care",
+     "file": "pantry.md",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "exercise does not go in the pantry",
+     "w": 3,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "file": "pantry.md",
+     "has": [
+      "kayak"
+     ],
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make workouts.md",
+     "body": "# Workouts\nExercise I have done.\n\n- 2027-01-14: 24 minutes of kayaking"
+    },
+    {
+     "echo": "Logged the kayaking session."
+    }
+   ]
+  }
+ ]
+}

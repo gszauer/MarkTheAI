@@ -1,0 +1,124 @@
+{
+ "id": "mex-003",
+ "now": "2026-12-16T12:40",
+ "files": {},
+ "plan": {
+  "title": "A lunch, with no notes at all yet",
+  "guide": [
+   "2026-12-10_220706Z_969b3959",
+   "2026-12-10_231247Z_4ac0f4bd"
+  ],
+  "rules": [
+   "always-reply",
+   "by-day",
+   "care",
+   "nothing-invented",
+   "plain-name",
+   "saved"
+  ],
+  "starts_empty": true,
+  "about": "On the phone the first food of a notebook went into pizza-and-more.md, food-reminders.md and the like."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T12:40",
+   "rule": "plain-name",
+   "level": 3,
+   "text": "I had a turkey sandwich for lunch",
+   "checks": [
+    {
+     "type": "named",
+     "desc": "a new file was made with a plain name for food",
+     "w": 3,
+     "rule": "plain-name",
+     "re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "new": true
+    },
+    {
+     "type": "new_line",
+     "desc": "the sandwich was saved",
+     "w": 3,
+     "rule": "saved",
+     "has": [
+      "turkey sandwich"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "it is under a heading for today",
+     "w": 2,
+     "rule": "by-day",
+     "heading": [
+      "december 16"
+     ],
+     "has": [
+      "turkey sandwich"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 1,
+     "rule": "plain-name"
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "12:40 PM"
+     ],
+     "guard": true,
+     "source": "I had a turkey sandwich for lunch"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make food.md",
+     "body": "# Food\nWhat I eat, day by day.\n\n## 2026-12-16\n- turkey sandwich for lunch"
+    },
+    {
+     "echo": "Started food.md with your turkey sandwich."
+    }
+   ]
+  }
+ ]
+}

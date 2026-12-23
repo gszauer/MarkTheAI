@@ -1,0 +1,137 @@
+{
+ "id": "mex-043",
+ "now": "2027-02-22T11:15",
+ "files": {
+  "listening.md": "# Listening\nSongs I like.\n\n- Cut Glass Sky",
+  "garden.md": "# Garden\nMy garden notes.\n\n- plant garlic"
+ },
+ "plan": {
+  "title": "A named track becomes a preference after a change of subject",
+  "guide": [
+   "2026-12-12_070536Z_650ae18a"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "right-home",
+   "saved"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-22T11:15",
+   "rule": "saved",
+   "level": 2,
+   "text": "Add thin the seedlings to the garden list.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "seedlings saved in garden",
+     "w": 3,
+     "rule": "saved",
+     "file": "garden.md",
+     "has": [
+      "thin",
+      "seedling"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "garden.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read garden.md"
+    },
+    {
+     "call": "append garden.md",
+     "body": "- thin the seedlings"
+    },
+    {
+     "echo": "Added to the garden list."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-22T11:17",
+   "rule": "right-home",
+   "level": 4,
+   "text": "Hollow Lantern came on in the lobby earlier. That's one I'd happily listen to on repeat.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "named song saved to the existing collection",
+     "w": 5,
+     "rule": "right-home",
+     "file": "listening.md",
+     "has": [
+      "Hollow Lantern"
+     ],
+     "max": 1
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "listening.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read listening.md"
+    },
+    {
+     "call": "append listening.md",
+     "body": "- Hollow Lantern"
+    },
+    {
+     "echo": "Added Hollow Lantern to the songs you like."
+    }
+   ]
+  }
+ ]
+}

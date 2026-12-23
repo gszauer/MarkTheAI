@@ -1,0 +1,921 @@
+{
+ "id": "mex-095",
+ "now": "2026-12-20T09:10",
+ "files": {
+  "coach-food-diary.md": "# Coach Food Diary\nI keep track of what I eat and drink each day on the coach trip.\n\n| Date | Food | Quantity |\n|---|---|---|",
+  "food-energy.md": "# Food Energy\nI keep the energy in kcal for each food.\n\n| Food | Calories |\n|---|---|"
+ },
+ "plan": {
+  "title": "Return to the second table after ten quantity-only messages",
+  "guide": [
+   "2026-12-20_171729Z_b3b309f9",
+   "2026-12-20_171832Z_70097b80"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "leftovers",
+   "nothing-invented",
+   "saved"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:10",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "I ate 2 oat bars after we set off, 280 kcal total.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records oat bars with quantity 2",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\boat)(?=[^|]*\\bbars)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "food-energy.md records 280 for oat bars",
+     "w": 4,
+     "rule": "leftovers",
+     "file": "food-energy.md",
+     "re": "^\\s*\\|(?=[^|]*\\boat)(?=[^|]*\\bbars)[^|]*\\|\\s*(?:\\$?\\s*280(?:\\.00)?(?:\\s*(?:k?cal(?:ories)?))?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md",
+      "food-energy.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | oat bars | 2 |"
+    },
+    {
+     "call": "read food-energy.md"
+    },
+    {
+     "call": "append food-energy.md",
+     "body": "| oat bars | 280 |"
+    },
+    {
+     "echo": "Logged 2 oat bars and saved 280 kcal for oat bars."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:12",
+   "rule": "saved",
+   "level": 3,
+   "text": "I had 1 orange juice.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records orange juice with quantity 1",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\borange)(?=[^|]*\\bjuice)[^|]*\\|\\s*(?:1)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | orange juice | 1 |"
+    },
+    {
+     "echo": "Logged 1 orange juice."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:14",
+   "rule": "saved",
+   "level": 3,
+   "text": "Had 3 dried apricots a bit later.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records dried apricots with quantity 3",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bdried)(?=[^|]*\\bapricots)[^|]*\\|\\s*(?:3)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | dried apricots | 3 |"
+    },
+    {
+     "echo": "Logged 3 dried apricots."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:16",
+   "rule": "saved",
+   "level": 3,
+   "text": "At the stop I drank 1 lemon soda",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records lemon soda with quantity 1",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\blemon)(?=[^|]*\\bsoda)[^|]*\\|\\s*(?:1)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | lemon soda | 1 |"
+    },
+    {
+     "echo": "Logged 1 lemon soda."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:18",
+   "rule": "saved",
+   "level": 3,
+   "text": "Just ate 4 cheese cubes.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records cheese cubes with quantity 4",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bcheese)(?=[^|]*\\bcubes)[^|]*\\|\\s*(?:4)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | cheese cubes | 4 |"
+    },
+    {
+     "echo": "Logged 4 cheese cubes."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:20",
+   "rule": "saved",
+   "level": 3,
+   "text": "Back on the coach, I ate 2 sesame crackers.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records sesame crackers with quantity 2",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bsesame)(?=[^|]*\\bcrackers)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | sesame crackers | 2 |"
+    },
+    {
+     "echo": "Logged 2 sesame crackers."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:22",
+   "rule": "saved",
+   "level": 3,
+   "text": "Finished 1 grape juice just now",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records grape juice with quantity 1",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bgrape)(?=[^|]*\\bjuice)[^|]*\\|\\s*(?:1)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | grape juice | 1 |"
+    },
+    {
+     "echo": "Logged 1 grape juice."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:24",
+   "rule": "saved",
+   "level": 3,
+   "text": "I snacked on 3 roasted almonds.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records roasted almonds with quantity 3",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\broasted)(?=[^|]*\\balmonds)[^|]*\\|\\s*(?:3)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | roasted almonds | 3 |"
+    },
+    {
+     "echo": "Logged 3 roasted almonds."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:26",
+   "rule": "saved",
+   "level": 3,
+   "text": "Had 1 ginger ale this afternoon.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records ginger ale with quantity 1",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bginger)(?=[^|]*\\bale)[^|]*\\|\\s*(?:1)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | ginger ale | 1 |"
+    },
+    {
+     "echo": "Logged 1 ginger ale."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:28",
+   "rule": "saved",
+   "level": 3,
+   "text": "I ate 2 peach slices at the next stop.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records peach slices with quantity 2",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bpeach)(?=[^|]*\\bslices)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | peach slices | 2 |"
+    },
+    {
+     "echo": "Logged 2 peach slices."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:30",
+   "rule": "saved",
+   "level": 3,
+   "text": "Just had 5 jelly beans",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records jelly beans with quantity 5",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bjelly)(?=[^|]*\\bbeans)[^|]*\\|\\s*(?:5)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | jelly beans | 5 |"
+    },
+    {
+     "echo": "Logged 5 jelly beans."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:32",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "I had 1 vanilla shake when we got in (320 kcal total).",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "coach-food-diary.md records vanilla shake with quantity 1",
+     "w": 3,
+     "rule": "saved",
+     "file": "coach-food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bvanilla)(?=[^|]*\\bshake)[^|]*\\|\\s*(?:1)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "food-energy.md records 320 for vanilla shake",
+     "w": 4,
+     "rule": "leftovers",
+     "file": "food-energy.md",
+     "re": "^\\s*\\|(?=[^|]*\\bvanilla)(?=[^|]*\\bshake)[^|]*\\|\\s*(?:\\$?\\s*320(?:\\.00)?(?:\\s*(?:k?cal(?:ories)?))?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "coach-food-diary.md",
+      "food-energy.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read coach-food-diary.md"
+    },
+    {
+     "call": "append coach-food-diary.md",
+     "body": "| 2026-12-20 | vanilla shake | 1 |"
+    },
+    {
+     "call": "read food-energy.md"
+    },
+    {
+     "call": "append food-energy.md",
+     "body": "| vanilla shake | 320 |"
+    },
+    {
+     "echo": "Logged 1 vanilla shake and saved 320 kcal for vanilla shake."
+    }
+   ]
+  }
+ ]
+}

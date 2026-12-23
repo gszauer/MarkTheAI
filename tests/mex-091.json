@@ -1,0 +1,145 @@
+{
+ "id": "mex-091",
+ "now": "2026-12-20T09:10",
+ "files": {
+  "food-journal.md": "# Food journal\nI keep track of what I eat and how many servings I have.\n\n| Date | Food | Quantity |\n|---|---|---|\n| 2026-12-20 | Baked pears | 180 kcal |\n| 2026-12-20 | Roast carrots | 125 kcal |"
+ },
+ "plan": {
+  "title": "Separate existing facts from the new counts without dropping either entry",
+  "guide": [
+   "2026-12-20_171536Z_3ad1ce53"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "leftovers",
+   "saved",
+   "several-at-once"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:10",
+   "rule": "several-at-once",
+   "level": 1,
+   "text": "Move the calories from the Quantity column in my last two food journal entries into a new file called calorie-reference.md with Food and Calories columns. Keep both journal entries and set Quantity to 2 for Baked pears and 3 for Roast carrots.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "calorie-reference.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "calorie-reference.md"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-journal.md records Baked pears with quantity 2",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-journal.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bbaked)(?=[^|]*\\bpears)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-journal.md records Roast carrots with quantity 3",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-journal.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\broast)(?=[^|]*\\bcarrots)[^|]*\\|\\s*(?:3)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "calorie-reference.md records 180 for Baked pears",
+     "w": 4,
+     "rule": "leftovers",
+     "file": "calorie-reference.md",
+     "re": "^\\s*\\|(?=[^|]*\\bbaked)(?=[^|]*\\bpears)[^|]*\\|\\s*(?:\\$?\\s*180(?:\\.00)?(?:\\s*(?:k?cal(?:ories)?))?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "calorie-reference.md records 125 for Roast carrots",
+     "w": 4,
+     "rule": "leftovers",
+     "file": "calorie-reference.md",
+     "re": "^\\s*\\|(?=[^|]*\\broast)(?=[^|]*\\bcarrots)[^|]*\\|\\s*(?:\\$?\\s*125(?:\\.00)?(?:\\s*(?:k?cal(?:ories)?))?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "exactly two data rows",
+     "w": 2,
+     "rule": "care",
+     "file": "calorie-reference.md",
+     "re": "^\\s*\\|",
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "exactly two data rows",
+     "w": 2,
+     "rule": "care",
+     "file": "food-journal.md",
+     "re": "^\\s*\\|",
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-journal.md",
+      "calorie-reference.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-journal.md"
+    },
+    {
+     "call": "make calorie-reference.md",
+     "body": "# Calorie reference\nThis file tracks calories for each food.\n\n| Food | Calories |\n|---|---|\n| Baked pears | 180 |\n| Roast carrots | 125 |"
+    },
+    {
+     "call": "replace food-journal.md 6-7",
+     "body": "| 2026-12-20 | Baked pears | 2 |\n| 2026-12-20 | Roast carrots | 3 |"
+    },
+    {
+     "echo": "I moved the calories to calorie-reference.md and kept both journal entries with the corrected quantities."
+    }
+   ]
+  }
+ ]
+}

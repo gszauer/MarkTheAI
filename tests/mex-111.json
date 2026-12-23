@@ -1,0 +1,102 @@
+{
+ "id": "mex-111",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "daily-supplies.md": "# Daily supplies\nI keep track of supplies as they come in.\n\n| Date | Item | Quantity |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "A delivery contains only the items listed",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "one-line-each"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "one-line-each",
+   "level": 3,
+   "text": "Delivery from Wrenfold Stationery: 4 lilac envelopes and 7 brass fasteners.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "daily-supplies.md holds 2026-12-21, lilac envelopes, 4",
+     "w": 5,
+     "rule": "one-line-each",
+     "file": "daily-supplies.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\blilac)(?=[^|]*\\benvelope)[^|]*\\|\\s*(?:4)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "daily-supplies.md holds 2026-12-21, brass fasteners, 7",
+     "w": 5,
+     "rule": "one-line-each",
+     "file": "daily-supplies.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bbrass)(?=[^|]*\\bfastener)[^|]*\\|\\s*(?:7)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "daily-supplies.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read daily-supplies.md"
+    },
+    {
+     "call": "append daily-supplies.md",
+     "body": "| 2026-12-21 | lilac envelopes | 4 |\n| 2026-12-21 | brass fasteners | 7 |"
+    },
+    {
+     "echo": "Logged 4 lilac envelopes and 7 brass fasteners."
+    }
+   ]
+  }
+ ]
+}

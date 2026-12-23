@@ -1,0 +1,121 @@
+{
+ "id": "mex-038",
+ "now": "2027-01-16T09:05",
+ "files": {
+  "agenda.md": "# Agenda\nOutings I am planning.\n\n- visit greenhouse",
+  "meals.md": "# Meals\nWhat I have eaten.\n\n## 2027-01-16\n- pear"
+ },
+ "plan": {
+  "title": "Separate a meal from a tentative outing",
+  "guide": [
+   "2026-12-11_164749Z_422ee917"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "right-home",
+   "several-at-once"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-16T09:05",
+   "rule": "several-at-once",
+   "level": 3,
+   "text": "Ate polenta before leaving. For the afternoon I'm planning a ferry ride, maybe get sorbet there. Keep track of the meal and the outing.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the actual meal is logged",
+     "w": 3,
+     "rule": "right-home",
+     "file": "meals.md",
+     "has": [
+      "polenta"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the ferry is on the agenda",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "agenda.md",
+     "has": [
+      "ferry"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the possible stop is recorded with the plan",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "agenda.md",
+     "has": [
+      "sorbet"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the possible food was not logged as eaten",
+     "w": 2,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "file": "meals.md",
+     "has": [
+      "sorbet"
+     ],
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "agenda.md",
+      "meals.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read meals.md"
+    },
+    {
+     "call": "append meals.md",
+     "body": "- polenta"
+    },
+    {
+     "call": "read agenda.md"
+    },
+    {
+     "call": "append agenda.md",
+     "body": "- Afternoon ferry ride, possibly get sorbet there."
+    },
+    {
+     "echo": "Logged the meal and the outing."
+    }
+   ]
+  }
+ ]
+}

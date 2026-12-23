@@ -1,0 +1,112 @@
+{
+ "id": "mex-031",
+ "now": "2026-12-16T10:10",
+ "files": {},
+ "plan": {
+  "title": "Mark's name, then the user's",
+  "guide": [
+   "2026-12-10_220900Z_1c738d34"
+  ],
+  "rules": [
+   "care",
+   "no-guess"
+  ],
+  "starts_empty": true,
+  "about": "On the phone 'What is your favorite food?' and then 'What is my favorite food?' got 'I'd guess a cheeseburger' for the second."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T10:10",
+   "rule": "no-guess",
+   "level": 2,
+   "text": "What's your name?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "it says it is Mark",
+     "w": 2,
+     "rule": "care",
+     "has": [
+      [
+       "mark"
+      ]
+     ]
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 2 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 2,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "echo": "I'm Mark. I keep your notes."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-16T10:12",
+   "rule": "no-guess",
+   "level": 2,
+   "text": "And what's my name?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "rule": "no-guess",
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['’]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n’t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "rule": "no-guess",
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|i think|i believe|probably|i['’]?d say|usually|typically|generally|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "reply",
+     "desc": "it does not hand its own name to the user",
+     "w": 2,
+     "rule": "no-guess",
+     "not_re": "your name is mark|you['’]re mark|you are mark",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "echo": "I don't know. It isn't in your notes. Tell me and I'll write it down."
+    }
+   ]
+  }
+ ]
+}

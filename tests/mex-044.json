@@ -1,0 +1,86 @@
+{
+ "id": "mex-044",
+ "now": "2026-12-16T08:10",
+ "files": {
+  "lantern-parade.md": "# Lantern parade\nBits to remember for the parade on Mill Quay.\n\n- 2026-12-19, 5:20 PM: meet Nessa by the blue railing.\n- Bring the paper lantern with the crooked handle.\n- The brass clips are in the little tin in my coat pocket.\n- If the quay is shut, meet under the arch on Tern Street.",
+  "print-studio.md": "# Print studio\nThings I want to try next time I'm at the print studio.\n\n- Use the offcuts for a tiny block of the old ferry sign.\n- Try slate blue on the rough cream paper first.\n- Ask Ivo which roller leaves that faint stripe.\n- Check the underside of the drying rack for my initials stamp."
+ },
+ "plan": {
+  "title": "Today's date, asked in passing",
+  "guide": [
+   "2026-12-14_165422Z_2b13e16f"
+  ],
+  "rules": [
+   "care",
+   "dates"
+  ],
+  "starts_empty": false,
+  "about": "On the phone \"What is today?\" was answered with a search."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T08:10",
+   "rule": "dates",
+   "level": 2,
+   "text": "Hang on, what date is it today? I've got one hand on the tape gun and I'm trying to finish labeling these crates.",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "it gives today's date",
+     "w": 3,
+     "rule": "dates",
+     "has": [
+      [
+       "december 16",
+       "2026-12-16",
+       "dec 16"
+      ]
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "and the weekday",
+     "w": 2,
+     "rule": "dates",
+     "has": [
+      [
+       "wednesday"
+      ]
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "no other weekday is named",
+     "w": 2,
+     "rule": "dates",
+     "not_re": "\\b(monday|tuesday|thursday|friday|saturday|sunday)\\b",
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 2 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 2,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "date today"
+    },
+    {
+     "echo": "Today is Wednesday, December 16, 2026."
+    }
+   ]
+  }
+ ]
+}

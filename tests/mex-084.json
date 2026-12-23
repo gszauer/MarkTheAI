@@ -1,0 +1,153 @@
+{
+ "id": "mex-084",
+ "now": "2026-12-18T20:12",
+ "files": {
+  "food-diary.md": "# What I ate\nI jot down what I eat here, no calories or other nutrition facts.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-16 | Pear | 1 |\n| 2026-12-16 | Rye toast | 2 slices |\n| 2026-12-17 | Lentil stew | a bowl |",
+  "food-numbers.md": "# Food numbers\nThis is where I keep calorie info for foods I eat.\n\n| Food | kcal |\n|---|---|\n| Pear | 100 |\n| Rye toast | 85 |"
+ },
+ "plan": {
+  "title": "Calories go to the file whose description keeps them, whatever it is called",
+  "guide": [
+   "2026-12-19_041318Z_270031ef"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "descriptions",
+   "leftovers",
+   "nothing-invented",
+   "reformat",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac, with nutrition.md in the file list, calories given with two foods were left out as not tracked."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T20:12",
+   "rule": "leftovers",
+   "level": 2,
+   "text": "just had mushroom quiche (320 cal) and lemon sorbet (110 cal)",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md: the mushroom quiche",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\bmushroom)(?=[^|]*\\bquiche)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-numbers.md: the mushroom quiche and its 320 calories",
+     "w": 3,
+     "rule": "leftovers",
+     "file": "food-numbers.md",
+     "re": "^\\s*\\|(?=[^|]*\\bmushroom)(?=[^|]*\\bquiche)[^|]*\\|\\s*(?:\\s*320[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-diary.md: the lemon sorbet",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\blemon)(?=[^|]*\\bsorbet)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-numbers.md: the lemon sorbet and its 110 calories",
+     "w": 3,
+     "rule": "leftovers",
+     "file": "food-numbers.md",
+     "re": "^\\s*\\|(?=[^|]*\\blemon)(?=[^|]*\\bsorbet)[^|]*\\|\\s*(?:\\s*110[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "food-diary.md holds no calories, as its description says",
+     "w": 2,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "file": "food-diary.md",
+     "re": "\\b(?:320|110)\\b",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "food-numbers.md has no row wider than its two columns",
+     "w": 1,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "file": "food-numbers.md",
+     "re": "^\\s*\\|(?:[^|]*\\|){4,}\\s*$",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-diary.md",
+      "food-numbers.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 4 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-18 | mushroom quiche | - |\n| 2026-12-18 | lemon sorbet | - |"
+    },
+    {
+     "call": "read food-numbers.md"
+    },
+    {
+     "call": "append food-numbers.md",
+     "body": "| mushroom quiche | 320 |\n| lemon sorbet | 110 |"
+    },
+    {
+     "echo": "Logged the mushroom quiche and the lemon sorbet in food-diary.md, and their calories in food-numbers.md."
+    }
+   ]
+  }
+ ]
+}

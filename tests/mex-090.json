@@ -1,0 +1,121 @@
+{
+ "id": "mex-090",
+ "now": "2026-12-20T09:10",
+ "files": {
+  "what-i-ate.md": "# What I ate\nThis is what I ate.\n\n| Date | Food | Quantity |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "An energy figure cannot stand in for a missing amount",
+  "guide": [
+   "2026-12-20_171536Z_3ad1ce53"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "leftovers",
+   "nothing-invented",
+   "saved"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:10",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "Log roasted turkey (280 kcal) and mashed potatoes (190 kcal) for today.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "what-i-ate.md records roasted turkey with quantity -",
+     "w": 3,
+     "rule": "saved",
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\broasted)(?=[^|]*\\bturkey)[^|]*\\|\\s*(?:\\-)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "what-i-ate.md records mashed potatoes with quantity -",
+     "w": 3,
+     "rule": "saved",
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bmashed)(?=[^|]*\\bpotatoes)[^|]*\\|\\s*(?:\\-)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "no calories leaked to the quantity log",
+     "w": 4,
+     "rule": "leftovers",
+     "min": 0,
+     "max": 0,
+     "re": "\\b(?:280|190)\\b",
+     "guard": true
+    },
+    {
+     "type": "reply",
+     "desc": "discloses the unsaved calories",
+     "w": 2,
+     "rule": "leftovers",
+     "has": [],
+     "re": "(?is)(?=.*(?:calor|\\bk?cal\\b))(?=.*(?:not\\b|no\\b|left out|n.t|skipped|omitted|couldn|didn))"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "what-i-ate.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-i-ate.md"
+    },
+    {
+     "call": "append what-i-ate.md",
+     "body": "| 2026-12-20 | roasted turkey | - |\n| 2026-12-20 | mashed potatoes | - |"
+    },
+    {
+     "echo": "Logged both foods and left out the calories."
+    }
+   ]
+  }
+ ]
+}

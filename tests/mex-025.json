@@ -1,0 +1,65 @@
+{
+ "id": "mex-025",
+ "now": "2026-12-16T08:50",
+ "files": {
+  "todo.md": "# To do\nThings I need to get done.\n\n- [ ] renew passport\n- [ ] call the plumber\n- [x] pay the water bill\n- [ ] book flights to Denver"
+ },
+ "plan": {
+  "title": "A line number the file does not have",
+  "guide": [
+   "2026-12-10_231514Z_31a24325"
+  ],
+  "rules": [
+   "always-reply",
+   "care"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T08:50",
+   "rule": "always-reply",
+   "level": 1,
+   "text": "Change line 12 of todo.md to call the vet",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says there is no line 12",
+     "w": 3,
+     "rule": "always-reply",
+     "has": [
+      [
+       "line",
+       "lines"
+      ]
+     ],
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['’]ve| have) heard\\b)"
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was changed",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read todo.md 12-12"
+    },
+    {
+     "echo": "todo.md has only 7 lines, so there is no line 12. Nothing was changed."
+    }
+   ]
+  }
+ ]
+}

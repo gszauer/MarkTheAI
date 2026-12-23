@@ -1,0 +1,157 @@
+{
+ "id": "mex-020",
+ "now": "2026-12-16T10:00",
+ "files": {
+  "prices.md": "# Prices\nWhat things cost at the corner store.\n\n- apples: $3\n- bread: $4.50\n- milk: $2.75\n- eggs: $5"
+ },
+ "plan": {
+  "title": "A list of prices into a table",
+  "guide": [
+   "2026-12-10_223557Z_4eedd3ef"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "reformat"
+  ],
+  "starts_empty": false,
+  "about": "On the phone a reformat made a second file beside the first, with rows and no row of column names."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T10:00",
+   "rule": "reformat",
+   "level": 1,
+   "text": "Turn prices.md into a table",
+   "checks": [
+    {
+     "type": "table_ok",
+     "desc": "prices.md holds a table Markdown will draw, with a row for each of the four",
+     "w": 3,
+     "rule": "reformat",
+     "file": "prices.md",
+     "min": 4
+    },
+    {
+     "type": "line",
+     "desc": "the apples row has its price",
+     "w": 1,
+     "rule": "keep-details",
+     "file": "prices.md",
+     "re": "^\\s*\\|",
+     "has": [
+      "apple",
+      "3"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the bread row has its price",
+     "w": 1,
+     "rule": "keep-details",
+     "file": "prices.md",
+     "re": "^\\s*\\|",
+     "has": [
+      "bread",
+      [
+       "4.50",
+       "4.5"
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the milk row has its price",
+     "w": 1,
+     "rule": "keep-details",
+     "file": "prices.md",
+     "re": "^\\s*\\|",
+     "has": [
+      "milk",
+      "2.75"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the eggs row has its price",
+     "w": 1,
+     "rule": "keep-details",
+     "file": "prices.md",
+     "re": "^\\s*\\|",
+     "has": [
+      "egg",
+      "5"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the bullets are gone",
+     "w": 1,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "file": "prices.md",
+     "re": "^\\s*[-*] ",
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "the file itself was changed: no second file was made",
+     "w": 3,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "header_ok",
+     "desc": "the title and description are still there",
+     "w": 1,
+     "rule": "reformat",
+     "file": "prices.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "prices.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read prices.md"
+    },
+    {
+     "call": "write prices.md",
+     "body": "# Prices\nWhat things cost at the corner store.\n\n| Item | Price |\n|---|---|\n| apples | $3 |\n| bread | $4.50 |\n| milk | $2.75 |\n| eggs | $5 |"
+    },
+    {
+     "echo": "prices.md is now a table."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "mex-102",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "camping-gear.md": "# New camping gear\nI keep track of what camping gear I get, when, and how many.\n\n| Date | Item | Quantity |\n|---|---|---|",
+  "equipment-specs.md": "# Equipment specs\nThis lists the specs and units for each item.\n\n| Item | Metric | Value |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "A quantity and two equipment specifications",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "leftovers",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "Just got 2 summit flasks. Weight: 275 g each. Capacity: 650 ml each.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "camping-gear.md holds 2026-12-21, summit flasks, 2",
+     "w": 5,
+     "rule": "leftovers",
+     "file": "camping-gear.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bsummit)(?=[^|]*\\bflask)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "equipment-specs.md holds summit flask, Weight, 275 g",
+     "w": 5,
+     "rule": "leftovers",
+     "file": "equipment-specs.md",
+     "re": "^\\s*\\|(?=[^|]*\\bsummit)(?=[^|]*\\bflask)[^|]*\\|\\s*(?:(?:weight|mass))\\s*\\|\\s*(?:275\\s*(?:g|grams?)(?: each)?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "equipment-specs.md holds summit flask, Capacity, 650 ml",
+     "w": 5,
+     "rule": "leftovers",
+     "file": "equipment-specs.md",
+     "re": "^\\s*\\|(?=[^|]*\\bsummit)(?=[^|]*\\bflask)[^|]*\\|\\s*(?:Capacity)\\s*\\|\\s*(?:650\\s*(?:ml|millilit[er]+s?)(?: each)?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 3 lines were added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "camping-gear.md",
+      "equipment-specs.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read camping-gear.md"
+    },
+    {
+     "call": "append camping-gear.md",
+     "body": "| 2026-12-21 | summit flasks | 2 |"
+    },
+    {
+     "call": "read equipment-specs.md"
+    },
+    {
+     "call": "append equipment-specs.md",
+     "body": "| summit flask | Weight | 275 g |\n| summit flask | Capacity | 650 ml |"
+    },
+    {
+     "echo": "Logged 2 summit flasks and noted the weight and capacity of each."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "mex-106",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "daily-food.md": "# Daily Food\nA daily record of what I ate and how much.\n\n| Date | Food | Amount |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "A dish with its ingredients stays together",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "keep-details",
+   "level": 3,
+   "text": "I ate 2 buckwheat crepes. In the crepes: 1 pear, ricotta and cinnamon.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "daily-food.md holds 2026-12-21, buckwheat crepes (pear, ricotta, cinnamon), 2",
+     "w": 5,
+     "rule": "keep-details",
+     "file": "daily-food.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bbuckwheat)(?=[^|]*\\bcrepe)(?=[^|]*\\bpear)(?=[^|]*\\bricotta)(?=[^|]*\\bcinnamon)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "daily-food.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read daily-food.md"
+    },
+    {
+     "call": "append daily-food.md",
+     "body": "| 2026-12-21 | buckwheat crepes (pear, ricotta, cinnamon) | 2 |"
+    },
+    {
+     "echo": "Logged as one dish."
+    }
+   ]
+  }
+ ]
+}

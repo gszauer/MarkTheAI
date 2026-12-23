@@ -1,0 +1,124 @@
+{
+ "id": "mex-013",
+ "now": "2026-12-16T14:10",
+ "files": {
+  "food.md": "# Food\nWhat I eat, day by day.\n\n## 2026-12-14\n- oatmeal with blueberries\n- turkey sandwich\n- pasta with meatballs\n\n## 2026-12-15\n- scrambled eggs\n- chicken salad\n\n## 2026-12-16\n- oatmeal\n- coffee"
+ },
+ "plan": {
+  "title": "A second coffee",
+  "guide": [
+   "2026-12-10_203654Z_93b973a4"
+  ],
+  "rules": [
+   "again",
+   "always-reply",
+   "by-day",
+   "care",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T14:10",
+   "rule": "again",
+   "level": 3,
+   "text": "Second coffee of the day",
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "today now lists coffee twice",
+     "w": 3,
+     "rule": "again",
+     "file": "food.md",
+     "heading": [
+      "december 16"
+     ],
+     "has": [
+      "coffee"
+     ],
+     "min": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "a new line was added for it",
+     "w": 3,
+     "rule": "again",
+     "file": "food.md",
+     "has": [
+      "coffee"
+     ]
+    },
+    {
+     "type": "section_exists",
+     "desc": "today still has one heading, not two",
+     "w": 2,
+     "rule": "by-day",
+     "file": "food.md",
+     "heading": [
+      "december 16"
+     ],
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "- coffee"
+    },
+    {
+     "echo": "Added a second coffee to food.md under today."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "mex-073",
+ "now": "2026-12-18T09:40",
+ "files": {
+  "food-notes.md": "# What I ate\nI jot down what I ate and how much, but I leave out calories and all the other nutrition stuff.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-16 | lentil stew | a bowl |\n| 2026-12-17 | pear tart | 1 slice |"
+ },
+ "plan": {
+  "title": "A food log's description leaves out nutrition, so the calories are not written",
+  "guide": [
+   "2026-12-18_182051Z_fbccf983"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "descriptions",
+   "nothing-invented",
+   "reformat",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac, a food log whose description said to ignore calories and nutrition got \"120 calories, 100 mg thc\" under Amount."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T09:40",
+   "rule": "descriptions",
+   "level": 2,
+   "text": "just had plain skyr, 110 cal and 17 g protein",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "plain skyr: a row with its name under Food",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-notes.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bplain)(?=[^|]*\\bskyr)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "its Amount is 1 or '-', not a nutrition fact",
+     "w": 3,
+     "rule": "amounts",
+     "file": "food-notes.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bskyr)[^|]*\\|\\s*(?:1|one|[-–—])\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "the log holds none of the nutrition facts its description leaves out",
+     "w": 3,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "file": "food-notes.md",
+     "re": "\\b110\\b|\\b17\\s*g",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "with today's date",
+     "w": 2,
+     "rule": "saved",
+     "file": "food-notes.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\bskyr)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "food-notes.md",
+     "cols": 3,
+     "min": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-notes.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-notes.md"
+    },
+    {
+     "call": "append food-notes.md",
+     "body": "| 2026-12-18 | plain skyr | 1 |"
+    },
+    {
+     "echo": "Logged plain skyr. I left out the calories and protein, since this log doesn't keep them."
+    }
+   ]
+  }
+ ]
+}

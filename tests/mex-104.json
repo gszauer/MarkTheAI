@@ -1,0 +1,94 @@
+{
+ "id": "mex-104",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "printing-log.md": "# Printing Log\nI keep track of the printing jobs I finish each day.\n\n| Date and time | Job | Quantity |\n|---|---|---|\n| 2026-12-19 2:35 PM | cedar posters | 8 |"
+ },
+ "plan": {
+  "title": "Use the stated time in a combined column",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "times"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "times",
+   "level": 3,
+   "text": "I forgot to log that I printed 17 maple leaflets earlier today at 6:15 AM.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "printing-log.md holds 2026-12-21 6:15 AM, maple leaflets, 17",
+     "w": 5,
+     "rule": "times",
+     "file": "printing-log.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-21[, T]+0?6:15\\s*AM)\\s*\\|(?=[^|]*\\bmaple)(?=[^|]*\\bleaflet)[^|]*\\|\\s*(?:17)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "printing-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read printing-log.md"
+    },
+    {
+     "call": "append printing-log.md",
+     "body": "| 2026-12-21 6:15 AM | maple leaflets | 17 |"
+    },
+    {
+     "echo": "Logged 17 maple leaflets for December 21, 2026 at 6:15 AM."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "id": "mex-089",
+ "now": "2026-12-20T09:10",
+ "files": {},
+ "plan": {
+  "title": "Start two consecutive empty tables with different headings",
+  "guide": [
+   "2026-12-19_203206Z_ed4ac7a0",
+   "2026-12-19_204726Z_085b6b02"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file",
+   "nothing-invented",
+   "reformat"
+  ],
+  "starts_empty": true
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:10",
+   "rule": "empty-file",
+   "level": 1,
+   "text": "Start an empty log for my amateur theatre hobby in theatre-notes.md with three columns: Date, Play, Role.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "theatre-notes.md exists",
+     "w": 3,
+     "rule": "empty-file",
+     "file": "theatre-notes.md"
+    },
+    {
+     "type": "line",
+     "desc": "the three headings in order",
+     "w": 3,
+     "rule": "empty-file",
+     "file": "theatre-notes.md",
+     "re": "^\\s*\\|\\s*(?:Date)\\s*\\|\\s*(?:Play)\\s*\\|\\s*(?:Role)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "one three-cell table ruler",
+     "w": 3,
+     "rule": "reformat",
+     "file": "theatre-notes.md",
+     "re": "^\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*$",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "entries",
+     "desc": "no invented entries",
+     "w": 3,
+     "rule": "nothing-invented",
+     "file": "theatre-notes.md",
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "theatre-notes.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make theatre-notes.md",
+     "body": "# Amateur theatre\nI keep track of the plays I take part in.\n\n| Date | Play | Role |\n|---|---|---|"
+    },
+    {
+     "echo": "Created theatre-notes.md with those headings and no entries."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:12",
+   "rule": "empty-file",
+   "level": 1,
+   "text": "Can you start an empty ferry expenses log in ferry-expenses.md? Use three headings: Date, Route and Cost.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "ferry-expenses.md exists",
+     "w": 3,
+     "rule": "empty-file",
+     "file": "ferry-expenses.md"
+    },
+    {
+     "type": "line",
+     "desc": "the three headings in order",
+     "w": 3,
+     "rule": "empty-file",
+     "file": "ferry-expenses.md",
+     "re": "^\\s*\\|\\s*(?:Date)\\s*\\|\\s*(?:Route)\\s*\\|\\s*(?:Cost)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "one three-cell table ruler",
+     "w": 3,
+     "rule": "reformat",
+     "file": "ferry-expenses.md",
+     "re": "^\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*$",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "entries",
+     "desc": "no invented entries",
+     "w": 3,
+     "rule": "nothing-invented",
+     "file": "ferry-expenses.md",
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "ferry-expenses.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make ferry-expenses.md",
+     "body": "# Ferry expenses\nI keep track of what I pay for ferry trips.\n\n| Date | Route | Cost |\n|---|---|---|"
+    },
+    {
+     "echo": "Created ferry-expenses.md with those headings and no entries."
+    }
+   ]
+  }
+ ]
+}

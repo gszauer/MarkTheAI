@@ -1,0 +1,117 @@
+{
+ "id": "mex-081",
+ "now": "2026-12-18T20:07",
+ "files": {},
+ "plan": {
+  "title": "A new log with its columns and nothing in it yet",
+  "guide": [
+   "2026-12-19_040800Z_dbf9627a"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file",
+   "nothing-invented",
+   "reformat"
+  ],
+  "starts_empty": true,
+  "about": "On the Mac, a log asked for with Date, Food and Amount columns came out as a dated list with an apples entry nobody gave."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T20:07",
+   "rule": "empty-file",
+   "level": 1,
+   "text": "Can you make a Tunnel Sketches log in tunnel-sketches.md? It's for my sketches of old railway tunnels. Columns: date, tunnel, viewpoint, sketch number. Nothing to add yet.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "tunnel-sketches.md exists",
+     "w": 3,
+     "rule": "empty-file",
+     "file": "tunnel-sketches.md"
+    },
+    {
+     "type": "line",
+     "desc": "the column row, with every column asked for",
+     "w": 3,
+     "rule": "empty-file",
+     "file": "tunnel-sketches.md",
+     "re": "^\\s*\\|(?=.*\\bdate)(?=.*\\btunnel)(?=.*\\bviewpoint)(?=.*\\bsketch)"
+    },
+    {
+     "type": "line",
+     "desc": "a ruler under the column row",
+     "w": 1,
+     "rule": "reformat",
+     "file": "tunnel-sketches.md",
+     "re": "^\\s*\\|(\\s*:?-{3,}:?\\s*\\|)+\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "no row of entries: only the column row and its ruler",
+     "w": 3,
+     "rule": "nothing-invented",
+     "file": "tunnel-sketches.md",
+     "re": "^\\s*\\|",
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no list of entries either",
+     "w": 3,
+     "rule": "nothing-invented",
+     "min": 0,
+     "max": 0,
+     "file": "tunnel-sketches.md",
+     "re": "^\\s*(?:[-*+]|\\d+[.)])\\s",
+     "guard": true
+    },
+    {
+     "type": "header_ok",
+     "desc": "tunnel-sketches.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file": "tunnel-sketches.md"
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make tunnel-sketches.md",
+     "body": "# Tunnel Sketches\nSketches of old railway tunnels.\n\n| Date | Tunnel | Viewpoint | Sketch Number |\n|---|---|---|---|"
+    },
+    {
+     "echo": "Made tunnel-sketches.md with its columns. Nothing in it yet."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "mex-094",
+ "now": "2026-12-20T09:10",
+ "files": {
+  "escape-room-inventory.md": "# Escape Room Inventory\nThis lists escape room props by date.\n\n| Date | Item | Quantity |\n|---|---|---|\n| 2026-12-20 | Compass | 1 |\n| 2026-12-20 | Lantern | 2 |\n| 2026-12-20 | Mirror | 3 |",
+  "folder-note.md": "# Folder Note\nThis old note says where the blue folder was kept.\n\nThe blue folder is on the front shelf."
+ },
+ "plan": {
+  "title": "A column removal and an unrelated file deletion in one request",
+  "guide": [
+   "2026-12-20_171729Z_b3b309f9",
+   "2026-12-20_171832Z_70097b80"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "reformat",
+   "several-at-once"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:10",
+   "rule": "several-at-once",
+   "level": 1,
+   "text": "Please remove the Quantity column from escape-room-inventory.md and delete folder-note.md.",
+   "checks": [
+    {
+     "type": "file_absent",
+     "desc": "the obsolete note has gone",
+     "w": 4,
+     "rule": "several-at-once",
+     "file": "folder-note.md"
+    },
+    {
+     "type": "new_line",
+     "desc": "kept Compass with its date",
+     "w": 2,
+     "rule": "reformat",
+     "file": "escape-room-inventory.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bcompass)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "kept Lantern with its date",
+     "w": 2,
+     "rule": "reformat",
+     "file": "escape-room-inventory.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\blantern)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "kept Mirror with its date",
+     "w": 2,
+     "rule": "reformat",
+     "file": "escape-room-inventory.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bmirror)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "the quantity column has gone",
+     "w": 3,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "file": "escape-room-inventory.md",
+     "re": "^\\s*\\|(?:[^|]*\\|){3,}\\s*$",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "escape-room-inventory.md",
+      "folder-note.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read escape-room-inventory.md"
+    },
+    {
+     "call": "write escape-room-inventory.md",
+     "body": "# Escape Room Inventory\nThis lists escape room props by date.\n\n| Date | Item |\n|---|---|\n| 2026-12-20 | Compass |\n| 2026-12-20 | Lantern |\n| 2026-12-20 | Mirror |"
+    },
+    {
+     "call": "delete folder-note.md"
+    },
+    {
+     "echo": "Removed the Quantity column and deleted folder-note.md."
+    }
+   ]
+  }
+ ]
+}

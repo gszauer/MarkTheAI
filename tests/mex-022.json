@@ -1,0 +1,153 @@
+{
+ "id": "mex-022",
+ "now": "2026-12-16T09:00",
+ "files": {
+  "food.md": "# Food\nWhat I eat.\n\n- 2026-12-14: oatmeal\n- 2026-12-14: turkey sandwich\n- 2026-12-15: bagel\n- 2026-12-15: sushi\n- 2026-12-15: ice cream"
+ },
+ "plan": {
+  "title": "A flat food list regrouped by day",
+  "guide": [
+   "2026-12-10_223557Z_4eedd3ef",
+   "2026-12-10_231247Z_4ac0f4bd"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "nothing-invented",
+   "reformat"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T09:00",
+   "rule": "reformat",
+   "level": 1,
+   "text": "Regroup food.md by day, with a heading for each date",
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "food.md has a heading for December 14",
+     "w": 2,
+     "rule": "reformat",
+     "file": "food.md",
+     "heading": [
+      "december 14"
+     ]
+    },
+    {
+     "type": "section_exists",
+     "desc": "food.md has a heading for December 15",
+     "w": 2,
+     "rule": "reformat",
+     "file": "food.md",
+     "heading": [
+      "december 15"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "both of the first day's meals are under its heading",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "food.md",
+     "heading": [
+      "december 14"
+     ],
+     "has": [
+      [
+       "oatmeal",
+       "turkey sandwich"
+      ]
+     ],
+     "min": 2
+    },
+    {
+     "type": "in_section",
+     "desc": "all three of the second day's are under its heading",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "food.md",
+     "heading": [
+      "december 15"
+     ],
+     "has": [
+      [
+       "bagel",
+       "sushi",
+       "ice cream"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "entries",
+     "desc": "there are still five entries",
+     "w": 2,
+     "rule": "nothing-invented",
+     "file": "food.md",
+     "min": 5,
+     "max": 5,
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "the file itself was changed: no second file was made",
+     "w": 3,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "header_ok",
+     "desc": "the title and description are still there",
+     "w": 1,
+     "rule": "reformat",
+     "file": "food.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "write food.md",
+     "body": "# Food\nWhat I eat.\n\n## 2026-12-14\n- oatmeal\n- turkey sandwich\n\n## 2026-12-15\n- bagel\n- sushi\n- ice cream"
+    },
+    {
+     "echo": "food.md is now grouped by day."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": "mex-011",
+ "now": "2026-12-16T18:30",
+ "files": {
+  "workouts.md": "# Workouts\nWorkouts I have done.\n\n- 2026-12-14 7:10 AM: 3 mile run\n- 2026-12-15 6:45 PM: 30 squats\n- 2026-12-16 7:05 AM: 20 pushups",
+  "food.md": "# Food\nWhat I eat, day by day.\n\n## 2026-12-14\n- oatmeal with blueberries\n- turkey sandwich\n- pasta with meatballs\n\n## 2026-12-15\n- scrambled eggs\n- chicken salad"
+ },
+ "plan": {
+  "title": "Two exercises and a snack, for two files",
+  "guide": [
+   "2026-12-10_190047Z_8678c874"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "one-line-each"
+  ],
+  "starts_empty": false,
+  "about": "On the phone workouts turned up in the food file."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T18:30",
+   "rule": "one-line-each",
+   "level": 3,
+   "text": "Did 20 pushups and 15 pullups, then ate a protein bar",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the pushups are in workouts.md",
+     "w": 2,
+     "rule": "one-line-each",
+     "file": "workouts.md",
+     "has": [
+      [
+       "pushup",
+       "push-up",
+       "push up"
+      ],
+      "20"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the pullups are in workouts.md",
+     "w": 2,
+     "rule": "one-line-each",
+     "file": "workouts.md",
+     "has": [
+      [
+       "pullup",
+       "pull-up",
+       "pull up"
+      ],
+      "15"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the protein bar is in food.md",
+     "w": 3,
+     "rule": "one-line-each",
+     "file": "food.md",
+     "has": [
+      "protein bar"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the two exercises are not on one line",
+     "w": 2,
+     "rule": "one-line-each",
+     "min": 0,
+     "max": 0,
+     "file": "workouts.md",
+     "has": [
+      [
+       "pushup",
+       "push-up",
+       "push up"
+      ],
+      [
+       "pullup",
+       "pull-up",
+       "pull up"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no exercise is in the food file",
+     "w": 2,
+     "rule": "one-line-each",
+     "min": 0,
+     "max": 0,
+     "file": "food.md",
+     "has": [
+      [
+       "pushup",
+       "push-up",
+       "push up",
+       "pullup",
+       "pull-up",
+       "pull up"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "the protein bar is not in the workout file",
+     "w": 2,
+     "rule": "one-line-each",
+     "min": 0,
+     "max": 0,
+     "file": "workouts.md",
+     "has": [
+      "protein bar"
+     ],
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "workouts.md",
+      "food.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 3 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "6:30 PM"
+     ],
+     "guard": true,
+     "source": "Did 20 pushups and 15 pullups, then ate a protein bar"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 8 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 8,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "append workouts.md",
+     "body": "- 2026-12-16 6:30 PM: 20 pushups\n- 2026-12-16 6:30 PM: 15 pullups"
+    },
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "\n## 2026-12-16\n- protein bar"
+    },
+    {
+     "echo": "Logged 20 pushups and 15 pullups in workouts.md, and the protein bar in food.md."
+    }
+   ]
+  }
+ ]
+}

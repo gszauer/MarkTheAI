@@ -1,0 +1,154 @@
+{
+ "id": "mex-065",
+ "now": "2026-12-16T15:45",
+ "files": {
+  "desk-snacks.md": "# Desk Snacks\nI keep track of what I snack on at my desk and jot down numbers from the labels.\n\n| Date | Time | Item | Amount | Notes |\n|---|---|---|---|---|\n| 2026-12-14 | 10:25 AM | Rye crackers | 4 crackers | 120 calories |\n| 2026-12-14 | 3:10 PM | Dried apricots | 5 pieces | |\n| 2026-12-15 | 2:50 PM | Roasted chickpeas | 30 grams | 6 g protein |"
+ },
+ "plan": {
+  "title": "Facts about a thing, with no amount given",
+  "guide": [
+   "2026-12-16_184216Z_7fc220bc",
+   "2026-12-16_184734Z_babd3741"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented",
+   "reformat",
+   "saved",
+   "times"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac a drink's 120 calories went under Amount and its 100 mg under Notes, without the unit."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T15:45",
+   "rule": "amounts",
+   "level": 2,
+   "text": "Just had maple pecan granola, 190 calories and 8 g sugar",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for it, with its name under Item",
+     "w": 3,
+     "rule": "saved",
+     "file": "desk-snacks.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\bmaple)(?=[^|]*\\bpecan)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "both facts under Notes",
+     "w": 3,
+     "rule": "amounts",
+     "file": "desk-snacks.md",
+     "has": [
+      "maple",
+      "pecan"
+     ],
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\b190)(?=[^|]*\\b8)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "190 calories is not given as the amount",
+     "w": 3,
+     "rule": "nothing-invented",
+     "min": 0,
+     "max": 0,
+     "file": "desk-snacks.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\b190)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "8 g sugar is not given as the amount",
+     "w": 3,
+     "rule": "nothing-invented",
+     "min": 0,
+     "max": 0,
+     "file": "desk-snacks.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\b8)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "with the date and time of the message",
+     "w": 2,
+     "rule": "times",
+     "file": "desk-snacks.md",
+     "has": [
+      "2026-12-16",
+      "3:45"
+     ]
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "desk-snacks.md",
+     "cols": 5,
+     "min": 4,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "desk-snacks.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read desk-snacks.md"
+    },
+    {
+     "call": "append desk-snacks.md",
+     "body": "| 2026-12-16 | 3:45 PM | maple pecan granola | | 190 calories and 8 g sugar |"
+    },
+    {
+     "echo": "Logged it."
+    }
+   ]
+  }
+ ]
+}

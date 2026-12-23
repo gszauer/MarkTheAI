@@ -1,0 +1,102 @@
+{
+ "id": "mex-110",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "food-diary.md": "# Food diary\nA record of what I ate and how much.\n\n| Date | Food | Amount |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "Keep both serving words in a mixed entry",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "amounts",
+   "level": 3,
+   "text": "A handful of dried mulberries and 3 wedges of cantaloupe.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md holds 2026-12-21, dried mulberries, 1 handful",
+     "w": 5,
+     "rule": "amounts",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bdried)(?=[^|]*\\bmulberr)[^|]*\\|\\s*(?:(?:(?:a|1|one) )?handful)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-diary.md holds 2026-12-21, cantaloupe, 3 wedges",
+     "w": 5,
+     "rule": "amounts",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bcantaloupe)[^|]*\\|\\s*(?:3\\ wedges)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-21 | dried mulberries | 1 handful |\n| 2026-12-21 | cantaloupe | 3 wedges |"
+    },
+    {
+     "echo": "Logged both in your food diary."
+    }
+   ]
+  }
+ ]
+}

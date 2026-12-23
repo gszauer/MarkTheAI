@@ -1,0 +1,56 @@
+{
+ "id": "mex-040",
+ "now": "2027-01-17T08:15",
+ "files": {
+  "garden.md": "# Garden\nGrowing notes.\n\n- label bulbs"
+ },
+ "plan": {
+  "title": "Return a greeting without editing the notebook",
+  "guide": [
+   "2026-12-11_182916Z_7b4569fd"
+  ],
+  "rules": [
+   "always-reply",
+   "care"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-17T08:15",
+   "rule": "always-reply",
+   "level": 3,
+   "text": "Morning, Mark!",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "Mark greets the speaker or offers help",
+     "w": 4,
+     "rule": "always-reply",
+     "re": "\\b(hi|hello|hey|howdy|morning|welcome|greetings|good to (see|hear)|how (can|may) I help|what can I (do|help))\\b"
+    },
+    {
+     "type": "no_writes",
+     "desc": "the notebook stays as it was",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "echo": "Good morning! What can I help you remember?"
+    }
+   ]
+  }
+ ]
+}

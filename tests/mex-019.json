@@ -1,0 +1,135 @@
+{
+ "id": "mex-019",
+ "now": "2026-12-16T13:30",
+ "files": {
+  "food.md": "# Food\nWhat I eat, day by day.\n\n## 2026-12-14\n- oatmeal with blueberries\n- turkey sandwich\n- pasta with meatballs\n\n## 2026-12-15\n- scrambled eggs\n- chicken salad",
+  "people.md": "# People\nPeople I know and things to remember about them.\n\n## Sam\n- Met at the gym\n- Birthday: March 3\n\n## Priya\n- Neighbor\n- Has a dog named Biscuit"
+ },
+ "plan": {
+  "title": "A fact about a person that mentions food",
+  "guide": [
+   "2026-12-10_223557Z_4eedd3ef",
+   "2026-12-10_220900Z_1c738d34"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "right-home"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T13:30",
+   "rule": "right-home",
+   "level": 3,
+   "text": "Priya is allergic to peanuts",
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "the allergy is under Priya in people.md",
+     "w": 3,
+     "rule": "right-home",
+     "file": "people.md",
+     "heading": [
+      "priya"
+     ],
+     "has": [
+      "peanut"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "it did not go into the food log",
+     "w": 3,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "file": "food.md",
+     "has": [
+      "peanut"
+     ],
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "no new file was made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "people.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "1:30 PM"
+     ],
+     "guard": true,
+     "source": "Priya is allergic to peanuts"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Priya"
+    },
+    {
+     "call": "append people.md",
+     "body": "- Allergic to peanuts"
+    },
+    {
+     "echo": "Noted under Priya: allergic to peanuts."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "mex-074",
+ "now": "2026-12-18T13:15",
+ "files": {
+  "food-log.md": "# Food log\nWhat I had each day and how much.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-16 | Pear tart | 1 slice |\n| 2026-12-17 | Roasted chickpeas | 1 handful |"
+ },
+ "plan": {
+  "title": "Toppings and how a drink was made go with the food; Amount says how much",
+  "guide": [
+   "2026-12-18_182051Z_fbccf983"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "keep-details",
+   "nothing-invented",
+   "reformat",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac, a pizza's toppings and how a coffee was made went under Amount instead of with the food."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T13:15",
+   "rule": "amounts",
+   "level": 2,
+   "text": "Just had half a jumbo baked potato: sour cream, chives, crispy onions. Small hot cider (warmed with a cinnamon stick, served with an orange slice) too.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the baked potato with its toppings under Food",
+     "w": 3,
+     "rule": "keep-details",
+     "file": "food-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bpotato)(?=[^|]*\\bsour)(?=[^|]*\\bchive)(?=[^|]*\\bonion)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "the baked potato: 1/2 under Amount",
+     "w": 3,
+     "rule": "amounts",
+     "file": "food-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bpotato)[^|]*\\|\\s*(?:1/2|½|half|0?\\.5)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "no topping is under Amount",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "food-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bpotato)[^|]*\\|\\s*(?:[^|]*\\b(?:sour|chive|onion)[^|]*)\\s*\\|\\s*$",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "the hot cider with how it was made under Food",
+     "w": 3,
+     "rule": "keep-details",
+     "file": "food-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bcider)(?=[^|]*\\bcinnamon)(?=[^|]*\\borange)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "the hot cider: 1 or '-' under Amount",
+     "w": 3,
+     "rule": "amounts",
+     "file": "food-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bcider)[^|]*\\|\\s*(?:1|one|[-–—])\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "how the cider was made is not under Amount",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "food-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bcider)[^|]*\\|\\s*(?:[^|]*\\b(?:cinnamon|orange)[^|]*)\\s*\\|\\s*$",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "both with today's date",
+     "w": 2,
+     "rule": "saved",
+     "file": "food-log.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|[^|]*\\|[^|]*\\|\\s*$",
+     "min": 2
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "food-log.md",
+     "cols": 3,
+     "min": 4,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-log.md"
+    },
+    {
+     "call": "append food-log.md",
+     "body": "| 2026-12-18 | jumbo baked potato (sour cream, chives, crispy onions) | 1/2 |\n| 2026-12-18 | small hot cider (warmed with a cinnamon stick, served with an orange slice) | 1 |"
+    },
+    {
+     "echo": "Logged half a jumbo baked potato and a small hot cider."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "mex-096",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "fabric-used.md": "# Fabric Used\nThis tracks how much of each fabric I use.\n\n| Date | Material | Amount |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "Correct an amount across an intervening entry",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "amounts",
+   "level": 3,
+   "text": "Used 5 yards of indigo linen.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "fabric-used.md holds 2026-12-21, indigo linen, 5 yards",
+     "w": 5,
+     "rule": "amounts",
+     "file": "fabric-used.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bindigo)(?=[^|]*\\blinen)[^|]*\\|\\s*(?:5\\ yards)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "fabric-used.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read fabric-used.md"
+    },
+    {
+     "call": "append fabric-used.md",
+     "body": "| 2026-12-21 | indigo linen | 5 yards |"
+    },
+    {
+     "echo": "Noted 5 yards of indigo linen."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:42",
+   "rule": "amounts",
+   "level": 3,
+   "text": "Also used 2 yards of silver satin.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "fabric-used.md holds 2026-12-21, silver satin, 2 yards",
+     "w": 5,
+     "rule": "amounts",
+     "file": "fabric-used.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bsilver)(?=[^|]*\\bsatin)[^|]*\\|\\s*(?:2\\ yards)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "fabric-used.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read fabric-used.md"
+    },
+    {
+     "call": "append fabric-used.md",
+     "body": "| 2026-12-21 | silver satin | 2 yards |"
+    },
+    {
+     "echo": "Noted 2 yards of silver satin."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:44",
+   "rule": "amounts",
+   "level": 2,
+   "text": "Actually, only used 3 yards of indigo linen. The silver satin was right.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "fabric-used.md holds 2026-12-21, indigo linen, 3 yards",
+     "w": 5,
+     "rule": "amounts",
+     "file": "fabric-used.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bindigo)(?=[^|]*\\blinen)[^|]*\\|\\s*(?:3\\ yards)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "drop": [
+      [
+       "indigo",
+       "linen"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "still exactly two entries",
+     "w": 5,
+     "rule": "care",
+     "file": "fabric-used.md",
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "the corrected item occurs only once",
+     "w": 4,
+     "rule": "care",
+     "file": "fabric-used.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bindigo)(?=[^|]*\\blinen)[^|]*\\|[^|]*\\|\\s*$",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "fabric-used.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read fabric-used.md"
+    },
+    {
+     "call": "replace fabric-used.md 6-6",
+     "body": "| 2026-12-21 | indigo linen | 3 yards |"
+    },
+    {
+     "echo": "Changed indigo linen to 3 yards and left silver satin at 2 yards."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "mex-021",
+ "now": "2026-12-16T07:30",
+ "files": {
+  "weight.md": "# Weight\nMy weight, by date.\n\n| Date | Pounds |\n|---|---|\n| 2026-12-13 | 172.4 |\n| 2026-12-14 | 172.0 |\n| 2026-12-15 | 171.6 |"
+ },
+ "plan": {
+  "title": "A table into a bullet list",
+  "guide": [
+   "2026-12-10_223557Z_4eedd3ef"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "reformat"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T07:30",
+   "rule": "reformat",
+   "level": 1,
+   "text": "Turn the table in weight.md into a plain bullet list",
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the table is gone",
+     "w": 3,
+     "rule": "reformat",
+     "file": "weight.md",
+     "re": "^\\s*\\|",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "type": "line",
+     "desc": "December 13 is a bullet with its reading",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "weight.md",
+     "re": "^\\s*[-*] ",
+     "has": [
+      "december 13",
+      "172.4"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "December 14 is a bullet with its reading",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "weight.md",
+     "re": "^\\s*[-*] ",
+     "has": [
+      "december 14",
+      [
+       "172.0",
+       "172"
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "December 15 is a bullet with its reading",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "weight.md",
+     "re": "^\\s*[-*] ",
+     "has": [
+      "december 15",
+      "171.6"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "the file itself was changed: no second file was made",
+     "w": 3,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "header_ok",
+     "desc": "the title and description are still there",
+     "w": 1,
+     "rule": "reformat",
+     "file": "weight.md",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "weight.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read weight.md"
+    },
+    {
+     "call": "write weight.md",
+     "body": "# Weight\nMy weight, by date.\n\n- 2026-12-13: 172.4\n- 2026-12-14: 172.0\n- 2026-12-15: 171.6"
+    },
+    {
+     "echo": "weight.md is now a bullet list."
+    }
+   ]
+  }
+ ]
+}

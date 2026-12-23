@@ -1,0 +1,94 @@
+{
+ "id": "mex-107",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "completed-crafts.md": "# Completed crafts\nI keep track of the crafts I finish and how many I make.\n\n| Date | Project | Quantity |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "Kit contents stay with the finished project",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "keep-details",
+   "level": 3,
+   "text": "Made 3 lantern kits. Each kit has 1 wick, vellum and copper wire.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "completed-crafts.md holds 2026-12-21, lantern kits (wick, vellum, copper wire), 3",
+     "w": 5,
+     "rule": "keep-details",
+     "file": "completed-crafts.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\blantern)(?=[^|]*\\bkit)(?=[^|]*\\bwick)(?=[^|]*\\bvellum)(?=[^|]*\\bcopper)(?=[^|]*\\bwire)[^|]*\\|\\s*(?:3)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "completed-crafts.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read completed-crafts.md"
+    },
+    {
+     "call": "append completed-crafts.md",
+     "body": "| 2026-12-21 | lantern kits (wick, vellum, copper wire) | 3 |"
+    },
+    {
+     "echo": "Logged 3 lantern kits as completed."
+    }
+   ]
+  }
+ ]
+}

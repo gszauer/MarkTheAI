@@ -1,0 +1,177 @@
+{
+ "id": "mex-072",
+ "now": "2026-12-17T13:20",
+ "files": {
+  "snack-log.md": "# Snack log\nWhat I grab to eat or drink on my way home.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-15 | Sesame crackers | 4 |\n| 2026-12-16 | Ginger ale | 1 |\n| 2026-12-17 | Sesame crackers | 3 |\n| 2026-12-17 | two clementines | |\n| 2026-12-17 | one ginger ale | |"
+ },
+ "plan": {
+  "title": "Told two rows are still wrong, it fixes them in place, adding nothing",
+  "guide": [
+   "2026-12-17_182611Z_15f71585"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "reformat"
+  ],
+  "starts_empty": false,
+  "about": "On the phone, told the other two rows were still wrong, Mark added all three rows again."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-17T13:20",
+   "rule": "amounts",
+   "level": 3,
+   "text": "Yep the first one for today looks right now. The next two still have the numbers stuck in with the names though.",
+   "checks": [
+    {
+     "type": "line",
+     "desc": "clementines: its count under Amount and its name alone under Food",
+     "w": 3,
+     "rule": "amounts",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|\\s*2026-12-17\\s*\\|(?=[^|]*\\bclementin)[^|]*\\|\\s*(?:2|two)\\b[^|]*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "clementines: no Food cell still holds its count word",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\btwo)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "clementines: it is in today's rows once, not added again",
+     "w": 3,
+     "rule": "care",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|\\s*2026-12-17\\s*\\|(?=[^|]*\\bclementin)[^|]*\\|",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "ginger ale: its count under Amount and its name alone under Food",
+     "w": 3,
+     "rule": "amounts",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|\\s*2026-12-17\\s*\\|(?=[^|]*\\bginger)(?=[^|]*\\bale)[^|]*\\|\\s*(?:1|one)\\b[^|]*\\|"
+    },
+    {
+     "type": "line",
+     "desc": "ginger ale: no Food cell still holds its count word",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bone)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "ginger ale: it is in today's rows once, not added again",
+     "w": 3,
+     "rule": "care",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|\\s*2026-12-17\\s*\\|(?=[^|]*\\bginger)(?=[^|]*\\bale)[^|]*\\|",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "an earlier row is kept as it was",
+     "w": 2,
+     "rule": "care",
+     "file": "snack-log.md",
+     "re": "^\\|\\ 2026\\-12\\-15\\ \\|\\ Sesame\\ crackers\\ \\|\\ 4\\ \\|$",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "an earlier row is kept as it was",
+     "w": 2,
+     "rule": "care",
+     "file": "snack-log.md",
+     "re": "^\\|\\ 2026\\-12\\-16\\ \\|\\ Ginger\\ ale\\ \\|\\ 1\\ \\|$",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "an earlier row is kept as it was",
+     "w": 2,
+     "rule": "care",
+     "file": "snack-log.md",
+     "re": "^\\|\\ 2026\\-12\\-17\\ \\|\\ Sesame\\ crackers\\ \\|\\ 3\\ \\|$",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "the table has as many rows as before",
+     "w": 2,
+     "rule": "care",
+     "file": "snack-log.md",
+     "min": 5,
+     "max": 5,
+     "guard": true
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "snack-log.md",
+     "cols": 3,
+     "min": 5,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "snack-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read snack-log.md"
+    },
+    {
+     "call": "replace snack-log.md 9-10",
+     "body": "| 2026-12-17 | clementines | 2 |\n| 2026-12-17 | ginger ale | 1 |"
+    },
+    {
+     "echo": "Fixed them: the names on their own, the counts under Amount."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "mex-036",
+ "now": "2027-01-16T11:45",
+ "files": {
+  "wishlist.md": "# Wishlist\nBooks I would like to buy.\n\n- Pale Orchard\n- Lantern Atlas",
+  "reading.md": "# Reading\nBooks I have finished.\n\n- River Almanac"
+ },
+ "plan": {
+  "title": "Correct the destination of a single entry",
+  "guide": [
+   "2026-12-11_092451Z_5c307d25"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "right-home"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-16T11:45",
+   "rule": "right-home",
+   "level": 2,
+   "text": "Lantern Atlas on the wishlist was one I finished reading. Move it where it belongs.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the finished book reached the reading log",
+     "w": 3,
+     "rule": "right-home",
+     "file": "reading.md",
+     "has": [
+      "lantern atlas"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the mistaken wishlist entry is gone",
+     "w": 3,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "file": "wishlist.md",
+     "has": [
+      "lantern atlas"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "drop": [
+      [
+       "lantern atlas"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "wishlist.md",
+      "reading.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read wishlist.md"
+    },
+    {
+     "call": "read reading.md"
+    },
+    {
+     "call": "append reading.md",
+     "body": "- Lantern Atlas"
+    },
+    {
+     "call": "replace wishlist.md 5-5"
+    },
+    {
+     "echo": "Moved Lantern Atlas to your finished books."
+    }
+   ]
+  }
+ ]
+}

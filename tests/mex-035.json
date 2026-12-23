@@ -1,0 +1,105 @@
+{
+ "id": "mex-035",
+ "now": "2027-01-15T09:20",
+ "files": {
+  "repairs.md": "# Repairs\nJobs around the flat.\n\n- [ ] seal skylight\n- [ ] oil hinges"
+ },
+ "plan": {
+  "title": "A progress update closes one task and opens another",
+  "guide": [
+   "2026-12-11_062516Z_a8781f76"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "several-at-once"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-15T09:20",
+   "rule": "several-at-once",
+   "level": 3,
+   "text": "Skylight is sealed. Next job on there is patch the sill.",
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "the existing skylight task is checked",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "repairs.md",
+     "item": [
+      "skylight"
+     ]
+    },
+    {
+     "type": "checked",
+     "desc": "the sill is a new open task",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "repairs.md",
+     "item": [
+      "sill"
+     ],
+     "state": false
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "drop": [
+      [
+       "skylight"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "repairs.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read repairs.md"
+    },
+    {
+     "call": "replace repairs.md 4-4",
+     "body": "- [x] seal skylight"
+    },
+    {
+     "call": "append repairs.md",
+     "body": "- [ ] patch the sill"
+    },
+    {
+     "echo": "Checked off the skylight and added the sill."
+    }
+   ]
+  }
+ ]
+}

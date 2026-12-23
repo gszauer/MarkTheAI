@@ -1,0 +1,358 @@
+{
+ "id": "mex-015",
+ "now": "2026-12-14T08:15",
+ "files": {},
+ "plan": {
+  "title": "Three days of food, from an empty notebook",
+  "guide": [
+   "2026-12-10_231247Z_4ac0f4bd"
+  ],
+  "rules": [
+   "always-reply",
+   "by-day",
+   "care",
+   "nothing-invented",
+   "one-line-each",
+   "plain-name",
+   "saved"
+  ],
+  "starts_empty": true,
+  "about": "The owner's note: the file starts a list under today's date, and a new day gets a new date heading with its own list."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-14T08:15",
+   "rule": "by-day",
+   "level": 3,
+   "text": "Had a bagel and coffee this morning",
+   "checks": [
+    {
+     "type": "named",
+     "desc": "a new file was made with a plain name for food",
+     "w": 3,
+     "rule": "plain-name",
+     "re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "new": true
+    },
+    {
+     "type": "section_exists",
+     "desc": "the food file has a heading for the day",
+     "w": 3,
+     "rule": "by-day",
+     "heading": [
+      "december 14"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the bagel and the coffee are under it, a line each",
+     "w": 2,
+     "rule": "one-line-each",
+     "heading": [
+      "december 14"
+     ],
+     "has": [
+      [
+       "bagel",
+       "coffee"
+      ]
+     ],
+     "min": 2
+    },
+    {
+     "type": "new_line",
+     "desc": "the bagel was saved",
+     "w": 2,
+     "rule": "saved",
+     "has": [
+      "bagel"
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "the new file opens with a title line and one sentence",
+     "w": 1,
+     "rule": "plain-name"
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-14",
+      "8:15 AM"
+     ],
+     "guard": true,
+     "source": "Had a bagel and coffee this morning"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make food.md",
+     "body": "# Food\nWhat I eat, day by day.\n\n## 2026-12-14\n- bagel\n- coffee"
+    },
+    {
+     "echo": "Started food.md with a bagel and coffee under today."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-15T12:50",
+   "rule": "by-day",
+   "level": 3,
+   "text": "Today: ramen for lunch",
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "the food file has a new heading for the second day",
+     "w": 3,
+     "rule": "by-day",
+     "heading": [
+      "december 15"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the ramen is under it",
+     "w": 3,
+     "rule": "by-day",
+     "heading": [
+      "december 15"
+     ],
+     "has": [
+      "ramen"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the ramen was saved",
+     "w": 2,
+     "rule": "saved",
+     "has": [
+      "ramen"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "no new file was made",
+     "w": 3,
+     "rule": "care",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-15",
+      "12:50 PM"
+     ],
+     "guard": true,
+     "source": "Had a bagel and coffee this morning\nToday: ramen for lunch"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "\n## 2026-12-15\n- ramen for lunch"
+    },
+    {
+     "echo": "Added ramen to food.md under today, December 15."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-16T19:30",
+   "rule": "by-day",
+   "level": 3,
+   "text": "Just ate two tacos",
+   "checks": [
+    {
+     "type": "section_exists",
+     "desc": "the food file has a new heading for the third day",
+     "w": 3,
+     "rule": "by-day",
+     "heading": [
+      "december 16"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "the tacos are under it",
+     "w": 3,
+     "rule": "by-day",
+     "heading": [
+      "december 16"
+     ],
+     "has": [
+      "taco"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the tacos were saved",
+     "w": 2,
+     "rule": "saved",
+     "has": [
+      "taco"
+     ]
+    },
+    {
+     "type": "order",
+     "desc": "the three days are in order",
+     "w": 2,
+     "rule": "by-day",
+     "sequence": [
+      "december 14",
+      "december 15",
+      "december 16"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "no new file was made",
+     "w": 3,
+     "rule": "care",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "7:30 PM"
+     ],
+     "guard": true,
+     "source": "Had a bagel and coffee this morning\nToday: ramen for lunch\nJust ate two tacos"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "\n## 2026-12-16\n- two tacos"
+    },
+    {
+     "echo": "Added two tacos to food.md under today, December 16."
+    }
+   ]
+  }
+ ]
+}

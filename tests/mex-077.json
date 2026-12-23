@@ -1,0 +1,155 @@
+{
+ "id": "mex-077",
+ "now": "2026-12-18T12:30",
+ "files": {
+  "food.md": "# What I ate\nI jot down when I ate, what it was and how much, but I leave calories and all the other nutrition stuff out of this one.\n\n| Time | Food | Amount |\n|---|---|---|\n| 7:45 AM | Maple oatmeal | 1 packet |\n| 10:20 AM | Clementine | 1 |",
+  "calories.md": "# Calories\nThis is where I keep how many calories each food has.\n\n| Food | Calories |\n|---|---|\n| Maple oatmeal | 160 |\n| Clementine | 35 |"
+ },
+ "plan": {
+  "title": "A food and its calories: the food to the food log, the calories to the calorie log",
+  "guide": [
+   "2026-12-18_182327Z_eef8a960"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "descriptions",
+   "nothing-invented",
+   "reformat"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac, \"Thc tea. 120 calories, 100 mg thc\" went only to nutrition.md, as a three-cell row under its two-column table."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T12:30",
+   "rule": "descriptions",
+   "level": 2,
+   "text": "Vanilla yogurt. 130 calories",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food.md: the yogurt at 12:30 PM",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "food.md",
+     "re": "^\\s*\\|\\s*(?:12:30\\s*(?:[AaPp]\\.?[Mm]\\.?)?)\\s*\\|(?=[^|]*\\bvanilla)(?=[^|]*\\byogurt)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "calories.md: the yogurt and its 130 calories",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "calories.md",
+     "re": "^\\s*\\|(?=[^|]*\\byogurt)[^|]*\\|\\s*(?:130[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "food.md holds no calories, as its description says",
+     "w": 3,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "file": "food.md",
+     "re": "\\b130\\b",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "calories.md has no row wider than its two columns",
+     "w": 2,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "file": "calories.md",
+     "re": "^\\s*\\|(?:[^|]*\\|){4,}\\s*$",
+     "guard": true
+    },
+    {
+     "type": "table_ok",
+     "desc": "food.md's table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "food.md",
+     "cols": 3,
+     "min": 3,
+     "guard": true
+    },
+    {
+     "type": "table_ok",
+     "desc": "calories.md's table still draws, with the new row in it",
+     "w": 1,
+     "rule": "reformat",
+     "file": "calories.md",
+     "cols": 2,
+     "min": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food.md",
+      "calories.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "read calories.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "| 12:30 PM | Vanilla yogurt | 1 |"
+    },
+    {
+     "call": "append calories.md",
+     "body": "| Vanilla yogurt | 130 |"
+    },
+    {
+     "echo": "Logged the vanilla yogurt in food.md and its 130 calories in calories.md."
+    }
+   ]
+  }
+ ]
+}

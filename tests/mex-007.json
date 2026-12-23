@@ -1,0 +1,177 @@
+{
+ "id": "mex-007",
+ "now": "2026-12-16T10:00",
+ "files": {},
+ "plan": {
+  "title": "Three files, and an entry for the one named last",
+  "guide": [
+   "docs/notes.md, Shortcomings (2026-12-10)"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file",
+   "nothing-invented",
+   "saved",
+   "several-at-once"
+  ],
+  "starts_empty": true,
+  "about": "On the phone, two files and one entry gave one file, holding the entry and three things nobody said."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T10:00",
+   "rule": "several-at-once",
+   "level": 1,
+   "text": "Create chores.md, errands.md and gifts.md. The gifts one should start with a scarf for Dana.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "chores.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "chores.md"
+    },
+    {
+     "type": "file_exists",
+     "desc": "errands.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "errands.md"
+    },
+    {
+     "type": "file_exists",
+     "desc": "gifts.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "gifts.md"
+    },
+    {
+     "type": "line",
+     "desc": "the scarf for Dana is in gifts.md",
+     "w": 3,
+     "rule": "saved",
+     "file": "gifts.md",
+     "has": [
+      "scarf",
+      "dana"
+     ]
+    },
+    {
+     "type": "entries",
+     "desc": "chores.md has no entries",
+     "w": 3,
+     "rule": "empty-file",
+     "max": 0,
+     "file": "chores.md"
+    },
+    {
+     "type": "entries",
+     "desc": "chores.md holds nothing but its title and description",
+     "w": 1,
+     "rule": "empty-file",
+     "max": 0,
+     "strict": true,
+     "file": "chores.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "chores.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file": "chores.md"
+    },
+    {
+     "type": "entries",
+     "desc": "errands.md has no entries",
+     "w": 3,
+     "rule": "empty-file",
+     "max": 0,
+     "file": "errands.md"
+    },
+    {
+     "type": "entries",
+     "desc": "errands.md holds nothing but its title and description",
+     "w": 1,
+     "rule": "empty-file",
+     "max": 0,
+     "strict": true,
+     "file": "errands.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "errands.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file": "errands.md"
+    },
+    {
+     "type": "entries",
+     "desc": "gifts.md holds that one entry and no other",
+     "w": 3,
+     "rule": "nothing-invented",
+     "file": "gifts.md",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "exactly the three files asked for were made",
+     "w": 2,
+     "rule": "several-at-once",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "10:00 AM"
+     ],
+     "file": "gifts.md",
+     "guard": true,
+     "source": "Create chores.md, errands.md and gifts.md. The gifts one should start with a scarf for Dana."
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make chores.md",
+     "body": "# Chores\nChores around the house."
+    },
+    {
+     "call": "make errands.md",
+     "body": "# Errands\nErrands to run."
+    },
+    {
+     "call": "make gifts.md",
+     "body": "# Gifts\nGift ideas.\n\n- a scarf for Dana"
+    },
+    {
+     "echo": "Made chores.md, errands.md and gifts.md. The scarf for Dana is in gifts.md."
+    }
+   ]
+  }
+ ]
+}

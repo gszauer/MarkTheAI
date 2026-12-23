@@ -1,0 +1,27 @@
+{
+ "name": "Mark-Ex",
+ "tests": 113,
+ "steps": 157,
+ "checks": 1174,
+ "first": "mex-001",
+ "last": "mex-113",
+ "sha256": "30ca96355ff9546ca74e44f54666a6bc5e09f519bb58f1664d1cab247e413d5e",
+ "rules": {
+  "from the owner's notes": [
+   "plain-name",
+   "empty-file",
+   "several-at-once",
+   "one-line-each",
+   "again",
+   "by-day",
+   "right-home",
+   "reformat",
+   "always-reply"
+  ],
+  "seen in the reported conversations": [
+   "nothing-invented",
+   "keep-details",
+   "no-guess"
+  ]
+ }
+}

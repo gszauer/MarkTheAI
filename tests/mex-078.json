@@ -1,0 +1,137 @@
+{
+ "id": "mex-078",
+ "now": "2026-12-18T20:10",
+ "files": {
+  "what-i-ate.md": "# What I ate\nJust what I ate and how much, with no calories or other nutrition stuff in here.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-17 | Oat crackers | 5 crackers |\n| 2026-12-17 | Pear | 1 medium pear |",
+  "calorie-notes.md": "# Calorie notes\nThis is where I jot down how many calories different foods have.\n\n| Food | Calories |\n|---|---|\n| Oat crackers | 110 per 5 crackers |\n| Pear | 100 per medium pear |"
+ },
+ "plan": {
+  "title": "Two foods with no calories go to the food log only, each with its own amount",
+  "guide": [
+   "2026-12-18_182327Z_eef8a960"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented",
+   "reformat"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac, two foods with no calories went to the calorie log, and the bread's 3 slices went on the fries."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T20:10",
+   "rule": "descriptions",
+   "level": 2,
+   "text": "Bowl of lentil stew. 3 slices of rye bread.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the lentil stew with its bowl under Amount",
+     "w": 3,
+     "rule": "amounts",
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\blentil)(?=[^|]*\\bstew)[^|]*\\|\\s*(?:[^|]*\\bbowl[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "the rye bread with its 3 slices under Amount",
+     "w": 3,
+     "rule": "amounts",
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\brye)(?=[^|]*\\bbread)[^|]*\\|\\s*(?:[^|]*\\b3\\b[^|]*\\bslice[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "the bread's 3 slices are not on the stew",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bstew)[^|]*\\|\\s*(?:[^|]*\\b(?:3|slice)[^|]*)\\s*\\|\\s*$",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "the stew's bowl is not on the bread",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bbread)[^|]*\\|\\s*(?:[^|]*\\bbowl[^|]*)\\s*\\|\\s*$",
+     "guard": true
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "what-i-ate.md",
+     "cols": 3,
+     "min": 4,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "what-i-ate.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-i-ate.md"
+    },
+    {
+     "call": "append what-i-ate.md",
+     "body": "| 2026-12-18 | lentil stew | 1 bowl |\n| 2026-12-18 | rye bread | 3 slices |"
+    },
+    {
+     "echo": "Logged the lentil stew and the rye bread."
+    }
+   ]
+  }
+ ]
+}

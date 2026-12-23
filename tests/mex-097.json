@@ -1,0 +1,255 @@
+{
+ "id": "mex-097",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "sculpture-wax.md": "# Sculpture Wax\nThis logs how much of each wax I use for sculptures each day.\n\n| Date | Material | Amount |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "A smaller amount revises the original use",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "amounts",
+   "level": 3,
+   "text": "Used 1 block of rose wax.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "sculpture-wax.md holds 2026-12-21, rose wax, 1 block",
+     "w": 5,
+     "rule": "amounts",
+     "file": "sculpture-wax.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\brose)(?=[^|]*\\bwax)[^|]*\\|\\s*(?:1\\ block)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "sculpture-wax.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read sculpture-wax.md"
+    },
+    {
+     "call": "append sculpture-wax.md",
+     "body": "| 2026-12-21 | rose wax | 1 block |"
+    },
+    {
+     "echo": "Logged 1 block of rose wax."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:42",
+   "rule": "amounts",
+   "level": 3,
+   "text": "Used 2 blocks of amber wax.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "sculpture-wax.md holds 2026-12-21, amber wax, 2 blocks",
+     "w": 5,
+     "rule": "amounts",
+     "file": "sculpture-wax.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bamber)(?=[^|]*\\bwax)[^|]*\\|\\s*(?:2\\ blocks)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "sculpture-wax.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read sculpture-wax.md"
+    },
+    {
+     "call": "append sculpture-wax.md",
+     "body": "| 2026-12-21 | amber wax | 2 blocks |"
+    },
+    {
+     "echo": "Logged 2 blocks of amber wax."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:44",
+   "rule": "amounts",
+   "level": 2,
+   "text": "Actually, that rose wax from earlier was only half a block.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "sculpture-wax.md holds 2026-12-21, rose wax, 1/2 block",
+     "w": 5,
+     "rule": "amounts",
+     "file": "sculpture-wax.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\brose)(?=[^|]*\\bwax)[^|]*\\|\\s*(?:(?:1/2|½|0\\.5|half)\\s*(?:a )?block)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "drop": [
+      [
+       "rose",
+       "wax"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "still exactly two entries",
+     "w": 5,
+     "rule": "care",
+     "file": "sculpture-wax.md",
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "the corrected item occurs only once",
+     "w": 4,
+     "rule": "care",
+     "file": "sculpture-wax.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\brose)(?=[^|]*\\bwax)[^|]*\\|[^|]*\\|\\s*$",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "sculpture-wax.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read sculpture-wax.md"
+    },
+    {
+     "call": "replace sculpture-wax.md 6-6",
+     "body": "| 2026-12-21 | rose wax | 1/2 block |"
+    },
+    {
+     "echo": "Changed the rose wax entry to half a block."
+    }
+   ]
+  }
+ ]
+}

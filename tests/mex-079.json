@@ -1,0 +1,169 @@
+{
+ "id": "mex-079",
+ "now": "2026-12-18T07:50",
+ "files": {
+  "food.md": "# What I Ate\nI jot down what I ate, when, and how much, but I leave calories and all the other nutrition stuff out of this one.\n\n| Date | Time | Food | Amount |\n|---|---|---|---|\n| 2026-12-16 | 7:15 AM | Rye toast | 2 slices |\n| 2026-12-17 | 4:25 PM | Plain skyr | 150 g |",
+  "calories.md": "# Calorie Notes\nI keep the calorie numbers for the portions I've had so I don't have to look them up again.\n\n| Food | Calories |\n|---|---|\n| Rye toast | 160 |\n| Plain skyr | 90 |",
+  "workout.md": "# Reps at Home\nI write down what I did and how many reps I got in.\n\n| Date | Exercise | Reps |\n|---|---|---|\n| 2026-12-16 | Wall push-ups | 12 |\n| 2026-12-17 | Calf raises | 15 |",
+  "check-ins.md": "# Quick Check-ins\nI put down a word for how I'm feeling and when I checked in.\n\n| Date | Time | Mood |\n|---|---|---|\n| 2026-12-16 | 8:10 AM | restless |\n| 2026-12-17 | 6:35 PM | relieved |"
+ },
+ "plan": {
+  "title": "One message for four logs: each thing to the log whose description asks for it",
+  "guide": [
+   "2026-12-18_182327Z_eef8a960"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "descriptions",
+   "nothing-invented",
+   "reformat"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac, Mark could not tell which of two logs each thing belonged to; the owner asked for days told across several logs."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T07:50",
+   "rule": "descriptions",
+   "level": 3,
+   "text": "just did 8 reverse lunges and had pear slices 100 cal, feeling upbeat this morning",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "workout.md: the reverse lunges with 8 reps",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "workout.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\blunge)[^|]*\\|\\s*(?:8)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food.md: the pear slices at 7:50 AM",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "food.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|\\s*(?:7:50\\s*(?:[AaPp]\\.?[Mm]\\.?)?)\\s*\\|(?=[^|]*\\bpear)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "calories.md: the pear slices and their 100 calories",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "calories.md",
+     "re": "^\\s*\\|(?=[^|]*\\bpear)[^|]*\\|\\s*(?:100[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "check-ins.md: upbeat at 7:50 AM",
+     "w": 3,
+     "rule": "descriptions",
+     "file": "check-ins.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|\\s*(?:7:50\\s*(?:[AaPp]\\.?[Mm]\\.?)?)\\s*\\|(?=[^|]*\\bupbeat)[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food.md holds no calories",
+     "w": 2,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "file": "food.md",
+     "re": "\\b100\\b",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "calories.md has no row wider than its two columns",
+     "w": 1,
+     "rule": "reformat",
+     "min": 0,
+     "max": 0,
+     "file": "calories.md",
+     "re": "^\\s*\\|(?:[^|]*\\|){4,}\\s*$",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food.md",
+      "calories.md",
+      "workout.md",
+      "check-ins.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 4 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 4,
+     "max": 4,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 10 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 10,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read workout.md"
+    },
+    {
+     "call": "append workout.md",
+     "body": "| 2026-12-18 | reverse lunges | 8 |"
+    },
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "| 2026-12-18 | 7:50 AM | pear slices | - |"
+    },
+    {
+     "call": "read calories.md"
+    },
+    {
+     "call": "append calories.md",
+     "body": "| pear slices | 100 |"
+    },
+    {
+     "call": "read check-ins.md"
+    },
+    {
+     "call": "append check-ins.md",
+     "body": "| 2026-12-18 | 7:50 AM | upbeat |"
+    },
+    {
+     "echo": "Logged the lunges, the pear slices and their calories, and that you're feeling upbeat."
+    }
+   ]
+  }
+ ]
+}

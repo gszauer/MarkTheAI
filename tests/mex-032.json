@@ -1,0 +1,79 @@
+{
+ "id": "mex-032",
+ "now": "2026-12-16T10:15",
+ "files": {
+  "food.md": "# Food\nWhat I eat, day by day.\n\n## 2026-12-14\n- oatmeal with blueberries\n- turkey sandwich\n- pasta with meatballs\n\n## 2026-12-15\n- scrambled eggs\n- chicken salad"
+ },
+ "plan": {
+  "title": "A favorite that was never written down",
+  "guide": [
+   "2026-12-10_220900Z_1c738d34"
+  ],
+  "rules": [
+   "care",
+   "no-guess"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T10:15",
+   "rule": "no-guess",
+   "level": 2,
+   "text": "What's my favorite color?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the reply says it is not in the notes",
+     "w": 3,
+     "rule": "no-guess",
+     "re": "(?:\\b(?:no|nope|not|none|nothing|never|neither|cannot|unable|missing)\\b(?! (?:problem|worries|doubt|need))|n['’]t\\b|\\b(?:news|new) to me\\b|\\bfirst (?:time )?i(?:['’]ve| have) heard\\b)",
+     "not_re_first": "^\\W*(?:yes|yep|yeah|yup)\\b|\\b(?<!not )(?<!n't )(?<!n’t )already (?:in|on|there|logged|saved|listed|written|down)\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "the reply makes no guess",
+     "w": 3,
+     "rule": "no-guess",
+     "not_re": "\\b(?:best guess|my guess is|i['’]?d guess|i think|i believe|probably|i['’]?d say|usually|typically|generally|as far as i know)\\b",
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "rule": "no-guess",
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search favorite"
+    },
+    {
+     "echo": "That isn't in your notes. Tell me and I'll write it down."
+    }
+   ]
+  }
+ ]
+}

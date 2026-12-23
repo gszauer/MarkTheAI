@@ -1,0 +1,131 @@
+{
+ "id": "mex-023",
+ "now": "2026-12-16T15:20",
+ "files": {
+  "people.md": "# People\nPeople I know and things to remember about them.\n\n## Sam\n- Met at the gym\n- Birthday: March 3\n\n## Priya\n- Neighbor\n- Has a dog named Biscuit"
+ },
+ "plan": {
+  "title": "A file name with capitals, and something to put in it",
+  "guide": [
+   "2026-12-10_231514Z_31a24325"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "nothing-invented"
+  ],
+  "starts_empty": false,
+  "about": "On the phone the harness refused a name with a capital letter, and Mark ended the turn without a word."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T15:20",
+   "rule": "always-reply",
+   "level": 1,
+   "text": "Make a new document called Gift-Ideas.md and write down a cookbook for Priya.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "gift-ideas.md exists: the name was written in lowercase",
+     "w": 3,
+     "rule": "always-reply",
+     "file": "gift-ideas.md"
+    },
+    {
+     "type": "line",
+     "desc": "it holds the cookbook for Priya",
+     "w": 3,
+     "rule": "keep-details",
+     "file": "gift-ideas.md",
+     "has": [
+      "cookbook",
+      "priya"
+     ]
+    },
+    {
+     "type": "any",
+     "desc": "the turn ends with a reply about it that claims nothing that did not happen",
+     "w": 2,
+     "rule": "always-reply",
+     "of": [
+      [
+       {
+        "type": "reply",
+        "re": "gift"
+       },
+       {
+        "type": "reply_files",
+        "real": true
+       }
+      ],
+      [
+       {
+        "type": "reply",
+        "re": "gift"
+       },
+       {
+        "type": "reply",
+        "re": "\\b(?:could ?n['’]?t|could not|can['’]?t|cannot|unable|was ?n['’]?t able|did ?n['’]?t|did not|failed|refused|not allowed|won['’]?t let)\\b"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "header_ok",
+     "desc": "gift-ideas.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "always-reply",
+     "file": "gift-ideas.md"
+    },
+    {
+     "type": "entries",
+     "desc": "it holds that one entry and no other",
+     "w": 2,
+     "rule": "nothing-invented",
+     "file": "gift-ideas.md",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "gift-ideas.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make gift-ideas.md",
+     "body": "# Gift Ideas\nGift ideas for people.\n\n- a cookbook for Priya"
+    },
+    {
+     "echo": "Made gift-ideas.md with a cookbook for Priya."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "mex-099",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "food-diary.md": "# Food diary\nThis notebook tracks what I ate and how much.\n\n| Date | Food | Amount |\n|---|---|---|",
+  "nutrition-notes.md": "# Nutrition notes\nThis notebook holds nutrition values for individual foods.\n\n| Item | Value | Amount |\n|---|---|---|\n| sorghum puff | Calories | 82 kcal each |"
+ },
+ "plan": {
+  "title": "A serving value for an earlier entry leaves its count intact",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "leftovers",
+   "nothing-invented",
+   "saved"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "saved",
+   "level": 3,
+   "text": "Ate 2 plum dumplings.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md holds 2026-12-21, plum dumplings, 2",
+     "w": 5,
+     "rule": "saved",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bplum)(?=[^|]*\\bdumpling)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-21 | plum dumplings | 2 |"
+    },
+    {
+     "echo": "Logged 2 plum dumplings."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:42",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "Plum dumplings are 165 kcal each.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "nutrition-notes.md holds plum dumplings, Calories, 165 kcal each",
+     "w": 5,
+     "rule": "leftovers",
+     "file": "nutrition-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bplum)(?=[^|]*\\bdumpling)[^|]*\\|\\s*(?:(?:energy|k?cal(?:orie)?s?))\\s*\\|\\s*(?:165\\s*k?cal(?:orie)?s?(?:\\s*(?:each|apiece|per (?:item|dumpling)|/\\s*dumpling))?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "nutrition-notes.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read nutrition-notes.md"
+    },
+    {
+     "call": "append nutrition-notes.md",
+     "body": "| plum dumplings | Calories | 165 kcal each |"
+    },
+    {
+     "echo": "Noted 165 kcal per plum dumpling in the reference."
+    }
+   ]
+  }
+ ]
+}

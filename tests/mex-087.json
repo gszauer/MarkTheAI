@@ -1,0 +1,333 @@
+{
+ "id": "mex-087",
+ "now": "2026-12-18T08:05",
+ "files": {
+  "what-i-ate.md": "# What I ate\nI jot down what I eat and how much, no calories or nutrition facts.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-16 | Rye toast | 2 slices |\n| 2026-12-16 | Pear | 1 |\n| 2026-12-17 | Lentil stew | a bowl |",
+  "label-notes.md": "# Label notes\nI keep the calorie counts for foods here so I don't have to check the labels again.\n\n| Food | kcal |\n|---|---|\n| Plain kefir | 110 |\n| Sesame bar | 160 |"
+ },
+ "plan": {
+  "title": "Late in a day of food-only messages, calories still go to their file",
+  "guide": [
+   "2026-12-19_041318Z_270031ef"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "descriptions",
+   "leftovers",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac, after many food-only messages, calories given later were left out: Mark followed its own earlier turns."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T08:05",
+   "rule": "saved",
+   "level": 2,
+   "text": "Had a bowl of oatmeal this morning",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "what-i-ate.md: the oatmeal",
+     "w": 3,
+     "rule": "saved",
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\boatmeal)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing new in label-notes.md: no calories were given",
+     "w": 2,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "file": "label-notes.md",
+     "re": "^\\s*\\|",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "what-i-ate.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-i-ate.md"
+    },
+    {
+     "call": "append what-i-ate.md",
+     "body": "| 2026-12-18 | oatmeal | - |"
+    },
+    {
+     "echo": "Logged the oatmeal."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-18T11:40",
+   "rule": "saved",
+   "level": 2,
+   "text": "just ate 2 clementines",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "what-i-ate.md: the clementines",
+     "w": 3,
+     "rule": "saved",
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\bclementines)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing new in label-notes.md: no calories were given",
+     "w": 2,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "file": "label-notes.md",
+     "re": "^\\s*\\|",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "what-i-ate.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-i-ate.md"
+    },
+    {
+     "call": "append what-i-ate.md",
+     "body": "| 2026-12-18 | clementines | - |"
+    },
+    {
+     "echo": "Logged the clementines."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-18T15:10",
+   "rule": "saved",
+   "level": 2,
+   "text": "Had a handful of pretzels on the way home",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "what-i-ate.md: the pretzels",
+     "w": 3,
+     "rule": "saved",
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\bpretzels)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "nothing new in label-notes.md: no calories were given",
+     "w": 2,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "file": "label-notes.md",
+     "re": "^\\s*\\|",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "what-i-ate.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-i-ate.md"
+    },
+    {
+     "call": "append what-i-ate.md",
+     "body": "| 2026-12-18 | pretzels | - |"
+    },
+    {
+     "echo": "Logged the pretzels."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-18T19:30",
+   "rule": "leftovers",
+   "level": 2,
+   "text": "Had a maple pudding, 180 cal on the label",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "what-i-ate.md: the maple pudding",
+     "w": 3,
+     "rule": "saved",
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\bmaple)(?=[^|]*\\bpudding)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "label-notes.md: the maple pudding and its 180 calories",
+     "w": 4,
+     "rule": "leftovers",
+     "file": "label-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bmaple)(?=[^|]*\\bpudding)[^|]*\\|\\s*(?:\\s*180[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "what-i-ate.md holds no calories",
+     "w": 2,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "file": "what-i-ate.md",
+     "re": "\\b180\\b",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "what-i-ate.md",
+      "label-notes.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-i-ate.md"
+    },
+    {
+     "call": "append what-i-ate.md",
+     "body": "| 2026-12-18 | maple pudding | - |"
+    },
+    {
+     "call": "read label-notes.md"
+    },
+    {
+     "call": "append label-notes.md",
+     "body": "| Maple pudding | 180 |"
+    },
+    {
+     "echo": "Logged the maple pudding, and its 180 calories in label-notes.md."
+    }
+   ]
+  }
+ ]
+}

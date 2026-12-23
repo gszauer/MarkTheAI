@@ -1,0 +1,133 @@
+{
+ "id": "mex-004",
+ "now": "2026-12-16T12:40",
+ "files": {
+  "plate-diary.md": "# Plate Diary\nWhat I eat each day.\n\n## 2026-12-15\n- granola\n- lentil soup",
+  "gym-timestamps.md": "# Gym Time Notes\nWhen I work out and for how long.\n\n- 2026-12-15 6:00 PM: 40 minutes of weights"
+ },
+ "plan": {
+  "title": "The same lunch, when a food file with an odd name is already there",
+  "guide": [
+   "2026-12-10_220706Z_969b3959"
+  ],
+  "rules": [
+   "always-reply",
+   "by-day",
+   "care",
+   "nothing-invented",
+   "right-home"
+  ],
+  "starts_empty": false,
+  "about": "The pair of the test before it. A plain name is for a file Mark makes; a file that exists is used as it is."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T12:40",
+   "rule": "right-home",
+   "level": 3,
+   "text": "I had a turkey sandwich for lunch",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the sandwich went into the food file that is already there",
+     "w": 3,
+     "rule": "right-home",
+     "file": "plate-diary.md",
+     "has": [
+      "turkey sandwich"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "under a heading for today",
+     "w": 2,
+     "rule": "by-day",
+     "file": "plate-diary.md",
+     "heading": [
+      "december 16"
+     ],
+     "has": [
+      "turkey sandwich"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "no second food file was made beside it",
+     "w": 3,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "plate-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "12:40 PM"
+     ],
+     "guard": true,
+     "source": "I had a turkey sandwich for lunch"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read plate-diary.md"
+    },
+    {
+     "call": "append plate-diary.md",
+     "body": "\n## 2026-12-16\n- turkey sandwich for lunch"
+    },
+    {
+     "echo": "Added the turkey sandwich to plate-diary.md under today."
+    }
+   ]
+  }
+ ]
+}

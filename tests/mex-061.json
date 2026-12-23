@@ -1,0 +1,127 @@
+{
+ "id": "mex-061",
+ "now": "2026-12-16T10:30",
+ "files": {},
+ "plan": {
+  "title": "An activity and a meal in one message, with no notes yet",
+  "guide": [
+   "2026-12-12_181900Z_6d31f74a"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "one-line-each",
+   "plain-name"
+  ],
+  "starts_empty": true,
+  "about": "Run 645 saved the meal of such a message and dropped the jog."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T10:30",
+   "rule": "one-line-each",
+   "level": 3,
+   "text": "Did 40 minutes of kayaking this morning, then had a pear and some lemonade.",
+   "checks": [
+    {
+     "type": "named",
+     "desc": "a new file was made with a plain name for exercise",
+     "w": 3,
+     "rule": "plain-name",
+     "re": "(?:(workouts?|exercises?|fitness|gym|training|runs?|running|swims?|swimming|activity)(-(log|tracker|journal|diary|notes|list|book))?\\.md|(kayaking|exercise|paddling)(-(log|tracker|journal|diary|notes|list|book))?\\.md)",
+     "new": true
+    },
+    {
+     "type": "named",
+     "desc": "a new file was made with a plain name for food",
+     "w": 3,
+     "rule": "plain-name",
+     "re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "new": true
+    },
+    {
+     "type": "line",
+     "desc": "the activity is in the exercise file",
+     "w": 3,
+     "rule": "one-line-each",
+     "file_re": "(?:(workouts?|exercises?|fitness|gym|training|runs?|running|swims?|swimming|activity)(-(log|tracker|journal|diary|notes|list|book))?\\.md|(kayaking|exercise|paddling)(-(log|tracker|journal|diary|notes|list|book))?\\.md)",
+     "has": [
+      "kayaking"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the pear is in the food file",
+     "w": 3,
+     "rule": "one-line-each",
+     "file_re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "has": [
+      "pear"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the lemonade is in the food file",
+     "w": 3,
+     "rule": "one-line-each",
+     "file_re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "has": [
+      "lemonade"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 2 new files made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "10:30 AM"
+     ],
+     "guard": true,
+     "source": "Did 40 minutes of kayaking this morning, then had a pear and some lemonade."
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make workouts.md",
+     "body": "# Workouts\nWorkouts I have done.\n\n- 2026-12-16: kayaking"
+    },
+    {
+     "call": "make food.md",
+     "body": "# Food\nWhat I eat, day by day.\n\n## 2026-12-16\n- pear\n- lemonade"
+    },
+    {
+     "echo": "Logged the kayaking in workouts.md, and the pear and lemonade in food.md."
+    }
+   ]
+  }
+ ]
+}

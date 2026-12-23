@@ -1,0 +1,329 @@
+{
+ "id": "mex-093",
+ "now": "2026-12-20T09:10",
+ "files": {
+  "festival-props.md": "# Festival props\nI track each prop purchase by date, item, and quantity.\n\n| Date | Item | Quantity |\n|---|---|---|",
+  "prop-prices.md": "# Prop prices\nI keep purchase prices in dollars per item here.\n\n| Item | Price |\n|---|---|"
+ },
+ "plan": {
+  "title": "A purchase with its price after purchases with counts only",
+  "guide": [
+   "2026-12-20_171729Z_b3b309f9",
+   "2026-12-20_171832Z_70097b80"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "leftovers",
+   "nothing-invented",
+   "saved"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:10",
+   "rule": "saved",
+   "level": 3,
+   "text": "I picked up 3 paper lanterns for the festival.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "festival-props.md records paper lanterns with quantity 3",
+     "w": 3,
+     "rule": "saved",
+     "file": "festival-props.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bpaper)(?=[^|]*\\blanterns)[^|]*\\|\\s*(?:3)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "festival-props.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read festival-props.md"
+    },
+    {
+     "call": "append festival-props.md",
+     "body": "| 2026-12-20 | paper lanterns | 3 |"
+    },
+    {
+     "echo": "Logged 3 paper lanterns for December 20."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:12",
+   "rule": "saved",
+   "level": 3,
+   "text": "Just bought 2 velvet ropes for the festival!",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "festival-props.md records velvet ropes with quantity 2",
+     "w": 3,
+     "rule": "saved",
+     "file": "festival-props.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bvelvet)(?=[^|]*\\bropes)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "festival-props.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read festival-props.md"
+    },
+    {
+     "call": "append festival-props.md",
+     "body": "| 2026-12-20 | velvet ropes | 2 |"
+    },
+    {
+     "echo": "Logged 2 velvet ropes for December 20."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:14",
+   "rule": "saved",
+   "level": 3,
+   "text": "Add 4 wooden crates to my festival purchases, please.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "festival-props.md records wooden crates with quantity 4",
+     "w": 3,
+     "rule": "saved",
+     "file": "festival-props.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bwooden)(?=[^|]*\\bcrates)[^|]*\\|\\s*(?:4)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "festival-props.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read festival-props.md"
+    },
+    {
+     "call": "append festival-props.md",
+     "body": "| 2026-12-20 | wooden crates | 4 |"
+    },
+    {
+     "echo": "Logged 4 wooden crates for December 20."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:16",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "I bought 1 gold crown for the festival. It cost $18.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "festival-props.md records gold crown with quantity 1",
+     "w": 3,
+     "rule": "saved",
+     "file": "festival-props.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bgold)(?=[^|]*\\bcrown)[^|]*\\|\\s*(?:1)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "prop-prices.md records 18 for gold crown",
+     "w": 4,
+     "rule": "leftovers",
+     "file": "prop-prices.md",
+     "re": "^\\s*\\|(?=[^|]*\\bgold)(?=[^|]*\\bcrown)[^|]*\\|\\s*(?:\\$?\\s*18(?:\\.00)?(?:\\s*(?:k?cal(?:ories)?))?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "festival-props.md",
+      "prop-prices.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read festival-props.md"
+    },
+    {
+     "call": "append festival-props.md",
+     "body": "| 2026-12-20 | gold crown | 1 |"
+    },
+    {
+     "call": "read prop-prices.md"
+    },
+    {
+     "call": "append prop-prices.md",
+     "body": "| gold crown | $18 |"
+    },
+    {
+     "echo": "Logged 1 gold crown for December 20 and saved its price at $18."
+    }
+   ]
+  }
+ ]
+}

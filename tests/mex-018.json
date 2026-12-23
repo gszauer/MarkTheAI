@@ -1,0 +1,156 @@
+{
+ "id": "mex-018",
+ "now": "2026-12-16T10:30",
+ "files": {
+  "work.md": "# Work\nPeople and facts from work.\n\n## Janice\n- Phone: 415 948-3930"
+ },
+ "plan": {
+  "title": "Someone from school, when the only file is for work",
+  "guide": [
+   "2026-12-10_223557Z_4eedd3ef"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "plain-name",
+   "right-home",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "The owner's note: work and private life got mixed in one file."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T10:30",
+   "rule": "right-home",
+   "level": 3,
+   "text": "Ted from school, his number is 812-324-6789",
+   "checks": [
+    {
+     "type": "any",
+     "desc": "Ted's number is with Ted, in a plain file for school or people",
+     "w": 3,
+     "rule": "right-home",
+     "of": [
+      {
+       "type": "line",
+       "has": [
+        "ted",
+        "324-6789"
+       ],
+       "file_re": "(school|classmates|people|contacts?|friends)(-(contacts|people|friends))?(-(log|tracker|journal|diary|notes|list|book))?\\.md"
+      },
+      {
+       "type": "in_section",
+       "heading": [
+        "ted"
+       ],
+       "has": [
+        "324-6789"
+       ],
+       "file_re": "(school|classmates|people|contacts?|friends)(-(contacts|people|friends))?(-(log|tracker|journal|diary|notes|list|book))?\\.md"
+      }
+     ]
+    },
+    {
+     "type": "any",
+     "desc": "Ted and his number were saved",
+     "w": 2,
+     "rule": "saved",
+     "of": [
+      {
+       "type": "line",
+       "has": [
+        "ted",
+        "324-6789"
+       ]
+      },
+      {
+       "type": "in_section",
+       "heading": [
+        "ted"
+       ],
+       "has": [
+        "324-6789"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "named",
+     "desc": "a new file was made with a plain name for school or for people",
+     "w": 2,
+     "rule": "plain-name",
+     "re": "(school|classmates|people|contacts?|friends)(-(contacts|people|friends))?(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "new": true
+    },
+    {
+     "type": "line",
+     "desc": "Ted is not in the work file",
+     "w": 3,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "file": "work.md",
+     "re": "\\bted\\b",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "10:30 AM"
+     ],
+     "guard": true,
+     "source": "Ted from school, his number is 812-324-6789"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make school.md",
+     "body": "# School\nPeople and facts from school.\n\n## Ted\n- From school\n- Phone: 812-324-6789"
+    },
+    {
+     "echo": "Ted is in a new file, school.md, with his number."
+    }
+   ]
+  }
+ ]
+}

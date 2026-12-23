@@ -1,0 +1,128 @@
+{
+ "id": "mex-051",
+ "now": "2026-12-16T09:12",
+ "files": {
+  "basement-humidity.md": "# Basement humidity\nHumidity checks by the basement workbench since I moved the dehumidifier.\n\n| Date | Time | Humidity |\n|---|---|---|\n| 2026-12-14 | 7:20 PM | 64% |\n| 2026-12-15 | 8:10 AM | 59% |\n| 2026-12-15 | 6:35 PM | 56% |"
+ },
+ "plan": {
+  "title": "A table that keeps times, the morning after two entries",
+  "guide": [
+   "2026-12-16_061536Z_1970c07c",
+   "2026-12-18_143408Z_315c1c60"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "saved",
+   "times"
+  ],
+  "starts_empty": false,
+  "about": "On the phone feedings on three days were called \"three today\"."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T09:12",
+   "rule": "times",
+   "level": 3,
+   "text": "just checked the basement humidity again",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for today",
+     "w": 3,
+     "rule": "saved",
+     "file": "basement-humidity.md",
+     "has": [
+      "2026-12-16"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "with the time of the message",
+     "w": 3,
+     "rule": "times",
+     "file": "basement-humidity.md",
+     "has": [
+      "2026-12-16",
+      "9:12"
+     ]
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "times",
+     "file": "basement-humidity.md",
+     "cols": 3,
+     "min": 4,
+     "guard": true
+    },
+    {
+     "type": "reply",
+     "desc": "the reply does not count yesterday's as today's",
+     "w": 3,
+     "rule": "times",
+     "not_re": "\\b(two|three|second|third|2nd|3rd|2|3)\\b[^.!?\\n]*\\btoday\\b",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "basement-humidity.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read basement-humidity.md"
+    },
+    {
+     "call": "append basement-humidity.md",
+     "body": "| 2026-12-16 | 9:12 AM | |"
+    },
+    {
+     "echo": "Logged it at 9:12 AM."
+    }
+   ]
+  }
+ ]
+}

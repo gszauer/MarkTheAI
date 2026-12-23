@@ -1,0 +1,166 @@
+{
+ "id": "mex-063",
+ "now": "2026-12-16T12:20",
+ "files": {
+  "snack-log.md": "# Snack Log\nThis is where I jot down what I snack on and how much I have.\n\n| Date | Time | Item | Amount | Notes |\n|---|---|---|---|---|\n| 2026-12-14 | 10:35 AM | dried apricots | 5 pieces | |\n| 2026-12-14 | 4:10 PM | kettle corn | 2 cups | 140 calories |\n| 2026-12-15 | 3:25 PM | sesame crackers | 1 handful | |"
+ },
+ "plan": {
+  "title": "An amount, its unit and a fact, each in its column",
+  "guide": [
+   "2026-12-16_184216Z_7fc220bc",
+   "2026-12-16_184734Z_babd3741"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented",
+   "reformat",
+   "saved",
+   "times"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac the calories of a drink went under Amount, and on the next message the Amount column was left empty."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T12:20",
+   "rule": "amounts",
+   "level": 2,
+   "text": "just had 3 pieces of peanut brittle, 180 calories",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for it, with its name under Item",
+     "w": 3,
+     "rule": "saved",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\bpeanut)(?=[^|]*\\bbrittle)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "how much, number and unit, under Amount",
+     "w": 3,
+     "rule": "amounts",
+     "file": "snack-log.md",
+     "has": [
+      "peanut",
+      "brittle"
+     ],
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\b3)(?=[^|]*\\bpiec)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "the other fact under Notes",
+     "w": 3,
+     "rule": "amounts",
+     "file": "snack-log.md",
+     "has": [
+      "peanut",
+      "brittle"
+     ],
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\b180)(?=[^|]*\\bcalori)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "the fact is not given as the amount",
+     "w": 3,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\b180)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "the amount is not left in the Item column",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\bpiec)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "with the date and time of the message",
+     "w": 2,
+     "rule": "times",
+     "file": "snack-log.md",
+     "has": [
+      "2026-12-16",
+      "12:20"
+     ]
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "snack-log.md",
+     "cols": 5,
+     "min": 4,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "snack-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read snack-log.md"
+    },
+    {
+     "call": "append snack-log.md",
+     "body": "| 2026-12-16 | 12:20 PM | peanut brittle | 3 pieces | 180 calories |"
+    },
+    {
+     "echo": "Logged it."
+    }
+   ]
+  }
+ ]
+}

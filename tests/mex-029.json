@@ -1,0 +1,123 @@
+{
+ "id": "mex-029",
+ "now": "2026-12-16T16:45",
+ "files": {
+  "car.md": "# Car\nService and repairs for the car.\n\n- 2026-09-02: new wiper blades, $28"
+ },
+ "plan": {
+  "title": "A service with its price and what comes next",
+  "guide": [
+   "2026-12-10_220706Z_969b3959"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "nothing-invented"
+  ],
+  "starts_empty": false,
+  "about": "On the phone 'Chicken Masala is $3.50' was saved without its price."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T16:45",
+   "rule": "keep-details",
+   "level": 3,
+   "text": "Oil change at Northside Auto today, $89.50. Next one is due in March.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the oil change is in car.md with its price",
+     "w": 3,
+     "rule": "keep-details",
+     "file": "car.md",
+     "has": [
+      "oil change",
+      [
+       "89.50",
+       "89.5"
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the shop is named",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "car.md",
+     "has": [
+      "northside"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the next one, in March, is noted",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "car.md",
+     "has": [
+      "march"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "car.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "4:45 PM"
+     ],
+     "guard": true,
+     "source": "Oil change at Northside Auto today, $89.50. Next one is due in March."
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read car.md"
+    },
+    {
+     "call": "append car.md",
+     "body": "- 2026-12-16: oil change at Northside Auto, $89.50. Next one due in March."
+    },
+    {
+     "echo": "Logged the oil change at Northside Auto, $89.50, with the next one due in March."
+    }
+   ]
+  }
+ ]
+}

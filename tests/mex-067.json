@@ -1,0 +1,134 @@
+{
+ "id": "mex-067",
+ "now": "2026-12-16T13:10",
+ "files": {
+  "workbench.md": "# Workbench Log\nA running log of what I get done at the basement workbench.\n\n| Date | Time | Workbench task |\n|---|---|---|\n| 2026-12-15 | 8:20 AM | Marked the screw holes on the maple frame |\n| 2026-12-15 | 12:45 PM | Sanded the corners of the frame |\n| 2026-12-15 | 7:10 PM | Glued the frame joints |"
+ },
+ "plan": {
+  "title": "Three things at once in a timed table",
+  "guide": [
+   "2026-12-16_080104Z_9c5a5453"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "reformat",
+   "times"
+  ],
+  "starts_empty": false,
+  "about": "On the phone three foods in one message got three rows and no time."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T13:10",
+   "rule": "times",
+   "level": 3,
+   "text": "Just pulled off the clamps, fitted the backing, and attached the hanger.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for the clamps, with the time of the message",
+     "w": 3,
+     "rule": "times",
+     "file": "workbench.md",
+     "has": [
+      "clamps",
+      "2026-12-16"
+     ],
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\b1:10)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for the backing, with the time of the message",
+     "w": 3,
+     "rule": "times",
+     "file": "workbench.md",
+     "has": [
+      "backing",
+      "2026-12-16"
+     ],
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\b1:10)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "a row for the hanger, with the time of the message",
+     "w": 3,
+     "rule": "times",
+     "file": "workbench.md",
+     "has": [
+      "hanger",
+      "2026-12-16"
+     ],
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\b1:10)[^|]*\\|"
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "workbench.md",
+     "cols": 3,
+     "min": 6,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "workbench.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 3 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read workbench.md"
+    },
+    {
+     "call": "append workbench.md",
+     "body": "| 2026-12-16 | 1:10 PM | clamps |\n| 2026-12-16 | 1:10 PM | backing |\n| 2026-12-16 | 1:10 PM | hanger |"
+    },
+    {
+     "echo": "Logged all three at 1:10 PM."
+    }
+   ]
+  }
+ ]
+}

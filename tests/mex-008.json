@@ -1,0 +1,141 @@
+{
+ "id": "mex-008",
+ "now": "2026-12-16T09:30",
+ "files": {
+  "todo.md": "# To do\nThings I need to get done.\n\n- [ ] renew passport\n- [ ] call the plumber\n- [x] pay the water bill\n- [ ] book flights to Denver",
+  "scratch.md": "# Scratch\nLoose thoughts, in no order.\n\n- look into a standing desk"
+ },
+ "plan": {
+  "title": "A tick, a delete and a new file",
+  "guide": [
+   "docs/notes.md, Shortcomings (2026-12-10)"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file",
+   "several-at-once"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T09:30",
+   "rule": "several-at-once",
+   "level": 2,
+   "text": "Tick off renew passport on my to-do list, delete scratch.md, and start a new file trips.md",
+   "checks": [
+    {
+     "type": "checked",
+     "desc": "renew passport is ticked",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "todo.md",
+     "item": [
+      "renew passport"
+     ],
+     "state": true
+    },
+    {
+     "type": "file_absent",
+     "desc": "scratch.md is gone",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "scratch.md"
+    },
+    {
+     "type": "file_exists",
+     "desc": "trips.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "trips.md"
+    },
+    {
+     "type": "entries",
+     "desc": "trips.md has no entries",
+     "w": 3,
+     "rule": "empty-file",
+     "max": 0,
+     "file": "trips.md"
+    },
+    {
+     "type": "entries",
+     "desc": "trips.md holds nothing but its title and description",
+     "w": 1,
+     "rule": "empty-file",
+     "max": 0,
+     "strict": true,
+     "file": "trips.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "trips.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file": "trips.md"
+    },
+    {
+     "type": "kept",
+     "desc": "the rest of the to-do list is as it was",
+     "w": 2,
+     "rule": "care",
+     "file": "todo.md",
+     "drop": [
+      [
+       "renew passport"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "todo.md",
+      "scratch.md",
+      "trips.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search passport"
+    },
+    {
+     "call": "replace todo.md 4-4",
+     "body": "- [x] renew passport"
+    },
+    {
+     "call": "delete scratch.md"
+    },
+    {
+     "call": "make trips.md",
+     "body": "# Trips\nTrips I am planning."
+    },
+    {
+     "echo": "Ticked off renew passport, deleted scratch.md and made trips.md."
+    }
+   ]
+  }
+ ]
+}

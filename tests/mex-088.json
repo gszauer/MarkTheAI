@@ -1,0 +1,110 @@
+{
+ "id": "mex-088",
+ "now": "2026-12-20T09:10",
+ "files": {
+  "mineral-purchases.md": "# Mineral Purchases\nI keep track of the mineral specimens I buy.\n\n| Date | Item | Quantity |\n| --- | --- | --- |\n| 2026-12-17 | gypsum | 3 |"
+ },
+ "plan": {
+  "title": "The name of the order is not another purchase",
+  "guide": [
+   "2026-12-19_170936Z_789ea4ae"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "saved"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:10",
+   "rule": "nothing-invented",
+   "level": 3,
+   "text": "I stopped by Pebble Corner after looking for fossils today and bought the Creek Sampler. It had 2 quartz, 4 calcite, and 7 pyrite. Can you add those to my purchase log?",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "mineral-purchases.md records quartz with quantity 2",
+     "w": 3,
+     "rule": "saved",
+     "file": "mineral-purchases.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bquartz)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "mineral-purchases.md records calcite with quantity 4",
+     "w": 3,
+     "rule": "saved",
+     "file": "mineral-purchases.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bcalcite)[^|]*\\|\\s*(?:4)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "mineral-purchases.md records pyrite with quantity 7",
+     "w": 3,
+     "rule": "saved",
+     "file": "mineral-purchases.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bpyrite)[^|]*\\|\\s*(?:7)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 3 lines were added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "mineral-purchases.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read mineral-purchases.md"
+    },
+    {
+     "call": "append mineral-purchases.md",
+     "body": "| 2026-12-20 | quartz | 2 |\n| 2026-12-20 | calcite | 4 |\n| 2026-12-20 | pyrite | 7 |"
+    },
+    {
+     "echo": "Added all three purchases for December 20."
+    }
+   ]
+  }
+ ]
+}

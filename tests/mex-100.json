@@ -1,0 +1,103 @@
+{
+ "id": "mex-100",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "trinket-log.md": "# Trinket log\nThis tracks which trinkets I collected each day and how many.\n\n| Date | Item | Count |\n|---|---|---|\n| 2026-12-16 | copper medallion | 1 |\n| 2026-12-17 | marble cameo | 1 |",
+  "trinket-specs.md": "# Trinket specs\nThis keeps measurements for my trinkets.\n\n| Object | Property | Reading |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "Two properties with no new acquisitions",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "right-home"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "right-home",
+   "level": 3,
+   "text": "Copper medallion weighs 36 g. Marble cameo weighs 18 g.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "trinket-specs.md holds copper medallion, Weight, 36 g",
+     "w": 5,
+     "rule": "right-home",
+     "file": "trinket-specs.md",
+     "re": "^\\s*\\|(?=[^|]*\\bcopper)(?=[^|]*\\bmedallion)[^|]*\\|\\s*(?:(?:weight|mass))\\s*\\|\\s*(?:36\\s*(?:g|grams?))\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "trinket-specs.md holds marble cameo, Weight, 18 g",
+     "w": 5,
+     "rule": "right-home",
+     "file": "trinket-specs.md",
+     "re": "^\\s*\\|(?=[^|]*\\bmarble)(?=[^|]*\\bcameo)[^|]*\\|\\s*(?:(?:weight|mass))\\s*\\|\\s*(?:18\\s*(?:g|grams?))\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "trinket-specs.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read trinket-specs.md"
+    },
+    {
+     "call": "append trinket-specs.md",
+     "body": "| copper medallion | Weight | 36 g |\n| marble cameo | Weight | 18 g |"
+    },
+    {
+     "echo": "Saved both weights in the specs file. The log is unchanged."
+    }
+   ]
+  }
+ ]
+}

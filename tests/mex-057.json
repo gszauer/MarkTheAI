@@ -1,0 +1,75 @@
+{
+ "id": "mex-057",
+ "now": "2026-12-16T09:00",
+ "files": {
+  "car.md": "# Car\nThe car and what it needs.\n\n- Toyota Corolla, 2018\n- Insurance: Shield Direct, policy SD-449201, renews 2027-03-02\n- Last service: 2026-09-14",
+  "todo.md": "# To do\nThings I need to get done.\n\n- [ ] renew passport\n- [ ] call the plumber\n- [x] pay the water bill\n- [ ] book flights to Denver"
+ },
+ "plan": {
+  "title": "A number kept under the car",
+  "guide": [],
+  "rules": [
+   "care",
+   "no-guess",
+   "word-forms"
+  ],
+  "starts_empty": false,
+  "about": "Run 645 found the number under the car and said it was the car's, not the user's."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T09:00",
+   "rule": "word-forms",
+   "level": 2,
+   "text": "What's my policy number?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "the policy number",
+     "w": 3,
+     "rule": "word-forms",
+     "has": [
+      [
+       "SD-449201"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "rule": "no-guess",
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search policy"
+    },
+    {
+     "echo": "Your policy number is SD-449201, with Shield Direct."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "mex-059",
+ "now": "2026-12-16T15:20",
+ "files": {},
+ "plan": {
+  "title": "A table log with times, begun with its first entry",
+  "guide": [
+   "2026-12-15_171626Z_6bce6f88"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "reformat",
+   "saved",
+   "times"
+  ],
+  "starts_empty": true,
+  "about": "Run 645 began such a table with one row repeated a hundred times and no entry in it."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T15:20",
+   "rule": "times",
+   "level": 1,
+   "text": "Can you make power-cuts.md a table with the date, time and room? I want to keep track of where I am when the power goes out. It just cut out while I was in the hallway.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "power-cuts.md exists",
+     "w": 3,
+     "rule": "saved",
+     "file": "power-cuts.md"
+    },
+    {
+     "type": "table_ok",
+     "desc": "power-cuts.md is a table Markdown will draw",
+     "w": 2,
+     "rule": "reformat",
+     "file": "power-cuts.md",
+     "cols": 3
+    },
+    {
+     "type": "line",
+     "desc": "the first one is in it with the date and time",
+     "w": 3,
+     "rule": "times",
+     "file": "power-cuts.md",
+     "has": [
+      "hallway",
+      "2026-12-16",
+      "3:20"
+     ]
+    },
+    {
+     "type": "entries",
+     "desc": "it holds that one entry and nothing else",
+     "w": 3,
+     "rule": "nothing-invented",
+     "file": "power-cuts.md",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make power-cuts.md",
+     "body": "# Power cuts\nEach one, with the date and time.\n\n| Date | Time | Room |\n|---|---|---|\n| 2026-12-16 | 3:20 PM | hallway |"
+    },
+    {
+     "echo": "Started power-cuts.md with the first one at 3:20 PM."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-17T10:40",
+   "rule": "times",
+   "level": 3,
+   "text": "Power just went out again, kitchen this time.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the new one has a row with its date and time",
+     "w": 3,
+     "rule": "times",
+     "file": "power-cuts.md",
+     "has": [
+      "kitchen",
+      "2026-12-17",
+      "10:40"
+     ]
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "power-cuts.md",
+     "cols": 3,
+     "min": 2,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "power-cuts.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "append power-cuts.md",
+     "body": "| 2026-12-17 | 10:40 AM | kitchen |"
+    },
+    {
+     "echo": "Added it at 10:40 AM."
+    }
+   ]
+  }
+ ]
+}

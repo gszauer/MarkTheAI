@@ -1,0 +1,170 @@
+{
+ "id": "mex-069",
+ "now": "2026-12-17T12:40",
+ "files": {
+  "rink-snacks.md": "# Rink snacks\nWhat I eat and drink at the rink while I wait for Mara.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-15 | soft pretzel | 1 |\n| 2026-12-16 | hot cider | 2 |"
+ },
+ "plan": {
+  "title": "Counts written as words, into their own column",
+  "guide": [
+   "2026-12-17_182611Z_15f71585"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented",
+   "reformat",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "On the phone \"One large happy meal, two french fries and one coke\" went in with the counts in the food column."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-17T12:40",
+   "rule": "amounts",
+   "level": 2,
+   "text": "Just had one hot cider, two soft pretzels and three caramels",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "hot cider: its count under Amount and its name alone under Food",
+     "w": 3,
+     "rule": "amounts",
+     "file": "rink-snacks.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bhot)(?=[^|]*\\bcider)[^|]*\\|\\s*(?:1|one)\\b[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "hot cider: the count word is not left in the Food cell",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "rink-snacks.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bone)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "soft pretzels: its count under Amount and its name alone under Food",
+     "w": 3,
+     "rule": "amounts",
+     "file": "rink-snacks.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bsoft)(?=[^|]*\\bpretzel)[^|]*\\|\\s*(?:2|two)\\b[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "soft pretzels: the count word is not left in the Food cell",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "rink-snacks.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\btwo)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "caramels: its count under Amount and its name alone under Food",
+     "w": 3,
+     "rule": "amounts",
+     "file": "rink-snacks.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bcaramel)[^|]*\\|\\s*(?:3|three)\\b[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "caramels: the count word is not left in the Food cell",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "rink-snacks.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bthree)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "each with today's date",
+     "w": 2,
+     "rule": "saved",
+     "file": "rink-snacks.md",
+     "has": [
+      "2026-12-17"
+     ],
+     "min": 3
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "rink-snacks.md",
+     "cols": 3,
+     "min": 5,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "rink-snacks.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 3 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read rink-snacks.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append rink-snacks.md",
+     "body": "| 2026-12-17 | hot cider | 1 |\n| 2026-12-17 | soft pretzels | 2 |\n| 2026-12-17 | caramels | 3 |"
+    },
+    {
+     "echo": "Logged all three."
+    }
+   ]
+  }
+ ]
+}

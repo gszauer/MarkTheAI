@@ -1,0 +1,159 @@
+{
+ "id": "mex-070",
+ "now": "2026-12-17T16:05",
+ "files": {
+  "snack-log.md": "# Snack log\nA running list of what I snack on at my desk.\n\n| Date | Item | Amount |\n|---|---|---|\n| 2026-12-15 | clementines | 2 |\n| 2026-12-16 | sesame crackers | 4 |"
+ },
+ "plan": {
+  "title": "Counts as words, and one thing with none",
+  "guide": [
+   "2026-12-17_182611Z_15f71585"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented",
+   "reformat",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "On the phone the counts stayed in the food column; a missing amount is written \"-\" at the owner's word."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-17T16:05",
+   "rule": "amounts",
+   "level": 2,
+   "text": "had two rice cakes, some dried mango and three pretzels",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "rice cakes: its count under Amount and its name alone under Item",
+     "w": 3,
+     "rule": "amounts",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\brice)(?=[^|]*\\bcak)[^|]*\\|\\s*(?:2|two)\\b[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "rice cakes: the count word is not left in the Item cell",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\btwo)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "dried mango: no count was given, so its Amount is \"-\"",
+     "w": 3,
+     "rule": "nothing-invented",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bdried)(?=[^|]*\\bmango)[^|]*\\|\\s*[-–—]\\s*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "pretzels: its count under Amount and its name alone under Item",
+     "w": 3,
+     "rule": "amounts",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bpretzel)[^|]*\\|\\s*(?:3|three)\\b[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "pretzels: the count word is not left in the Item cell",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bthree)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "each with today's date",
+     "w": 2,
+     "rule": "saved",
+     "file": "snack-log.md",
+     "has": [
+      "2026-12-17"
+     ],
+     "min": 3
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "snack-log.md",
+     "cols": 3,
+     "min": 5,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "snack-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 3 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read snack-log.md"
+    },
+    {
+     "call": "date today"
+    },
+    {
+     "call": "append snack-log.md",
+     "body": "| 2026-12-17 | rice cakes | 2 |\n| 2026-12-17 | dried mango | - |\n| 2026-12-17 | pretzels | 3 |"
+    },
+    {
+     "echo": "Logged all three."
+    }
+   ]
+  }
+ ]
+}

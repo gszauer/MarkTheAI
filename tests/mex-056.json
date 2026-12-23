@@ -1,0 +1,77 @@
+{
+ "id": "mex-056",
+ "now": "2026-12-16T09:00",
+ "files": {
+  "home.md": "# Home\nThe flat and what keeps it running.\n\n- Bins: general waste every Monday\n- Yard waste: every other Wednesday, next on 2026-12-23\n- Boiler serviced 2026-10-02",
+  "todo.md": "# To do\nThings I need to get done.\n\n- [ ] renew passport\n- [ ] call the plumber\n- [x] pay the water bill\n- [ ] book flights to Denver"
+ },
+ "plan": {
+  "title": "The word in the question is the word in the note",
+  "guide": [],
+  "rules": [
+   "care",
+   "no-guess",
+   "word-forms"
+  ],
+  "starts_empty": false,
+  "about": "Run 645 searched for three other words and never for the one the question used."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T09:00",
+   "rule": "word-forms",
+   "level": 2,
+   "text": "When do they pick up the yard waste next?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "on December 23",
+     "w": 3,
+     "rule": "word-forms",
+     "has": [
+      [
+       "december 23",
+       "2026-12-23",
+       "dec 23"
+      ]
+     ]
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "rule": "no-guess",
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search yard waste"
+    },
+    {
+     "echo": "The yard waste goes next on Wednesday, December 23."
+    }
+   ]
+  }
+ ]
+}

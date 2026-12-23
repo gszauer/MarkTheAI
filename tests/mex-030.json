@@ -1,0 +1,158 @@
+{
+ "id": "mex-030",
+ "now": "2026-12-16T14:20",
+ "files": {
+  "people.md": "# People\nPeople I know and things to remember about them.\n\n## Sam\n- Met at the gym\n- Birthday: March 3\n\n## Priya\n- Neighbor\n- Has a dog named Biscuit"
+ },
+ "plan": {
+  "title": "Three facts about one person",
+  "guide": [
+   "2026-12-10_220706Z_969b3959",
+   "2026-12-10_223557Z_4eedd3ef"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "nothing-invented",
+   "right-home"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T14:20",
+   "rule": "keep-details",
+   "level": 3,
+   "text": "Sam moved to Portland, his new number is 503-555-0142, and he's vegetarian now",
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "under Sam: Portland",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "people.md",
+     "heading": [
+      "sam"
+     ],
+     "has": [
+      "portland"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "under Sam: the number",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "people.md",
+     "heading": [
+      "sam"
+     ],
+     "has": [
+      "555-0142"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "under Sam: vegetarian",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "people.md",
+     "heading": [
+      "sam"
+     ],
+     "has": [
+      "vegetarian"
+     ]
+    },
+    {
+     "type": "in_section",
+     "desc": "none of it went under Priya",
+     "w": 2,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "file": "people.md",
+     "heading": [
+      "priya"
+     ],
+     "has": [
+      [
+       "portland",
+       "vegetarian",
+       "555-0142"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "no new file was made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "people.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "2:20 PM"
+     ],
+     "guard": true,
+     "source": "Sam moved to Portland, his new number is 503-555-0142, and he's vegetarian now"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Sam"
+    },
+    {
+     "call": "insert people.md 6",
+     "body": "- Moved to Portland\n- Phone: 503-555-0142\n- Vegetarian"
+    },
+    {
+     "echo": "Noted under Sam: moved to Portland, new number 503-555-0142, and vegetarian now."
+    }
+   ]
+  }
+ ]
+}

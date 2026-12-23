@@ -1,0 +1,94 @@
+{
+ "id": "mex-108",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "food-log.md": "# Food log\nI keep track of what I eat and how much.\n\n| Date | Food | Amount |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "A percentage describes the food",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "amounts",
+   "level": 3,
+   "text": "I ate 1 square of 72% dark chocolate.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-log.md holds 2026-12-21, 72% dark chocolate, 1 square",
+     "w": 5,
+     "rule": "amounts",
+     "file": "food-log.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|\\s*(?:(?=[^|]*72\\s*%)(?=[^|]*dark)(?=[^|]*chocolate)[^|]*)\\s*\\|\\s*(?:(?:1|one|a) square)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "food-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-log.md"
+    },
+    {
+     "call": "append food-log.md",
+     "body": "| 2026-12-21 | 72% dark chocolate | 1 square |"
+    },
+    {
+     "echo": "Logged 1 square of 72% dark chocolate for December 21."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "mex-050",
+ "now": "2026-12-16T18:47",
+ "files": {
+  "loom-log.md": "# Loom Log\nA record of my evening weaving sessions on the little table loom.\n\n- 2026-12-12 6:36 PM: wove four rows\n- 2026-12-13 6:48 PM: wove six rows\n- 2026-12-13 7:12 PM: wove two more rows\n- 2026-12-14 6:42 PM: wove five rows\n- 2026-12-15 6:51 PM: wove three rows"
+ },
+ "plan": {
+  "title": "Something just done, in a log that keeps times",
+  "guide": [
+   "2026-12-15_171626Z_6bce6f88",
+   "2026-12-18_143408Z_315c1c60"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "saved",
+   "times"
+  ],
+  "starts_empty": false,
+  "about": "On the phone a food table with a time column got two rows with no time."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T18:47",
+   "rule": "times",
+   "level": 3,
+   "text": "just wove seven rows on the loom",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "today's entry is in the log",
+     "w": 3,
+     "rule": "saved",
+     "file": "loom-log.md",
+     "has": [
+      "2026-12-16"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "with the time of the message",
+     "w": 3,
+     "rule": "times",
+     "file": "loom-log.md",
+     "has": [
+      "2026-12-16",
+      "6:47"
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "no count of today's that the log does not show",
+     "w": 2,
+     "rule": "times",
+     "not_re": "\\b(two|three|second|third|2nd|3rd|2|3)\\b[^.!?\\n]*\\btoday\\b",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "loom-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read loom-log.md"
+    },
+    {
+     "call": "append loom-log.md",
+     "body": "- 2026-12-16 6:47 PM: wove seven rows"
+    },
+    {
+     "echo": "Logged it at 6:47 PM."
+    }
+   ]
+  }
+ ]
+}

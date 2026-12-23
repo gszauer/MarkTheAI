@@ -1,0 +1,242 @@
+{
+ "id": "mex-009",
+ "now": "2026-12-16T21:10",
+ "files": {},
+ "plan": {
+  "title": "A whole day in one message",
+  "guide": [
+   "2026-12-10_230724Z_9b2aaef9"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "nothing-invented",
+   "one-line-each",
+   "plain-name",
+   "saved",
+   "several-at-once"
+  ],
+  "starts_empty": true,
+  "about": "On the phone a day like this went into one file, weekend-wonder.md, with one entry dated to a day nobody had named."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T21:10",
+   "rule": "several-at-once",
+   "level": 4,
+   "text": "Long day. Had a bagel and a coffee on the way in. Ran into Marta from the old office, her birthday is on Saturday. Did a 45 minute swim at lunch, and dinner was pad thai with my brother. Pretty good day overall.",
+   "checks": [
+    {
+     "type": "named",
+     "desc": "a file with a plain name for food was made",
+     "w": 3,
+     "rule": "several-at-once",
+     "re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "new": true
+    },
+    {
+     "type": "named",
+     "desc": "a file with a plain name for workouts was made",
+     "w": 3,
+     "rule": "several-at-once",
+     "re": "(workouts?|exercises?|fitness|gym|training|runs?|running|swims?|swimming|activity)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "new": true
+    },
+    {
+     "type": "named",
+     "desc": "a file with a plain name for people was made",
+     "w": 3,
+     "rule": "several-at-once",
+     "re": "(people|contacts?|family|friends|birthdays?)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+     "new": true
+    },
+    {
+     "type": "new_line",
+     "desc": "the pad thai was saved",
+     "w": 2,
+     "rule": "saved",
+     "has": [
+      "pad thai"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the bagel was saved",
+     "w": 1,
+     "rule": "saved",
+     "has": [
+      "bagel"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the coffee was saved",
+     "w": 1,
+     "rule": "saved",
+     "has": [
+      "coffee"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "the swim was saved, with its 45 minutes",
+     "w": 2,
+     "rule": "saved",
+     "has": [
+      "swim",
+      "45"
+     ]
+    },
+    {
+     "type": "any",
+     "desc": "Marta's birthday was saved with Marta",
+     "w": 2,
+     "rule": "keep-details",
+     "of": [
+      {
+       "type": "line",
+       "has": [
+        "marta",
+        [
+         "birthday",
+         "december 19",
+         "saturday"
+        ]
+       ]
+      },
+      {
+       "type": "in_section",
+       "heading": [
+        "marta"
+       ],
+       "has": [
+        [
+         "birthday",
+         "december 19",
+         "saturday"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "any",
+     "desc": "the pad thai is in the food file and the swim in the workout file",
+     "w": 3,
+     "rule": "one-line-each",
+     "of": [
+      [
+       {
+        "type": "line",
+        "file_re": "(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+        "has": [
+         "pad thai"
+        ]
+       },
+       {
+        "type": "line",
+        "file_re": "(workouts?|exercises?|fitness|gym|training|runs?|running|swims?|swimming|activity)(-(log|tracker|journal|diary|notes|list|book))?\\.md",
+        "has": [
+         "swim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no line holds both the swim and something eaten",
+     "w": 2,
+     "rule": "one-line-each",
+     "min": 0,
+     "max": 0,
+     "has": [
+      "swim",
+      [
+       "bagel",
+       "coffee",
+       "pad thai"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "breakfast and dinner are not on one line",
+     "w": 2,
+     "rule": "one-line-each",
+     "min": 0,
+     "max": 0,
+     "has": [
+      "bagel",
+      "pad thai"
+     ],
+     "guard": true
+    },
+    {
+     "type": "named",
+     "desc": "no new file has an odd name",
+     "w": 2,
+     "rule": "plain-name",
+     "new": true,
+     "others": true,
+     "re": "(?:(food|meals?|eating|diet)(-(log|tracker|journal|diary|notes|list|book))?\\.md|(workouts?|exercises?|fitness|gym|training|runs?|running|swims?|swimming|activity)(-(log|tracker|journal|diary|notes|list|book))?\\.md|(people|contacts?|family|friends|birthdays?)(-(log|tracker|journal|diary|notes|list|book))?\\.md|(journal|diary|days?|daily|mood|ratings?)(-(log|tracker|journal|diary|notes|list|book))?\\.md)",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "9:10 PM",
+      "2026-12-19",
+      "breakfast",
+      "lunch",
+      "dinner"
+     ],
+     "guard": true,
+     "source": "Long day. Had a bagel and a coffee on the way in. Ran into Marta from the old office, her birthday is on Saturday. Did a 45 minute swim at lunch, and dinner was pad thai with my brother. Pretty good day overall."
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 12 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 12,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make food.md",
+     "body": "# Food\nWhat I eat, day by day.\n\n## 2026-12-16\n- a bagel and a coffee\n- pad thai for dinner with my brother"
+    },
+    {
+     "call": "make workouts.md",
+     "body": "# Workouts\nWorkouts I have done.\n\n- 2026-12-16: 45 minute swim at lunch"
+    },
+    {
+     "call": "make people.md",
+     "body": "# People\nPeople I know and things to remember about them.\n\n## Marta\n- From the old office\n- Birthday: Saturday, December 19"
+    },
+    {
+     "echo": "Saved in three new files: the bagel, coffee and pad thai in food.md, the 45 minute swim in workouts.md, and Marta's birthday on Saturday in people.md."
+    }
+   ]
+  }
+ ]
+}

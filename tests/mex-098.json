@@ -1,0 +1,239 @@
+{
+ "id": "mex-098",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "model-railroad-materials.md": "# Model Railroad Materials\nThis tracks what I use on the model railroad.\n\n| Date | Material | Amount |\n|---|---|---|"
+ },
+ "plan": {
+  "title": "A further partial use is a new occurrence",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "again",
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "amounts",
+   "level": 3,
+   "text": "Used 1/2 sheet of tunnel mesh on the model railroad.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "model-railroad-materials.md holds 2026-12-21, tunnel mesh, 1/2 sheet",
+     "w": 5,
+     "rule": "amounts",
+     "file": "model-railroad-materials.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\btunnel)(?=[^|]*\\bmesh)[^|]*\\|\\s*(?:(?:1/2|½|0\\.5|half)\\s*(?:a )?sheet)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "model-railroad-materials.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read model-railroad-materials.md"
+    },
+    {
+     "call": "append model-railroad-materials.md",
+     "body": "| 2026-12-21 | tunnel mesh | 1/2 sheet |"
+    },
+    {
+     "echo": "Logged 1/2 sheet of tunnel mesh."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:42",
+   "rule": "amounts",
+   "level": 3,
+   "text": "Used 3 strips of cork edging.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "model-railroad-materials.md holds 2026-12-21, cork edging, 3 strips",
+     "w": 5,
+     "rule": "amounts",
+     "file": "model-railroad-materials.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bcork)(?=[^|]*\\bedging)[^|]*\\|\\s*(?:3\\ strips)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "model-railroad-materials.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read model-railroad-materials.md"
+    },
+    {
+     "call": "append model-railroad-materials.md",
+     "body": "| 2026-12-21 | cork edging | 3 strips |"
+    },
+    {
+     "echo": "Logged 3 strips of cork edging."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:44",
+   "rule": "again",
+   "level": 3,
+   "text": "Just used another 1/2 sheet of tunnel mesh. That was the rest of the sheet.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "model-railroad-materials.md holds 2026-12-21, tunnel mesh, 1/2 sheet",
+     "w": 5,
+     "rule": "again",
+     "file": "model-railroad-materials.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\btunnel)(?=[^|]*\\bmesh)[^|]*\\|\\s*(?:(?:1/2|½|0\\.5|half)\\s*(?:a )?sheet)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "model-railroad-materials.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read model-railroad-materials.md"
+    },
+    {
+     "call": "append model-railroad-materials.md",
+     "body": "| 2026-12-21 | tunnel mesh | 1/2 sheet |"
+    },
+    {
+     "echo": "Logged the remaining 1/2 sheet as a separate use."
+    }
+   ]
+  }
+ ]
+}

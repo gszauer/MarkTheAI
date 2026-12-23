@@ -1,0 +1,139 @@
+{
+ "id": "mex-105",
+ "now": "2026-12-21T15:40",
+ "files": {},
+ "plan": {
+  "title": "Create two empty tables with a compound heading",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file",
+   "nothing-invented",
+   "reformat",
+   "several-at-once"
+  ],
+  "starts_empty": true
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "empty-file",
+   "level": 1,
+   "text": "Please create incoming-parcels.md for my incoming parcel log and parcel-dimensions.md for my parcel size reference. Start each file with an empty Markdown table. Use exactly these three headers in order for the log: Date and time, Parcel, Count. Keep Date and time together as one header. For the reference, use exactly these headers in order: Parcel, Dimension, Reading.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "incoming-parcels.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "incoming-parcels.md"
+    },
+    {
+     "type": "line",
+     "desc": "the requested three headers",
+     "w": 4,
+     "rule": "empty-file",
+     "file": "incoming-parcels.md",
+     "re": "^\\s*\\|\\s*(?:Date and time)\\s*\\|\\s*(?:Parcel)\\s*\\|\\s*(?:Count)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "a three-cell ruler",
+     "w": 2,
+     "rule": "reformat",
+     "file": "incoming-parcels.md",
+     "re": "^\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*$",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "entries",
+     "desc": "the table starts empty",
+     "w": 3,
+     "rule": "nothing-invented",
+     "file": "incoming-parcels.md",
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "file_exists",
+     "desc": "parcel-dimensions.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "parcel-dimensions.md"
+    },
+    {
+     "type": "line",
+     "desc": "the requested three headers",
+     "w": 4,
+     "rule": "empty-file",
+     "file": "parcel-dimensions.md",
+     "re": "^\\s*\\|\\s*(?:Parcel)\\s*\\|\\s*(?:Dimension)\\s*\\|\\s*(?:Reading)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "a three-cell ruler",
+     "w": 2,
+     "rule": "reformat",
+     "file": "parcel-dimensions.md",
+     "re": "^\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*(?::?-{3,}:?)\\s*\\|\\s*$",
+     "min": 1,
+     "max": 1
+    },
+    {
+     "type": "entries",
+     "desc": "the table starts empty",
+     "w": 3,
+     "rule": "nothing-invented",
+     "file": "parcel-dimensions.md",
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "incoming-parcels.md",
+      "parcel-dimensions.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make incoming-parcels.md",
+     "body": "# Incoming parcels\nThis log tracks when parcels arrive and how many come in.\n\n| Date and time | Parcel | Count |\n|---|---|---|"
+    },
+    {
+     "call": "make parcel-dimensions.md",
+     "body": "# Parcel dimensions\nThis reference holds parcel measurements.\n\n| Parcel | Dimension | Reading |\n|---|---|---|"
+    },
+    {
+     "echo": "Created both files with the requested headers and no data rows."
+    }
+   ]
+  }
+ ]
+}

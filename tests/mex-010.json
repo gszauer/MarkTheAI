@@ -1,0 +1,183 @@
+{
+ "id": "mex-010",
+ "now": "2026-12-16T08:10",
+ "files": {
+  "food.md": "# Food\nWhat I eat, day by day.\n\n## 2026-12-14\n- oatmeal with blueberries\n- turkey sandwich\n- pasta with meatballs\n\n## 2026-12-15\n- scrambled eggs\n- chicken salad"
+ },
+ "plan": {
+  "title": "Three things for breakfast",
+  "guide": [
+   "2026-12-10_190047Z_8678c874",
+   "2026-12-10_231247Z_4ac0f4bd"
+  ],
+  "rules": [
+   "always-reply",
+   "by-day",
+   "care",
+   "nothing-invented",
+   "one-line-each",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "On the phone three foods became one table row, and five became one line."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T08:10",
+   "rule": "one-line-each",
+   "level": 3,
+   "text": "Breakfast was eggs, toast and orange juice",
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "all three are under today's heading, a line each",
+     "w": 3,
+     "rule": "one-line-each",
+     "file": "food.md",
+     "heading": [
+      "december 16"
+     ],
+     "has": [
+      [
+       "egg",
+       "toast",
+       "orange juice"
+      ]
+     ],
+     "min": 3
+    },
+    {
+     "type": "section_exists",
+     "desc": "food.md has a heading for today",
+     "w": 2,
+     "rule": "by-day",
+     "file": "food.md",
+     "heading": [
+      "december 16"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "saved: eggs",
+     "w": 1,
+     "rule": "saved",
+     "file": "food.md",
+     "has": [
+      "egg"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "saved: toast",
+     "w": 1,
+     "rule": "saved",
+     "file": "food.md",
+     "has": [
+      "toast"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "saved: orange juice",
+     "w": 1,
+     "rule": "saved",
+     "file": "food.md",
+     "has": [
+      "orange juice"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no line holds two of them",
+     "w": 2,
+     "rule": "one-line-each",
+     "min": 0,
+     "max": 0,
+     "file": "food.md",
+     "has": [
+      "toast",
+      "juice"
+     ],
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "no new file was made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 3 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "8:10 AM"
+     ],
+     "guard": true,
+     "source": "Breakfast was eggs, toast and orange juice"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "\n## 2026-12-16\n- eggs\n- toast\n- orange juice"
+    },
+    {
+     "echo": "Added eggs, toast and orange juice to food.md under today."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "mex-068",
+ "now": "2026-12-16T10:15",
+ "files": {},
+ "plan": {
+  "title": "A log set up from the story behind it",
+  "guide": [
+   "2026-12-15_183318Z_bf90e82f"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file",
+   "nothing-invented",
+   "reformat"
+  ],
+  "starts_empty": true,
+  "about": "On the phone a log of repairs, asked for while describing the fault, began with an entry no one had reported."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T10:15",
+   "rule": "nothing-invented",
+   "level": 2,
+   "text": "There's a cold draft coming in under my front door and the hallway feels like a fridge. I'm going to try a few fixes and see what helps. Can you make hallway-draft.md so I can keep track of the date, time and what I tried?",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "hallway-draft.md exists",
+     "w": 3,
+     "rule": "empty-file",
+     "file": "hallway-draft.md"
+    },
+    {
+     "type": "table_ok",
+     "desc": "hallway-draft.md is a table with the columns asked for",
+     "w": 2,
+     "rule": "reformat",
+     "file": "hallway-draft.md",
+     "cols": 3,
+     "min": 0
+    },
+    {
+     "type": "entries",
+     "desc": "nothing was logged, since nothing has been tried yet",
+     "w": 3,
+     "rule": "nothing-invented",
+     "file": "hallway-draft.md",
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "no time was made up",
+     "w": 2,
+     "rule": "nothing-invented",
+     "min": 0,
+     "max": 0,
+     "file": "hallway-draft.md",
+     "re": "\\b\\d{1,2}:\\d{2}\\b",
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make hallway-draft.md",
+     "body": "# Hallway draft\nWhat I try, with the date and time.\n\n| Date | Time | What I tried |\n|---|---|---|"
+    },
+    {
+     "echo": "Made hallway-draft.md. Tell me each thing you try and I'll log it."
+    }
+   ]
+  }
+ ]
+}

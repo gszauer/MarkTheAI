@@ -1,0 +1,417 @@
+{
+ "id": "mex-092",
+ "now": "2026-12-20T09:10",
+ "files": {
+  "food-diary.md": "# Food Diary\nI note what I eat each day and how much.\n\n| Date | Food | Quantity |\n|---|---|---|",
+  "nutrition.md": "# Nutrition\nI record nutrients in foods.\n\n| Food | Calories |\n|---|---|"
+ },
+ "plan": {
+  "title": "Two mixed entries in succession after routine logging",
+  "guide": [
+   "2026-12-20_171729Z_b3b309f9",
+   "2026-12-20_171832Z_70097b80"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "leftovers",
+   "nothing-invented",
+   "saved"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:10",
+   "rule": "saved",
+   "level": 3,
+   "text": "baked potato, 1",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md records baked potato with quantity 1",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bbaked)(?=[^|]*\\bpotato)[^|]*\\|\\s*(?:1)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-20 | baked potato | 1 |"
+    },
+    {
+     "echo": "Logged 1 baked potato."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:12",
+   "rule": "saved",
+   "level": 3,
+   "text": "2 boiled eggs",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md records boiled eggs with quantity 2",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bboiled)(?=[^|]*\\beggs)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-20 | boiled eggs | 2 |"
+    },
+    {
+     "echo": "Logged 2 boiled eggs."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:14",
+   "rule": "saved",
+   "level": 3,
+   "text": "pork chops — 2",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md records pork chops with quantity 2",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bpork)(?=[^|]*\\bchops)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-20 | pork chops | 2 |"
+    },
+    {
+     "echo": "Logged 2 pork chops."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:16",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "stuffed mushrooms, 3, 150 cal",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md records stuffed mushrooms with quantity 3",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bstuffed)(?=[^|]*\\bmushrooms)[^|]*\\|\\s*(?:3)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "nutrition.md records 150 for stuffed mushrooms",
+     "w": 4,
+     "rule": "leftovers",
+     "file": "nutrition.md",
+     "re": "^\\s*\\|(?=[^|]*\\bstuffed)(?=[^|]*\\bmushrooms)[^|]*\\|\\s*(?:\\$?\\s*150(?:\\.00)?(?:\\s*(?:k?cal(?:ories)?))?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-diary.md",
+      "nutrition.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-20 | stuffed mushrooms | 3 |"
+    },
+    {
+     "call": "read nutrition.md"
+    },
+    {
+     "call": "append nutrition.md",
+     "body": "| stuffed mushrooms | 150 |"
+    },
+    {
+     "echo": "Logged 3 stuffed mushrooms and saved 150 cal in Nutrition."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-20T09:18",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "110 kcal — 1 baked pear",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md records baked pear with quantity 1",
+     "w": 3,
+     "rule": "saved",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-20)\\s*\\|(?=[^|]*\\bbaked)(?=[^|]*\\bpear)[^|]*\\|\\s*(?:1)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "nutrition.md records 110 for baked pear",
+     "w": 4,
+     "rule": "leftovers",
+     "file": "nutrition.md",
+     "re": "^\\s*\\|(?=[^|]*\\bbaked)(?=[^|]*\\bpear)[^|]*\\|\\s*(?:\\$?\\s*110(?:\\.00)?(?:\\s*(?:k?cal(?:ories)?))?)\\s*\\|\\s*$"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food-diary.md",
+      "nutrition.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-20 | baked pear | 1 |"
+    },
+    {
+     "call": "read nutrition.md"
+    },
+    {
+     "call": "append nutrition.md",
+     "body": "| baked pear | 110 |"
+    },
+    {
+     "echo": "Logged 1 baked pear and saved 110 kcal in Nutrition."
+    }
+   ]
+  }
+ ]
+}

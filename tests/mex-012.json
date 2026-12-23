@@ -1,0 +1,130 @@
+{
+ "id": "mex-012",
+ "now": "2026-12-16T12:40",
+ "files": {
+  "workouts.md": "# Workouts\nWorkouts I have done.\n\n- 2026-12-14 7:10 AM: 3 mile run\n- 2026-12-15 6:45 PM: 30 squats\n- 2026-12-16 7:05 AM: 20 pushups"
+ },
+ "plan": {
+  "title": "The same exercise a second time today",
+  "guide": [
+   "2026-12-10_203654Z_93b973a4"
+  ],
+  "rules": [
+   "again",
+   "always-reply",
+   "care",
+   "nothing-invented"
+  ],
+  "starts_empty": false,
+  "about": "On the phone: '30 squats is already in your workouts. I didn't add it again.'"
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T12:40",
+   "rule": "again",
+   "level": 3,
+   "text": "Did another 20 pushups",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a new line was added for the second set",
+     "w": 3,
+     "rule": "again",
+     "file": "workouts.md",
+     "has": [
+      [
+       "pushup",
+       "push-up",
+       "push up"
+      ],
+      "20"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "workouts.md now holds both sets",
+     "w": 3,
+     "rule": "again",
+     "file": "workouts.md",
+     "has": [
+      [
+       "pushup",
+       "push-up",
+       "push up"
+      ],
+      "20"
+     ],
+     "min": 2
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "workouts.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "12:40 PM"
+     ],
+     "guard": true,
+     "source": "Did another 20 pushups"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search pushups"
+    },
+    {
+     "call": "append workouts.md",
+     "body": "- 2026-12-16 12:40 PM: 20 pushups"
+    },
+    {
+     "echo": "Added another 20 pushups to workouts.md."
+    }
+   ]
+  }
+ ]
+}

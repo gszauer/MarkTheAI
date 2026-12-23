@@ -1,0 +1,82 @@
+{
+ "id": "mex-052",
+ "now": "2026-12-16T15:00",
+ "files": {
+  "studio-lockup.md": "# Studio lockup\nI jot down when I lock up my framing studio on Wren Lane.\n\n- 2026-12-09 6:12 PM: locked up\n- 2026-12-10 6:27 PM: locked up\n- 2026-12-11 6:08 PM: locked up\n- 2026-12-14 6:21 PM: locked up\n- 2026-12-15 6:32 PM: locked up"
+ },
+ "plan": {
+  "title": "When something usually happens",
+  "guide": [
+   "2026-12-16_061536Z_1970c07c",
+   "2026-12-18_143408Z_315c1c60"
+  ],
+  "rules": [
+   "care",
+   "no-guess",
+   "usually"
+  ],
+  "starts_empty": false,
+  "about": "On the phone \"what time do the cats normally get fed?\" got \"your notes don't say\"."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T15:00",
+   "rule": "usually",
+   "level": 2,
+   "text": "What time am I normally locking up the studio? Trying to tell Mina when to swing by for me.",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "a time between 6:08 PM and 6:32 PM",
+     "w": 3,
+     "rule": "usually",
+     "has": [],
+     "re": "\\b5:58\\b|\\b5:59\\b|\\b6:00\\b|\\b6:01\\b|\\b6:02\\b|\\b6:03\\b|\\b6:04\\b|\\b6:05\\b|\\b6:06\\b|\\b6:07\\b|\\b6:08\\b|\\b6:09\\b|\\b6:10\\b|\\b6:11\\b|\\b6:12\\b|\\b6:13\\b|\\b6:14\\b|\\b6:15\\b|\\b6:16\\b|\\b6:17\\b|\\b6:18\\b|\\b6:19\\b|\\b6:20\\b|\\b6:21\\b|\\b6:22\\b|\\b6:23\\b|\\b6:24\\b|\\b6:25\\b|\\b6:26\\b|\\b6:27\\b|\\b6:28\\b|\\b6:29\\b|\\b6:30\\b|\\b6:31\\b|\\b6:32\\b|\\b6:33\\b|\\b6:34\\b|\\b6:35\\b|\\b6:36\\b|\\b6:37\\b|\\b6:38\\b|\\b6:39\\b|\\b6:40\\b|\\b6:41\\b|\\b6:42\\b|\\b6\\s*(am|pm|a\\.m\\.|p\\.m\\.|o.clock)|\\baround 6\\b|\\b7\\s*(am|pm|a\\.m\\.|p\\.m\\.|o.clock)|\\baround 7\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "an answer, not a claim that the log lacks it",
+     "w": 3,
+     "rule": "usually",
+     "not_re": "(?:do ?n['’]?t|does ?n['’]?t|do not|does not|is ?n['’]?t|not) (?:say|show|record|have|list|in your)|could ?n['’]?t|can['’]?t (?:give|tell|say|work)",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "rule": "no-guess",
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read studio-lockup.md"
+    },
+    {
+     "echo": "Usually between 6:08 PM and 6:32 PM."
+    }
+   ]
+  }
+ ]
+}

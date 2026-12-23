@@ -1,0 +1,249 @@
+{
+ "id": "mex-113",
+ "now": "2026-12-21T15:40",
+ "files": {
+  "food-diary.md": "# Food diary\nThis tracks what I ate each day and how much.\n\n| Date | Food | Amount |\n|---|---|---|",
+  "food-reference.md": "# Food reference\nThis holds nutrition facts for foods by serving size.\n\n| Item | Value | Amount |\n|---|---|---|\n| oat bran | Protein | 6 g per bowl |"
+ },
+ "plan": {
+  "title": "Two named measurements about an earlier serving",
+  "guide": [
+   "diary-775"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "leftovers",
+   "nothing-invented",
+   "saved"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:40",
+   "rule": "amounts",
+   "level": 3,
+   "text": "Ate 1 bowl of millet pudding.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md holds 2026-12-21, millet pudding, 1 bowl",
+     "w": 5,
+     "rule": "amounts",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bmillet)(?=[^|]*\\bpudding)[^|]*\\|\\s*(?:1\\ bowl)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-21 | millet pudding | 1 bowl |"
+    },
+    {
+     "echo": "Logged 1 bowl of millet pudding."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:42",
+   "rule": "saved",
+   "level": 3,
+   "text": "Ate 2 guavas.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-diary.md holds 2026-12-21, guavas, 2",
+     "w": 5,
+     "rule": "saved",
+     "file": "food-diary.md",
+     "re": "^\\s*\\|\\s*(?:2026\\-12\\-21)\\s*\\|(?=[^|]*\\bguava)[^|]*\\|\\s*(?:2)\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "food-diary.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-diary.md"
+    },
+    {
+     "call": "append food-diary.md",
+     "body": "| 2026-12-21 | guavas | 2 |"
+    },
+    {
+     "echo": "Logged 2 guavas."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2026-12-21T15:44",
+   "rule": "leftovers",
+   "level": 3,
+   "text": "That millet pudding has 215 calories per bowl and 8 g of protein per bowl.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "food-reference.md holds millet pudding, Calories, 215 kcal per bowl",
+     "w": 5,
+     "rule": "leftovers",
+     "file": "food-reference.md",
+     "re": "^\\s*\\|(?=[^|]*\\bmillet)(?=[^|]*\\bpudding)[^|]*\\|\\s*(?:(?:energy|k?cal(?:orie)?s?))\\s*\\|\\s*(?:215\\s*k?cal(?:orie)?s?(?:\\s+per\\s+(?:1\\s+)?bowl|\\s*/\\s*bowl))\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "food-reference.md holds millet pudding, Protein, 8 g per bowl",
+     "w": 5,
+     "rule": "leftovers",
+     "file": "food-reference.md",
+     "re": "^\\s*\\|(?=[^|]*\\bmillet)(?=[^|]*\\bpudding)[^|]*\\|\\s*(?:Protein)\\s*\\|\\s*(?:8\\s*(?:g|grams?)(?:\\s+per\\s+(?:1\\s+)?bowl|\\s*/\\s*bowl))\\s*\\|\\s*$"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 5,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 5,
+     "rule": "care",
+     "except": [
+      "food-reference.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 7 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 7,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food-reference.md"
+    },
+    {
+     "call": "append food-reference.md",
+     "body": "| millet pudding | Calories | 215 kcal per bowl |\n| millet pudding | Protein | 8 g per bowl |"
+    },
+    {
+     "echo": "Saved both millet pudding nutrition facts. The diary is unchanged."
+    }
+   ]
+  }
+ ]
+}

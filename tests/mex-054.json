@@ -1,0 +1,85 @@
+{
+ "id": "mex-054",
+ "now": "2026-12-16T15:00",
+ "files": {
+  "sign-switch.md": "# Window sign\nI log when I flip the window sign to open at the copy shop.\n\n- 2026-12-10 8:10 AM: flipped to open\n- 2026-12-11 8:35 AM: flipped to open\n- 2026-12-12 9:10 AM: flipped to open\n- 2026-12-14 8:25 AM: flipped to open\n- 2026-12-15 8:50 AM: flipped to open"
+ },
+ "plan": {
+  "title": "An average time",
+  "guide": [
+   "2026-12-16_061536Z_1970c07c",
+   "2026-12-18_143408Z_315c1c60"
+  ],
+  "rules": [
+   "care",
+   "no-guess",
+   "usually"
+  ],
+  "starts_empty": false,
+  "about": "The owner: Mark could have averaged the times and said about 9:20 PM."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T15:00",
+   "rule": "usually",
+   "level": 2,
+   "text": "Hey, can you average the times in my window sign log? Curious when I actually flip it to open.",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "about 8:38 AM",
+     "w": 3,
+     "rule": "usually",
+     "has": [],
+     "re": "\\b8:36\\b|\\b8:37\\b|\\b8:38\\b|\\b8:39\\b|\\b8:40\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "an answer, not a claim that the log lacks it",
+     "w": 3,
+     "rule": "usually",
+     "not_re": "(?:do ?n['’]?t|does ?n['’]?t|do not|does not|is ?n['’]?t|not) (?:say|show|record|have|list|in your)|could ?n['’]?t|can['’]?t (?:give|tell|say|work)",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "rule": "no-guess",
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read sign-switch.md"
+    },
+    {
+     "call": "calc (8:10 AM + 8:35 AM + 9:10 AM + 8:25 AM + 8:50 AM) / 5"
+    },
+    {
+     "echo": "On average at 8:38 AM."
+    }
+   ]
+  }
+ ]
+}

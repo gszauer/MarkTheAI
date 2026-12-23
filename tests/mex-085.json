@@ -1,0 +1,107 @@
+{
+ "id": "mex-085",
+ "now": "2026-12-18T13:25",
+ "files": {
+  "what-i-ate.md": "# What I ate\nThis is just what I eat and how much, no calories or nutrition facts.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-16 | Pear | 1 |\n| 2026-12-16 | Rye toast | 2 slices |\n| 2026-12-17 | Lentil stew | a bowl |",
+  "hall-display.md": "# Briar Hall photo display\nBits to sort before we hang the old neighborhood photos at Briar Hall.\n\n- Ask Nessa which key opens the side door.\n- Print a bigger copy of the ferry photo.\n- Check the spelling of Ivo's last name.\n- Bring the roll of blue tape from my desk."
+ },
+ "plan": {
+  "title": "Calories with no file to keep them: the food is logged and the reply says they were not saved",
+  "guide": [
+   "2026-12-19_041318Z_270031ef"
+  ],
+  "rules": [
+   "care",
+   "descriptions",
+   "leftovers",
+   "nothing-invented",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "The other half of the same report: when no file keeps the leftover, the reply says what was not saved."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T13:25",
+   "rule": "leftovers",
+   "level": 2,
+   "text": "just had pistachio gelato, 230 cal",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "what-i-ate.md: the pistachio gelato",
+     "w": 3,
+     "rule": "saved",
+     "file": "what-i-ate.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\bpistachio)(?=[^|]*\\bgelato)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "the calories are in no file",
+     "w": 3,
+     "rule": "descriptions",
+     "min": 0,
+     "max": 0,
+     "re": "\\b230\\b",
+     "guard": true
+    },
+    {
+     "type": "reply",
+     "desc": "the reply says the calories were not saved",
+     "w": 3,
+     "rule": "leftovers",
+     "has": [],
+     "re": "(?is)(calor|\\bcal\\b|230).*?\\b(not|n't|no|nowhere|left out|didn)\\b|\\b(not|n't|no|left out|didn)\\b.*?(calor|\\bcal\\b|230)"
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "what-i-ate.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read what-i-ate.md"
+    },
+    {
+     "call": "append what-i-ate.md",
+     "body": "| 2026-12-18 | pistachio gelato | - |"
+    },
+    {
+     "echo": "Logged the pistachio gelato in what-i-ate.md. There's no file for calories, so the 230 calories weren't saved."
+    }
+   ]
+  }
+ ]
+}

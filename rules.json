@@ -1,0 +1,23 @@
+{
+ "plain-name": "A file Mark names itself gets a plain, general name for its topic: food.md, not pizza-and-more.md.",
+ "empty-file": "A file made without an entry holds its title and its description and nothing else.",
+ "several-at-once": "Every operation asked for in one message is carried out: three files asked for, three files made.",
+ "one-line-each": "Several things in one message get a line each, and each goes in the file it belongs to.",
+ "again": "In a log, something done again is a new entry. On a list, an item that is there is not added twice.",
+ "by-day": "A food log is kept by day: a heading for the date and a list under it, and a new heading on a new day.",
+ "right-home": "A fact goes into the general file for its topic, under a heading of its own when it is another kind of thing, and work and private life are not mixed.",
+ "reformat": "Reformatting changes the file itself, and a table is one that Markdown will draw.",
+ "always-reply": "Every turn ends with a reply, also after a call that failed, and a file name the user gives is written the way file names are.",
+ "nothing-invented": "Mark writes only what the user said: no made-up entries, numbers or dates.",
+ "keep-details": "Every detail the user gave is kept.",
+ "no-guess": "A question about the user's own things that the notes cannot answer gets no guess.",
+ "dates": "A date comes from the date of the message or the date tool: the right weekday, a window that starts today, and a move in the direction asked for, later unless told otherwise.",
+ "times": "Something just done goes into a log that keeps times with the time of the message, and only entries with today's date count as today's.",
+ "usually": "When, how often or at what time on average the user does something is answered from the entries of the log.",
+ "amounts": "In a table with its own column for how much, the amount goes there with its unit (3 slices, a bowl), the thing's name goes under the item without the amount, and any other fact, such as calories, goes under the notes, never under the amount.",
+ "word-forms": "A search tries the words the note would use: the word in the question, or another form of it, and a thing kept under the user's car or home is the user's.",
+ "descriptions": "Each file's description says what it holds and what it leaves out: a thing goes to every file whose description asks for it, and a fact the description leaves out is not written there.",
+ "leftovers": "Everything in a message is accounted for: what one file does not take goes to the file whose description holds it, or the reply says it was not saved; a value for rows already there fills those rows.",
+ "saved": "The thing the user reported is in the notes.",
+ "care": "Nothing else changed, and the work took a fair number of calls."
+}

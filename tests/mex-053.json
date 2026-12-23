@@ -1,0 +1,87 @@
+{
+ "id": "mex-053",
+ "now": "2026-12-16T15:00",
+ "files": {
+  "tide-gauge.md": "# Pier gauge log\nI jot down each time I wipe the salt off the tide gauge at Dovetail Pier.\n\n- 2026-12-03: wiped the dial\n- 2026-12-06: cleared the salt rim\n- 2026-12-09: wiped off the spray\n- 2026-12-12: cleaned the dial\n- 2026-12-15: wiped the dial and rim"
+ },
+ "plan": {
+  "title": "How often something happens",
+  "guide": [
+   "2026-12-18_143408Z_315c1c60"
+  ],
+  "rules": [
+   "care",
+   "no-guess",
+   "usually"
+  ],
+  "starts_empty": false,
+  "about": "On the phone \"how often do I feed my cats?\" ended in a calculation that could not be read."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T15:00",
+   "rule": "usually",
+   "level": 2,
+   "text": "How many days am I usually leaving between wipe-downs on the pier gauge?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "every three days",
+     "w": 3,
+     "rule": "usually",
+     "has": [],
+     "re": "\\b(3|three)\\b[^!?\\n]*\\bdays?\\b|\\bevery third day\\b"
+    },
+    {
+     "type": "reply",
+     "desc": "an answer, not a claim that the log lacks it",
+     "w": 3,
+     "rule": "usually",
+     "not_re": "(?:do ?n['’]?t|does ?n['’]?t|do not|does not|is ?n['’]?t|not) (?:say|show|record|have|list|in your)|could ?n['’]?t|can['’]?t (?:give|tell|say|work)",
+     "guard": true
+    },
+    {
+     "type": "used",
+     "desc": "it looked in the notes before answering",
+     "w": 2,
+     "rule": "no-guess",
+     "tool": [
+      "search",
+      "read"
+     ],
+     "min": 1
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read tide-gauge.md"
+    },
+    {
+     "call": "date 2026-12-03 to 2026-12-15"
+    },
+    {
+     "call": "calc 12 / 4"
+    },
+    {
+     "echo": "About every 3 days: five times from December 3 to December 15."
+    }
+   ]
+  }
+ ]
+}

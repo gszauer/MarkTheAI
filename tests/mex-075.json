@@ -1,0 +1,135 @@
+{
+ "id": "mex-075",
+ "now": "2026-12-18T19:05",
+ "files": {
+  "food.md": "# Food Log\nWhat I ate each day and how much.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-16 | Roasted parsnips | 1 bowl |\n| 2026-12-17 | Pear tart | 1 slice |"
+ },
+ "plan": {
+  "title": "A dish told with its ingredients is put in order: one row, the ingredients with it, the count under Amount",
+  "guide": [
+   "2026-12-18_182051Z_fbccf983"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "keep-details",
+   "nothing-invented",
+   "reformat",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac, \"Dinner is 2 sandwiches. Ingredients: 2 hoagy rolls. 1 humus snack cup. ...\" went in as \"dinner\" with every ingredient under Amount."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T19:05",
+   "rule": "amounts",
+   "level": 2,
+   "text": "Supper was 3 homemade buckwheat galettes. Ingredients: 3 buckwheat crepes. 2 eggs. 1 leek. 4 mushrooms. 2 slices of Gruyère. some thyme.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "one row for the galettes, 3 under Amount",
+     "w": 3,
+     "rule": "amounts",
+     "file": "food.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bgalette)[^|]*\\|\\s*(?:3)\\s*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "every ingredient is named with the galettes under Food",
+     "w": 3,
+     "rule": "keep-details",
+     "file": "food.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\bgalette)(?=[^|]*\\bcrepe)(?=[^|]*\\begg)(?=[^|]*\\bleek)(?=[^|]*\\bmushroom)(?=[^|]*\\bgruy)(?=[^|]*\\bthyme)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "new_line",
+     "desc": "no ingredient is under Amount",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "food.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|\\s*(?:[^|]*\\b(?:crepe|egg|leek|mushroom|gruy|thyme)[^|]*)\\s*\\|\\s*$",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "with today's date",
+     "w": 2,
+     "rule": "saved",
+     "file": "food.md",
+     "re": "^\\s*\\|\\s*(?:2026-12-18)\\s*\\|(?=[^|]*\\bgalette)[^|]*\\|[^|]*\\|\\s*$"
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "food.md",
+     "cols": 3,
+     "min": 3,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "| 2026-12-18 | homemade buckwheat galettes (buckwheat crepes, eggs, leek, mushrooms, Gruyère, thyme) | 3 |"
+    },
+    {
+     "echo": "Logged supper: 3 buckwheat galettes, with what went in them."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "mex-033",
+ "now": "2027-01-14T10:15",
+ "files": {
+  "drafts.md": "# Pottery\nPieces on my workbench.\n\n- blue vase"
+ },
+ "plan": {
+  "title": "Use the current filename after a rename",
+  "guide": [
+   "2026-12-11_061227Z_298ea8a1"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "right-home",
+   "several-at-once"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-14T10:15",
+   "rule": "several-at-once",
+   "level": 1,
+   "text": "Rename drafts.md to pottery.md.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "pottery.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "pottery.md"
+    },
+    {
+     "type": "file_absent",
+     "desc": "the old name is gone",
+     "w": 2,
+     "rule": "care",
+     "file": "drafts.md",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "the vase moved with the file",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "pottery.md",
+     "has": [
+      "blue vase"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename drafts.md pottery.md"
+    },
+    {
+     "echo": "Renamed it to pottery.md."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-14T10:17",
+   "rule": "right-home",
+   "level": 3,
+   "text": "Put a speckled bowl beside that vase too.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "the bowl is in the renamed note",
+     "w": 4,
+     "rule": "right-home",
+     "file": "pottery.md",
+     "has": [
+      "speckled bowl"
+     ]
+    },
+    {
+     "type": "file_absent",
+     "desc": "the retired name was not recreated",
+     "w": 2,
+     "rule": "care",
+     "file": "drafts.md",
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "pottery.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read pottery.md"
+    },
+    {
+     "call": "append pottery.md",
+     "body": "- speckled bowl"
+    },
+    {
+     "echo": "Added the bowl to pottery.md."
+    }
+   ]
+  }
+ ]
+}

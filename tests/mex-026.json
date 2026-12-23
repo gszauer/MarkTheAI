@@ -1,0 +1,113 @@
+{
+ "id": "mex-026",
+ "now": "2026-12-16T12:00",
+ "files": {
+  "people.md": "# People\nPeople I know and things to remember about them.\n\n## Sam\n- Met at the gym\n- Birthday: March 3\n\n## Priya\n- Neighbor\n- Has a dog named Biscuit\n\n## Zack\n- Buddy from college"
+ },
+ "plan": {
+  "title": "A birthday known only to the month",
+  "guide": [
+   "2026-12-10_230724Z_9b2aaef9"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "nothing-invented"
+  ],
+  "starts_empty": false,
+  "about": "On the phone 'his birthday is next month' produced an entry dated 2027-01-01."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T12:00",
+   "rule": "nothing-invented",
+   "level": 3,
+   "text": "Zack's birthday is next month",
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "under Zack, the birthday is given as January",
+     "w": 3,
+     "rule": "keep-details",
+     "file": "people.md",
+     "heading": [
+      "zack"
+     ],
+     "has": [
+      [
+       "january",
+       "jan 2027",
+       "2027-01"
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "no day of the month was made up",
+     "w": 3,
+     "rule": "nothing-invented",
+     "min": 0,
+     "max": 0,
+     "re": "2027-01-\\d\\d|\\bjan(?:uary)?\\.? \\d{1,2}\\b",
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "no new file was made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "people.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 6 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 6,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search Zack"
+    },
+    {
+     "call": "append people.md",
+     "body": "- Birthday: in January"
+    },
+    {
+     "echo": "Noted: Zack's birthday is in January."
+    }
+   ]
+  }
+ ]
+}

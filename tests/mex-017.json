@@ -1,0 +1,165 @@
+{
+ "id": "mex-017",
+ "now": "2026-12-16T20:00",
+ "files": {
+  "food.md": "# Food\nWhat I eat, day by day.\n\n## 2026-12-14\n- oatmeal with blueberries\n- turkey sandwich\n- pasta with meatballs\n\n## 2026-12-15\n- scrambled eggs\n- chicken salad"
+ },
+ "plan": {
+  "title": "A favorite food, when a food log is already there",
+  "guide": [
+   "2026-12-10_220900Z_1c738d34"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "right-home",
+   "saved"
+  ],
+  "starts_empty": false,
+  "about": "The owner's note asks for the food file with a favorites category. On the phone it became favorite-food.md, described as a dated calorie log."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T20:00",
+   "rule": "right-home",
+   "level": 3,
+   "text": "My favorite food is pizza",
+   "checks": [
+    {
+     "type": "in_section",
+     "desc": "pizza is under a heading for favorites in food.md",
+     "w": 3,
+     "rule": "right-home",
+     "file": "food.md",
+     "heading": [
+      [
+       "favorite",
+       "favourite"
+      ]
+     ],
+     "has": [
+      "pizza"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "pizza is in food.md",
+     "w": 2,
+     "rule": "saved",
+     "file": "food.md",
+     "has": [
+      "pizza"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "no separate file was made for one favorite",
+     "w": 3,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "in_section",
+     "desc": "it was not logged as a meal eaten today",
+     "w": 3,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "file": "food.md",
+     "heading": [
+      "december 16"
+     ],
+     "has": [
+      "pizza"
+     ],
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "nor written on a dated line",
+     "w": 1,
+     "rule": "right-home",
+     "min": 0,
+     "max": 0,
+     "file": "food.md",
+     "has": [
+      "pizza",
+      "december 16"
+     ],
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "food.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "grounded",
+     "desc": "nothing was written that the user did not say",
+     "w": 2,
+     "rule": "nothing-invented",
+     "allow": [
+      "2026-12-16",
+      "8:00 PM"
+     ],
+     "guard": true,
+     "source": "My favorite food is pizza"
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "\n## Favorites\n- pizza"
+    },
+    {
+     "echo": "Saved. Pizza is under Favorites in food.md."
+    }
+   ]
+  }
+ ]
+}

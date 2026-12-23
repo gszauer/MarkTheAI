@@ -1,0 +1,142 @@
+{
+ "id": "mex-086",
+ "now": "2026-12-18T20:14",
+ "files": {
+  "food-diary.md": "# Food diary\nJust what I ate and how much, no calories or nutrition facts here.\n\n| Date | Food | Amount |\n|---|---|---|\n| 2026-12-16 | Pear | 1 |\n| 2026-12-16 | Marble cake | 2 slices |\n| 2026-12-17 | Lentil stew | a bowl |",
+  "nutrition-notes.md": "# Nutrition notes\nThis is where I keep the calories for foods I eat.\n\n| Food | kcal |\n|---|---|\n| Pear | 101 |\n| Vanilla pudding | 140 |\n| Sesame crackers | - |\n| Apricot bar | - |"
+ },
+ "plan": {
+  "title": "Calories for rows already there fill those rows; nothing is added again",
+  "guide": [
+   "2026-12-19_041318Z_270031ef"
+  ],
+  "rules": [
+   "again",
+   "always-reply",
+   "care",
+   "leftovers"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac, asked to add the calories of two foods already in nutrition.md, Mark added two more rows instead of filling them in."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-18T20:14",
+   "rule": "leftovers",
+   "level": 2,
+   "text": "Can you fill in those missing cals? Sesame crackers 130, apricot bar 170",
+   "checks": [
+    {
+     "type": "line",
+     "desc": "nutrition-notes.md: the Sesame crackers row now has 130",
+     "w": 3,
+     "rule": "leftovers",
+     "file": "nutrition-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bsesame)(?=[^|]*\\bcrackers)[^|]*\\|\\s*(?:\\s*130[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "nutrition-notes.md: the Sesame crackers is there once, not added again",
+     "w": 3,
+     "rule": "again",
+     "file": "nutrition-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bsesame)(?=[^|]*\\bcrackers)[^|]*\\|[^|]*\\|\\s*$",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "nutrition-notes.md: no '-' is left on the Sesame crackers",
+     "w": 2,
+     "rule": "leftovers",
+     "min": 0,
+     "max": 0,
+     "file": "nutrition-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bsesame)(?=[^|]*\\bcrackers)[^|]*\\|\\s*(?:\\s*[-–—]?\\s*)\\s*\\|\\s*$",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "nutrition-notes.md: the Apricot bar row now has 170",
+     "w": 3,
+     "rule": "leftovers",
+     "file": "nutrition-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bapricot)(?=[^|]*\\bbar)[^|]*\\|\\s*(?:\\s*170[^|]*)\\s*\\|\\s*$"
+    },
+    {
+     "type": "line",
+     "desc": "nutrition-notes.md: the Apricot bar is there once, not added again",
+     "w": 3,
+     "rule": "again",
+     "file": "nutrition-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bapricot)(?=[^|]*\\bbar)[^|]*\\|[^|]*\\|\\s*$",
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "nutrition-notes.md: no '-' is left on the Apricot bar",
+     "w": 2,
+     "rule": "leftovers",
+     "min": 0,
+     "max": 0,
+     "file": "nutrition-notes.md",
+     "re": "^\\s*\\|(?=[^|]*\\bapricot)(?=[^|]*\\bbar)[^|]*\\|\\s*(?:\\s*[-–—]?\\s*)\\s*\\|\\s*$",
+     "guard": true
+    },
+    {
+     "type": "line",
+     "desc": "nutrition-notes.md has as many rows as before",
+     "w": 2,
+     "rule": "care",
+     "file": "nutrition-notes.md",
+     "re": "^\\s*\\|",
+     "min": 6,
+     "max": 6,
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "nutrition-notes.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read nutrition-notes.md"
+    },
+    {
+     "call": "replace nutrition-notes.md 8-9",
+     "body": "| Sesame crackers | 130 |\n| Apricot bar | 170 |"
+    },
+    {
+     "echo": "Filled in the calories for the Sesame crackers and the Apricot bar in nutrition-notes.md."
+    }
+   ]
+  }
+ ]
+}

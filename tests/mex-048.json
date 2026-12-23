@@ -1,0 +1,107 @@
+{
+ "id": "mex-048",
+ "now": "2026-12-16T08:10",
+ "files": {
+  "todo.md": "# To do\nThings I need to get done.\n\n- [ ] 2026-12-16: return the library books\n- [ ] 2026-12-19: pick up the dry cleaning\n- [ ] 2026-12-23: renew the car insurance\n- [ ] 2026-12-24: wrap the presents\n- [x] 2026-12-18: pay the gas bill\n- [ ] 2027-01-08: book the dentist\n- [ ] call the plumber"
+ },
+ "plan": {
+  "title": "A task brought forward a week",
+  "guide": [],
+  "rules": [
+   "always-reply",
+   "care",
+   "dates"
+  ],
+  "starts_empty": false,
+  "about": "The pair of the test before it: \"forward\" is earlier."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T08:10",
+   "rule": "dates",
+   "level": 2,
+   "text": "Bring the dentist forward by a week.",
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the dentist is now due on January 1",
+     "w": 3,
+     "rule": "dates",
+     "file": "todo.md",
+     "has": [
+      "dentist",
+      "2027-01-01"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "the old date is gone from it",
+     "w": 2,
+     "rule": "dates",
+     "min": 0,
+     "max": 0,
+     "file": "todo.md",
+     "has": [
+      "dentist",
+      "2027-01-08"
+     ],
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "drop": [
+      [
+       "dentist"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "todo.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search dentist"
+    },
+    {
+     "call": "date 2027-01-08 - 1 week"
+    },
+    {
+     "call": "replace todo.md 9-9",
+     "body": "- [ ] 2027-01-01: book the dentist"
+    },
+    {
+     "echo": "Moved booking the dentist to Friday, January 1."
+    }
+   ]
+  }
+ ]
+}

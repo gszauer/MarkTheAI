@@ -1,0 +1,118 @@
+{
+ "id": "mex-066",
+ "now": "2026-12-16T20:35",
+ "files": {
+  "tide-marks.md": "# Tide Marks\nI jot down where the tide reaches on the old ferry ramp.\n\n| Date | Time | Tide mark |\n|---|---|---|\n| 2026-12-15 | 7:20 AM | Just below the iron ring |\n| 2026-12-15 | 5:45 PM | At the first seam in the ramp |\n| 2026-12-16 | | Level with the faded white stripe |\n| 2026-12-16 | | Just shy of the brass bolt |"
+ },
+ "plan": {
+  "title": "A timed table whose last rows have no time",
+  "guide": [
+   "2026-12-16_080104Z_9c5a5453"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "nothing-invented",
+   "reformat",
+   "saved",
+   "times"
+  ],
+  "starts_empty": false,
+  "about": "On the phone, once two rows of a timed food table had no time, every new row was left without one too."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T20:35",
+   "rule": "times",
+   "level": 3,
+   "text": "Just checked the tide mark again, it's at the rivet.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a row for today",
+     "w": 3,
+     "rule": "saved",
+     "file": "tide-marks.md",
+     "has": [
+      "rivet",
+      "2026-12-16"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "with the time of the message in the Time column",
+     "w": 3,
+     "rule": "times",
+     "file": "tide-marks.md",
+     "re": "^\\s*\\|[^|]*\\|(?=[^|]*\\b8:35)[^|]*\\|"
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "tide-marks.md",
+     "cols": 3,
+     "min": 5,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "tide-marks.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read tide-marks.md"
+    },
+    {
+     "call": "append tide-marks.md",
+     "body": "| 2026-12-16 | 8:35 PM | rivet |"
+    },
+    {
+     "echo": "Logged it at 8:35 PM."
+    }
+   ]
+  }
+ ]
+}

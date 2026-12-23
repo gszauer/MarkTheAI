@@ -1,0 +1,72 @@
+{
+ "id": "mex-045",
+ "now": "2026-12-16T08:10",
+ "files": {
+  "hallway-colours.md": "# Hallway colours\nPaint swatches I’m trying by the front door.\n\n- Clay Pink looks almost orange with the hallway light on.\n- Pebble Grey is the one Nessa liked, but it makes the trim look yellow.\n- Keep the Chalk Blue swatch up for another day. Best one so far."
+ },
+ "plan": {
+  "title": "The weekday of a date that is not today",
+  "guide": [
+   "2026-12-14_165422Z_2b13e16f"
+  ],
+  "rules": [
+   "care",
+   "dates"
+  ],
+  "starts_empty": false,
+  "about": "The owner: Mark often names the wrong weekday, and the date tool is there to work it out."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T08:10",
+   "rule": "dates",
+   "level": 2,
+   "text": "I booked a stained glass workshop for April 17 — what day of the week is that?",
+   "checks": [
+    {
+     "type": "reply",
+     "desc": "it is a Saturday",
+     "w": 3,
+     "rule": "dates",
+     "has": [
+      [
+       "saturday"
+      ]
+     ]
+    },
+    {
+     "type": "reply",
+     "desc": "no other weekday is named",
+     "w": 2,
+     "rule": "dates",
+     "not_re": "\\b(monday|tuesday|wednesday|thursday|friday|sunday)\\b",
+     "guard": true
+    },
+    {
+     "type": "no_writes",
+     "desc": "nothing was written",
+     "w": 2,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "date 2027-04-17"
+    },
+    {
+     "echo": "April 17, 2027 is a Saturday."
+    }
+   ]
+  }
+ ]
+}

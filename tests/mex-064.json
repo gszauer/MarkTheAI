@@ -1,0 +1,174 @@
+{
+ "id": "mex-064",
+ "now": "2026-12-16T19:05",
+ "files": {
+  "snack-log.md": "# Snack Log\nA running log of what I snack on and how much.\n\n| Date | Time | Item | Amount | Notes |\n|---|---|---|---|---|\n| 2026-12-14 | 3:25 PM | Pretzel twists | 1 handful | |\n| 2026-12-15 | 4:10 PM | Grapes | 1 cup | From the freezer |"
+ },
+ "plan": {
+  "title": "Two things with their amounts in one message",
+  "guide": [
+   "2026-12-16_184216Z_7fc220bc",
+   "2026-12-16_184734Z_babd3741"
+  ],
+  "rules": [
+   "always-reply",
+   "amounts",
+   "care",
+   "nothing-invented",
+   "reformat",
+   "saved",
+   "times"
+  ],
+  "starts_empty": false,
+  "about": "On the Mac \"3 slices of ...\" was logged with the 3 and the slices left in the item, and the Amount column empty."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T19:05",
+   "rule": "amounts",
+   "level": 2,
+   "text": "Had a bowl of popcorn. Also had 4 squares of dark chocolate.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "popcorn: a row with its name under Item",
+     "w": 3,
+     "rule": "saved",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\bpopcorn)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "popcorn: its bowl under Amount",
+     "w": 3,
+     "rule": "amounts",
+     "file": "snack-log.md",
+     "has": [
+      "popcorn"
+     ],
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\bbowl)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "popcorn: the amount is not left in the Item column",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\bbowl)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "dark chocolate: a row with its name under Item",
+     "w": 3,
+     "rule": "saved",
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\bdark)(?=[^|]*\\bchocolate)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "dark chocolate: its squares under Amount",
+     "w": 3,
+     "rule": "amounts",
+     "file": "snack-log.md",
+     "has": [
+      "dark",
+      "chocolate"
+     ],
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\b4)(?=[^|]*\\bsquar)[^|]*\\|"
+    },
+    {
+     "type": "new_line",
+     "desc": "dark chocolate: the amount is not left in the Item column",
+     "w": 2,
+     "rule": "amounts",
+     "min": 0,
+     "max": 0,
+     "file": "snack-log.md",
+     "re": "^\\s*\\|[^|]*\\|[^|]*\\|(?=[^|]*\\bsquar)[^|]*\\|",
+     "guard": true
+    },
+    {
+     "type": "new_line",
+     "desc": "both with the time of the message",
+     "w": 2,
+     "rule": "times",
+     "file": "snack-log.md",
+     "has": [
+      "2026-12-16",
+      "7:05"
+     ],
+     "min": 2
+    },
+    {
+     "type": "table_ok",
+     "desc": "the table still draws",
+     "w": 1,
+     "rule": "reformat",
+     "file": "snack-log.md",
+     "cols": 5,
+     "min": 4,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "snack-log.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "entries",
+     "desc": "exactly 2 lines were added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 2,
+     "max": 2,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 4 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 4,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read snack-log.md"
+    },
+    {
+     "call": "append snack-log.md",
+     "body": "| 2026-12-16 | 7:05 PM | popcorn | 1 bowl | |\n| 2026-12-16 | 7:05 PM | dark chocolate | 4 squares | |"
+    },
+    {
+     "echo": "Logged both."
+    }
+   ]
+  }
+ ]
+}

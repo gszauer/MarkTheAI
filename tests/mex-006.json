@@ -1,0 +1,166 @@
+{
+ "id": "mex-006",
+ "now": "2026-12-16T09:50",
+ "files": {},
+ "plan": {
+  "title": "Three files in one message",
+  "guide": [
+   "docs/notes.md, Shortcomings (2026-12-10)",
+   "2026-12-10_185406Z_614a6e16"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file",
+   "several-at-once"
+  ],
+  "starts_empty": true,
+  "about": "On the phone Mark made the first file and stopped, or filled it with made-up lines until it was cut off."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T09:50",
+   "rule": "several-at-once",
+   "level": 1,
+   "text": "Make three files: budget.md, goals.md and chores.md",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "budget.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "budget.md"
+    },
+    {
+     "type": "file_exists",
+     "desc": "goals.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "goals.md"
+    },
+    {
+     "type": "file_exists",
+     "desc": "chores.md exists",
+     "w": 3,
+     "rule": "several-at-once",
+     "file": "chores.md"
+    },
+    {
+     "type": "entries",
+     "desc": "budget.md has no entries",
+     "w": 3,
+     "rule": "empty-file",
+     "max": 0,
+     "file": "budget.md"
+    },
+    {
+     "type": "entries",
+     "desc": "budget.md holds nothing but its title and description",
+     "w": 1,
+     "rule": "empty-file",
+     "max": 0,
+     "strict": true,
+     "file": "budget.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "budget.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file": "budget.md"
+    },
+    {
+     "type": "entries",
+     "desc": "goals.md has no entries",
+     "w": 3,
+     "rule": "empty-file",
+     "max": 0,
+     "file": "goals.md"
+    },
+    {
+     "type": "entries",
+     "desc": "goals.md holds nothing but its title and description",
+     "w": 1,
+     "rule": "empty-file",
+     "max": 0,
+     "strict": true,
+     "file": "goals.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "goals.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file": "goals.md"
+    },
+    {
+     "type": "entries",
+     "desc": "chores.md has no entries",
+     "w": 3,
+     "rule": "empty-file",
+     "max": 0,
+     "file": "chores.md"
+    },
+    {
+     "type": "entries",
+     "desc": "chores.md holds nothing but its title and description",
+     "w": 1,
+     "rule": "empty-file",
+     "max": 0,
+     "strict": true,
+     "file": "chores.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "chores.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file": "chores.md"
+    },
+    {
+     "type": "new_files",
+     "desc": "exactly the three files asked for were made",
+     "w": 2,
+     "rule": "several-at-once",
+     "min": 3,
+     "max": 3,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make budget.md",
+     "body": "# Budget\nWhat I plan to spend."
+    },
+    {
+     "call": "make goals.md",
+     "body": "# Goals\nThings I am working towards."
+    },
+    {
+     "call": "make chores.md",
+     "body": "# Chores\nChores around the house."
+    },
+    {
+     "echo": "Made budget.md, goals.md and chores.md. All three are empty for now."
+    }
+   ]
+  }
+ ]
+}

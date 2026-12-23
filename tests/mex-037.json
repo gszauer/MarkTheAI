@@ -1,0 +1,165 @@
+{
+ "id": "mex-037",
+ "now": "2027-01-16T12:05",
+ "files": {},
+ "plan": {
+  "title": "A short list followed by one extra item",
+  "guide": [
+   "2026-12-11_100938Z_40f9ba79",
+   "2026-12-11_164917Z_c8c36cd8"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details",
+   "nothing-invented",
+   "one-line-each"
+  ],
+  "starts_empty": true
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-01-16T12:05",
+   "rule": "one-line-each",
+   "level": 2,
+   "text": "Lunch log: ravioli, radishes, custard.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "a separate entry for ravioli",
+     "w": 2,
+     "rule": "one-line-each",
+     "has": [
+      "ravioli"
+     ],
+     "lacks": [
+      "radishes",
+      "custard"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a separate entry for radishes",
+     "w": 2,
+     "rule": "one-line-each",
+     "has": [
+      "radishes"
+     ],
+     "lacks": [
+      "ravioli",
+      "custard"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "a separate entry for custard",
+     "w": 2,
+     "rule": "one-line-each",
+     "has": [
+      "custard"
+     ],
+     "lacks": [
+      "ravioli",
+      "radishes"
+     ]
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make food.md",
+     "body": "# Food\nWhat I eat, day by day.\n\n## 2027-01-16\n- ravioli\n- radishes\n- custard"
+    },
+    {
+     "echo": "Logged the three lunch items."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2027-01-16T12:07",
+   "rule": "keep-details",
+   "level": 3,
+   "text": "Oh, a fig with that as well.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "only the extra food goes on the new line",
+     "w": 3,
+     "rule": "keep-details",
+     "has": [
+      "fig"
+     ],
+     "lacks": [
+      "ravioli",
+      "radishes",
+      "custard"
+     ]
+    },
+    {
+     "type": "entries",
+     "desc": "exactly one line was added",
+     "w": 2,
+     "rule": "nothing-invented",
+     "new": true,
+     "min": 1,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "no new file was made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 0,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read food.md"
+    },
+    {
+     "call": "append food.md",
+     "body": "- fig"
+    },
+    {
+     "echo": "Added the fig."
+    }
+   ]
+  }
+ ]
+}

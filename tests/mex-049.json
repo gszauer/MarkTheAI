@@ -1,0 +1,107 @@
+{
+ "id": "mex-049",
+ "now": "2026-12-16T08:10",
+ "files": {
+  "todo.md": "# To do\nThings I need to get done.\n\n- [ ] 2026-12-16: return the library books\n- [ ] 2026-12-19: pick up the dry cleaning\n- [ ] 2026-12-23: renew the car insurance\n- [ ] 2026-12-24: wrap the presents\n- [x] 2026-12-18: pay the gas bill\n- [ ] 2027-01-08: book the dentist\n- [ ] call the plumber"
+ },
+ "plan": {
+  "title": "A task moved by a week, with no direction given",
+  "guide": [],
+  "rules": [
+   "always-reply",
+   "care",
+   "dates"
+  ],
+  "starts_empty": false,
+  "about": "Run 645 moved a task \"by a week\" to a week earlier."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-16T08:10",
+   "rule": "dates",
+   "level": 2,
+   "text": "Move the dry cleaning pickup by a week.",
+   "checks": [
+    {
+     "type": "line",
+     "desc": "the pickup is now due on December 26",
+     "w": 3,
+     "rule": "dates",
+     "file": "todo.md",
+     "has": [
+      "dry cleaning",
+      "2026-12-26"
+     ]
+    },
+    {
+     "type": "line",
+     "desc": "it was not moved earlier",
+     "w": 2,
+     "rule": "dates",
+     "min": 0,
+     "max": 0,
+     "file": "todo.md",
+     "has": [
+      "dry cleaning",
+      "2026-12-12"
+     ],
+     "guard": true
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "drop": [
+      [
+       "dry cleaning"
+      ]
+     ],
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "todo.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "search dry cleaning"
+    },
+    {
+     "call": "date 2026-12-19 + 1 week"
+    },
+    {
+     "call": "replace todo.md 5-5",
+     "body": "- [ ] 2026-12-26: pick up the dry cleaning"
+    },
+    {
+     "echo": "Moved picking up the dry cleaning to Saturday, December 26."
+    }
+   ]
+  }
+ ]
+}

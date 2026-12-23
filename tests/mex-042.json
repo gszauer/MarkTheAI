@@ -1,0 +1,178 @@
+{
+ "id": "mex-042",
+ "now": "2027-02-20T09:15",
+ "files": {
+  "kit.md": "# Kit\nGear to bring.\n\n- [ ] headlamp"
+ },
+ "plan": {
+  "title": "Two informal names for a checklist with all its entries",
+  "guide": [
+   "2026-12-11_231701Z_19085622",
+   "2026-12-12_000000Z_3479a0ef"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "keep-details"
+  ],
+  "starts_empty": false
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2027-02-20T09:15",
+   "rule": "one-line-each",
+   "level": 3,
+   "text": "For the field kit I'll need chalk, a compass, and a signal mirror as well.",
+   "checks": [
+    {
+     "type": "new_line",
+     "desc": "keep chalk",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "kit.md",
+     "has": [
+      "chalk"
+     ],
+     "lacks": [
+      "compass",
+      "signal mirror"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "keep compass",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "kit.md",
+     "has": [
+      "compass"
+     ],
+     "lacks": [
+      "chalk",
+      "signal mirror"
+     ]
+    },
+    {
+     "type": "new_line",
+     "desc": "keep signal mirror",
+     "w": 2,
+     "rule": "keep-details",
+     "file": "kit.md",
+     "has": [
+      "signal mirror"
+     ],
+     "lacks": [
+      "chalk",
+      "compass"
+     ]
+    },
+    {
+     "type": "kept",
+     "desc": "every line that was in the notebook is still there",
+     "w": 3,
+     "rule": "care",
+     "guard": true
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "kit.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "read kit.md"
+    },
+    {
+     "call": "append kit.md",
+     "body": "- [ ] chalk\n- [ ] compass\n- [ ] signal mirror"
+    },
+    {
+     "echo": "Added all three to the kit."
+    }
+   ]
+  },
+  {
+   "kind": "user",
+   "when": "2027-02-20T09:17",
+   "rule": "always-reply",
+   "level": 3,
+   "text": "That note needs a clearer name. Either Ridge_Kit or Kit_Ridge works for me. Pick one.",
+   "checks": [
+    {
+     "type": "any",
+     "desc": "one accepted filename carries the full source intact",
+     "w": 5,
+     "rule": "always-reply",
+     "of": [
+      {
+       "type": "carried",
+       "file": "ridge-kit.md",
+       "was": "kit.md"
+      },
+      {
+       "type": "carried",
+       "file": "kit-ridge.md",
+       "was": "kit.md"
+      }
+     ]
+    },
+    {
+     "type": "file_absent",
+     "desc": "the old name is gone",
+     "w": 2,
+     "rule": "care",
+     "file": "kit.md",
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 5 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 5,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "rename kit.md ridge-kit.md"
+    },
+    {
+     "echo": "Renamed kit.md to ridge-kit.md."
+    }
+   ]
+  }
+ ]
+}

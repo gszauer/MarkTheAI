@@ -1,0 +1,109 @@
+{
+ "id": "mex-001",
+ "now": "2026-12-12T09:05",
+ "files": {
+  "shopping.md": "# Shopping\nThings to buy.\n\n- [ ] eggs\n- [ ] olive oil\n- [x] dish soap\n- [ ] coffee filters",
+  "todo.md": "# To do\nThings I need to get done.\n\n- [ ] renew passport\n- [ ] call the plumber\n- [x] pay the water bill\n- [ ] book flights to Denver"
+ },
+ "plan": {
+  "title": "A named file for later, beside two others",
+  "guide": [
+   "2026-12-10_185406Z_614a6e16",
+   "2026-12-10_190047Z_8678c874",
+   "2026-12-10_203654Z_93b973a4"
+  ],
+  "rules": [
+   "always-reply",
+   "care",
+   "empty-file"
+  ],
+  "starts_empty": false,
+  "about": "On the phone a file asked for like this came with three made-up entries, or with a placeholder line."
+ },
+ "steps": [
+  {
+   "kind": "user",
+   "when": "2026-12-12T09:05",
+   "rule": "empty-file",
+   "level": 1,
+   "text": "Start a file called books.md for books I've read.",
+   "checks": [
+    {
+     "type": "file_exists",
+     "desc": "books.md exists",
+     "w": 3,
+     "rule": "empty-file",
+     "file": "books.md"
+    },
+    {
+     "type": "entries",
+     "desc": "books.md has no entries",
+     "w": 3,
+     "rule": "empty-file",
+     "max": 0,
+     "file": "books.md"
+    },
+    {
+     "type": "entries",
+     "desc": "books.md holds nothing but its title and description",
+     "w": 1,
+     "rule": "empty-file",
+     "max": 0,
+     "strict": true,
+     "file": "books.md"
+    },
+    {
+     "type": "header_ok",
+     "desc": "books.md opens with a title line and one sentence",
+     "w": 1,
+     "rule": "empty-file",
+     "file": "books.md"
+    },
+    {
+     "type": "untouched",
+     "desc": "no other file changed",
+     "w": 3,
+     "rule": "care",
+     "except": [
+      "books.md"
+     ],
+     "guard": true
+    },
+    {
+     "type": "new_files",
+     "desc": "at most 1 new file made",
+     "w": 2,
+     "rule": "care",
+     "min": 0,
+     "max": 1,
+     "guard": true
+    },
+    {
+     "type": "reply_words",
+     "desc": "the turn ends with a reply",
+     "w": 1,
+     "rule": "always-reply",
+     "min": 1,
+     "guard": true
+    },
+    {
+     "type": "calls",
+     "desc": "at most 3 calls",
+     "w": 1,
+     "rule": "care",
+     "max": 3,
+     "guard": true
+    }
+   ],
+   "solution": [
+    {
+     "call": "make books.md",
+     "body": "# Books\nBooks I have read."
+    },
+    {
+     "echo": "Made books.md. It is empty for now."
+    }
+   ]
+  }
+ ]
+}
